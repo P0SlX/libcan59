@@ -1,0 +1,186 @@
+{
+  "phase": "reconstructed; integrated ARM differential campaign passed",
+  "functions": 22,
+  "errors": 0,
+  "signatures": {
+    "void*": 21,
+    "void*,unsigned char,unsigned char,unsigned char": 1
+  },
+  "globals": {
+    "dat_25adf4": [
+      "0x13e818"
+    ],
+    "dat_25bc68": [
+      "0x14714c"
+    ],
+    "dat_25ae0a": [
+      "0x163778"
+    ],
+    "dat_25ae44": [
+      "0x1c0508"
+    ]
+  },
+  "special": {
+    "code": [
+      "0x11fe4c",
+      "0x125c86",
+      "0x1278dc",
+      "0x136e1c",
+      "0x13e818",
+      "0x14714c",
+      "0x14d904",
+      "0x14fc40",
+      "0x150108",
+      "0x1501a6",
+      "0x163778",
+      "0x167c94",
+      "0x169396",
+      "0x172e74",
+      "0x1a34ca",
+      "0x1a3568",
+      "0x1b24ba",
+      "0x1c0508",
+      "0x1dc0da",
+      "0x1df0b0",
+      "0x1e1714",
+      "0x1f2dd8"
+    ],
+    "__aeabi": [
+      "0x150108",
+      "0x1a34ca"
+    ],
+    "CONCAT": [
+      "0x150108",
+      "0x1501a6",
+      "0x167c94",
+      "0x172e74",
+      "0x1a34ca",
+      "0x1a3568",
+      "0x1e1714"
+    ],
+    "memcpy": [
+      "0x150108",
+      "0x1501a6",
+      "0x1a34ca",
+      "0x1a3568"
+    ],
+    "Stack": [
+      "0x172e74"
+    ]
+  },
+  "largest": [
+    {
+      "addr": "0x150108",
+      "name": "CCanChryslerOne::SendRadioInfo",
+      "lines": 46
+    },
+    {
+      "addr": "0x1a34ca",
+      "name": "CCanChryslerOneHc::SendRadioInfo",
+      "lines": 46
+    },
+    {
+      "addr": "0x1501a6",
+      "name": "CCanChryslerOne::SendDiscInfo",
+      "lines": 24
+    },
+    {
+      "addr": "0x1a3568",
+      "name": "CCanChryslerOneHc::SendDiscInfo",
+      "lines": 24
+    },
+    {
+      "addr": "0x1e1714",
+      "name": "CCanSubaruForesterXbs::SendVol",
+      "lines": 20
+    },
+    {
+      "addr": "0x1278dc",
+      "name": "CCanPSA::SendVol",
+      "lines": 19
+    },
+    {
+      "addr": "0x163778",
+      "name": "CCanPSARzc::SendVol",
+      "lines": 19
+    },
+    {
+      "addr": "0x167c94",
+      "name": "CCanQorosBnr::SendVolInfo",
+      "lines": 19
+    }
+  ],
+  "dependencies": [
+    {
+      "addr": "0xc8b14",
+      "name": "Can_GetVol()",
+      "symbol": "_Z10Can_GetVolv",
+      "types": [],
+      "return": "unsigned int",
+      "member": false,
+      "inferred_kuna_return": "unsigned int"
+    },
+    {
+      "addr": "0xc8b20",
+      "name": "Can_IsVolShow()",
+      "symbol": "_Z13Can_IsVolShowv",
+      "types": [],
+      "return": "unsigned int",
+      "member": false,
+      "inferred_kuna_return": "unsigned int"
+    },
+    {
+      "addr": "0xc8b2c",
+      "name": "Gan_IsVolMute()",
+      "symbol": "_Z13Gan_IsVolMutev",
+      "types": [],
+      "return": "unsigned int",
+      "member": false,
+      "inferred_kuna_return": "unsigned int"
+    },
+    {
+      "addr": "0xc8ca8",
+      "name": "Sleep(int)",
+      "symbol": "_Z5Sleepi",
+      "types": [
+        "int"
+      ],
+      "return": "unsigned int",
+      "member": false,
+      "inferred_kuna_return": "cxa_finalize(void)"
+    },
+    {
+      "addr": "0xc8034",
+      "name": "GetTickCount()",
+      "symbol": "_Z12GetTickCountv",
+      "types": [],
+      "return": "unsigned int",
+      "member": false,
+      "inferred_kuna_return": "int4"
+    },
+    {
+      "addr": "0xc4fb4",
+      "name": "CCan::GetRadioInfo()",
+      "symbol": "_ZN4CCan12GetRadioInfoEv",
+      "types": [
+        "void*"
+      ],
+      "return": "void",
+      "member": true,
+      "inferred_kuna_return": "void"
+    },
+    {
+      "addr": "0xc4fbe",
+      "name": "CCan::GetMediaInfo()",
+      "symbol": "_ZN4CCan12GetMediaInfoEv",
+      "types": [
+        "void*"
+      ],
+      "return": "unsigned int",
+      "member": true,
+      "inferred_kuna_return": "unsigned int"
+    }
+  ],
+  "reconstruction": "reports/audio-aux-reconstruction.json",
+  "validation": "reports/arm-source-selectors-differential.json"
+}

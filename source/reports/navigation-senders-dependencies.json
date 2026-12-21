@@ -1,0 +1,44 @@
+{
+  "0xc8034": {
+    "addr": "0xc8034",
+    "name": "GetTickCount()",
+    "symbol": "_Z12GetTickCountv",
+    "types": [],
+    "return": "unsigned int",
+    "member": false,
+    "inferred_kuna_return": "int4"
+  },
+  "0xc8904": {
+    "addr": "0xc8904",
+    "name": "Can_GetNaviInfo(Can_NaviInfo&)",
+    "symbol": "_Z15Can_GetNaviInfoR12Can_NaviInfo",
+    "types": [
+      "void*"
+    ],
+    "return": "unsigned int",
+    "member": false,
+    "inferred_kuna_return": "unsigned int"
+  },
+  "0xc8ca8": {
+    "addr": "0xc8ca8",
+    "name": "Sleep(int)",
+    "symbol": "_Z5Sleepi",
+    "types": [
+      "int"
+    ],
+    "return": "unsigned int",
+    "member": false,
+    "inferred_kuna_return": "cxa_finalize(void)"
+  },
+  "0xc48ca": {
+    "addr": "0xc48ca",
+    "name": "CCan::GetCanSubType() const",
+    "symbol": "_ZNK4CCan13GetCanSubTypeEv",
+    "types": [
+      "void*"
+    ],
+    "return": "unsigned int",
+    "member": true,
+    "inferred_kuna_return": "unsigned int"
+  }
+}

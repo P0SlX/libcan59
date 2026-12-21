@@ -1,0 +1,52 @@
+[
+  {
+    "decoder": "0x178ab6",
+    "getter": "GmWcGetCarAcSetAdt",
+    "cache": "0x25b038"
+  },
+  {
+    "decoder": "0x178ab6",
+    "getter": "GmWcGetCarAcSet",
+    "cache": "0x25b038"
+  },
+  {
+    "decoder": "0x178bea",
+    "getter": "GmWcGetCarCheckSet",
+    "cache": "0x25b038"
+  },
+  {
+    "decoder": "0x178c66",
+    "getter": "GmWcGetCarCheckSet2Adt",
+    "cache": "0x25b038"
+  },
+  {
+    "decoder": "0x178d50",
+    "getter": "GmWcGetCarConvenSet2Adt",
+    "cache": "0x25b038"
+  },
+  {
+    "decoder": "0x178d80",
+    "getter": "GmWcGetCarDoorLockSetAdt",
+    "cache": "0x25b038"
+  },
+  {
+    "decoder": "0x178d80",
+    "getter": "GmWcGetCarDoorLockSet",
+    "cache": "0x25b038"
+  },
+  {
+    "decoder": "0x178df2",
+    "getter": "GmWcGetCarRemoteSetAdt",
+    "cache": "0x25b038"
+  },
+  {
+    "decoder": "0x1bf8b8",
+    "getter": "GmWcGetCarAcSetAdt",
+    "cache": "0x25b208"
+  },
+  {
+    "decoder": "0x1bf8b8",
+    "getter": "GmWcGetCarAcSet",
+    "cache": "0x25b208"
+  }
+]

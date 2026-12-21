@@ -1,0 +1,48 @@
+[
+  {
+    "addr": "0xeda9c",
+    "name": "ToyotaWcGetYhPage2",
+    "signature": "(Lcom/lgb/canmodule/CanDataInfo$ToyotaWcYhPage2;)V",
+    "return": "void",
+    "arguments": [
+      {
+        "type": "void*",
+        "jni_type": "jobject",
+        "name": "arg0",
+        "signature": "Lcom/lgb/canmodule/CanDataInfo$ToyotaWcYhPage2;"
+      }
+    ],
+    "source": "abi/toyota_wc_getters.cpp",
+    "returncode": 0,
+    "error": null,
+    "output": "evidence/typed-toyota-wc-getters/eda9c.c",
+    "assertions": "evidence/typed-toyota-wc-getters/batch.assertions",
+    "assertions_sha256": "8e1cf4884bd914777add05355234e26ca178b28cedbc9f6655d016fa9ba51e33",
+    "output_sha256": "1f44886f3a578213c5e6560e74bdf5625f68f61110619ce83c4096231fd721b6",
+    "json_output": "evidence/typed-toyota-wc-getters/batch.json",
+    "json_sha256": "ef613c9d7b2680bd3977a6d4e3cd9e494c2b924cf7ae1fa32ddbaebd8292c644"
+  },
+  {
+    "addr": "0xedb14",
+    "name": "ToyotaWcGetHybrid",
+    "signature": "(Lcom/lgb/canmodule/CanDataInfo$ToyotaWcHybrid;)V",
+    "return": "void",
+    "arguments": [
+      {
+        "type": "void*",
+        "jni_type": "jobject",
+        "name": "arg0",
+        "signature": "Lcom/lgb/canmodule/CanDataInfo$ToyotaWcHybrid;"
+      }
+    ],
+    "source": "abi/toyota_wc_getters.cpp",
+    "returncode": 0,
+    "error": null,
+    "output": "evidence/typed-toyota-wc-getters/edb14.c",
+    "assertions": "evidence/typed-toyota-wc-getters/batch.assertions",
+    "assertions_sha256": "8e1cf4884bd914777add05355234e26ca178b28cedbc9f6655d016fa9ba51e33",
+    "output_sha256": "e50a8d6cfb9821a2ef288eddd403168cad99b51be2da47774d09e4bcd2fc141b",
+    "json_output": "evidence/typed-toyota-wc-getters/batch.json",
+    "json_sha256": "ef613c9d7b2680bd3977a6d4e3cd9e494c2b924cf7ae1fa32ddbaebd8292c644"
+  }
+]

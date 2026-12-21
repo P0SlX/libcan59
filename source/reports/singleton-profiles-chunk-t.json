@@ -1,0 +1,389 @@
+[
+  {
+    "addr": "0xf6d90",
+    "name": "BmwZmytHostSet",
+    "symbols": [
+      "BmwZmytHostSet"
+    ],
+    "types": [
+      "u32",
+      "u32",
+      "u32",
+      "u32",
+      "u32",
+      "u32"
+    ],
+    "return": "void",
+    "source": "abi/singleton_profiles_chunk_t.cpp"
+  },
+  {
+    "addr": "0x106414",
+    "name": "BaicEc180RzcAirKey",
+    "symbols": [
+      "BaicEc180RzcAirKey"
+    ],
+    "types": [
+      "u32",
+      "u32",
+      "u32",
+      "u32",
+      "u32",
+      "u32",
+      "u32"
+    ],
+    "return": "void",
+    "source": "abi/singleton_profiles_chunk_t.cpp"
+  },
+  {
+    "addr": "0x109084",
+    "name": "LandRoverZmytGetLightSet",
+    "symbols": [
+      "LandRoverZmytGetLightSet"
+    ],
+    "types": [
+      "u32",
+      "u32",
+      "u32"
+    ],
+    "return": "void",
+    "source": "abi/singleton_profiles_chunk_t.cpp"
+  },
+  {
+    "addr": "0x1092a4",
+    "name": "LandRoverZmytGetDriveModeInfo",
+    "symbols": [
+      "LandRoverZmytGetDriveModeInfo"
+    ],
+    "types": [
+      "u32",
+      "u32",
+      "u32"
+    ],
+    "return": "void",
+    "source": "abi/singleton_profiles_chunk_t.cpp"
+  },
+  {
+    "addr": "0x1095f8",
+    "name": "BencWcGetDevInfo",
+    "symbols": [
+      "BencWcGetDevInfo"
+    ],
+    "types": [
+      "u32",
+      "u32",
+      "u32"
+    ],
+    "return": "void",
+    "source": "abi/singleton_profiles_chunk_t.cpp"
+  },
+  {
+    "addr": "0x1099f0",
+    "name": "B70DjGetSetInfo",
+    "symbols": [
+      "B70DjGetSetInfo"
+    ],
+    "types": [
+      "u32",
+      "u32",
+      "u32",
+      "u32"
+    ],
+    "return": "void",
+    "source": "abi/singleton_profiles_chunk_t.cpp"
+  },
+  {
+    "addr": "0xfe1d4",
+    "name": "ZhWcGetCarSet",
+    "symbols": [
+      "ZhWcGetCarSet"
+    ],
+    "types": [
+      "u32",
+      "u32",
+      "u32",
+      "u32"
+    ],
+    "return": "void",
+    "source": "abi/singleton_profiles_chunk_t.cpp"
+  },
+  {
+    "addr": "0xfec1c",
+    "name": "NissanRiChWcCarSet",
+    "symbols": [
+      "NissanRiChWcCarSet"
+    ],
+    "types": [
+      "u32",
+      "u32",
+      "u32",
+      "u32",
+      "u32",
+      "u32"
+    ],
+    "return": "void",
+    "source": "abi/singleton_profiles_chunk_t.cpp"
+  },
+  {
+    "addr": "0xffaec",
+    "name": "DffgRzcAcCmd",
+    "symbols": [
+      "DffgRzcAcCmd"
+    ],
+    "types": [
+      "u32",
+      "u32",
+      "u32",
+      "u32",
+      "u32",
+      "u32",
+      "u32",
+      "u32",
+      "u32"
+    ],
+    "return": "void",
+    "source": "abi/singleton_profiles_chunk_t.cpp"
+  },
+  {
+    "addr": "0xffe08",
+    "name": "PsaRzcAmpCmd",
+    "symbols": [
+      "PsaRzcAmpCmd"
+    ],
+    "types": [
+      "u32",
+      "u32",
+      "u32",
+      "u32",
+      "u32",
+      "u32",
+      "u32",
+      "u32",
+      "u32",
+      "u32"
+    ],
+    "return": "void",
+    "source": "abi/singleton_profiles_chunk_t.cpp"
+  },
+  {
+    "addr": "0xffebc",
+    "name": "MgZsWcGetSetData",
+    "symbols": [
+      "MgZsWcGetSetData"
+    ],
+    "types": [
+      "u32",
+      "u32",
+      "u32",
+      "u32"
+    ],
+    "return": "void",
+    "source": "abi/singleton_profiles_chunk_t.cpp"
+  },
+  {
+    "addr": "0x100088",
+    "name": "CheryRzcJtX70DvrCmd",
+    "symbols": [
+      "CheryRzcJtX70DvrCmd"
+    ],
+    "types": [
+      "u32",
+      "u32",
+      "u32",
+      "u32",
+      "u32",
+      "u32",
+      "u32"
+    ],
+    "return": "void",
+    "source": "abi/singleton_profiles_chunk_t.cpp"
+  },
+  {
+    "addr": "0x10019c",
+    "name": "ChanAWcCos1GetCarSet",
+    "symbols": [
+      "ChanAWcCos1GetCarSet"
+    ],
+    "types": [
+      "u32",
+      "u32",
+      "u32",
+      "u32"
+    ],
+    "return": "void",
+    "source": "abi/singleton_profiles_chunk_t.cpp"
+  },
+  {
+    "addr": "0x100354",
+    "name": "ChanAWcCos1GetCarSet2",
+    "symbols": [
+      "ChanAWcCos1GetCarSet2"
+    ],
+    "types": [
+      "u32",
+      "u32",
+      "u32",
+      "u32"
+    ],
+    "return": "void",
+    "source": "abi/singleton_profiles_chunk_t.cpp"
+  },
+  {
+    "addr": "0x100d44",
+    "name": "CanGetIapData",
+    "symbols": [
+      "CanGetIapData"
+    ],
+    "types": [
+      "u32",
+      "u32",
+      "u32",
+      "u32"
+    ],
+    "return": "void",
+    "source": "abi/singleton_profiles_chunk_t.cpp"
+  },
+  {
+    "addr": "0x100e08",
+    "name": "VolvoLzCx60GetCarVin",
+    "symbols": [
+      "VolvoLzCx60GetCarVin"
+    ],
+    "types": [
+      "u32",
+      "u32",
+      "u32",
+      "u32"
+    ],
+    "return": "void",
+    "source": "abi/singleton_profiles_chunk_t.cpp"
+  },
+  {
+    "addr": "0x10205c",
+    "name": "MzdRzcCarServiceSet",
+    "symbols": [
+      "MzdRzcCarServiceSet"
+    ],
+    "types": [
+      "u32",
+      "u32",
+      "u32",
+      "u32",
+      "u32",
+      "u32",
+      "u32",
+      "u32",
+      "u32"
+    ],
+    "return": "void",
+    "source": "abi/singleton_profiles_chunk_t.cpp"
+  },
+  {
+    "addr": "0x10209c",
+    "name": "MzdRzcCarServiceSet2",
+    "symbols": [
+      "MzdRzcCarServiceSet2"
+    ],
+    "types": [
+      "u32",
+      "u32",
+      "u32",
+      "u32",
+      "u32",
+      "u32",
+      "u32",
+      "u32"
+    ],
+    "return": "void",
+    "source": "abi/singleton_profiles_chunk_t.cpp"
+  },
+  {
+    "addr": "0x10a120",
+    "name": "AudiLzGetOperationMsg",
+    "symbols": [
+      "AudiLzGetOperationMsg"
+    ],
+    "types": [
+      "u32",
+      "u32",
+      "u32"
+    ],
+    "return": "void",
+    "source": "abi/singleton_profiles_chunk_t.cpp"
+  },
+  {
+    "addr": "0x10a398",
+    "name": "CanGetTouchData",
+    "symbols": [
+      "CanGetTouchData"
+    ],
+    "types": [
+      "u32",
+      "u32",
+      "u32",
+      "u32"
+    ],
+    "return": "void",
+    "source": "abi/singleton_profiles_chunk_t.cpp"
+  },
+  {
+    "addr": "0x10a658",
+    "name": "T3FlGetCarCanData",
+    "symbols": [
+      "T3FlGetCarCanData"
+    ],
+    "types": [
+      "u32",
+      "u32",
+      "u32",
+      "u32"
+    ],
+    "return": "void",
+    "source": "abi/singleton_profiles_chunk_t.cpp"
+  },
+  {
+    "addr": "0x10a6f8",
+    "name": "T3FlGetCarSpeed",
+    "symbols": [
+      "T3FlGetCarSpeed"
+    ],
+    "types": [
+      "u32",
+      "u32",
+      "u32"
+    ],
+    "return": "void",
+    "source": "abi/singleton_profiles_chunk_t.cpp"
+  },
+  {
+    "addr": "0x10a7cc",
+    "name": "T3FlCarCmd",
+    "symbols": [
+      "T3FlCarCmd"
+    ],
+    "types": [
+      "u32",
+      "u32",
+      "u32",
+      "u32",
+      "u32",
+      "u32",
+      "u32"
+    ],
+    "return": "void",
+    "source": "abi/singleton_profiles_chunk_t.cpp"
+  },
+  {
+    "addr": "0x10a814",
+    "name": "T3FlGetTexlInfo",
+    "symbols": [
+      "T3FlGetTexlInfo"
+    ],
+    "types": [
+      "u32",
+      "u32",
+      "u32"
+    ],
+    "return": "void",
+    "source": "abi/singleton_profiles_chunk_t.cpp"
+  }
+]

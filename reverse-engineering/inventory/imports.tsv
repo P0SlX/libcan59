@@ -1,0 +1,52 @@
+symbol	demangled	providers	bind	type
+__cxa_finalize	__cxa_finalize		1	2
+__cxa_atexit	__cxa_atexit		1	2
+__android_log_print	__android_log_print		1	2
+__stack_chk_fail	__stack_chk_fail		1	2
+__stack_chk_guard	__stack_chk_guard		1	1
+_ZdlPv	operator delete(void*)		1	2
+memcpy	memcpy		1	2
+memset	memset		1	2
+strcpy	strcpy		1	2
+sprintf	sprintf		1	2
+strcat	strcat		1	2
+_Znwj	operator new(unsigned int)		1	2
+__aeabi_atexit	__aeabi_atexit		1	2
+__cxa_pure_virtual	__cxa_pure_virtual		1	2
+clock_gettime	clock_gettime		1	2
+time	time		1	2
+localtime	localtime		1	2
+mcucan	mcucan	libts59xhw.so	1	1
+c_SendCanMsg	c_SendCanMsg	libts59xhw.so	1	2
+c_SendDisp	c_SendDisp	libts59xhw.so	1	2
+c_SendClock	c_SendClock	libts59xhw.so	1	2
+c_SendCan360Msg	c_SendCan360Msg	libts59xhw.so	1	2
+c_GetCarLang	c_GetCarLang	libts59xhw.so	1	2
+c_SetCarLang	c_SetCarLang	libts59xhw.so	1	2
+ftsetting	ftsetting	libts59xhw.so,libts70xicfg.so	1	1
+c_MetaZoneFlush	c_MetaZoneFlush	libts59xhw.so	1	2
+c_IIc_1_SendOneByte	c_IIc_1_SendOneByte	libts59xhw.so	1	2
+c_SendCanMsgConfig	c_SendCanMsgConfig	libts59xhw.so	1	2
+usleep	usleep		1	2
+mcukey	mcukey	libts59xhw.so	1	1
+armpara1	armpara1	libts59xhw.so	1	1
+strlen	strlen		1	2
+memcmp	memcmp		1	2
+strncpy	strncpy		1	2
+qsort	qsort		1	2
+opendir	opendir		1	2
+closedir	closedir		1	2
+mkdir	mkdir		1	2
+chmod	chmod		1	2
+fopen	fopen		1	2
+fwrite	fwrite		1	2
+fclose	fclose		1	2
+fseek	fseek		1	2
+ftell	ftell		1	2
+fread	fread		1	2
+raise	raise		1	2
+__gnu_Unwind_Find_exidx	__gnu_Unwind_Find_exidx		2	2
+abort	abort		1	2
+__cxa_begin_cleanup	__cxa_begin_cleanup		2	0
+__cxa_type_match	__cxa_type_match		2	0
+__cxa_call_unexpected	__cxa_call_unexpected		2	0

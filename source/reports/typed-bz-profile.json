@@ -1,0 +1,200 @@
+[
+  {
+    "addr": "0x1395bc",
+    "name": "CCanBZ::DealMemTab",
+    "symbols": [
+      "_ZN6CCanBZ10DealMemTabEPh"
+    ],
+    "dependencies": {},
+    "types": [
+      "void*",
+      "unsigned char*"
+    ],
+    "return": "void",
+    "source": "abi/bz_profile.cpp",
+    "output": "evidence/typed-bz-profile/1395bc.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-bz-profile/batch.assertions",
+    "assertions_sha256": "744accb76c5b8b2067c77afc9e396525520ff6a583148109a75ad0f13de3366a",
+    "output_sha256": "6e5a2e431b39423edb080460070847f5ffac4f4342f055e0e9f7a8f3be6baa9b",
+    "json_output": "evidence/typed-bz-profile/batch.json",
+    "json_sha256": "910c5e91e63da2db61d195d4642fc1c0a4227103eaf48a3bead9776d47476909"
+  },
+  {
+    "addr": "0x139620",
+    "name": "CCanBZ::DealWarnOpen",
+    "symbols": [
+      "_ZN6CCanBZ12DealWarnOpenEPhh"
+    ],
+    "dependencies": {},
+    "types": [
+      "void*",
+      "unsigned char*",
+      "unsigned char"
+    ],
+    "return": "void",
+    "source": "abi/bz_profile.cpp",
+    "output": "evidence/typed-bz-profile/139620.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-bz-profile/batch.assertions",
+    "assertions_sha256": "744accb76c5b8b2067c77afc9e396525520ff6a583148109a75ad0f13de3366a",
+    "output_sha256": "6b0624873e431512568071571d59bf7ea2e98d25167e8bcefabd1cd01dd2ac61",
+    "json_output": "evidence/typed-bz-profile/batch.json",
+    "json_sha256": "910c5e91e63da2db61d195d4642fc1c0a4227103eaf48a3bead9776d47476909"
+  },
+  {
+    "addr": "0x13969a",
+    "name": "CCanBZ::ClearPage",
+    "symbols": [
+      "_ZN6CCanBZ9ClearPageEh"
+    ],
+    "dependencies": {},
+    "types": [
+      "void*",
+      "unsigned char"
+    ],
+    "return": "void",
+    "source": "abi/bz_profile.cpp",
+    "output": "evidence/typed-bz-profile/13969a.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-bz-profile/batch.assertions",
+    "assertions_sha256": "744accb76c5b8b2067c77afc9e396525520ff6a583148109a75ad0f13de3366a",
+    "output_sha256": "0ce65d602a7e88d7e3ba9afc8ec38d04f81da4ec2af85979e930f2cd35805680",
+    "json_output": "evidence/typed-bz-profile/batch.json",
+    "json_sha256": "910c5e91e63da2db61d195d4642fc1c0a4227103eaf48a3bead9776d47476909"
+  },
+  {
+    "addr": "0x1396e0",
+    "name": "CCanBZ::SetPage",
+    "symbols": [
+      "_ZN6CCanBZ7SetPageEh"
+    ],
+    "dependencies": {
+      "_Z5Sleepi": {
+        "addr": "0xc8ca8",
+        "name": "Sleep(int)",
+        "symbol": "_Z5Sleepi",
+        "types": [
+          "int"
+        ],
+        "return": "unsigned int",
+        "member": false,
+        "inferred_kuna_return": "cxa_finalize(void)"
+      },
+      "_ZN6CCanBZ5QueryEhh": {
+        "addr": "0x1396be",
+        "name": "CCanBZ::Query(unsigned char, unsigned char)",
+        "symbol": "_ZN6CCanBZ5QueryEhh",
+        "types": [
+          "void*",
+          "unsigned char",
+          "unsigned char"
+        ],
+        "return": "void",
+        "member": true,
+        "inferred_kuna_return": "void"
+      }
+    },
+    "types": [
+      "void*",
+      "unsigned char"
+    ],
+    "return": "void",
+    "source": "abi/bz_profile.cpp",
+    "output": "evidence/typed-bz-profile/1396e0.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-bz-profile/batch.assertions",
+    "assertions_sha256": "744accb76c5b8b2067c77afc9e396525520ff6a583148109a75ad0f13de3366a",
+    "output_sha256": "55a717a6d28d4bed3292284c01b158867c2392354d403ca4ee6655bcb766f590",
+    "json_output": "evidence/typed-bz-profile/batch.json",
+    "json_sha256": "910c5e91e63da2db61d195d4642fc1c0a4227103eaf48a3bead9776d47476909"
+  },
+  {
+    "addr": "0x1397a0",
+    "name": "CCanBZ::IsDataValid",
+    "symbols": [
+      "_ZN6CCanBZ11IsDataValidEiii"
+    ],
+    "dependencies": {},
+    "types": [
+      "void*",
+      "int",
+      "int",
+      "int"
+    ],
+    "return": "bool",
+    "source": "abi/bz_profile.cpp",
+    "output": "evidence/typed-bz-profile/1397a0.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-bz-profile/batch.assertions",
+    "assertions_sha256": "744accb76c5b8b2067c77afc9e396525520ff6a583148109a75ad0f13de3366a",
+    "output_sha256": "9c4ad121bf664fdbf4e1d2e310a0fae1059dd5bfa1e3daa47b4ba04a0c443447",
+    "json_output": "evidence/typed-bz-profile/batch.json",
+    "json_sha256": "910c5e91e63da2db61d195d4642fc1c0a4227103eaf48a3bead9776d47476909"
+  },
+  {
+    "addr": "0x1397f2",
+    "name": "CCanBZ::DealPage",
+    "symbols": [
+      "_ZN6CCanBZ8DealPageEPhh"
+    ],
+    "dependencies": {
+      "_ZN6CCanBZ11IsDataValidEiii": {
+        "addr": "0x1397a0",
+        "name": "CCanBZ::IsDataValid(int, int, int)",
+        "symbol": "_ZN6CCanBZ11IsDataValidEiii",
+        "types": [
+          "void*",
+          "int",
+          "int",
+          "int"
+        ],
+        "return": "bool",
+        "member": true,
+        "inferred_kuna_return": "bool"
+      }
+    },
+    "types": [
+      "void*",
+      "unsigned char*",
+      "unsigned char"
+    ],
+    "return": "void",
+    "source": "abi/bz_profile.cpp",
+    "output": "evidence/typed-bz-profile/1397f2.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-bz-profile/batch.assertions",
+    "assertions_sha256": "744accb76c5b8b2067c77afc9e396525520ff6a583148109a75ad0f13de3366a",
+    "output_sha256": "31460ec3d4522b4e6850401403d12f020d6b8cf632439af53bd02def68b2aeed",
+    "json_output": "evidence/typed-bz-profile/batch.json",
+    "json_sha256": "910c5e91e63da2db61d195d4642fc1c0a4227103eaf48a3bead9776d47476909"
+  },
+  {
+    "addr": "0x139b0c",
+    "name": "CCanBZ::SetC4LMemTable",
+    "symbols": [
+      "_ZN6CCanBZ14SetC4LMemTableER9C4LMemTab"
+    ],
+    "dependencies": {},
+    "types": [
+      "void*",
+      "void*"
+    ],
+    "return": "unsigned int",
+    "source": "abi/bz_profile.cpp",
+    "output": "evidence/typed-bz-profile/139b0c.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-bz-profile/batch.assertions",
+    "assertions_sha256": "744accb76c5b8b2067c77afc9e396525520ff6a583148109a75ad0f13de3366a",
+    "output_sha256": "8adaa332a3974c1bd5f9b0f01bf588b9099ab782cd3e717434e57b2e3e7b4ead",
+    "json_output": "evidence/typed-bz-profile/batch.json",
+    "json_sha256": "910c5e91e63da2db61d195d4642fc1c0a4227103eaf48a3bead9776d47476909"
+  }
+]

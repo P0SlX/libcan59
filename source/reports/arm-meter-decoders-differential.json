@@ -1,0 +1,24 @@
+{
+  "functions": 23,
+  "cases_per_function": 106496,
+  "repeats": 3,
+  "comparisons": 7348224,
+  "returncode": 0,
+  "stdout": "PASS: meter arithmetic, flags, full objects, aliased inputs, one-byte cache and ordered UI/log calls match original ARM\n",
+  "stderr": "",
+  "source_sha256": {
+    "../libcan59.so": "2b2b7f57833299ce909706a4e23549bcfe0f1d106ef3204243a0fc4098e45a84",
+    "../reverse-engineering/recovered/index.json": "7852b78f9e76af7d9d7b2dcdf6b82eb92a8d782e9da8106342f30c7caeda02ac",
+    "../reverse-engineering/scripts/inventory.py": "3e0d6f0f5af8b921d15ee902aed0e13ceb7c4ff3965ee3f6407729552b6c0240",
+    "abi/meter_decoders.cpp": "4de7977516786a6833c7128fe1fefb7df415c1ab2e8a587f8a843c6beaf443e1",
+    "include/can59/abi/MeterDecoders.hpp": "b6082dd69faf84919878b295787635b2b91fe7b0f03e5f05d4a3e712f0673ef2",
+    "reports/meter-decoders-dependencies.json": "b2db7122607256fe56f5bfebc9f2a3942d65bfa7bac2cf330f0a82748ace1973",
+    "reports/meter-decoders-globals.json": "b70c3a4db17ee1fbbf85ed42247122a7d597da8858ee9a0eb77f2fa09c077915",
+    "reports/meter-decoders.json": "4184f1db982fb5dfadeb8617a834db2185ff5583daab3681ffdfb9f1da8a9357",
+    "tests/support/legacy_symbols.hpp": "122fbb4a0acb8908e20ddf59b02134c6052b84bb9962091f1faf5e5e34926f76",
+    "tools/test_meter_decoders_arm.py": "73a8c645afc24dd66c6fbfa6a26b0b05297439acc7c3c5f529ec9d7cc1cb50da",
+    "tools/test_provenance.py": "a3f50e9681685ddcbec00b70afe27d0838b5a59346caf37f287c621e5e9a9ebb",
+    "tools/toolchain.py": "ea525fa4ab4b06c3fc3c2c41c3f3ca70de20e403104288cc658a43c309c50120"
+  },
+  "scope": "15 DealMeterInfo and 8 DealSpeedInfo methods. All first two input byte pairs, 32 packet-byte sweeps in four contexts, signed/unsigned state edges and valid intra-object aliases. Maserati04_12 crosses both unit flags through 0, 1, 2 and 255. Three calls compare complete factory allocations with guards, entire input buffer, one-byte cache and ordered configuration/UI/logging calls. UI/logging doubles may mutate input, object and cache to check ordering. Original integer and VFP instructions execute unmodified; no hardware access."
+}

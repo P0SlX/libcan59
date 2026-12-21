@@ -1,0 +1,1626 @@
+{
+  "ok": true,
+  "complete": true,
+  "checks": [
+    {
+      "check": "build-arm",
+      "returncode": 0,
+      "execution": "fresh",
+      "seconds": 0.03,
+      "log": "build-validation/build-arm.log"
+    },
+    {
+      "check": "build-host",
+      "returncode": 0,
+      "execution": "fresh",
+      "seconds": 0.02,
+      "log": "build-validation/build-host.log"
+    },
+    {
+      "check": "host-tests",
+      "returncode": 0,
+      "execution": "fresh",
+      "seconds": 0.11,
+      "log": "build-validation/host-tests.log"
+    },
+    {
+      "check": "test_singleton_profiles_arm.py-shard-2-of-8",
+      "returncode": 0,
+      "execution": "verified-existing",
+      "evidence": "reports/arm-singleton-profiles-differential-shard-2-of-8.json",
+      "verified_hashes": 10
+    },
+    {
+      "check": "test_singleton_profiles_arm.py-shard-5-of-8",
+      "returncode": 0,
+      "execution": "verified-existing",
+      "evidence": "reports/arm-singleton-profiles-differential-shard-5-of-8.json",
+      "verified_hashes": 10
+    },
+    {
+      "check": "test_singleton_profiles_arm.py-shard-6-of-8",
+      "returncode": 0,
+      "execution": "verified-existing",
+      "evidence": "reports/arm-singleton-profiles-differential-shard-6-of-8.json",
+      "verified_hashes": 10
+    },
+    {
+      "check": "test_singleton_profiles_arm.py-shard-1-of-8",
+      "returncode": 0,
+      "execution": "verified-existing",
+      "evidence": "reports/arm-singleton-profiles-differential-shard-1-of-8.json",
+      "verified_hashes": 10
+    },
+    {
+      "check": "test_singleton_profiles_arm.py-shard-3-of-8",
+      "returncode": 0,
+      "execution": "verified-existing",
+      "evidence": "reports/arm-singleton-profiles-differential-shard-3-of-8.json",
+      "verified_hashes": 10
+    },
+    {
+      "check": "test_singleton_profiles_arm.py-shard-0-of-8",
+      "returncode": 0,
+      "execution": "verified-existing",
+      "evidence": "reports/arm-singleton-profiles-differential-shard-0-of-8.json",
+      "verified_hashes": 10
+    },
+    {
+      "check": "test_singleton_profiles_arm.py-shard-4-of-8",
+      "returncode": 0,
+      "execution": "verified-existing",
+      "evidence": "reports/arm-singleton-profiles-differential-shard-4-of-8.json",
+      "verified_hashes": 10
+    },
+    {
+      "check": "test_singleton_profiles_arm.py-shard-7-of-8",
+      "returncode": 0,
+      "execution": "verified-existing",
+      "evidence": "reports/arm-singleton-profiles-differential-shard-7-of-8.json",
+      "verified_hashes": 10
+    },
+    {
+      "check": "test_amplifier_arm.py",
+      "returncode": 0,
+      "execution": "verified-existing",
+      "evidence": "reports/arm-amplifier-differential.json",
+      "verified_hashes": 15
+    },
+    {
+      "check": "check_vtables.py",
+      "returncode": 0,
+      "execution": "fresh",
+      "seconds": 0.18,
+      "log": "build-validation/check_vtables.py.log"
+    },
+    {
+      "check": "test_bcd_converters_arm.py",
+      "returncode": 0,
+      "execution": "verified-existing",
+      "evidence": "reports/arm-bcd-converters-differential.json",
+      "verified_hashes": 10
+    },
+    {
+      "check": "check_native_abi.py",
+      "returncode": 0,
+      "execution": "fresh",
+      "seconds": 0.2,
+      "log": "build-validation/check_native_abi.py.log"
+    },
+    {
+      "check": "test_base_control_arm.py",
+      "returncode": 0,
+      "execution": "verified-existing",
+      "evidence": "reports/arm-base-control-differential.json",
+      "verified_hashes": 12
+    },
+    {
+      "check": "test_arm_sender_arm.py",
+      "returncode": 0,
+      "execution": "verified-existing",
+      "evidence": "reports/arm-arm-sender-differential.json",
+      "verified_hashes": 11
+    },
+    {
+      "check": "test_base_info_arm.py",
+      "returncode": 0,
+      "execution": "verified-existing",
+      "evidence": "reports/arm-base-info-differential.json",
+      "verified_hashes": 12
+    },
+    {
+      "check": "test_base_info_integrated_arm.py",
+      "returncode": 0,
+      "execution": "verified-existing",
+      "evidence": "reports/arm-base-info-integrated-differential.json",
+      "verified_hashes": 28
+    },
+    {
+      "check": "test_bmw_mini_getters_arm.py",
+      "returncode": 0,
+      "execution": "verified-existing",
+      "evidence": "reports/arm-bmw-mini-getters-differential.json",
+      "verified_hashes": 14
+    },
+    {
+      "check": "test_bz_log_decoders_arm.py",
+      "returncode": 0,
+      "execution": "verified-existing",
+      "evidence": "reports/arm-bz-log-decoders-differential.json",
+      "verified_hashes": 10
+    },
+    {
+      "check": "test_bmw_mini_profile_arm.py",
+      "returncode": 0,
+      "execution": "verified-existing",
+      "evidence": "reports/arm-bmw-mini-profile-differential.json",
+      "verified_hashes": 20
+    },
+    {
+      "check": "test_bmw_mini_profile_integrated_arm.py",
+      "returncode": 0,
+      "execution": "verified-existing",
+      "evidence": "reports/arm-bmw-mini-profile-integrated-differential.json",
+      "verified_hashes": 26
+    },
+    {
+      "check": "test_callbacks_arm.py",
+      "returncode": 0,
+      "execution": "verified-existing",
+      "evidence": "reports/arm-callbacks-differential.json",
+      "verified_hashes": 12
+    },
+    {
+      "check": "test_bz_profile_integrated_arm.py",
+      "returncode": 0,
+      "execution": "verified-existing",
+      "evidence": "reports/arm-bz-profile-integrated-differential.json",
+      "verified_hashes": 19
+    },
+    {
+      "check": "test_bz_profile_arm.py",
+      "returncode": 0,
+      "execution": "verified-existing",
+      "evidence": "reports/arm-bz-profile-differential.json",
+      "verified_hashes": 14
+    },
+    {
+      "check": "test_bz_logs_integrated_arm.py",
+      "returncode": 0,
+      "execution": "verified-existing",
+      "evidence": "reports/arm-bz-logs-integrated-differential.json",
+      "verified_hashes": 24
+    },
+    {
+      "check": "test_bz_memory_jni_arm.py",
+      "returncode": 0,
+      "execution": "verified-existing",
+      "evidence": "reports/arm-bz-memory-jni-differential.json",
+      "verified_hashes": 20
+    },
+    {
+      "check": "test_car_info_getters_arm.py",
+      "returncode": 0,
+      "execution": "verified-existing",
+      "evidence": "reports/arm-car-info-getters-differential.json",
+      "verified_hashes": 19
+    },
+    {
+      "check": "test_car_settings_arm.py",
+      "returncode": 0,
+      "execution": "verified-existing",
+      "evidence": "reports/arm-car-settings-differential.json",
+      "verified_hashes": 15
+    },
+    {
+      "check": "test_car_info_ford_integrated_arm.py",
+      "returncode": 0,
+      "execution": "verified-existing",
+      "evidence": "reports/arm-car-info-ford-integrated-differential.json",
+      "verified_hashes": 27
+    },
+    {
+      "check": "test_climate_arm.py",
+      "returncode": 0,
+      "execution": "verified-existing",
+      "evidence": "reports/arm-climate-decoders-differential.json",
+      "verified_hashes": 11
+    },
+    {
+      "check": "test_common_bridge_arm.py",
+      "returncode": 0,
+      "execution": "verified-existing",
+      "evidence": "reports/arm-common-bridge-differential.json",
+      "verified_hashes": 14
+    },
+    {
+      "check": "test_climate_integrated_arm.py",
+      "returncode": 0,
+      "execution": "verified-existing",
+      "evidence": "reports/arm-climate-integrated-differential.json",
+      "verified_hashes": 22
+    },
+    {
+      "check": "test_common_car_aux_integrated_arm.py",
+      "returncode": 0,
+      "execution": "verified-existing",
+      "evidence": "reports/arm-common-car-aux-integrated-differential.json",
+      "verified_hashes": 21
+    },
+    {
+      "check": "test_common_command_getters_arm.py",
+      "returncode": 0,
+      "execution": "verified-existing",
+      "evidence": "reports/arm-common-command-getters-differential.json",
+      "verified_hashes": 19
+    },
+    {
+      "check": "test_equalizer_arm.py",
+      "returncode": 0,
+      "execution": "verified-existing",
+      "evidence": "reports/arm-equalizer-differential.json",
+      "verified_hashes": 11
+    },
+    {
+      "check": "test_ecd_keys_arm.py",
+      "returncode": 0,
+      "execution": "verified-existing",
+      "evidence": "reports/arm-ecd-keys-differential.json",
+      "verified_hashes": 10
+    },
+    {
+      "check": "test_door_state_arm.py",
+      "returncode": 0,
+      "execution": "verified-existing",
+      "evidence": "reports/arm-door-state-differential.json",
+      "verified_hashes": 14
+    },
+    {
+      "check": "test_constructors_arm.py",
+      "returncode": 0,
+      "execution": "verified-existing",
+      "evidence": "reports/arm-constructors-differential.json",
+      "verified_hashes": 12
+    },
+    {
+      "check": "test_destructors_arm.py",
+      "returncode": 0,
+      "execution": "verified-existing",
+      "evidence": "reports/arm-destructors-differential.json",
+      "verified_hashes": 13
+    },
+    {
+      "check": "test_common_car_toyota_ts_integrated_arm.py",
+      "returncode": 0,
+      "execution": "verified-existing",
+      "evidence": "reports/arm-common-car-toyota-ts-integrated-differential.json",
+      "verified_hashes": 26
+    },
+    {
+      "check": "test_core_jni_getters_arm.py",
+      "returncode": 0,
+      "execution": "verified-existing",
+      "evidence": "reports/arm-core-jni-getters-differential.json",
+      "verified_hashes": 19
+    },
+    {
+      "check": "test_common_car_commands_arm.py",
+      "returncode": 0,
+      "execution": "verified-existing",
+      "evidence": "reports/arm-common-car-commands-differential.json",
+      "verified_hashes": 16
+    },
+    {
+      "check": "test_extended_car_aux_integrated_arm.py",
+      "returncode": 0,
+      "execution": "verified-existing",
+      "evidence": "reports/arm-extended-car-aux-integrated-differential.json",
+      "verified_hashes": 21
+    },
+    {
+      "check": "test_extended_car_commands_arm.py",
+      "returncode": 0,
+      "execution": "verified-existing",
+      "evidence": "reports/arm-extended-car-commands-differential.json",
+      "verified_hashes": 16
+    },
+    {
+      "check": "test_factory_arm.py",
+      "returncode": 0,
+      "execution": "verified-existing",
+      "evidence": "reports/arm-factory-differential.json",
+      "verified_hashes": 10
+    },
+    {
+      "check": "test_ford_mustang_profile_arm.py",
+      "returncode": 0,
+      "execution": "verified-existing",
+      "evidence": "reports/arm-ford-mustang-profile-differential.json",
+      "verified_hashes": 12
+    },
+    {
+      "check": "test_ford_profile_arm.py",
+      "returncode": 0,
+      "execution": "verified-existing",
+      "evidence": "reports/arm-ford-profile-differential.json",
+      "verified_hashes": 18
+    },
+    {
+      "check": "test_ford_getters_arm.py",
+      "returncode": 0,
+      "execution": "verified-existing",
+      "evidence": "reports/arm-ford-getters-differential.json",
+      "verified_hashes": 14
+    },
+    {
+      "check": "test_ford_profile_integrated_arm.py",
+      "returncode": 0,
+      "execution": "verified-existing",
+      "evidence": "reports/arm-ford-profile-integrated-differential.json",
+      "verified_hashes": 24
+    },
+    {
+      "check": "test_ford_aux_profile_integrated_arm.py",
+      "returncode": 0,
+      "execution": "verified-existing",
+      "evidence": "reports/arm-ford-aux-profile-integrated-differential.json",
+      "verified_hashes": 18
+    },
+    {
+      "check": "test_ford_rp3_xp_profile_arm.py",
+      "returncode": 0,
+      "execution": "verified-existing",
+      "evidence": "reports/arm-ford-rp3-xp-profile-differential.json",
+      "verified_hashes": 19
+    },
+    {
+      "check": "test_ford_mustang_profile_integrated_arm.py",
+      "returncode": 0,
+      "execution": "verified-existing",
+      "evidence": "reports/arm-ford-mustang-profile-integrated-differential.json",
+      "verified_hashes": 26
+    },
+    {
+      "check": "test_fiesta_persistence_arm.py",
+      "returncode": 0,
+      "execution": "verified-existing",
+      "evidence": "reports/arm-fiesta-persistence-differential.json",
+      "verified_hashes": 12
+    },
+    {
+      "check": "test_ford_rzc_getters_arm.py",
+      "returncode": 0,
+      "execution": "verified-existing",
+      "evidence": "reports/arm-ford-rzc-getters-differential.json",
+      "verified_hashes": 14
+    },
+    {
+      "check": "test_ford_rzc_profile_arm.py",
+      "returncode": 0,
+      "execution": "verified-existing",
+      "evidence": "reports/arm-ford-rzc-profile-differential.json",
+      "verified_hashes": 14
+    },
+    {
+      "check": "test_ford_transit_profile_arm.py",
+      "returncode": 0,
+      "execution": "verified-existing",
+      "evidence": "reports/arm-ford-transit-profile-differential.json",
+      "verified_hashes": 15
+    },
+    {
+      "check": "test_ford_rzc_profile_integrated_arm.py",
+      "returncode": 0,
+      "execution": "verified-existing",
+      "evidence": "reports/arm-ford-rzc-profile-integrated-differential.json",
+      "verified_hashes": 33
+    },
+    {
+      "check": "test_ford_wc_getters_arm.py",
+      "returncode": 0,
+      "execution": "verified-existing",
+      "evidence": "reports/arm-ford-wc-getters-differential.json",
+      "verified_hashes": 14
+    },
+    {
+      "check": "test_ford_wc_profile_arm.py",
+      "returncode": 0,
+      "execution": "verified-existing",
+      "evidence": "reports/arm-ford-wc-profile-differential.json",
+      "verified_hashes": 11
+    },
+    {
+      "check": "test_ford_wc_commands_integrated_arm.py",
+      "returncode": 0,
+      "execution": "verified-existing",
+      "evidence": "reports/arm-ford-wc-commands-integrated-differential.json",
+      "verified_hashes": 20
+    },
+    {
+      "check": "test_ford_xc_commands_integrated_arm.py",
+      "returncode": 0,
+      "execution": "verified-existing",
+      "evidence": "reports/arm-ford-xc-commands-integrated-differential.json",
+      "verified_hashes": 18
+    },
+    {
+      "check": "test_ford_xc_getters_arm.py",
+      "returncode": 0,
+      "execution": "verified-existing",
+      "evidence": "reports/arm-ford-xc-getters-differential.json",
+      "verified_hashes": 14
+    },
+    {
+      "check": "test_ford_wc_profile_integrated_arm.py",
+      "returncode": 0,
+      "execution": "verified-existing",
+      "evidence": "reports/arm-ford-wc-profile-integrated-differential.json",
+      "verified_hashes": 27
+    },
+    {
+      "check": "test_ford_xc_profile_arm.py",
+      "returncode": 0,
+      "execution": "verified-existing",
+      "evidence": "reports/arm-ford-xc-profile-differential.json",
+      "verified_hashes": 10
+    },
+    {
+      "check": "test_ford_xc_profile_integrated_arm.py",
+      "returncode": 0,
+      "execution": "verified-existing",
+      "evidence": "reports/arm-ford-xc-profile-integrated-differential.json",
+      "verified_hashes": 23
+    },
+    {
+      "check": "test_ford_xfy_profile_arm.py",
+      "returncode": 0,
+      "execution": "verified-existing",
+      "evidence": "reports/arm-ford-xfy-profile-differential.json",
+      "verified_hashes": 16
+    },
+    {
+      "check": "test_ford_xfy_profile_jni_arm.py",
+      "returncode": 0,
+      "execution": "verified-existing",
+      "evidence": "reports/arm-ford-xfy-profile-jni-differential.json",
+      "verified_hashes": 21
+    },
+    {
+      "check": "test_formatted_sources_arm.py",
+      "returncode": 0,
+      "execution": "verified-existing",
+      "evidence": "reports/arm-formatted-sources-differential.json",
+      "verified_hashes": 11
+    },
+    {
+      "check": "test_gm_profile_arm.py",
+      "returncode": 0,
+      "execution": "verified-existing",
+      "evidence": "reports/arm-gm-profile-differential.json",
+      "verified_hashes": 16
+    },
+    {
+      "check": "test_gm_onstar_jni_arm.py",
+      "returncode": 0,
+      "execution": "verified-existing",
+      "evidence": "reports/arm-gm-onstar-jni-differential.json",
+      "verified_hashes": 21
+    },
+    {
+      "check": "test_formatted_integrated_arm.py",
+      "returncode": 0,
+      "execution": "verified-existing",
+      "evidence": "reports/arm-formatted-integrated-differential.json",
+      "verified_hashes": 19
+    },
+    {
+      "check": "test_gm_rzc_getters_arm.py",
+      "returncode": 0,
+      "execution": "verified-existing",
+      "evidence": "reports/arm-gm-rzc-getters-differential.json",
+      "verified_hashes": 14
+    },
+    {
+      "check": "test_gm_profile_integrated_arm.py",
+      "returncode": 0,
+      "execution": "verified-existing",
+      "evidence": "reports/arm-gm-profile-integrated-differential.json",
+      "verified_hashes": 24
+    },
+    {
+      "check": "test_gm_rzc_jni_arm.py",
+      "returncode": 0,
+      "execution": "verified-existing",
+      "evidence": "reports/arm-gm-rzc-jni-differential.json",
+      "verified_hashes": 19
+    },
+    {
+      "check": "test_gm_rzc_profile_integrated_arm.py",
+      "returncode": 0,
+      "execution": "verified-existing",
+      "evidence": "reports/arm-gm-rzc-profile-integrated-differential.json",
+      "verified_hashes": 23
+    },
+    {
+      "check": "test_gm_rzc_profile_arm.py",
+      "returncode": 0,
+      "execution": "verified-existing",
+      "evidence": "reports/arm-gm-rzc-profile-differential.json",
+      "verified_hashes": 16
+    },
+    {
+      "check": "test_gm_sb_commands_integrated_arm.py",
+      "returncode": 0,
+      "execution": "verified-existing",
+      "evidence": "reports/arm-gm-sb-commands-integrated-differential.json",
+      "verified_hashes": 26
+    },
+    {
+      "check": "test_gm_sb_profile_arm.py",
+      "returncode": 0,
+      "execution": "verified-existing",
+      "evidence": "reports/arm-gm-sb-profile-differential.json",
+      "verified_hashes": 16
+    },
+    {
+      "check": "test_gm_wc_jni_arm.py",
+      "returncode": 0,
+      "execution": "verified-existing",
+      "evidence": "reports/arm-gm-wc-jni-differential.json",
+      "verified_hashes": 20
+    },
+    {
+      "check": "test_gm_wc_profile_arm.py",
+      "returncode": 0,
+      "execution": "verified-existing",
+      "evidence": "reports/arm-gm-wc-profile-differential.json",
+      "verified_hashes": 11
+    },
+    {
+      "check": "test_gm_wc_getters_arm.py",
+      "returncode": 0,
+      "execution": "verified-existing",
+      "evidence": "reports/arm-gm-wc-getters-differential.json",
+      "verified_hashes": 14
+    },
+    {
+      "check": "test_golf_aux_getters_arm.py",
+      "returncode": 0,
+      "execution": "verified-existing",
+      "evidence": "reports/arm-golf-aux-getters-differential.json",
+      "verified_hashes": 14
+    },
+    {
+      "check": "test_gm_wc_settings_integrated_arm.py",
+      "returncode": 0,
+      "execution": "verified-existing",
+      "evidence": "reports/arm-gm-wc-settings-integrated-differential.json",
+      "verified_hashes": 22
+    },
+    {
+      "check": "test_golf_base_profile_arm.py",
+      "returncode": 0,
+      "execution": "verified-existing",
+      "evidence": "reports/arm-golf-base-profile-differential.json",
+      "verified_hashes": 15
+    },
+    {
+      "check": "test_golf_getters_arm.py",
+      "returncode": 0,
+      "execution": "verified-existing",
+      "evidence": "reports/arm-golf-getters-differential.json",
+      "verified_hashes": 14
+    },
+    {
+      "check": "test_golf_base_profile_integrated_arm.py",
+      "returncode": 0,
+      "execution": "verified-existing",
+      "evidence": "reports/arm-golf-base-profile-integrated-differential.json",
+      "verified_hashes": 27
+    },
+    {
+      "check": "test_golf_base_xp_profile_arm.py",
+      "returncode": 0,
+      "execution": "verified-existing",
+      "evidence": "reports/arm-golf-base-xp-profile-differential.json",
+      "verified_hashes": 17
+    },
+    {
+      "check": "test_golf_base_xp_profile_integrated_arm.py",
+      "returncode": 0,
+      "execution": "verified-existing",
+      "evidence": "reports/arm-golf-base-xp-profile-integrated-differential.json",
+      "verified_hashes": 30
+    },
+    {
+      "check": "test_golf_wc_driving_arm.py",
+      "returncode": 0,
+      "execution": "verified-existing",
+      "evidence": "reports/arm-golf-wc-driving-differential.json",
+      "verified_hashes": 10
+    },
+    {
+      "check": "test_golf_wc_getters_arm.py",
+      "returncode": 0,
+      "execution": "verified-existing",
+      "evidence": "reports/arm-golf-wc-getters-differential.json",
+      "verified_hashes": 13
+    },
+    {
+      "check": "test_golf_wc_integrated_arm.py",
+      "returncode": 0,
+      "execution": "verified-existing",
+      "evidence": "reports/arm-golf-wc-integrated-differential.json",
+      "verified_hashes": 23
+    },
+    {
+      "check": "test_golf_wc_profile_arm.py",
+      "returncode": 0,
+      "execution": "verified-existing",
+      "evidence": "reports/arm-golf-wc-profile-differential.json",
+      "verified_hashes": 10
+    },
+    {
+      "check": "test_golf_wc_profile_integrated_arm.py",
+      "returncode": 0,
+      "execution": "verified-existing",
+      "evidence": "reports/arm-golf-wc-profile-integrated-differential.json",
+      "verified_hashes": 21
+    },
+    {
+      "check": "test_jni_commands_arm.py",
+      "returncode": 0,
+      "execution": "verified-existing",
+      "evidence": "reports/arm-commands-differential.json",
+      "verified_hashes": 12
+    },
+    {
+      "check": "test_host_compass_arm.py",
+      "returncode": 0,
+      "execution": "verified-existing",
+      "evidence": "reports/arm-host-compass-differential.json",
+      "verified_hashes": 14
+    },
+    {
+      "check": "test_handler_arm.py",
+      "returncode": 0,
+      "execution": "verified-existing",
+      "evidence": "reports/arm-handler-differential.json",
+      "verified_hashes": 17
+    },
+    {
+      "check": "test_jni_getters_arm.py",
+      "returncode": 0,
+      "execution": "verified-existing",
+      "evidence": "reports/arm-jni-differential.json",
+      "verified_hashes": 11
+    },
+    {
+      "check": "test_id3_senders_arm.py",
+      "returncode": 0,
+      "execution": "verified-existing",
+      "evidence": "reports/arm-id3-senders-differential.json",
+      "verified_hashes": 17
+    },
+    {
+      "check": "test_jni_onload_arm.py",
+      "returncode": 0,
+      "execution": "verified-existing",
+      "evidence": "reports/arm-onload-differential.json",
+      "verified_hashes": 11
+    },
+    {
+      "check": "check_link_coverage.py",
+      "returncode": 0,
+      "execution": "fresh",
+      "seconds": 1.53,
+      "log": "build-validation/check_link_coverage.py.log"
+    },
+    {
+      "check": "test_jni_unload_arm.py",
+      "returncode": 0,
+      "execution": "verified-existing",
+      "evidence": "reports/arm-jni-unload-differential.json",
+      "verified_hashes": 13
+    },
+    {
+      "check": "test_keys_arm.py",
+      "returncode": 0,
+      "execution": "verified-existing",
+      "evidence": "reports/arm-keys-differential.json",
+      "verified_hashes": 12
+    },
+    {
+      "check": "test_jni_query_bridge_arm.py",
+      "returncode": 0,
+      "execution": "verified-existing",
+      "evidence": "reports/arm-jni-query-bridge-differential.json",
+      "verified_hashes": 19
+    },
+    {
+      "check": "test_leaf_arm.py",
+      "returncode": 0,
+      "execution": "verified-existing",
+      "evidence": "reports/arm-leaf-differential.json",
+      "verified_hashes": 9
+    },
+    {
+      "check": "test_keys_integrated_arm.py",
+      "returncode": 0,
+      "execution": "verified-existing",
+      "evidence": "reports/arm-keys-integrated-differential.json",
+      "verified_hashes": 16
+    },
+    {
+      "check": "test_magoten_getters_arm.py",
+      "returncode": 0,
+      "execution": "verified-existing",
+      "evidence": "reports/arm-magoten-getters-differential.json",
+      "verified_hashes": 14
+    },
+    {
+      "check": "test_lifecycle_arm.py",
+      "returncode": 0,
+      "execution": "verified-existing",
+      "evidence": "reports/arm-lifecycle-differential.json",
+      "verified_hashes": 10
+    },
+    {
+      "check": "test_media_decoders_arm.py",
+      "returncode": 0,
+      "execution": "verified-existing",
+      "evidence": "reports/arm-media-decoders-differential.json",
+      "verified_hashes": 14
+    },
+    {
+      "check": "test_media_bridge_arm.py",
+      "returncode": 0,
+      "execution": "verified-existing",
+      "evidence": "reports/arm-media-bridge-differential.json",
+      "verified_hashes": 13
+    },
+    {
+      "check": "test_media_details_arm.py",
+      "returncode": 0,
+      "execution": "verified-existing",
+      "evidence": "reports/arm-media-details-differential.json",
+      "verified_hashes": 11
+    },
+    {
+      "check": "test_media_getters_arm.py",
+      "returncode": 0,
+      "execution": "verified-existing",
+      "evidence": "reports/arm-media-getters-differential.json",
+      "verified_hashes": 14
+    },
+    {
+      "check": "test_media_state_arm.py",
+      "returncode": 0,
+      "execution": "verified-existing",
+      "evidence": "reports/arm-media-state-differential.json",
+      "verified_hashes": 12
+    },
+    {
+      "check": "test_message_dispatchers_arm.py",
+      "returncode": 0,
+      "execution": "verified-existing",
+      "evidence": "reports/arm-message-dispatchers-differential.json",
+      "verified_hashes": 11
+    },
+    {
+      "check": "test_media_getters_integrated_arm.py",
+      "returncode": 0,
+      "execution": "verified-existing",
+      "evidence": "reports/arm-media-getters-integrated-differential.json",
+      "verified_hashes": 23
+    },
+    {
+      "check": "test_meter_decoders_arm.py",
+      "returncode": 0,
+      "execution": "verified-existing",
+      "evidence": "reports/arm-meter-decoders-differential.json",
+      "verified_hashes": 12
+    },
+    {
+      "check": "test_media_details_integrated_arm.py",
+      "returncode": 0,
+      "execution": "verified-existing",
+      "evidence": "reports/arm-media-details-integrated-differential.json",
+      "verified_hashes": 57
+    },
+    {
+      "check": "test_native_can_arm.py",
+      "returncode": 0,
+      "execution": "verified-existing",
+      "evidence": "reports/arm-native-differential.json",
+      "verified_hashes": 16
+    },
+    {
+      "check": "test_native_commands_arm.py",
+      "returncode": 0,
+      "execution": "verified-existing",
+      "evidence": "reports/arm-native-commands-differential.json",
+      "verified_hashes": 10
+    },
+    {
+      "check": "test_native_completion_a_arm.py",
+      "returncode": 0,
+      "execution": "verified-existing",
+      "evidence": "reports/arm-native-completion-a-differential.json",
+      "verified_hashes": 17
+    },
+    {
+      "check": "test_native_completion_c_arm.py",
+      "returncode": 0,
+      "execution": "verified-existing",
+      "evidence": "reports/arm-native-completion-c-differential.json",
+      "verified_hashes": 14
+    },
+    {
+      "check": "test_navigation_senders_arm.py",
+      "returncode": 0,
+      "execution": "verified-existing",
+      "evidence": "reports/arm-navigation-senders-differential.json",
+      "verified_hashes": 17
+    },
+    {
+      "check": "test_nissan_getters_arm.py",
+      "returncode": 0,
+      "execution": "verified-existing",
+      "evidence": "reports/arm-nissan-getters-differential.json",
+      "verified_hashes": 13
+    },
+    {
+      "check": "test_nissan_profile_arm.py",
+      "returncode": 0,
+      "execution": "verified-existing",
+      "evidence": "reports/arm-nissan-profile-differential.json",
+      "verified_hashes": 15
+    },
+    {
+      "check": "test_nissan_rzc_profile_arm.py",
+      "returncode": 0,
+      "execution": "verified-existing",
+      "evidence": "reports/arm-nissan-rzc-profile-differential.json",
+      "verified_hashes": 14
+    },
+    {
+      "check": "test_nissan_rzc_profile_integrated_arm.py",
+      "returncode": 0,
+      "execution": "verified-existing",
+      "evidence": "reports/arm-nissan-rzc-profile-integrated-differential.json",
+      "verified_hashes": 24
+    },
+    {
+      "check": "test_nissan_rzc_jni_integrated_arm.py",
+      "returncode": 0,
+      "execution": "verified-existing",
+      "evidence": "reports/arm-nissan-rzc-jni-integrated-differential.json",
+      "verified_hashes": 22
+    },
+    {
+      "check": "test_nissan_profile_integrated_arm.py",
+      "returncode": 0,
+      "execution": "verified-existing",
+      "evidence": "reports/arm-nissan-profile-integrated-differential.json",
+      "verified_hashes": 26
+    },
+    {
+      "check": "test_p_keys_arm.py",
+      "returncode": 0,
+      "execution": "verified-existing",
+      "evidence": "reports/arm-p-keys-differential.json",
+      "verified_hashes": 12
+    },
+    {
+      "check": "test_out_temperatures_arm.py",
+      "returncode": 0,
+      "execution": "verified-existing",
+      "evidence": "reports/arm-out-temperatures-differential.json",
+      "verified_hashes": 12
+    },
+    {
+      "check": "test_packet_decoders_arm.py",
+      "returncode": 0,
+      "execution": "verified-existing",
+      "evidence": "reports/arm-packet-decoders-differential.json",
+      "verified_hashes": 11
+    },
+    {
+      "check": "test_old_fiesta_remaining_arm.py",
+      "returncode": 0,
+      "execution": "verified-existing",
+      "evidence": "reports/arm-old-fiesta-remaining-differential.json",
+      "verified_hashes": 18
+    },
+    {
+      "check": "test_pan_keys_arm.py",
+      "returncode": 0,
+      "execution": "verified-existing",
+      "evidence": "reports/arm-pan-keys-differential.json",
+      "verified_hashes": 12
+    },
+    {
+      "check": "test_phone_senders_arm.py",
+      "returncode": 0,
+      "execution": "verified-existing",
+      "evidence": "reports/arm-phone-senders-differential.json",
+      "verified_hashes": 16
+    },
+    {
+      "check": "test_profile_initializers_arm.py",
+      "returncode": 0,
+      "execution": "verified-existing",
+      "evidence": "reports/arm-profile-initializers-differential.json",
+      "verified_hashes": 16
+    },
+    {
+      "check": "test_psa_bz_getters_arm.py",
+      "returncode": 0,
+      "execution": "verified-existing",
+      "evidence": "reports/arm-psa-bz-getters-differential.json",
+      "verified_hashes": 14
+    },
+    {
+      "check": "test_profile_lifecycle_arm.py",
+      "returncode": 0,
+      "execution": "verified-existing",
+      "evidence": "reports/arm-profile-lifecycle-differential.json",
+      "verified_hashes": 11
+    },
+    {
+      "check": "test_psa_profile_arm.py",
+      "returncode": 0,
+      "execution": "verified-existing",
+      "evidence": "reports/arm-psa-profile-differential.json",
+      "verified_hashes": 20
+    },
+    {
+      "check": "test_psa_memory_jni_arm.py",
+      "returncode": 0,
+      "execution": "verified-existing",
+      "evidence": "reports/arm-psa-memory-jni-differential.json",
+      "verified_hashes": 23
+    },
+    {
+      "check": "test_psa_keys_integrated_arm.py",
+      "returncode": 0,
+      "execution": "verified-existing",
+      "evidence": "reports/arm-psa-keys-integrated-differential.json",
+      "verified_hashes": 16
+    },
+    {
+      "check": "test_psa_rzc_profile_arm.py",
+      "returncode": 0,
+      "execution": "verified-existing",
+      "evidence": "reports/arm-psa-rzc-profile-differential.json",
+      "verified_hashes": 19
+    },
+    {
+      "check": "test_psa_rzc_profile_integrated_arm.py",
+      "returncode": 0,
+      "execution": "verified-existing",
+      "evidence": "reports/arm-psa-rzc-profile-integrated-differential.json",
+      "verified_hashes": 26
+    },
+    {
+      "check": "test_psa_profile_integrated_arm.py",
+      "returncode": 0,
+      "execution": "verified-existing",
+      "evidence": "reports/arm-psa-profile-integrated-differential.json",
+      "verified_hashes": 24
+    },
+    {
+      "check": "test_psa_source_jni_arm.py",
+      "returncode": 0,
+      "execution": "verified-existing",
+      "evidence": "reports/arm-psa-source-jni-differential.json",
+      "verified_hashes": 24
+    },
+    {
+      "check": "test_psa_source_profile_arm.py",
+      "returncode": 0,
+      "execution": "verified-existing",
+      "evidence": "reports/arm-psa-source-profile-differential.json",
+      "verified_hashes": 10
+    },
+    {
+      "check": "test_psa_source_profile_integrated_arm.py",
+      "returncode": 0,
+      "execution": "verified-existing",
+      "evidence": "reports/arm-psa-source-profile-integrated-differential.json",
+      "verified_hashes": 23
+    },
+    {
+      "check": "test_psa_wc_profile_arm.py",
+      "returncode": 0,
+      "execution": "verified-existing",
+      "evidence": "reports/arm-psa-wc-profile-differential.json",
+      "verified_hashes": 17
+    },
+    {
+      "check": "test_psa_wc_jni_arm.py",
+      "returncode": 0,
+      "execution": "verified-existing",
+      "evidence": "reports/arm-psa-wc-jni-differential.json",
+      "verified_hashes": 18
+    },
+    {
+      "check": "test_psa_wc_profile_integrated_arm.py",
+      "returncode": 0,
+      "execution": "verified-existing",
+      "evidence": "reports/arm-psa-wc-profile-integrated-differential.json",
+      "verified_hashes": 28
+    },
+    {
+      "check": "test_radar_aux_arm.py",
+      "returncode": 0,
+      "execution": "verified-existing",
+      "evidence": "reports/arm-radar-aux-differential.json",
+      "verified_hashes": 11
+    },
+    {
+      "check": "test_query_aux_arm.py",
+      "returncode": 0,
+      "execution": "verified-existing",
+      "evidence": "reports/arm-query-aux-differential.json",
+      "verified_hashes": 19
+    },
+    {
+      "check": "test_radar_arm.py",
+      "returncode": 0,
+      "execution": "verified-existing",
+      "evidence": "reports/arm-radar-differential.json",
+      "verified_hashes": 9
+    },
+    {
+      "check": "test_radar_decoders_arm.py",
+      "returncode": 0,
+      "execution": "verified-existing",
+      "evidence": "reports/arm-radar-decoders-differential.json",
+      "verified_hashes": 11
+    },
+    {
+      "check": "test_query_senders_arm.py",
+      "returncode": 0,
+      "execution": "verified-existing",
+      "evidence": "reports/arm-query-senders-differential.json",
+      "verified_hashes": 15
+    },
+    {
+      "check": "test_radar_integrated_arm.py",
+      "returncode": 0,
+      "execution": "verified-existing",
+      "evidence": "reports/arm-radar-integrated-differential.json",
+      "verified_hashes": 17
+    },
+    {
+      "check": "test_settings_decoders_arm.py",
+      "returncode": 0,
+      "execution": "verified-existing",
+      "evidence": "reports/arm-settings-decoders-differential.json",
+      "verified_hashes": 12
+    },
+    {
+      "check": "test_singleton_profiles_chunk_c_arm.py",
+      "returncode": 0,
+      "execution": "verified-existing",
+      "evidence": "reports/arm-singleton-profiles-chunk-c-differential.json",
+      "verified_hashes": 11
+    },
+    {
+      "check": "test_singleton_profiles_chunk_b_arm.py",
+      "returncode": 0,
+      "execution": "verified-existing",
+      "evidence": "reports/arm-singleton-profiles-chunk-b-differential.json",
+      "verified_hashes": 10
+    },
+    {
+      "check": "test_singleton_profiles_chunk_e_arm.py",
+      "returncode": 0,
+      "execution": "verified-existing",
+      "evidence": "reports/arm-singleton-profiles-chunk-e-differential.json",
+      "verified_hashes": 10
+    },
+    {
+      "check": "test_singleton_profiles_chunk_d_arm.py",
+      "returncode": 0,
+      "execution": "verified-existing",
+      "evidence": "reports/arm-singleton-profiles-chunk-d-differential.json",
+      "verified_hashes": 10
+    },
+    {
+      "check": "test_singleton_profiles_chunk_i_arm.py",
+      "returncode": 0,
+      "execution": "verified-existing",
+      "evidence": "reports/arm-singleton-profiles-chunk-i-differential.json",
+      "verified_hashes": 10
+    },
+    {
+      "check": "test_singleton_profiles_chunk_g_arm.py",
+      "returncode": 0,
+      "execution": "verified-existing",
+      "evidence": "reports/arm-singleton-profiles-chunk-g-differential.json",
+      "verified_hashes": 10
+    },
+    {
+      "check": "test_singleton_profiles_chunk_j_arm.py",
+      "returncode": 0,
+      "execution": "verified-existing",
+      "evidence": "reports/arm-singleton-profiles-chunk-j-differential.json",
+      "verified_hashes": 10
+    },
+    {
+      "check": "test_singleton_profiles_chunk_f_arm.py",
+      "returncode": 0,
+      "execution": "verified-existing",
+      "evidence": "reports/arm-singleton-profiles-chunk-f-differential.json",
+      "verified_hashes": 10
+    },
+    {
+      "check": "test_singleton_profiles_chunk_h_arm.py",
+      "returncode": 0,
+      "execution": "verified-existing",
+      "evidence": "reports/arm-singleton-profiles-chunk-h-differential.json",
+      "verified_hashes": 10
+    },
+    {
+      "check": "test_singleton_profiles_chunk_k_arm.py",
+      "returncode": 0,
+      "execution": "verified-existing",
+      "evidence": "reports/arm-singleton-profiles-chunk-k-differential.json",
+      "verified_hashes": 10
+    },
+    {
+      "check": "test_singleton_profiles_chunk_l_arm.py",
+      "returncode": 0,
+      "execution": "verified-existing",
+      "evidence": "reports/arm-singleton-profiles-chunk-l-differential.json",
+      "verified_hashes": 10
+    },
+    {
+      "check": "test_singleton_profiles_chunk_m_arm.py",
+      "returncode": 0,
+      "execution": "verified-existing",
+      "evidence": "reports/arm-singleton-profiles-chunk-m-differential.json",
+      "verified_hashes": 12
+    },
+    {
+      "check": "test_singleton_profiles_chunk_p_arm.py",
+      "returncode": 0,
+      "execution": "verified-existing",
+      "evidence": "reports/arm-singleton-profiles-chunk-p-differential.json",
+      "verified_hashes": 12
+    },
+    {
+      "check": "test_singleton_profiles_chunk_n_arm.py",
+      "returncode": 0,
+      "execution": "verified-existing",
+      "evidence": "reports/arm-singleton-profiles-chunk-n-differential.json",
+      "verified_hashes": 14
+    },
+    {
+      "check": "test_singleton_profiles_chunk_o_arm.py",
+      "returncode": 0,
+      "execution": "verified-existing",
+      "evidence": "reports/arm-singleton-profiles-chunk-o-differential.json",
+      "verified_hashes": 10
+    },
+    {
+      "check": "test_singleton_profiles_chunk_r_arm.py",
+      "returncode": 0,
+      "execution": "verified-existing",
+      "evidence": "reports/arm-singleton-profiles-chunk-r-differential.json",
+      "verified_hashes": 12
+    },
+    {
+      "check": "test_singleton_profiles_chunk_q_arm.py",
+      "returncode": 0,
+      "execution": "verified-existing",
+      "evidence": "reports/arm-singleton-profiles-chunk-q-differential.json",
+      "verified_hashes": 10
+    },
+    {
+      "check": "test_singleton_profiles_chunk_s_arm.py",
+      "returncode": 0,
+      "execution": "verified-existing",
+      "evidence": "reports/arm-singleton-profiles-chunk-s-differential.json",
+      "verified_hashes": 10
+    },
+    {
+      "check": "test_source_control_arm.py",
+      "returncode": 0,
+      "execution": "verified-existing",
+      "evidence": "reports/arm-source-control-differential.json",
+      "verified_hashes": 13
+    },
+    {
+      "check": "test_singleton_profiles_chunk_u_arm.py",
+      "returncode": 0,
+      "execution": "verified-existing",
+      "evidence": "reports/arm-singleton-profiles-chunk-u-differential.json",
+      "verified_hashes": 10
+    },
+    {
+      "check": "test_source_integrated_arm.py",
+      "returncode": 0,
+      "execution": "verified-existing",
+      "evidence": "reports/arm-source-integrated-differential.json",
+      "verified_hashes": 15
+    },
+    {
+      "check": "test_source_senders_arm.py",
+      "returncode": 0,
+      "execution": "verified-existing",
+      "evidence": "reports/arm-source-senders-differential.json",
+      "verified_hashes": 11
+    },
+    {
+      "check": "test_source_packets_arm.py",
+      "returncode": 0,
+      "execution": "verified-existing",
+      "evidence": "reports/arm-source-packets-differential.json",
+      "verified_hashes": 11
+    },
+    {
+      "check": "test_source_selectors_arm.py",
+      "returncode": 0,
+      "execution": "verified-existing",
+      "evidence": "reports/arm-source-selectors-differential.json",
+      "verified_hashes": 21
+    },
+    {
+      "check": "test_state_functions_arm.py",
+      "returncode": 0,
+      "execution": "verified-existing",
+      "evidence": "reports/arm-state-differential.json",
+      "verified_hashes": 10
+    },
+    {
+      "check": "test_startup_arm.py",
+      "returncode": 0,
+      "execution": "verified-existing",
+      "evidence": "reports/arm-startup-differential.json",
+      "verified_hashes": 12
+    },
+    {
+      "check": "test_temperature_aux_arm.py",
+      "returncode": 0,
+      "execution": "verified-existing",
+      "evidence": "reports/arm-temperature-aux-differential.json",
+      "verified_hashes": 11
+    },
+    {
+      "check": "test_sw_keys_arm.py",
+      "returncode": 0,
+      "execution": "verified-existing",
+      "evidence": "reports/arm-sw-keys-differential.json",
+      "verified_hashes": 12
+    },
+    {
+      "check": "test_sw_keys_integrated_arm.py",
+      "returncode": 0,
+      "execution": "verified-existing",
+      "evidence": "reports/arm-sw-keys-integrated-differential.json",
+      "verified_hashes": 16
+    },
+    {
+      "check": "test_temperatures_arm.py",
+      "returncode": 0,
+      "execution": "verified-existing",
+      "evidence": "reports/arm-temperatures-differential.json",
+      "verified_hashes": 11
+    },
+    {
+      "check": "test_native_completion_b_arm.py",
+      "returncode": 0,
+      "execution": "fresh",
+      "seconds": 1.08,
+      "log": "build-validation/test_native_completion_b_arm.py.log"
+    },
+    {
+      "check": "test_time_senders_arm.py",
+      "returncode": 0,
+      "execution": "verified-existing",
+      "evidence": "reports/arm-time-senders-differential.json",
+      "verified_hashes": 13
+    },
+    {
+      "check": "test_touch_camera_arm.py",
+      "returncode": 0,
+      "execution": "verified-existing",
+      "evidence": "reports/arm-touch-camera-differential.json",
+      "verified_hashes": 10
+    },
+    {
+      "check": "test_toyota_bnr_profile_arm.py",
+      "returncode": 0,
+      "execution": "verified-existing",
+      "evidence": "reports/arm-toyota-bnr-profile-differential.json",
+      "verified_hashes": 22
+    },
+    {
+      "check": "test_toyota_bnr_profile_integrated_arm.py",
+      "returncode": 0,
+      "execution": "verified-existing",
+      "evidence": "reports/arm-toyota-bnr-profile-integrated-differential.json",
+      "verified_hashes": 27
+    },
+    {
+      "check": "test_toyota_dj_getters_arm.py",
+      "returncode": 0,
+      "execution": "verified-existing",
+      "evidence": "reports/arm-toyota-dj-getters-differential.json",
+      "verified_hashes": 19
+    },
+    {
+      "check": "test_toyota_dj_profile_arm.py",
+      "returncode": 0,
+      "execution": "verified-existing",
+      "evidence": "reports/arm-toyota-dj-profile-differential.json",
+      "verified_hashes": 22
+    },
+    {
+      "check": "test_toyota_honda_gm_getters_arm.py",
+      "returncode": 0,
+      "execution": "verified-existing",
+      "evidence": "reports/arm-toyota-honda-gm-getters-differential.json",
+      "verified_hashes": 14
+    },
+    {
+      "check": "test_toyota_dj_profile_integrated_arm.py",
+      "returncode": 0,
+      "execution": "verified-existing",
+      "evidence": "reports/arm-toyota-dj-profile-integrated-differential.json",
+      "verified_hashes": 32
+    },
+    {
+      "check": "test_toyota_profile_integrated_arm.py",
+      "returncode": 0,
+      "execution": "verified-existing",
+      "evidence": "reports/arm-toyota-profile-integrated-differential.json",
+      "verified_hashes": 27
+    },
+    {
+      "check": "test_toyota_profile_arm.py",
+      "returncode": 0,
+      "execution": "verified-existing",
+      "evidence": "reports/arm-toyota-profile-differential.json",
+      "verified_hashes": 22
+    },
+    {
+      "check": "test_toyota_rzc_getters_arm.py",
+      "returncode": 0,
+      "execution": "verified-existing",
+      "evidence": "reports/arm-toyota-rzc-getters-differential.json",
+      "verified_hashes": 14
+    },
+    {
+      "check": "test_toyota_rzc_commands_integrated_arm.py",
+      "returncode": 0,
+      "execution": "verified-existing",
+      "evidence": "reports/arm-toyota-rzc-commands-integrated-differential.json",
+      "verified_hashes": 18
+    },
+    {
+      "check": "test_toyota_rzc_profile_arm.py",
+      "returncode": 0,
+      "execution": "verified-existing",
+      "evidence": "reports/arm-toyota-rzc-profile-differential.json",
+      "verified_hashes": 14
+    },
+    {
+      "check": "test_toyota_rzc_profile_integrated_arm.py",
+      "returncode": 0,
+      "execution": "verified-existing",
+      "evidence": "reports/arm-toyota-rzc-profile-integrated-differential.json",
+      "verified_hashes": 27
+    },
+    {
+      "check": "test_toyota_spy_getters_arm.py",
+      "returncode": 0,
+      "execution": "verified-existing",
+      "evidence": "reports/arm-toyota-spy-getters-differential.json",
+      "verified_hashes": 19
+    },
+    {
+      "check": "test_toyota_spy_profile_integrated_arm.py",
+      "returncode": 0,
+      "execution": "verified-existing",
+      "evidence": "reports/arm-toyota-spy-profile-integrated-differential.json",
+      "verified_hashes": 21
+    },
+    {
+      "check": "test_toyota_spy_profile_arm.py",
+      "returncode": 0,
+      "execution": "verified-existing",
+      "evidence": "reports/arm-toyota-spy-profile-differential.json",
+      "verified_hashes": 22
+    },
+    {
+      "check": "test_toyota_td_profile_integrated_arm.py",
+      "returncode": 0,
+      "execution": "verified-existing",
+      "evidence": "reports/arm-toyota-td-profile-integrated-differential.json",
+      "verified_hashes": 27
+    },
+    {
+      "check": "test_toyota_ts_getters_arm.py",
+      "returncode": 0,
+      "execution": "verified-existing",
+      "evidence": "reports/arm-toyota-ts-getters-differential.json",
+      "verified_hashes": 14
+    },
+    {
+      "check": "test_toyota_td_profile_arm.py",
+      "returncode": 0,
+      "execution": "verified-existing",
+      "evidence": "reports/arm-toyota-td-profile-differential.json",
+      "verified_hashes": 22
+    },
+    {
+      "check": "test_toyota_wc_getters_arm.py",
+      "returncode": 0,
+      "execution": "verified-existing",
+      "evidence": "reports/arm-toyota-wc-getters-differential.json",
+      "verified_hashes": 14
+    },
+    {
+      "check": "test_toyota_ts_profile_integrated_arm.py",
+      "returncode": 0,
+      "execution": "verified-existing",
+      "evidence": "reports/arm-toyota-ts-profile-integrated-differential.json",
+      "verified_hashes": 20
+    },
+    {
+      "check": "test_toyota_ts_profile_arm.py",
+      "returncode": 0,
+      "execution": "verified-existing",
+      "evidence": "reports/arm-toyota-ts-profile-differential.json",
+      "verified_hashes": 17
+    },
+    {
+      "check": "test_toyota_wc_profile_arm.py",
+      "returncode": 0,
+      "execution": "verified-existing",
+      "evidence": "reports/arm-toyota-wc-profile-differential.json",
+      "verified_hashes": 33
+    },
+    {
+      "check": "test_toyota_wc_profile_integrated_arm.py",
+      "returncode": 0,
+      "execution": "verified-existing",
+      "evidence": "reports/arm-toyota-wc-profile-integrated-differential.json",
+      "verified_hashes": 27
+    },
+    {
+      "check": "test_toyota_xc_profile_arm.py",
+      "returncode": 0,
+      "execution": "verified-existing",
+      "evidence": "reports/arm-toyota-xc-profile-differential.json",
+      "verified_hashes": 22
+    },
+    {
+      "check": "test_toyota_xc_profile_integrated_arm.py",
+      "returncode": 0,
+      "execution": "verified-existing",
+      "evidence": "reports/arm-toyota-xc-profile-integrated-differential.json",
+      "verified_hashes": 30
+    },
+    {
+      "check": "test_toyota_xfy_rdw_commands_arm.py",
+      "returncode": 0,
+      "execution": "verified-existing",
+      "evidence": "reports/arm-toyota-xfy-rdw-commands-differential.json",
+      "verified_hashes": 16
+    },
+    {
+      "check": "test_toyota_xfy_rdw_profile_arm.py",
+      "returncode": 0,
+      "execution": "verified-existing",
+      "evidence": "reports/arm-toyota-xfy-rdw-profile-differential.json",
+      "verified_hashes": 22
+    },
+    {
+      "check": "test_toyota_xfy_rdw_profile_integrated_arm.py",
+      "returncode": 0,
+      "execution": "verified-existing",
+      "evidence": "reports/arm-toyota-xfy-rdw-profile-integrated-differential.json",
+      "verified_hashes": 30
+    },
+    {
+      "check": "test_tpms_decoders_arm.py",
+      "returncode": 0,
+      "execution": "verified-existing",
+      "evidence": "reports/arm-tpms-decoders-differential.json",
+      "verified_hashes": 12
+    },
+    {
+      "check": "test_trip_data_arm.py",
+      "returncode": 0,
+      "execution": "verified-existing",
+      "evidence": "reports/arm-trip-data-differential.json",
+      "verified_hashes": 11
+    },
+    {
+      "check": "test_tpms_getters_arm.py",
+      "returncode": 0,
+      "execution": "verified-existing",
+      "evidence": "reports/arm-tpms-getters-differential.json",
+      "verified_hashes": 14
+    },
+    {
+      "check": "test_trip_warning_getters_arm.py",
+      "returncode": 0,
+      "execution": "verified-existing",
+      "evidence": "reports/arm-trip-warning-getters-differential.json",
+      "verified_hashes": 14
+    },
+    {
+      "check": "test_ui_bridge_arm.py",
+      "returncode": 0,
+      "execution": "verified-existing",
+      "evidence": "reports/arm-ui-bridge-differential.json",
+      "verified_hashes": 12
+    },
+    {
+      "check": "test_version_decoders_arm.py",
+      "returncode": 0,
+      "execution": "verified-existing",
+      "evidence": "reports/arm-version-decoders-differential.json",
+      "verified_hashes": 10
+    },
+    {
+      "check": "test_vehicle_info_arm.py",
+      "returncode": 0,
+      "execution": "verified-existing",
+      "evidence": "reports/arm-vehicle-info-differential.json",
+      "verified_hashes": 13
+    },
+    {
+      "check": "test_versions_arm.py",
+      "returncode": 0,
+      "execution": "verified-existing",
+      "evidence": "reports/arm-version-messages-differential.json",
+      "verified_hashes": 10
+    },
+    {
+      "check": "test_warning_lights_arm.py",
+      "returncode": 0,
+      "execution": "verified-existing",
+      "evidence": "reports/arm-warning-lights-differential.json",
+      "verified_hashes": 14
+    },
+    {
+      "check": "test_singleton_profiles_chunk_v_arm.py",
+      "returncode": 0,
+      "execution": "fresh",
+      "seconds": 211.7,
+      "log": "build-validation/test_singleton_profiles_chunk_v_arm.py.log"
+    },
+    {
+      "check": "test_singleton_profiles_chunk_t_arm.py",
+      "returncode": 0,
+      "execution": "fresh",
+      "seconds": 221.04,
+      "log": "build-validation/test_singleton_profiles_chunk_t_arm.py.log"
+    },
+    {
+      "check": "test_singleton_profiles_arm.py",
+      "returncode": 0,
+      "execution": "aggregate-current-shards",
+      "shards": 8
+    },
+    {
+      "check": "source-status",
+      "returncode": 0,
+      "execution": "fresh",
+      "seconds": 3.22,
+      "log": "build-validation/source-status.log"
+    }
+  ],
+  "jobs": 12,
+  "singleton_shards": 8,
+  "evidence_reuse_requested": true,
+  "scope": "Checks available in this checkout. Differential agreement is limited to each harness's tested domain; target-device integration requires separate testing."
+}

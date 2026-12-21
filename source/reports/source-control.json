@@ -1,0 +1,1817 @@
+[
+  {
+    "addr": "0x1231b0",
+    "name": "CCanNissan::CalcKeyCnt",
+    "symbols": [
+      "_ZN10CCanNissan10CalcKeyCntEv"
+    ],
+    "source": "abi/source_control.cpp",
+    "return": "void",
+    "types": [
+      "void*"
+    ],
+    "output": "evidence/typed-source-control/1231b0.c",
+    "output_sha256": "71e9ecb47570d9345785daeacac672433ea6b8e11c9247774212bacbb39c76a2",
+    "assertions": "evidence/typed-source-control/1231b0.assertions",
+    "assertions_sha256": "b346b492b57abc19e46db5d08feb2b77b343b28927af6585bae711f2b5cd60d8",
+    "evidence": "evidence/source-control.asm",
+    "assembly_corrections": [],
+    "dependencies": [
+      "_ZN10CCanNissan13SendCameraKeyEh",
+      "_ZN4CCan15HandleKeyDirectEi",
+      "_ZN4CCan9GetBtInfoEv",
+      "_ZNK4CCan13GetCanSubTypeEv"
+    ]
+  },
+  {
+    "addr": "0x12b2a8",
+    "name": "CCanHyundai::CalcKeyCnt",
+    "symbols": [
+      "_ZN11CCanHyundai10CalcKeyCntEv"
+    ],
+    "source": "abi/source_control.cpp",
+    "return": "void",
+    "types": [
+      "void*"
+    ],
+    "output": "evidence/typed-source-control/12b2a8.c",
+    "output_sha256": "5f3cd3b3b3d5aa1717d236266134cd375790e0c0dc820f4475c3a067441ebd7e",
+    "assertions": "evidence/typed-source-control/12b2a8.assertions",
+    "assertions_sha256": "7b5fe5845569dea5f1833e77e3e412e9a926d1b1495fae9684f86290681cbda1",
+    "evidence": "evidence/source-control.asm",
+    "assembly_corrections": [],
+    "dependencies": [
+      "_ZN4CCan15HandleKeyDirectEi",
+      "_ZNK4CCan13GetCanSubTypeEv"
+    ]
+  },
+  {
+    "addr": "0x12c678",
+    "name": "CCanBaojun::DealCarType",
+    "symbols": [
+      "_ZN10CCanBaojun11DealCarTypeEv"
+    ],
+    "source": "abi/source_control.cpp",
+    "return": "void",
+    "types": [
+      "void*"
+    ],
+    "output": "evidence/typed-source-control/12c678.c",
+    "output_sha256": "1664cd33a330ec25a64defd68f17e43b2cc6d41a368fd4c76de70543c1ae7fe6",
+    "assertions": "evidence/typed-source-control/12c678.assertions",
+    "assertions_sha256": "2cfa11247386ce0ef9bf299a05a60c535a0781fd304be45a47b8905b44dbcb74",
+    "evidence": "evidence/source-control.asm",
+    "assembly_corrections": [
+      "Saved caller-register bits outside the transmitted packet or overwritten by explicit STRB/STRH stores are modeled as zero. No incoming undefined register is read; see this function in source-control.asm.",
+      "Recreate contiguous scratch storage using the original stack offsets; preserve adjacent bytes during copies.",
+      "Use int8_t for recovered signed-byte arithmetic/branches (LDRSB/SXTB); byte stores retain the same low eight bits."
+    ],
+    "dependencies": [
+      "_Z12GetTickCountv",
+      "_ZNK4CCan13GetCanSubTypeEv"
+    ]
+  },
+  {
+    "addr": "0x130f9c",
+    "name": "CCanMG_GS::DealCarType",
+    "symbols": [
+      "_ZN9CCanMG_GS11DealCarTypeEv"
+    ],
+    "source": "abi/source_control.cpp",
+    "return": "void",
+    "types": [
+      "void*"
+    ],
+    "output": "evidence/typed-source-control/130f9c.c",
+    "output_sha256": "2f839a2820f9149d928e327fb3dee28fac2e4de70bba5f899a66a14eb6c4e8fe",
+    "assertions": "evidence/typed-source-control/130f9c.assertions",
+    "assertions_sha256": "6ea598715ec2a54a2cca5de3a2dd0099a0dbfcb511d7ada480e77aa6963a1662",
+    "evidence": "evidence/source-control.asm",
+    "assembly_corrections": [],
+    "dependencies": [
+      "_Z12GetTickCountv",
+      "_ZN9CCanMG_GS10CarTypeSetEv"
+    ]
+  },
+  {
+    "addr": "0x13afd8",
+    "name": "CCanSenova::CalcKeyCnt",
+    "symbols": [
+      "_ZN10CCanSenova10CalcKeyCntEv"
+    ],
+    "source": "abi/source_control.cpp",
+    "return": "void",
+    "types": [
+      "void*"
+    ],
+    "output": "evidence/typed-source-control/13afd8.c",
+    "output_sha256": "77ce329b743aca31c980586e4f738622fb255d9abb8dde32e89c25297f4d5ef8",
+    "assertions": "evidence/typed-source-control/13afd8.assertions",
+    "assertions_sha256": "4219e5246eae375eef474b2b49416617de847bfe02e96df7bbbb03ab0b4e4dd4",
+    "evidence": "evidence/source-control.asm",
+    "assembly_corrections": [],
+    "dependencies": [
+      "_ZN4CCan15HandleKeyDirectEi"
+    ]
+  },
+  {
+    "addr": "0x13d976",
+    "name": "CCanFengshenAX7::DealCarType",
+    "symbols": [
+      "_ZN15CCanFengshenAX711DealCarTypeEv"
+    ],
+    "source": "abi/source_control.cpp",
+    "return": "void",
+    "types": [
+      "void*"
+    ],
+    "output": "evidence/typed-source-control/13d976.c",
+    "output_sha256": "241b0404ad9daae9779efd9d7a0881859bbaae621c7f1f6f5fda1b183c71d9c5",
+    "assertions": "evidence/typed-source-control/13d976.assertions",
+    "assertions_sha256": "f18da2a6858434c50b96cdf9712de039ee733ba268d9dbfbf323cda132a56055",
+    "evidence": "evidence/source-control.asm",
+    "assembly_corrections": [
+      "Saved caller-register bits outside the transmitted packet or overwritten by explicit STRB/STRH stores are modeled as zero. No incoming undefined register is read; see this function in source-control.asm.",
+      "Recreate contiguous scratch storage using the original stack offsets; preserve adjacent bytes during copies."
+    ],
+    "dependencies": [
+      "_Z12GetTickCountv",
+      "_ZNK4CCan13GetCanSubTypeEv"
+    ]
+  },
+  {
+    "addr": "0x13f7b4",
+    "name": "CCanKadjar::DealCarType",
+    "symbols": [
+      "_ZN10CCanKadjar11DealCarTypeEv"
+    ],
+    "source": "abi/source_control.cpp",
+    "return": "unsigned int",
+    "types": [
+      "void*"
+    ],
+    "output": "evidence/typed-source-control/13f7b4.c",
+    "output_sha256": "43db467ff65d896b87d1b59ed11f274056a2d732a653b60c2ff5d6ae8f581ce3",
+    "assertions": "evidence/typed-source-control/13f7b4.assertions",
+    "assertions_sha256": "fe230bb88667269075a83cf6cb743477df9d8336c2e379f8eeea420cc78bf3e6",
+    "evidence": "evidence/source-control.asm",
+    "assembly_corrections": [
+      "Saved caller-register bits outside the transmitted packet or overwritten by explicit STRB/STRH stores are modeled as zero. No incoming undefined register is read; see this function in source-control.asm.",
+      "Recreate contiguous scratch storage using the original stack offsets; preserve adjacent bytes during copies.",
+      "Use int8_t for recovered signed-byte arithmetic/branches (LDRSB/SXTB); byte stores retain the same low eight bits."
+    ],
+    "dependencies": [
+      "_Z12GetTickCountv",
+      "_ZNK4CCan13GetCanSubTypeEv"
+    ]
+  },
+  {
+    "addr": "0x13f9e8",
+    "name": "CCanSLOutLander::CalcKeyCnt",
+    "symbols": [
+      "_ZN15CCanSLOutLander10CalcKeyCntEv"
+    ],
+    "source": "abi/source_control.cpp",
+    "return": "void",
+    "types": [
+      "void*"
+    ],
+    "output": "evidence/typed-source-control/13f9e8.c",
+    "output_sha256": "d9b5ef7a079ad7d09a9e9426ee36b7cfbdb82204422b58dbe56c68c7150607a4",
+    "assertions": "evidence/typed-source-control/13f9e8.assertions",
+    "assertions_sha256": "3a634f6a097fd027d7af17e34ec01ede04c4f976d12ce3906bceb7402cece42a",
+    "evidence": "evidence/source-control.asm",
+    "assembly_corrections": [],
+    "dependencies": [
+      "_ZN4CCan15HandleKeyDirectEi"
+    ]
+  },
+  {
+    "addr": "0x141624",
+    "name": "CCanCheryAiRuize::DealCarType",
+    "symbols": [
+      "_ZN16CCanCheryAiRuize11DealCarTypeEv"
+    ],
+    "source": "abi/source_control.cpp",
+    "return": "void",
+    "types": [
+      "void*"
+    ],
+    "output": "evidence/typed-source-control/141624.c",
+    "output_sha256": "c02d663bc17621a42b3b43447c2f41ad7ea5b9d0877ea7b2445de3ca55b2d314",
+    "assertions": "evidence/typed-source-control/141624.assertions",
+    "assertions_sha256": "6d7ff102e5e9f754c5df97ad456e9ac2234febf69aead699808370138cd3a8ca",
+    "evidence": "evidence/source-control.asm",
+    "assembly_corrections": [
+      "Saved caller-register bits outside the transmitted packet or overwritten by explicit STRB/STRH stores are modeled as zero. No incoming undefined register is read; see this function in source-control.asm.",
+      "Recreate contiguous scratch storage using the original stack offsets; preserve adjacent bytes during copies.",
+      "Use int8_t for recovered signed-byte arithmetic/branches (LDRSB/SXTB); byte stores retain the same low eight bits."
+    ],
+    "dependencies": [
+      "_Z12GetTickCountv",
+      "_ZNK4CCan13GetCanSubTypeEv"
+    ]
+  },
+  {
+    "addr": "0x141772",
+    "name": "CCanCheryAiRuize::CarVedioSet",
+    "symbols": [
+      "_ZN16CCanCheryAiRuize11CarVedioSetEh"
+    ],
+    "source": "abi/source_control.cpp",
+    "return": "unsigned int",
+    "types": [
+      "void*",
+      "unsigned char"
+    ],
+    "output": "evidence/typed-source-control/141772.c",
+    "output_sha256": "d653bc72c3a9c3fe2b296c750973d90381d738045194efcc00f4beaebe8bd4b8",
+    "assertions": "evidence/typed-source-control/141772.assertions",
+    "assertions_sha256": "50cd73975aedd6223e5246ab1b819f292996ec04e19e5d9cd5acfd76a84bbade",
+    "evidence": "evidence/source-sender-return-callees.asm",
+    "assembly_corrections": [
+      "Recreate contiguous scratch storage using the original stack offsets; preserve adjacent bytes during copies."
+    ],
+    "dependencies": [
+      "_Z5Sleepi"
+    ]
+  },
+  {
+    "addr": "0x14178c",
+    "name": "CCanCheryAiRuize::CalcKeyCnt",
+    "symbols": [
+      "_ZN16CCanCheryAiRuize10CalcKeyCntEv"
+    ],
+    "source": "abi/source_control.cpp",
+    "return": "unsigned int",
+    "types": [
+      "void*"
+    ],
+    "output": "evidence/typed-source-control/14178c.c",
+    "output_sha256": "e20500d0aa869b4ec8be58bd23b7bc190ef8605a096da2dce7e840c6bf5f1afe",
+    "assertions": "evidence/typed-source-control/14178c.assertions",
+    "assertions_sha256": "58611ac974af78cd91f177f8e104dcc4c0c121751c5e41a24b087ecbc5c56a09",
+    "evidence": "evidence/source-control.asm",
+    "assembly_corrections": [],
+    "dependencies": [
+      "_Z13Can_IsCamModev",
+      "_ZN16CCanCheryAiRuize11CarVedioSetEh",
+      "_ZN4CCan15HandleKeyDirectEi",
+      "_ZNK4CCan13GetCanSubTypeEv"
+    ]
+  },
+  {
+    "addr": "0x1417e8",
+    "name": "CCanCheryAiRuize::SendSourceInfo",
+    "symbols": [
+      "_ZN16CCanCheryAiRuize14SendSourceInfoEv"
+    ],
+    "source": "abi/source_control.cpp",
+    "return": "unsigned int",
+    "types": [
+      "void*"
+    ],
+    "output": "evidence/typed-source-control/1417e8.c",
+    "output_sha256": "2aba27176f0efb67c3e95bbcfc655f42072e6a15b50364106ff6232b4116f44b",
+    "assertions": "evidence/typed-source-control/1417e8.assertions",
+    "assertions_sha256": "d5b378917d4f1491b867024a72ab0356a125af248e0dbf315acfb24ad388a407",
+    "evidence": "evidence/source-control.asm",
+    "assembly_corrections": [],
+    "dependencies": [
+      "_ZN16CCanCheryAiRuize10CalcKeyCntEv",
+      "_ZN16CCanCheryAiRuize11DealCarTypeEv",
+      "_ZN16CCanCheryAiRuize11SendID3InfoEv",
+      "_ZN16CCanCheryAiRuize7SendSRCEv",
+      "_ZN16CCanCheryAiRuize7TimeSetEv"
+    ]
+  },
+  {
+    "addr": "0x14ad1e",
+    "name": "CCanCS75::CalcKeyCnt",
+    "symbols": [
+      "_ZN8CCanCS7510CalcKeyCntEv"
+    ],
+    "source": "abi/source_control.cpp",
+    "return": "void",
+    "types": [
+      "void*"
+    ],
+    "output": "evidence/typed-source-control/14ad1e.c",
+    "output_sha256": "b46f612f266f1b5ddfbbbaecb867c77bc859af8aea5d20cba8b233bc2ae4a5bf",
+    "assertions": "evidence/typed-source-control/14ad1e.assertions",
+    "assertions_sha256": "8d004dc584ce2bb4aa05aeec1ad8bc7c9d92fe231d5d3eab3e682ae38d29e0c6",
+    "evidence": "evidence/source-control.asm",
+    "assembly_corrections": [],
+    "dependencies": [
+      "_ZN4CCan15HandleKeyDirectEi",
+      "_ZN8CCanCS756AvmCtlEv"
+    ]
+  },
+  {
+    "addr": "0x14ccfa",
+    "name": "CCanCcH2::DealCarType",
+    "symbols": [
+      "_ZN8CCanCcH211DealCarTypeEv"
+    ],
+    "source": "abi/source_control.cpp",
+    "return": "void",
+    "types": [
+      "void*"
+    ],
+    "output": "evidence/typed-source-control/14ccfa.c",
+    "output_sha256": "e3c8370a428ed46a5790696350237439714ac8d82e0ed22b16bf0ce4ee77d731",
+    "assertions": "evidence/typed-source-control/14ccfa.assertions",
+    "assertions_sha256": "369db3bf8dc6d24937d4940e1dca47ded4299553a98a8c6ffd29192276a4cf8d",
+    "evidence": "evidence/source-control.asm",
+    "assembly_corrections": [
+      "Saved caller-register bits outside the transmitted packet or overwritten by explicit STRB/STRH stores are modeled as zero. No incoming undefined register is read; see this function in source-control.asm.",
+      "Recreate contiguous scratch storage using the original stack offsets; preserve adjacent bytes during copies.",
+      "Use int8_t for recovered signed-byte arithmetic/branches (LDRSB/SXTB); byte stores retain the same low eight bits."
+    ],
+    "dependencies": [
+      "_ZNK4CCan13GetCanSubTypeEv"
+    ]
+  },
+  {
+    "addr": "0x152f8e",
+    "name": "CCanDfJyX5::DealCarType",
+    "symbols": [
+      "_ZN10CCanDfJyX511DealCarTypeEv"
+    ],
+    "source": "abi/source_control.cpp",
+    "return": "void",
+    "types": [
+      "void*"
+    ],
+    "output": "evidence/typed-source-control/152f8e.c",
+    "output_sha256": "40e343f236d28fdebcc056eb6ad05c2a524884d10dc00275eb553805acdab051",
+    "assertions": "evidence/typed-source-control/152f8e.assertions",
+    "assertions_sha256": "eb053714de842e68031208e47757b409d5574969ab4db0375c11b94a9b958075",
+    "evidence": "evidence/source-control.asm",
+    "assembly_corrections": [
+      "Saved caller-register bits outside the transmitted packet or overwritten by explicit STRB/STRH stores are modeled as zero. No incoming undefined register is read; see this function in source-control.asm.",
+      "Recreate contiguous scratch storage using the original stack offsets; preserve adjacent bytes during copies.",
+      "Use int8_t for recovered signed-byte arithmetic/branches (LDRSB/SXTB); byte stores retain the same low eight bits."
+    ],
+    "dependencies": [
+      "_Z12GetTickCountv",
+      "_ZNK4CCan13GetCanSubTypeEv"
+    ]
+  },
+  {
+    "addr": "0x154b00",
+    "name": "CCanBlsuM3::DealCarType",
+    "symbols": [
+      "_ZN10CCanBlsuM311DealCarTypeEv"
+    ],
+    "source": "abi/source_control.cpp",
+    "return": "void",
+    "types": [
+      "void*"
+    ],
+    "output": "evidence/typed-source-control/154b00.c",
+    "output_sha256": "09893194ec740084c24edea642a1af97254153e29b9794666c1300b0c14bbf07",
+    "assertions": "evidence/typed-source-control/154b00.assertions",
+    "assertions_sha256": "f0e217b08098ebce76b98824a2eb811bb3e8a702d8ccf879a3720b6b84bc27eb",
+    "evidence": "evidence/source-control.asm",
+    "assembly_corrections": [
+      "Saved caller-register bits outside the transmitted packet or overwritten by explicit STRB/STRH stores are modeled as zero. No incoming undefined register is read; see this function in source-control.asm.",
+      "Recreate contiguous scratch storage using the original stack offsets; preserve adjacent bytes during copies.",
+      "Use int8_t for recovered signed-byte arithmetic/branches (LDRSB/SXTB); byte stores retain the same low eight bits."
+    ],
+    "dependencies": [
+      "_ZNK4CCan13GetCanSubTypeEv"
+    ]
+  },
+  {
+    "addr": "0x1553a8",
+    "name": "CCanBaicEC180::DealCarType",
+    "symbols": [
+      "_ZN13CCanBaicEC18011DealCarTypeEv"
+    ],
+    "source": "abi/source_control.cpp",
+    "return": "void",
+    "types": [
+      "void*"
+    ],
+    "output": "evidence/typed-source-control/1553a8.c",
+    "output_sha256": "d87976e916f37cc03e0a160d3c53221a7543b621e295371418ff2f9eed63eba7",
+    "assertions": "evidence/typed-source-control/1553a8.assertions",
+    "assertions_sha256": "8b60066312e4e3a7fe1c4d86c10874eb275702fd90b62f1d512ce93e09180901",
+    "evidence": "evidence/source-control.asm",
+    "assembly_corrections": [
+      "The three saved high bytes are overwritten or lie outside the two-byte payload. Start the packet word with its explicit low byte instead of reading saved R1.",
+      "Recreate contiguous scratch storage using the original stack offsets; preserve adjacent bytes during copies."
+    ],
+    "dependencies": [
+      "_ZNK4CCan13GetCanSubTypeEv"
+    ]
+  },
+  {
+    "addr": "0x156500",
+    "name": "CCanPeugeot::GetArmSta",
+    "symbols": [
+      "_ZN11CCanPeugeot9GetArmStaEP8PgArmSta"
+    ],
+    "source": "abi/source_control.cpp",
+    "return": "unsigned int",
+    "types": [
+      "void*",
+      "void*"
+    ],
+    "output": "evidence/typed-source-control/156500.c",
+    "output_sha256": "35fd535b1026a25076a479ea59d49a7f16c851b6a58f551a5b4beb39c3d4bd6f",
+    "assertions": "evidence/typed-source-control/156500.assertions",
+    "assertions_sha256": "ca37a3707e9ae56b3f1e7ae52c0c9f2d4649a2787c875962c53b67196f10bcb7",
+    "evidence": "evidence/source-control.asm",
+    "assembly_corrections": [],
+    "dependencies": [
+      "_Z13Can_GetUIModev",
+      "_ZN4CCan10IsDevExistEi",
+      "_ZN4CCan12GetRadioInfoEv",
+      "_ZN4CCan14GetMediaStatusEv"
+    ]
+  },
+  {
+    "addr": "0x1576e8",
+    "name": "CCanKrSeries::CalcKeyCnt",
+    "symbols": [
+      "_ZN12CCanKrSeries10CalcKeyCntEv"
+    ],
+    "source": "abi/source_control.cpp",
+    "return": "void",
+    "types": [
+      "void*"
+    ],
+    "output": "evidence/typed-source-control/1576e8.c",
+    "output_sha256": "99dfbe93bba2bd8dd83589117e565552a1575450714c5eb1ab78237911c8e24e",
+    "assertions": "evidence/typed-source-control/1576e8.assertions",
+    "assertions_sha256": "a045f375779a090ca85e508d3ec9c605deb55653466a1c8a2173a95ff041922f",
+    "evidence": "evidence/source-control.asm",
+    "assembly_corrections": [],
+    "dependencies": [
+      "_Z14Can_TurnToModei"
+    ]
+  },
+  {
+    "addr": "0x1624b8",
+    "name": "CCanSailDtT60Rzc::DealCarType",
+    "symbols": [
+      "_ZN16CCanSailDtT60Rzc11DealCarTypeEv"
+    ],
+    "source": "abi/source_control.cpp",
+    "return": "void",
+    "types": [
+      "void*"
+    ],
+    "output": "evidence/typed-source-control/1624b8.c",
+    "output_sha256": "0790154ae460b77fdd1a45deed55513dbe7a0e091f5388ebc34f78e8779f50d6",
+    "assertions": "evidence/typed-source-control/1624b8.assertions",
+    "assertions_sha256": "b79f4a7aa36a8131bdfa98bd5f500a1cf6e4846055f7591e13df50e28e5789b8",
+    "evidence": "evidence/source-control.asm",
+    "assembly_corrections": [
+      "Saved caller-register bits outside the transmitted packet or overwritten by explicit STRB/STRH stores are modeled as zero. No incoming undefined register is read; see this function in source-control.asm.",
+      "Recreate contiguous scratch storage using the original stack offsets; preserve adjacent bytes during copies.",
+      "Use int8_t for recovered signed-byte arithmetic/branches (LDRSB/SXTB); byte stores retain the same low eight bits."
+    ],
+    "dependencies": [
+      "_Z12GetTickCountv",
+      "_ZNK4CCan13GetCanSubTypeEv"
+    ]
+  },
+  {
+    "addr": "0x165924",
+    "name": "CCanToyotaRzc::DealCarType",
+    "symbols": [
+      "_ZN13CCanToyotaRzc11DealCarTypeEv"
+    ],
+    "source": "abi/source_control.cpp",
+    "return": "void",
+    "types": [
+      "void*"
+    ],
+    "output": "evidence/typed-source-control/165924.c",
+    "output_sha256": "52ee9d360111f3fc458f0e59356657914ddabdc809ed4fcd4f76d351b9f51bb4",
+    "assertions": "evidence/typed-source-control/165924.assertions",
+    "assertions_sha256": "126bbac7726786e1cd8204a4e248b6c8b1e1abfb2b3e966157b9aca07a66a16a",
+    "evidence": "evidence/source-control.asm",
+    "assembly_corrections": [
+      "Saved caller-register bits outside the transmitted packet or overwritten by explicit STRB/STRH stores are modeled as zero. No incoming undefined register is read; see this function in source-control.asm.",
+      "Recreate contiguous scratch storage using the original stack offsets; preserve adjacent bytes during copies."
+    ],
+    "dependencies": [
+      "_Z12GetTickCountv",
+      "_ZNK4CCan13GetCanSubTypeEv"
+    ]
+  },
+  {
+    "addr": "0x16727a",
+    "name": "CCanAlsvinV7Wc::DealCarType",
+    "symbols": [
+      "_ZN14CCanAlsvinV7Wc11DealCarTypeEv"
+    ],
+    "source": "abi/source_control.cpp",
+    "return": "void",
+    "types": [
+      "void*"
+    ],
+    "output": "evidence/typed-source-control/16727a.c",
+    "output_sha256": "f6e72c47053725a17449b158895516c2a74062696213be6d5e83c8a679c6ae9c",
+    "assertions": "evidence/typed-source-control/16727a.assertions",
+    "assertions_sha256": "1c3c03aebc01663b387c62514e5dbdd38c89b00ecaab105d060f21790366d023",
+    "evidence": "evidence/source-control.asm",
+    "assembly_corrections": [
+      "Saved caller-register bits outside the transmitted packet or overwritten by explicit STRB/STRH stores are modeled as zero. No incoming undefined register is read; see this function in source-control.asm.",
+      "Recreate contiguous scratch storage using the original stack offsets; preserve adjacent bytes during copies."
+    ],
+    "dependencies": [
+      "_Z12GetTickCountv",
+      "_ZNK4CCan13GetCanSubTypeEv"
+    ]
+  },
+  {
+    "addr": "0x16b1e4",
+    "name": "CCanBC_ZMYT::CalcKeyCnt",
+    "symbols": [
+      "_ZN11CCanBC_ZMYT10CalcKeyCntEv"
+    ],
+    "source": "abi/source_control.cpp",
+    "return": "void",
+    "types": [
+      "void*"
+    ],
+    "output": "evidence/typed-source-control/16b1e4.c",
+    "output_sha256": "d5083a13339ba954285d40eda0ce9a3dc9f2a5f4a85d85f6b48437a9e8b1393f",
+    "assertions": "evidence/typed-source-control/16b1e4.assertions",
+    "assertions_sha256": "e282ff34f54062c7498c85a49ae336e81ad29e6df2ae59eb0aa5d3c04bc2db20",
+    "evidence": "evidence/source-control.asm",
+    "assembly_corrections": [],
+    "dependencies": [
+      "_Z14Can_TurnToModei"
+    ]
+  },
+  {
+    "addr": "0x16fab8",
+    "name": "CCanToyotaWc::CalcKeyCnt",
+    "symbols": [
+      "_ZN12CCanToyotaWc10CalcKeyCntEv"
+    ],
+    "source": "abi/source_control.cpp",
+    "return": "void",
+    "types": [
+      "void*"
+    ],
+    "output": "evidence/typed-source-control/16fab8.c",
+    "output_sha256": "da29c57be4ab82960727d3a538f87ac7113f36fde2bcd37315e826fe0a01a3f0",
+    "assertions": "evidence/typed-source-control/16fab8.assertions",
+    "assertions_sha256": "2ee01acca397ad8fd955a8c76b5bb31757356f174dc57a012c03ed81a23ae14b",
+    "evidence": "evidence/source-control.asm",
+    "assembly_corrections": [],
+    "dependencies": [
+      "_ZN4CCan15HandleKeyDirectEi"
+    ]
+  },
+  {
+    "addr": "0x170ec0",
+    "name": "CCanToyotaWc::DealCarType",
+    "symbols": [
+      "_ZN12CCanToyotaWc11DealCarTypeEv"
+    ],
+    "source": "abi/source_control.cpp",
+    "return": "void",
+    "types": [
+      "void*"
+    ],
+    "output": "evidence/typed-source-control/170ec0.c",
+    "output_sha256": "1040197da76fdeb8634ace5cd165cf25ceb0cd485304455e19a7f995000bc628",
+    "assertions": "evidence/typed-source-control/170ec0.assertions",
+    "assertions_sha256": "fb4d03c297beebc22fe37f4e694a43d4880e84b92c41d95d54d55ec24aa8f025",
+    "evidence": "evidence/source-control.asm",
+    "assembly_corrections": [
+      "Saved caller-register bits outside the transmitted packet or overwritten by explicit STRB/STRH stores are modeled as zero. No incoming undefined register is read; see this function in source-control.asm.",
+      "Recreate contiguous scratch storage using the original stack offsets; preserve adjacent bytes during copies.",
+      "Use int8_t for recovered signed-byte arithmetic/branches (LDRSB/SXTB); byte stores retain the same low eight bits."
+    ],
+    "dependencies": [
+      "_ZNK4CCan13GetCanSubTypeEv"
+    ]
+  },
+  {
+    "addr": "0x177c3e",
+    "name": "CCanNissanWc::CalcKeyCnt",
+    "symbols": [
+      "_ZN12CCanNissanWc10CalcKeyCntEv"
+    ],
+    "source": "abi/source_control.cpp",
+    "return": "void",
+    "types": [
+      "void*"
+    ],
+    "output": "evidence/typed-source-control/177c3e.c",
+    "output_sha256": "5c9d43f1479d0ff391f99b0a85a86cabf4285e1012a457b55d3bd368716b5adf",
+    "assertions": "evidence/typed-source-control/177c3e.assertions",
+    "assertions_sha256": "9d1813463ac1c1748ab885e27c9f0af783f8b86ded1078e20f6622c63a61995c",
+    "evidence": "evidence/source-control.asm",
+    "assembly_corrections": [],
+    "dependencies": [
+      "_ZN12CCanNissanWc9CameraKeyEhh"
+    ]
+  },
+  {
+    "addr": "0x1786bc",
+    "name": "CCanGmWc::CalcKeyCnt",
+    "symbols": [
+      "_ZN8CCanGmWc10CalcKeyCntEv"
+    ],
+    "source": "abi/source_control.cpp",
+    "return": "void",
+    "types": [
+      "void*"
+    ],
+    "output": "evidence/typed-source-control/1786bc.c",
+    "output_sha256": "86ad8c75504a13fb2f3ceb5bdc3eef39cd67ce6d4d5df92000038f3b2da5cde6",
+    "assertions": "evidence/typed-source-control/1786bc.assertions",
+    "assertions_sha256": "4e6b8112689376a5f871df561f70b6c58391a821a7ab8754a11ccf4f07c3996c",
+    "evidence": "evidence/source-control.asm",
+    "assembly_corrections": [],
+    "dependencies": [
+      "_ZN4CCan15HandleKeyDirectEi"
+    ]
+  },
+  {
+    "addr": "0x17b73a",
+    "name": "CCanCCWc::DealCarType",
+    "symbols": [
+      "_ZN8CCanCCWc11DealCarTypeEPh"
+    ],
+    "source": "abi/source_control.cpp",
+    "return": "void",
+    "types": [
+      "void*",
+      "unsigned char*"
+    ],
+    "output": "evidence/typed-source-control/17b73a.c",
+    "output_sha256": "67ee1e571887305f226d788325e6ddfb0c5d94fd41c268724aca2da6e1bbe228",
+    "assertions": "evidence/typed-source-control/17b73a.assertions",
+    "assertions_sha256": "5b3efc3347dc5028dae112ca7925d61a17304c5d6d54e016d27b9b4319fedc2d",
+    "evidence": "evidence/source-control.asm",
+    "assembly_corrections": [],
+    "dependencies": []
+  },
+  {
+    "addr": "0x17d616",
+    "name": "CCanHondaWc::DealCarType",
+    "symbols": [
+      "_ZN11CCanHondaWc11DealCarTypeEv"
+    ],
+    "source": "abi/source_control.cpp",
+    "return": "void",
+    "types": [
+      "void*"
+    ],
+    "output": "evidence/typed-source-control/17d616.c",
+    "output_sha256": "0d641a1c6df75488b738133b4935f4008fe5ac8dca64248971437d89c53c9149",
+    "assertions": "evidence/typed-source-control/17d616.assertions",
+    "assertions_sha256": "e6a7d7bea6fbf942867b4e77dc9982325ded65aaa6eea0589321e85079581866",
+    "evidence": "evidence/source-control.asm",
+    "assembly_corrections": [
+      "Saved caller-register bits outside the transmitted packet or overwritten by explicit STRB/STRH stores are modeled as zero. No incoming undefined register is read; see this function in source-control.asm.",
+      "Recreate contiguous scratch storage using the original stack offsets; preserve adjacent bytes during copies."
+    ],
+    "dependencies": [
+      "_Z5Sleepi",
+      "_ZNK4CCan13GetCanSubTypeEv"
+    ]
+  },
+  {
+    "addr": "0x1801b4",
+    "name": "CCanDFWc::DealCarType",
+    "symbols": [
+      "_ZN8CCanDFWc11DealCarTypeEv"
+    ],
+    "source": "abi/source_control.cpp",
+    "return": "void",
+    "types": [
+      "void*"
+    ],
+    "output": "evidence/typed-source-control/1801b4.c",
+    "output_sha256": "c0bdb266cc9aa0ebf89694c2978bb9a76ba7d95c658a7043145907a54fa57044",
+    "assertions": "evidence/typed-source-control/1801b4.assertions",
+    "assertions_sha256": "3aa3087dd49aa5e98468edc01b80410f37f6004adce91c57afbc777326b58610",
+    "evidence": "evidence/source-control.asm",
+    "assembly_corrections": [
+      "The three saved high bytes are overwritten or lie outside the two-byte payload. Start the packet word with its explicit low byte instead of reading saved R1.",
+      "Recreate contiguous scratch storage using the original stack offsets; preserve adjacent bytes during copies."
+    ],
+    "dependencies": [
+      "_ZNK4CCan13GetCanSubTypeEv"
+    ]
+  },
+  {
+    "addr": "0x180a3c",
+    "name": "CCanChanACs75Wc::DealCarType",
+    "symbols": [
+      "_ZN15CCanChanACs75Wc11DealCarTypeEv"
+    ],
+    "source": "abi/source_control.cpp",
+    "return": "void",
+    "types": [
+      "void*"
+    ],
+    "output": "evidence/typed-source-control/180a3c.c",
+    "output_sha256": "82559de3172833c6b73c044248ea7dfbaf87830ebb46ceb80ac04729bafbd1cd",
+    "assertions": "evidence/typed-source-control/180a3c.assertions",
+    "assertions_sha256": "39534ff940831232cb852fe6edb92fb7b7648920e774e5a4fddee6e54ed95d4c",
+    "evidence": "evidence/source-control.asm",
+    "assembly_corrections": [
+      "Reconstruct STRB SP+5=0x13 and STRB SP+4=(subtype==2?7:1); the overlapping undefined3 stack view is unnecessary."
+    ],
+    "dependencies": [
+      "_ZNK4CCan13GetCanSubTypeEv"
+    ]
+  },
+  {
+    "addr": "0x181392",
+    "name": "CCanTrumpchiWc::DealCarType",
+    "symbols": [
+      "_ZN14CCanTrumpchiWc11DealCarTypeEv"
+    ],
+    "source": "abi/source_control.cpp",
+    "return": "void",
+    "types": [
+      "void*"
+    ],
+    "output": "evidence/typed-source-control/181392.c",
+    "output_sha256": "916e23dca165e7d37a1e7abd6af99b537f32f43de1af5270ccbd2deeb8d35c51",
+    "assertions": "evidence/typed-source-control/181392.assertions",
+    "assertions_sha256": "8cf710fb0c495b92fb4ab2d9d473faf82de7e8e7f08c7b0265fdaf7fbf913115",
+    "evidence": "evidence/source-control.asm",
+    "assembly_corrections": [
+      "Saved caller-register bits outside the transmitted packet or overwritten by explicit STRB/STRH stores are modeled as zero. No incoming undefined register is read; see this function in source-control.asm.",
+      "Recreate contiguous scratch storage using the original stack offsets; preserve adjacent bytes during copies.",
+      "Use int8_t for recovered signed-byte arithmetic/branches (LDRSB/SXTB); byte stores retain the same low eight bits."
+    ],
+    "dependencies": [
+      "_ZNK4CCan13GetCanSubTypeEv"
+    ]
+  },
+  {
+    "addr": "0x1824c0",
+    "name": "CCanChryslerWc::DealCarType",
+    "symbols": [
+      "_ZN14CCanChryslerWc11DealCarTypeEv"
+    ],
+    "source": "abi/source_control.cpp",
+    "return": "void",
+    "types": [
+      "void*"
+    ],
+    "output": "evidence/typed-source-control/1824c0.c",
+    "output_sha256": "0db4f807e0400b99463be8548060610ae7a67e169496df3ce28d3597daa20d25",
+    "assertions": "evidence/typed-source-control/1824c0.assertions",
+    "assertions_sha256": "232efe6c55fba55eae81770cbb044feadb1e6dfaf48a965aea5f5e8065c6e866",
+    "evidence": "evidence/source-control.asm",
+    "assembly_corrections": [
+      "Saved caller-register bits outside the transmitted packet or overwritten by explicit STRB/STRH stores are modeled as zero. No incoming undefined register is read; see this function in source-control.asm.",
+      "Recreate contiguous scratch storage using the original stack offsets; preserve adjacent bytes during copies.",
+      "Use int8_t for recovered signed-byte arithmetic/branches (LDRSB/SXTB); byte stores retain the same low eight bits."
+    ],
+    "dependencies": [
+      "_ZNK4CCan13GetCanSubTypeEv"
+    ]
+  },
+  {
+    "addr": "0x18340c",
+    "name": "CCanMzdWc::DealCarType",
+    "symbols": [
+      "_ZN9CCanMzdWc11DealCarTypeEPh"
+    ],
+    "source": "abi/source_control.cpp",
+    "return": "void",
+    "types": [
+      "void*",
+      "unsigned char*"
+    ],
+    "output": "evidence/typed-source-control/18340c.c",
+    "output_sha256": "33e5a5cff77125a0679f6d8d3b4e84aa2556abe4f921abe44185f517de202e5b",
+    "assertions": "evidence/typed-source-control/18340c.assertions",
+    "assertions_sha256": "5d5d36ca6e487dd828f6fdcaaadcdf9ea37573a76f411ff230b6022b81e7b13e",
+    "evidence": "evidence/source-control.asm",
+    "assembly_corrections": [],
+    "dependencies": []
+  },
+  {
+    "addr": "0x187bd0",
+    "name": "CCanCcH6Wc::DealCarType",
+    "symbols": [
+      "_ZN10CCanCcH6Wc11DealCarTypeEv"
+    ],
+    "source": "abi/source_control.cpp",
+    "return": "void",
+    "types": [
+      "void*"
+    ],
+    "output": "evidence/typed-source-control/187bd0.c",
+    "output_sha256": "d65741fb4903c77c38f4adcb65f368f30631283de028b401b3165497640672b8",
+    "assertions": "evidence/typed-source-control/187bd0.assertions",
+    "assertions_sha256": "4586ca8c9007269f775dc032bae139c87a1b1d1995f58a53ce775d101431985d",
+    "evidence": "evidence/source-control.asm",
+    "assembly_corrections": [],
+    "dependencies": [
+      "_ZNK4CCan13GetCanSubTypeEv"
+    ]
+  },
+  {
+    "addr": "0x1899e8",
+    "name": "CCanBMW_ZMYT::CalcKeyCnt",
+    "symbols": [
+      "_ZN12CCanBMW_ZMYT10CalcKeyCntEv"
+    ],
+    "source": "abi/source_control.cpp",
+    "return": "void",
+    "types": [
+      "void*"
+    ],
+    "output": "evidence/typed-source-control/1899e8.c",
+    "output_sha256": "43a83f79e09de0b2792e6300a72a48c72874a159bc0af0e20a0a8cd7f027228b",
+    "assertions": "evidence/typed-source-control/1899e8.assertions",
+    "assertions_sha256": "9d96c43e47f2a56aab5eb843764858bc48adc75fbd5af81d4619b329bff99078",
+    "evidence": "evidence/source-control.asm",
+    "assembly_corrections": [],
+    "dependencies": [
+      "_Z14Can_TurnToModei"
+    ]
+  },
+  {
+    "addr": "0x193c4e",
+    "name": "CCanNissanRzc::DealCarType",
+    "symbols": [
+      "_ZN13CCanNissanRzc11DealCarTypeEv"
+    ],
+    "source": "abi/source_control.cpp",
+    "return": "void",
+    "types": [
+      "void*"
+    ],
+    "output": "evidence/typed-source-control/193c4e.c",
+    "output_sha256": "2806d8cc9c02bb837d6aff7a98b8daa29f1da8b88b6a058624b5717d83c4a563",
+    "assertions": "evidence/typed-source-control/193c4e.assertions",
+    "assertions_sha256": "f5c28598bc75261eb85a1c9e09df77144e3cb2945c3c5bc3db6724433b4bb846",
+    "evidence": "evidence/source-control.asm",
+    "assembly_corrections": [
+      "The three saved high bytes are overwritten or lie outside the two-byte payload. Start the packet word with its explicit low byte instead of reading saved R1.",
+      "Recreate contiguous scratch storage using the original stack offsets; preserve adjacent bytes during copies."
+    ],
+    "dependencies": [
+      "_ZNK4CCan13GetCanSubTypeEv"
+    ]
+  },
+  {
+    "addr": "0x193cc0",
+    "name": "CCanNissanRzc::CalcKeyCnt",
+    "symbols": [
+      "_ZN13CCanNissanRzc10CalcKeyCntEv"
+    ],
+    "source": "abi/source_control.cpp",
+    "return": "void",
+    "types": [
+      "void*"
+    ],
+    "output": "evidence/typed-source-control/193cc0.c",
+    "output_sha256": "b0192aa19084e06d4db24b19d48cc8c67f855f84f82f32bc6b8e19c70d1721e7",
+    "assertions": "evidence/typed-source-control/193cc0.assertions",
+    "assertions_sha256": "35428580fdd7c86cba6aae73ac12b3093c458acd39e8fe7d1c0fc566596e0d9b",
+    "evidence": "evidence/source-control.asm",
+    "assembly_corrections": [],
+    "dependencies": [
+      "_ZN13CCanNissanRzc13SendCameraKeyEh"
+    ]
+  },
+  {
+    "addr": "0x1969a6",
+    "name": "CCanLexusLz::DealCarType",
+    "symbols": [
+      "_ZN11CCanLexusLz11DealCarTypeEv"
+    ],
+    "source": "abi/source_control.cpp",
+    "return": "void",
+    "types": [
+      "void*"
+    ],
+    "output": "evidence/typed-source-control/1969a6.c",
+    "output_sha256": "0177b560c6a1bd70fc702217c492db35e69fc82f41a252c344f1052137bd90dc",
+    "assertions": "evidence/typed-source-control/1969a6.assertions",
+    "assertions_sha256": "89ba118f86ed1aeb51f91967111f2e0a98c326d902979c0d84f5792c2704e198",
+    "evidence": "evidence/source-control.asm",
+    "assembly_corrections": [],
+    "dependencies": [
+      "_ZNK4CCan13GetCanSubTypeEv"
+    ]
+  },
+  {
+    "addr": "0x19b806",
+    "name": "CCanBencRzc::DealCarType",
+    "symbols": [
+      "_ZN11CCanBencRzc11DealCarTypeEv"
+    ],
+    "source": "abi/source_control.cpp",
+    "return": "void",
+    "types": [
+      "void*"
+    ],
+    "output": "evidence/typed-source-control/19b806.c",
+    "output_sha256": "938c1e810ec91fffd3d2d73779272cf9dce435a36d5179a068d6c71a2b3506d2",
+    "assertions": "evidence/typed-source-control/19b806.assertions",
+    "assertions_sha256": "1d508e862c04b4ca23cb74bf771400718f7dd175f407fdf3dbfff606d02b3f9b",
+    "evidence": "evidence/source-control.asm",
+    "assembly_corrections": [
+      "Saved caller-register bits outside the transmitted packet or overwritten by explicit STRB/STRH stores are modeled as zero. No incoming undefined register is read; see this function in source-control.asm.",
+      "Recreate contiguous scratch storage using the original stack offsets; preserve adjacent bytes during copies.",
+      "Use int8_t for recovered signed-byte arithmetic/branches (LDRSB/SXTB); byte stores retain the same low eight bits."
+    ],
+    "dependencies": [
+      "_Z12GetTickCountv",
+      "_Z7GetCansh",
+      "_ZN11CCanBencRzc6CarSetEhh",
+      "_ZNK4CCan13GetCanSubTypeEv"
+    ]
+  },
+  {
+    "addr": "0x19bec8",
+    "name": "CCanChanAWc::DealCarType",
+    "symbols": [
+      "_ZN11CCanChanAWc11DealCarTypeEv"
+    ],
+    "source": "abi/source_control.cpp",
+    "return": "void",
+    "types": [
+      "void*"
+    ],
+    "output": "evidence/typed-source-control/19bec8.c",
+    "output_sha256": "c63dc732fc86f53e8760ea966b09dbc432406c258332de4debcd4e53b28c82e8",
+    "assertions": "evidence/typed-source-control/19bec8.assertions",
+    "assertions_sha256": "9c88e9e1b8e517db5ea83d0c63608f5eee2c42441c98b32969477110cb5c4b9a",
+    "evidence": "evidence/source-control.asm",
+    "assembly_corrections": [
+      "Restore the two byte stores at SP+4 and SP+5: Kuna CONCAT31 shifted the already positioned 0x13 byte. Both transmitted bytes are explicitly defined by STRB."
+    ],
+    "dependencies": []
+  },
+  {
+    "addr": "0x19dd2a",
+    "name": "CCanVenuciaM50vWc::CalcKeyCnt",
+    "symbols": [
+      "_ZN17CCanVenuciaM50vWc10CalcKeyCntEv"
+    ],
+    "source": "abi/source_control.cpp",
+    "return": "void",
+    "types": [
+      "void*"
+    ],
+    "output": "evidence/typed-source-control/19dd2a.c",
+    "output_sha256": "739d5a964e3514e29df77261b027ad6aae596aa189396a6f881ee7208e2b1d6c",
+    "assertions": "evidence/typed-source-control/19dd2a.assertions",
+    "assertions_sha256": "10f68669f0cf5f25539a894060c92090d44b93dca5a066df8a1c9e6bd227d197",
+    "evidence": "evidence/source-control.asm",
+    "assembly_corrections": [],
+    "dependencies": [
+      "_Z13Can_IsCamModev",
+      "_ZN17CCanVenuciaM50vWc9CameraSetEhh"
+    ]
+  },
+  {
+    "addr": "0x19e9de",
+    "name": "CCanChanACx70Wc::DealCarType",
+    "symbols": [
+      "_ZN15CCanChanACx70Wc11DealCarTypeEv"
+    ],
+    "source": "abi/source_control.cpp",
+    "return": "void",
+    "types": [
+      "void*"
+    ],
+    "output": "evidence/typed-source-control/19e9de.c",
+    "output_sha256": "39357299dcc679c2916736f55f8f5f2d64274f3f222ea31657302d77eeb4d047",
+    "assertions": "evidence/typed-source-control/19e9de.assertions",
+    "assertions_sha256": "e1ac8c83d7b18f4f97e6be20ee3f398ce44ceb9590834bb60719e90daa0f720f",
+    "evidence": "evidence/source-control.asm",
+    "assembly_corrections": [
+      "Restore the two byte stores at SP+4 and SP+5: Kuna CONCAT31 shifted the already positioned 0x13 byte. Both transmitted bytes are explicitly defined by STRB."
+    ],
+    "dependencies": []
+  },
+  {
+    "addr": "0x1a0a38",
+    "name": "CCanTeanaOldDj::DealCarType",
+    "symbols": [
+      "_ZN14CCanTeanaOldDj11DealCarTypeEv"
+    ],
+    "source": "abi/source_control.cpp",
+    "return": "unsigned int",
+    "types": [
+      "void*"
+    ],
+    "output": "evidence/typed-source-control/1a0a38.c",
+    "output_sha256": "da5d8c4522f110f46d1ddc0fbf9e7c70860cdba6eb863f930b08b911047299ef",
+    "assertions": "evidence/typed-source-control/1a0a38.assertions",
+    "assertions_sha256": "3b7f834c20a83866a22ca77ba127343c3b83d11577a45ef25df0b963099809b7",
+    "evidence": "evidence/source-control.asm",
+    "assembly_corrections": [
+      "Saved caller-register bits outside the transmitted packet or overwritten by explicit STRB/STRH stores are modeled as zero. No incoming undefined register is read; see this function in source-control.asm.",
+      "Recreate contiguous scratch storage using the original stack offsets; preserve adjacent bytes during copies."
+    ],
+    "dependencies": [
+      "_ZNK4CCan13GetCanSubTypeEv"
+    ]
+  },
+  {
+    "addr": "0x1a3c68",
+    "name": "CCanNissanRich6Wc::DealCarType",
+    "symbols": [
+      "_ZN17CCanNissanRich6Wc11DealCarTypeEv"
+    ],
+    "source": "abi/source_control.cpp",
+    "return": "void",
+    "types": [
+      "void*"
+    ],
+    "output": "evidence/typed-source-control/1a3c68.c",
+    "output_sha256": "53e575ca402044913065047c29773dfcc7fc317a9ab24eb802818a05f9fbeb34",
+    "assertions": "evidence/typed-source-control/1a3c68.assertions",
+    "assertions_sha256": "6818602199524bac25dad12dfc8af497044d08e831d2d671f5a18eb2949e64ce",
+    "evidence": "evidence/source-control.asm",
+    "assembly_corrections": [
+      "Saved caller-register bits outside the transmitted packet or overwritten by explicit STRB/STRH stores are modeled as zero. No incoming undefined register is read; see this function in source-control.asm.",
+      "Recreate contiguous scratch storage using the original stack offsets; preserve adjacent bytes during copies.",
+      "Use int8_t for recovered signed-byte arithmetic/branches (LDRSB/SXTB); byte stores retain the same low eight bits."
+    ],
+    "dependencies": [
+      "_ZNK4CCan13GetCanSubTypeEv"
+    ]
+  },
+  {
+    "addr": "0x1aa010",
+    "name": "CCanChanACos1Wc::DealCarType",
+    "symbols": [
+      "_ZN15CCanChanACos1Wc11DealCarTypeEv"
+    ],
+    "source": "abi/source_control.cpp",
+    "return": "void",
+    "types": [
+      "void*"
+    ],
+    "output": "evidence/typed-source-control/1aa010.c",
+    "output_sha256": "d861f2cd76cc9fe76e71d7815f45a463459e3b469903985247cb7eadd528fffd",
+    "assertions": "evidence/typed-source-control/1aa010.assertions",
+    "assertions_sha256": "e1cb44b9af2c3772511336a927d93a0f436bf8d44e86bb32b7f24906ffb98314",
+    "evidence": "evidence/source-control.asm",
+    "assembly_corrections": [
+      "Saved caller-register bits outside the transmitted packet or overwritten by explicit STRB/STRH stores are modeled as zero. No incoming undefined register is read; see this function in source-control.asm.",
+      "Recreate contiguous scratch storage using the original stack offsets; preserve adjacent bytes during copies.",
+      "Use int8_t for recovered signed-byte arithmetic/branches (LDRSB/SXTB); byte stores retain the same low eight bits."
+    ],
+    "dependencies": [
+      "_ZNK4CCan13GetCanSubTypeEv"
+    ]
+  },
+  {
+    "addr": "0x1afc48",
+    "name": "CCanMitSubishiRzc::DealCarType",
+    "symbols": [
+      "_ZN17CCanMitSubishiRzc11DealCarTypeEv"
+    ],
+    "source": "abi/source_control.cpp",
+    "return": "void",
+    "types": [
+      "void*"
+    ],
+    "output": "evidence/typed-source-control/1afc48.c",
+    "output_sha256": "df1eae7a756e9d1cf1b2581ffe23d71cc351325c96b087f4d6445282f30c06b2",
+    "assertions": "evidence/typed-source-control/1afc48.assertions",
+    "assertions_sha256": "d4a2d849e8f5e71b6c88520de8c4b7f4793bdced754fa17103444d968e1085ac",
+    "evidence": "evidence/source-control.asm",
+    "assembly_corrections": [
+      "The three saved high bytes are overwritten or lie outside the two-byte payload. Start the packet word with its explicit low byte instead of reading saved R1.",
+      "Recreate contiguous scratch storage using the original stack offsets; preserve adjacent bytes during copies."
+    ],
+    "dependencies": [
+      "_ZNK4CCan13GetCanSubTypeEv"
+    ]
+  },
+  {
+    "addr": "0x1b0e86",
+    "name": "CCanFengshenAX7_Od::CalcKeyCnt",
+    "symbols": [
+      "_ZN18CCanFengshenAX7_Od10CalcKeyCntEv"
+    ],
+    "source": "abi/source_control.cpp",
+    "return": "void",
+    "types": [
+      "void*"
+    ],
+    "output": "evidence/typed-source-control/1b0e86.c",
+    "output_sha256": "4c1aac4f92018ab7c3e0bbe125ba23bb3c04c0ffe2a37301ebe2f59878939224",
+    "assertions": "evidence/typed-source-control/1b0e86.assertions",
+    "assertions_sha256": "294066ae8583ecdc4718b4048a34ddac6f3d55fe64dfaab7b174b7ba9d4c84e1",
+    "evidence": "evidence/source-control.asm",
+    "assembly_corrections": [],
+    "dependencies": [
+      "_ZN18CCanFengshenAX7_Od9CameraKeyEh"
+    ]
+  },
+  {
+    "addr": "0x1b4594",
+    "name": "CCanLexusH_ZMYT::CalcKeyCnt",
+    "symbols": [
+      "_ZN15CCanLexusH_ZMYT10CalcKeyCntEv"
+    ],
+    "source": "abi/source_control.cpp",
+    "return": "void",
+    "types": [
+      "void*"
+    ],
+    "output": "evidence/typed-source-control/1b4594.c",
+    "output_sha256": "cee53d14c72ba75fa27cbcff9bc605f153e6c9f9e35a92484062c7665ed64385",
+    "assertions": "evidence/typed-source-control/1b4594.assertions",
+    "assertions_sha256": "029d6a05fc61fa7907d25090c24a811c67883c11a56ccdcf27f95f96043e630e",
+    "evidence": "evidence/source-control.asm",
+    "assembly_corrections": [],
+    "dependencies": [
+      "_Z14Can_TurnToModei",
+      "_ZN4CCan15HandleKeyDirectEi"
+    ]
+  },
+  {
+    "addr": "0x1b7638",
+    "name": "CCanSwmRzc::DealCarType",
+    "symbols": [
+      "_ZN10CCanSwmRzc11DealCarTypeEv"
+    ],
+    "source": "abi/source_control.cpp",
+    "return": "unsigned int",
+    "types": [
+      "void*"
+    ],
+    "output": "evidence/typed-source-control/1b7638.c",
+    "output_sha256": "94b1525a6a622b882e5ad1605def71c5070f8bbf10435ef1dc2ada3dc90c3834",
+    "assertions": "evidence/typed-source-control/1b7638.assertions",
+    "assertions_sha256": "9f1bef89ead224e7b0a704f66b4d5fc73e0b8dd2a7aaa2c9fb724eae4c8184bd",
+    "evidence": "evidence/source-control.asm",
+    "assembly_corrections": [
+      "Saved caller-register bits outside the transmitted packet or overwritten by explicit STRB/STRH stores are modeled as zero. No incoming undefined register is read; see this function in source-control.asm.",
+      "Recreate contiguous scratch storage using the original stack offsets; preserve adjacent bytes during copies."
+    ],
+    "dependencies": [
+      "_Z12GetTickCountv",
+      "_ZNK4CCan13GetCanSubTypeEv"
+    ]
+  },
+  {
+    "addr": "0x1b7680",
+    "name": "CCanSwmRzc::SendSourceInfo",
+    "symbols": [
+      "_ZN10CCanSwmRzc14SendSourceInfoEv"
+    ],
+    "source": "abi/source_control.cpp",
+    "return": "unsigned int",
+    "types": [
+      "void*"
+    ],
+    "output": "evidence/typed-source-control/1b7680.c",
+    "output_sha256": "ccff249651c108880d3265d72386936df441871278f49fc3dba51355d7248614",
+    "assertions": "evidence/typed-source-control/1b7680.assertions",
+    "assertions_sha256": "478e6b590da569c98ee52db5cf3b213934f8eb2043109155e5036ad72fe91499",
+    "evidence": "evidence/source-control.asm",
+    "assembly_corrections": [],
+    "dependencies": [
+      "_ZN10CCanSwmRzc11DealCarTypeEv",
+      "_ZN10CCanSwmRzc12SendNaviInfoEv",
+      "_ZN10CCanSwmRzc7SendSRCEv",
+      "_ZN10CCanSwmRzc7TimeSetEv"
+    ]
+  },
+  {
+    "addr": "0x1b7e86",
+    "name": "CCanPsaScrRzc::DealCarType",
+    "symbols": [
+      "_ZN13CCanPsaScrRzc11DealCarTypeEv"
+    ],
+    "source": "abi/source_control.cpp",
+    "return": "void",
+    "types": [
+      "void*"
+    ],
+    "output": "evidence/typed-source-control/1b7e86.c",
+    "output_sha256": "7ea2eb384980e05ce18a438e8c58156cae5421a33114f8a5e07b7c24e1e4070f",
+    "assertions": "evidence/typed-source-control/1b7e86.assertions",
+    "assertions_sha256": "ad9017aeb5c614cfb2b850218b10e4d54ee78c4a3bcec1b5833df513de4f8e80",
+    "evidence": "evidence/source-control.asm",
+    "assembly_corrections": [
+      "Only bytes zero and one are transmitted; both are explicitly stored. Saved R1 high bits are outside the observable packet.",
+      "Recreate contiguous scratch storage using the original stack offsets; preserve adjacent bytes during copies.",
+      "Use int8_t for recovered signed-byte arithmetic/branches (LDRSB/SXTB); byte stores retain the same low eight bits."
+    ],
+    "dependencies": [
+      "_ZNK4CCan13GetCanSubTypeEv"
+    ]
+  },
+  {
+    "addr": "0x1bad68",
+    "name": "CCanLandRoverZmyt::CalcKeyCnt",
+    "symbols": [
+      "_ZN17CCanLandRoverZmyt10CalcKeyCntEv"
+    ],
+    "source": "abi/source_control.cpp",
+    "return": "void",
+    "types": [
+      "void*"
+    ],
+    "output": "evidence/typed-source-control/1bad68.c",
+    "output_sha256": "4804bb9d756583924e170890d28d473b85486440d01f1c3c1498c0f467547300",
+    "assertions": "evidence/typed-source-control/1bad68.assertions",
+    "assertions_sha256": "99f7c1af500b9d861d4786f550b38c28b735a1e29856cd964b5b626da7061b6c",
+    "evidence": "evidence/source-control.asm",
+    "assembly_corrections": [],
+    "dependencies": [
+      "_ZN4CCan15HandleKeyDirectEi"
+    ]
+  },
+  {
+    "addr": "0x1bdbe6",
+    "name": "CCanAudiRzc::DealCarType",
+    "symbols": [
+      "_ZN11CCanAudiRzc11DealCarTypeEv"
+    ],
+    "source": "abi/source_control.cpp",
+    "return": "void",
+    "types": [
+      "void*"
+    ],
+    "output": "evidence/typed-source-control/1bdbe6.c",
+    "output_sha256": "428274d3a830c02f51da8bb525538155a09721a89ddeadabe95e36eba40c799e",
+    "assertions": "evidence/typed-source-control/1bdbe6.assertions",
+    "assertions_sha256": "6dc247f79ef165e2da4a08a7cb515a51093a56ab36c959b6737ae4e3bfe2cb14",
+    "evidence": "evidence/source-control.asm",
+    "assembly_corrections": [
+      "Saved caller-register bits outside the transmitted packet or overwritten by explicit STRB/STRH stores are modeled as zero. No incoming undefined register is read; see this function in source-control.asm.",
+      "Recreate contiguous scratch storage using the original stack offsets; preserve adjacent bytes during copies.",
+      "Use int8_t for recovered signed-byte arithmetic/branches (LDRSB/SXTB); byte stores retain the same low eight bits."
+    ],
+    "dependencies": [
+      "_Z12GetTickCountv",
+      "_ZNK4CCan13GetCanSubTypeEv"
+    ]
+  },
+  {
+    "addr": "0x1bdfcc",
+    "name": "CCanGmExcelleWc::CalcKeyCnt",
+    "symbols": [
+      "_ZN15CCanGmExcelleWc10CalcKeyCntEv"
+    ],
+    "source": "abi/source_control.cpp",
+    "return": "void",
+    "types": [
+      "void*"
+    ],
+    "output": "evidence/typed-source-control/1bdfcc.c",
+    "output_sha256": "c9ad759a2399f6a4bee4e530d3dd57c31dcbc0eb0212152e662538f30d2947af",
+    "assertions": "evidence/typed-source-control/1bdfcc.assertions",
+    "assertions_sha256": "dbb1e9bcdd3b72fb52a9acfb2ba538267f6303857746f55941b8a0c6410fca89",
+    "evidence": "evidence/source-control.asm",
+    "assembly_corrections": [],
+    "dependencies": [
+      "_ZN4CCan15HandleKeyDirectEi"
+    ]
+  },
+  {
+    "addr": "0x1be48c",
+    "name": "CCanAudiWithCd_Lz::CalcKeyCnt",
+    "symbols": [
+      "_ZN17CCanAudiWithCd_Lz10CalcKeyCntEv"
+    ],
+    "source": "abi/source_control.cpp",
+    "return": "void",
+    "types": [
+      "void*"
+    ],
+    "output": "evidence/typed-source-control/1be48c.c",
+    "output_sha256": "164a859783e268af6429a73008ac12ab0456d70bc7ae690f56d9a2977dfcb0fe",
+    "assertions": "evidence/typed-source-control/1be48c.assertions",
+    "assertions_sha256": "6e78f52ecb000225e2e6f3ffe373feb077d62288ee92b07b1525dba0fdbb708c",
+    "evidence": "evidence/source-control.asm",
+    "assembly_corrections": [],
+    "dependencies": [
+      "_ZN4CCan15HandleKeyDirectEi"
+    ]
+  },
+  {
+    "addr": "0x1bf6a0",
+    "name": "CCanGmEnclaveWc::CalcKeyCnt",
+    "symbols": [
+      "_ZN15CCanGmEnclaveWc10CalcKeyCntEv"
+    ],
+    "source": "abi/source_control.cpp",
+    "return": "void",
+    "types": [
+      "void*"
+    ],
+    "output": "evidence/typed-source-control/1bf6a0.c",
+    "output_sha256": "dacac7c2cbbac22ab9555e4665a5537ad38959cad4970f33fef0bf3a368312fe",
+    "assertions": "evidence/typed-source-control/1bf6a0.assertions",
+    "assertions_sha256": "5c575fb418335fca549146ad6b2cd57ffab821a61e45a68cd0bfce94a1a8446f",
+    "evidence": "evidence/source-control.asm",
+    "assembly_corrections": [],
+    "dependencies": [
+      "_ZN4CCan15HandleKeyDirectEi"
+    ]
+  },
+  {
+    "addr": "0x1c44de",
+    "name": "CCanBmwRzc::DealCarType",
+    "symbols": [
+      "_ZN10CCanBmwRzc11DealCarTypeEv"
+    ],
+    "source": "abi/source_control.cpp",
+    "return": "void",
+    "types": [
+      "void*"
+    ],
+    "output": "evidence/typed-source-control/1c44de.c",
+    "output_sha256": "14dc001d284f8d6d8d754bd6a2ed4fa3dc98a8f874cedbe72cb831ba58c20d9c",
+    "assertions": "evidence/typed-source-control/1c44de.assertions",
+    "assertions_sha256": "fa71d3e75604135730db5f8e377886c1eb8c21c2f077340859ed2bb545fa85b8",
+    "evidence": "evidence/source-control.asm",
+    "assembly_corrections": [
+      "Saved caller-register bits outside the transmitted packet or overwritten by explicit STRB/STRH stores are modeled as zero. No incoming undefined register is read; see this function in source-control.asm.",
+      "Recreate contiguous scratch storage using the original stack offsets; preserve adjacent bytes during copies.",
+      "Use int8_t for recovered signed-byte arithmetic/branches (LDRSB/SXTB); byte stores retain the same low eight bits."
+    ],
+    "dependencies": [
+      "_Z12GetTickCountv",
+      "_ZNK4CCan13GetCanSubTypeEv"
+    ]
+  },
+  {
+    "addr": "0x1c475c",
+    "name": "CCanInfinitiWc::CalcKeyCnt",
+    "symbols": [
+      "_ZN14CCanInfinitiWc10CalcKeyCntEv"
+    ],
+    "source": "abi/source_control.cpp",
+    "return": "void",
+    "types": [
+      "void*"
+    ],
+    "output": "evidence/typed-source-control/1c475c.c",
+    "output_sha256": "b9929d613eb5e9d6b36393ee79ec5021535b49baebc1fb58202f650a947f8e63",
+    "assertions": "evidence/typed-source-control/1c475c.assertions",
+    "assertions_sha256": "8a22ebbc175c63ae305ee6076b731829d399ba77e79f0a3bdb33e8ebd5fa690d",
+    "evidence": "evidence/source-control.asm",
+    "assembly_corrections": [],
+    "dependencies": [
+      "_ZN4CCan15HandleKeyDirectEi"
+    ]
+  },
+  {
+    "addr": "0x1c9f44",
+    "name": "CCanNeZaFl::CalcKeyCnt",
+    "symbols": [
+      "_ZN10CCanNeZaFl10CalcKeyCntEv"
+    ],
+    "source": "abi/source_control.cpp",
+    "return": "void",
+    "types": [
+      "void*"
+    ],
+    "output": "evidence/typed-source-control/1c9f44.c",
+    "output_sha256": "c740b932464eb54ba4b8ca729b0a47d534329748cc2212101c8fae3b67781fb3",
+    "assertions": "evidence/typed-source-control/1c9f44.assertions",
+    "assertions_sha256": "da5124494ea690d2fc087f999c083c32fc8e9dd775b2b959b9797a352cd04f58",
+    "evidence": "evidence/source-control.asm",
+    "assembly_corrections": [],
+    "dependencies": [
+      "_ZN4CCan15HandleKeyDirectEi"
+    ]
+  },
+  {
+    "addr": "0x1cb1b6",
+    "name": "CCanLexushLz::CalcKeyCnt",
+    "symbols": [
+      "_ZN12CCanLexushLz10CalcKeyCntEv"
+    ],
+    "source": "abi/source_control.cpp",
+    "return": "void",
+    "types": [
+      "void*"
+    ],
+    "output": "evidence/typed-source-control/1cb1b6.c",
+    "output_sha256": "cc9c39498d72495c633e2460ae1a5bad84efdf9f70dd6672b7ac0d579ab9f6af",
+    "assertions": "evidence/typed-source-control/1cb1b6.assertions",
+    "assertions_sha256": "a1159de4d824e0eb576f8a557c705d04d23ed036cd1e8689ccb2122beed1f260",
+    "evidence": "evidence/source-control.asm",
+    "assembly_corrections": [],
+    "dependencies": [
+      "_Z14Can_TurnToModei"
+    ]
+  },
+  {
+    "addr": "0x1cf14c",
+    "name": "CCanNissanBnr::CalcKeyCnt",
+    "symbols": [
+      "_ZN13CCanNissanBnr10CalcKeyCntEv"
+    ],
+    "source": "abi/source_control.cpp",
+    "return": "void",
+    "types": [
+      "void*"
+    ],
+    "output": "evidence/typed-source-control/1cf14c.c",
+    "output_sha256": "1da8c6c6c11337e65d9156662ed5e72a8a325321217c0501a838e1377d8ddd79",
+    "assertions": "evidence/typed-source-control/1cf14c.assertions",
+    "assertions_sha256": "2ce50a85d1f053397489b3675d7de4d0609ba99ce30fe81a20965a1fa4ccd67b",
+    "evidence": "evidence/source-control.asm",
+    "assembly_corrections": [],
+    "dependencies": [
+      "_ZN13CCanNissanBnr13SendCameraKeyEh"
+    ]
+  },
+  {
+    "addr": "0x1cf514",
+    "name": "CCanBenzLht::CalcKeyCnt",
+    "symbols": [
+      "_ZN11CCanBenzLht10CalcKeyCntEv"
+    ],
+    "source": "abi/source_control.cpp",
+    "return": "void",
+    "types": [
+      "void*"
+    ],
+    "output": "evidence/typed-source-control/1cf514.c",
+    "output_sha256": "9bb6445c6f6f7e4b8dac40435c949e90a56a81a5cd5dca5bd652edc5e87b4923",
+    "assertions": "evidence/typed-source-control/1cf514.assertions",
+    "assertions_sha256": "66123932dfdc8cb9b1307ae775fa99c4db84d222d710a47036ff42ca515f6db0",
+    "evidence": "evidence/source-control.asm",
+    "assembly_corrections": [],
+    "dependencies": [
+      "_Z14Can_TurnToModei"
+    ]
+  },
+  {
+    "addr": "0x1d0bb6",
+    "name": "CCanLexusBnr::DealCarType",
+    "symbols": [
+      "_ZN12CCanLexusBnr11DealCarTypeEv"
+    ],
+    "source": "abi/source_control.cpp",
+    "return": "void",
+    "types": [
+      "void*"
+    ],
+    "output": "evidence/typed-source-control/1d0bb6.c",
+    "output_sha256": "196a12d064cbbdd92a56026f4f9b38761604d87beb71b70969e62f3c62e32ad0",
+    "assertions": "evidence/typed-source-control/1d0bb6.assertions",
+    "assertions_sha256": "49d840dc242166dd69743d9d8f6cfd45078d97e2fd80c47d81bedb44a484fff5",
+    "evidence": "evidence/source-control.asm",
+    "assembly_corrections": [],
+    "dependencies": [
+      "_ZNK4CCan13GetCanSubTypeEv"
+    ]
+  },
+  {
+    "addr": "0x1db846",
+    "name": "CCanToyotaPriusLz::DealCarType",
+    "symbols": [
+      "_ZN17CCanToyotaPriusLz11DealCarTypeEv"
+    ],
+    "source": "abi/source_control.cpp",
+    "return": "void",
+    "types": [
+      "void*"
+    ],
+    "output": "evidence/typed-source-control/1db846.c",
+    "output_sha256": "11aed7127eb9a39d9d21398774cf177471b964d31327b879e890b80ffb1cfbe7",
+    "assertions": "evidence/typed-source-control/1db846.assertions",
+    "assertions_sha256": "77a8739a074e5639cb93a0ffabe2fab98c9d2c2749f43a87058a16fd42944f4a",
+    "evidence": "evidence/source-control.asm",
+    "assembly_corrections": [],
+    "dependencies": [
+      "_ZNK4CCan13GetCanSubTypeEv"
+    ]
+  },
+  {
+    "addr": "0x1de718",
+    "name": "CCanFordTransitOd::CalcKeyCnt",
+    "symbols": [
+      "_ZN17CCanFordTransitOd10CalcKeyCntEv"
+    ],
+    "source": "abi/source_control.cpp",
+    "return": "void",
+    "types": [
+      "void*"
+    ],
+    "output": "evidence/typed-source-control/1de718.c",
+    "output_sha256": "c5ffe930ed22e25a6ba920986b31d9fa1aa9a9a0a99c7e53709f2c512f1d3100",
+    "assertions": "evidence/typed-source-control/1de718.assertions",
+    "assertions_sha256": "d3475a82b6f2904239180cec47b0b6055686a6bfbbcd23c6db47624fb281b9cd",
+    "evidence": "evidence/source-control.asm",
+    "assembly_corrections": [],
+    "dependencies": [
+      "_ZN4CCan15HandleKeyDirectEi"
+    ]
+  },
+  {
+    "addr": "0x1e0b90",
+    "name": "CCanHondaAccord9Dj::CalcKeyCnt",
+    "symbols": [
+      "_ZN18CCanHondaAccord9Dj10CalcKeyCntEv"
+    ],
+    "source": "abi/source_control.cpp",
+    "return": "void",
+    "types": [
+      "void*"
+    ],
+    "output": "evidence/typed-source-control/1e0b90.c",
+    "output_sha256": "7313e731b8e0c22cd2d288e841cceb7da1f76b53a0d7513f4b82aff5c50149d9",
+    "assertions": "evidence/typed-source-control/1e0b90.assertions",
+    "assertions_sha256": "7b776e037121c93a95db0971d2a14edafc6dbce63be9f87d6cc97fcdb9ae2b95",
+    "evidence": "evidence/source-control.asm",
+    "assembly_corrections": [],
+    "dependencies": [
+      "_ZN4CCan15HandleKeyDirectEi"
+    ]
+  },
+  {
+    "addr": "0x1e75e8",
+    "name": "CCanBaicEleOd::DealCarType",
+    "symbols": [
+      "_ZN13CCanBaicEleOd11DealCarTypeEv"
+    ],
+    "source": "abi/source_control.cpp",
+    "return": "void",
+    "types": [
+      "void*"
+    ],
+    "output": "evidence/typed-source-control/1e75e8.c",
+    "output_sha256": "cbcb74fd224a6593791b2cafce439a3abf69bbc01f992bfbbe415a45b216df7c",
+    "assertions": "evidence/typed-source-control/1e75e8.assertions",
+    "assertions_sha256": "7eea1f719b56e49dc54ecc80058b073cfd7aa234b65ed6a82b73998e983db863",
+    "evidence": "evidence/source-control.asm",
+    "assembly_corrections": [
+      "Saved caller-register bits outside the transmitted packet or overwritten by explicit STRB/STRH stores are modeled as zero. No incoming undefined register is read; see this function in source-control.asm.",
+      "Recreate contiguous scratch storage using the original stack offsets; preserve adjacent bytes during copies.",
+      "Use int8_t for recovered signed-byte arithmetic/branches (LDRSB/SXTB); byte stores retain the same low eight bits."
+    ],
+    "dependencies": [
+      "_Z12GetTickCountv",
+      "_ZNK4CCan13GetCanSubTypeEv"
+    ]
+  },
+  {
+    "addr": "0x1ea120",
+    "name": "CCanNissanBy::DealCarType",
+    "symbols": [
+      "_ZN12CCanNissanBy11DealCarTypeEv"
+    ],
+    "source": "abi/source_control.cpp",
+    "return": "void",
+    "types": [
+      "void*"
+    ],
+    "output": "evidence/typed-source-control/1ea120.c",
+    "output_sha256": "db3d6bc328556e46da1f861c1756458b261740191024070ddfd4d0f48c0ab198",
+    "assertions": "evidence/typed-source-control/1ea120.assertions",
+    "assertions_sha256": "1cfe9fef88e3c9e50fd88a172b999a01d65103cd2478912cd634ed09d6f9b5bb",
+    "evidence": "evidence/source-control.asm",
+    "assembly_corrections": [
+      "Saved caller-register bits outside the transmitted packet or overwritten by explicit STRB/STRH stores are modeled as zero. No incoming undefined register is read; see this function in source-control.asm.",
+      "Recreate contiguous scratch storage using the original stack offsets; preserve adjacent bytes during copies.",
+      "Use int8_t for recovered signed-byte arithmetic/branches (LDRSB/SXTB); byte stores retain the same low eight bits."
+    ],
+    "dependencies": [
+      "_Z12GetTickCountv",
+      "_ZNK4CCan13GetCanSubTypeEv"
+    ]
+  },
+  {
+    "addr": "0x1eaec6",
+    "name": "CCanToyotaLandCruiserLz::DealCarType",
+    "symbols": [
+      "_ZN23CCanToyotaLandCruiserLz11DealCarTypeEv"
+    ],
+    "source": "abi/source_control.cpp",
+    "return": "void",
+    "types": [
+      "void*"
+    ],
+    "output": "evidence/typed-source-control/1eaec6.c",
+    "output_sha256": "d72267b8314f04de1c677012dac579f723d6d439a04727102798e0a899d28933",
+    "assertions": "evidence/typed-source-control/1eaec6.assertions",
+    "assertions_sha256": "1799bfd76b40dd47f26f3fd361b933bd4a1882438350fac99f39776b6087f3a8",
+    "evidence": "evidence/source-control.asm",
+    "assembly_corrections": [],
+    "dependencies": [
+      "_ZNK4CCan13GetCanSubTypeEv"
+    ]
+  },
+  {
+    "addr": "0x1eb192",
+    "name": "CCanJnzqStcTS::DealCarType",
+    "symbols": [
+      "_ZN13CCanJnzqStcTS11DealCarTypeEv"
+    ],
+    "source": "abi/source_control.cpp",
+    "return": "void",
+    "types": [
+      "void*"
+    ],
+    "output": "evidence/typed-source-control/1eb192.c",
+    "output_sha256": "66d5dc1cd0ad6376dd900cd705e2482df4b546e53664b7b80b54cd957202f04b",
+    "assertions": "evidence/typed-source-control/1eb192.assertions",
+    "assertions_sha256": "1de6bc8b9a2b0c532b874071aaa7e13ca2f5c73a8407bc8d7d55050cd63766c1",
+    "evidence": "evidence/source-control.asm",
+    "assembly_corrections": [
+      "Saved caller-register bits outside the transmitted packet or overwritten by explicit STRB/STRH stores are modeled as zero. No incoming undefined register is read; see this function in source-control.asm.",
+      "Recreate contiguous scratch storage using the original stack offsets; preserve adjacent bytes during copies.",
+      "Use int8_t for recovered signed-byte arithmetic/branches (LDRSB/SXTB); byte stores retain the same low eight bits."
+    ],
+    "dependencies": [
+      "_Z12GetTickCountv",
+      "_ZNK4CCan13GetCanSubTypeEv"
+    ]
+  },
+  {
+    "addr": "0x1ec9a0",
+    "name": "CCanFordMustangLz::DealCarType",
+    "symbols": [
+      "_ZN17CCanFordMustangLz11DealCarTypeEv"
+    ],
+    "source": "abi/source_control.cpp",
+    "return": "void",
+    "types": [
+      "void*"
+    ],
+    "output": "evidence/typed-source-control/1ec9a0.c",
+    "output_sha256": "2331c30398a742609b283f5f667a3816bc7f57b0a1fec05444b465d6a7bb1d57",
+    "assertions": "evidence/typed-source-control/1ec9a0.assertions",
+    "assertions_sha256": "3fa02d94ab3bda7265280aee8490daa180038653406a23341422100cd450094c",
+    "evidence": "evidence/source-control.asm",
+    "assembly_corrections": [
+      "Recover omitted R2/R3 SendCmd2 arguments from 0x1ec9a8..0x1ec9d2: subtype 3->0x80, 2->0xc0, 1->0, other->0x40; second byte is zero. Preserve repeated subtype calls."
+    ],
+    "dependencies": [
+      "_ZNK4CCan13GetCanSubTypeEv"
+    ]
+  },
+  {
+    "addr": "0x1ed25c",
+    "name": "CCanDayunTS::CalcKeyCnt",
+    "symbols": [
+      "_ZN11CCanDayunTS10CalcKeyCntEv"
+    ],
+    "source": "abi/source_control.cpp",
+    "return": "void",
+    "types": [
+      "void*"
+    ],
+    "output": "evidence/typed-source-control/1ed25c.c",
+    "output_sha256": "874935f989ddaec427a914881aad39e28986015547aa2a506f7df19b2f1669bc",
+    "assertions": "evidence/typed-source-control/1ed25c.assertions",
+    "assertions_sha256": "0c735cafb7421825979f484a9748a36bae5cb25de16388f74d7e63f9ed8f8f6f",
+    "evidence": "evidence/source-control.asm",
+    "assembly_corrections": [],
+    "dependencies": [
+      "_ZN4CCan15HandleKeyDirectEi"
+    ]
+  },
+  {
+    "addr": "0x1ee844",
+    "name": "CCanBaicYxX5Ts::CalcKeyCnt",
+    "symbols": [
+      "_ZN14CCanBaicYxX5Ts10CalcKeyCntEv"
+    ],
+    "source": "abi/source_control.cpp",
+    "return": "void",
+    "types": [
+      "void*"
+    ],
+    "output": "evidence/typed-source-control/1ee844.c",
+    "output_sha256": "25592b56302bb260b186ec7508608b5c2dc149d6c5e618ea90f8da06b09914c5",
+    "assertions": "evidence/typed-source-control/1ee844.assertions",
+    "assertions_sha256": "d3151ba380277156e121e2959cf3309a551c88dad2c3091942a1e96cc5294978",
+    "evidence": "evidence/source-control.asm",
+    "assembly_corrections": [],
+    "dependencies": [
+      "_ZN4CCan15HandleKeyDirectEi"
+    ]
+  },
+  {
+    "addr": "0x1f0796",
+    "name": "CCanLandRover2Lz::CalcKeyCnt",
+    "symbols": [
+      "_ZN16CCanLandRover2Lz10CalcKeyCntEv"
+    ],
+    "source": "abi/source_control.cpp",
+    "return": "void",
+    "types": [
+      "void*"
+    ],
+    "output": "evidence/typed-source-control/1f0796.c",
+    "output_sha256": "fa507cd38fc1a929f77fdf4faff8268f7754debe825007b03b9ce2cc63561bf9",
+    "assertions": "evidence/typed-source-control/1f0796.assertions",
+    "assertions_sha256": "641f06ca60798c4ac78431b199451c4363d4d00b65fa0ce63ac503e088fafeaa",
+    "evidence": "evidence/source-control.asm",
+    "assembly_corrections": [],
+    "dependencies": [
+      "_Z14Can_TurnToModei"
+    ]
+  },
+  {
+    "addr": "0x1f15c0",
+    "name": "CCanToyotaTs::CalcKeyCnt",
+    "symbols": [
+      "_ZN12CCanToyotaTs10CalcKeyCntEv"
+    ],
+    "source": "abi/source_control.cpp",
+    "return": "void",
+    "types": [
+      "void*"
+    ],
+    "output": "evidence/typed-source-control/1f15c0.c",
+    "output_sha256": "922677e41d7a4bb496949f0ac90ab32b022a69ad02585f12748d2db2f696a58d",
+    "assertions": "evidence/typed-source-control/1f15c0.assertions",
+    "assertions_sha256": "7753884708292c5280c57c528adaf68f8b961729589ba5f1f683ea75dad0aa31",
+    "evidence": "evidence/source-control.asm",
+    "assembly_corrections": [],
+    "dependencies": [
+      "_ZN4CCan15HandleKeyDirectEi"
+    ]
+  },
+  {
+    "addr": "0x1f4542",
+    "name": "CCanAudiWc::DealCarType",
+    "symbols": [
+      "_ZN10CCanAudiWc11DealCarTypeEv"
+    ],
+    "source": "abi/source_control.cpp",
+    "return": "void",
+    "types": [
+      "void*"
+    ],
+    "output": "evidence/typed-source-control/1f4542.c",
+    "output_sha256": "8bfd3471cca3f0be5953792bb451fe9abe9dfe97852806c88182b8d7dd3dd4a6",
+    "assertions": "evidence/typed-source-control/1f4542.assertions",
+    "assertions_sha256": "f3faee28265ed306e18a6403a26b926ee0b3e495a5462774aaa58c2fc6dc1ba3",
+    "evidence": "evidence/source-control.asm",
+    "assembly_corrections": [],
+    "dependencies": [
+      "_ZNK4CCan13GetCanSubTypeEv"
+    ]
+  },
+  {
+    "addr": "0x1f66ba",
+    "name": "CCanHondaCivicLz::DealCarType",
+    "symbols": [
+      "_ZN16CCanHondaCivicLz11DealCarTypeEv"
+    ],
+    "source": "abi/source_control.cpp",
+    "return": "void",
+    "types": [
+      "void*"
+    ],
+    "output": "evidence/typed-source-control/1f66ba.c",
+    "output_sha256": "61e74eefc820d7cbd7d13cce3c87410d1936fe65bc32045f3af6a462c7030db9",
+    "assertions": "evidence/typed-source-control/1f66ba.assertions",
+    "assertions_sha256": "8ecbea57827b52c2578fb5f76ffb70c6ae3da98c196a10531802f483a16e5ff8",
+    "evidence": "evidence/source-control.asm",
+    "assembly_corrections": [],
+    "dependencies": [
+      "_ZNK4CCan13GetCanSubTypeEv"
+    ]
+  },
+  {
+    "addr": "0x1f9952",
+    "name": "CCanInfinitiRzc::DealCarType",
+    "symbols": [
+      "_ZN15CCanInfinitiRzc11DealCarTypeEv"
+    ],
+    "source": "abi/source_control.cpp",
+    "return": "void",
+    "types": [
+      "void*"
+    ],
+    "output": "evidence/typed-source-control/1f9952.c",
+    "output_sha256": "f80783f4a0e17c46cc2ffcd510ddfe2b63fa49986eb85274be943e91c93660e1",
+    "assertions": "evidence/typed-source-control/1f9952.assertions",
+    "assertions_sha256": "48ba402b8bb9a16cd3b163cbe2468957acee29b41a4d313689fbda68c26f8913",
+    "evidence": "evidence/source-control.asm",
+    "assembly_corrections": [
+      "Saved caller-register bits outside the transmitted packet or overwritten by explicit STRB/STRH stores are modeled as zero. No incoming undefined register is read; see this function in source-control.asm.",
+      "Recreate contiguous scratch storage using the original stack offsets; preserve adjacent bytes during copies.",
+      "Use int8_t for recovered signed-byte arithmetic/branches (LDRSB/SXTB); byte stores retain the same low eight bits."
+    ],
+    "dependencies": [
+      "_Z12GetTickCountv",
+      "_ZNK4CCan13GetCanSubTypeEv"
+    ]
+  }
+]

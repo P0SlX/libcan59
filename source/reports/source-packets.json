@@ -1,0 +1,648 @@
+[
+  {
+    "addr": "0x11fa0e",
+    "name": "CCanToyota::SendSrcInfo",
+    "symbols": [
+      "_ZN10CCanToyota11SendSrcInfoEv"
+    ],
+    "source": "abi/source_packets.cpp",
+    "return": "void",
+    "types": [
+      "void*"
+    ],
+    "output": "evidence/typed-source-senders/11fa0e.c",
+    "output_sha256": "ec4d8feea030892ad5de4242234359ceb98eeca92daeaf3635526f5ba59948ad",
+    "assertions": "evidence/typed-source-senders/11fa0e.assertions",
+    "assertions_sha256": "041796d02787becda0628fa60a8d9767216adf6d8e6aae8b0c83e8b111cb97e5",
+    "evidence": "evidence/source-senders.asm",
+    "assembly_corrections": [
+      "Recreate contiguous scratch storage using the original stack offsets; preserve adjacent bytes during copies.",
+      "Use int8_t for recovered signed-byte arithmetic/branches (LDRSB/SXTB); byte stores retain the same low eight bits."
+    ],
+    "dependencies": [
+      "_Z13Can_GetUIModev",
+      "_ZN4CCan12GetMediaInfoEv",
+      "_ZN4CCan12GetRadioInfoEv"
+    ]
+  },
+  {
+    "addr": "0x12efa0",
+    "name": "CCanB70_14::SendSourceInfo",
+    "symbols": [
+      "_ZN10CCanB70_1414SendSourceInfoEv"
+    ],
+    "source": "abi/source_packets.cpp",
+    "return": "unsigned int",
+    "types": [
+      "void*"
+    ],
+    "output": "evidence/typed-source-senders/12efa0.c",
+    "output_sha256": "62a80e2d7d0e2089afcee6001efcf5014c6fd94a316c51aacb464dd70aff1bbd",
+    "assertions": "evidence/typed-source-senders/12efa0.assertions",
+    "assertions_sha256": "51038518520f82dad63528c2aaa883b79310d6b1eaa6d372c3e5578e7d1754bf",
+    "evidence": "evidence/source-senders.asm",
+    "assembly_corrections": [],
+    "dependencies": [
+      "_Z12GetTickCountv"
+    ]
+  },
+  {
+    "addr": "0x130fc4",
+    "name": "CCanMG_GS::SendSourceInfo",
+    "symbols": [
+      "_ZN9CCanMG_GS14SendSourceInfoEv"
+    ],
+    "source": "abi/source_packets.cpp",
+    "return": "unsigned int",
+    "types": [
+      "void*"
+    ],
+    "output": "evidence/typed-source-senders/130fc4.c",
+    "output_sha256": "1cd14ef6dd34cc3e7068c856af0424ca5a9eabd957146cdcf031194a47c925a5",
+    "assertions": "evidence/typed-source-senders/130fc4.assertions",
+    "assertions_sha256": "6f70cdc54ae8a7640b5d585e47c1fc739098941f50969ac94fb157eac065aecf",
+    "evidence": "evidence/source-senders.asm",
+    "assembly_corrections": [
+      "Recreate contiguous scratch storage using the original stack offsets; preserve adjacent bytes during copies.",
+      "Restore date bytes one through four from the STRB instructions at 0x13100c, 0x131014, 0x13101c and 0x131024.",
+      "Use int8_t for recovered signed-byte arithmetic/branches (LDRSB/SXTB); byte stores retain the same low eight bits."
+    ],
+    "dependencies": [
+      "_Z12GetLocalTimeP11_SYSTEMTIME",
+      "_Z12GetTickCountv",
+      "_ZN9CCanMG_GS11DealCarTypeEv"
+    ]
+  },
+  {
+    "addr": "0x131bf8",
+    "name": "CCanJACRefine::SendSrcInfo",
+    "symbols": [
+      "_ZN13CCanJACRefine11SendSrcInfoEv"
+    ],
+    "source": "abi/source_packets.cpp",
+    "return": "unsigned int",
+    "types": [
+      "void*"
+    ],
+    "output": "evidence/typed-source-senders/131bf8.c",
+    "output_sha256": "8c6c07342f24c64b5a6d3d91c13d026c95612a46bf7be7bddb7fbd798ee78018",
+    "assertions": "evidence/typed-source-senders/131bf8.assertions",
+    "assertions_sha256": "9cd05ebb7b7f7dce0f309eca7c24744733e3c169c67e2e0be4745e900be89093",
+    "evidence": "evidence/source-senders.asm",
+    "assembly_corrections": [
+      "Recreate contiguous scratch storage using the original stack offsets; preserve adjacent bytes during copies.",
+      "Use int8_t for recovered signed-byte arithmetic/branches (LDRSB/SXTB); byte stores retain the same low eight bits."
+    ],
+    "dependencies": [
+      "_Z13Can_GetUIModev",
+      "_Z13Gan_IsVolMutev",
+      "_ZN4CCan12GetMediaInfoEv",
+      "_ZN4CCan12GetRadioInfoEv"
+    ]
+  },
+  {
+    "addr": "0x133c1c",
+    "name": "CCanBenzB200::SendSourceInfo",
+    "symbols": [
+      "_ZN12CCanBenzB20014SendSourceInfoEv"
+    ],
+    "source": "abi/source_packets.cpp",
+    "return": "unsigned int",
+    "types": [
+      "void*"
+    ],
+    "output": "evidence/typed-source-senders/133c1c.c",
+    "output_sha256": "2722719ca1b01198d0ecc7add00bf649e1988ed5aeb10bf39e749c0ba5eff1ed",
+    "assertions": "evidence/typed-source-senders/133c1c.assertions",
+    "assertions_sha256": "df67d9972c38b1d4775dbe1cff07cd4a11916d4afb47bafd38e25c54461ee9f2",
+    "evidence": "evidence/source-senders.asm",
+    "assembly_corrections": [
+      "Use int8_t for recovered signed-byte arithmetic/branches (LDRSB/SXTB); byte stores retain the same low eight bits."
+    ],
+    "dependencies": [
+      "_Z13Can_GetUIModev",
+      "_Z13Gan_IsVolMutev",
+      "_ZN4CCan12GetMediaInfoEv",
+      "_ZN4CCan12GetRadioInfoEv",
+      "_ZN4CCan9GetBtInfoEv"
+    ]
+  },
+  {
+    "addr": "0x133f60",
+    "name": "CCanHcBZCommon::SendSrcInfo",
+    "symbols": [
+      "_ZN14CCanHcBZCommon11SendSrcInfoEv"
+    ],
+    "source": "abi/source_packets.cpp",
+    "return": "void",
+    "types": [
+      "void*"
+    ],
+    "output": "evidence/typed-source-senders/133f60.c",
+    "output_sha256": "0435984ea5c6480af206e654abf4ca891925acbd75a03680cf9975e01c24e469",
+    "assertions": "evidence/typed-source-senders/133f60.assertions",
+    "assertions_sha256": "95f98c90ffbd44a810c0396065bb9f6f011c9c9b6ced7d177d626cb4843e2654",
+    "evidence": "evidence/source-senders.asm",
+    "assembly_corrections": [
+      "Recreate contiguous scratch storage using the original stack offsets; preserve adjacent bytes during copies.",
+      "The original memset begins one byte after the packet start (SP+5); the optional volume/Bluetooth flag pointer targets packet byte six (SP+0xa).",
+      "Use int8_t for recovered signed-byte arithmetic/branches (LDRSB/SXTB); byte stores retain the same low eight bits."
+    ],
+    "dependencies": [
+      "_Z13Can_GetUIModev",
+      "_ZN4CCan12GetMediaInfoEv",
+      "_ZN4CCan12GetRadioInfoEv"
+    ]
+  },
+  {
+    "addr": "0x13421a",
+    "name": "CCanFIAT::SendSourceInfo",
+    "symbols": [
+      "_ZN8CCanFIAT14SendSourceInfoEv"
+    ],
+    "source": "abi/source_packets.cpp",
+    "return": "unsigned int",
+    "types": [
+      "void*"
+    ],
+    "output": "evidence/typed-source-senders/13421a.c",
+    "output_sha256": "d1e3f928b8afbcf97b3108a100e3c47d6dfd5c93563281c51f49589128a7da20",
+    "assertions": "evidence/typed-source-senders/13421a.assertions",
+    "assertions_sha256": "9acee55706f19719474bcaa9cfe5618f07b07ac4e5802d724c6c1d6b4a5102d7",
+    "evidence": "evidence/source-senders.asm",
+    "assembly_corrections": [
+      "Recreate contiguous scratch storage using the original stack offsets; preserve adjacent bytes during copies.",
+      "0x134220/0x134222 initialize exactly six transmitted bytes; the unused upper halfword saved from incoming R1 is not part of the packet. Model the unused bits as zero without reading an undefined register.",
+      "Use int8_t for recovered signed-byte arithmetic/branches (LDRSB/SXTB); byte stores retain the same low eight bits."
+    ],
+    "dependencies": [
+      "_Z13Can_GetUIModev",
+      "_ZN4CCan12GetMediaInfoEv",
+      "_ZN4CCan12GetRadioInfoEv",
+      "_ZN4CCan14GetMediaStatusEv"
+    ]
+  },
+  {
+    "addr": "0x15421a",
+    "name": "CCanAccordXbs::SendSrcInfo",
+    "symbols": [
+      "_ZN13CCanAccordXbs11SendSrcInfoEv"
+    ],
+    "source": "abi/source_packets.cpp",
+    "return": "void",
+    "types": [
+      "void*"
+    ],
+    "output": "evidence/typed-source-senders/15421a.c",
+    "output_sha256": "340fbdce98d5b1e6b10eb5a023bb43ae494dea9cd9991b6a5d8dc6e8989aa8db",
+    "assertions": "evidence/typed-source-senders/15421a.assertions",
+    "assertions_sha256": "c4b09201e6d0a064e69ad3a26ae889d8c58ca77a5bbef95b501a0b71e1014038",
+    "evidence": "evidence/source-senders.asm",
+    "assembly_corrections": [
+      "Recreate contiguous scratch storage using the original stack offsets; preserve adjacent bytes during copies."
+    ],
+    "dependencies": [
+      "_Z13Can_GetUIModev",
+      "_ZN4CCan9GetBtInfoEv"
+    ]
+  },
+  {
+    "addr": "0x15610e",
+    "name": "CCanAccordLowXbs::SendSrcInfo",
+    "symbols": [
+      "_ZN16CCanAccordLowXbs11SendSrcInfoEv"
+    ],
+    "source": "abi/source_packets.cpp",
+    "return": "void",
+    "types": [
+      "void*"
+    ],
+    "output": "evidence/typed-source-senders/15610e.c",
+    "output_sha256": "7cf0787821512cd1e841850460bca9d331e61624638ed33acea4ebc45597a058",
+    "assertions": "evidence/typed-source-senders/15610e.assertions",
+    "assertions_sha256": "d6600b08492b4f1551af478a1968547777030d4d19fde661c5406a01280a0861",
+    "evidence": "evidence/source-senders.asm",
+    "assembly_corrections": [
+      "Recreate contiguous scratch storage using the original stack offsets; preserve adjacent bytes during copies.",
+      "Use int8_t for recovered signed-byte arithmetic/branches (LDRSB/SXTB); byte stores retain the same low eight bits."
+    ],
+    "dependencies": [
+      "_Z13Can_GetUIModev",
+      "_ZN4CCan9GetBtInfoEv"
+    ]
+  },
+  {
+    "addr": "0x163670",
+    "name": "CCanPSARzc::SendSrcInfo",
+    "symbols": [
+      "_ZN10CCanPSARzc11SendSrcInfoEv"
+    ],
+    "source": "abi/source_packets.cpp",
+    "return": "void",
+    "types": [
+      "void*"
+    ],
+    "output": "evidence/typed-source-senders/163670.c",
+    "output_sha256": "7377348e725979651819f5c73d81d5fdad307e5856738ee58a557c01a63141f3",
+    "assertions": "evidence/typed-source-senders/163670.assertions",
+    "assertions_sha256": "baf80a9d603b6a4bd2b047500ec710ccf1af49f304c45790b30a0d33c9fa5d53",
+    "evidence": "evidence/source-senders.asm",
+    "assembly_corrections": [
+      "Recreate contiguous scratch storage using the original stack offsets; preserve adjacent bytes during copies.",
+      "Use int8_t for recovered signed-byte arithmetic/branches (LDRSB/SXTB); byte stores retain the same low eight bits."
+    ],
+    "dependencies": [
+      "_Z13Can_GetBtInfoR9CanBTInfo",
+      "_Z13Can_GetUIModev",
+      "_ZN4CCan12GetMediaInfoEv",
+      "_ZN4CCan12GetRadioInfoEv"
+    ]
+  },
+  {
+    "addr": "0x167b5c",
+    "name": "CCanQorosBnr::SendSrcInfo",
+    "symbols": [
+      "_ZN12CCanQorosBnr11SendSrcInfoEv"
+    ],
+    "source": "abi/source_packets.cpp",
+    "return": "unsigned int",
+    "types": [
+      "void*"
+    ],
+    "output": "evidence/typed-source-senders/167b5c.c",
+    "output_sha256": "b032b6fd18409d035477473b42bc80332d3141bffab7ddfaebdfbb14afd5c81e",
+    "assertions": "evidence/typed-source-senders/167b5c.assertions",
+    "assertions_sha256": "66464170cfc625b5939544c62795b792d40e452873432b06416e3ef8ce127d3d",
+    "evidence": "evidence/source-senders.asm",
+    "assembly_corrections": [
+      "Recreate contiguous scratch storage using the original stack offsets; preserve adjacent bytes during copies.",
+      "Use int8_t for recovered signed-byte arithmetic/branches (LDRSB/SXTB); byte stores retain the same low eight bits."
+    ],
+    "dependencies": [
+      "_Z13Can_GetUIModev",
+      "_ZN4CCan12GetMediaInfoEv",
+      "_ZN4CCan12GetRadioInfoEv"
+    ]
+  },
+  {
+    "addr": "0x16875a",
+    "name": "CCanRenaulKoleos::SendSrcInfo",
+    "symbols": [
+      "_ZN16CCanRenaulKoleos11SendSrcInfoEv"
+    ],
+    "source": "abi/source_packets.cpp",
+    "return": "void",
+    "types": [
+      "void*"
+    ],
+    "output": "evidence/typed-source-senders/16875a.c",
+    "output_sha256": "2657f706ff2b1d2d68694230b37c878d665f93de7157b2dca94e4807b5883b68",
+    "assertions": "evidence/typed-source-senders/16875a.assertions",
+    "assertions_sha256": "b99e387c85602b380bc3f1e81acce64edf017d126f5d9a867c26b59b900c313f",
+    "evidence": "evidence/source-senders.asm",
+    "assembly_corrections": [
+      "Recreate contiguous scratch storage using the original stack offsets; preserve adjacent bytes during copies.",
+      "Use int8_t for recovered signed-byte arithmetic/branches (LDRSB/SXTB); byte stores retain the same low eight bits."
+    ],
+    "dependencies": [
+      "_Z13Can_GetUIModev",
+      "_ZN4CCan12GetMediaInfoEv",
+      "_ZN4CCan12GetRadioInfoEv"
+    ]
+  },
+  {
+    "addr": "0x169b84",
+    "name": "CCanBenzHz::SendSrcInfo",
+    "symbols": [
+      "_ZN10CCanBenzHz11SendSrcInfoEv"
+    ],
+    "source": "abi/source_packets.cpp",
+    "return": "void",
+    "types": [
+      "void*"
+    ],
+    "output": "evidence/typed-source-senders/169b84.c",
+    "output_sha256": "94354fa6c24bbb05347220620b88391c2560053f9b841f58e5f3b458643bdee3",
+    "assertions": "evidence/typed-source-senders/169b84.assertions",
+    "assertions_sha256": "efcaeacc3004066f22d18ad41713115bb2495fc317a0c83368ed79454c7deb42",
+    "evidence": "evidence/source-senders.asm",
+    "assembly_corrections": [
+      "Recreate contiguous scratch storage using the original stack offsets; preserve adjacent bytes during copies.",
+      "The original memset begins one byte after the packet start (SP+5); the optional volume/Bluetooth flag pointer targets packet byte six (SP+0xa).",
+      "Use int8_t for recovered signed-byte arithmetic/branches (LDRSB/SXTB); byte stores retain the same low eight bits."
+    ],
+    "dependencies": [
+      "_Z13Can_GetUIModev",
+      "_Z13Gan_IsVolMutev",
+      "_ZN4CCan12GetMediaInfoEv",
+      "_ZN4CCan12GetRadioInfoEv",
+      "_ZN4CCan9GetBtInfoEv"
+    ]
+  },
+  {
+    "addr": "0x199a30",
+    "name": "CCanGM_Rzc::SendSourceInfo",
+    "symbols": [
+      "_ZN10CCanGM_Rzc14SendSourceInfoEv"
+    ],
+    "source": "abi/source_packets.cpp",
+    "return": "unsigned int",
+    "types": [
+      "void*"
+    ],
+    "output": "evidence/typed-source-senders/199a30.c",
+    "output_sha256": "4ebc14ed6e5d4284df7f4ec19e78d220e6121716642e1a5fcc780e5ec59791b0",
+    "assertions": "evidence/typed-source-senders/199a30.assertions",
+    "assertions_sha256": "bed4f94a16956dd4a6abdf7073ef6000bd5ba6007384de7ccc8fb85b6d3d42a6",
+    "evidence": "evidence/source-senders.asm",
+    "assembly_corrections": [
+      "Recreate contiguous scratch storage using the original stack offsets; preserve adjacent bytes during copies.",
+      "Only the explicitly assigned low byte 0x26 is transmitted; incoming R1 bits saved by PUSH are outside the one-byte packet."
+    ],
+    "dependencies": [
+      "_Z12GetTickCountv",
+      "_Z13Can_IsCamModev",
+      "_Z16Can_IsAvmCamModev",
+      "_ZN10CCanGM_Rzc12SendHostInfoEv",
+      "_ZN10CCanGM_Rzc15DealInfoRzcUserEv",
+      "_ZN10CCanGM_Rzc8SendTimeEv"
+    ]
+  },
+  {
+    "addr": "0x19a160",
+    "name": "CCanBydS_Od::SendSrcInfo",
+    "symbols": [
+      "_ZN11CCanBydS_Od11SendSrcInfoEv"
+    ],
+    "source": "abi/source_packets.cpp",
+    "return": "void",
+    "types": [
+      "void*"
+    ],
+    "output": "evidence/typed-source-senders/19a160.c",
+    "output_sha256": "94ae97ccda2e218adb2867de2106fada14451878275925248fec36af6fad6b0a",
+    "assertions": "evidence/typed-source-senders/19a160.assertions",
+    "assertions_sha256": "8d5609c8f42016129b73c8a823e059af1a7e8b5a54b8da9fec6dda2da7c2fe15",
+    "evidence": "evidence/source-senders.asm",
+    "assembly_corrections": [
+      "Recreate contiguous scratch storage using the original stack offsets; preserve adjacent bytes during copies.",
+      "The original memset begins one byte after the packet start (SP+5); the optional volume/Bluetooth flag pointer targets packet byte six (SP+0xa).",
+      "Use int8_t for recovered signed-byte arithmetic/branches (LDRSB/SXTB); byte stores retain the same low eight bits."
+    ],
+    "dependencies": [
+      "_Z13Can_GetUIModev",
+      "_ZN4CCan12GetMediaInfoEv",
+      "_ZN4CCan12GetRadioInfoEv"
+    ]
+  },
+  {
+    "addr": "0x19ef34",
+    "name": "CCanPorsCheLz::SendSrcInfo",
+    "symbols": [
+      "_ZN13CCanPorsCheLz11SendSrcInfoEv"
+    ],
+    "source": "abi/source_packets.cpp",
+    "return": "unsigned int",
+    "types": [
+      "void*"
+    ],
+    "output": "evidence/typed-source-senders/19ef34.c",
+    "output_sha256": "1fe2085e59e2dd54cf4bf009405e2bdf92d7e45efbabd6993d01bb7da152e5f3",
+    "assertions": "evidence/typed-source-senders/19ef34.assertions",
+    "assertions_sha256": "7d0d2ed4e5055a0cea2dfec1457c08d86810352187fdd84ba90d68c9f25851c5",
+    "evidence": "evidence/source-senders.asm",
+    "assembly_corrections": [
+      "Recreate contiguous scratch storage using the original stack offsets; preserve adjacent bytes during copies.",
+      "Use int8_t for recovered signed-byte arithmetic/branches (LDRSB/SXTB); byte stores retain the same low eight bits."
+    ],
+    "dependencies": [
+      "_Z13Can_GetUIModev",
+      "_Z16Can_GetMediaInfoR13Can_MediaInfo",
+      "_ZN4CCan12GetRadioInfoEv"
+    ]
+  },
+  {
+    "addr": "0x1a8ff8",
+    "name": "CCanFlatRzc::SendSrcInfo",
+    "symbols": [
+      "_ZN11CCanFlatRzc11SendSrcInfoEv"
+    ],
+    "source": "abi/source_packets.cpp",
+    "return": "unsigned int",
+    "types": [
+      "void*"
+    ],
+    "output": "evidence/typed-source-senders/1a8ff8.c",
+    "output_sha256": "55b98cf9f631e09c131bb016f027b957625d9ee46dba460b3f9aa5b6c1378b00",
+    "assertions": "evidence/typed-source-senders/1a8ff8.assertions",
+    "assertions_sha256": "e81f24e58f329f2bb9415b358025958c6dce25c864ae4b83d61182381a77e85c",
+    "evidence": "evidence/source-senders.asm",
+    "assembly_corrections": [
+      "Recreate contiguous scratch storage using the original stack offsets; preserve adjacent bytes during copies.",
+      "Incoming register saves are never read: the timer branch initializes both packet words before sending, and the other path sends nothing.",
+      "Use int8_t for recovered signed-byte arithmetic/branches (LDRSB/SXTB); byte stores retain the same low eight bits."
+    ],
+    "dependencies": [
+      "_Z12GetTickCountv",
+      "_Z13Can_GetUIModev",
+      "_ZN4CCan12GetMediaInfoEv",
+      "_ZN4CCan12GetRadioInfoEv"
+    ]
+  },
+  {
+    "addr": "0x1b33c0",
+    "name": "CCanMzdHc::SendSrcInfo",
+    "symbols": [
+      "_ZN9CCanMzdHc11SendSrcInfoEv"
+    ],
+    "source": "abi/source_packets.cpp",
+    "return": "void",
+    "types": [
+      "void*"
+    ],
+    "output": "evidence/typed-source-senders/1b33c0.c",
+    "output_sha256": "01c33bc114c591804c8c9eff1826b1291e5f7524d2109450ff02e6e14af48a77",
+    "assertions": "evidence/typed-source-senders/1b33c0.assertions",
+    "assertions_sha256": "63ffe967d6327b7e1d06393cf8c9f771236b0b7a994baae6f2bf3504129b9d58",
+    "evidence": "evidence/source-senders.asm",
+    "assembly_corrections": [
+      "Recreate contiguous scratch storage using the original stack offsets; preserve adjacent bytes during copies.",
+      "The original memset begins one byte after the packet start (SP+5); the optional volume/Bluetooth flag pointer targets packet byte six (SP+0xa).",
+      "Use int8_t for recovered signed-byte arithmetic/branches (LDRSB/SXTB); byte stores retain the same low eight bits."
+    ],
+    "dependencies": [
+      "_Z13Can_GetUIModev",
+      "_Z13Gan_IsVolMutev",
+      "_ZN4CCan12GetMediaInfoEv",
+      "_ZN4CCan12GetRadioInfoEv"
+    ]
+  },
+  {
+    "addr": "0x1c28b8",
+    "name": "CCanVolvoRzc::SendSrcInfo",
+    "symbols": [
+      "_ZN12CCanVolvoRzc11SendSrcInfoEv"
+    ],
+    "source": "abi/source_packets.cpp",
+    "return": "unsigned int",
+    "types": [
+      "void*"
+    ],
+    "output": "evidence/typed-source-senders/1c28b8.c",
+    "output_sha256": "ae686a4590e11cedf52ff4a97876a5e61143acd4164f8c7822b608c636bbb4f2",
+    "assertions": "evidence/typed-source-senders/1c28b8.assertions",
+    "assertions_sha256": "bd3d78ca42451aad555d5003b224421086d78c9311b9b7048ce6a3421e298c88",
+    "evidence": "evidence/source-senders.asm",
+    "assembly_corrections": [
+      "Recreate contiguous scratch storage using the original stack offsets; preserve adjacent bytes during copies.",
+      "Only the low two bytes are transmitted and explicitly initialized; saved incoming R1 high bits lie outside the packet."
+    ],
+    "dependencies": [
+      "_Z12GetTickCountv",
+      "_Z13Can_GetUIModev"
+    ]
+  },
+  {
+    "addr": "0x1cd464",
+    "name": "CCanToyotaXfy::SendSrcInfo",
+    "symbols": [
+      "_ZN13CCanToyotaXfy11SendSrcInfoEv"
+    ],
+    "source": "abi/source_packets.cpp",
+    "return": "void",
+    "types": [
+      "void*"
+    ],
+    "output": "evidence/typed-source-senders/1cd464.c",
+    "output_sha256": "f0e88cc847cf23889b7957ff32020ca01ef86f566cc9536f0108ddd1f8de41ac",
+    "assertions": "evidence/typed-source-senders/1cd464.assertions",
+    "assertions_sha256": "11987ebb6c44dcafc28cf0265839064fe10343c6eb911511128024e22b695be1",
+    "evidence": "evidence/source-senders.asm",
+    "assembly_corrections": [
+      "Recreate contiguous scratch storage using the original stack offsets; preserve adjacent bytes during copies.",
+      "Use int8_t for recovered signed-byte arithmetic/branches (LDRSB/SXTB); byte stores retain the same low eight bits."
+    ],
+    "dependencies": [
+      "_Z12GetTickCountv",
+      "_Z13Can_GetUIModev",
+      "_ZN4CCan12GetMediaInfoEv",
+      "_ZN4CCan12GetRadioInfoEv"
+    ]
+  },
+  {
+    "addr": "0x1d99f4",
+    "name": "CCanToyotaRdw::SendSrcInfo",
+    "symbols": [
+      "_ZN13CCanToyotaRdw11SendSrcInfoEv"
+    ],
+    "source": "abi/source_packets.cpp",
+    "return": "void",
+    "types": [
+      "void*"
+    ],
+    "output": "evidence/typed-source-senders/1d99f4.c",
+    "output_sha256": "0693b6bdf3cb88c2b2ea01bb7bd17cd4d27105d0970aee344830052dd1c0ce5a",
+    "assertions": "evidence/typed-source-senders/1d99f4.assertions",
+    "assertions_sha256": "ac5aa7f6f0a105787bd6bf63c96c22b51c6a8fee9ac012957e5fb4bb04ce70ed",
+    "evidence": "evidence/source-senders.asm",
+    "assembly_corrections": [
+      "Recreate contiguous scratch storage using the original stack offsets; preserve adjacent bytes during copies.",
+      "Use int8_t for recovered signed-byte arithmetic/branches (LDRSB/SXTB); byte stores retain the same low eight bits."
+    ],
+    "dependencies": [
+      "_Z12GetTickCountv",
+      "_Z13Can_GetUIModev",
+      "_ZN4CCan12GetMediaInfoEv",
+      "_ZN4CCan12GetRadioInfoEv"
+    ]
+  },
+  {
+    "addr": "0x1e4900",
+    "name": "CCanBenzVitoLz::SendSrcInfo",
+    "symbols": [
+      "_ZN14CCanBenzVitoLz11SendSrcInfoEv"
+    ],
+    "source": "abi/source_packets.cpp",
+    "return": "void",
+    "types": [
+      "void*"
+    ],
+    "output": "evidence/typed-source-senders/1e4900.c",
+    "output_sha256": "7dc1c8a4c5f736dfbcda2ebad8d0ca51684149ff759036a60eb0279854e704a6",
+    "assertions": "evidence/typed-source-senders/1e4900.assertions",
+    "assertions_sha256": "b676bbf042b9542937686303bafa886614711bd0cebf4d1a37daf2025b184ad6",
+    "evidence": "evidence/source-senders.asm",
+    "assembly_corrections": [
+      "Recreate contiguous scratch storage using the original stack offsets; preserve adjacent bytes during copies.",
+      "The original memset begins one byte after the packet start (SP+5); the optional volume/Bluetooth flag pointer targets packet byte six (SP+0xa).",
+      "Use int8_t for recovered signed-byte arithmetic/branches (LDRSB/SXTB); byte stores retain the same low eight bits."
+    ],
+    "dependencies": [
+      "_Z13Can_GetUIModev",
+      "_Z13Gan_IsVolMutev",
+      "_ZN4CCan12GetMediaInfoEv",
+      "_ZN4CCan12GetRadioInfoEv",
+      "_ZN4CCan9GetBtInfoEv"
+    ]
+  },
+  {
+    "addr": "0x1e8a5c",
+    "name": "CCanSailSky32Ts::SendSrcInfo",
+    "symbols": [
+      "_ZN15CCanSailSky32Ts11SendSrcInfoEv"
+    ],
+    "source": "abi/source_packets.cpp",
+    "return": "unsigned int",
+    "types": [
+      "void*"
+    ],
+    "output": "evidence/typed-source-senders/1e8a5c.c",
+    "output_sha256": "180a4899af2369bb411664ac3d979c9636f07295972dec609eb20f01c446a9be",
+    "assertions": "evidence/typed-source-senders/1e8a5c.assertions",
+    "assertions_sha256": "780612bb9cbf19557aa8095fc52dc5c7c2c225b73a01ab88a6dffbfea77083fd",
+    "evidence": "evidence/source-senders.asm",
+    "assembly_corrections": [
+      "Recreate contiguous scratch storage using the original stack offsets; preserve adjacent bytes during copies.",
+      "Use int8_t for recovered signed-byte arithmetic/branches (LDRSB/SXTB); byte stores retain the same low eight bits."
+    ],
+    "dependencies": [
+      "_Z10Can_GetVolv",
+      "_Z12GetTickCountv",
+      "_Z13Can_GetBtInfoR9CanBTInfo",
+      "_Z13Can_GetUIModev",
+      "_Z13Gan_IsVolMutev",
+      "_ZN4CCan12GetMediaInfoEv",
+      "_ZN4CCan12GetRadioInfoEv"
+    ]
+  },
+  {
+    "addr": "0x1f2bdc",
+    "name": "CCanToyotaTs::SendSrcInfo",
+    "symbols": [
+      "_ZN12CCanToyotaTs11SendSrcInfoEv"
+    ],
+    "source": "abi/source_packets.cpp",
+    "return": "unsigned int",
+    "types": [
+      "void*"
+    ],
+    "output": "evidence/typed-source-senders/1f2bdc.c",
+    "output_sha256": "c211c0113ed235170989e951a085dd78973984f16f6aa23da351049de32e1a64",
+    "assertions": "evidence/typed-source-senders/1f2bdc.assertions",
+    "assertions_sha256": "abbeeaad496d3414a0971afa29de06f8b551e0483f3335712808e2cde9dba7d0",
+    "evidence": "evidence/source-senders.asm",
+    "assembly_corrections": [
+      "Recreate contiguous scratch storage using the original stack offsets; preserve adjacent bytes during copies.",
+      "Recover one contiguous nine-byte packet from the original memset length; register saves are overwritten before use, and the final word has only its low byte in the packet.",
+      "Use int8_t for recovered signed-byte arithmetic/branches (LDRSB/SXTB); byte stores retain the same low eight bits."
+    ],
+    "dependencies": [
+      "_Z13Can_GetUIModev",
+      "_ZN12CCanToyotaTs11SendPhoneNoEv",
+      "_ZN12CCanToyotaTs13SendPhoneNameEv",
+      "_ZN4CCan12GetMediaInfoEv",
+      "_ZN4CCan12GetRadioInfoEv",
+      "_ZN4CCan9GetBtInfoEv"
+    ]
+  }
+]

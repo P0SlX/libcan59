@@ -1,0 +1,1279 @@
+[
+  {
+    "index": "69",
+    "table_vma": "0x253340",
+    "name": "ToyotaGetTripPerMin",
+    "signature": "(Lcom/lgb/canmodule/CanDataInfo$ToyotaConsumpPerMin;Lcom/lgb/canmodule/CanDataInfo$ToyotaConsumpCurrent;Lcom/lgb/canmodule/CanDataInfo$ToyotaConsump15Min;)V",
+    "pointer": "0xd07b9",
+    "addr": "0xd07b8",
+    "thumb": "True",
+    "symbols": [
+      "ToyotaGetTripPerMin"
+    ],
+    "dependencies": [
+      "_ZN11CJNIHandler11SetIntFieldEPKci",
+      "_ZN11CJNIHandler13InitDataClassEP7_JNIEnvP8_jobjectPKc",
+      "_ZN11CJNIHandler16SetIntArrayFieldEPKcPii"
+    ],
+    "return": "void",
+    "arguments": [
+      {
+        "type": "void*",
+        "jni_type": "jobject",
+        "name": "arg0",
+        "signature": "Lcom/lgb/canmodule/CanDataInfo$ToyotaConsumpPerMin;"
+      },
+      {
+        "type": "void*",
+        "jni_type": "jobject",
+        "name": "arg1",
+        "signature": "Lcom/lgb/canmodule/CanDataInfo$ToyotaConsumpCurrent;"
+      },
+      {
+        "type": "void*",
+        "jni_type": "jobject",
+        "name": "arg2",
+        "signature": "Lcom/lgb/canmodule/CanDataInfo$ToyotaConsump15Min;"
+      }
+    ],
+    "source": "abi/trip_warning_getters.cpp",
+    "returncode": 0,
+    "error": null,
+    "output": "evidence/typed-trip-warning-getters/d07b8.c",
+    "assertions": "evidence/typed-trip-warning-getters/batch.assertions",
+    "assertions_sha256": "0fdec60ba429665345f440b7d74d093b2fcd501d79144336e8d67eead50fab5f",
+    "output_sha256": "1095d6c5e795d2fa0e21b8e6b787255e472f4351aa90a4e9b1e60ea7ca815628",
+    "json_output": "evidence/typed-trip-warning-getters/batch.json",
+    "json_sha256": "6bc9087a7d85673128beec0003705b7d8616ac7cdf136a30d5db6ce83ff7212c",
+    "caches": [
+      "0x25ae98",
+      "0x25afb8",
+      "0x25afe4",
+      "0x25b234",
+      "0x25b254",
+      "0x25b260",
+      "0x25b290",
+      "0x25b2b4",
+      "0x25b2c8",
+      "0x25b364",
+      "0x25b394"
+    ],
+    "evidence": "evidence/trip-warning-getters.asm",
+    "assembly_corrections": [
+      "Use the shared dataHandler and original nativeCache slot identities; preserve cached pointer selection, scalar/array field order and interleaved update clears."
+    ]
+  },
+  {
+    "index": "70",
+    "table_vma": "0x25334c",
+    "name": "ToyotaGetTripHistory",
+    "signature": "(Lcom/lgb/canmodule/CanDataInfo$ToyotaConsumpTrip;)V",
+    "pointer": "0xd09ad",
+    "addr": "0xd09ac",
+    "thumb": "True",
+    "symbols": [
+      "ToyotaGetTripHistory"
+    ],
+    "dependencies": [
+      "_ZN11CJNIHandler11SetIntFieldEPKci",
+      "_ZN11CJNIHandler13InitDataClassEP7_JNIEnvP8_jobjectPKc",
+      "_ZN11CJNIHandler16SetIntArrayFieldEPKcPii"
+    ],
+    "return": "void",
+    "arguments": [
+      {
+        "type": "void*",
+        "jni_type": "jobject",
+        "name": "arg0",
+        "signature": "Lcom/lgb/canmodule/CanDataInfo$ToyotaConsumpTrip;"
+      }
+    ],
+    "source": "abi/trip_warning_getters.cpp",
+    "returncode": 0,
+    "error": null,
+    "output": "evidence/typed-trip-warning-getters/d09ac.c",
+    "assertions": "evidence/typed-trip-warning-getters/batch.assertions",
+    "assertions_sha256": "0fdec60ba429665345f440b7d74d093b2fcd501d79144336e8d67eead50fab5f",
+    "output_sha256": "a40cd736d5f2f9f5feedd6ebd080a6941e26fd3d7600cf808731b997d1e6cdd4",
+    "json_output": "evidence/typed-trip-warning-getters/batch.json",
+    "json_sha256": "6bc9087a7d85673128beec0003705b7d8616ac7cdf136a30d5db6ce83ff7212c",
+    "caches": [
+      "0x25ae98",
+      "0x25afb8",
+      "0x25afe4",
+      "0x25b234",
+      "0x25b254",
+      "0x25b260",
+      "0x25b290",
+      "0x25b2b4",
+      "0x25b2c8",
+      "0x25b364",
+      "0x25b394"
+    ],
+    "evidence": "evidence/trip-warning-getters.asm",
+    "assembly_corrections": [
+      "Use the shared dataHandler and original nativeCache slot identities; preserve cached pointer selection, scalar/array field order and interleaved update clears."
+    ]
+  },
+  {
+    "index": "85",
+    "table_vma": "0x253400",
+    "name": "HondaDAGetConsumpCurrnt",
+    "signature": "(Lcom/lgb/canmodule/CanDataInfo$HondaYLLCData_1;)V",
+    "pointer": "0xd16dd",
+    "addr": "0xd16dc",
+    "thumb": "True",
+    "symbols": [
+      "HondaDAGetConsumpCurrnt"
+    ],
+    "dependencies": [
+      "_ZN11CJNIHandler11SetIntFieldEPKci",
+      "_ZN11CJNIHandler13InitDataClassEP7_JNIEnvP8_jobjectPKc"
+    ],
+    "return": "void",
+    "arguments": [
+      {
+        "type": "void*",
+        "jni_type": "jobject",
+        "name": "arg0",
+        "signature": "Lcom/lgb/canmodule/CanDataInfo$HondaYLLCData_1;"
+      }
+    ],
+    "source": "abi/trip_warning_getters.cpp",
+    "returncode": 0,
+    "error": null,
+    "output": "evidence/typed-trip-warning-getters/d16dc.c",
+    "assertions": "evidence/typed-trip-warning-getters/batch.assertions",
+    "assertions_sha256": "0fdec60ba429665345f440b7d74d093b2fcd501d79144336e8d67eead50fab5f",
+    "output_sha256": "8de789243d6c34cee8b5cf11fa771fd29d93e4bb2748b8f7bd4bdfbeff12ef48",
+    "json_output": "evidence/typed-trip-warning-getters/batch.json",
+    "json_sha256": "6bc9087a7d85673128beec0003705b7d8616ac7cdf136a30d5db6ce83ff7212c",
+    "caches": [
+      "0x25aea0",
+      "0x25aeac",
+      "0x25aec8",
+      "0x25af84",
+      "0x25af98",
+      "0x25b1a0",
+      "0x25b1d8"
+    ],
+    "evidence": "evidence/trip-warning-getters.asm",
+    "assembly_corrections": [
+      "Use the shared dataHandler and original nativeCache slot identities; preserve cached pointer selection, scalar/array field order and interleaved update clears."
+    ]
+  },
+  {
+    "index": "86",
+    "table_vma": "0x25340c",
+    "name": "HondaDAGetConsumpHistory",
+    "signature": "(Lcom/lgb/canmodule/CanDataInfo$HondaYLLCData_2;)V",
+    "pointer": "0xd1829",
+    "addr": "0xd1828",
+    "thumb": "True",
+    "symbols": [
+      "HondaDAGetConsumpHistory"
+    ],
+    "dependencies": [
+      "_ZN11CJNIHandler11SetIntFieldEPKci",
+      "_ZN11CJNIHandler13InitDataClassEP7_JNIEnvP8_jobjectPKc"
+    ],
+    "return": "void",
+    "arguments": [
+      {
+        "type": "void*",
+        "jni_type": "jobject",
+        "name": "arg0",
+        "signature": "Lcom/lgb/canmodule/CanDataInfo$HondaYLLCData_2;"
+      }
+    ],
+    "source": "abi/trip_warning_getters.cpp",
+    "returncode": 0,
+    "error": null,
+    "output": "evidence/typed-trip-warning-getters/d1828.c",
+    "assertions": "evidence/typed-trip-warning-getters/batch.assertions",
+    "assertions_sha256": "0fdec60ba429665345f440b7d74d093b2fcd501d79144336e8d67eead50fab5f",
+    "output_sha256": "3f3ae3152f649460fd0a44bae5de558c0e2786d92c537a9c190887cdade475c5",
+    "json_output": "evidence/typed-trip-warning-getters/batch.json",
+    "json_sha256": "6bc9087a7d85673128beec0003705b7d8616ac7cdf136a30d5db6ce83ff7212c",
+    "caches": [
+      "0x25aea0",
+      "0x25aeac",
+      "0x25aec8",
+      "0x25af84",
+      "0x25af98",
+      "0x25b1a0",
+      "0x25b1d8"
+    ],
+    "evidence": "evidence/trip-warning-getters.asm",
+    "assembly_corrections": [
+      "Use the shared dataHandler and original nativeCache slot identities; preserve cached pointer selection, scalar/array field order and interleaved update clears."
+    ]
+  },
+  {
+    "index": "91",
+    "table_vma": "0x253448",
+    "name": "HondaDAGetConsump",
+    "signature": "(Lcom/lgb/canmodule/CanDataInfo$HondaYLLCData_1;Lcom/lgb/canmodule/CanDataInfo$HondaYLLCData_2;)V",
+    "pointer": "0xd1ac5",
+    "addr": "0xd1ac4",
+    "thumb": "True",
+    "symbols": [
+      "HondaDAGetConsump"
+    ],
+    "dependencies": [
+      "_ZN11CJNIHandler11SetIntFieldEPKci",
+      "_ZN11CJNIHandler13InitDataClassEP7_JNIEnvP8_jobjectPKc"
+    ],
+    "return": "void",
+    "arguments": [
+      {
+        "type": "void*",
+        "jni_type": "jobject",
+        "name": "arg0",
+        "signature": "Lcom/lgb/canmodule/CanDataInfo$HondaYLLCData_1;"
+      },
+      {
+        "type": "void*",
+        "jni_type": "jobject",
+        "name": "arg1",
+        "signature": "Lcom/lgb/canmodule/CanDataInfo$HondaYLLCData_2;"
+      }
+    ],
+    "source": "abi/trip_warning_getters.cpp",
+    "returncode": 0,
+    "error": null,
+    "output": "evidence/typed-trip-warning-getters/d1ac4.c",
+    "assertions": "evidence/typed-trip-warning-getters/batch.assertions",
+    "assertions_sha256": "0fdec60ba429665345f440b7d74d093b2fcd501d79144336e8d67eead50fab5f",
+    "output_sha256": "11fecc6388693d6f4287ece48fa08a87c87733da52f33d46a352375808e6bbeb",
+    "json_output": "evidence/typed-trip-warning-getters/batch.json",
+    "json_sha256": "6bc9087a7d85673128beec0003705b7d8616ac7cdf136a30d5db6ce83ff7212c",
+    "caches": [
+      "0x25aea0",
+      "0x25aeac",
+      "0x25aec8",
+      "0x25af84",
+      "0x25af98",
+      "0x25b1a0",
+      "0x25b1d8"
+    ],
+    "evidence": "evidence/trip-warning-getters.asm",
+    "assembly_corrections": [
+      "Use the shared dataHandler and original nativeCache slot identities; preserve cached pointer selection, scalar/array field order and interleaved update clears."
+    ]
+  },
+  {
+    "index": "101",
+    "table_vma": "0x2534c0",
+    "name": "GMGetWarnVoice",
+    "signature": "(Lcom/lgb/canmodule/CanDataInfo$GM_WarnVoice;)V",
+    "pointer": "0xd2d8d",
+    "addr": "0xd2d8c",
+    "thumb": "True",
+    "symbols": [
+      "GMGetWarnVoice"
+    ],
+    "dependencies": [
+      "_ZN11CJNIHandler11SetIntFieldEPKci",
+      "_ZN11CJNIHandler13InitDataClassEP7_JNIEnvP8_jobjectPKc"
+    ],
+    "return": "void",
+    "arguments": [
+      {
+        "type": "void*",
+        "jni_type": "jobject",
+        "name": "arg0",
+        "signature": "Lcom/lgb/canmodule/CanDataInfo$GM_WarnVoice;"
+      }
+    ],
+    "source": "abi/trip_warning_getters.cpp",
+    "returncode": 0,
+    "error": null,
+    "output": "evidence/typed-trip-warning-getters/d2d8c.c",
+    "assertions": "evidence/typed-trip-warning-getters/batch.assertions",
+    "assertions_sha256": "0fdec60ba429665345f440b7d74d093b2fcd501d79144336e8d67eead50fab5f",
+    "output_sha256": "9bf60c2e430a58dee9f86e41cc910792b8e20db6b7e4615f50b7ec9533cbe4d2",
+    "json_output": "evidence/typed-trip-warning-getters/batch.json",
+    "json_sha256": "6bc9087a7d85673128beec0003705b7d8616ac7cdf136a30d5db6ce83ff7212c",
+    "caches": [
+      "0x25aea8",
+      "0x25b0ec"
+    ],
+    "evidence": "evidence/trip-warning-getters.asm",
+    "assembly_corrections": [
+      "Use the shared dataHandler and original nativeCache slot identities; preserve cached pointer selection, scalar/array field order and interleaved update clears."
+    ]
+  },
+  {
+    "index": "135",
+    "table_vma": "0x253658",
+    "name": "PSAGetWarn",
+    "signature": "(Lcom/lgb/canmodule/CanDataInfo$PeugWarnInfo;)V",
+    "pointer": "0xd4655",
+    "addr": "0xd4654",
+    "thumb": "True",
+    "symbols": [
+      "PSAGetWarn"
+    ],
+    "dependencies": [
+      "_ZN11CJNIHandler11SetIntFieldEPKci",
+      "_ZN11CJNIHandler13InitDataClassEP7_JNIEnvP8_jobjectPKc",
+      "_ZN11CJNIHandler16SetIntArrayFieldEPKcPii"
+    ],
+    "return": "void",
+    "arguments": [
+      {
+        "type": "void*",
+        "jni_type": "jobject",
+        "name": "arg0",
+        "signature": "Lcom/lgb/canmodule/CanDataInfo$PeugWarnInfo;"
+      }
+    ],
+    "source": "abi/trip_warning_getters.cpp",
+    "returncode": 0,
+    "error": null,
+    "output": "evidence/typed-trip-warning-getters/d4654.c",
+    "assertions": "evidence/typed-trip-warning-getters/batch.assertions",
+    "assertions_sha256": "0fdec60ba429665345f440b7d74d093b2fcd501d79144336e8d67eead50fab5f",
+    "output_sha256": "99b355b088e034f942b86fc6620fdcbfa9a495279efc661ae32edf456014e53c",
+    "json_output": "evidence/typed-trip-warning-getters/batch.json",
+    "json_sha256": "6bc9087a7d85673128beec0003705b7d8616ac7cdf136a30d5db6ce83ff7212c",
+    "caches": [
+      "0x25aeb0",
+      "0x25afe0"
+    ],
+    "evidence": "evidence/trip-warning-getters.asm",
+    "assembly_corrections": [
+      "Use the shared dataHandler and original nativeCache slot identities; preserve cached pointer selection, scalar/array field order and interleaved update clears."
+    ]
+  },
+  {
+    "index": "174",
+    "table_vma": "0x25382c",
+    "name": "FordGetWarn",
+    "signature": "(Lcom/lgb/canmodule/CanDataInfo$FordWarn;)V",
+    "pointer": "0xd6345",
+    "addr": "0xd6344",
+    "thumb": "True",
+    "symbols": [
+      "FordGetWarn"
+    ],
+    "dependencies": [
+      "_ZN11CJNIHandler11SetIntFieldEPKci",
+      "_ZN11CJNIHandler13InitDataClassEP7_JNIEnvP8_jobjectPKc",
+      "_ZN11CJNIHandler16SetIntArrayFieldEPKcPii"
+    ],
+    "return": "void",
+    "arguments": [
+      {
+        "type": "void*",
+        "jni_type": "jobject",
+        "name": "arg0",
+        "signature": "Lcom/lgb/canmodule/CanDataInfo$FordWarn;"
+      }
+    ],
+    "source": "abi/trip_warning_getters.cpp",
+    "returncode": 0,
+    "error": null,
+    "output": "evidence/typed-trip-warning-getters/d6344.c",
+    "assertions": "evidence/typed-trip-warning-getters/batch.assertions",
+    "assertions_sha256": "0fdec60ba429665345f440b7d74d093b2fcd501d79144336e8d67eead50fab5f",
+    "output_sha256": "92b7de490b67a9f54ef6257b84755c04bddf9f0b17030072b640352e8d157d81",
+    "json_output": "evidence/typed-trip-warning-getters/batch.json",
+    "json_sha256": "6bc9087a7d85673128beec0003705b7d8616ac7cdf136a30d5db6ce83ff7212c",
+    "caches": [
+      "0x25aeb8"
+    ],
+    "evidence": "evidence/trip-warning-getters.asm",
+    "assembly_corrections": [
+      "Use the shared dataHandler and original nativeCache slot identities; preserve cached pointer selection, scalar/array field order and interleaved update clears."
+    ]
+  },
+  {
+    "index": "271",
+    "table_vma": "0x253cb8",
+    "name": "JLGetWarn",
+    "signature": "(Lcom/lgb/canmodule/CanDataInfo$JL_WARN_ENTER;)V",
+    "pointer": "0xdb21d",
+    "addr": "0xdb21c",
+    "thumb": "True",
+    "symbols": [
+      "JLGetWarn"
+    ],
+    "dependencies": [
+      "_ZN11CJNIHandler11SetIntFieldEPKci",
+      "_ZN11CJNIHandler13InitDataClassEP7_JNIEnvP8_jobjectPKc"
+    ],
+    "return": "void",
+    "arguments": [
+      {
+        "type": "void*",
+        "jni_type": "jobject",
+        "name": "arg0",
+        "signature": "Lcom/lgb/canmodule/CanDataInfo$JL_WARN_ENTER;"
+      }
+    ],
+    "source": "abi/trip_warning_getters.cpp",
+    "returncode": 0,
+    "error": null,
+    "output": "evidence/typed-trip-warning-getters/db21c.c",
+    "assertions": "evidence/typed-trip-warning-getters/batch.assertions",
+    "assertions_sha256": "0fdec60ba429665345f440b7d74d093b2fcd501d79144336e8d67eead50fab5f",
+    "output_sha256": "6eef7b7ccda7d0ceee0d6b311b11afefa0ef4466343e7e1551c2b456f0531dba",
+    "json_output": "evidence/typed-trip-warning-getters/batch.json",
+    "json_sha256": "6bc9087a7d85673128beec0003705b7d8616ac7cdf136a30d5db6ce83ff7212c",
+    "caches": [
+      "0x25af10"
+    ],
+    "evidence": "evidence/trip-warning-getters.asm",
+    "assembly_corrections": [
+      "Use the shared dataHandler and original nativeCache slot identities; preserve cached pointer selection, scalar/array field order and interleaved update clears."
+    ]
+  },
+  {
+    "index": "350",
+    "table_vma": "0x25406c",
+    "name": "MzdCx4GetAveOilHis",
+    "signature": "(Lcom/lgb/canmodule/CanDataInfo$Cx4_Ave_Oil_His;)V",
+    "pointer": "0xdf2c1",
+    "addr": "0xdf2c0",
+    "thumb": "True",
+    "symbols": [
+      "MzdCx4GetAveOilHis"
+    ],
+    "dependencies": [
+      "_ZN11CJNIHandler11SetIntFieldEPKci",
+      "_ZN11CJNIHandler13InitDataClassEP7_JNIEnvP8_jobjectPKc",
+      "_ZN11CJNIHandler16SetIntArrayFieldEPKcPii"
+    ],
+    "return": "void",
+    "arguments": [
+      {
+        "type": "void*",
+        "jni_type": "jobject",
+        "name": "arg0",
+        "signature": "Lcom/lgb/canmodule/CanDataInfo$Cx4_Ave_Oil_His;"
+      }
+    ],
+    "source": "abi/trip_warning_getters.cpp",
+    "returncode": 0,
+    "error": null,
+    "output": "evidence/typed-trip-warning-getters/df2c0.c",
+    "assertions": "evidence/typed-trip-warning-getters/batch.assertions",
+    "assertions_sha256": "0fdec60ba429665345f440b7d74d093b2fcd501d79144336e8d67eead50fab5f",
+    "output_sha256": "008e3244b39908d0aba21a0ec46115c27274f8159086fc3c9ae5c2251b19179a",
+    "json_output": "evidence/typed-trip-warning-getters/batch.json",
+    "json_sha256": "6bc9087a7d85673128beec0003705b7d8616ac7cdf136a30d5db6ce83ff7212c",
+    "caches": [
+      "0x25af48",
+      "0x25b168",
+      "0x25b178"
+    ],
+    "evidence": "evidence/trip-warning-getters.asm",
+    "assembly_corrections": [
+      "Use the shared dataHandler and original nativeCache slot identities; preserve cached pointer selection, scalar/array field order and interleaved update clears."
+    ]
+  },
+  {
+    "index": "351",
+    "table_vma": "0x254078",
+    "name": "MzdCx4GetMineOilInfo",
+    "signature": "(Lcom/lgb/canmodule/CanDataInfo$Cx4_Min_Oil_Info;)V",
+    "pointer": "0xdf365",
+    "addr": "0xdf364",
+    "thumb": "True",
+    "symbols": [
+      "MzdCx4GetMineOilInfo"
+    ],
+    "dependencies": [
+      "_ZN11CJNIHandler11SetIntFieldEPKci",
+      "_ZN11CJNIHandler13InitDataClassEP7_JNIEnvP8_jobjectPKc",
+      "_ZN11CJNIHandler16SetIntArrayFieldEPKcPii"
+    ],
+    "return": "void",
+    "arguments": [
+      {
+        "type": "void*",
+        "jni_type": "jobject",
+        "name": "arg0",
+        "signature": "Lcom/lgb/canmodule/CanDataInfo$Cx4_Min_Oil_Info;"
+      }
+    ],
+    "source": "abi/trip_warning_getters.cpp",
+    "returncode": 0,
+    "error": null,
+    "output": "evidence/typed-trip-warning-getters/df364.c",
+    "assertions": "evidence/typed-trip-warning-getters/batch.assertions",
+    "assertions_sha256": "0fdec60ba429665345f440b7d74d093b2fcd501d79144336e8d67eead50fab5f",
+    "output_sha256": "e3fca1f179ff8d0767155312ecfbd5a495d34247395a5acddd83c02c3b663043",
+    "json_output": "evidence/typed-trip-warning-getters/batch.json",
+    "json_sha256": "6bc9087a7d85673128beec0003705b7d8616ac7cdf136a30d5db6ce83ff7212c",
+    "caches": [
+      "0x25af48",
+      "0x25b168",
+      "0x25b178"
+    ],
+    "evidence": "evidence/trip-warning-getters.asm",
+    "assembly_corrections": [
+      "Use the shared dataHandler and original nativeCache slot identities; preserve cached pointer selection, scalar/array field order and interleaved update clears."
+    ]
+  },
+  {
+    "index": "539",
+    "table_vma": "0x254948",
+    "name": "ChrOthGetCurFuel",
+    "signature": "(Lcom/lgb/canmodule/CanDataInfo$ChrOthConsumpRang;Lcom/lgb/canmodule/CanDataInfo$ChrOthConsumpCur;)V",
+    "pointer": "0xe6175",
+    "addr": "0xe6174",
+    "thumb": "True",
+    "symbols": [
+      "ChrOthGetCurFuel"
+    ],
+    "dependencies": [
+      "_ZN11CJNIHandler11SetIntFieldEPKci",
+      "_ZN11CJNIHandler13InitDataClassEP7_JNIEnvP8_jobjectPKc",
+      "_ZN11CJNIHandler16SetIntArrayFieldEPKcPii"
+    ],
+    "return": "void",
+    "arguments": [
+      {
+        "type": "void*",
+        "jni_type": "jobject",
+        "name": "arg0",
+        "signature": "Lcom/lgb/canmodule/CanDataInfo$ChrOthConsumpRang;"
+      },
+      {
+        "type": "void*",
+        "jni_type": "jobject",
+        "name": "arg1",
+        "signature": "Lcom/lgb/canmodule/CanDataInfo$ChrOthConsumpCur;"
+      }
+    ],
+    "source": "abi/trip_warning_getters.cpp",
+    "returncode": 0,
+    "error": null,
+    "output": "evidence/typed-trip-warning-getters/e6174.c",
+    "assertions": "evidence/typed-trip-warning-getters/batch.assertions",
+    "assertions_sha256": "0fdec60ba429665345f440b7d74d093b2fcd501d79144336e8d67eead50fab5f",
+    "output_sha256": "43fe01744540d52bc41d7eb22a3e79bcdb7bdeb9408bdd5a2809a5e1ec1194ca",
+    "json_output": "evidence/typed-trip-warning-getters/batch.json",
+    "json_sha256": "6bc9087a7d85673128beec0003705b7d8616ac7cdf136a30d5db6ce83ff7212c",
+    "caches": [
+      "0x25aee8"
+    ],
+    "evidence": "evidence/trip-warning-getters.asm",
+    "assembly_corrections": [
+      "Use the shared dataHandler and original nativeCache slot identities; preserve cached pointer selection, scalar/array field order and interleaved update clears."
+    ]
+  },
+  {
+    "index": "540",
+    "table_vma": "0x254954",
+    "name": "ChrOthGetTripAFuel",
+    "signature": "(Lcom/lgb/canmodule/CanDataInfo$ChrOthTripAConsump;Lcom/lgb/canmodule/CanDataInfo$ChrOthTripASpeed;Lcom/lgb/canmodule/CanDataInfo$ChrOthTripARange;Lcom/lgb/canmodule/CanDataInfo$ChrOthTripATime;)V",
+    "pointer": "0xe624d",
+    "addr": "0xe624c",
+    "thumb": "True",
+    "symbols": [
+      "ChrOthGetTripAFuel"
+    ],
+    "dependencies": [
+      "_ZN11CJNIHandler11SetIntFieldEPKci",
+      "_ZN11CJNIHandler13InitDataClassEP7_JNIEnvP8_jobjectPKc",
+      "_ZN11CJNIHandler16SetIntArrayFieldEPKcPii"
+    ],
+    "return": "void",
+    "arguments": [
+      {
+        "type": "void*",
+        "jni_type": "jobject",
+        "name": "arg0",
+        "signature": "Lcom/lgb/canmodule/CanDataInfo$ChrOthTripAConsump;"
+      },
+      {
+        "type": "void*",
+        "jni_type": "jobject",
+        "name": "arg1",
+        "signature": "Lcom/lgb/canmodule/CanDataInfo$ChrOthTripASpeed;"
+      },
+      {
+        "type": "void*",
+        "jni_type": "jobject",
+        "name": "arg2",
+        "signature": "Lcom/lgb/canmodule/CanDataInfo$ChrOthTripARange;"
+      },
+      {
+        "type": "void*",
+        "jni_type": "jobject",
+        "name": "arg3",
+        "signature": "Lcom/lgb/canmodule/CanDataInfo$ChrOthTripATime;"
+      }
+    ],
+    "source": "abi/trip_warning_getters.cpp",
+    "returncode": 0,
+    "error": null,
+    "output": "evidence/typed-trip-warning-getters/e624c.c",
+    "assertions": "evidence/typed-trip-warning-getters/batch.assertions",
+    "assertions_sha256": "0fdec60ba429665345f440b7d74d093b2fcd501d79144336e8d67eead50fab5f",
+    "output_sha256": "d1ccbf9f4a5d19541561999fc66a11509c515e5d9e53d158ec148cd781c9347a",
+    "json_output": "evidence/typed-trip-warning-getters/batch.json",
+    "json_sha256": "6bc9087a7d85673128beec0003705b7d8616ac7cdf136a30d5db6ce83ff7212c",
+    "caches": [
+      "0x25aee8"
+    ],
+    "evidence": "evidence/trip-warning-getters.asm",
+    "assembly_corrections": [
+      "Use the shared dataHandler and original nativeCache slot identities; preserve cached pointer selection, scalar/array field order and interleaved update clears."
+    ]
+  },
+  {
+    "index": "541",
+    "table_vma": "0x254960",
+    "name": "ChrOthGetTripBFuel",
+    "signature": "(Lcom/lgb/canmodule/CanDataInfo$ChrOthTripBConsump;Lcom/lgb/canmodule/CanDataInfo$ChrOthTripBSpeed;Lcom/lgb/canmodule/CanDataInfo$ChrOthTripBRange;Lcom/lgb/canmodule/CanDataInfo$ChrOthTripBTime;)V",
+    "pointer": "0xe63f1",
+    "addr": "0xe63f0",
+    "thumb": "True",
+    "symbols": [
+      "ChrOthGetTripBFuel"
+    ],
+    "dependencies": [
+      "_ZN11CJNIHandler11SetIntFieldEPKci",
+      "_ZN11CJNIHandler13InitDataClassEP7_JNIEnvP8_jobjectPKc",
+      "_ZN11CJNIHandler16SetIntArrayFieldEPKcPii"
+    ],
+    "return": "void",
+    "arguments": [
+      {
+        "type": "void*",
+        "jni_type": "jobject",
+        "name": "arg0",
+        "signature": "Lcom/lgb/canmodule/CanDataInfo$ChrOthTripBConsump;"
+      },
+      {
+        "type": "void*",
+        "jni_type": "jobject",
+        "name": "arg1",
+        "signature": "Lcom/lgb/canmodule/CanDataInfo$ChrOthTripBSpeed;"
+      },
+      {
+        "type": "void*",
+        "jni_type": "jobject",
+        "name": "arg2",
+        "signature": "Lcom/lgb/canmodule/CanDataInfo$ChrOthTripBRange;"
+      },
+      {
+        "type": "void*",
+        "jni_type": "jobject",
+        "name": "arg3",
+        "signature": "Lcom/lgb/canmodule/CanDataInfo$ChrOthTripBTime;"
+      }
+    ],
+    "source": "abi/trip_warning_getters.cpp",
+    "returncode": 0,
+    "error": null,
+    "output": "evidence/typed-trip-warning-getters/e63f0.c",
+    "assertions": "evidence/typed-trip-warning-getters/batch.assertions",
+    "assertions_sha256": "0fdec60ba429665345f440b7d74d093b2fcd501d79144336e8d67eead50fab5f",
+    "output_sha256": "54cfe8923a0f906c6d97a001cf9bdb221e402671a600b124a5876ab14895d633",
+    "json_output": "evidence/typed-trip-warning-getters/batch.json",
+    "json_sha256": "6bc9087a7d85673128beec0003705b7d8616ac7cdf136a30d5db6ce83ff7212c",
+    "caches": [
+      "0x25aee8"
+    ],
+    "evidence": "evidence/trip-warning-getters.asm",
+    "assembly_corrections": [
+      "Use the shared dataHandler and original nativeCache slot identities; preserve cached pointer selection, scalar/array field order and interleaved update clears."
+    ]
+  },
+  {
+    "index": "707",
+    "table_vma": "0x255128",
+    "name": "GolfWcGetVehicleWarn",
+    "signature": "(Lcom/lgb/canmodule/CanDataInfo$GolfWcVehicleWarn;)V",
+    "pointer": "0xecb95",
+    "addr": "0xecb94",
+    "thumb": "True",
+    "symbols": [
+      "GolfWcGetVehicleWarn"
+    ],
+    "dependencies": [
+      "_ZN11CJNIHandler11SetIntFieldEPKci",
+      "_ZN11CJNIHandler13InitDataClassEP7_JNIEnvP8_jobjectPKc",
+      "_ZN11CJNIHandler16SetIntArrayFieldEPKcPii"
+    ],
+    "return": "void",
+    "arguments": [
+      {
+        "type": "void*",
+        "jni_type": "jobject",
+        "name": "arg0",
+        "signature": "Lcom/lgb/canmodule/CanDataInfo$GolfWcVehicleWarn;"
+      }
+    ],
+    "source": "abi/trip_warning_getters.cpp",
+    "returncode": 0,
+    "error": null,
+    "output": "evidence/typed-trip-warning-getters/ecb94.c",
+    "assertions": "evidence/typed-trip-warning-getters/batch.assertions",
+    "assertions_sha256": "0fdec60ba429665345f440b7d74d093b2fcd501d79144336e8d67eead50fab5f",
+    "output_sha256": "07f32854fcb6474ff0677ae629f3f28a954a4b4059da225b908326885a065579",
+    "json_output": "evidence/typed-trip-warning-getters/batch.json",
+    "json_sha256": "6bc9087a7d85673128beec0003705b7d8616ac7cdf136a30d5db6ce83ff7212c",
+    "caches": [
+      "0x25b014"
+    ],
+    "evidence": "evidence/trip-warning-getters.asm",
+    "assembly_corrections": [
+      "Use the shared dataHandler and original nativeCache slot identities; preserve cached pointer selection, scalar/array field order and interleaved update clears."
+    ]
+  },
+  {
+    "index": "708",
+    "table_vma": "0x255134",
+    "name": "GolfWcGetStartStopWarn",
+    "signature": "(Lcom/lgb/canmodule/CanDataInfo$GolfWcStartStopWarn;)V",
+    "pointer": "0xecc0d",
+    "addr": "0xecc0c",
+    "thumb": "True",
+    "symbols": [
+      "GolfWcGetStartStopWarn"
+    ],
+    "dependencies": [
+      "_ZN11CJNIHandler11SetIntFieldEPKci",
+      "_ZN11CJNIHandler13InitDataClassEP7_JNIEnvP8_jobjectPKc",
+      "_ZN11CJNIHandler16SetIntArrayFieldEPKcPii"
+    ],
+    "return": "void",
+    "arguments": [
+      {
+        "type": "void*",
+        "jni_type": "jobject",
+        "name": "arg0",
+        "signature": "Lcom/lgb/canmodule/CanDataInfo$GolfWcStartStopWarn;"
+      }
+    ],
+    "source": "abi/trip_warning_getters.cpp",
+    "returncode": 0,
+    "error": null,
+    "output": "evidence/typed-trip-warning-getters/ecc0c.c",
+    "assertions": "evidence/typed-trip-warning-getters/batch.assertions",
+    "assertions_sha256": "0fdec60ba429665345f440b7d74d093b2fcd501d79144336e8d67eead50fab5f",
+    "output_sha256": "c6696b58ce029c6ea0c924b47db268c2f8828197c19a3e813f8e59958de4a929",
+    "json_output": "evidence/typed-trip-warning-getters/batch.json",
+    "json_sha256": "6bc9087a7d85673128beec0003705b7d8616ac7cdf136a30d5db6ce83ff7212c",
+    "caches": [
+      "0x25b014"
+    ],
+    "evidence": "evidence/trip-warning-getters.asm",
+    "assembly_corrections": [
+      "Use the shared dataHandler and original nativeCache slot identities; preserve cached pointer selection, scalar/array field order and interleaved update clears."
+    ]
+  },
+  {
+    "index": "709",
+    "table_vma": "0x255140",
+    "name": "GolfWcGetConvConWarn",
+    "signature": "(Lcom/lgb/canmodule/CanDataInfo$GolfWcConvConWarn;)V",
+    "pointer": "0xecc8d",
+    "addr": "0xecc8c",
+    "thumb": "True",
+    "symbols": [
+      "GolfWcGetConvConWarn"
+    ],
+    "dependencies": [
+      "_ZN11CJNIHandler11SetIntFieldEPKci",
+      "_ZN11CJNIHandler13InitDataClassEP7_JNIEnvP8_jobjectPKc",
+      "_ZN11CJNIHandler16SetIntArrayFieldEPKcPii"
+    ],
+    "return": "void",
+    "arguments": [
+      {
+        "type": "void*",
+        "jni_type": "jobject",
+        "name": "arg0",
+        "signature": "Lcom/lgb/canmodule/CanDataInfo$GolfWcConvConWarn;"
+      }
+    ],
+    "source": "abi/trip_warning_getters.cpp",
+    "returncode": 0,
+    "error": null,
+    "output": "evidence/typed-trip-warning-getters/ecc8c.c",
+    "assertions": "evidence/typed-trip-warning-getters/batch.assertions",
+    "assertions_sha256": "0fdec60ba429665345f440b7d74d093b2fcd501d79144336e8d67eead50fab5f",
+    "output_sha256": "4454b8e444401774b072331f66229db9f7515d3f60237871ffcaa1f58d701acb",
+    "json_output": "evidence/typed-trip-warning-getters/batch.json",
+    "json_sha256": "6bc9087a7d85673128beec0003705b7d8616ac7cdf136a30d5db6ce83ff7212c",
+    "caches": [
+      "0x25b014"
+    ],
+    "evidence": "evidence/trip-warning-getters.asm",
+    "assembly_corrections": [
+      "Use the shared dataHandler and original nativeCache slot identities; preserve cached pointer selection, scalar/array field order and interleaved update clears."
+    ]
+  },
+  {
+    "index": "877",
+    "table_vma": "0x255920",
+    "name": "HondaWcGetCurYh",
+    "signature": "(Lcom/lgb/canmodule/CanDataInfo$HondaWcCurYh;)V",
+    "pointer": "0xf194d",
+    "addr": "0xf194c",
+    "thumb": "True",
+    "symbols": [
+      "HondaWcGetCurYh"
+    ],
+    "dependencies": [
+      "_ZN11CJNIHandler11SetIntFieldEPKci",
+      "_ZN11CJNIHandler13InitDataClassEP7_JNIEnvP8_jobjectPKc"
+    ],
+    "return": "void",
+    "arguments": [
+      {
+        "type": "void*",
+        "jni_type": "jobject",
+        "name": "arg0",
+        "signature": "Lcom/lgb/canmodule/CanDataInfo$HondaWcCurYh;"
+      }
+    ],
+    "source": "abi/trip_warning_getters.cpp",
+    "returncode": 0,
+    "error": null,
+    "output": "evidence/typed-trip-warning-getters/f194c.c",
+    "assertions": "evidence/typed-trip-warning-getters/batch.assertions",
+    "assertions_sha256": "0fdec60ba429665345f440b7d74d093b2fcd501d79144336e8d67eead50fab5f",
+    "output_sha256": "00965a273a8df9a5729603383b89e45935f577a72972a1aed9b64e88e572b0a3",
+    "json_output": "evidence/typed-trip-warning-getters/batch.json",
+    "json_sha256": "6bc9087a7d85673128beec0003705b7d8616ac7cdf136a30d5db6ce83ff7212c",
+    "caches": [
+      "0x25b04c",
+      "0x25b0bc",
+      "0x25b25c"
+    ],
+    "evidence": "evidence/trip-warning-getters.asm",
+    "assembly_corrections": [
+      "Use the shared dataHandler and original nativeCache slot identities; preserve cached pointer selection, scalar/array field order and interleaved update clears."
+    ]
+  },
+  {
+    "index": "878",
+    "table_vma": "0x25592c",
+    "name": "HondaWcGetHisYh",
+    "signature": "(Lcom/lgb/canmodule/CanDataInfo$HondaWcHisYh;)V",
+    "pointer": "0xf1aa5",
+    "addr": "0xf1aa4",
+    "thumb": "True",
+    "symbols": [
+      "HondaWcGetHisYh"
+    ],
+    "dependencies": [
+      "_ZN11CJNIHandler11SetIntFieldEPKci",
+      "_ZN11CJNIHandler13InitDataClassEP7_JNIEnvP8_jobjectPKc",
+      "_ZN11CJNIHandler16SetIntArrayFieldEPKcPii"
+    ],
+    "return": "void",
+    "arguments": [
+      {
+        "type": "void*",
+        "jni_type": "jobject",
+        "name": "arg0",
+        "signature": "Lcom/lgb/canmodule/CanDataInfo$HondaWcHisYh;"
+      }
+    ],
+    "source": "abi/trip_warning_getters.cpp",
+    "returncode": 0,
+    "error": null,
+    "output": "evidence/typed-trip-warning-getters/f1aa4.c",
+    "assertions": "evidence/typed-trip-warning-getters/batch.assertions",
+    "assertions_sha256": "0fdec60ba429665345f440b7d74d093b2fcd501d79144336e8d67eead50fab5f",
+    "output_sha256": "81f9960249404477e24d582d53daa5b161513355f36a717121a1b11573e695c5",
+    "json_output": "evidence/typed-trip-warning-getters/batch.json",
+    "json_sha256": "6bc9087a7d85673128beec0003705b7d8616ac7cdf136a30d5db6ce83ff7212c",
+    "caches": [
+      "0x25b04c",
+      "0x25b0bc",
+      "0x25b25c"
+    ],
+    "evidence": "evidence/trip-warning-getters.asm",
+    "assembly_corrections": [
+      "Use the shared dataHandler and original nativeCache slot identities; preserve cached pointer selection, scalar/array field order and interleaved update clears."
+    ]
+  },
+  {
+    "index": "914",
+    "table_vma": "0x255adc",
+    "name": "FordWcGetWarnInfo",
+    "signature": "(Lcom/lgb/canmodule/CanDataInfo$FordWcWarnInfo;)V",
+    "pointer": "0xf2bc9",
+    "addr": "0xf2bc8",
+    "thumb": "True",
+    "symbols": [
+      "FordWcGetWarnInfo"
+    ],
+    "dependencies": [
+      "_ZN11CJNIHandler11SetIntFieldEPKci",
+      "_ZN11CJNIHandler13InitDataClassEP7_JNIEnvP8_jobjectPKc",
+      "_ZN11CJNIHandler16SetIntArrayFieldEPKcPii"
+    ],
+    "return": "void",
+    "arguments": [
+      {
+        "type": "void*",
+        "jni_type": "jobject",
+        "name": "arg0",
+        "signature": "Lcom/lgb/canmodule/CanDataInfo$FordWcWarnInfo;"
+      }
+    ],
+    "source": "abi/trip_warning_getters.cpp",
+    "returncode": 0,
+    "error": null,
+    "output": "evidence/typed-trip-warning-getters/f2bc8.c",
+    "assertions": "evidence/typed-trip-warning-getters/batch.assertions",
+    "assertions_sha256": "0fdec60ba429665345f440b7d74d093b2fcd501d79144336e8d67eead50fab5f",
+    "output_sha256": "c6d527a9b3940ad526f296ce7a4676756c55b0921f7dfccd72413cfaca025864",
+    "json_output": "evidence/typed-trip-warning-getters/batch.json",
+    "json_sha256": "6bc9087a7d85673128beec0003705b7d8616ac7cdf136a30d5db6ce83ff7212c",
+    "caches": [
+      "0x25b050"
+    ],
+    "evidence": "evidence/trip-warning-getters.asm",
+    "assembly_corrections": [
+      "Use the shared dataHandler and original nativeCache slot identities; preserve cached pointer selection, scalar/array field order and interleaved update clears."
+    ]
+  },
+  {
+    "index": "989",
+    "table_vma": "0x255e60",
+    "name": "MzdWcGetConsumpTrip",
+    "signature": "(Lcom/lgb/canmodule/CanDataInfo$MzdWCConsumpTrip;)V",
+    "pointer": "0xf54b5",
+    "addr": "0xf54b4",
+    "thumb": "True",
+    "symbols": [
+      "MzdWcGetConsumpTrip"
+    ],
+    "dependencies": [
+      "_ZN11CJNIHandler11SetIntFieldEPKci",
+      "_ZN11CJNIHandler13InitDataClassEP7_JNIEnvP8_jobjectPKc",
+      "_ZN11CJNIHandler16SetIntArrayFieldEPKcPii"
+    ],
+    "return": "void",
+    "arguments": [
+      {
+        "type": "void*",
+        "jni_type": "jobject",
+        "name": "arg0",
+        "signature": "Lcom/lgb/canmodule/CanDataInfo$MzdWCConsumpTrip;"
+      }
+    ],
+    "source": "abi/trip_warning_getters.cpp",
+    "returncode": 0,
+    "error": null,
+    "output": "evidence/typed-trip-warning-getters/f54b4.c",
+    "assertions": "evidence/typed-trip-warning-getters/batch.assertions",
+    "assertions_sha256": "0fdec60ba429665345f440b7d74d093b2fcd501d79144336e8d67eead50fab5f",
+    "output_sha256": "377150d110d642b26f6387c018d5833b009bcbe356e71a588c8dab24447e335d",
+    "json_output": "evidence/typed-trip-warning-getters/batch.json",
+    "json_sha256": "6bc9087a7d85673128beec0003705b7d8616ac7cdf136a30d5db6ce83ff7212c",
+    "caches": [
+      "0x25b064"
+    ],
+    "evidence": "evidence/trip-warning-getters.asm",
+    "assembly_corrections": [
+      "Use the shared dataHandler and original nativeCache slot identities; preserve cached pointer selection, scalar/array field order and interleaved update clears."
+    ]
+  },
+  {
+    "index": "990",
+    "table_vma": "0x255e6c",
+    "name": "MzdWcGetConsumpPerMin",
+    "signature": "(Lcom/lgb/canmodule/CanDataInfo$MzdWCConsumpPerMin;)V",
+    "pointer": "0xf551d",
+    "addr": "0xf551c",
+    "thumb": "True",
+    "symbols": [
+      "MzdWcGetConsumpPerMin"
+    ],
+    "dependencies": [
+      "_ZN11CJNIHandler11SetIntFieldEPKci",
+      "_ZN11CJNIHandler13InitDataClassEP7_JNIEnvP8_jobjectPKc",
+      "_ZN11CJNIHandler16SetIntArrayFieldEPKcPii"
+    ],
+    "return": "void",
+    "arguments": [
+      {
+        "type": "void*",
+        "jni_type": "jobject",
+        "name": "arg0",
+        "signature": "Lcom/lgb/canmodule/CanDataInfo$MzdWCConsumpPerMin;"
+      }
+    ],
+    "source": "abi/trip_warning_getters.cpp",
+    "returncode": 0,
+    "error": null,
+    "output": "evidence/typed-trip-warning-getters/f551c.c",
+    "assertions": "evidence/typed-trip-warning-getters/batch.assertions",
+    "assertions_sha256": "0fdec60ba429665345f440b7d74d093b2fcd501d79144336e8d67eead50fab5f",
+    "output_sha256": "06fa037b2bdc259b49d535328d7dd46b1997ee06f4b33be7ca7b9a23340fa5ba",
+    "json_output": "evidence/typed-trip-warning-getters/batch.json",
+    "json_sha256": "6bc9087a7d85673128beec0003705b7d8616ac7cdf136a30d5db6ce83ff7212c",
+    "caches": [
+      "0x25b064"
+    ],
+    "evidence": "evidence/trip-warning-getters.asm",
+    "assembly_corrections": [
+      "Use the shared dataHandler and original nativeCache slot identities; preserve cached pointer selection, scalar/array field order and interleaved update clears."
+    ]
+  },
+  {
+    "index": "1003",
+    "table_vma": "0x255f08",
+    "name": "SaicDtV80GetWarn",
+    "signature": "(Lcom/lgb/canmodule/CanDataInfo$DT_V80_BMS_ERR;)V",
+    "pointer": "0xf5b21",
+    "addr": "0xf5b20",
+    "thumb": "True",
+    "symbols": [
+      "SaicDtV80GetWarn"
+    ],
+    "dependencies": [
+      "_ZN11CJNIHandler11SetIntFieldEPKci",
+      "_ZN11CJNIHandler13InitDataClassEP7_JNIEnvP8_jobjectPKc",
+      "_ZN11CJNIHandler16SetIntArrayFieldEPKcPii"
+    ],
+    "return": "void",
+    "arguments": [
+      {
+        "type": "void*",
+        "jni_type": "jobject",
+        "name": "arg0",
+        "signature": "Lcom/lgb/canmodule/CanDataInfo$DT_V80_BMS_ERR;"
+      }
+    ],
+    "source": "abi/trip_warning_getters.cpp",
+    "returncode": 0,
+    "error": null,
+    "output": "evidence/typed-trip-warning-getters/f5b20.c",
+    "assertions": "evidence/typed-trip-warning-getters/batch.assertions",
+    "assertions_sha256": "0fdec60ba429665345f440b7d74d093b2fcd501d79144336e8d67eead50fab5f",
+    "output_sha256": "56d33f21c33ec1d3870707fef7717e4e087a609758797416b4d28e452cbfacb9",
+    "json_output": "evidence/typed-trip-warning-getters/batch.json",
+    "json_sha256": "6bc9087a7d85673128beec0003705b7d8616ac7cdf136a30d5db6ce83ff7212c",
+    "caches": [
+      "0x25b06c"
+    ],
+    "evidence": "evidence/trip-warning-getters.asm",
+    "assembly_corrections": [
+      "Use the shared dataHandler and original nativeCache slot identities; preserve cached pointer selection, scalar/array field order and interleaved update clears."
+    ]
+  },
+  {
+    "index": "1302",
+    "table_vma": "0x256d0c",
+    "name": "SGMWWcGetWarnData",
+    "signature": "(Lcom/lgb/canmodule/CanDataInfo$SGMW_Wc_WarnData;)V",
+    "pointer": "0xfdf59",
+    "addr": "0xfdf58",
+    "thumb": "True",
+    "symbols": [
+      "SGMWWcGetWarnData"
+    ],
+    "dependencies": [
+      "_ZN11CJNIHandler11SetIntFieldEPKci",
+      "_ZN11CJNIHandler13InitDataClassEP7_JNIEnvP8_jobjectPKc",
+      "_ZN11CJNIHandler16SetIntArrayFieldEPKcPii"
+    ],
+    "return": "void",
+    "arguments": [
+      {
+        "type": "void*",
+        "jni_type": "jobject",
+        "name": "arg0",
+        "signature": "Lcom/lgb/canmodule/CanDataInfo$SGMW_Wc_WarnData;"
+      }
+    ],
+    "source": "abi/trip_warning_getters.cpp",
+    "returncode": 0,
+    "error": null,
+    "output": "evidence/typed-trip-warning-getters/fdf58.c",
+    "assertions": "evidence/typed-trip-warning-getters/batch.assertions",
+    "assertions_sha256": "0fdec60ba429665345f440b7d74d093b2fcd501d79144336e8d67eead50fab5f",
+    "output_sha256": "4816052c0e0141e877d334c530bfbba67da22c938b6c773ab058aea4d7e4038c",
+    "json_output": "evidence/typed-trip-warning-getters/batch.json",
+    "json_sha256": "6bc9087a7d85673128beec0003705b7d8616ac7cdf136a30d5db6ce83ff7212c",
+    "caches": [
+      "0x25b128"
+    ],
+    "evidence": "evidence/trip-warning-getters.asm",
+    "assembly_corrections": [
+      "Use the shared dataHandler and original nativeCache slot identities; preserve cached pointer selection, scalar/array field order and interleaved update clears."
+    ]
+  },
+  {
+    "index": "1332",
+    "table_vma": "0x256e74",
+    "name": "SitechDevCwGetBmsWarn",
+    "signature": "(Lcom/lgb/canmodule/CanDataInfo$SitechDev_BmsWarn;)V",
+    "pointer": "0xff1cd",
+    "addr": "0xff1cc",
+    "thumb": "True",
+    "symbols": [
+      "SitechDevCwGetBmsWarn"
+    ],
+    "dependencies": [
+      "_ZN11CJNIHandler11SetIntFieldEPKci",
+      "_ZN11CJNIHandler13InitDataClassEP7_JNIEnvP8_jobjectPKc"
+    ],
+    "return": "void",
+    "arguments": [
+      {
+        "type": "void*",
+        "jni_type": "jobject",
+        "name": "arg0",
+        "signature": "Lcom/lgb/canmodule/CanDataInfo$SitechDev_BmsWarn;"
+      }
+    ],
+    "source": "abi/trip_warning_getters.cpp",
+    "returncode": 0,
+    "error": null,
+    "output": "evidence/typed-trip-warning-getters/ff1cc.c",
+    "assertions": "evidence/typed-trip-warning-getters/batch.assertions",
+    "assertions_sha256": "0fdec60ba429665345f440b7d74d093b2fcd501d79144336e8d67eead50fab5f",
+    "output_sha256": "af17ab8be6cb23c946ab920b50dd274e2aada2b3e7f2710a8e2d4899feb9ba65",
+    "json_output": "evidence/typed-trip-warning-getters/batch.json",
+    "json_sha256": "6bc9087a7d85673128beec0003705b7d8616ac7cdf136a30d5db6ce83ff7212c",
+    "caches": [
+      "0x25b13c"
+    ],
+    "evidence": "evidence/trip-warning-getters.asm",
+    "assembly_corrections": [
+      "Use the shared dataHandler and original nativeCache slot identities; preserve cached pointer selection, scalar/array field order and interleaved update clears."
+    ]
+  },
+  {
+    "index": "1455",
+    "table_vma": "0x257438",
+    "name": "FordOldFiestaWcGetWarnData",
+    "signature": "(Lcom/lgb/canmodule/CanDataInfo$FiestaWc_WarnData;)V",
+    "pointer": "0x102cf1",
+    "addr": "0x102cf0",
+    "thumb": "True",
+    "symbols": [
+      "FordOldFiestaWcGetWarnData"
+    ],
+    "dependencies": [
+      "_ZN11CJNIHandler11SetIntFieldEPKci",
+      "_ZN11CJNIHandler13InitDataClassEP7_JNIEnvP8_jobjectPKc",
+      "_ZN11CJNIHandler16SetIntArrayFieldEPKcPii"
+    ],
+    "return": "void",
+    "arguments": [
+      {
+        "type": "void*",
+        "jni_type": "jobject",
+        "name": "arg0",
+        "signature": "Lcom/lgb/canmodule/CanDataInfo$FiestaWc_WarnData;"
+      }
+    ],
+    "source": "abi/trip_warning_getters.cpp",
+    "returncode": 0,
+    "error": null,
+    "output": "evidence/typed-trip-warning-getters/102cf0.c",
+    "assertions": "evidence/typed-trip-warning-getters/batch.assertions",
+    "assertions_sha256": "0fdec60ba429665345f440b7d74d093b2fcd501d79144336e8d67eead50fab5f",
+    "output_sha256": "d45c37bdae0711f2c09835aa8b56b44bc727dac76206b64171755e28c4eb5456",
+    "json_output": "evidence/typed-trip-warning-getters/batch.json",
+    "json_sha256": "6bc9087a7d85673128beec0003705b7d8616ac7cdf136a30d5db6ce83ff7212c",
+    "caches": [
+      "0x25b180"
+    ],
+    "evidence": "evidence/trip-warning-getters.asm",
+    "assembly_corrections": [
+      "Use the shared dataHandler and original nativeCache slot identities; preserve cached pointer selection, scalar/array field order and interleaved update clears."
+    ]
+  },
+  {
+    "index": "1748",
+    "table_vma": "0x2581f4",
+    "name": "OpelAntaraOdGetWarnInfo",
+    "signature": "(Lcom/lgb/canmodule/CanDataInfo$OpelAntaraOd_TpmsWarn;)V",
+    "pointer": "0x10b581",
+    "addr": "0x10b580",
+    "thumb": "True",
+    "symbols": [
+      "OpelAntaraOdGetWarnInfo"
+    ],
+    "dependencies": [
+      "_ZN11CJNIHandler11SetIntFieldEPKci",
+      "_ZN11CJNIHandler13InitDataClassEP7_JNIEnvP8_jobjectPKc",
+      "_ZN11CJNIHandler16SetIntArrayFieldEPKcPii"
+    ],
+    "return": "void",
+    "arguments": [
+      {
+        "type": "void*",
+        "jni_type": "jobject",
+        "name": "arg0",
+        "signature": "Lcom/lgb/canmodule/CanDataInfo$OpelAntaraOd_TpmsWarn;"
+      }
+    ],
+    "source": "abi/trip_warning_getters.cpp",
+    "returncode": 0,
+    "error": null,
+    "output": "evidence/typed-trip-warning-getters/10b580.c",
+    "assertions": "evidence/typed-trip-warning-getters/batch.assertions",
+    "assertions_sha256": "0fdec60ba429665345f440b7d74d093b2fcd501d79144336e8d67eead50fab5f",
+    "output_sha256": "211ba32f90a2053efcfbb72b2367588c82ac5039e95f5bc9fda253ad984a2ebe",
+    "json_output": "evidence/typed-trip-warning-getters/batch.json",
+    "json_sha256": "6bc9087a7d85673128beec0003705b7d8616ac7cdf136a30d5db6ce83ff7212c",
+    "caches": [
+      "0x25b230"
+    ],
+    "evidence": "evidence/trip-warning-getters.asm",
+    "assembly_corrections": [
+      "Use the shared dataHandler and original nativeCache slot identities; preserve cached pointer selection, scalar/array field order and interleaved update clears."
+    ]
+  },
+  {
+    "index": "1935",
+    "table_vma": "0x258ab8",
+    "name": "IvecoOs48vRzcGetWarnInfo",
+    "signature": "(Lcom/lgb/canmodule/CanDataInfo$IvecoOs48vRzc_WarnInfo;)V",
+    "pointer": "0x112de9",
+    "addr": "0x112de8",
+    "thumb": "True",
+    "symbols": [
+      "IvecoOs48vRzcGetWarnInfo"
+    ],
+    "dependencies": [
+      "_ZN11CJNIHandler11SetIntFieldEPKci",
+      "_ZN11CJNIHandler13InitDataClassEP7_JNIEnvP8_jobjectPKc",
+      "_ZN11CJNIHandler16SetIntArrayFieldEPKcPii"
+    ],
+    "return": "void",
+    "arguments": [
+      {
+        "type": "void*",
+        "jni_type": "jobject",
+        "name": "arg0",
+        "signature": "Lcom/lgb/canmodule/CanDataInfo$IvecoOs48vRzc_WarnInfo;"
+      }
+    ],
+    "source": "abi/trip_warning_getters.cpp",
+    "returncode": 0,
+    "error": null,
+    "output": "evidence/typed-trip-warning-getters/112de8.c",
+    "assertions": "evidence/typed-trip-warning-getters/batch.assertions",
+    "assertions_sha256": "0fdec60ba429665345f440b7d74d093b2fcd501d79144336e8d67eead50fab5f",
+    "output_sha256": "c6445f5112fc4a153f910a7de7ca24ba5fb4a546c7698011ccec0e2123dfb571",
+    "json_output": "evidence/typed-trip-warning-getters/batch.json",
+    "json_sha256": "6bc9087a7d85673128beec0003705b7d8616ac7cdf136a30d5db6ce83ff7212c",
+    "caches": [
+      "0x25b2b0"
+    ],
+    "evidence": "evidence/trip-warning-getters.asm",
+    "assembly_corrections": [
+      "Use the shared dataHandler and original nativeCache slot identities; preserve cached pointer selection, scalar/array field order and interleaved update clears."
+    ]
+  }
+]

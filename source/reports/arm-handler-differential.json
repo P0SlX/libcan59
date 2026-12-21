@@ -1,0 +1,28 @@
+{
+  "functions": 12,
+  "trials_per_function": 2048,
+  "comparisons": 24576,
+  "returncode": 0,
+  "stdout": "PASS: handler state, ownership callbacks, returns and CanMain call order match original ARM\n",
+  "stderr": "",
+  "scope": "Eleven CCanHanler methods and JNI CanMain versus original ARM. Null/live profiles, object memory, subtype state, temperature output, virtual callbacks and ordered logging/environment/sender calls. Profile behavior, physical effects and freeing are recording doubles. Void/constructor/destructor returns excluded.",
+  "source_sha256": {
+    "../libcan59.so": "2b2b7f57833299ce909706a4e23549bcfe0f1d106ef3204243a0fc4098e45a84",
+    "../reverse-engineering/recovered/index.json": "7852b78f9e76af7d9d7b2dcdf6b82eb92a8d782e9da8106342f30c7caeda02ac",
+    "../reverse-engineering/scripts/inventory.py": "3e0d6f0f5af8b921d15ee902aed0e13ceb7c4ff3965ee3f6407729552b6c0240",
+    "abi/handler.cpp": "6deced42f6db982dcd6b85e24422a6e8687ffeea01d0f4572070443006d0f2c1",
+    "abi/main_loop.cpp": "ed018b97fb5ed72b3d5eab974b5c05e15b65b7de55d8d9d51060dba73d2abd6e",
+    "include/can59/NativeState.hpp": "b4e66ce0b3147261f7190efa1cd2327bd5590fe60158a540da6153f0664d8ad2",
+    "include/can59/abi/ArmSender.hpp": "459c58cd14e3e6061fc28192290d8cd1597062ef0fee7dd86e2df437068c102c",
+    "include/can59/abi/CCan.hpp": "fd6fc65fc413e86b11ca92f407d78328ef0d83a46e555df35c8cfcd0e1fa79b3",
+    "include/can59/abi/CCanEQ.hpp": "2f628951ef2fd19f4be4f9eaefc67372fa0e257f821ad338da2e9e23b2dbb016",
+    "include/can59/abi/CJNIUIHandler.hpp": "680fbdfe5cb3ddb3e54276cc37603424f00079b75b0b32ce7b0c7d0dc6e06ba2",
+    "include/can59/abi/JniMethods.hpp": "42386520b6988c5110c9860fd6a3d1c7473f1437de06e022187a23c3f6dd358f",
+    "include/can59/abi/Runtime.hpp": "719a0450b0e628272a36245d42b4b7172c44432c88837d0c9594e49dff26ac1f",
+    "reports/handler.json": "050c58b6091bf64b91115c749d57bc3b65e3e181a89e5d929475bbb726509e9a",
+    "tests/support/legacy_symbols.hpp": "122fbb4a0acb8908e20ddf59b02134c6052b84bb9962091f1faf5e5e34926f76",
+    "tools/test_handler_arm.py": "17209d951b4fa29426461126f87d2ac23372f5c24dcfb30e980d6c0f07c67efb",
+    "tools/test_provenance.py": "a3f50e9681685ddcbec00b70afe27d0838b5a59346caf37f287c621e5e9a9ebb",
+    "tools/toolchain.py": "ea525fa4ab4b06c3fc3c2c41c3f3ca70de20e403104288cc658a43c309c50120"
+  }
+}

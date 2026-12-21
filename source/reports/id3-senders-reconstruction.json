@@ -1,0 +1,846 @@
+{
+  "functions": 79,
+  "unsigned_remainder_repairs": 36,
+  "resolved_split_pointer_functions": 3,
+  "callback_offset": "0xb44",
+  "callback_buffer_bytes": 390,
+  "virtual_send_slot": "0x2c",
+  "text_helpers": "reports/id3-text.json",
+  "test_domain": "reports/id3-senders-domain.json",
+  "per_function": [
+    {
+      "addr": "0x11d718",
+      "name": "CCanGolfBase::SendID3",
+      "corrections": [
+        "Restore direct SP-relative field copies using ARM load/store widths and statement addresses; see id3-senders-stack-copies.json.",
+        "Recreate contiguous scratch storage using original offsets; initialize unused padding so partial-word updates do not read indeterminate bits. Payload bytes follow the original explicit stores."
+      ],
+      "checked_instructions": {}
+    },
+    {
+      "addr": "0x11d8bc",
+      "name": "CCanGolfBase::SendID3Info",
+      "corrections": [
+        "Recreate contiguous scratch storage using original offsets; initialize unused padding so partial-word updates do not read indeterminate bits. Payload bytes follow the original explicit stores."
+      ],
+      "checked_instructions": {}
+    },
+    {
+      "addr": "0x11fb14",
+      "name": "CCanToyota::SendID3",
+      "corrections": [
+        "Recreate contiguous scratch storage using original offsets; initialize unused padding so partial-word updates do not read indeterminate bits. Payload bytes follow the original explicit stores."
+      ],
+      "checked_instructions": {}
+    },
+    {
+      "addr": "0x11fb9c",
+      "name": "CCanToyota::SendID3Info",
+      "corrections": [
+        "Restore AEABI unsigned remainder returned in R1 and consumed by v2; divisor is 3.",
+        "Recreate contiguous scratch storage using original offsets; initialize unused padding so partial-word updates do not read indeterminate bits. Payload bytes follow the original explicit stores."
+      ],
+      "checked_instructions": {
+        "remainder_r1_calls": [
+          "0x11fc52"
+        ]
+      }
+    },
+    {
+      "addr": "0x12064c",
+      "name": "CCanHondaOldSys::SendID3",
+      "corrections": [
+        "Recreate contiguous scratch storage using original offsets; initialize unused padding so partial-word updates do not read indeterminate bits. Payload bytes follow the original explicit stores."
+      ],
+      "checked_instructions": {}
+    },
+    {
+      "addr": "0x122534",
+      "name": "CCanHondaDA::SendID3Info",
+      "corrections": [
+        "Restore AEABI unsigned remainder returned in R1 and consumed by v2; divisor is 3.",
+        "Recreate contiguous scratch storage using original offsets; initialize unused padding so partial-word updates do not read indeterminate bits. Payload bytes follow the original explicit stores."
+      ],
+      "checked_instructions": {
+        "remainder_r1_calls": [
+          "0x1225fa"
+        ]
+      }
+    },
+    {
+      "addr": "0x12611a",
+      "name": "CCanAccord::SendID3Info",
+      "corrections": [
+        "Recreate contiguous scratch storage using original offsets; initialize unused padding so partial-word updates do not read indeterminate bits. Payload bytes follow the original explicit stores."
+      ],
+      "checked_instructions": {}
+    },
+    {
+      "addr": "0x1368e8",
+      "name": "CCanChrOthRZ::SendID3",
+      "corrections": [
+        "Recreate contiguous scratch storage using original offsets; initialize unused padding so partial-word updates do not read indeterminate bits. Payload bytes follow the original explicit stores."
+      ],
+      "checked_instructions": {}
+    },
+    {
+      "addr": "0x13698c",
+      "name": "CCanChrOthRZ::SendID3Info",
+      "corrections": [
+        "Restore AEABI unsigned remainder returned in R1 and consumed by v3; divisor is 3.",
+        "Resolve split metadata buffer pointers using original frame size 0x1b0 and branch-specific SP offsets.",
+        "Recreate contiguous scratch storage using original offsets; initialize unused padding so partial-word updates do not read indeterminate bits. Payload bytes follow the original explicit stores."
+      ],
+      "checked_instructions": {
+        "remainder_r1_calls": [
+          "0x136a52"
+        ],
+        "metadata_pointer_branches": [
+          "136a64: aa0a         \tadd\tr2, sp, #0x28",
+          "136a6a: f10d 02aa    \tadd.w\tr2, sp, #0xaa",
+          "136a76: aa4b         \tadd\tr2, sp, #0x12c"
+        ]
+      }
+    },
+    {
+      "addr": "0x13b964",
+      "name": "CCanSenova::SendID3",
+      "corrections": [
+        "Restore direct SP-relative field copies using ARM load/store widths and statement addresses; see id3-senders-stack-copies.json.",
+        "Recreate contiguous scratch storage using original offsets; initialize unused padding so partial-word updates do not read indeterminate bits. Payload bytes follow the original explicit stores."
+      ],
+      "checked_instructions": {}
+    },
+    {
+      "addr": "0x13ba28",
+      "name": "CCanSenova::SendID3Info",
+      "corrections": [
+        "Recreate contiguous scratch storage using original offsets; initialize unused padding so partial-word updates do not read indeterminate bits. Payload bytes follow the original explicit stores."
+      ],
+      "checked_instructions": {}
+    },
+    {
+      "addr": "0x1400a8",
+      "name": "CCanSLOutLander::SendID3",
+      "corrections": [
+        "Recreate contiguous scratch storage using original offsets; initialize unused padding so partial-word updates do not read indeterminate bits. Payload bytes follow the original explicit stores."
+      ],
+      "checked_instructions": {}
+    },
+    {
+      "addr": "0x140150",
+      "name": "CCanSLOutLander::SendID3Info",
+      "corrections": [
+        "Restore AEABI unsigned remainder returned in R1 and consumed by v2; divisor is 3.",
+        "Recreate contiguous scratch storage using original offsets; initialize unused padding so partial-word updates do not read indeterminate bits. Payload bytes follow the original explicit stores."
+      ],
+      "checked_instructions": {
+        "remainder_r1_calls": [
+          "0x14021c"
+        ]
+      }
+    },
+    {
+      "addr": "0x141488",
+      "name": "CCanCheryAiRuize::SendID3",
+      "corrections": [
+        "Recreate contiguous scratch storage using original offsets; initialize unused padding so partial-word updates do not read indeterminate bits. Payload bytes follow the original explicit stores."
+      ],
+      "checked_instructions": {}
+    },
+    {
+      "addr": "0x141530",
+      "name": "CCanCheryAiRuize::SendID3Info",
+      "corrections": [
+        "Restore AEABI unsigned remainder returned in R1 and consumed by v2; divisor is 3.",
+        "Recreate contiguous scratch storage using original offsets; initialize unused padding so partial-word updates do not read indeterminate bits. Payload bytes follow the original explicit stores."
+      ],
+      "checked_instructions": {
+        "remainder_r1_calls": [
+          "0x1415ea"
+        ]
+      }
+    },
+    {
+      "addr": "0x1637c4",
+      "name": "CCanPSARzc::SendID3",
+      "corrections": [
+        "Recreate contiguous scratch storage using original offsets; initialize unused padding so partial-word updates do not read indeterminate bits. Payload bytes follow the original explicit stores."
+      ],
+      "checked_instructions": {}
+    },
+    {
+      "addr": "0x16384c",
+      "name": "CCanPSARzc::SendID3Info",
+      "corrections": [
+        "Restore AEABI unsigned remainder returned in R1 and consumed by v3; divisor is 3.",
+        "Recreate contiguous scratch storage using original offsets; initialize unused padding so partial-word updates do not read indeterminate bits. Payload bytes follow the original explicit stores."
+      ],
+      "checked_instructions": {
+        "remainder_r1_calls": [
+          "0x163902"
+        ]
+      }
+    },
+    {
+      "addr": "0x167ccc",
+      "name": "CCanQorosBnr::SendID3",
+      "corrections": [
+        "Recreate contiguous scratch storage using original offsets; initialize unused padding so partial-word updates do not read indeterminate bits. Payload bytes follow the original explicit stores."
+      ],
+      "checked_instructions": {}
+    },
+    {
+      "addr": "0x167d30",
+      "name": "CCanQorosBnr::SendID3Info",
+      "corrections": [
+        "Restore AEABI unsigned remainder returned in R1 and consumed by v2; divisor is 3.",
+        "Recreate contiguous scratch storage using original offsets; initialize unused padding so partial-word updates do not read indeterminate bits. Payload bytes follow the original explicit stores."
+      ],
+      "checked_instructions": {
+        "remainder_r1_calls": [
+          "0x167df8"
+        ]
+      }
+    },
+    {
+      "addr": "0x168860",
+      "name": "CCanRenaulKoleos::SendID3",
+      "corrections": [
+        "Recreate contiguous scratch storage using original offsets; initialize unused padding so partial-word updates do not read indeterminate bits. Payload bytes follow the original explicit stores."
+      ],
+      "checked_instructions": {}
+    },
+    {
+      "addr": "0x1688e8",
+      "name": "CCanRenaulKoleos::SendID3Info",
+      "corrections": [
+        "Restore AEABI unsigned remainder returned in R1 and consumed by v2; divisor is 3.",
+        "Recreate contiguous scratch storage using original offsets; initialize unused padding so partial-word updates do not read indeterminate bits. Payload bytes follow the original explicit stores."
+      ],
+      "checked_instructions": {
+        "remainder_r1_calls": [
+          "0x16899e"
+        ]
+      }
+    },
+    {
+      "addr": "0x16e890",
+      "name": "CCanGolfWc::SendID3",
+      "corrections": [
+        "Recreate contiguous scratch storage using original offsets; initialize unused padding so partial-word updates do not read indeterminate bits. Payload bytes follow the original explicit stores."
+      ],
+      "checked_instructions": {}
+    },
+    {
+      "addr": "0x16e964",
+      "name": "CCanGolfWc::SendID3Info",
+      "corrections": [
+        "Restore AEABI unsigned remainder returned in R1 and consumed by v4; divisor is 3.",
+        "Resolve split metadata buffer pointers using original frame size 0x1d4 and branch-specific SP offsets.",
+        "Recreate contiguous scratch storage using original offsets; initialize unused padding so partial-word updates do not read indeterminate bits. Payload bytes follow the original explicit stores."
+      ],
+      "checked_instructions": {
+        "remainder_r1_calls": [
+          "0x16ea94"
+        ],
+        "metadata_pointer_branches": [
+          "16eaa6: aa0a         \tadd\tr2, sp, #0x28",
+          "16eaaa: f10d 02aa    \tadd.w\tr2, sp, #0xaa",
+          "16eab6: aa4b         \tadd\tr2, sp, #0x12c"
+        ]
+      }
+    },
+    {
+      "addr": "0x170c38",
+      "name": "CCanToyotaWc::SendID3",
+      "corrections": [
+        "Recreate contiguous scratch storage using original offsets; initialize unused padding so partial-word updates do not read indeterminate bits. Payload bytes follow the original explicit stores."
+      ],
+      "checked_instructions": {}
+    },
+    {
+      "addr": "0x170c92",
+      "name": "CCanToyotaWc::SendID3Info",
+      "corrections": [
+        "Restore AEABI unsigned remainder returned in R1 and consumed by v2; divisor is 3.",
+        "Recreate contiguous scratch storage using original offsets; initialize unused padding so partial-word updates do not read indeterminate bits. Payload bytes follow the original explicit stores."
+      ],
+      "checked_instructions": {
+        "remainder_r1_calls": [
+          "0x170d48"
+        ]
+      }
+    },
+    {
+      "addr": "0x175730",
+      "name": "CCanPsaWc::SendID3",
+      "corrections": [
+        "Recreate contiguous scratch storage using original offsets; initialize unused padding so partial-word updates do not read indeterminate bits. Payload bytes follow the original explicit stores."
+      ],
+      "checked_instructions": {}
+    },
+    {
+      "addr": "0x1757b0",
+      "name": "CCanPsaWc::SendID3Info",
+      "corrections": [
+        "Restore AEABI unsigned remainder returned in R1 and consumed by v3; divisor is 3.",
+        "Recreate contiguous scratch storage using original offsets; initialize unused padding so partial-word updates do not read indeterminate bits. Payload bytes follow the original explicit stores."
+      ],
+      "checked_instructions": {
+        "remainder_r1_calls": [
+          "0x175868"
+        ]
+      }
+    },
+    {
+      "addr": "0x177760",
+      "name": "CCanNissanWc::SendID3",
+      "corrections": [
+        "Recreate contiguous scratch storage using original offsets; initialize unused padding so partial-word updates do not read indeterminate bits. Payload bytes follow the original explicit stores."
+      ],
+      "checked_instructions": {}
+    },
+    {
+      "addr": "0x1777f0",
+      "name": "CCanNissanWc::SendID3Info",
+      "corrections": [
+        "Restore AEABI unsigned remainder returned in R1 and consumed by v2; divisor is 3.",
+        "Recreate contiguous scratch storage using original offsets; initialize unused padding so partial-word updates do not read indeterminate bits. Payload bytes follow the original explicit stores."
+      ],
+      "checked_instructions": {
+        "remainder_r1_calls": [
+          "0x1778ba"
+        ]
+      }
+    },
+    {
+      "addr": "0x17d098",
+      "name": "CCanHondaWc::SendID3",
+      "corrections": [
+        "Recreate contiguous scratch storage using original offsets; initialize unused padding so partial-word updates do not read indeterminate bits. Payload bytes follow the original explicit stores."
+      ],
+      "checked_instructions": {}
+    },
+    {
+      "addr": "0x17d1b4",
+      "name": "CCanHondaWc::SendID3Info",
+      "corrections": [
+        "Restore AEABI unsigned remainder returned in R1 and consumed by v4; divisor is 3.",
+        "Resolve split metadata buffer pointers using original frame size 0x1d0 and branch-specific SP offsets.",
+        "17d1f4..17d1fe initializes only 25 bytes, while calls at 17d20c/17d220/17d234/17d248 send 32. Original payload bytes 25..27 are indeterminate; this source defines them as zero. Bytes 28..31 alias the guard at SP+1cc and are preserved. See id3-senders-domain.json.",
+        "Recreate contiguous scratch storage using original offsets; initialize unused padding so partial-word updates do not read indeterminate bits. Payload bytes follow the original explicit stores."
+      ],
+      "checked_instructions": {
+        "remainder_r1_calls": [
+          "0x17d2e0"
+        ],
+        "metadata_pointer_branches": [
+          "17d2f2: aa0a         \tadd\tr2, sp, #0x28",
+          "17d2f6: f10d 02aa    \tadd.w\tr2, sp, #0xaa",
+          "17d302: aa4b         \tadd\tr2, sp, #0x12c"
+        ]
+      }
+    },
+    {
+      "addr": "0x17eaf8",
+      "name": "CCanFordWc::SendID3",
+      "corrections": [
+        "Recreate contiguous scratch storage using original offsets; initialize unused padding so partial-word updates do not read indeterminate bits. Payload bytes follow the original explicit stores."
+      ],
+      "checked_instructions": {}
+    },
+    {
+      "addr": "0x17eb6c",
+      "name": "CCanFordWc::SendID3Info",
+      "corrections": [
+        "Restore AEABI unsigned remainder returned in R1 and consumed by v2; divisor is 3.",
+        "Recreate contiguous scratch storage using original offsets; initialize unused padding so partial-word updates do not read indeterminate bits. Payload bytes follow the original explicit stores."
+      ],
+      "checked_instructions": {
+        "remainder_r1_calls": [
+          "0x17ec26"
+        ]
+      }
+    },
+    {
+      "addr": "0x184994",
+      "name": "CCanBenzWc::SendID3",
+      "corrections": [
+        "Recreate contiguous scratch storage using original offsets; initialize unused padding so partial-word updates do not read indeterminate bits. Payload bytes follow the original explicit stores."
+      ],
+      "checked_instructions": {}
+    },
+    {
+      "addr": "0x184a1c",
+      "name": "CCanBenzWc::SendID3Info",
+      "corrections": [
+        "Restore AEABI unsigned remainder returned in R1 and consumed by v2; divisor is 3.",
+        "Recreate contiguous scratch storage using original offsets; initialize unused padding so partial-word updates do not read indeterminate bits. Payload bytes follow the original explicit stores."
+      ],
+      "checked_instructions": {
+        "remainder_r1_calls": [
+          "0x184ae2"
+        ]
+      }
+    },
+    {
+      "addr": "0x186e54",
+      "name": "CCanHondaOldSysWc::SendID3",
+      "corrections": [
+        "Recreate contiguous scratch storage using original offsets; initialize unused padding so partial-word updates do not read indeterminate bits. Payload bytes follow the original explicit stores."
+      ],
+      "checked_instructions": {}
+    },
+    {
+      "addr": "0x186ec8",
+      "name": "CCanHondaOldSysWc::SendID3Info",
+      "corrections": [
+        "Restore AEABI unsigned remainder returned in R1 and consumed by v2; divisor is 3.",
+        "Recreate contiguous scratch storage using original offsets; initialize unused padding so partial-word updates do not read indeterminate bits. Payload bytes follow the original explicit stores."
+      ],
+      "checked_instructions": {
+        "remainder_r1_calls": [
+          "0x186f7e"
+        ]
+      }
+    },
+    {
+      "addr": "0x187e60",
+      "name": "CCanCcH6Wc::SendID3",
+      "corrections": [
+        "Recreate contiguous scratch storage using original offsets; initialize unused padding so partial-word updates do not read indeterminate bits. Payload bytes follow the original explicit stores."
+      ],
+      "checked_instructions": {}
+    },
+    {
+      "addr": "0x187ee8",
+      "name": "CCanCcH6Wc::SendID3Info",
+      "corrections": [
+        "Restore AEABI unsigned remainder returned in R1 and consumed by v2; divisor is 3.",
+        "Recreate contiguous scratch storage using original offsets; initialize unused padding so partial-word updates do not read indeterminate bits. Payload bytes follow the original explicit stores."
+      ],
+      "checked_instructions": {
+        "remainder_r1_calls": [
+          "0x187fae"
+        ]
+      }
+    },
+    {
+      "addr": "0x18bee8",
+      "name": "CCanCheryWc::SendID3",
+      "corrections": [
+        "Recreate contiguous scratch storage using original offsets; initialize unused padding so partial-word updates do not read indeterminate bits. Payload bytes follow the original explicit stores."
+      ],
+      "checked_instructions": {}
+    },
+    {
+      "addr": "0x18bf6c",
+      "name": "CCanCheryWc::SendID3Info",
+      "corrections": [
+        "Restore AEABI unsigned remainder returned in R1 and consumed by v2; divisor is 3.",
+        "Recreate contiguous scratch storage using original offsets; initialize unused padding so partial-word updates do not read indeterminate bits. Payload bytes follow the original explicit stores."
+      ],
+      "checked_instructions": {
+        "remainder_r1_calls": [
+          "0x18c03c"
+        ]
+      }
+    },
+    {
+      "addr": "0x18cd48",
+      "name": "CCanBaoJunWc::SendID3",
+      "corrections": [
+        "Recreate contiguous scratch storage using original offsets; initialize unused padding so partial-word updates do not read indeterminate bits. Payload bytes follow the original explicit stores."
+      ],
+      "checked_instructions": {}
+    },
+    {
+      "addr": "0x18cdd0",
+      "name": "CCanBaoJunWc::SendID3Info",
+      "corrections": [
+        "Restore AEABI unsigned remainder returned in R1 and consumed by v2; divisor is 3.",
+        "Recreate contiguous scratch storage using original offsets; initialize unused padding so partial-word updates do not read indeterminate bits. Payload bytes follow the original explicit stores."
+      ],
+      "checked_instructions": {
+        "remainder_r1_calls": [
+          "0x18ce96"
+        ]
+      }
+    },
+    {
+      "addr": "0x1907c0",
+      "name": "CCanFordMondeo2013Wc::SendID3",
+      "corrections": [
+        "Recreate contiguous scratch storage using original offsets; initialize unused padding so partial-word updates do not read indeterminate bits. Payload bytes follow the original explicit stores."
+      ],
+      "checked_instructions": {}
+    },
+    {
+      "addr": "0x190834",
+      "name": "CCanFordMondeo2013Wc::SendID3Info",
+      "corrections": [
+        "Restore AEABI unsigned remainder returned in R1 and consumed by v2; divisor is 3.",
+        "Recreate contiguous scratch storage using original offsets; initialize unused padding so partial-word updates do not read indeterminate bits. Payload bytes follow the original explicit stores."
+      ],
+      "checked_instructions": {
+        "remainder_r1_calls": [
+          "0x1908ea"
+        ]
+      }
+    },
+    {
+      "addr": "0x191ea0",
+      "name": "CCanBaicHsS6Wc::SendID3",
+      "corrections": [
+        "Recreate contiguous scratch storage using original offsets; initialize unused padding so partial-word updates do not read indeterminate bits. Payload bytes follow the original explicit stores."
+      ],
+      "checked_instructions": {}
+    },
+    {
+      "addr": "0x191f0c",
+      "name": "CCanBaicHsS6Wc::SendID3Info",
+      "corrections": [
+        "Restore AEABI unsigned remainder returned in R1 and consumed by v2; divisor is 3.",
+        "Recreate contiguous scratch storage using original offsets; initialize unused padding so partial-word updates do not read indeterminate bits. Payload bytes follow the original explicit stores."
+      ],
+      "checked_instructions": {
+        "remainder_r1_calls": [
+          "0x191fd2"
+        ]
+      }
+    },
+    {
+      "addr": "0x193a5c",
+      "name": "CCanNissanRzc::SendID3",
+      "corrections": [
+        "Recreate contiguous scratch storage using original offsets; initialize unused padding so partial-word updates do not read indeterminate bits. Payload bytes follow the original explicit stores."
+      ],
+      "checked_instructions": {}
+    },
+    {
+      "addr": "0x193ad0",
+      "name": "CCanNissanRzc::SendID3Info",
+      "corrections": [
+        "Restore AEABI unsigned remainder returned in R1 and consumed by v2; divisor is 3.",
+        "Recreate contiguous scratch storage using original offsets; initialize unused padding so partial-word updates do not read indeterminate bits. Payload bytes follow the original explicit stores."
+      ],
+      "checked_instructions": {
+        "remainder_r1_calls": [
+          "0x193b88"
+        ]
+      }
+    },
+    {
+      "addr": "0x19c5e0",
+      "name": "CCanRenaultWc::SendID3",
+      "corrections": [
+        "Recreate contiguous scratch storage using original offsets; initialize unused padding so partial-word updates do not read indeterminate bits. Payload bytes follow the original explicit stores."
+      ],
+      "checked_instructions": {}
+    },
+    {
+      "addr": "0x19c638",
+      "name": "CCanRenaultWc::SendID3Info",
+      "corrections": [
+        "Restore AEABI unsigned remainder returned in R1 and consumed by v2; divisor is 3.",
+        "Recreate contiguous scratch storage using original offsets; initialize unused padding so partial-word updates do not read indeterminate bits. Payload bytes follow the original explicit stores."
+      ],
+      "checked_instructions": {
+        "remainder_r1_calls": [
+          "0x19c6f2"
+        ]
+      }
+    },
+    {
+      "addr": "0x1a5cb0",
+      "name": "CCanFordMondeoXfy::SendID3Info",
+      "corrections": [
+        "Recreate contiguous scratch storage using original offsets; initialize unused padding so partial-word updates do not read indeterminate bits. Payload bytes follow the original explicit stores.",
+        "Use int8_t for recovered signed-byte arithmetic/branches (LDRSB/SXTB); byte stores retain the same low eight bits."
+      ],
+      "checked_instructions": {}
+    },
+    {
+      "addr": "0x1a6ff0",
+      "name": "CCanRenaulKoleosXfy::SendID3",
+      "corrections": [
+        "Recreate contiguous scratch storage using original offsets; initialize unused padding so partial-word updates do not read indeterminate bits. Payload bytes follow the original explicit stores."
+      ],
+      "checked_instructions": {}
+    },
+    {
+      "addr": "0x1a7088",
+      "name": "CCanRenaulKoleosXfy::SendID3Info",
+      "corrections": [
+        "Restore AEABI unsigned remainder returned in R1 and consumed by v4; divisor is 3.",
+        "Recreate contiguous scratch storage using original offsets; initialize unused padding so partial-word updates do not read indeterminate bits. Payload bytes follow the original explicit stores."
+      ],
+      "checked_instructions": {
+        "remainder_r1_calls": [
+          "0x1a716e"
+        ]
+      }
+    },
+    {
+      "addr": "0x1a9e50",
+      "name": "CCanChanACos1Wc::SendID3",
+      "corrections": [
+        "Recreate contiguous scratch storage using original offsets; initialize unused padding so partial-word updates do not read indeterminate bits. Payload bytes follow the original explicit stores."
+      ],
+      "checked_instructions": {}
+    },
+    {
+      "addr": "0x1a9ec4",
+      "name": "CCanChanACos1Wc::SendID3Info",
+      "corrections": [
+        "Restore AEABI unsigned remainder returned in R1 and consumed by v2; divisor is 3.",
+        "Recreate contiguous scratch storage using original offsets; initialize unused padding so partial-word updates do not read indeterminate bits. Payload bytes follow the original explicit stores."
+      ],
+      "checked_instructions": {
+        "remainder_r1_calls": [
+          "0x1a9f7a"
+        ]
+      }
+    },
+    {
+      "addr": "0x1af0c0",
+      "name": "CCanFiatAllWc::SendID3",
+      "corrections": [
+        "Recreate contiguous scratch storage using original offsets; initialize unused padding so partial-word updates do not read indeterminate bits. Payload bytes follow the original explicit stores."
+      ],
+      "checked_instructions": {}
+    },
+    {
+      "addr": "0x1af128",
+      "name": "CCanFiatAllWc::SendID3Info",
+      "corrections": [
+        "Restore AEABI unsigned remainder returned in R1 and consumed by v2; divisor is 3.",
+        "Recreate contiguous scratch storage using original offsets; initialize unused padding so partial-word updates do not read indeterminate bits. Payload bytes follow the original explicit stores."
+      ],
+      "checked_instructions": {
+        "remainder_r1_calls": [
+          "0x1af1de"
+        ]
+      }
+    },
+    {
+      "addr": "0x1b2956",
+      "name": "CCanAccord_Bnr::SendID3Info",
+      "corrections": [
+        "Recreate contiguous scratch storage using original offsets; initialize unused padding so partial-word updates do not read indeterminate bits. Payload bytes follow the original explicit stores."
+      ],
+      "checked_instructions": {}
+    },
+    {
+      "addr": "0x1b864c",
+      "name": "CCanSubuarXp::SendID3",
+      "corrections": [
+        "Recreate contiguous scratch storage using original offsets; initialize unused padding so partial-word updates do not read indeterminate bits. Payload bytes follow the original explicit stores."
+      ],
+      "checked_instructions": {}
+    },
+    {
+      "addr": "0x1b86d0",
+      "name": "CCanSubuarXp::SendID3Info",
+      "corrections": [
+        "Restore AEABI unsigned remainder returned in R1 and consumed by v2; divisor is 3.",
+        "Recreate contiguous scratch storage using original offsets; initialize unused padding so partial-word updates do not read indeterminate bits. Payload bytes follow the original explicit stores."
+      ],
+      "checked_instructions": {
+        "remainder_r1_calls": [
+          "0x1b8798"
+        ]
+      }
+    },
+    {
+      "addr": "0x1ba458",
+      "name": "CCanHondaDARzc::SendID3",
+      "corrections": [
+        "Recreate contiguous scratch storage using original offsets; initialize unused padding so partial-word updates do not read indeterminate bits. Payload bytes follow the original explicit stores."
+      ],
+      "checked_instructions": {}
+    },
+    {
+      "addr": "0x1ba504",
+      "name": "CCanHondaDARzc::SendID3Info",
+      "corrections": [
+        "Restore AEABI unsigned remainder returned in R1 and consumed by v2; divisor is 3.",
+        "Recreate contiguous scratch storage using original offsets; initialize unused padding so partial-word updates do not read indeterminate bits. Payload bytes follow the original explicit stores."
+      ],
+      "checked_instructions": {
+        "remainder_r1_calls": [
+          "0x1ba5c0"
+        ]
+      }
+    },
+    {
+      "addr": "0x1c2010",
+      "name": "CCanMitSubishiOutLanderWc::SendID3",
+      "corrections": [
+        "Recreate contiguous scratch storage using original offsets; initialize unused padding so partial-word updates do not read indeterminate bits. Payload bytes follow the original explicit stores."
+      ],
+      "checked_instructions": {}
+    },
+    {
+      "addr": "0x1c2088",
+      "name": "CCanMitSubishiOutLanderWc::SendID3Info",
+      "corrections": [
+        "Restore AEABI unsigned remainder returned in R1 and consumed by v2; divisor is 3.",
+        "Recreate contiguous scratch storage using original offsets; initialize unused padding so partial-word updates do not read indeterminate bits. Payload bytes follow the original explicit stores."
+      ],
+      "checked_instructions": {
+        "remainder_r1_calls": [
+          "0x1c213e"
+        ]
+      }
+    },
+    {
+      "addr": "0x1c3050",
+      "name": "CCanRenaulKoleosBaogu::SendID3",
+      "corrections": [
+        "Recreate contiguous scratch storage using original offsets; initialize unused padding so partial-word updates do not read indeterminate bits. Payload bytes follow the original explicit stores."
+      ],
+      "checked_instructions": {}
+    },
+    {
+      "addr": "0x1c30e8",
+      "name": "CCanRenaulKoleosBaogu::SendID3Info",
+      "corrections": [
+        "Restore AEABI unsigned remainder returned in R1 and consumed by v4; divisor is 3.",
+        "Recreate contiguous scratch storage using original offsets; initialize unused padding so partial-word updates do not read indeterminate bits. Payload bytes follow the original explicit stores."
+      ],
+      "checked_instructions": {
+        "remainder_r1_calls": [
+          "0x1c31ce"
+        ]
+      }
+    },
+    {
+      "addr": "0x1c58fc",
+      "name": "CCanSubuarRzc::SendID3",
+      "corrections": [
+        "Recreate contiguous scratch storage using original offsets; initialize unused padding so partial-word updates do not read indeterminate bits. Payload bytes follow the original explicit stores."
+      ],
+      "checked_instructions": {}
+    },
+    {
+      "addr": "0x1c5984",
+      "name": "CCanSubuarRzc::SendID3Info",
+      "corrections": [
+        "Restore AEABI unsigned remainder returned in R1 and consumed by v2; divisor is 3.",
+        "Recreate contiguous scratch storage using original offsets; initialize unused padding so partial-word updates do not read indeterminate bits. Payload bytes follow the original explicit stores."
+      ],
+      "checked_instructions": {
+        "remainder_r1_calls": [
+          "0x1c5a4c"
+        ]
+      }
+    },
+    {
+      "addr": "0x1c8354",
+      "name": "CCanChryslerCnbt::SendID3",
+      "corrections": [
+        "Recreate contiguous scratch storage using original offsets; initialize unused padding so partial-word updates do not read indeterminate bits. Payload bytes follow the original explicit stores."
+      ],
+      "checked_instructions": {}
+    },
+    {
+      "addr": "0x1c83e0",
+      "name": "CCanChryslerCnbt::SendID3Info",
+      "corrections": [
+        "Restore AEABI unsigned remainder returned in R1 and consumed by v2; divisor is 3.",
+        "Recreate contiguous scratch storage using original offsets; initialize unused padding so partial-word updates do not read indeterminate bits. Payload bytes follow the original explicit stores."
+      ],
+      "checked_instructions": {
+        "remainder_r1_calls": [
+          "0x1c84a6"
+        ]
+      }
+    },
+    {
+      "addr": "0x1e0050",
+      "name": "CCanFordRp3Xp::SendID3",
+      "corrections": [
+        "Recreate contiguous scratch storage using original offsets; initialize unused padding so partial-word updates do not read indeterminate bits. Payload bytes follow the original explicit stores."
+      ],
+      "checked_instructions": {}
+    },
+    {
+      "addr": "0x1e00c0",
+      "name": "CCanFordRp3Xp::SendID3Info",
+      "corrections": [
+        "Restore AEABI unsigned remainder returned in R1 and consumed by v2; divisor is 3.",
+        "Recreate contiguous scratch storage using original offsets; initialize unused padding so partial-word updates do not read indeterminate bits. Payload bytes follow the original explicit stores."
+      ],
+      "checked_instructions": {
+        "remainder_r1_calls": [
+          "0x1e0182"
+        ]
+      }
+    },
+    {
+      "addr": "0x1e18d4",
+      "name": "CCanSubaruForesterXbs::SendID3",
+      "corrections": [
+        "Recreate contiguous scratch storage using original offsets; initialize unused padding so partial-word updates do not read indeterminate bits. Payload bytes follow the original explicit stores."
+      ],
+      "checked_instructions": {}
+    },
+    {
+      "addr": "0x1e1968",
+      "name": "CCanSubaruForesterXbs::SendID3Info",
+      "corrections": [
+        "Restore AEABI unsigned remainder returned in R1 and consumed by v2; divisor is 3.",
+        "Recreate contiguous scratch storage using original offsets; initialize unused padding so partial-word updates do not read indeterminate bits. Payload bytes follow the original explicit stores."
+      ],
+      "checked_instructions": {
+        "remainder_r1_calls": [
+          "0x1e1a1c"
+        ]
+      }
+    },
+    {
+      "addr": "0x1f2954",
+      "name": "CCanToyotaTs::SendID3",
+      "corrections": [
+        "Recreate contiguous scratch storage using original offsets; initialize unused padding so partial-word updates do not read indeterminate bits. Payload bytes follow the original explicit stores."
+      ],
+      "checked_instructions": {}
+    },
+    {
+      "addr": "0x1f29dc",
+      "name": "CCanToyotaTs::SendID3Info",
+      "corrections": [
+        "Restore AEABI unsigned remainder returned in R1 and consumed by v2; divisor is 3.",
+        "Recreate contiguous scratch storage using original offsets; initialize unused padding so partial-word updates do not read indeterminate bits. Payload bytes follow the original explicit stores."
+      ],
+      "checked_instructions": {
+        "remainder_r1_calls": [
+          "0x1f2a92"
+        ]
+      }
+    },
+    {
+      "addr": "0x1fcde8",
+      "name": "CCanBaoTengWc::SendID3",
+      "corrections": [
+        "Recreate contiguous scratch storage using original offsets; initialize unused padding so partial-word updates do not read indeterminate bits. Payload bytes follow the original explicit stores."
+      ],
+      "checked_instructions": {}
+    },
+    {
+      "addr": "0x1fce5c",
+      "name": "CCanBaoTengWc::SendID3Info",
+      "corrections": [
+        "Restore AEABI unsigned remainder returned in R1 and consumed by v2; divisor is 3.",
+        "Recreate contiguous scratch storage using original offsets; initialize unused padding so partial-word updates do not read indeterminate bits. Payload bytes follow the original explicit stores."
+      ],
+      "checked_instructions": {
+        "remainder_r1_calls": [
+          "0x1fcf12"
+        ]
+      }
+    }
+  ]
+}

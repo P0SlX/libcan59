@@ -1,0 +1,758 @@
+[
+  {
+    "addr": "0x1718fa",
+    "name": "CCanFordRzc::SendLightSta",
+    "symbols": [
+      "_ZN11CCanFordRzc12SendLightStaEi"
+    ],
+    "dependencies": {
+      "_Z14Can_GetDiscStav": {
+        "addr": "0xc8bbc",
+        "name": "Can_GetDiscSta()",
+        "symbol": "_Z14Can_GetDiscStav",
+        "types": [],
+        "return": "unsigned int",
+        "member": false,
+        "inferred_kuna_return": "unsigned int"
+      }
+    },
+    "types": [
+      "void*",
+      "int"
+    ],
+    "return": "void",
+    "source": "abi/ford_rzc_profile.cpp",
+    "output": "evidence/typed-ford-rzc-profile/1718fa.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-ford-rzc-profile/batch.assertions",
+    "assertions_sha256": "09f1c9e65f07c3a9b363e3a10bdceee19a5f85f5c3e446f86c586344b0670d3d",
+    "output_sha256": "9299fb1bdd858472f937b8ce463089f9d605472d2233e3e23dbc1109afb371c8",
+    "json_output": "evidence/typed-ford-rzc-profile/batch.json",
+    "json_sha256": "3d672432a8ed26365a7c2b6b681089b78b38a0e4fe90fdc1bbffa900a3a1e837",
+    "evidence": "evidence/ford-rzc-profile.asm",
+    "assembly_corrections": [
+      "Preserve original ARM widths, exact argument count, SYNC-specific offsets, callback reloads, shared host-source state and fixed wire bytes."
+    ]
+  },
+  {
+    "addr": "0x171c84",
+    "name": "CCanFordRzc::DealSyncMenuItem",
+    "symbols": [
+      "_ZN11CCanFordRzc16DealSyncMenuItemEPh"
+    ],
+    "dependencies": {},
+    "types": [
+      "void*",
+      "unsigned char*"
+    ],
+    "return": "void",
+    "source": "abi/ford_rzc_profile.cpp",
+    "output": "evidence/typed-ford-rzc-profile/171c84.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-ford-rzc-profile/batch.assertions",
+    "assertions_sha256": "09f1c9e65f07c3a9b363e3a10bdceee19a5f85f5c3e446f86c586344b0670d3d",
+    "output_sha256": "765be630bc3b6e22445dbc14aaef3f2e5b65ebe738a7be7b3b49838c74c1e1b1",
+    "json_output": "evidence/typed-ford-rzc-profile/batch.json",
+    "json_sha256": "3d672432a8ed26365a7c2b6b681089b78b38a0e4fe90fdc1bbffa900a3a1e837",
+    "evidence": "evidence/ford-rzc-profile.asm",
+    "assembly_corrections": [
+      "Preserve original ARM widths, exact argument count, SYNC-specific offsets, callback reloads, shared host-source state and fixed wire bytes."
+    ],
+    "domain_preconditions": [
+      "Valid menu header pointer and input backing storage; copied libc ranges do not overlap; menu selected index stays within18 records."
+    ]
+  },
+  {
+    "addr": "0x171d98",
+    "name": "CCanFordRzc::DealSyncMediaInfo",
+    "symbols": [
+      "_ZN11CCanFordRzc17DealSyncMediaInfoEPh"
+    ],
+    "dependencies": {
+      "_Z12GetTickCountv": {
+        "addr": "0xc8034",
+        "name": "GetTickCount()",
+        "symbol": "_Z12GetTickCountv",
+        "types": [],
+        "return": "unsigned long long",
+        "member": false,
+        "inferred_kuna_return": "int4"
+      }
+    },
+    "types": [
+      "void*",
+      "unsigned char*"
+    ],
+    "return": "void",
+    "source": "abi/ford_rzc_profile.cpp",
+    "output": "evidence/typed-ford-rzc-profile/171d98.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-ford-rzc-profile/batch.assertions",
+    "assertions_sha256": "09f1c9e65f07c3a9b363e3a10bdceee19a5f85f5c3e446f86c586344b0670d3d",
+    "output_sha256": "d09c9851f7dbc8ab58b9c04245a34179fb22f89aecec6aded6189eae82745d6a",
+    "json_output": "evidence/typed-ford-rzc-profile/batch.json",
+    "json_sha256": "3d672432a8ed26365a7c2b6b681089b78b38a0e4fe90fdc1bbffa900a3a1e837",
+    "evidence": "evidence/ford-rzc-profile.asm",
+    "assembly_corrections": [
+      "Preserve original ARM widths, exact argument count, SYNC-specific offsets, callback reloads, shared host-source state and fixed wire bytes."
+    ]
+  },
+  {
+    "addr": "0x171dc2",
+    "name": "CCanFordRzc::DealSyncPhoneInfo",
+    "symbols": [
+      "_ZN11CCanFordRzc17DealSyncPhoneInfoEPh"
+    ],
+    "dependencies": {
+      "_Z12GetTickCountv": {
+        "addr": "0xc8034",
+        "name": "GetTickCount()",
+        "symbol": "_Z12GetTickCountv",
+        "types": [],
+        "return": "unsigned long long",
+        "member": false,
+        "inferred_kuna_return": "int4"
+      }
+    },
+    "types": [
+      "void*",
+      "unsigned char*"
+    ],
+    "return": "void",
+    "source": "abi/ford_rzc_profile.cpp",
+    "output": "evidence/typed-ford-rzc-profile/171dc2.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-ford-rzc-profile/batch.assertions",
+    "assertions_sha256": "09f1c9e65f07c3a9b363e3a10bdceee19a5f85f5c3e446f86c586344b0670d3d",
+    "output_sha256": "63202bb216fb58109d292e908570f0fee97c2951e61edf4b4bfca956eb863852",
+    "json_output": "evidence/typed-ford-rzc-profile/batch.json",
+    "json_sha256": "3d672432a8ed26365a7c2b6b681089b78b38a0e4fe90fdc1bbffa900a3a1e837",
+    "evidence": "evidence/ford-rzc-profile.asm",
+    "assembly_corrections": [
+      "Preserve original ARM widths, exact argument count, SYNC-specific offsets, callback reloads, shared host-source state and fixed wire bytes."
+    ]
+  },
+  {
+    "addr": "0x171de6",
+    "name": "CCanFordRzc::DealSyncSrtUp",
+    "symbols": [
+      "_ZN11CCanFordRzc13DealSyncSrtUpEPh"
+    ],
+    "dependencies": {},
+    "types": [
+      "void*",
+      "unsigned char*"
+    ],
+    "return": "void",
+    "source": "abi/ford_rzc_profile.cpp",
+    "output": "evidence/typed-ford-rzc-profile/171de6.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-ford-rzc-profile/batch.assertions",
+    "assertions_sha256": "09f1c9e65f07c3a9b363e3a10bdceee19a5f85f5c3e446f86c586344b0670d3d",
+    "output_sha256": "c1f79d37177f8dee87cbac237c4cb3e1d4691ebc3be73234df0454e66c16ef8e",
+    "json_output": "evidence/typed-ford-rzc-profile/batch.json",
+    "json_sha256": "3d672432a8ed26365a7c2b6b681089b78b38a0e4fe90fdc1bbffa900a3a1e837",
+    "evidence": "evidence/ford-rzc-profile.asm",
+    "assembly_corrections": [
+      "Preserve original ARM widths, exact argument count, SYNC-specific offsets, callback reloads, shared host-source state and fixed wire bytes."
+    ],
+    "domain_preconditions": [
+      "Valid menu header pointer and input backing storage; copied libc ranges do not overlap; menu selected index stays within18 records."
+    ]
+  },
+  {
+    "addr": "0x171e0e",
+    "name": "CCanFordRzc::DealSyncSrtDn",
+    "symbols": [
+      "_ZN11CCanFordRzc13DealSyncSrtDnEPh"
+    ],
+    "dependencies": {},
+    "types": [
+      "void*",
+      "unsigned char*"
+    ],
+    "return": "void",
+    "source": "abi/ford_rzc_profile.cpp",
+    "output": "evidence/typed-ford-rzc-profile/171e0e.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-ford-rzc-profile/batch.assertions",
+    "assertions_sha256": "09f1c9e65f07c3a9b363e3a10bdceee19a5f85f5c3e446f86c586344b0670d3d",
+    "output_sha256": "2f1f00875921edac408c23374b26147191885abacd91b2f3198e0eac6b82adc1",
+    "json_output": "evidence/typed-ford-rzc-profile/batch.json",
+    "json_sha256": "3d672432a8ed26365a7c2b6b681089b78b38a0e4fe90fdc1bbffa900a3a1e837",
+    "evidence": "evidence/ford-rzc-profile.asm",
+    "assembly_corrections": [
+      "Preserve original ARM widths, exact argument count, SYNC-specific offsets, callback reloads, shared host-source state and fixed wire bytes."
+    ],
+    "domain_preconditions": [
+      "Valid menu header pointer and input backing storage; copied libc ranges do not overlap; menu selected index stays within18 records."
+    ]
+  },
+  {
+    "addr": "0x171e36",
+    "name": "CCanFordRzc::DealSyncSrtShort",
+    "symbols": [
+      "_ZN11CCanFordRzc16DealSyncSrtShortEPh"
+    ],
+    "dependencies": {},
+    "types": [
+      "void*",
+      "unsigned char*"
+    ],
+    "return": "void",
+    "source": "abi/ford_rzc_profile.cpp",
+    "output": "evidence/typed-ford-rzc-profile/171e36.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-ford-rzc-profile/batch.assertions",
+    "assertions_sha256": "09f1c9e65f07c3a9b363e3a10bdceee19a5f85f5c3e446f86c586344b0670d3d",
+    "output_sha256": "727ec66a11717fb825921050531dcdff945cae2c16cfd31f7d526ee2812f5f80",
+    "json_output": "evidence/typed-ford-rzc-profile/batch.json",
+    "json_sha256": "3d672432a8ed26365a7c2b6b681089b78b38a0e4fe90fdc1bbffa900a3a1e837",
+    "evidence": "evidence/ford-rzc-profile.asm",
+    "assembly_corrections": [
+      "Preserve original ARM widths, exact argument count, SYNC-specific offsets, callback reloads, shared host-source state and fixed wire bytes."
+    ],
+    "domain_preconditions": [
+      "Valid menu header pointer and input backing storage; copied libc ranges do not overlap; menu selected index stays within18 records."
+    ]
+  },
+  {
+    "addr": "0x171e62",
+    "name": "CCanFordRzc::DealSyncStatus",
+    "symbols": [
+      "_ZN11CCanFordRzc14DealSyncStatusEPh"
+    ],
+    "dependencies": {
+      "_Z12GetTickCountv": {
+        "addr": "0xc8034",
+        "name": "GetTickCount()",
+        "symbol": "_Z12GetTickCountv",
+        "types": [],
+        "return": "unsigned long long",
+        "member": false,
+        "inferred_kuna_return": "int4"
+      }
+    },
+    "types": [
+      "void*",
+      "unsigned char*"
+    ],
+    "return": "void",
+    "source": "abi/ford_rzc_profile.cpp",
+    "output": "evidence/typed-ford-rzc-profile/171e62.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-ford-rzc-profile/batch.assertions",
+    "assertions_sha256": "09f1c9e65f07c3a9b363e3a10bdceee19a5f85f5c3e446f86c586344b0670d3d",
+    "output_sha256": "81e2710b6bcebb17eb1a699ba827693f938cbb82fdb9a3fee6a6451efe931d8e",
+    "json_output": "evidence/typed-ford-rzc-profile/batch.json",
+    "json_sha256": "3d672432a8ed26365a7c2b6b681089b78b38a0e4fe90fdc1bbffa900a3a1e837",
+    "evidence": "evidence/ford-rzc-profile.asm",
+    "assembly_corrections": [
+      "Preserve original ARM widths, exact argument count, SYNC-specific offsets, callback reloads, shared host-source state and fixed wire bytes."
+    ]
+  },
+  {
+    "addr": "0x171f32",
+    "name": "CCanFordRzc::DealActivePark",
+    "symbols": [
+      "_ZN11CCanFordRzc14DealActiveParkEPh"
+    ],
+    "dependencies": {
+      "_ZN4CCan7GotoWinEi": {
+        "addr": "0xc48d0",
+        "name": "CCan::GotoWin(int)",
+        "symbol": "_ZN4CCan7GotoWinEi",
+        "types": [
+          "void*",
+          "int"
+        ],
+        "return": "unsigned int",
+        "member": true,
+        "inferred_kuna_return": "unsigned int"
+      }
+    },
+    "types": [
+      "void*",
+      "unsigned char*"
+    ],
+    "return": "void",
+    "source": "abi/ford_rzc_profile.cpp",
+    "output": "evidence/typed-ford-rzc-profile/171f32.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-ford-rzc-profile/batch.assertions",
+    "assertions_sha256": "09f1c9e65f07c3a9b363e3a10bdceee19a5f85f5c3e446f86c586344b0670d3d",
+    "output_sha256": "96a1e83b865a1bdef34c9b24889a74a44c8decdcb0c7356f57d58732badbf95a",
+    "json_output": "evidence/typed-ford-rzc-profile/batch.json",
+    "json_sha256": "3d672432a8ed26365a7c2b6b681089b78b38a0e4fe90fdc1bbffa900a3a1e837",
+    "evidence": "evidence/ford-rzc-profile.asm",
+    "assembly_corrections": [
+      "Preserve original ARM widths, exact argument count, SYNC-specific offsets, callback reloads, shared host-source state and fixed wire bytes."
+    ]
+  },
+  {
+    "addr": "0x171fbe",
+    "name": "CCanFordRzc::DealDriveData",
+    "symbols": [
+      "_ZN11CCanFordRzc13DealDriveDataEPh"
+    ],
+    "dependencies": {},
+    "types": [
+      "void*",
+      "unsigned char*"
+    ],
+    "return": "void",
+    "source": "abi/ford_rzc_profile.cpp",
+    "output": "evidence/typed-ford-rzc-profile/171fbe.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-ford-rzc-profile/batch.assertions",
+    "assertions_sha256": "09f1c9e65f07c3a9b363e3a10bdceee19a5f85f5c3e446f86c586344b0670d3d",
+    "output_sha256": "bc45aa193e8940c422fe4115f287b591737410bf5d0f4527097ff00186f9fac8",
+    "json_output": "evidence/typed-ford-rzc-profile/batch.json",
+    "json_sha256": "3d672432a8ed26365a7c2b6b681089b78b38a0e4fe90fdc1bbffa900a3a1e837",
+    "evidence": "evidence/ford-rzc-profile.asm",
+    "assembly_corrections": [
+      "Preserve original ARM widths, exact argument count, SYNC-specific offsets, callback reloads, shared host-source state and fixed wire bytes."
+    ]
+  },
+  {
+    "addr": "0x1720a0",
+    "name": "CCanFordRzc::DealHostSrc",
+    "symbols": [
+      "_ZN11CCanFordRzc11DealHostSrcEPh"
+    ],
+    "dependencies": {
+      "_ZN4CCan7GotoWinEi": {
+        "addr": "0xc48d0",
+        "name": "CCan::GotoWin(int)",
+        "symbol": "_ZN4CCan7GotoWinEi",
+        "types": [
+          "void*",
+          "int"
+        ],
+        "return": "unsigned int",
+        "member": true,
+        "inferred_kuna_return": "unsigned int"
+      }
+    },
+    "types": [
+      "void*",
+      "unsigned char*"
+    ],
+    "return": "void",
+    "source": "abi/ford_rzc_profile.cpp",
+    "output": "evidence/typed-ford-rzc-profile/1720a0.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-ford-rzc-profile/batch.assertions",
+    "assertions_sha256": "09f1c9e65f07c3a9b363e3a10bdceee19a5f85f5c3e446f86c586344b0670d3d",
+    "output_sha256": "d885d620f88879bca7a9a53db549ba1c769823bcff9944cb1826f26d20c94290",
+    "json_output": "evidence/typed-ford-rzc-profile/batch.json",
+    "json_sha256": "3d672432a8ed26365a7c2b6b681089b78b38a0e4fe90fdc1bbffa900a3a1e837",
+    "evidence": "evidence/ford-rzc-profile.asm",
+    "assembly_corrections": [
+      "Preserve original ARM widths, exact argument count, SYNC-specific offsets, callback reloads, shared host-source state and fixed wire bytes."
+    ]
+  },
+  {
+    "addr": "0x17216a",
+    "name": "CCanFordRzc::DealHostListInfo",
+    "symbols": [
+      "_ZN11CCanFordRzc16DealHostListInfoEPh"
+    ],
+    "dependencies": {},
+    "types": [
+      "void*",
+      "unsigned char*"
+    ],
+    "return": "void",
+    "source": "abi/ford_rzc_profile.cpp",
+    "output": "evidence/typed-ford-rzc-profile/17216a.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-ford-rzc-profile/batch.assertions",
+    "assertions_sha256": "09f1c9e65f07c3a9b363e3a10bdceee19a5f85f5c3e446f86c586344b0670d3d",
+    "output_sha256": "d3826a6f52cba7fe019f8654a6d7c1dfe04a79a367204dd744645005e0271594",
+    "json_output": "evidence/typed-ford-rzc-profile/batch.json",
+    "json_sha256": "3d672432a8ed26365a7c2b6b681089b78b38a0e4fe90fdc1bbffa900a3a1e837",
+    "evidence": "evidence/ford-rzc-profile.asm",
+    "assembly_corrections": [
+      "Preserve original ARM widths, exact argument count, SYNC-specific offsets, callback reloads, shared host-source state and fixed wire bytes."
+    ],
+    "domain_preconditions": [
+      "Receive length>=4 needs at least min(length,33) input bytes. Valid list indices are1..6,0..2,0..5 by selector;30 bytes are cleared and at most30 copied. Two padding bytes are preserved; text need not be NUL-terminated. Selector/index reloads are retained, with any packet aliases remaining inside valid backing storage."
+    ]
+  },
+  {
+    "addr": "0x172350",
+    "name": "CCanFordRzc::DealChargeInfo",
+    "symbols": [
+      "_ZN11CCanFordRzc14DealChargeInfoEPh"
+    ],
+    "dependencies": {
+      "_ZN11CCanFordRzc8BcdToDecEh": {
+        "addr": "0x172336",
+        "name": "CCanFordRzc::BcdToDec(unsigned char)",
+        "symbol": "_ZN11CCanFordRzc8BcdToDecEh",
+        "types": [
+          "void*",
+          "unsigned char"
+        ],
+        "return": "unsigned int",
+        "member": true,
+        "inferred_kuna_return": "uint4"
+      }
+    },
+    "types": [
+      "void*",
+      "unsigned char*"
+    ],
+    "return": "void",
+    "source": "abi/ford_rzc_profile.cpp",
+    "output": "evidence/typed-ford-rzc-profile/172350.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-ford-rzc-profile/batch.assertions",
+    "assertions_sha256": "09f1c9e65f07c3a9b363e3a10bdceee19a5f85f5c3e446f86c586344b0670d3d",
+    "output_sha256": "d9f1189f9008d5b7408818e16c5a498169467a0ecc48c554ce3012874a267fa0",
+    "json_output": "evidence/typed-ford-rzc-profile/batch.json",
+    "json_sha256": "3d672432a8ed26365a7c2b6b681089b78b38a0e4fe90fdc1bbffa900a3a1e837",
+    "evidence": "evidence/ford-rzc-profile.asm",
+    "assembly_corrections": [
+      "Preserve original ARM widths, exact argument count, SYNC-specific offsets, callback reloads, shared host-source state and fixed wire bytes."
+    ]
+  },
+  {
+    "addr": "0x172eb4",
+    "name": "CCanFordRzc::DealSyncAudioReq",
+    "symbols": [
+      "_ZN11CCanFordRzc16DealSyncAudioReqEPh"
+    ],
+    "dependencies": {
+      "_Z12GetTickCountv": {
+        "addr": "0xc8034",
+        "name": "GetTickCount()",
+        "symbol": "_Z12GetTickCountv",
+        "types": [],
+        "return": "unsigned long long",
+        "member": false,
+        "inferred_kuna_return": "int4"
+      },
+      "_Z13Can_GetUIModev": {
+        "addr": "0xc8b08",
+        "name": "Can_GetUIMode()",
+        "symbol": "_Z13Can_GetUIModev",
+        "types": [],
+        "return": "unsigned int",
+        "member": false,
+        "inferred_kuna_return": "unsigned int"
+      },
+      "_Z17Can_ExdPopMuteSetv": {
+        "addr": "0xc8bb0",
+        "name": "Can_ExdPopMuteSet()",
+        "symbol": "_Z17Can_ExdPopMuteSetv",
+        "types": [],
+        "return": "unsigned int",
+        "member": false,
+        "inferred_kuna_return": "unsigned int"
+      },
+      "_ZN11CCanFordRzc7SendCmdEh": {
+        "addr": "0x172ea4",
+        "name": "CCanFordRzc::SendCmd(unsigned char)",
+        "symbol": "_ZN11CCanFordRzc7SendCmdEh",
+        "types": [
+          "void*",
+          "unsigned char"
+        ],
+        "return": "unsigned int",
+        "member": true,
+        "inferred_kuna_return": "void"
+      }
+    },
+    "types": [
+      "void*",
+      "unsigned char*"
+    ],
+    "return": "void",
+    "source": "abi/ford_rzc_profile.cpp",
+    "output": "evidence/typed-ford-rzc-profile/172eb4.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-ford-rzc-profile/batch.assertions",
+    "assertions_sha256": "09f1c9e65f07c3a9b363e3a10bdceee19a5f85f5c3e446f86c586344b0670d3d",
+    "output_sha256": "90c8d8fed57932ad159c8e4620d4a488da6b31c15a9ec4103c435749388ec66f",
+    "json_output": "evidence/typed-ford-rzc-profile/batch.json",
+    "json_sha256": "3d672432a8ed26365a7c2b6b681089b78b38a0e4fe90fdc1bbffa900a3a1e837",
+    "evidence": "evidence/ford-rzc-profile.asm",
+    "assembly_corrections": [
+      "Preserve original ARM widths, exact argument count, SYNC-specific offsets, callback reloads, shared host-source state and fixed wire bytes."
+    ]
+  },
+  {
+    "addr": "0x172f90",
+    "name": "CCanFordRzc::DealSyncCmd1Deal",
+    "symbols": [
+      "_ZN11CCanFordRzc16DealSyncCmd1DealEPh"
+    ],
+    "dependencies": {
+      "_Z13Can_GetUIModev": {
+        "addr": "0xc8b08",
+        "name": "Can_GetUIMode()",
+        "symbol": "_Z13Can_GetUIModev",
+        "types": [],
+        "return": "unsigned int",
+        "member": false,
+        "inferred_kuna_return": "unsigned int"
+      },
+      "_Z14Can_SoToArmCmdiii": {
+        "addr": "0xc8d88",
+        "name": "Can_SoToArmCmd(int, int, int)",
+        "symbol": "_Z14Can_SoToArmCmdiii",
+        "types": [
+          "int",
+          "int",
+          "int"
+        ],
+        "return": "unsigned int",
+        "member": false,
+        "inferred_kuna_return": "unsigned int"
+      },
+      "_ZN11CCanFordRzc6CarSetEhh": {
+        "addr": "0x172f7c",
+        "name": "CCanFordRzc::CarSet(unsigned char, unsigned char)",
+        "symbol": "_ZN11CCanFordRzc6CarSetEhh",
+        "types": [
+          "void*",
+          "unsigned char",
+          "unsigned char"
+        ],
+        "return": "unsigned int",
+        "member": true,
+        "inferred_kuna_return": "void"
+      },
+      "_ZN4CCan15HandleKeyDirectEi": {
+        "addr": "0xc500c",
+        "name": "CCan::HandleKeyDirect(int)",
+        "symbol": "_ZN4CCan15HandleKeyDirectEi",
+        "types": [
+          "void*",
+          "int"
+        ],
+        "return": "unsigned int",
+        "member": true,
+        "inferred_kuna_return": "unsigned int"
+      }
+    },
+    "types": [
+      "void*",
+      "unsigned char*"
+    ],
+    "return": "void",
+    "source": "abi/ford_rzc_profile.cpp",
+    "output": "evidence/typed-ford-rzc-profile/172f90.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-ford-rzc-profile/batch.assertions",
+    "assertions_sha256": "09f1c9e65f07c3a9b363e3a10bdceee19a5f85f5c3e446f86c586344b0670d3d",
+    "output_sha256": "276d38c100b51f4d2462af65685ec6639cee9e1178e223bd6d249ffc14d1191b",
+    "json_output": "evidence/typed-ford-rzc-profile/batch.json",
+    "json_sha256": "3d672432a8ed26365a7c2b6b681089b78b38a0e4fe90fdc1bbffa900a3a1e837",
+    "evidence": "evidence/ford-rzc-profile.asm",
+    "assembly_corrections": [
+      "Preserve original ARM widths, exact argument count, SYNC-specific offsets, callback reloads, shared host-source state and fixed wire bytes."
+    ]
+  },
+  {
+    "addr": "0x173a76",
+    "name": "CCanFordRzc::CarSet2",
+    "symbols": [
+      "_ZN11CCanFordRzc7CarSet2Ehhh"
+    ],
+    "dependencies": {},
+    "types": [
+      "void*",
+      "unsigned char",
+      "unsigned char",
+      "unsigned char"
+    ],
+    "return": "void",
+    "source": "abi/ford_rzc_profile.cpp",
+    "output": "evidence/typed-ford-rzc-profile/173a76.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-ford-rzc-profile/batch.assertions",
+    "assertions_sha256": "09f1c9e65f07c3a9b363e3a10bdceee19a5f85f5c3e446f86c586344b0670d3d",
+    "output_sha256": "78640fcb684f80ee38b5e580b6b6f141a4e907670bafea3b6b9e37b1dc6dea3c",
+    "json_output": "evidence/typed-ford-rzc-profile/batch.json",
+    "json_sha256": "3d672432a8ed26365a7c2b6b681089b78b38a0e4fe90fdc1bbffa900a3a1e837",
+    "evidence": "evidence/ford-rzc-profile.asm",
+    "assembly_corrections": [
+      "Preserve original ARM widths, exact argument count, SYNC-specific offsets, callback reloads, shared host-source state and fixed wire bytes."
+    ]
+  },
+  {
+    "addr": "0x173a8c",
+    "name": "CCanFordRzc::DealSyncCmd2Deal",
+    "symbols": [
+      "_ZN11CCanFordRzc16DealSyncCmd2DealEPh"
+    ],
+    "dependencies": {
+      "_Z13Can_GetUIModev": {
+        "addr": "0xc8b08",
+        "name": "Can_GetUIMode()",
+        "symbol": "_Z13Can_GetUIModev",
+        "types": [],
+        "return": "unsigned int",
+        "member": false,
+        "inferred_kuna_return": "unsigned int"
+      },
+      "_Z14Can_SoToArmCmdiii": {
+        "addr": "0xc8d88",
+        "name": "Can_SoToArmCmd(int, int, int)",
+        "symbol": "_Z14Can_SoToArmCmdiii",
+        "types": [
+          "int",
+          "int",
+          "int"
+        ],
+        "return": "unsigned int",
+        "member": false,
+        "inferred_kuna_return": "unsigned int"
+      },
+      "_ZN11CCanFordRzc6CarSetEhh": {
+        "addr": "0x172f7c",
+        "name": "CCanFordRzc::CarSet(unsigned char, unsigned char)",
+        "symbol": "_ZN11CCanFordRzc6CarSetEhh",
+        "types": [
+          "void*",
+          "unsigned char",
+          "unsigned char"
+        ],
+        "return": "unsigned int",
+        "member": true,
+        "inferred_kuna_return": "void"
+      },
+      "_ZN11CCanFordRzc7CarSet2Ehhh": {
+        "addr": "0x173a76",
+        "name": "CCanFordRzc::CarSet2(unsigned char, unsigned char, unsigned char)",
+        "symbol": "_ZN11CCanFordRzc7CarSet2Ehhh",
+        "types": [
+          "void*",
+          "unsigned char",
+          "unsigned char",
+          "unsigned char"
+        ],
+        "return": "void",
+        "member": true,
+        "inferred_kuna_return": "void"
+      },
+      "_ZN4CCan15HandleKeyDirectEi": {
+        "addr": "0xc500c",
+        "name": "CCan::HandleKeyDirect(int)",
+        "symbol": "_ZN4CCan15HandleKeyDirectEi",
+        "types": [
+          "void*",
+          "int"
+        ],
+        "return": "unsigned int",
+        "member": true,
+        "inferred_kuna_return": "unsigned int"
+      }
+    },
+    "types": [
+      "void*",
+      "unsigned char*"
+    ],
+    "return": "void",
+    "source": "abi/ford_rzc_profile.cpp",
+    "output": "evidence/typed-ford-rzc-profile/173a8c.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-ford-rzc-profile/batch.assertions",
+    "assertions_sha256": "09f1c9e65f07c3a9b363e3a10bdceee19a5f85f5c3e446f86c586344b0670d3d",
+    "output_sha256": "24e6dfb801a42fe879154dbc970d8e8de8142b788651aa95a4e339cbcfcbcfe5",
+    "json_output": "evidence/typed-ford-rzc-profile/batch.json",
+    "json_sha256": "3d672432a8ed26365a7c2b6b681089b78b38a0e4fe90fdc1bbffa900a3a1e837",
+    "evidence": "evidence/ford-rzc-profile.asm",
+    "assembly_corrections": [
+      "Preserve original ARM widths, exact argument count, SYNC-specific offsets, callback reloads, shared host-source state and fixed wire bytes."
+    ]
+  },
+  {
+    "addr": "0x173e0e",
+    "name": "CCanFordRzc::SendCarType",
+    "symbols": [
+      "_ZN11CCanFordRzc11SendCarTypeEv"
+    ],
+    "dependencies": {
+      "_Z12GetTickCountv": {
+        "addr": "0xc8034",
+        "name": "GetTickCount()",
+        "symbol": "_Z12GetTickCountv",
+        "types": [],
+        "return": "unsigned long long",
+        "member": false,
+        "inferred_kuna_return": "int4"
+      },
+      "_Z6GetYw2v": {
+        "addr": "0xc8374",
+        "name": "GetYw2()",
+        "symbol": "_Z6GetYw2v",
+        "types": [],
+        "return": "unsigned int",
+        "member": false,
+        "inferred_kuna_return": "unsigned int"
+      },
+      "_ZN11CCanFordRzc11SendCarTypeEhh": {
+        "addr": "0x173dfc",
+        "name": "CCanFordRzc::SendCarType(unsigned char, unsigned char)",
+        "symbol": "_ZN11CCanFordRzc11SendCarTypeEhh",
+        "types": [
+          "void*",
+          "unsigned char",
+          "unsigned char"
+        ],
+        "return": "unsigned int",
+        "member": true,
+        "inferred_kuna_return": "void"
+      },
+      "_ZNK4CCan13GetCanSubTypeEv": {
+        "addr": "0xc48ca",
+        "name": "CCan::GetCanSubType() const",
+        "symbol": "_ZNK4CCan13GetCanSubTypeEv",
+        "types": [
+          "void*"
+        ],
+        "return": "unsigned int",
+        "member": true,
+        "inferred_kuna_return": "unsigned int"
+      }
+    },
+    "types": [
+      "void*"
+    ],
+    "return": "void",
+    "source": "abi/ford_rzc_profile.cpp",
+    "output": "evidence/typed-ford-rzc-profile/173e0e.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-ford-rzc-profile/batch.assertions",
+    "assertions_sha256": "09f1c9e65f07c3a9b363e3a10bdceee19a5f85f5c3e446f86c586344b0670d3d",
+    "output_sha256": "46f5582f050f18f5baccafc4804bac3f245b535b7e41b1022c06c47469208447",
+    "json_output": "evidence/typed-ford-rzc-profile/batch.json",
+    "json_sha256": "3d672432a8ed26365a7c2b6b681089b78b38a0e4fe90fdc1bbffa900a3a1e837",
+    "evidence": "evidence/ford-rzc-profile.asm",
+    "assembly_corrections": [
+      "Preserve original ARM widths, exact argument count, SYNC-specific offsets, callback reloads, shared host-source state and fixed wire bytes."
+    ]
+  }
+]

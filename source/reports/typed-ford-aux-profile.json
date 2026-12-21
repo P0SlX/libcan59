@@ -1,0 +1,82 @@
+[
+  {
+    "index": "1456",
+    "table_vma": "0x257444",
+    "name": "FordOldFiestaWcCarSet",
+    "signature": "(IIII)V",
+    "pointer": "0x102d59",
+    "addr": "0x102d58",
+    "thumb": "True",
+    "symbols": [
+      "FordOldFiestaWcCarSet"
+    ],
+    "types": [
+      "void*",
+      "void*",
+      "int",
+      "int",
+      "int",
+      "int"
+    ],
+    "arguments": [
+      {
+        "type": "int",
+        "jni_type": "jint",
+        "name": "arg0",
+        "signature": "I"
+      },
+      {
+        "type": "int",
+        "jni_type": "jint",
+        "name": "arg1",
+        "signature": "I"
+      },
+      {
+        "type": "int",
+        "jni_type": "jint",
+        "name": "arg2",
+        "signature": "I"
+      },
+      {
+        "type": "int",
+        "jni_type": "jint",
+        "name": "arg3",
+        "signature": "I"
+      }
+    ],
+    "caches": [
+      "0x25b180"
+    ],
+    "return": "void",
+    "source": "abi/ford_aux_profile.cpp",
+    "returncode": 0,
+    "error": null,
+    "output": "evidence/typed-ford-aux-profile/102d58.c",
+    "assertions": "evidence/typed-ford-aux-profile/batch.assertions",
+    "assertions_sha256": "9fa50db5f395f168b36c7b36e40b5086bcce5f3d121812b61abd68c585242ee1",
+    "output_sha256": "d22c8164263f6729649e3c4758dbd7a742c84139d1ab8ddc94a0acfc0549ca30",
+    "json_output": "evidence/typed-ford-aux-profile/batch.json",
+    "json_sha256": "09dbbf99c2451834d49e0a288673f4d028d3582d7b999cfe972084558ce9ace0"
+  },
+  {
+    "addr": "0x1a86ac",
+    "name": "CCanFordEscortLy::DealDwInfo",
+    "symbols": [
+      "_ZN16CCanFordEscortLy10DealDwInfoEPh"
+    ],
+    "types": [
+      "void*",
+      "unsigned char*"
+    ],
+    "return": "void",
+    "source": "abi/ford_aux_profile.cpp",
+    "returncode": 0,
+    "error": null,
+    "output": "evidence/typed-ford-aux-profile/1a86ac.c",
+    "assertions": "evidence/typed-ford-aux-profile/batch.assertions",
+    "assertions_sha256": "9fa50db5f395f168b36c7b36e40b5086bcce5f3d121812b61abd68c585242ee1",
+    "output_sha256": "cdaba00473ab9487db52288ba79f4c61df7e86a5bd6054c7524f65f486a4f8ec",
+    "json_output": "evidence/typed-ford-aux-profile/batch.json",
+    "json_sha256": "09dbbf99c2451834d49e0a288673f4d028d3582d7b999cfe972084558ce9ace0"
+  }
+]

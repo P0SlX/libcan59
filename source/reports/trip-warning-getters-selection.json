@@ -1,0 +1,415 @@
+[
+  {
+    "index": "69",
+    "table_vma": "0x253340",
+    "name": "ToyotaGetTripPerMin",
+    "signature": "(Lcom/lgb/canmodule/CanDataInfo$ToyotaConsumpPerMin;Lcom/lgb/canmodule/CanDataInfo$ToyotaConsumpCurrent;Lcom/lgb/canmodule/CanDataInfo$ToyotaConsump15Min;)V",
+    "pointer": "0xd07b9",
+    "addr": "0xd07b8",
+    "thumb": "True",
+    "symbols": "ToyotaGetTripPerMin",
+    "dependencies": [
+      "_ZN11CJNIHandler11SetIntFieldEPKci",
+      "_ZN11CJNIHandler13InitDataClassEP7_JNIEnvP8_jobjectPKc",
+      "_ZN11CJNIHandler16SetIntArrayFieldEPKcPii"
+    ]
+  },
+  {
+    "index": "70",
+    "table_vma": "0x25334c",
+    "name": "ToyotaGetTripHistory",
+    "signature": "(Lcom/lgb/canmodule/CanDataInfo$ToyotaConsumpTrip;)V",
+    "pointer": "0xd09ad",
+    "addr": "0xd09ac",
+    "thumb": "True",
+    "symbols": "ToyotaGetTripHistory",
+    "dependencies": [
+      "_ZN11CJNIHandler11SetIntFieldEPKci",
+      "_ZN11CJNIHandler13InitDataClassEP7_JNIEnvP8_jobjectPKc",
+      "_ZN11CJNIHandler16SetIntArrayFieldEPKcPii"
+    ]
+  },
+  {
+    "index": "85",
+    "table_vma": "0x253400",
+    "name": "HondaDAGetConsumpCurrnt",
+    "signature": "(Lcom/lgb/canmodule/CanDataInfo$HondaYLLCData_1;)V",
+    "pointer": "0xd16dd",
+    "addr": "0xd16dc",
+    "thumb": "True",
+    "symbols": "HondaDAGetConsumpCurrnt",
+    "dependencies": [
+      "_ZN11CJNIHandler11SetIntFieldEPKci",
+      "_ZN11CJNIHandler13InitDataClassEP7_JNIEnvP8_jobjectPKc"
+    ]
+  },
+  {
+    "index": "86",
+    "table_vma": "0x25340c",
+    "name": "HondaDAGetConsumpHistory",
+    "signature": "(Lcom/lgb/canmodule/CanDataInfo$HondaYLLCData_2;)V",
+    "pointer": "0xd1829",
+    "addr": "0xd1828",
+    "thumb": "True",
+    "symbols": "HondaDAGetConsumpHistory",
+    "dependencies": [
+      "_ZN11CJNIHandler11SetIntFieldEPKci",
+      "_ZN11CJNIHandler13InitDataClassEP7_JNIEnvP8_jobjectPKc"
+    ]
+  },
+  {
+    "index": "91",
+    "table_vma": "0x253448",
+    "name": "HondaDAGetConsump",
+    "signature": "(Lcom/lgb/canmodule/CanDataInfo$HondaYLLCData_1;Lcom/lgb/canmodule/CanDataInfo$HondaYLLCData_2;)V",
+    "pointer": "0xd1ac5",
+    "addr": "0xd1ac4",
+    "thumb": "True",
+    "symbols": "HondaDAGetConsump",
+    "dependencies": [
+      "_ZN11CJNIHandler11SetIntFieldEPKci",
+      "_ZN11CJNIHandler13InitDataClassEP7_JNIEnvP8_jobjectPKc"
+    ]
+  },
+  {
+    "index": "101",
+    "table_vma": "0x2534c0",
+    "name": "GMGetWarnVoice",
+    "signature": "(Lcom/lgb/canmodule/CanDataInfo$GM_WarnVoice;)V",
+    "pointer": "0xd2d8d",
+    "addr": "0xd2d8c",
+    "thumb": "True",
+    "symbols": "GMGetWarnVoice",
+    "dependencies": [
+      "_ZN11CJNIHandler11SetIntFieldEPKci",
+      "_ZN11CJNIHandler13InitDataClassEP7_JNIEnvP8_jobjectPKc"
+    ]
+  },
+  {
+    "index": "135",
+    "table_vma": "0x253658",
+    "name": "PSAGetWarn",
+    "signature": "(Lcom/lgb/canmodule/CanDataInfo$PeugWarnInfo;)V",
+    "pointer": "0xd4655",
+    "addr": "0xd4654",
+    "thumb": "True",
+    "symbols": "PSAGetWarn",
+    "dependencies": [
+      "_ZN11CJNIHandler11SetIntFieldEPKci",
+      "_ZN11CJNIHandler13InitDataClassEP7_JNIEnvP8_jobjectPKc",
+      "_ZN11CJNIHandler16SetIntArrayFieldEPKcPii"
+    ]
+  },
+  {
+    "index": "174",
+    "table_vma": "0x25382c",
+    "name": "FordGetWarn",
+    "signature": "(Lcom/lgb/canmodule/CanDataInfo$FordWarn;)V",
+    "pointer": "0xd6345",
+    "addr": "0xd6344",
+    "thumb": "True",
+    "symbols": "FordGetWarn",
+    "dependencies": [
+      "_ZN11CJNIHandler11SetIntFieldEPKci",
+      "_ZN11CJNIHandler13InitDataClassEP7_JNIEnvP8_jobjectPKc",
+      "_ZN11CJNIHandler16SetIntArrayFieldEPKcPii"
+    ]
+  },
+  {
+    "index": "271",
+    "table_vma": "0x253cb8",
+    "name": "JLGetWarn",
+    "signature": "(Lcom/lgb/canmodule/CanDataInfo$JL_WARN_ENTER;)V",
+    "pointer": "0xdb21d",
+    "addr": "0xdb21c",
+    "thumb": "True",
+    "symbols": "JLGetWarn",
+    "dependencies": [
+      "_ZN11CJNIHandler11SetIntFieldEPKci",
+      "_ZN11CJNIHandler13InitDataClassEP7_JNIEnvP8_jobjectPKc"
+    ]
+  },
+  {
+    "index": "350",
+    "table_vma": "0x25406c",
+    "name": "MzdCx4GetAveOilHis",
+    "signature": "(Lcom/lgb/canmodule/CanDataInfo$Cx4_Ave_Oil_His;)V",
+    "pointer": "0xdf2c1",
+    "addr": "0xdf2c0",
+    "thumb": "True",
+    "symbols": "MzdCx4GetAveOilHis",
+    "dependencies": [
+      "_ZN11CJNIHandler11SetIntFieldEPKci",
+      "_ZN11CJNIHandler13InitDataClassEP7_JNIEnvP8_jobjectPKc",
+      "_ZN11CJNIHandler16SetIntArrayFieldEPKcPii"
+    ]
+  },
+  {
+    "index": "351",
+    "table_vma": "0x254078",
+    "name": "MzdCx4GetMineOilInfo",
+    "signature": "(Lcom/lgb/canmodule/CanDataInfo$Cx4_Min_Oil_Info;)V",
+    "pointer": "0xdf365",
+    "addr": "0xdf364",
+    "thumb": "True",
+    "symbols": "MzdCx4GetMineOilInfo",
+    "dependencies": [
+      "_ZN11CJNIHandler11SetIntFieldEPKci",
+      "_ZN11CJNIHandler13InitDataClassEP7_JNIEnvP8_jobjectPKc",
+      "_ZN11CJNIHandler16SetIntArrayFieldEPKcPii"
+    ]
+  },
+  {
+    "index": "539",
+    "table_vma": "0x254948",
+    "name": "ChrOthGetCurFuel",
+    "signature": "(Lcom/lgb/canmodule/CanDataInfo$ChrOthConsumpRang;Lcom/lgb/canmodule/CanDataInfo$ChrOthConsumpCur;)V",
+    "pointer": "0xe6175",
+    "addr": "0xe6174",
+    "thumb": "True",
+    "symbols": "ChrOthGetCurFuel",
+    "dependencies": [
+      "_ZN11CJNIHandler11SetIntFieldEPKci",
+      "_ZN11CJNIHandler13InitDataClassEP7_JNIEnvP8_jobjectPKc",
+      "_ZN11CJNIHandler16SetIntArrayFieldEPKcPii"
+    ]
+  },
+  {
+    "index": "540",
+    "table_vma": "0x254954",
+    "name": "ChrOthGetTripAFuel",
+    "signature": "(Lcom/lgb/canmodule/CanDataInfo$ChrOthTripAConsump;Lcom/lgb/canmodule/CanDataInfo$ChrOthTripASpeed;Lcom/lgb/canmodule/CanDataInfo$ChrOthTripARange;Lcom/lgb/canmodule/CanDataInfo$ChrOthTripATime;)V",
+    "pointer": "0xe624d",
+    "addr": "0xe624c",
+    "thumb": "True",
+    "symbols": "ChrOthGetTripAFuel",
+    "dependencies": [
+      "_ZN11CJNIHandler11SetIntFieldEPKci",
+      "_ZN11CJNIHandler13InitDataClassEP7_JNIEnvP8_jobjectPKc",
+      "_ZN11CJNIHandler16SetIntArrayFieldEPKcPii"
+    ]
+  },
+  {
+    "index": "541",
+    "table_vma": "0x254960",
+    "name": "ChrOthGetTripBFuel",
+    "signature": "(Lcom/lgb/canmodule/CanDataInfo$ChrOthTripBConsump;Lcom/lgb/canmodule/CanDataInfo$ChrOthTripBSpeed;Lcom/lgb/canmodule/CanDataInfo$ChrOthTripBRange;Lcom/lgb/canmodule/CanDataInfo$ChrOthTripBTime;)V",
+    "pointer": "0xe63f1",
+    "addr": "0xe63f0",
+    "thumb": "True",
+    "symbols": "ChrOthGetTripBFuel",
+    "dependencies": [
+      "_ZN11CJNIHandler11SetIntFieldEPKci",
+      "_ZN11CJNIHandler13InitDataClassEP7_JNIEnvP8_jobjectPKc",
+      "_ZN11CJNIHandler16SetIntArrayFieldEPKcPii"
+    ]
+  },
+  {
+    "index": "707",
+    "table_vma": "0x255128",
+    "name": "GolfWcGetVehicleWarn",
+    "signature": "(Lcom/lgb/canmodule/CanDataInfo$GolfWcVehicleWarn;)V",
+    "pointer": "0xecb95",
+    "addr": "0xecb94",
+    "thumb": "True",
+    "symbols": "GolfWcGetVehicleWarn",
+    "dependencies": [
+      "_ZN11CJNIHandler11SetIntFieldEPKci",
+      "_ZN11CJNIHandler13InitDataClassEP7_JNIEnvP8_jobjectPKc",
+      "_ZN11CJNIHandler16SetIntArrayFieldEPKcPii"
+    ]
+  },
+  {
+    "index": "708",
+    "table_vma": "0x255134",
+    "name": "GolfWcGetStartStopWarn",
+    "signature": "(Lcom/lgb/canmodule/CanDataInfo$GolfWcStartStopWarn;)V",
+    "pointer": "0xecc0d",
+    "addr": "0xecc0c",
+    "thumb": "True",
+    "symbols": "GolfWcGetStartStopWarn",
+    "dependencies": [
+      "_ZN11CJNIHandler11SetIntFieldEPKci",
+      "_ZN11CJNIHandler13InitDataClassEP7_JNIEnvP8_jobjectPKc",
+      "_ZN11CJNIHandler16SetIntArrayFieldEPKcPii"
+    ]
+  },
+  {
+    "index": "709",
+    "table_vma": "0x255140",
+    "name": "GolfWcGetConvConWarn",
+    "signature": "(Lcom/lgb/canmodule/CanDataInfo$GolfWcConvConWarn;)V",
+    "pointer": "0xecc8d",
+    "addr": "0xecc8c",
+    "thumb": "True",
+    "symbols": "GolfWcGetConvConWarn",
+    "dependencies": [
+      "_ZN11CJNIHandler11SetIntFieldEPKci",
+      "_ZN11CJNIHandler13InitDataClassEP7_JNIEnvP8_jobjectPKc",
+      "_ZN11CJNIHandler16SetIntArrayFieldEPKcPii"
+    ]
+  },
+  {
+    "index": "877",
+    "table_vma": "0x255920",
+    "name": "HondaWcGetCurYh",
+    "signature": "(Lcom/lgb/canmodule/CanDataInfo$HondaWcCurYh;)V",
+    "pointer": "0xf194d",
+    "addr": "0xf194c",
+    "thumb": "True",
+    "symbols": "HondaWcGetCurYh",
+    "dependencies": [
+      "_ZN11CJNIHandler11SetIntFieldEPKci",
+      "_ZN11CJNIHandler13InitDataClassEP7_JNIEnvP8_jobjectPKc"
+    ]
+  },
+  {
+    "index": "878",
+    "table_vma": "0x25592c",
+    "name": "HondaWcGetHisYh",
+    "signature": "(Lcom/lgb/canmodule/CanDataInfo$HondaWcHisYh;)V",
+    "pointer": "0xf1aa5",
+    "addr": "0xf1aa4",
+    "thumb": "True",
+    "symbols": "HondaWcGetHisYh",
+    "dependencies": [
+      "_ZN11CJNIHandler11SetIntFieldEPKci",
+      "_ZN11CJNIHandler13InitDataClassEP7_JNIEnvP8_jobjectPKc",
+      "_ZN11CJNIHandler16SetIntArrayFieldEPKcPii"
+    ]
+  },
+  {
+    "index": "914",
+    "table_vma": "0x255adc",
+    "name": "FordWcGetWarnInfo",
+    "signature": "(Lcom/lgb/canmodule/CanDataInfo$FordWcWarnInfo;)V",
+    "pointer": "0xf2bc9",
+    "addr": "0xf2bc8",
+    "thumb": "True",
+    "symbols": "FordWcGetWarnInfo",
+    "dependencies": [
+      "_ZN11CJNIHandler11SetIntFieldEPKci",
+      "_ZN11CJNIHandler13InitDataClassEP7_JNIEnvP8_jobjectPKc",
+      "_ZN11CJNIHandler16SetIntArrayFieldEPKcPii"
+    ]
+  },
+  {
+    "index": "989",
+    "table_vma": "0x255e60",
+    "name": "MzdWcGetConsumpTrip",
+    "signature": "(Lcom/lgb/canmodule/CanDataInfo$MzdWCConsumpTrip;)V",
+    "pointer": "0xf54b5",
+    "addr": "0xf54b4",
+    "thumb": "True",
+    "symbols": "MzdWcGetConsumpTrip",
+    "dependencies": [
+      "_ZN11CJNIHandler11SetIntFieldEPKci",
+      "_ZN11CJNIHandler13InitDataClassEP7_JNIEnvP8_jobjectPKc",
+      "_ZN11CJNIHandler16SetIntArrayFieldEPKcPii"
+    ]
+  },
+  {
+    "index": "990",
+    "table_vma": "0x255e6c",
+    "name": "MzdWcGetConsumpPerMin",
+    "signature": "(Lcom/lgb/canmodule/CanDataInfo$MzdWCConsumpPerMin;)V",
+    "pointer": "0xf551d",
+    "addr": "0xf551c",
+    "thumb": "True",
+    "symbols": "MzdWcGetConsumpPerMin",
+    "dependencies": [
+      "_ZN11CJNIHandler11SetIntFieldEPKci",
+      "_ZN11CJNIHandler13InitDataClassEP7_JNIEnvP8_jobjectPKc",
+      "_ZN11CJNIHandler16SetIntArrayFieldEPKcPii"
+    ]
+  },
+  {
+    "index": "1003",
+    "table_vma": "0x255f08",
+    "name": "SaicDtV80GetWarn",
+    "signature": "(Lcom/lgb/canmodule/CanDataInfo$DT_V80_BMS_ERR;)V",
+    "pointer": "0xf5b21",
+    "addr": "0xf5b20",
+    "thumb": "True",
+    "symbols": "SaicDtV80GetWarn",
+    "dependencies": [
+      "_ZN11CJNIHandler11SetIntFieldEPKci",
+      "_ZN11CJNIHandler13InitDataClassEP7_JNIEnvP8_jobjectPKc",
+      "_ZN11CJNIHandler16SetIntArrayFieldEPKcPii"
+    ]
+  },
+  {
+    "index": "1302",
+    "table_vma": "0x256d0c",
+    "name": "SGMWWcGetWarnData",
+    "signature": "(Lcom/lgb/canmodule/CanDataInfo$SGMW_Wc_WarnData;)V",
+    "pointer": "0xfdf59",
+    "addr": "0xfdf58",
+    "thumb": "True",
+    "symbols": "SGMWWcGetWarnData",
+    "dependencies": [
+      "_ZN11CJNIHandler11SetIntFieldEPKci",
+      "_ZN11CJNIHandler13InitDataClassEP7_JNIEnvP8_jobjectPKc",
+      "_ZN11CJNIHandler16SetIntArrayFieldEPKcPii"
+    ]
+  },
+  {
+    "index": "1332",
+    "table_vma": "0x256e74",
+    "name": "SitechDevCwGetBmsWarn",
+    "signature": "(Lcom/lgb/canmodule/CanDataInfo$SitechDev_BmsWarn;)V",
+    "pointer": "0xff1cd",
+    "addr": "0xff1cc",
+    "thumb": "True",
+    "symbols": "SitechDevCwGetBmsWarn",
+    "dependencies": [
+      "_ZN11CJNIHandler11SetIntFieldEPKci",
+      "_ZN11CJNIHandler13InitDataClassEP7_JNIEnvP8_jobjectPKc"
+    ]
+  },
+  {
+    "index": "1455",
+    "table_vma": "0x257438",
+    "name": "FordOldFiestaWcGetWarnData",
+    "signature": "(Lcom/lgb/canmodule/CanDataInfo$FiestaWc_WarnData;)V",
+    "pointer": "0x102cf1",
+    "addr": "0x102cf0",
+    "thumb": "True",
+    "symbols": "FordOldFiestaWcGetWarnData",
+    "dependencies": [
+      "_ZN11CJNIHandler11SetIntFieldEPKci",
+      "_ZN11CJNIHandler13InitDataClassEP7_JNIEnvP8_jobjectPKc",
+      "_ZN11CJNIHandler16SetIntArrayFieldEPKcPii"
+    ]
+  },
+  {
+    "index": "1748",
+    "table_vma": "0x2581f4",
+    "name": "OpelAntaraOdGetWarnInfo",
+    "signature": "(Lcom/lgb/canmodule/CanDataInfo$OpelAntaraOd_TpmsWarn;)V",
+    "pointer": "0x10b581",
+    "addr": "0x10b580",
+    "thumb": "True",
+    "symbols": "OpelAntaraOdGetWarnInfo",
+    "dependencies": [
+      "_ZN11CJNIHandler11SetIntFieldEPKci",
+      "_ZN11CJNIHandler13InitDataClassEP7_JNIEnvP8_jobjectPKc",
+      "_ZN11CJNIHandler16SetIntArrayFieldEPKcPii"
+    ]
+  },
+  {
+    "index": "1935",
+    "table_vma": "0x258ab8",
+    "name": "IvecoOs48vRzcGetWarnInfo",
+    "signature": "(Lcom/lgb/canmodule/CanDataInfo$IvecoOs48vRzc_WarnInfo;)V",
+    "pointer": "0x112de9",
+    "addr": "0x112de8",
+    "thumb": "True",
+    "symbols": "IvecoOs48vRzcGetWarnInfo",
+    "dependencies": [
+      "_ZN11CJNIHandler11SetIntFieldEPKci",
+      "_ZN11CJNIHandler13InitDataClassEP7_JNIEnvP8_jobjectPKc",
+      "_ZN11CJNIHandler16SetIntArrayFieldEPKcPii"
+    ]
+  }
+]

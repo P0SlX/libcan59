@@ -1,0 +1,261 @@
+{
+  "phase": "reconstructed; full integrated ARM differential campaign passed",
+  "functions": 23,
+  "errors": 0,
+  "signatures": {
+    "void*": 23
+  },
+  "globals": {
+    "dat_25ba1c": [
+      "0x120128"
+    ],
+    "dat_252818": [
+      "0x120128",
+      "0x120310",
+      "0x136aa8",
+      "0x136d18",
+      "0x148f00",
+      "0x14aa94",
+      "0x165810",
+      "0x16eaf4",
+      "0x16ecf4",
+      "0x1778f8",
+      "0x17af8c",
+      "0x17ed0c",
+      "0x1880a0",
+      "0x1882a0",
+      "0x1a423c",
+      "0x1a9b74",
+      "0x1b754c",
+      "0x1ba60c",
+      "0x1c70e8",
+      "0x1c84f8",
+      "0x1c86e0"
+    ],
+    "dat_25ba20": [
+      "0x120310"
+    ],
+    "dat_25bbe8": [
+      "0x136aa8"
+    ],
+    "dat_25bbec": [
+      "0x136d18"
+    ],
+    "dat_25bc7c": [
+      "0x148f00"
+    ],
+    "dat_25bc94": [
+      "0x14aa94"
+    ],
+    "dat_25bd14": [
+      "0x165810"
+    ],
+    "dat_25bd3c": [
+      "0x16eaf4"
+    ],
+    "dat_25bd40": [
+      "0x16ecf4"
+    ],
+    "dat_25bd74": [
+      "0x1778f8"
+    ],
+    "dat_25bd78": [
+      "0x177a9c"
+    ],
+    "dat_25bd7c": [
+      "0x177b04"
+    ],
+    "dat_25bd98": [
+      "0x17af8c"
+    ],
+    "dat_25bdb0": [
+      "0x17ed0c"
+    ],
+    "dat_25be20": [
+      "0x1880a0"
+    ],
+    "dat_25be24": [
+      "0x1882a0"
+    ],
+    "dat_25bf28": [
+      "0x1a423c"
+    ],
+    "dat_25bf48": [
+      "0x1a9b74"
+    ],
+    "dat_25bf94": [
+      "0x1b754c"
+    ],
+    "dat_25bf9c": [
+      "0x1ba60c"
+    ],
+    "dat_25bfec": [
+      "0x1c70e8"
+    ],
+    "dat_25bff0": [
+      "0x1c84f8"
+    ],
+    "dat_25bff4": [
+      "0x1c86e0"
+    ]
+  },
+  "special": {
+    "SUB": [
+      "0x120128",
+      "0x136aa8",
+      "0x1c84f8"
+    ],
+    "sprintf": [
+      "0x120128",
+      "0x136aa8",
+      "0x1c84f8"
+    ],
+    "strlen": [
+      "0x120128",
+      "0x136aa8",
+      "0x1c84f8"
+    ],
+    "code": [
+      "0x120128",
+      "0x120310",
+      "0x136aa8",
+      "0x136d18",
+      "0x148f00",
+      "0x14aa94",
+      "0x165810",
+      "0x16eaf4",
+      "0x16ecf4",
+      "0x1778f8",
+      "0x177a9c",
+      "0x177b04",
+      "0x17af8c",
+      "0x17ed0c",
+      "0x1880a0",
+      "0x1882a0",
+      "0x1a423c",
+      "0x1a9b74",
+      "0x1b754c",
+      "0x1ba60c",
+      "0x1c70e8",
+      "0x1c84f8",
+      "0x1c86e0"
+    ],
+    "memcpy": [
+      "0x120310",
+      "0x136d18",
+      "0x16ecf4",
+      "0x177a9c",
+      "0x177b04",
+      "0x1882a0",
+      "0x1c86e0"
+    ],
+    "__aeabi": [
+      "0x148f00",
+      "0x165810",
+      "0x16eaf4",
+      "0x1778f8",
+      "0x17af8c",
+      "0x17ed0c",
+      "0x1880a0",
+      "0x1ba60c",
+      "0x1c70e8"
+    ]
+  },
+  "largest": [
+    {
+      "addr": "0x17ed0c",
+      "name": "CCanFordWc::SendNaviInfo",
+      "lines": 176
+    },
+    {
+      "addr": "0x17af8c",
+      "name": "CCanHyundaiWc::SendNaviInfo",
+      "lines": 173
+    },
+    {
+      "addr": "0x16eaf4",
+      "name": "CCanGolfWc::SendNaviInfo",
+      "lines": 164
+    },
+    {
+      "addr": "0x1880a0",
+      "name": "CCanCcH6Wc::SendNaviInfo",
+      "lines": 164
+    },
+    {
+      "addr": "0x1778f8",
+      "name": "CCanNissanWc::SendNaviInfo",
+      "lines": 142
+    },
+    {
+      "addr": "0x14aa94",
+      "name": "CCanCS75::SendNaviInfo",
+      "lines": 117
+    },
+    {
+      "addr": "0x1a9b74",
+      "name": "CCanChanACos1Wc::SendNaviInfo",
+      "lines": 112
+    },
+    {
+      "addr": "0x1c70e8",
+      "name": "CCanSaicAllWc::SendNaviInfo",
+      "lines": 99
+    }
+  ],
+  "dependencies": [
+    {
+      "addr": "0xc8034",
+      "name": "GetTickCount()",
+      "symbol": "_Z12GetTickCountv",
+      "types": [],
+      "return": "unsigned int",
+      "member": false,
+      "inferred_kuna_return": "int4"
+    },
+    {
+      "addr": "0xc8904",
+      "name": "Can_GetNaviInfo(Can_NaviInfo&)",
+      "symbol": "_Z15Can_GetNaviInfoR12Can_NaviInfo",
+      "types": [
+        "void*"
+      ],
+      "return": "unsigned int",
+      "member": false,
+      "inferred_kuna_return": "unsigned int"
+    },
+    {
+      "addr": "0xc48ca",
+      "name": "CCan::GetCanSubType() const",
+      "symbol": "_ZNK4CCan13GetCanSubTypeEv",
+      "types": [
+        "void*"
+      ],
+      "return": "unsigned int",
+      "member": true,
+      "inferred_kuna_return": "unsigned int"
+    },
+    {
+      "addr": "0xc8ca8",
+      "name": "Sleep(int)",
+      "symbol": "_Z5Sleepi",
+      "types": [
+        "int"
+      ],
+      "return": "unsigned int",
+      "member": false,
+      "inferred_kuna_return": "cxa_finalize(void)"
+    }
+  ],
+  "implementation_notes": [
+    "Use source_selectors/host_compass format-word support and 8-byte aligned stack extents; keep typed JSON stack aliases.",
+    "All 23 globals are 32-bit timer values; 45 load/store references recorded in navigation-senders-global-widths.json.",
+    "Reconstruct the missing R2 integer argument in sprintf(\"%d\") for 120128,136aa8,1c84f8 from ARM loads at this+8c4 (MsgDisM). The %.1f alternate path consumes a true ARM double.",
+    "Restore every signed AEABI remainder consumer; GolfWc and CcH6Wc have two distinct remainder variables, for DestTime and LastTime.",
+    "Can_NaviInfo is already defined in include/can59/abi/MediaBridge.hpp: 0x128 bytes; instance at self+0x7f0. Road name offset 0x50, next road 0x91, MsgDisM 0xd4, destination name 0xe4.",
+    "Can_GetNaviInfo reconstruction already exists in abi/navigation_bridge.cpp and uses JNI field helpers. Consider integration with that source instead of duplicating its structure or field acquisition.",
+    "NissanWc SendNaviNameInfo checks subtype 6, compares/copies 30 bytes but sends 31 bytes from self+840. Preserve that distinct cache and payload extent.",
+    "Toyota next-road and destination-name selection compares 50 bytes and sends 52-byte packets; unchanged next-road falls through to destination-name comparison."
+  ],
+  "validation": "reports/arm-navigation-senders-differential.json"
+}

@@ -1,0 +1,22 @@
+{
+  "functions": 538,
+  "trials_per_function": 2624,
+  "comparisons": 1411712,
+  "returncode": 0,
+  "stdout": "PASS: packet decoders, full object bytes, source buffers and ordered callback arguments match original ARM\n",
+  "stderr": "",
+  "scope": "Whole scalar packet decoders. Every first-byte value and eight subtype/factory/state patterns; the second byte also varies independently at 0,127,128,255. Extra cases cover 36 subtypes and eight payload/state patterns, each replayed on its resulting state to exercise unchanged-value paths. Compare full allocated object plus canaries, entire input buffer and ordered typed dependency arguments. Callbacks can mutate state and payload. Clock and UI callbacks are recording doubles; original EABI arithmetic executes without doubles. Void returns are excluded.",
+  "source_sha256": {
+    "../libcan59.so": "2b2b7f57833299ce909706a4e23549bcfe0f1d106ef3204243a0fc4098e45a84",
+    "../reverse-engineering/recovered/index.json": "7852b78f9e76af7d9d7b2dcdf6b82eb92a8d782e9da8106342f30c7caeda02ac",
+    "../reverse-engineering/scripts/inventory.py": "3e0d6f0f5af8b921d15ee902aed0e13ceb7c4ff3965ee3f6407729552b6c0240",
+    "abi/packet_decoders.cpp": "c997d2047fba73d6a62f60bf8fed4dbde1401a90158d00ebdcae4ba2a467b3ef",
+    "include/can59/abi/PacketDecoders.hpp": "ae1d591064c512fc60e83f1a2ca130a965a47fb9325c840241d92de1096de8b7",
+    "reports/packet-decoder-dependencies.json": "79d7521d0c62bc8f7f9c06fad4ab13c1d0d7e451ed95e360bd79a2098943e91e",
+    "reports/packet-decoders.json": "ccb18223cc3bf4b3c65625d7dc6290bf5214a9faa2ab4e5a3540b1403fbbe066",
+    "tests/support/legacy_symbols.hpp": "122fbb4a0acb8908e20ddf59b02134c6052b84bb9962091f1faf5e5e34926f76",
+    "tools/test_packet_decoders_arm.py": "fe3aa096e04fa6659877d398d5e0cd43afce164a459af6db16877922ff94e93c",
+    "tools/test_provenance.py": "a3f50e9681685ddcbec00b70afe27d0838b5a59346caf37f287c621e5e9a9ebb",
+    "tools/toolchain.py": "ea525fa4ab4b06c3fc3c2c41c3f3ca70de20e403104288cc658a43c309c50120"
+  }
+}

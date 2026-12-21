@@ -1,0 +1,69 @@
+{
+  "module": "Ford Escort Ly gear and Old Fiesta Wc auxiliary JNI command",
+  "sources": [
+    "abi/ford_aux_profile.cpp"
+  ],
+  "new_native_methods": 1,
+  "new_JNI_methods": 1,
+  "class_inventory": [
+    {
+      "class": "CCanFordEscortLy",
+      "addresses": 16,
+      "symbols_including_aliases": 18,
+      "new_address": "0x1a86ac"
+    },
+    {
+      "class": "CCanOldFiestaWc",
+      "addresses": 16,
+      "symbols_including_aliases": 18,
+      "new_address": null,
+      "related_JNI_command": "FordOldFiestaWcCarSet"
+    }
+  ],
+  "factory": [
+    {
+      "class": "CCanFordEscortLy",
+      "type": 253,
+      "allocation": 3912
+    },
+    {
+      "class": "CCanOldFiestaWc",
+      "type": 262,
+      "allocation": 3912,
+      "cache": "0x25b180"
+    }
+  ],
+  "factory_proof": [
+    "reports/factory.json",
+    "abi/startup.cpp"
+  ],
+  "evidence": [
+    "../reverse-engineering/evidence/ford-aux-profile.asm",
+    "../reverse-engineering/evidence/typed-ford-aux-profile/batch.json"
+  ],
+  "contracts": {
+    "DealDwInfo": "Set32-bit update flags0x14/0x18 before loading packet byte0; map0x11\u21921,0x12\u21924,0x13\u21925,otherwise0; write32-bit gear word0x80. Valid aliases preserve flag-before-read ordering.",
+    "FordOldFiestaWcCarSet": "JNI(IIII)V, cache0x25b180 absent returns. Read cache once, ignore env/class, narrow four independent jint arguments into unsigned bytes and call actual CCanOldFiestaWc::CarSet0x1ae2f8. Sender emits command0xa2,length4 via vtable0x2c.",
+    "typed_Kuna_correction": "Typed decompilation aliases arg2 andarg3 when restoring stack slot. Original Thumb loads arg2 into r5 at0x102d5e andarg3 into r4 at0x102d64, narrows r4 to stacked fourth payload argument andmoves narrowed r5 to r3. Source and differential retain distinct third/fourth bytes."
+  },
+  "dependencies": {
+    "abi/jni_getters.cpp": [
+      "can59::abi::nativeCache"
+    ],
+    "abi/native_commands.cpp": [
+      "native_command_1ae2f8 / CCanOldFiestaWc::CarSet"
+    ]
+  },
+  "validation": {
+    "integrated_report": "reports/arm-ford-aux-profile-integrated-differential.json",
+    "comparisons": 393216,
+    "returncode": 0,
+    "strict_ARM_compile": "Passed -Wall -Wextra -Wpedantic -Werror -fno-strict-aliasing -fwrapv"
+  },
+  "domain_limits": [
+    "Bounded object/packet access only; callback state mutations stay within3912-byte original allocation despite larger fixture banks. No JVM or hardware.",
+    "Common GetCarInfo0xe4a98 andGetCarInfoAidl0xe4fa8 remain pending; no gear-decoder-to-JNI claim.",
+    "CCanOldFiestaWc is distinct from CCanOldFiesta. Other pending names lacking Ford prefix includeOldFiestaGetText0xdb47c andCCanOldFiesta::SendHostSta0x13e2b4; not reconstructed in this chunk.",
+    "Class symbol coverage does not establish complete drop-in library readiness."
+  ]
+}

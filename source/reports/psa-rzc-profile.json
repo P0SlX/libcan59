@@ -1,0 +1,597 @@
+[
+  {
+    "addr": "0x1630b6",
+    "name": "CCanPSARzc::AddFunc",
+    "symbols": [
+      "_ZN10CCanPSARzc7AddFuncEiii"
+    ],
+    "dependencies": {},
+    "types": [
+      "void*",
+      "int",
+      "int",
+      "int"
+    ],
+    "return": "void",
+    "source": "abi/psa_rzc_profile.cpp",
+    "output": "evidence/typed-psa-rzc-profile/1630b6.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-psa-rzc-profile/batch.assertions",
+    "assertions_sha256": "11f3601b2859639b5f7048a40bda4012c6310b8e56a0808047ddf4b3147e6afe",
+    "output_sha256": "0faf4c59e2b9c1baa819ee73fde457020c24f7d0e87194fbd705538a8e7f45f6",
+    "json_output": "evidence/typed-psa-rzc-profile/batch.json",
+    "json_sha256": "763c12f70fbaa7d5eb81b0fff5bfc63d8d2eef8a252265eda80d704af2638ca2",
+    "evidence": "evidence/psa-rzc-profile.asm",
+    "assembly_corrections": [
+      "Preserve exact field widths, selector branches, unsigned arithmetic and read/write order, including packet/object aliases."
+    ]
+  },
+  {
+    "addr": "0x1630d2",
+    "name": "CCanPSARzc::DealFuncInfo",
+    "symbols": [
+      "_ZN10CCanPSARzc12DealFuncInfoEPh"
+    ],
+    "dependencies": {
+      "_ZN10CCanPSARzc7AddFuncEiii": {
+        "addr": "0x1630b6",
+        "name": "CCanPSARzc::AddFunc(int, int, int)",
+        "symbol": "_ZN10CCanPSARzc7AddFuncEiii",
+        "types": [
+          "void*",
+          "int",
+          "int",
+          "int"
+        ],
+        "return": "void",
+        "member": true,
+        "inferred_kuna_return": "void"
+      },
+      "_ZN4CCan7GotoWinEi": {
+        "addr": "0xc48d0",
+        "name": "CCan::GotoWin(int)",
+        "symbol": "_ZN4CCan7GotoWinEi",
+        "types": [
+          "void*",
+          "int"
+        ],
+        "return": "unsigned int",
+        "member": true,
+        "inferred_kuna_return": "unsigned int"
+      }
+    },
+    "types": [
+      "void*",
+      "unsigned char*"
+    ],
+    "return": "void",
+    "source": "abi/psa_rzc_profile.cpp",
+    "output": "evidence/typed-psa-rzc-profile/1630d2.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-psa-rzc-profile/batch.assertions",
+    "assertions_sha256": "11f3601b2859639b5f7048a40bda4012c6310b8e56a0808047ddf4b3147e6afe",
+    "output_sha256": "587aa8da1f72547bd53e71fff1744d6d1d623f692293210470446568c6f616a6",
+    "json_output": "evidence/typed-psa-rzc-profile/batch.json",
+    "json_sha256": "763c12f70fbaa7d5eb81b0fff5bfc63d8d2eef8a252265eda80d704af2638ca2",
+    "evidence": "evidence/psa-rzc-profile.asm",
+    "assembly_corrections": [
+      "Preserve exact field widths, selector branches, unsigned arithmetic and read/write order, including packet/object aliases."
+    ]
+  },
+  {
+    "addr": "0x163256",
+    "name": "CCanPSARzc::DealMemTab",
+    "symbols": [
+      "_ZN10CCanPSARzc10DealMemTabEPh"
+    ],
+    "dependencies": {},
+    "types": [
+      "void*",
+      "unsigned char*"
+    ],
+    "return": "void",
+    "source": "abi/psa_rzc_profile.cpp",
+    "output": "evidence/typed-psa-rzc-profile/163256.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-psa-rzc-profile/batch.assertions",
+    "assertions_sha256": "11f3601b2859639b5f7048a40bda4012c6310b8e56a0808047ddf4b3147e6afe",
+    "output_sha256": "0a7778022a834b46f4c04721508452ca3d76b01cc48afdf81d82be6f3546d0b5",
+    "json_output": "evidence/typed-psa-rzc-profile/batch.json",
+    "json_sha256": "763c12f70fbaa7d5eb81b0fff5bfc63d8d2eef8a252265eda80d704af2638ca2",
+    "evidence": "evidence/psa-rzc-profile.asm",
+    "assembly_corrections": [
+      "Preserve exact field widths, selector branches, unsigned arithmetic and read/write order, including packet/object aliases."
+    ]
+  },
+  {
+    "addr": "0x1632aa",
+    "name": "CCanPSARzc::DealCruiseLimit",
+    "symbols": [
+      "_ZN10CCanPSARzc15DealCruiseLimitEPh"
+    ],
+    "dependencies": {},
+    "types": [
+      "void*",
+      "unsigned char*"
+    ],
+    "return": "void",
+    "source": "abi/psa_rzc_profile.cpp",
+    "output": "evidence/typed-psa-rzc-profile/1632aa.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-psa-rzc-profile/batch.assertions",
+    "assertions_sha256": "11f3601b2859639b5f7048a40bda4012c6310b8e56a0808047ddf4b3147e6afe",
+    "output_sha256": "f74a648086afb2606243d7707c7497acec50eb1808ed074107ec4e592076e01e",
+    "json_output": "evidence/typed-psa-rzc-profile/batch.json",
+    "json_sha256": "763c12f70fbaa7d5eb81b0fff5bfc63d8d2eef8a252265eda80d704af2638ca2",
+    "evidence": "evidence/psa-rzc-profile.asm",
+    "assembly_corrections": [
+      "Preserve exact field widths, selector branches, unsigned arithmetic and read/write order, including packet/object aliases."
+    ]
+  },
+  {
+    "addr": "0x163308",
+    "name": "CCanPSARzc::DealCruiseDisp",
+    "symbols": [
+      "_ZN10CCanPSARzc14DealCruiseDispEPh"
+    ],
+    "dependencies": {
+      "_ZN4CCan7GotoWinEi": {
+        "addr": "0xc48d0",
+        "name": "CCan::GotoWin(int)",
+        "symbol": "_ZN4CCan7GotoWinEi",
+        "types": [
+          "void*",
+          "int"
+        ],
+        "return": "unsigned int",
+        "member": true,
+        "inferred_kuna_return": "unsigned int"
+      }
+    },
+    "types": [
+      "void*",
+      "unsigned char*"
+    ],
+    "return": "void",
+    "source": "abi/psa_rzc_profile.cpp",
+    "output": "evidence/typed-psa-rzc-profile/163308.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-psa-rzc-profile/batch.assertions",
+    "assertions_sha256": "11f3601b2859639b5f7048a40bda4012c6310b8e56a0808047ddf4b3147e6afe",
+    "output_sha256": "dc2a0fbba7f20963412e0d0550519880a6745686fa04b131bd5ef50aff16268d",
+    "json_output": "evidence/typed-psa-rzc-profile/batch.json",
+    "json_sha256": "763c12f70fbaa7d5eb81b0fff5bfc63d8d2eef8a252265eda80d704af2638ca2",
+    "evidence": "evidence/psa-rzc-profile.asm",
+    "assembly_corrections": [
+      "Recover explicit initialized wire buffers and signed conditions from the original Thumb instructions; preserve original field widths and call order."
+    ]
+  },
+  {
+    "addr": "0x16336c",
+    "name": "CCanPSARzc::DealCheckInfo",
+    "symbols": [
+      "_ZN10CCanPSARzc13DealCheckInfoEPh"
+    ],
+    "dependencies": {
+      "_ZN10CCanPSARzc8AddCheckEi": {
+        "addr": "0x163354",
+        "name": "CCanPSARzc::AddCheck(int)",
+        "symbol": "_ZN10CCanPSARzc8AddCheckEi",
+        "types": [
+          "void*",
+          "int"
+        ],
+        "return": "void",
+        "member": true,
+        "inferred_kuna_return": "void"
+      }
+    },
+    "types": [
+      "void*",
+      "unsigned char*"
+    ],
+    "return": "void",
+    "source": "abi/psa_rzc_profile.cpp",
+    "output": "evidence/typed-psa-rzc-profile/16336c.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-psa-rzc-profile/batch.assertions",
+    "assertions_sha256": "11f3601b2859639b5f7048a40bda4012c6310b8e56a0808047ddf4b3147e6afe",
+    "output_sha256": "8914356f1b34f6e003c5630d3f1d04cc5332a58a740448b725a651806510d6bb",
+    "json_output": "evidence/typed-psa-rzc-profile/batch.json",
+    "json_sha256": "763c12f70fbaa7d5eb81b0fff5bfc63d8d2eef8a252265eda80d704af2638ca2",
+    "evidence": "evidence/psa-rzc-profile.asm",
+    "assembly_corrections": [
+      "Recover explicit initialized wire buffers and signed conditions from the original Thumb instructions; preserve original field widths and call order."
+    ]
+  },
+  {
+    "addr": "0x1634c6",
+    "name": "CCanPSARzc::SetDis",
+    "symbols": [
+      "_ZN10CCanPSARzc6SetDisEi"
+    ],
+    "dependencies": {},
+    "types": [
+      "void*",
+      "int"
+    ],
+    "return": "void",
+    "source": "abi/psa_rzc_profile.cpp",
+    "output": "evidence/typed-psa-rzc-profile/1634c6.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-psa-rzc-profile/batch.assertions",
+    "assertions_sha256": "11f3601b2859639b5f7048a40bda4012c6310b8e56a0808047ddf4b3147e6afe",
+    "output_sha256": "99e33ad16e7fa61af3ff86087dc6cc1598ba72cb8f2d533fa16dbe305720f9c3",
+    "json_output": "evidence/typed-psa-rzc-profile/batch.json",
+    "json_sha256": "763c12f70fbaa7d5eb81b0fff5bfc63d8d2eef8a252265eda80d704af2638ca2",
+    "evidence": "evidence/psa-rzc-profile.asm",
+    "assembly_corrections": [
+      "Recover explicit initialized wire buffers and signed conditions from the original Thumb instructions; preserve original field widths and call order."
+    ]
+  },
+  {
+    "addr": "0x1634e6",
+    "name": "CCanPSARzc::ClearPage",
+    "symbols": [
+      "_ZN10CCanPSARzc9ClearPageEh"
+    ],
+    "dependencies": {},
+    "types": [
+      "void*",
+      "unsigned char"
+    ],
+    "return": "void",
+    "source": "abi/psa_rzc_profile.cpp",
+    "output": "evidence/typed-psa-rzc-profile/1634e6.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-psa-rzc-profile/batch.assertions",
+    "assertions_sha256": "11f3601b2859639b5f7048a40bda4012c6310b8e56a0808047ddf4b3147e6afe",
+    "output_sha256": "d2011048614aae3deda581ba22cc52cf18cb62ba47c4f8ac135bbe2b3088cfd6",
+    "json_output": "evidence/typed-psa-rzc-profile/batch.json",
+    "json_sha256": "763c12f70fbaa7d5eb81b0fff5bfc63d8d2eef8a252265eda80d704af2638ca2",
+    "evidence": "evidence/psa-rzc-profile.asm",
+    "assembly_corrections": [
+      "Recover explicit initialized wire buffers and signed conditions from the original Thumb instructions; preserve original field widths and call order."
+    ]
+  },
+  {
+    "addr": "0x163524",
+    "name": "CCanPSARzc::SetPage",
+    "symbols": [
+      "_ZN10CCanPSARzc7SetPageEh"
+    ],
+    "dependencies": {
+      "_Z5Sleepi": {
+        "addr": "0xc8ca8",
+        "name": "Sleep(int)",
+        "symbol": "_Z5Sleepi",
+        "types": [
+          "int"
+        ],
+        "return": "unsigned int",
+        "member": false,
+        "inferred_kuna_return": "cxa_finalize(void)"
+      },
+      "_ZN10CCanPSARzc5QueryEhh": {
+        "addr": "0x16350c",
+        "name": "CCanPSARzc::Query(unsigned char, unsigned char)",
+        "symbol": "_ZN10CCanPSARzc5QueryEhh",
+        "types": [
+          "void*",
+          "unsigned char",
+          "unsigned char"
+        ],
+        "return": "void",
+        "member": true,
+        "inferred_kuna_return": "void"
+      }
+    },
+    "types": [
+      "void*",
+      "unsigned char"
+    ],
+    "return": "void",
+    "source": "abi/psa_rzc_profile.cpp",
+    "output": "evidence/typed-psa-rzc-profile/163524.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-psa-rzc-profile/batch.assertions",
+    "assertions_sha256": "11f3601b2859639b5f7048a40bda4012c6310b8e56a0808047ddf4b3147e6afe",
+    "output_sha256": "392ac273a1ce490f3367fd56525ff004c43f85b5b9cef831011fe67685a5536f",
+    "json_output": "evidence/typed-psa-rzc-profile/batch.json",
+    "json_sha256": "763c12f70fbaa7d5eb81b0fff5bfc63d8d2eef8a252265eda80d704af2638ca2",
+    "evidence": "evidence/psa-rzc-profile.asm",
+    "assembly_corrections": [
+      "Recover explicit initialized wire buffers and signed conditions from the original Thumb instructions; preserve original field widths and call order."
+    ]
+  },
+  {
+    "addr": "0x163568",
+    "name": "CCanPSARzc::MemTabSet",
+    "symbols": [
+      "_ZN10CCanPSARzc9MemTabSetER10PeugMemTabi"
+    ],
+    "dependencies": {},
+    "types": [
+      "void*",
+      "void*",
+      "int"
+    ],
+    "return": "void",
+    "source": "abi/psa_rzc_profile.cpp",
+    "output": "evidence/typed-psa-rzc-profile/163568.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-psa-rzc-profile/batch.assertions",
+    "assertions_sha256": "11f3601b2859639b5f7048a40bda4012c6310b8e56a0808047ddf4b3147e6afe",
+    "output_sha256": "bac2ec9fd3cc969fabc1de54da402083c6bfc0216d9f594465b501025bb1c65e",
+    "json_output": "evidence/typed-psa-rzc-profile/batch.json",
+    "json_sha256": "763c12f70fbaa7d5eb81b0fff5bfc63d8d2eef8a252265eda80d704af2638ca2",
+    "evidence": "evidence/psa-rzc-profile.asm",
+    "assembly_corrections": [
+      "Recover explicit initialized wire buffers and signed conditions from the original Thumb instructions; preserve original field widths and call order."
+    ]
+  },
+  {
+    "addr": "0x163608",
+    "name": "CCanPSARzc::SpeedSetBase",
+    "symbols": [
+      "_ZN10CCanPSARzc12SpeedSetBaseER10PeugMemTabii"
+    ],
+    "dependencies": {},
+    "types": [
+      "void*",
+      "void*",
+      "int",
+      "int"
+    ],
+    "return": "void",
+    "source": "abi/psa_rzc_profile.cpp",
+    "output": "evidence/typed-psa-rzc-profile/163608.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-psa-rzc-profile/batch.assertions",
+    "assertions_sha256": "11f3601b2859639b5f7048a40bda4012c6310b8e56a0808047ddf4b3147e6afe",
+    "output_sha256": "0c19f16a15d8530deb5ad7bca06cb92dcc0eb585ffbae02f6d3ec84d3ddab4a8",
+    "json_output": "evidence/typed-psa-rzc-profile/batch.json",
+    "json_sha256": "763c12f70fbaa7d5eb81b0fff5bfc63d8d2eef8a252265eda80d704af2638ca2",
+    "evidence": "evidence/psa-rzc-profile.asm",
+    "assembly_corrections": [
+      "Recover explicit initialized wire buffers and signed conditions from the original Thumb instructions; preserve original field widths and call order."
+    ]
+  },
+  {
+    "addr": "0x163934",
+    "name": "CCanPSARzc::SpeedLimitSet",
+    "symbols": [
+      "_ZN10CCanPSARzc13SpeedLimitSetER10PeugMemTabi"
+    ],
+    "dependencies": {
+      "_ZN10CCanPSARzc12SpeedSetBaseER10PeugMemTabii": {
+        "addr": "0x163608",
+        "name": "CCanPSARzc::SpeedSetBase(PeugMemTab&, int, int)",
+        "symbol": "_ZN10CCanPSARzc12SpeedSetBaseER10PeugMemTabii",
+        "types": [
+          "void*",
+          "void*",
+          "int",
+          "int"
+        ],
+        "return": "void",
+        "member": true,
+        "inferred_kuna_return": "void"
+      }
+    },
+    "types": [
+      "void*",
+      "void*",
+      "int"
+    ],
+    "return": "void",
+    "source": "abi/psa_rzc_profile.cpp",
+    "output": "evidence/typed-psa-rzc-profile/163934.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-psa-rzc-profile/batch.assertions",
+    "assertions_sha256": "11f3601b2859639b5f7048a40bda4012c6310b8e56a0808047ddf4b3147e6afe",
+    "output_sha256": "c1b1f37a2b17b63976b4a75d34342a6cdded4645a1c585c001f0964ae93ee676",
+    "json_output": "evidence/typed-psa-rzc-profile/batch.json",
+    "json_sha256": "763c12f70fbaa7d5eb81b0fff5bfc63d8d2eef8a252265eda80d704af2638ca2",
+    "evidence": "evidence/psa-rzc-profile.asm",
+    "assembly_corrections": [
+      "Preserve exact field widths, selector branches, unsigned arithmetic and read/write order, including packet/object aliases."
+    ]
+  },
+  {
+    "addr": "0x16393a",
+    "name": "CCanPSARzc::CruiseSpeedSet",
+    "symbols": [
+      "_ZN10CCanPSARzc14CruiseSpeedSetER10PeugMemTabi"
+    ],
+    "dependencies": {
+      "_ZN10CCanPSARzc12SpeedSetBaseER10PeugMemTabii": {
+        "addr": "0x163608",
+        "name": "CCanPSARzc::SpeedSetBase(PeugMemTab&, int, int)",
+        "symbol": "_ZN10CCanPSARzc12SpeedSetBaseER10PeugMemTabii",
+        "types": [
+          "void*",
+          "void*",
+          "int",
+          "int"
+        ],
+        "return": "void",
+        "member": true,
+        "inferred_kuna_return": "void"
+      }
+    },
+    "types": [
+      "void*",
+      "void*",
+      "int"
+    ],
+    "return": "void",
+    "source": "abi/psa_rzc_profile.cpp",
+    "output": "evidence/typed-psa-rzc-profile/16393a.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-psa-rzc-profile/batch.assertions",
+    "assertions_sha256": "11f3601b2859639b5f7048a40bda4012c6310b8e56a0808047ddf4b3147e6afe",
+    "output_sha256": "c724494bff4d20c971be44047cc4497f7762cee99ce4789544f493d9eb6f3f85",
+    "json_output": "evidence/typed-psa-rzc-profile/batch.json",
+    "json_sha256": "763c12f70fbaa7d5eb81b0fff5bfc63d8d2eef8a252265eda80d704af2638ca2",
+    "evidence": "evidence/psa-rzc-profile.asm",
+    "assembly_corrections": [
+      "Preserve exact field widths, selector branches, unsigned arithmetic and read/write order, including packet/object aliases."
+    ]
+  },
+  {
+    "addr": "0x163940",
+    "name": "CCanPSARzc::IsDataValid",
+    "symbols": [
+      "_ZN10CCanPSARzc11IsDataValidEiii"
+    ],
+    "dependencies": {},
+    "types": [
+      "void*",
+      "int",
+      "int",
+      "int"
+    ],
+    "return": "unsigned int",
+    "source": "abi/psa_rzc_profile.cpp",
+    "output": "evidence/typed-psa-rzc-profile/163940.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-psa-rzc-profile/batch.assertions",
+    "assertions_sha256": "11f3601b2859639b5f7048a40bda4012c6310b8e56a0808047ddf4b3147e6afe",
+    "output_sha256": "7be15050dc0211d7fd375f17659932e6fabaad7e3488be4b319c2693003f26a4",
+    "json_output": "evidence/typed-psa-rzc-profile/batch.json",
+    "json_sha256": "763c12f70fbaa7d5eb81b0fff5bfc63d8d2eef8a252265eda80d704af2638ca2",
+    "evidence": "evidence/psa-rzc-profile.asm",
+    "assembly_corrections": [
+      "Recover explicit initialized wire buffers and signed conditions from the original Thumb instructions; preserve original field widths and call order."
+    ]
+  },
+  {
+    "addr": "0x163992",
+    "name": "CCanPSARzc::DealPage",
+    "symbols": [
+      "_ZN10CCanPSARzc8DealPageEPhh"
+    ],
+    "dependencies": {
+      "_ZN10CCanPSARzc11IsDataValidEiii": {
+        "addr": "0x163940",
+        "name": "CCanPSARzc::IsDataValid(int, int, int)",
+        "symbol": "_ZN10CCanPSARzc11IsDataValidEiii",
+        "types": [
+          "void*",
+          "int",
+          "int",
+          "int"
+        ],
+        "return": "unsigned int",
+        "member": true,
+        "inferred_kuna_return": "bool"
+      }
+    },
+    "types": [
+      "void*",
+      "unsigned char*",
+      "unsigned char"
+    ],
+    "return": "void",
+    "source": "abi/psa_rzc_profile.cpp",
+    "output": "evidence/typed-psa-rzc-profile/163992.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-psa-rzc-profile/batch.assertions",
+    "assertions_sha256": "11f3601b2859639b5f7048a40bda4012c6310b8e56a0808047ddf4b3147e6afe",
+    "output_sha256": "49438c2eb8ff55a5f7fdb3c17024658ad4ae75c7f7135932780c01c5ae546003",
+    "json_output": "evidence/typed-psa-rzc-profile/batch.json",
+    "json_sha256": "763c12f70fbaa7d5eb81b0fff5bfc63d8d2eef8a252265eda80d704af2638ca2",
+    "evidence": "evidence/psa-rzc-profile.asm",
+    "assembly_corrections": [
+      "Preserve exact field widths, selector branches, unsigned arithmetic and read/write order, including packet/object aliases."
+    ]
+  },
+  {
+    "addr": "0x163bfe",
+    "name": "CCanPSARzc::SendSrcTimer",
+    "symbols": [
+      "_ZN10CCanPSARzc12SendSrcTimerEv"
+    ],
+    "dependencies": {
+      "_Z12GetLocalTimeP11_SYSTEMTIME": {
+        "addr": "0xc8058",
+        "name": "GetLocalTime(_SYSTEMTIME*)",
+        "symbol": "_Z12GetLocalTimeP11_SYSTEMTIME",
+        "types": [
+          "void*"
+        ],
+        "return": "void",
+        "member": false,
+        "inferred_kuna_return": "void"
+      },
+      "_Z12GetTickCountv": {
+        "addr": "0xc8034",
+        "name": "GetTickCount()",
+        "symbol": "_Z12GetTickCountv",
+        "types": [],
+        "return": "unsigned int",
+        "member": false,
+        "inferred_kuna_return": "int4"
+      }
+    },
+    "types": [
+      "void*"
+    ],
+    "return": "void",
+    "source": "abi/psa_rzc_profile.cpp",
+    "output": "evidence/typed-psa-rzc-profile/163bfe.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-psa-rzc-profile/batch.assertions",
+    "assertions_sha256": "11f3601b2859639b5f7048a40bda4012c6310b8e56a0808047ddf4b3147e6afe",
+    "output_sha256": "33c09f538247721c0c7ca66002e6f6e4036cebc5c6dfa3123d7731386787dad5",
+    "json_output": "evidence/typed-psa-rzc-profile/batch.json",
+    "json_sha256": "763c12f70fbaa7d5eb81b0fff5bfc63d8d2eef8a252265eda80d704af2638ca2",
+    "evidence": "evidence/psa-rzc-profile.asm",
+    "assembly_corrections": [
+      "Recover explicit initialized wire buffers and signed conditions from the original Thumb instructions; preserve original field widths and call order."
+    ]
+  },
+  {
+    "addr": "0x163c92",
+    "name": "CCanPSARzc::AvmSet",
+    "symbols": [
+      "_ZN10CCanPSARzc6AvmSetEh"
+    ],
+    "dependencies": {},
+    "types": [
+      "void*",
+      "unsigned char"
+    ],
+    "return": "void",
+    "source": "abi/psa_rzc_profile.cpp",
+    "output": "evidence/typed-psa-rzc-profile/163c92.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-psa-rzc-profile/batch.assertions",
+    "assertions_sha256": "11f3601b2859639b5f7048a40bda4012c6310b8e56a0808047ddf4b3147e6afe",
+    "output_sha256": "c3c792e844e3f0a6d281b821d1d74e236c8fbda93e8382c5909a71b7c184761c",
+    "json_output": "evidence/typed-psa-rzc-profile/batch.json",
+    "json_sha256": "763c12f70fbaa7d5eb81b0fff5bfc63d8d2eef8a252265eda80d704af2638ca2",
+    "evidence": "evidence/psa-rzc-profile.asm",
+    "assembly_corrections": [
+      "Recover explicit initialized wire buffers and signed conditions from the original Thumb instructions; preserve original field widths and call order."
+    ]
+  }
+]

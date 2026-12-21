@@ -1,0 +1,411 @@
+[
+  {
+    "addr": "0xc88b4",
+    "name": "Can_GetUiVer",
+    "symbols": [
+      "_Z12Can_GetUiVerR8CanUiVer"
+    ],
+    "return": "unsigned",
+    "types": [
+      "CanUiVer&"
+    ],
+    "source": "abi/ui_bridge.cpp",
+    "evidence": "evidence/ui-bridge.asm",
+    "kuna_c_offset": 3059288,
+    "kuna_c_len": 479,
+    "kuna_sha256": "90c2e48213a758819fa24d66cda3395967fceb7da00bba6160f4759dabbc4c53",
+    "assembly_corrections": [
+      "0xc88ea writes R0=1; the subsequent POP into R1 restores a scratch word, not a second return component. The output consists of seven bytes."
+    ]
+  },
+  {
+    "addr": "0xc8b38",
+    "name": "Can_GetFad",
+    "symbols": [
+      "_Z10Can_GetFadv"
+    ],
+    "return": "unsigned",
+    "types": [],
+    "source": "abi/ui_bridge.cpp",
+    "evidence": "evidence/ui-bridge.asm",
+    "kuna_c_offset": 3063975,
+    "kuna_c_len": 349,
+    "kuna_sha256": "9cbd82eb69202f767f094043be242c7a4c5fc97e20c2e7e4246f6272f49c34d6",
+    "assembly_corrections": []
+  },
+  {
+    "addr": "0xc8b44",
+    "name": "Can_GetBal",
+    "symbols": [
+      "_Z10Can_GetBalv"
+    ],
+    "return": "unsigned",
+    "types": [],
+    "source": "abi/ui_bridge.cpp",
+    "evidence": "evidence/ui-bridge.asm",
+    "kuna_c_offset": 3064324,
+    "kuna_c_len": 349,
+    "kuna_sha256": "5f63b2462b44d3ed2240f3564bd8d6fe2720a160ceaddcb6f795d9e45ea2c35d",
+    "assembly_corrections": []
+  },
+  {
+    "addr": "0xc8b50",
+    "name": "Can_GetTre",
+    "symbols": [
+      "_Z10Can_GetTrev"
+    ],
+    "return": "unsigned",
+    "types": [],
+    "source": "abi/ui_bridge.cpp",
+    "evidence": "evidence/ui-bridge.asm",
+    "kuna_c_offset": 3064673,
+    "kuna_c_len": 349,
+    "kuna_sha256": "8c32e173bf5db037cb39b34efea03af323bdddfb7bf6c042c627774b33fafaf5",
+    "assembly_corrections": []
+  },
+  {
+    "addr": "0xc8b5c",
+    "name": "Can_GetMid",
+    "symbols": [
+      "_Z10Can_GetMidv"
+    ],
+    "return": "unsigned",
+    "types": [],
+    "source": "abi/ui_bridge.cpp",
+    "evidence": "evidence/ui-bridge.asm",
+    "kuna_c_offset": 3065022,
+    "kuna_c_len": 349,
+    "kuna_sha256": "42bcf5cd2781b243cc66f2aee7c51382dc49b7134296385205bd7d5ac58e6658",
+    "assembly_corrections": []
+  },
+  {
+    "addr": "0xc8b68",
+    "name": "Can_GetBass",
+    "symbols": [
+      "_Z11Can_GetBassv"
+    ],
+    "return": "unsigned",
+    "types": [],
+    "source": "abi/ui_bridge.cpp",
+    "evidence": "evidence/ui-bridge.asm",
+    "kuna_c_offset": 3065371,
+    "kuna_c_len": 353,
+    "kuna_sha256": "d54b1a0d7d4a1fc302aff4bea72a95b7315f152471a88c6bc37c51b3b10af9e6",
+    "assembly_corrections": []
+  },
+  {
+    "addr": "0xc8b74",
+    "name": "Can_DisableBalFad",
+    "symbols": [
+      "_Z17Can_DisableBalFadh"
+    ],
+    "return": "unsigned",
+    "types": [
+      "unsigned char"
+    ],
+    "source": "abi/ui_bridge.cpp",
+    "evidence": "evidence/ui-bridge.asm",
+    "kuna_c_offset": 3065724,
+    "kuna_c_len": 450,
+    "kuna_sha256": "21d82c1872672bce5f086ecf6ac0e78c78b0ade0cacaec01939c1bc399bbc153",
+    "assembly_corrections": []
+  },
+  {
+    "addr": "0xc8b8c",
+    "name": "Can_DisableTreBass",
+    "symbols": [
+      "_Z18Can_DisableTreBassh"
+    ],
+    "return": "unsigned",
+    "types": [
+      "unsigned char"
+    ],
+    "source": "abi/ui_bridge.cpp",
+    "evidence": "evidence/ui-bridge.asm",
+    "kuna_c_offset": 3066174,
+    "kuna_c_len": 454,
+    "kuna_sha256": "7c5813d647ab86fda27fa3a552ae71036fa9bc548f7dcaeecd14709c0dc03c41",
+    "assembly_corrections": []
+  },
+  {
+    "addr": "0xc8ba4",
+    "name": "Can_ExdPopMuteClr",
+    "symbols": [
+      "_Z17Can_ExdPopMuteClrv"
+    ],
+    "return": "unsigned",
+    "types": [],
+    "source": "abi/ui_bridge.cpp",
+    "evidence": "evidence/ui-bridge.asm",
+    "kuna_c_offset": 3066628,
+    "kuna_c_len": 377,
+    "kuna_sha256": "7f304345702901904d499e6e4b1e962abdf0fed611d65ce400aa8b84b675f15c",
+    "assembly_corrections": []
+  },
+  {
+    "addr": "0xc8bb0",
+    "name": "Can_ExdPopMuteSet",
+    "symbols": [
+      "_Z17Can_ExdPopMuteSetv"
+    ],
+    "return": "unsigned",
+    "types": [],
+    "source": "abi/ui_bridge.cpp",
+    "evidence": "evidence/ui-bridge.asm",
+    "kuna_c_offset": 3067005,
+    "kuna_c_len": 377,
+    "kuna_sha256": "ec44681ebe0bfac5a2b6467bf57fcce84d1a1ee4d5c97d340242331005eb8f16",
+    "assembly_corrections": []
+  },
+  {
+    "addr": "0xc8bbc",
+    "name": "Can_GetDiscSta",
+    "symbols": [
+      "_Z14Can_GetDiscStav"
+    ],
+    "return": "unsigned",
+    "types": [],
+    "source": "abi/ui_bridge.cpp",
+    "evidence": "evidence/ui-bridge.asm",
+    "kuna_c_offset": 3067382,
+    "kuna_c_len": 365,
+    "kuna_sha256": "e3665986fa21bd985620687a31487ffcb27864a1ec6865e7de1e35e5cb631ffe",
+    "assembly_corrections": []
+  },
+  {
+    "addr": "0xc8bc8",
+    "name": "Can_SetEvcAmp",
+    "symbols": [
+      "_Z13Can_SetEvcAmpv"
+    ],
+    "return": "unsigned",
+    "types": [],
+    "source": "abi/ui_bridge.cpp",
+    "evidence": "evidence/ui-bridge.asm",
+    "kuna_c_offset": 3067747,
+    "kuna_c_len": 361,
+    "kuna_sha256": "73f6e97fbbe5e67de1e9bc02a7aff8a869cd4465a19de2b9cf4910b0a68efa83",
+    "assembly_corrections": []
+  },
+  {
+    "addr": "0xc8bd4",
+    "name": "Can_UpdateOutTemp",
+    "symbols": [
+      "_Z17Can_UpdateOutTempv"
+    ],
+    "return": "unsigned",
+    "types": [],
+    "source": "abi/ui_bridge.cpp",
+    "evidence": "evidence/ui-bridge.asm",
+    "kuna_c_offset": 3068108,
+    "kuna_c_len": 377,
+    "kuna_sha256": "5551aae1024466942e00adaf2cc66ba217960527cc8adf1b6c641095399ca566",
+    "assembly_corrections": []
+  },
+  {
+    "addr": "0xc8be0",
+    "name": "Can_IsCamMode",
+    "symbols": [
+      "_Z13Can_IsCamModev"
+    ],
+    "return": "unsigned",
+    "types": [],
+    "source": "abi/ui_bridge.cpp",
+    "evidence": "evidence/ui-bridge.asm",
+    "kuna_c_offset": 3068485,
+    "kuna_c_len": 361,
+    "kuna_sha256": "fdc8e1322b66ad34bf9ac1d0843ce87896ccecdcfdeae8bf7b2b4db9be15af46",
+    "assembly_corrections": []
+  },
+  {
+    "addr": "0xc8bec",
+    "name": "Can_GetGpsAngle",
+    "symbols": [
+      "_Z15Can_GetGpsAnglev"
+    ],
+    "return": "unsigned",
+    "types": [],
+    "source": "abi/ui_bridge.cpp",
+    "evidence": "evidence/ui-bridge.asm",
+    "kuna_c_offset": 3068846,
+    "kuna_c_len": 369,
+    "kuna_sha256": "ebc45745ab2d8e2fd98ec316b99bf725dd6e5da764cb9858846c4d6a7764685e",
+    "assembly_corrections": []
+  },
+  {
+    "addr": "0xc8bf8",
+    "name": "Can_IsAvmCamMode",
+    "symbols": [
+      "_Z16Can_IsAvmCamModev"
+    ],
+    "return": "unsigned",
+    "types": [],
+    "source": "abi/ui_bridge.cpp",
+    "evidence": "evidence/ui-bridge.asm",
+    "kuna_c_offset": 3069215,
+    "kuna_c_len": 373,
+    "kuna_sha256": "cf01cdda11af756d1c94c229009cb5fdb08d8b65bce586470c72a13de39854e3",
+    "assembly_corrections": []
+  },
+  {
+    "addr": "0xc8c04",
+    "name": "Can_IsCarplayMode",
+    "symbols": [
+      "_Z17Can_IsCarplayModev"
+    ],
+    "return": "unsigned",
+    "types": [],
+    "source": "abi/ui_bridge.cpp",
+    "evidence": "evidence/ui-bridge.asm",
+    "kuna_c_offset": 3069588,
+    "kuna_c_len": 377,
+    "kuna_sha256": "670a0e36801a08f3985054f0d5ffef7f5d1fe420a9215d96a8fef2ef11acf75a",
+    "assembly_corrections": []
+  },
+  {
+    "addr": "0xc8c18",
+    "name": "Can_MuteSet",
+    "symbols": [
+      "_Z11Can_MuteSeth"
+    ],
+    "return": "unsigned",
+    "types": [
+      "unsigned char"
+    ],
+    "source": "abi/ui_bridge.cpp",
+    "evidence": "evidence/ui-bridge.asm",
+    "kuna_c_offset": 3070137,
+    "kuna_c_len": 427,
+    "kuna_sha256": "670be7301b7758e24ec7292e06b86d2f2709cd65de14b27c140b70b5809caa36",
+    "assembly_corrections": []
+  },
+  {
+    "addr": "0xc8c90",
+    "name": "Can_CoreVer",
+    "symbols": [
+      "_Z11Can_CoreVerv"
+    ],
+    "return": "unsigned",
+    "types": [],
+    "source": "abi/ui_bridge.cpp",
+    "evidence": "evidence/ui-bridge.asm",
+    "kuna_c_offset": 3070989,
+    "kuna_c_len": 353,
+    "kuna_sha256": "eb538908afcf414a03836f3c461c4ed69f4bec16f607ec8daf25861aa4d4ec3e",
+    "assembly_corrections": []
+  },
+  {
+    "addr": "0xc8c9c",
+    "name": "Can_TimeFormat",
+    "symbols": [
+      "_Z14Can_TimeFormatv"
+    ],
+    "return": "unsigned",
+    "types": [],
+    "source": "abi/ui_bridge.cpp",
+    "evidence": "evidence/ui-bridge.asm",
+    "kuna_c_offset": 3071342,
+    "kuna_c_len": 365,
+    "kuna_sha256": "20fa2f3da57ec86904fe7c4656b170708407f566ecf4cd6747e63d1bfb1b0ad6",
+    "assembly_corrections": []
+  },
+  {
+    "addr": "0xc8d88",
+    "name": "Can_SoToArmCmd",
+    "symbols": [
+      "_Z14Can_SoToArmCmdiii"
+    ],
+    "return": "unsigned",
+    "types": [
+      "int",
+      "int",
+      "int"
+    ],
+    "source": "abi/ui_bridge.cpp",
+    "evidence": "evidence/ui-bridge.asm",
+    "kuna_c_offset": 3083210,
+    "kuna_c_len": 417,
+    "kuna_sha256": "b7d3f5048198fb1a69c01e137a199c4e583d0817e71c9dec287134d8ad0667cf",
+    "assembly_corrections": [
+      "0xc8da0 supplies exactly the third integer in the outgoing stack slot; saved-register artifacts are not a fourth Java argument."
+    ]
+  },
+  {
+    "addr": "0xc8db8",
+    "name": "Can_SoToArmClock",
+    "symbols": [
+      "_Z16Can_SoToArmClockiiiiii"
+    ],
+    "return": "unsigned",
+    "types": [
+      "int",
+      "int",
+      "int",
+      "int",
+      "int",
+      "int"
+    ],
+    "source": "abi/ui_bridge.cpp",
+    "evidence": "evidence/ui-bridge.asm",
+    "kuna_c_offset": 3083627,
+    "kuna_c_len": 380,
+    "kuna_sha256": "277616dcc7f31b8accce61bf225ec99eb1d5a3dd3ea6cd4f6feeaca23260b546",
+    "assembly_corrections": [
+      "Preserve six incoming integers; the last two arrive on the caller stack and four are placed on the outgoing helper stack. Field names describe position, not a validation or conversion."
+    ]
+  },
+  {
+    "addr": "0xc8df8",
+    "name": "Can_SoSync",
+    "symbols": [
+      "_Z10Can_SoSynci"
+    ],
+    "return": "unsigned",
+    "types": [
+      "int"
+    ],
+    "source": "abi/ui_bridge.cpp",
+    "evidence": "evidence/ui-bridge.asm",
+    "kuna_c_offset": 3084007,
+    "kuna_c_len": 356,
+    "kuna_sha256": "866de082dae8a4ede6cdaebe52243de74d6e3166997f7d5a8680d8d41dc89b55",
+    "assembly_corrections": []
+  },
+  {
+    "addr": "0xc8e20",
+    "name": "Can_DataCallBack",
+    "symbols": [
+      "_Z16Can_DataCallBackPhi"
+    ],
+    "return": "unsigned",
+    "types": [
+      "unsigned char*",
+      "int"
+    ],
+    "source": "abi/ui_bridge.cpp",
+    "evidence": "evidence/ui-bridge.asm",
+    "kuna_c_offset": 3084363,
+    "kuna_c_len": 463,
+    "kuna_sha256": "5488a943a5b431210ab30c76d305fc63fc48fadab0bf643245d5c357995a615e",
+    "assembly_corrections": [
+      "0xc8e3a saves helper R0 and 0xc8e42 restores it after destruction. R1 restored by POP is a scratch word, not a 64-bit return."
+    ]
+  },
+  {
+    "addr": "0xcaafc",
+    "name": "TestCallBack",
+    "symbols": [
+      "_Z12TestCallBackv"
+    ],
+    "return": "void",
+    "types": [],
+    "source": "abi/ui_bridge.cpp",
+    "evidence": "evidence/ui-bridge.asm",
+    "kuna_c_offset": 9185524,
+    "kuna_c_len": 923,
+    "kuna_sha256": "0134f1b32626f3d86d3907fa776a4ddaa1a71a7e6cb4cd6a6d6dad8ed1447060",
+    "assembly_corrections": [
+      "0xcab28 clears a 204-byte CanBTInfo. Its two strings start at offsets 8 and 40. Two distinct eight-byte CJNIUIHandler objects are destroyed in reverse order."
+    ]
+  }
+]

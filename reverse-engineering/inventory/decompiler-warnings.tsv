@@ -1,0 +1,4 @@
+addr	name	evidence
+0x15c654	CCanLexusIs250::SendSourceInfo	unsigned int CCanLexusIs250::SendSourceInfo(void *a0) // warn: iteboolean: re-rolled 1 0/1 select diamond(s) to a boolean assignment in CCanLexusIs250::SendSourceInfo
+0x18c4f4	CCanHondaOd::SendSourceInfo	unsigned int CCanHondaOd::SendSourceInfo(void *a0) // warn: iteboolean: re-rolled 1 0/1 select diamond(s) to a boolean assignment in CCanHondaOd::SendSourceInfo
+0x1fe454	sub_1fe454	restore_core_regs((int4)a1 + 4); // warn: funcboundflow: fall-through reached the next function entry; truncating flow here

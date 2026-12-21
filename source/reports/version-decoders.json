@@ -1,0 +1,794 @@
+[
+  {
+    "addr": "0x11c06e",
+    "name": "CCanGolfBase::Deal_Ver",
+    "symbols": [
+      "_ZN12CCanGolfBase8Deal_VerEPhi"
+    ],
+    "dependencies": {},
+    "types": [
+      "void*",
+      "unsigned char*",
+      "int"
+    ],
+    "return": "void",
+    "source": "abi/version_decoders.cpp",
+    "output": "evidence/typed-version-decoders/11c06e.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-version-decoders/batch.assertions",
+    "assertions_sha256": "24d7ef2af9be63f88a5b6db10e7f917d71cd45a49139204ee308d46e5d3c68df",
+    "output_sha256": "1d3ba6ac2fa72a38d4c05fd524abd414d926fcec15746f109997089b47b279eb",
+    "json_output": "evidence/typed-version-decoders/batch.json",
+    "json_sha256": "8a3614876585e492bcc44520a1fca921e68af95a1166f8ad4f263d6f8e574097",
+    "evidence": "evidence/version-decoders.asm",
+    "assembly_corrections": [
+      "Preserve signed length clamps, zero-fill spans, flag timing and byte-at-a-time copies; retain early NUL termination only where present in original loops."
+    ],
+    "nul_terminated": true
+  },
+  {
+    "addr": "0x1343f6",
+    "name": "CCanFIAT::Deal_Ver",
+    "symbols": [
+      "_ZN8CCanFIAT8Deal_VerEPh"
+    ],
+    "dependencies": {},
+    "types": [
+      "void*",
+      "unsigned char*"
+    ],
+    "return": "void",
+    "source": "abi/version_decoders.cpp",
+    "output": "evidence/typed-version-decoders/1343f6.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-version-decoders/batch.assertions",
+    "assertions_sha256": "24d7ef2af9be63f88a5b6db10e7f917d71cd45a49139204ee308d46e5d3c68df",
+    "output_sha256": "9a94b08233dd5162301223175d79549327af0f3816b8ec557e823bc583f8223a",
+    "json_output": "evidence/typed-version-decoders/batch.json",
+    "json_sha256": "8a3614876585e492bcc44520a1fca921e68af95a1166f8ad4f263d6f8e574097",
+    "evidence": "evidence/version-decoders.asm",
+    "assembly_corrections": [
+      "Preserve signed length clamps, zero-fill spans, flag timing and byte-at-a-time copies; retain early NUL termination only where present in original loops."
+    ],
+    "nul_terminated": false
+  },
+  {
+    "addr": "0x13f66c",
+    "name": "CCanKadjar::Deal_Ver",
+    "symbols": [
+      "_ZN10CCanKadjar8Deal_VerEPhi"
+    ],
+    "dependencies": {},
+    "types": [
+      "void*",
+      "unsigned char*",
+      "int"
+    ],
+    "return": "void",
+    "source": "abi/version_decoders.cpp",
+    "output": "evidence/typed-version-decoders/13f66c.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-version-decoders/batch.assertions",
+    "assertions_sha256": "24d7ef2af9be63f88a5b6db10e7f917d71cd45a49139204ee308d46e5d3c68df",
+    "output_sha256": "e3503c1e10238f2c8d06810d682c5a56f26b25eaef6806537118887cffcfb44a",
+    "json_output": "evidence/typed-version-decoders/batch.json",
+    "json_sha256": "8a3614876585e492bcc44520a1fca921e68af95a1166f8ad4f263d6f8e574097",
+    "evidence": "evidence/version-decoders.asm",
+    "assembly_corrections": [
+      "Preserve signed length clamps, zero-fill spans, flag timing and byte-at-a-time copies; retain early NUL termination only where present in original loops."
+    ],
+    "nul_terminated": false
+  },
+  {
+    "addr": "0x149228",
+    "name": "CCanGeelyEC7::Deal_Ver",
+    "symbols": [
+      "_ZN12CCanGeelyEC78Deal_VerEPh"
+    ],
+    "dependencies": {},
+    "types": [
+      "void*",
+      "unsigned char*"
+    ],
+    "return": "void",
+    "source": "abi/version_decoders.cpp",
+    "output": "evidence/typed-version-decoders/149228.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-version-decoders/batch.assertions",
+    "assertions_sha256": "24d7ef2af9be63f88a5b6db10e7f917d71cd45a49139204ee308d46e5d3c68df",
+    "output_sha256": "dc49b52b7348fb40f1db5b1ceecc9a7139288e21e8ac736e6c43dc3eee1cdda3",
+    "json_output": "evidence/typed-version-decoders/batch.json",
+    "json_sha256": "8a3614876585e492bcc44520a1fca921e68af95a1166f8ad4f263d6f8e574097",
+    "evidence": "evidence/version-decoders.asm",
+    "assembly_corrections": [
+      "Preserve signed length clamps, zero-fill spans, flag timing and byte-at-a-time copies; retain early NUL termination only where present in original loops."
+    ],
+    "nul_terminated": false
+  },
+  {
+    "addr": "0x15f4d6",
+    "name": "CCanGolfBaseXp::Deal_Ver",
+    "symbols": [
+      "_ZN14CCanGolfBaseXp8Deal_VerEPhi"
+    ],
+    "dependencies": {},
+    "types": [
+      "void*",
+      "unsigned char*",
+      "int"
+    ],
+    "return": "void",
+    "source": "abi/version_decoders.cpp",
+    "output": "evidence/typed-version-decoders/15f4d6.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-version-decoders/batch.assertions",
+    "assertions_sha256": "24d7ef2af9be63f88a5b6db10e7f917d71cd45a49139204ee308d46e5d3c68df",
+    "output_sha256": "c5dd313d675b805420ae609ba401c01bebac3c136f0f7136fd5230a81918826a",
+    "json_output": "evidence/typed-version-decoders/batch.json",
+    "json_sha256": "8a3614876585e492bcc44520a1fca921e68af95a1166f8ad4f263d6f8e574097",
+    "evidence": "evidence/version-decoders.asm",
+    "assembly_corrections": [
+      "Preserve signed length clamps, zero-fill spans, flag timing and byte-at-a-time copies; retain early NUL termination only where present in original loops."
+    ],
+    "nul_terminated": true
+  },
+  {
+    "addr": "0x169af0",
+    "name": "CCanBenzHz::Deal_Ver",
+    "symbols": [
+      "_ZN10CCanBenzHz8Deal_VerEPh"
+    ],
+    "dependencies": {},
+    "types": [
+      "void*",
+      "unsigned char*"
+    ],
+    "return": "void",
+    "source": "abi/version_decoders.cpp",
+    "output": "evidence/typed-version-decoders/169af0.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-version-decoders/batch.assertions",
+    "assertions_sha256": "24d7ef2af9be63f88a5b6db10e7f917d71cd45a49139204ee308d46e5d3c68df",
+    "output_sha256": "4ee1b50020610757137cc17032e6e760ce7d7ff7ec8c5d95ef17e2f4f0abf562",
+    "json_output": "evidence/typed-version-decoders/batch.json",
+    "json_sha256": "8a3614876585e492bcc44520a1fca921e68af95a1166f8ad4f263d6f8e574097",
+    "evidence": "evidence/version-decoders.asm",
+    "assembly_corrections": [
+      "Preserve signed length clamps, zero-fill spans, flag timing and byte-at-a-time copies; retain early NUL termination only where present in original loops."
+    ],
+    "nul_terminated": false
+  },
+  {
+    "addr": "0x192414",
+    "name": "CCanProscheOd::Deal_Ver",
+    "symbols": [
+      "_ZN13CCanProscheOd8Deal_VerEPhi"
+    ],
+    "dependencies": {},
+    "types": [
+      "void*",
+      "unsigned char*",
+      "int"
+    ],
+    "return": "void",
+    "source": "abi/version_decoders.cpp",
+    "output": "evidence/typed-version-decoders/192414.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-version-decoders/batch.assertions",
+    "assertions_sha256": "24d7ef2af9be63f88a5b6db10e7f917d71cd45a49139204ee308d46e5d3c68df",
+    "output_sha256": "f182caf27bacb65342c2a676fea0ba2b4af47eb3c488cced708b69f30615cadc",
+    "json_output": "evidence/typed-version-decoders/batch.json",
+    "json_sha256": "8a3614876585e492bcc44520a1fca921e68af95a1166f8ad4f263d6f8e574097",
+    "evidence": "evidence/version-decoders.asm",
+    "assembly_corrections": [
+      "Preserve signed length clamps, zero-fill spans, flag timing and byte-at-a-time copies; retain early NUL termination only where present in original loops."
+    ],
+    "nul_terminated": true
+  },
+  {
+    "addr": "0x19f7d4",
+    "name": "CCanSenovaOd::Deal_Ver",
+    "symbols": [
+      "_ZN12CCanSenovaOd8Deal_VerEPh"
+    ],
+    "dependencies": {},
+    "types": [
+      "void*",
+      "unsigned char*"
+    ],
+    "return": "void",
+    "source": "abi/version_decoders.cpp",
+    "output": "evidence/typed-version-decoders/19f7d4.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-version-decoders/batch.assertions",
+    "assertions_sha256": "24d7ef2af9be63f88a5b6db10e7f917d71cd45a49139204ee308d46e5d3c68df",
+    "output_sha256": "889e99424eff9c7816a694a7fca5c9bf449f84f67a73b97d58e869b4aa5175cc",
+    "json_output": "evidence/typed-version-decoders/batch.json",
+    "json_sha256": "8a3614876585e492bcc44520a1fca921e68af95a1166f8ad4f263d6f8e574097",
+    "evidence": "evidence/version-decoders.asm",
+    "assembly_corrections": [
+      "Preserve signed length clamps, zero-fill spans, flag timing and byte-at-a-time copies; retain early NUL termination only where present in original loops."
+    ],
+    "nul_terminated": false
+  },
+  {
+    "addr": "0x1a8bd0",
+    "name": "CCanFlatRzc::Deal_Ver",
+    "symbols": [
+      "_ZN11CCanFlatRzc8Deal_VerEPh"
+    ],
+    "dependencies": {},
+    "types": [
+      "void*",
+      "unsigned char*"
+    ],
+    "return": "void",
+    "source": "abi/version_decoders.cpp",
+    "output": "evidence/typed-version-decoders/1a8bd0.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-version-decoders/batch.assertions",
+    "assertions_sha256": "24d7ef2af9be63f88a5b6db10e7f917d71cd45a49139204ee308d46e5d3c68df",
+    "output_sha256": "43d2c51e9ac176499d875af1934da7985dbee1077ed2980f5598793be180b006",
+    "json_output": "evidence/typed-version-decoders/batch.json",
+    "json_sha256": "8a3614876585e492bcc44520a1fca921e68af95a1166f8ad4f263d6f8e574097",
+    "evidence": "evidence/version-decoders.asm",
+    "assembly_corrections": [
+      "Preserve signed length clamps, zero-fill spans, flag timing and byte-at-a-time copies; retain early NUL termination only where present in original loops."
+    ],
+    "nul_terminated": false
+  },
+  {
+    "addr": "0x1bd1c8",
+    "name": "CCanTeanaOldXc::Deal_Ver",
+    "symbols": [
+      "_ZN14CCanTeanaOldXc8Deal_VerEPh"
+    ],
+    "dependencies": {},
+    "types": [
+      "void*",
+      "unsigned char*"
+    ],
+    "return": "void",
+    "source": "abi/version_decoders.cpp",
+    "output": "evidence/typed-version-decoders/1bd1c8.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-version-decoders/batch.assertions",
+    "assertions_sha256": "24d7ef2af9be63f88a5b6db10e7f917d71cd45a49139204ee308d46e5d3c68df",
+    "output_sha256": "343a474b3b64eb31f0914090ae22d6c8c4cdfa6de1a413fd2bf49ac6e67e046f",
+    "json_output": "evidence/typed-version-decoders/batch.json",
+    "json_sha256": "8a3614876585e492bcc44520a1fca921e68af95a1166f8ad4f263d6f8e574097",
+    "evidence": "evidence/version-decoders.asm",
+    "assembly_corrections": [
+      "Preserve signed length clamps, zero-fill spans, flag timing and byte-at-a-time copies; retain early NUL termination only where present in original loops."
+    ],
+    "nul_terminated": false
+  },
+  {
+    "addr": "0x1bd538",
+    "name": "CCanAudiRzc::Deal_Ver",
+    "symbols": [
+      "_ZN11CCanAudiRzc8Deal_VerEPhi"
+    ],
+    "dependencies": {},
+    "types": [
+      "void*",
+      "unsigned char*",
+      "int"
+    ],
+    "return": "void",
+    "source": "abi/version_decoders.cpp",
+    "output": "evidence/typed-version-decoders/1bd538.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-version-decoders/batch.assertions",
+    "assertions_sha256": "24d7ef2af9be63f88a5b6db10e7f917d71cd45a49139204ee308d46e5d3c68df",
+    "output_sha256": "38c13b45390e78c16861becb6a27c833dc7439d8790ea476219f14cf727f1b1c",
+    "json_output": "evidence/typed-version-decoders/batch.json",
+    "json_sha256": "8a3614876585e492bcc44520a1fca921e68af95a1166f8ad4f263d6f8e574097",
+    "evidence": "evidence/version-decoders.asm",
+    "assembly_corrections": [
+      "Preserve signed length clamps, zero-fill spans, flag timing and byte-at-a-time copies; retain early NUL termination only where present in original loops."
+    ],
+    "nul_terminated": true
+  },
+  {
+    "addr": "0x1c3f5c",
+    "name": "CCanBmwRzc::Deal_Ver",
+    "symbols": [
+      "_ZN10CCanBmwRzc8Deal_VerEPhi"
+    ],
+    "dependencies": {},
+    "types": [
+      "void*",
+      "unsigned char*",
+      "int"
+    ],
+    "return": "void",
+    "source": "abi/version_decoders.cpp",
+    "output": "evidence/typed-version-decoders/1c3f5c.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-version-decoders/batch.assertions",
+    "assertions_sha256": "24d7ef2af9be63f88a5b6db10e7f917d71cd45a49139204ee308d46e5d3c68df",
+    "output_sha256": "9f5ce69c5ea54e36b8f4b916564b5375f134d06a45847d4463072e733af964e9",
+    "json_output": "evidence/typed-version-decoders/batch.json",
+    "json_sha256": "8a3614876585e492bcc44520a1fca921e68af95a1166f8ad4f263d6f8e574097",
+    "evidence": "evidence/version-decoders.asm",
+    "assembly_corrections": [
+      "Preserve signed length clamps, zero-fill spans, flag timing and byte-at-a-time copies; retain early NUL termination only where present in original loops."
+    ],
+    "nul_terminated": true
+  },
+  {
+    "addr": "0x1c6108",
+    "name": "CCanOpelAntaraOd::Deal_Ver",
+    "symbols": [
+      "_ZN16CCanOpelAntaraOd8Deal_VerEPh"
+    ],
+    "dependencies": {},
+    "types": [
+      "void*",
+      "unsigned char*"
+    ],
+    "return": "void",
+    "source": "abi/version_decoders.cpp",
+    "output": "evidence/typed-version-decoders/1c6108.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-version-decoders/batch.assertions",
+    "assertions_sha256": "24d7ef2af9be63f88a5b6db10e7f917d71cd45a49139204ee308d46e5d3c68df",
+    "output_sha256": "20fbae4486c46e6cdc24cc64f45f39aff88caf800cba45ae8412ae438a123e97",
+    "json_output": "evidence/typed-version-decoders/batch.json",
+    "json_sha256": "8a3614876585e492bcc44520a1fca921e68af95a1166f8ad4f263d6f8e574097",
+    "evidence": "evidence/version-decoders.asm",
+    "assembly_corrections": [
+      "Preserve signed length clamps, zero-fill spans, flag timing and byte-at-a-time copies; retain early NUL termination only where present in original loops."
+    ],
+    "nul_terminated": false
+  },
+  {
+    "addr": "0x1c7fe2",
+    "name": "CCanTeanaOld5Xc::Deal_Ver",
+    "symbols": [
+      "_ZN15CCanTeanaOld5Xc8Deal_VerEPh"
+    ],
+    "dependencies": {},
+    "types": [
+      "void*",
+      "unsigned char*"
+    ],
+    "return": "void",
+    "source": "abi/version_decoders.cpp",
+    "output": "evidence/typed-version-decoders/1c7fe2.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-version-decoders/batch.assertions",
+    "assertions_sha256": "24d7ef2af9be63f88a5b6db10e7f917d71cd45a49139204ee308d46e5d3c68df",
+    "output_sha256": "2b94b18277570df20112b8789bb5371336e022c0f6d2e3605bbe4cc51bfa2339",
+    "json_output": "evidence/typed-version-decoders/batch.json",
+    "json_sha256": "8a3614876585e492bcc44520a1fca921e68af95a1166f8ad4f263d6f8e574097",
+    "evidence": "evidence/version-decoders.asm",
+    "assembly_corrections": [
+      "Preserve signed length clamps, zero-fill spans, flag timing and byte-at-a-time copies; retain early NUL termination only where present in original loops."
+    ],
+    "nul_terminated": false
+  },
+  {
+    "addr": "0x1c9480",
+    "name": "CCanFordXc::Deal_Ver",
+    "symbols": [
+      "_ZN10CCanFordXc8Deal_VerEPh"
+    ],
+    "dependencies": {},
+    "types": [
+      "void*",
+      "unsigned char*"
+    ],
+    "return": "void",
+    "source": "abi/version_decoders.cpp",
+    "output": "evidence/typed-version-decoders/1c9480.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-version-decoders/batch.assertions",
+    "assertions_sha256": "24d7ef2af9be63f88a5b6db10e7f917d71cd45a49139204ee308d46e5d3c68df",
+    "output_sha256": "82284a128ccace922386cd8498aa5c35faf3740e873274c25a1c7165d229079c",
+    "json_output": "evidence/typed-version-decoders/batch.json",
+    "json_sha256": "8a3614876585e492bcc44520a1fca921e68af95a1166f8ad4f263d6f8e574097",
+    "evidence": "evidence/version-decoders.asm",
+    "assembly_corrections": [
+      "Preserve signed length clamps, zero-fill spans, flag timing and byte-at-a-time copies; retain early NUL termination only where present in original loops."
+    ],
+    "nul_terminated": false
+  },
+  {
+    "addr": "0x1d00b8",
+    "name": "CCanOpelAntaraLz::Deal_Ver",
+    "symbols": [
+      "_ZN16CCanOpelAntaraLz8Deal_VerEPh"
+    ],
+    "dependencies": {},
+    "types": [
+      "void*",
+      "unsigned char*"
+    ],
+    "return": "void",
+    "source": "abi/version_decoders.cpp",
+    "output": "evidence/typed-version-decoders/1d00b8.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-version-decoders/batch.assertions",
+    "assertions_sha256": "24d7ef2af9be63f88a5b6db10e7f917d71cd45a49139204ee308d46e5d3c68df",
+    "output_sha256": "5d91fbbd9925a183be964c94eb65da66847ac35598186ab2dcef743105ad3014",
+    "json_output": "evidence/typed-version-decoders/batch.json",
+    "json_sha256": "8a3614876585e492bcc44520a1fca921e68af95a1166f8ad4f263d6f8e574097",
+    "evidence": "evidence/version-decoders.asm",
+    "assembly_corrections": [
+      "Preserve signed length clamps, zero-fill spans, flag timing and byte-at-a-time copies; retain early NUL termination only where present in original loops."
+    ],
+    "nul_terminated": false
+  },
+  {
+    "addr": "0x1d23f2",
+    "name": "CCanFreemontXc::Deal_Ver",
+    "symbols": [
+      "_ZN14CCanFreemontXc8Deal_VerEPh"
+    ],
+    "dependencies": {},
+    "types": [
+      "void*",
+      "unsigned char*"
+    ],
+    "return": "void",
+    "source": "abi/version_decoders.cpp",
+    "output": "evidence/typed-version-decoders/1d23f2.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-version-decoders/batch.assertions",
+    "assertions_sha256": "24d7ef2af9be63f88a5b6db10e7f917d71cd45a49139204ee308d46e5d3c68df",
+    "output_sha256": "29848021c692d3dcf5d2e534b7caa404be7881ee9a533b31710487bc36d62912",
+    "json_output": "evidence/typed-version-decoders/batch.json",
+    "json_sha256": "8a3614876585e492bcc44520a1fca921e68af95a1166f8ad4f263d6f8e574097",
+    "evidence": "evidence/version-decoders.asm",
+    "assembly_corrections": [
+      "Preserve signed length clamps, zero-fill spans, flag timing and byte-at-a-time copies; retain early NUL termination only where present in original loops."
+    ],
+    "nul_terminated": false
+  },
+  {
+    "addr": "0x1d6c20",
+    "name": "CCanBmwMiniOd::Deal_Ver",
+    "symbols": [
+      "_ZN13CCanBmwMiniOd8Deal_VerEPhi"
+    ],
+    "dependencies": {},
+    "types": [
+      "void*",
+      "unsigned char*",
+      "int"
+    ],
+    "return": "void",
+    "source": "abi/version_decoders.cpp",
+    "output": "evidence/typed-version-decoders/1d6c20.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-version-decoders/batch.assertions",
+    "assertions_sha256": "24d7ef2af9be63f88a5b6db10e7f917d71cd45a49139204ee308d46e5d3c68df",
+    "output_sha256": "a798c2198bb39910f49894d9ef65023f8633b3233210b51174189448e904cadb",
+    "json_output": "evidence/typed-version-decoders/batch.json",
+    "json_sha256": "8a3614876585e492bcc44520a1fca921e68af95a1166f8ad4f263d6f8e574097",
+    "evidence": "evidence/version-decoders.asm",
+    "assembly_corrections": [
+      "Preserve signed length clamps, zero-fill spans, flag timing and byte-at-a-time copies; retain early NUL termination only where present in original loops."
+    ],
+    "nul_terminated": false
+  },
+  {
+    "addr": "0x1d782e",
+    "name": "CCanJiMaiFl::DealFactoryVer",
+    "symbols": [
+      "_ZN11CCanJiMaiFl14DealFactoryVerEPh"
+    ],
+    "dependencies": {},
+    "types": [
+      "void*",
+      "unsigned char*"
+    ],
+    "return": "void",
+    "source": "abi/version_decoders.cpp",
+    "output": "evidence/typed-version-decoders/1d782e.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-version-decoders/batch.assertions",
+    "assertions_sha256": "24d7ef2af9be63f88a5b6db10e7f917d71cd45a49139204ee308d46e5d3c68df",
+    "output_sha256": "5b3fc16c8a19e31946575df4958fea7a7c91306e2fd0d652861f55537dbe0bd5",
+    "json_output": "evidence/typed-version-decoders/batch.json",
+    "json_sha256": "8a3614876585e492bcc44520a1fca921e68af95a1166f8ad4f263d6f8e574097",
+    "evidence": "evidence/version-decoders.asm",
+    "assembly_corrections": [
+      "Preserve signed length clamps, zero-fill spans, flag timing and byte-at-a-time copies; retain early NUL termination only where present in original loops."
+    ],
+    "nul_terminated": false
+  },
+  {
+    "addr": "0x1da436",
+    "name": "CCan_SGMW_Fl::DealFactoryVer",
+    "symbols": [
+      "_ZN12CCan_SGMW_Fl14DealFactoryVerEPh"
+    ],
+    "dependencies": {},
+    "types": [
+      "void*",
+      "unsigned char*"
+    ],
+    "return": "void",
+    "source": "abi/version_decoders.cpp",
+    "output": "evidence/typed-version-decoders/1da436.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-version-decoders/batch.assertions",
+    "assertions_sha256": "24d7ef2af9be63f88a5b6db10e7f917d71cd45a49139204ee308d46e5d3c68df",
+    "output_sha256": "85bb669b66beef07085115fcfdf07b622007e59c7f58f575d3b37565d0bf5bf5",
+    "json_output": "evidence/typed-version-decoders/batch.json",
+    "json_sha256": "8a3614876585e492bcc44520a1fca921e68af95a1166f8ad4f263d6f8e574097",
+    "evidence": "evidence/version-decoders.asm",
+    "assembly_corrections": [
+      "Preserve signed length clamps, zero-fill spans, flag timing and byte-at-a-time copies; retain early NUL termination only where present in original loops."
+    ],
+    "nul_terminated": false
+  },
+  {
+    "addr": "0x1defc4",
+    "name": "CCanAudiXp::Deal_Ver",
+    "symbols": [
+      "_ZN10CCanAudiXp8Deal_VerEPhi"
+    ],
+    "dependencies": {},
+    "types": [
+      "void*",
+      "unsigned char*",
+      "int"
+    ],
+    "return": "void",
+    "source": "abi/version_decoders.cpp",
+    "output": "evidence/typed-version-decoders/1defc4.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-version-decoders/batch.assertions",
+    "assertions_sha256": "24d7ef2af9be63f88a5b6db10e7f917d71cd45a49139204ee308d46e5d3c68df",
+    "output_sha256": "22374855827439401fcb6afc6dbd60a11403ce02e7363b028ca9773917092f2a",
+    "json_output": "evidence/typed-version-decoders/batch.json",
+    "json_sha256": "8a3614876585e492bcc44520a1fca921e68af95a1166f8ad4f263d6f8e574097",
+    "evidence": "evidence/version-decoders.asm",
+    "assembly_corrections": [
+      "Preserve signed length clamps, zero-fill spans, flag timing and byte-at-a-time copies; retain early NUL termination only where present in original loops."
+    ],
+    "nul_terminated": true
+  },
+  {
+    "addr": "0x1e09c6",
+    "name": "CCanBaicYuanbaoFl::DealFactoryVer",
+    "symbols": [
+      "_ZN17CCanBaicYuanbaoFl14DealFactoryVerEPh"
+    ],
+    "dependencies": {},
+    "types": [
+      "void*",
+      "unsigned char*"
+    ],
+    "return": "void",
+    "source": "abi/version_decoders.cpp",
+    "output": "evidence/typed-version-decoders/1e09c6.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-version-decoders/batch.assertions",
+    "assertions_sha256": "24d7ef2af9be63f88a5b6db10e7f917d71cd45a49139204ee308d46e5d3c68df",
+    "output_sha256": "ee9caad5c493aae3e2c1c8a34a5b55034a90b4bb1956c5ddac69e367996c205c",
+    "json_output": "evidence/typed-version-decoders/batch.json",
+    "json_sha256": "8a3614876585e492bcc44520a1fca921e68af95a1166f8ad4f263d6f8e574097",
+    "evidence": "evidence/version-decoders.asm",
+    "assembly_corrections": [
+      "Preserve signed length clamps, zero-fill spans, flag timing and byte-at-a-time copies; retain early NUL termination only where present in original loops."
+    ],
+    "nul_terminated": false
+  },
+  {
+    "addr": "0x1e16d4",
+    "name": "CCanSubaruForesterXbs::Deal_Ver",
+    "symbols": [
+      "_ZN21CCanSubaruForesterXbs8Deal_VerEPh"
+    ],
+    "dependencies": {},
+    "types": [
+      "void*",
+      "unsigned char*"
+    ],
+    "return": "void",
+    "source": "abi/version_decoders.cpp",
+    "output": "evidence/typed-version-decoders/1e16d4.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-version-decoders/batch.assertions",
+    "assertions_sha256": "24d7ef2af9be63f88a5b6db10e7f917d71cd45a49139204ee308d46e5d3c68df",
+    "output_sha256": "8b911501020980436369dc05dc61d7fd709c69d81063d7e3d43aff7cd823f69c",
+    "json_output": "evidence/typed-version-decoders/batch.json",
+    "json_sha256": "8a3614876585e492bcc44520a1fca921e68af95a1166f8ad4f263d6f8e574097",
+    "evidence": "evidence/version-decoders.asm",
+    "assembly_corrections": [
+      "Preserve signed length clamps, zero-fill spans, flag timing and byte-at-a-time copies; retain early NUL termination only where present in original loops."
+    ],
+    "nul_terminated": false
+  },
+  {
+    "addr": "0x1e6bbe",
+    "name": "CCanGeelyBoyOd::Deal_Ver",
+    "symbols": [
+      "_ZN14CCanGeelyBoyOd8Deal_VerEPh"
+    ],
+    "dependencies": {},
+    "types": [
+      "void*",
+      "unsigned char*"
+    ],
+    "return": "void",
+    "source": "abi/version_decoders.cpp",
+    "output": "evidence/typed-version-decoders/1e6bbe.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-version-decoders/batch.assertions",
+    "assertions_sha256": "24d7ef2af9be63f88a5b6db10e7f917d71cd45a49139204ee308d46e5d3c68df",
+    "output_sha256": "79f9a2e8e74310e43e42bd8641204a9c68719fb9c1956b526bfd6daff049c744",
+    "json_output": "evidence/typed-version-decoders/batch.json",
+    "json_sha256": "8a3614876585e492bcc44520a1fca921e68af95a1166f8ad4f263d6f8e574097",
+    "evidence": "evidence/version-decoders.asm",
+    "assembly_corrections": [
+      "Preserve signed length clamps, zero-fill spans, flag timing and byte-at-a-time copies; retain early NUL termination only where present in original loops."
+    ],
+    "nul_terminated": false
+  },
+  {
+    "addr": "0x1e8156",
+    "name": "CCanLincolnOd::Deal_Ver",
+    "symbols": [
+      "_ZN13CCanLincolnOd8Deal_VerEPh"
+    ],
+    "dependencies": {},
+    "types": [
+      "void*",
+      "unsigned char*"
+    ],
+    "return": "void",
+    "source": "abi/version_decoders.cpp",
+    "output": "evidence/typed-version-decoders/1e8156.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-version-decoders/batch.assertions",
+    "assertions_sha256": "24d7ef2af9be63f88a5b6db10e7f917d71cd45a49139204ee308d46e5d3c68df",
+    "output_sha256": "e6d3ca8f33594e6f485ff06b83611bb8a66ce594b0f2d278b4a6dfd76e6532c7",
+    "json_output": "evidence/typed-version-decoders/batch.json",
+    "json_sha256": "8a3614876585e492bcc44520a1fca921e68af95a1166f8ad4f263d6f8e574097",
+    "evidence": "evidence/version-decoders.asm",
+    "assembly_corrections": [
+      "Preserve signed length clamps, zero-fill spans, flag timing and byte-at-a-time copies; retain early NUL termination only where present in original loops."
+    ],
+    "nul_terminated": false
+  },
+  {
+    "addr": "0x1edba4",
+    "name": "CCan_BaicQd_Fl::DealFactoryVer",
+    "symbols": [
+      "_ZN14CCan_BaicQd_Fl14DealFactoryVerEPh"
+    ],
+    "dependencies": {},
+    "types": [
+      "void*",
+      "unsigned char*"
+    ],
+    "return": "void",
+    "source": "abi/version_decoders.cpp",
+    "output": "evidence/typed-version-decoders/1edba4.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-version-decoders/batch.assertions",
+    "assertions_sha256": "24d7ef2af9be63f88a5b6db10e7f917d71cd45a49139204ee308d46e5d3c68df",
+    "output_sha256": "cc4a5b0fcf9dcb3063c10f92ee5960298def25e569a675ab9083e2a5e27257d7",
+    "json_output": "evidence/typed-version-decoders/batch.json",
+    "json_sha256": "8a3614876585e492bcc44520a1fca921e68af95a1166f8ad4f263d6f8e574097",
+    "evidence": "evidence/version-decoders.asm",
+    "assembly_corrections": [
+      "Preserve signed length clamps, zero-fill spans, flag timing and byte-at-a-time copies; retain early NUL termination only where present in original loops."
+    ],
+    "nul_terminated": false
+  },
+  {
+    "addr": "0x1ef2fe",
+    "name": "CCan_WanXiang_Fl::DealFactoryVer",
+    "symbols": [
+      "_ZN16CCan_WanXiang_Fl14DealFactoryVerEPh"
+    ],
+    "dependencies": {},
+    "types": [
+      "void*",
+      "unsigned char*"
+    ],
+    "return": "void",
+    "source": "abi/version_decoders.cpp",
+    "output": "evidence/typed-version-decoders/1ef2fe.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-version-decoders/batch.assertions",
+    "assertions_sha256": "24d7ef2af9be63f88a5b6db10e7f917d71cd45a49139204ee308d46e5d3c68df",
+    "output_sha256": "9cd8403b19ef594a351ebe63126ce02c11e0e0015d9c74c534098582bcd3e337",
+    "json_output": "evidence/typed-version-decoders/batch.json",
+    "json_sha256": "8a3614876585e492bcc44520a1fca921e68af95a1166f8ad4f263d6f8e574097",
+    "evidence": "evidence/version-decoders.asm",
+    "assembly_corrections": [
+      "Preserve signed length clamps, zero-fill spans, flag timing and byte-at-a-time copies; retain early NUL termination only where present in original loops."
+    ],
+    "nul_terminated": false
+  },
+  {
+    "addr": "0x1f4a04",
+    "name": "CCan_NewGoNow_Fl::DealFactoryVer",
+    "symbols": [
+      "_ZN16CCan_NewGoNow_Fl14DealFactoryVerEPh"
+    ],
+    "dependencies": {},
+    "types": [
+      "void*",
+      "unsigned char*"
+    ],
+    "return": "void",
+    "source": "abi/version_decoders.cpp",
+    "output": "evidence/typed-version-decoders/1f4a04.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-version-decoders/batch.assertions",
+    "assertions_sha256": "24d7ef2af9be63f88a5b6db10e7f917d71cd45a49139204ee308d46e5d3c68df",
+    "output_sha256": "1563fe3d74b6f1261e2337871743143fbfa1b86c9e383c5fdad6950711d6c1d1",
+    "json_output": "evidence/typed-version-decoders/batch.json",
+    "json_sha256": "8a3614876585e492bcc44520a1fca921e68af95a1166f8ad4f263d6f8e574097",
+    "evidence": "evidence/version-decoders.asm",
+    "assembly_corrections": [
+      "Preserve signed length clamps, zero-fill spans, flag timing and byte-at-a-time copies; retain early NUL termination only where present in original loops."
+    ],
+    "nul_terminated": false
+  },
+  {
+    "addr": "0x1f8cfc",
+    "name": "CCanShacManRzc::Deal_Ver",
+    "symbols": [
+      "_ZN14CCanShacManRzc8Deal_VerEPhi"
+    ],
+    "dependencies": {},
+    "types": [
+      "void*",
+      "unsigned char*",
+      "int"
+    ],
+    "return": "void",
+    "source": "abi/version_decoders.cpp",
+    "output": "evidence/typed-version-decoders/1f8cfc.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-version-decoders/batch.assertions",
+    "assertions_sha256": "24d7ef2af9be63f88a5b6db10e7f917d71cd45a49139204ee308d46e5d3c68df",
+    "output_sha256": "846f881a730a422be77728dac173830f98dddd67971b5556882a4f2de9dea69b",
+    "json_output": "evidence/typed-version-decoders/batch.json",
+    "json_sha256": "8a3614876585e492bcc44520a1fca921e68af95a1166f8ad4f263d6f8e574097",
+    "evidence": "evidence/version-decoders.asm",
+    "assembly_corrections": [
+      "Preserve signed length clamps, zero-fill spans, flag timing and byte-at-a-time copies; retain early NUL termination only where present in original loops."
+    ],
+    "nul_terminated": true
+  }
+]

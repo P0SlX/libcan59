@@ -1,0 +1,64 @@
+{
+  "test": "tools/test_car_info_ford_integrated_arm.py",
+  "report": "reports/arm-car-info-ford-integrated-differential.json",
+  "fixture": "tools/test_car_info_getters_arm.py",
+  "pipelines": [
+    {
+      "decoder": "CCanFordTransitOd::DealVinInfo",
+      "decoder_addr": "0x1dec98",
+      "getter": "GetCarInfo",
+      "getter_addr": "0xe4a98"
+    },
+    {
+      "decoder": "CCanFordTransitOd::DealVinInfo",
+      "decoder_addr": "0x1dec98",
+      "getter": "GetCarInfoAidl",
+      "getter_addr": "0xe4fa8"
+    },
+    {
+      "decoder": "CCanFordEscortLy::DealDwInfo",
+      "decoder_addr": "0x1a86ac",
+      "getter": "GetCarInfo",
+      "getter_addr": "0xe4a98"
+    },
+    {
+      "decoder": "CCanFordEscortLy::DealDwInfo",
+      "decoder_addr": "0x1a86ac",
+      "getter": "GetCarInfoAidl",
+      "getter_addr": "0xe4fa8"
+    }
+  ],
+  "execution": {
+    "cases_per_pipeline": 65536,
+    "repeats": 3,
+    "source_functions": [
+      "abi/ford_transit_profile.cpp",
+      "abi/ford_aux_profile.cpp",
+      "abi/car_info_getters.cpp"
+    ],
+    "real_shared_dependencies": [
+      "GetCans from abi/media_bridge.cpp",
+      "dataHandler storage from abi/jni_getters.cpp"
+    ],
+    "recording_boundaries": [
+      "Can.GetCanInfo",
+      "CJNIHandler publication methods"
+    ],
+    "comparisons": 786432,
+    "returncode": 0,
+    "strict_provenance_matches": true
+  },
+  "coverage": {
+    "VIN": "17 initialized input bytes are decoded into the 17-word Vin array at object+0xc8. Every byte position varies across the trials. No NUL termination is required or assumed.",
+    "gear": "Every packet[0] value 0..255 is exercised. Values 0x11/0x12/0x13 map to Stalls 1/4/5; other values map to zero. Native flags at offsets 0x14/0x18 are written before reading packet[0].",
+    "getters": "Both getters publish scalar CAN_Msg fields and the Tpms, Vin and DoorSta integer arrays. GetCarInfo publishes Update/UpdateOnce and clears Update; GetCarInfoAidl leaves Update unchanged. The fixture compares exact ordered publication traces and complete storage.",
+    "storage": "Two fully initialized 4096-byte native banks, a 64-byte external input, and 4096 bytes of configuration. The first 32768 cases use external input. The remaining cases use initialized 17-byte input windows at bounded native offsets 0x14,0x15,0x18,0x19,0x80,0x81,0xc0,0xc7,0xc8,0xc9,0xca,0xcb,0xd0,0x100,0x110,0x440. No input overlaps the vtable word; every executed access lies within allocated storage.",
+    "callbacks": "Native object absence/presence is independent of packet byte zero. InitDataClass covers 0/1/-1/2. The inherited fixture mutates published arrays, native fields, configuration and the active-object selector during callbacks. Captured object pointers, null JNI arguments and repeated decode/read cycles are retained.",
+    "comparison": "Every native bank, configuration byte, external input byte, callback trace and active-object selector is compared after each source/original execution. Both JNI exports return void; wrapper return values are equal sentinels, not claims about unspecified R0 contents."
+  },
+  "provenance": "The test loads the existing raw harness with Python AST and explicitly hashes that fixture, all linked sources, the original ELF, three manifests, relevant additional headers and its own script. executed_test identifies this integrated test.",
+  "limits": [
+    "This test covers the requested native decoders and common readers, not a complete class lifecycle or Android VM.",
+    "Only the initialized prefix needed by these functions is used; hardware and CAN transport are not accessed."
+  ]
+}

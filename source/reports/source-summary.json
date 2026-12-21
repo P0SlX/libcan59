@@ -1,0 +1,32 @@
+{
+  "complete": true,
+  "complete_scope": "source inventory reconstruction/classification",
+  "original_sha256": "2b2b7f57833299ce909706a4e23549bcfe0f1d106ef3204243a0fc4098e45a84",
+  "inventory_functions": 12129,
+  "application_inventory_functions": 12027,
+  "reconstructed_exports": 12027,
+  "reconstructed_logic_only": 0,
+  "external_dependencies": 35,
+  "toolchain_runtime": 67,
+  "pending": 0,
+  "differential_verified_functions": 11998,
+  "structurally_verified_functions": 29,
+  "exports_without_current_validation": 0,
+  "abi_compatible_library_built": true,
+  "drop_in_library_ready": false,
+  "limitations": [
+    "Target-device loading and hardware/JVM integration remain outstanding.",
+    "Tests verify specified cases, not universal equivalence.",
+    "FordMondeo2013Wc::SendTime defines its otherwise indeterminate year byte as zero for years<=2000; differential comparisons cover initialized years>2000 and separate source-only tests cover the repair (reports/ford-wc-profile-analysis.json).",
+    "PSA Wc source-display comparisons cover initialized radio-band table entries only; band low bits equal to 7 are outside the original initialized domain (reports/psa-wc-profile-analysis.json).",
+    "ID3 tests exclude indeterminate HondaWc padding and keep text conversion within original local-buffer capacity; see reports/id3-senders-domain.json.",
+    "HondaOldSys mode 9 can read uninitialized local bytes if its time update is skipped; only its initialized domain is compared with the actual no-write iPod getter (reports/honda-ipod-domain.json)."
+  ],
+  "validation_complete": true,
+  "jni_class_symbols": {
+    "expected": 34,
+    "matched": 34,
+    "missing": [],
+    "current_evidence": true
+  }
+}

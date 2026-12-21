@@ -1,0 +1,24 @@
+{
+  "executed_test": "tools/test_singleton_profiles_chunk_e_arm.py",
+  "functions": 14,
+  "selected_functions": 4,
+  "shard_count": 4,
+  "shard_index": 1,
+  "trials_per_function": 65536,
+  "start_case": 0,
+  "debug_address": null,
+  "repeats": 3,
+  "comparisons": 786432,
+  "returncode": 0,
+  "stdout": "PASS: 14 chunk E profile exports match original ARM\n",
+  "stderr": "",
+  "source_sha256": {
+    "../libcan59.so": "2b2b7f57833299ce909706a4e23549bcfe0f1d106ef3204243a0fc4098e45a84",
+    "abi/singleton_profiles_chunk_e.cpp": "c022bc3e5d224fe407a8e3a1f2aeb262eef3f9e5b841d4ee4239f22b79e3354e",
+    "include/can59/abi/SingletonProfilesChunkE.hpp": "c039b2bfe7b8d557bfd6a6b0fcddd1f757da1e25d4d5bee18fb9dc3fb567fcc8",
+    "reports/singleton-profiles-chunk-e.json": "c08f9a6a57a3993d14eb7bf4ee3faea13846b238bbd4c6ca4201a0977e2df604",
+    "tools/test_provenance.py": "11814632b36ac473f88b420ebc68b8001ea2bad6f3deed9bd62da6f62c9495cd",
+    "tools/test_singleton_profiles_chunk_e_arm.py": "27abb9d9a38a9acf8ad2c275c36d581cc05a6acbf8245df1ab6c114f17ce22cf"
+  },
+  "scope": "14 chunk E exports with large-object zones, packet/output aliasing, virtual slots 0x2c/0x64, external call order, checksums, return values and persistent globals."
+}

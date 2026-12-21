@@ -1,0 +1,31 @@
+{
+  "functions": 16,
+  "cases_per_function": 73728,
+  "repeats": 3,
+  "start_case": 0,
+  "debug_address": null,
+  "comparisons": 3538944,
+  "returncode": 0,
+  "stdout": "PASS: sixteen GolfBaseXp methods, command allowlist, time, selectors, arrays, EPS, real Can_MuteSet and exact memory match original ARM\n",
+  "stderr": "",
+  "source_sha256": {
+    "../libcan59.so": "2b2b7f57833299ce909706a4e23549bcfe0f1d106ef3204243a0fc4098e45a84",
+    "../reverse-engineering/recovered/index.json": "7852b78f9e76af7d9d7b2dcdf6b82eb92a8d782e9da8106342f30c7caeda02ac",
+    "../reverse-engineering/scripts/inventory.py": "3e0d6f0f5af8b921d15ee902aed0e13ceb7c4ff3965ee3f6407729552b6c0240",
+    "abi/golf_base_xp_profile.cpp": "319649d977e71ab1a78eb580c435a3b615c9fc8a3b1f6e538de0fb694e7e2025",
+    "abi/runtime.cpp": "4cf6c7ba55387ba6c80594cf1e8a36ee23f68169117047c3bdd632b9dd3ab484",
+    "abi/ui_bridge.cpp": "9caa0a8d57c730fe5b3ad0dfbff4a62205e83b756df1f163f05fe4bc4df8ae08",
+    "include/can59/abi/CJNIUIHandler.hpp": "680fbdfe5cb3ddb3e54276cc37603424f00079b75b0b32ce7b0c7d0dc6e06ba2",
+    "include/can59/abi/GolfBaseXpProfile.hpp": "48a07ebffcdb75f809c2015d4324fa56266341971161e9f54b6fddbd378a640f",
+    "include/can59/abi/GolfWcProfile.hpp": "7a636e0ce3a4402783b0a249a780f3474b68f1849ed56dd14691374a591cceab",
+    "include/can59/abi/MediaBridge.hpp": "24f9a2f5b43a84d9626ee2aeb2807d92ed6b8119832dda477e0f97ce75fc86a6",
+    "include/can59/abi/Runtime.hpp": "719a0450b0e628272a36245d42b4b7172c44432c88837d0c9594e49dff26ac1f",
+    "include/can59/abi/UIBridge.hpp": "febdb60ff7ff74d1f37eec31ba2f9756353a02c277707276378200ed7703329b",
+    "reports/golf-base-xp-profile.json": "0c635ecf3978d187a0c217e770163bcd031cae54b61b8ee5c659458d4f2a23cd",
+    "tests/support/legacy_symbols.hpp": "122fbb4a0acb8908e20ddf59b02134c6052b84bb9962091f1faf5e5e34926f76",
+    "tools/test_golf_base_xp_profile_arm.py": "d2ab83179c040bb6bf6af0c61097ab82157a46cc803e57001187b7fef543e762",
+    "tools/test_provenance.py": "a3f50e9681685ddcbec00b70afe27d0838b5a59346caf37f287c621e5e9a9ebb",
+    "tools/toolchain.py": "ea525fa4ab4b06c3fc3c2c41c3f3ca70de20e403104288cc658a43c309c50120"
+  },
+  "scope": "Sixteen remaining GolfBaseXp native methods, all 65536 byte-command/argument combinations, full 16-bit EPS inputs and time years, all byte selectors/lengths, halfword report counts, invalid markers. Eight KiB native state, 256-byte input, repeated calls, bounded aliases with disjoint Service memcpy ranges. Actual reconstructed Can_MuteSet and GetTickCount; two virtual transmitters and callback mutation. JNI UI helpers, direct keys, navigation, clock and transmission are recording boundaries; no VM or hardware."
+}

@@ -1,0 +1,28 @@
+{
+  "functions": 2,
+  "trials_per_function": 16384,
+  "start_case": 0,
+  "debug_address": null,
+  "repeats": 3,
+  "comparisons": 98304,
+  "returncode": 0,
+  "stdout": "PASS: complete GolfAux JNI signatures, fields, arrays, return values, cache priorities/reloads and update clears match original ARM\n",
+  "stderr": "",
+  "source_sha256": {
+    "../libcan59.so": "2b2b7f57833299ce909706a4e23549bcfe0f1d106ef3204243a0fc4098e45a84",
+    "../reverse-engineering/recovered/index.json": "7852b78f9e76af7d9d7b2dcdf6b82eb92a8d782e9da8106342f30c7caeda02ac",
+    "../reverse-engineering/scripts/inventory.py": "3e0d6f0f5af8b921d15ee902aed0e13ceb7c4ff3965ee3f6407729552b6c0240",
+    "abi/golf_aux_getters.cpp": "53bf900684ae223e987b7719f2eb7ce7b5b4f0ff4971474ef6f01302d7969a98",
+    "abi/jni_getters.cpp": "6e134e1f0cde98d0fa1bc9f7d367a5caafe1bd2acb210ce406d4c28bffc5a8c6",
+    "include/can59/abi/CJNIHandler.hpp": "5c9b6bb321f2d66baffd604324d84762da9e855e93782413e56639defcded60a",
+    "include/can59/abi/GolfAuxGetters.hpp": "f8ed137fb6d275416cdb8c65c171be8c611bb94d174f1e1f1db95dd1dde64e48",
+    "include/can59/abi/JniGetters.hpp": "d81b0f2ba63013e3c6622797d73fe091b9dd74b6717e8d16e1d1f0f3daf8ffec",
+    "include/can59/abi/Runtime.hpp": "719a0450b0e628272a36245d42b4b7172c44432c88837d0c9594e49dff26ac1f",
+    "reports/golf-aux-getters.json": "a2ec7eebf0f3396792b4802cca366a20a7642e1d6d00beca5dc0d9bb024a16cb",
+    "tests/support/legacy_symbols.hpp": "122fbb4a0acb8908e20ddf59b02134c6052b84bb9962091f1faf5e5e34926f76",
+    "tools/test_golf_aux_getters_arm.py": "df96bb18e06b443db4ffcd7f10c4e577f20687fbcd8a3c07ea3dc99e38bb5f7f",
+    "tools/test_provenance.py": "a3f50e9681685ddcbec00b70afe27d0838b5a59346caf37f287c621e5e9a9ebb",
+    "tools/toolchain.py": "ea525fa4ab4b06c3fc3c2c41c3f3ca70de20e403104288cc658a43c309c50120"
+  },
+  "scope": "Two Golf auxiliary JNI getters: rear climate and selectable electric-management blocks. All three native cache priority combinations, two banks per cache, exact unsigned native words converted to Java int, signed selector edges with default-to-block-zero behavior, callback mutations/cache swaps, init results 0/1/-1/2, ordered fields and update clears over three calls. JNI recording boundaries, no VM or hardware."
+}

@@ -1,0 +1,2761 @@
+[
+  {
+    "addr": "0x11f460",
+    "name": "CCanToyota::CalcRadar",
+    "symbols": [
+      "_ZN10CCanToyota9CalcRadarEh"
+    ],
+    "source": "abi/radar_conversions.cpp",
+    "second_argument": null,
+    "tables": [
+      {
+        "address": "0x241978",
+        "bytes": [
+          1,
+          3,
+          6,
+          9
+        ]
+      }
+    ]
+  },
+  {
+    "addr": "0x124302",
+    "name": "CCanGM::CalcRadar",
+    "symbols": [
+      "_ZN6CCanGM9CalcRadarEh"
+    ],
+    "source": "abi/radar_conversions.cpp",
+    "second_argument": null,
+    "tables": []
+  },
+  {
+    "addr": "0x125ae0",
+    "name": "CCanAccord::CalcRadar",
+    "symbols": [
+      "_ZN10CCanAccord9CalcRadarEh"
+    ],
+    "source": "abi/radar_conversions.cpp",
+    "second_argument": null,
+    "tables": [
+      {
+        "address": "0x241a44",
+        "bytes": [
+          1,
+          3,
+          6,
+          9
+        ]
+      }
+    ]
+  },
+  {
+    "addr": "0x12af84",
+    "name": "CCanHyundai::CalcRadar",
+    "symbols": [
+      "_ZN11CCanHyundai9CalcRadarEh"
+    ],
+    "source": "abi/radar_conversions.cpp",
+    "second_argument": null,
+    "tables": [
+      {
+        "address": "0x241bd8",
+        "bytes": [
+          1,
+          4,
+          7
+        ]
+      }
+    ]
+  },
+  {
+    "addr": "0x12bfc4",
+    "name": "CCanBaojun::CalcRadar",
+    "symbols": [
+      "_ZN10CCanBaojun9CalcRadarEh"
+    ],
+    "source": "abi/radar_conversions.cpp",
+    "second_argument": null,
+    "tables": [
+      {
+        "address": "0x241bdb",
+        "bytes": [
+          1,
+          3,
+          6,
+          9
+        ]
+      }
+    ]
+  },
+  {
+    "addr": "0x12661c",
+    "name": "CCanSailWc::CalcRadar",
+    "symbols": [
+      "_ZN10CCanSailWc9CalcRadarEh"
+    ],
+    "source": "abi/radar_conversions.cpp",
+    "second_argument": null,
+    "tables": []
+  },
+  {
+    "addr": "0x126dac",
+    "name": "CCanPSA::CalcRadar",
+    "symbols": [
+      "_ZN7CCanPSA9CalcRadarEh"
+    ],
+    "source": "abi/radar_conversions.cpp",
+    "second_argument": null,
+    "tables": []
+  },
+  {
+    "addr": "0x121d54",
+    "name": "CCanHondaDA::CalcRadar",
+    "symbols": [
+      "_ZN11CCanHondaDA9CalcRadarEh"
+    ],
+    "source": "abi/radar_conversions.cpp",
+    "second_argument": null,
+    "tables": [
+      {
+        "address": "0x2419ac",
+        "bytes": [
+          1,
+          3,
+          6,
+          9
+        ]
+      }
+    ]
+  },
+  {
+    "addr": "0x1228f4",
+    "name": "CCanNissan::CalcRadar",
+    "symbols": [
+      "_ZN10CCanNissan9CalcRadarEh"
+    ],
+    "source": "abi/radar_conversions.cpp",
+    "second_argument": null,
+    "tables": [
+      {
+        "address": "0x2419b0",
+        "bytes": [
+          9,
+          6,
+          3,
+          1
+        ]
+      }
+    ]
+  },
+  {
+    "addr": "0x12e308",
+    "name": "CCanCrosstour14::CalcRadar",
+    "symbols": [
+      "_ZN15CCanCrosstour149CalcRadarEh"
+    ],
+    "source": "abi/radar_conversions.cpp",
+    "second_argument": null,
+    "tables": [
+      {
+        "address": "0x241df0",
+        "bytes": [
+          9,
+          6,
+          3,
+          1
+        ]
+      }
+    ]
+  },
+  {
+    "addr": "0x1346f8",
+    "name": "CCanPg508::CalcRadar",
+    "symbols": [
+      "_ZN9CCanPg5089CalcRadarEh"
+    ],
+    "source": "abi/radar_conversions.cpp",
+    "second_argument": null,
+    "tables": [
+      {
+        "address": "0x241f14",
+        "bytes": [
+          1,
+          3,
+          5,
+          7,
+          9
+        ]
+      }
+    ]
+  },
+  {
+    "addr": "0x12cb78",
+    "name": "CCanTrumpchi::CalcRadar",
+    "symbols": [
+      "_ZN12CCanTrumpchi9CalcRadarEhh"
+    ],
+    "source": "abi/radar_conversions.cpp",
+    "second_argument": "byte",
+    "tables": []
+  },
+  {
+    "addr": "0x12fea2",
+    "name": "CCanRoewe950::CalcRadar",
+    "symbols": [
+      "_ZN12CCanRoewe9509CalcRadarEh"
+    ],
+    "source": "abi/radar_conversions.cpp",
+    "second_argument": null,
+    "tables": []
+  },
+  {
+    "addr": "0x1304d0",
+    "name": "CCanMG_GS::CalcRadar",
+    "symbols": [
+      "_ZN9CCanMG_GS9CalcRadarEh"
+    ],
+    "source": "abi/radar_conversions.cpp",
+    "second_argument": null,
+    "tables": []
+  },
+  {
+    "addr": "0x131484",
+    "name": "CCanJACRefine::CalcRadar",
+    "symbols": [
+      "_ZN13CCanJACRefine9CalcRadarEh"
+    ],
+    "source": "abi/radar_conversions.cpp",
+    "second_argument": null,
+    "tables": [
+      {
+        "address": "0x241eb8",
+        "bytes": [
+          9,
+          6,
+          3,
+          1
+        ]
+      }
+    ]
+  },
+  {
+    "addr": "0x138580",
+    "name": "CCanBMWHc::CalcRadar",
+    "symbols": [
+      "_ZN9CCanBMWHc9CalcRadarEh"
+    ],
+    "source": "abi/radar_conversions.cpp",
+    "second_argument": null,
+    "tables": []
+  },
+  {
+    "addr": "0x139098",
+    "name": "CCanBZ::CalcRadar",
+    "symbols": [
+      "_ZN6CCanBZ9CalcRadarEh"
+    ],
+    "source": "abi/radar_conversions.cpp",
+    "second_argument": null,
+    "tables": []
+  },
+  {
+    "addr": "0x143ae2",
+    "name": "CCanBZC200::CalcRadar",
+    "symbols": [
+      "_ZN10CCanBZC2009CalcRadarEh"
+    ],
+    "source": "abi/radar_conversions.cpp",
+    "second_argument": null,
+    "tables": []
+  },
+  {
+    "addr": "0x144226",
+    "name": "CCanBMW_Mini::CalcRadar",
+    "symbols": [
+      "_ZN12CCanBMW_Mini9CalcRadarEhi"
+    ],
+    "source": "abi/radar_conversions.cpp",
+    "second_argument": "int",
+    "tables": []
+  },
+  {
+    "addr": "0x141a04",
+    "name": "CCanZHV3::CalcRadar",
+    "symbols": [
+      "_ZN8CCanZHV39CalcRadarEh"
+    ],
+    "source": "abi/radar_conversions.cpp",
+    "second_argument": null,
+    "tables": []
+  },
+  {
+    "addr": "0x142ad8",
+    "name": "CCanZtDMx5::CalcRadar2",
+    "symbols": [
+      "_ZN10CCanZtDMx510CalcRadar2Eh"
+    ],
+    "source": "abi/radar_conversions.cpp",
+    "second_argument": null,
+    "tables": []
+  },
+  {
+    "addr": "0x13b350",
+    "name": "CCanSenova::CalcRadar",
+    "symbols": [
+      "_ZN10CCanSenova9CalcRadarEh"
+    ],
+    "source": "abi/radar_conversions.cpp",
+    "second_argument": null,
+    "tables": [
+      {
+        "address": "0x241fe0",
+        "bytes": [
+          9,
+          6,
+          3,
+          1
+        ]
+      }
+    ]
+  },
+  {
+    "addr": "0x13cd3c",
+    "name": "CCanHM_M5::CalcRadar",
+    "symbols": [
+      "_ZN9CCanHM_M59CalcRadarEh"
+    ],
+    "source": "abi/radar_conversions.cpp",
+    "second_argument": null,
+    "tables": []
+  },
+  {
+    "addr": "0x1365a0",
+    "name": "CCanChrOthRZ::CalcRadar",
+    "symbols": [
+      "_ZN12CCanChrOthRZ9CalcRadarEh"
+    ],
+    "source": "abi/radar_conversions.cpp",
+    "second_argument": null,
+    "tables": []
+  },
+  {
+    "addr": "0x145e74",
+    "name": "CCanDfFg580::CalcRadar",
+    "symbols": [
+      "_ZN11CCanDfFg5809CalcRadarEhh"
+    ],
+    "source": "abi/radar_conversions.cpp",
+    "second_argument": "byte",
+    "tables": []
+  },
+  {
+    "addr": "0x13f434",
+    "name": "CCanKadjar::CalcRadar",
+    "symbols": [
+      "_ZN10CCanKadjar9CalcRadarEh"
+    ],
+    "source": "abi/radar_conversions.cpp",
+    "second_argument": null,
+    "tables": [
+      {
+        "address": "0x242080",
+        "bytes": [
+          8,
+          6,
+          3,
+          1
+        ]
+      }
+    ]
+  },
+  {
+    "addr": "0x141094",
+    "name": "CCanCheryAiRuize::CalcRadar",
+    "symbols": [
+      "_ZN16CCanCheryAiRuize9CalcRadarEh"
+    ],
+    "source": "abi/radar_conversions.cpp",
+    "second_argument": null,
+    "tables": []
+  },
+  {
+    "addr": "0x14b450",
+    "name": "CCanLifanAll::CalcRadar",
+    "symbols": [
+      "_ZN12CCanLifanAll9CalcRadarEh"
+    ],
+    "source": "abi/radar_conversions.cpp",
+    "second_argument": null,
+    "tables": [
+      {
+        "address": "0x24226b",
+        "bytes": [
+          7,
+          4,
+          1
+        ]
+      }
+    ]
+  },
+  {
+    "addr": "0x14d780",
+    "name": "CCanCC_H6::CalcRadar",
+    "symbols": [
+      "_ZN9CCanCC_H69CalcRadarEh"
+    ],
+    "source": "abi/radar_conversions.cpp",
+    "second_argument": null,
+    "tables": []
+  },
+  {
+    "addr": "0x14dd4e",
+    "name": "CCanBC_VITO::CalcRadar",
+    "symbols": [
+      "_ZN11CCanBC_VITO9CalcRadarEh"
+    ],
+    "source": "abi/radar_conversions.cpp",
+    "second_argument": null,
+    "tables": []
+  },
+  {
+    "addr": "0x14ee2a",
+    "name": "CCanRwRx5::CalcRadar",
+    "symbols": [
+      "_ZN9CCanRwRx59CalcRadarEh"
+    ],
+    "source": "abi/radar_conversions.cpp",
+    "second_argument": null,
+    "tables": []
+  },
+  {
+    "addr": "0x14f740",
+    "name": "CCanHT_X7::CalcRadar",
+    "symbols": [
+      "_ZN9CCanHT_X79CalcRadarEh"
+    ],
+    "source": "abi/radar_conversions.cpp",
+    "second_argument": null,
+    "tables": [
+      {
+        "address": "0x2422f8",
+        "bytes": [
+          1,
+          3,
+          6,
+          9
+        ]
+      }
+    ]
+  },
+  {
+    "addr": "0x153374",
+    "name": "CCanBlsu::CalcRadar",
+    "symbols": [
+      "_ZN8CCanBlsu9CalcRadarEh"
+    ],
+    "source": "abi/radar_conversions.cpp",
+    "second_argument": null,
+    "tables": []
+  },
+  {
+    "addr": "0x154088",
+    "name": "CCanAccordXbs::CalcRadar",
+    "symbols": [
+      "_ZN13CCanAccordXbs9CalcRadarEh"
+    ],
+    "source": "abi/radar_conversions.cpp",
+    "second_argument": null,
+    "tables": [
+      {
+        "address": "0x242554",
+        "bytes": [
+          9,
+          6,
+          3,
+          1
+        ]
+      }
+    ]
+  },
+  {
+    "addr": "0x15474c",
+    "name": "CCanBlsuM3::CalcRadar",
+    "symbols": [
+      "_ZN10CCanBlsuM39CalcRadarEh"
+    ],
+    "source": "abi/radar_conversions.cpp",
+    "second_argument": null,
+    "tables": []
+  },
+  {
+    "addr": "0x148626",
+    "name": "CCanGeelyEC7::CalcRadar",
+    "symbols": [
+      "_ZN12CCanGeelyEC79CalcRadarEh"
+    ],
+    "source": "abi/radar_conversions.cpp",
+    "second_argument": null,
+    "tables": []
+  },
+  {
+    "addr": "0x1521cc",
+    "name": "CCanGeelyBoy::CalcRadar",
+    "symbols": [
+      "_ZN12CCanGeelyBoy9CalcRadarEh"
+    ],
+    "source": "abi/radar_conversions.cpp",
+    "second_argument": null,
+    "tables": [
+      {
+        "address": "0x2423ec",
+        "bytes": [
+          1,
+          4,
+          7
+        ]
+      }
+    ]
+  },
+  {
+    "addr": "0x152bdc",
+    "name": "CCanDfJyX5::CalcRadar",
+    "symbols": [
+      "_ZN10CCanDfJyX59CalcRadarEh"
+    ],
+    "source": "abi/radar_conversions.cpp",
+    "second_argument": null,
+    "tables": []
+  },
+  {
+    "addr": "0x1594e2",
+    "name": "CCanSailDtT60::CalcRadar",
+    "symbols": [
+      "_ZN13CCanSailDtT609CalcRadarEh"
+    ],
+    "source": "abi/radar_conversions.cpp",
+    "second_argument": null,
+    "tables": []
+  },
+  {
+    "addr": "0x159be6",
+    "name": "CCanJACRefineWc::CalcRadar",
+    "symbols": [
+      "_ZN15CCanJACRefineWc9CalcRadarEhh"
+    ],
+    "source": "abi/radar_conversions.cpp",
+    "second_argument": "byte",
+    "tables": []
+  },
+  {
+    "addr": "0x154ed2",
+    "name": "CCanBaicEC180::CalcRadar",
+    "symbols": [
+      "_ZN13CCanBaicEC1809CalcRadarEh"
+    ],
+    "source": "abi/radar_conversions.cpp",
+    "second_argument": null,
+    "tables": []
+  },
+  {
+    "addr": "0x156050",
+    "name": "CCanAccordLowXbs::CalcRadar",
+    "symbols": [
+      "_ZN16CCanAccordLowXbs9CalcRadarEh"
+    ],
+    "source": "abi/radar_conversions.cpp",
+    "second_argument": null,
+    "tables": [
+      {
+        "address": "0x242594",
+        "bytes": [
+          9,
+          6,
+          3,
+          1
+        ]
+      }
+    ]
+  },
+  {
+    "addr": "0x156860",
+    "name": "CCanPeugeot::CalcRadar",
+    "symbols": [
+      "_ZN11CCanPeugeot9CalcRadarEh"
+    ],
+    "source": "abi/radar_conversions.cpp",
+    "second_argument": null,
+    "tables": [
+      {
+        "address": "0x242598",
+        "bytes": [
+          9,
+          6,
+          3,
+          1
+        ]
+      }
+    ]
+  },
+  {
+    "addr": "0x15f148",
+    "name": "CCanGolfBaseXp::CalcRadarValue",
+    "symbols": [
+      "_ZN14CCanGolfBaseXp14CalcRadarValueEhh"
+    ],
+    "source": "abi/radar_conversions.cpp",
+    "second_argument": "byte",
+    "tables": []
+  },
+  {
+    "addr": "0x15c9d0",
+    "name": "CCanAccord8::CalcRadar",
+    "symbols": [
+      "_ZN11CCanAccord89CalcRadarEh"
+    ],
+    "source": "abi/radar_conversions.cpp",
+    "second_argument": null,
+    "tables": [
+      {
+        "address": "0x242700",
+        "bytes": [
+          1,
+          3,
+          6,
+          9
+        ]
+      }
+    ]
+  },
+  {
+    "addr": "0x15d838",
+    "name": "CCanRenaul::CalcRadar",
+    "symbols": [
+      "_ZN10CCanRenaul9CalcRadarEh"
+    ],
+    "source": "abi/radar_conversions.cpp",
+    "second_argument": null,
+    "tables": [
+      {
+        "address": "0x242704",
+        "bytes": [
+          8,
+          6,
+          3,
+          1
+        ]
+      }
+    ]
+  },
+  {
+    "addr": "0x15ba60",
+    "name": "CCanChrOthXbs::CalcRadar",
+    "symbols": [
+      "_ZN13CCanChrOthXbs9CalcRadarEhh"
+    ],
+    "source": "abi/radar_conversions.cpp",
+    "second_argument": "byte",
+    "tables": []
+  },
+  {
+    "addr": "0x162cdc",
+    "name": "CCanPSARzc::CalcRadar",
+    "symbols": [
+      "_ZN10CCanPSARzc9CalcRadarEh"
+    ],
+    "source": "abi/radar_conversions.cpp",
+    "second_argument": null,
+    "tables": []
+  },
+  {
+    "addr": "0x168e84",
+    "name": "CCanHanT_OD::CalcRadar",
+    "symbols": [
+      "_ZN11CCanHanT_OD9CalcRadarEh"
+    ],
+    "source": "abi/radar_conversions.cpp",
+    "second_argument": null,
+    "tables": [
+      {
+        "address": "0x2429b0",
+        "bytes": [
+          1,
+          3,
+          6,
+          9
+        ]
+      }
+    ]
+  },
+  {
+    "addr": "0x169a18",
+    "name": "CCanBenzHz::CalcRadar",
+    "symbols": [
+      "_ZN10CCanBenzHz9CalcRadarEh"
+    ],
+    "source": "abi/radar_conversions.cpp",
+    "second_argument": null,
+    "tables": []
+  },
+  {
+    "addr": "0x167678",
+    "name": "CCanQorosBnr::CalcRadar",
+    "symbols": [
+      "_ZN12CCanQorosBnr9CalcRadarEh"
+    ],
+    "source": "abi/radar_conversions.cpp",
+    "second_argument": null,
+    "tables": [
+      {
+        "address": "0x2429a8",
+        "bytes": [
+          1,
+          3,
+          6,
+          9
+        ]
+      }
+    ]
+  },
+  {
+    "addr": "0x16864c",
+    "name": "CCanRenaulKoleos::CalcRadar",
+    "symbols": [
+      "_ZN16CCanRenaulKoleos9CalcRadarEh"
+    ],
+    "source": "abi/radar_conversions.cpp",
+    "second_argument": null,
+    "tables": [
+      {
+        "address": "0x2429ac",
+        "bytes": [
+          8,
+          6,
+          3,
+          1
+        ]
+      }
+    ]
+  },
+  {
+    "addr": "0x16a6fe",
+    "name": "CCanBmwWithCD::CalcRadar",
+    "symbols": [
+      "_ZN13CCanBmwWithCD9CalcRadarEh"
+    ],
+    "source": "abi/radar_conversions.cpp",
+    "second_argument": null,
+    "tables": []
+  },
+  {
+    "addr": "0x16aab8",
+    "name": "CCanMondeoChiaxWc::CalcRadar",
+    "symbols": [
+      "_ZN17CCanMondeoChiaxWc9CalcRadarEhh"
+    ],
+    "source": "abi/radar_conversions.cpp",
+    "second_argument": "byte",
+    "tables": []
+  },
+  {
+    "addr": "0x16b928",
+    "name": "CCanBC_ZMYT::CalcRadar",
+    "symbols": [
+      "_ZN11CCanBC_ZMYT9CalcRadarEhi"
+    ],
+    "source": "abi/radar_conversions.cpp",
+    "second_argument": "int",
+    "tables": []
+  },
+  {
+    "addr": "0x164d20",
+    "name": "CCanToyotaRzc::CalcRadar",
+    "symbols": [
+      "_ZN13CCanToyotaRzc9CalcRadarEh"
+    ],
+    "source": "abi/radar_conversions.cpp",
+    "second_argument": null,
+    "tables": [
+      {
+        "address": "0x2427e0",
+        "bytes": [
+          1,
+          3,
+          6,
+          9,
+          10
+        ]
+      }
+    ]
+  },
+  {
+    "addr": "0x1662b4",
+    "name": "CCanTouaregWc::CalcRadar",
+    "symbols": [
+      "_ZN13CCanTouaregWc9CalcRadarEh"
+    ],
+    "source": "abi/radar_conversions.cpp",
+    "second_argument": null,
+    "tables": []
+  },
+  {
+    "addr": "0x16c790",
+    "name": "CCanHyundaiXbs::CalcRadar",
+    "symbols": [
+      "_ZN14CCanHyundaiXbs9CalcRadarEh"
+    ],
+    "source": "abi/radar_conversions.cpp",
+    "second_argument": null,
+    "tables": [
+      {
+        "address": "0x242a58",
+        "bytes": [
+          7,
+          4,
+          1
+        ]
+      }
+    ]
+  },
+  {
+    "addr": "0x16d646",
+    "name": "CCanGolfWc::CalcRadar",
+    "symbols": [
+      "_ZN10CCanGolfWc9CalcRadarEh"
+    ],
+    "source": "abi/radar_conversions.cpp",
+    "second_argument": null,
+    "tables": []
+  },
+  {
+    "addr": "0x1715e8",
+    "name": "CCanSciRzc::CalcRadar",
+    "symbols": [
+      "_ZN10CCanSciRzc9CalcRadarEhh"
+    ],
+    "source": "abi/radar_conversions.cpp",
+    "second_argument": "byte",
+    "tables": []
+  },
+  {
+    "addr": "0x178f2c",
+    "name": "CCanGmWc::CalcRadar",
+    "symbols": [
+      "_ZN8CCanGmWc9CalcRadarEh"
+    ],
+    "source": "abi/radar_conversions.cpp",
+    "second_argument": null,
+    "tables": []
+  },
+  {
+    "addr": "0x179e34",
+    "name": "CCanAudi_ZMYT::CalcRadar",
+    "symbols": [
+      "_ZN13CCanAudi_ZMYT9CalcRadarEh"
+    ],
+    "source": "abi/radar_conversions.cpp",
+    "second_argument": null,
+    "tables": []
+  },
+  {
+    "addr": "0x177fbc",
+    "name": "CCanJACRefineOd::CalcRadar",
+    "symbols": [
+      "_ZN15CCanJACRefineOd9CalcRadarEh"
+    ],
+    "source": "abi/radar_conversions.cpp",
+    "second_argument": null,
+    "tables": [
+      {
+        "address": "0x242f2a",
+        "bytes": [
+          9,
+          6,
+          3,
+          1
+        ]
+      }
+    ]
+  },
+  {
+    "addr": "0x17bb28",
+    "name": "CCanDffgS560::CalcRadar",
+    "symbols": [
+      "_ZN12CCanDffgS5609CalcRadarEh"
+    ],
+    "source": "abi/radar_conversions.cpp",
+    "second_argument": null,
+    "tables": []
+  },
+  {
+    "addr": "0x17c4e8",
+    "name": "CCanHondaWc::CalcRadar",
+    "symbols": [
+      "_ZN11CCanHondaWc9CalcRadarEh"
+    ],
+    "source": "abi/radar_conversions.cpp",
+    "second_argument": null,
+    "tables": [
+      {
+        "address": "0x243388",
+        "bytes": [
+          9,
+          6,
+          3,
+          1
+        ]
+      }
+    ]
+  },
+  {
+    "addr": "0x17de18",
+    "name": "CCanFordWc::CalcRadar",
+    "symbols": [
+      "_ZN10CCanFordWc9CalcRadarEh"
+    ],
+    "source": "abi/radar_conversions.cpp",
+    "second_argument": null,
+    "tables": []
+  },
+  {
+    "addr": "0x17fdf0",
+    "name": "CCanDFWc::CalcRadar",
+    "symbols": [
+      "_ZN8CCanDFWc9CalcRadarEh"
+    ],
+    "source": "abi/radar_conversions.cpp",
+    "second_argument": null,
+    "tables": [
+      {
+        "address": "0x2433c8",
+        "bytes": [
+          1,
+          3,
+          6,
+          9
+        ]
+      }
+    ]
+  },
+  {
+    "addr": "0x1818a8",
+    "name": "CCanChryslerWc::CalcRadar",
+    "symbols": [
+      "_ZN14CCanChryslerWc9CalcRadarEh"
+    ],
+    "source": "abi/radar_conversions.cpp",
+    "second_argument": null,
+    "tables": []
+  },
+  {
+    "addr": "0x174938",
+    "name": "CCanPsaWc::CalcRadar",
+    "symbols": [
+      "_ZN9CCanPsaWc9CalcRadarEh"
+    ],
+    "source": "abi/radar_conversions.cpp",
+    "second_argument": null,
+    "tables": []
+  },
+  {
+    "addr": "0x183424",
+    "name": "CCanMzdWc::CalcRadar",
+    "symbols": [
+      "_ZN9CCanMzdWc9CalcRadarEh"
+    ],
+    "source": "abi/radar_conversions.cpp",
+    "second_argument": null,
+    "tables": [
+      {
+        "address": "0x243830",
+        "bytes": [
+          1,
+          3,
+          6,
+          9
+        ]
+      }
+    ]
+  },
+  {
+    "addr": "0x1843f8",
+    "name": "CCanBenzWc::CalcRadar",
+    "symbols": [
+      "_ZN10CCanBenzWc9CalcRadarEh"
+    ],
+    "source": "abi/radar_conversions.cpp",
+    "second_argument": null,
+    "tables": []
+  },
+  {
+    "addr": "0x185e34",
+    "name": "CCanCrownWc::CalcRadar",
+    "symbols": [
+      "_ZN11CCanCrownWc9CalcRadarEh"
+    ],
+    "source": "abi/radar_conversions.cpp",
+    "second_argument": null,
+    "tables": []
+  },
+  {
+    "addr": "0x18e782",
+    "name": "CCanB502016Wc::CalcRadar",
+    "symbols": [
+      "_ZN13CCanB502016Wc9CalcRadarEh"
+    ],
+    "source": "abi/radar_conversions.cpp",
+    "second_argument": null,
+    "tables": []
+  },
+  {
+    "addr": "0x18ecd0",
+    "name": "CCanX802017Wc::CalcRadar",
+    "symbols": [
+      "_ZN13CCanX802017Wc9CalcRadarEh"
+    ],
+    "source": "abi/radar_conversions.cpp",
+    "second_argument": null,
+    "tables": []
+  },
+  {
+    "addr": "0x186694",
+    "name": "CCanElysionWc::CalcRadar",
+    "symbols": [
+      "_ZN13CCanElysionWc9CalcRadarEh"
+    ],
+    "source": "abi/radar_conversions.cpp",
+    "second_argument": null,
+    "tables": []
+  },
+  {
+    "addr": "0x1886a0",
+    "name": "CCanChryslerCompassWc::CalcRadar",
+    "symbols": [
+      "_ZN21CCanChryslerCompassWc9CalcRadarEh"
+    ],
+    "source": "abi/radar_conversions.cpp",
+    "second_argument": null,
+    "tables": []
+  },
+  {
+    "addr": "0x1891d2",
+    "name": "CCanCcH2Wc::CalcRadar",
+    "symbols": [
+      "_ZN10CCanCcH2Wc9CalcRadarEh"
+    ],
+    "source": "abi/radar_conversions.cpp",
+    "second_argument": null,
+    "tables": []
+  },
+  {
+    "addr": "0x18ffe0",
+    "name": "CCanFordMondeo2013Wc::CalcRadar",
+    "symbols": [
+      "_ZN20CCanFordMondeo2013Wc9CalcRadarEh"
+    ],
+    "source": "abi/radar_conversions.cpp",
+    "second_argument": null,
+    "tables": []
+  },
+  {
+    "addr": "0x189d7c",
+    "name": "CCanBMW_ZMYT::CalcRadar",
+    "symbols": [
+      "_ZN12CCanBMW_ZMYT9CalcRadarEhi"
+    ],
+    "source": "abi/radar_conversions.cpp",
+    "second_argument": "int",
+    "tables": []
+  },
+  {
+    "addr": "0x18a5ca",
+    "name": "CCanSailRwMgWc::CalcRadar",
+    "symbols": [
+      "_ZN14CCanSailRwMgWc9CalcRadarEh"
+    ],
+    "source": "abi/radar_conversions.cpp",
+    "second_argument": null,
+    "tables": []
+  },
+  {
+    "addr": "0x18ae34",
+    "name": "CCanBydWc::CalcRadar",
+    "symbols": [
+      "_ZN9CCanBydWc9CalcRadarEh"
+    ],
+    "source": "abi/radar_conversions.cpp",
+    "second_argument": null,
+    "tables": []
+  },
+  {
+    "addr": "0x18b94a",
+    "name": "CCanCheryWc::CalcRadar",
+    "symbols": [
+      "_ZN11CCanCheryWc9CalcRadarEh"
+    ],
+    "source": "abi/radar_conversions.cpp",
+    "second_argument": null,
+    "tables": []
+  },
+  {
+    "addr": "0x18c9b0",
+    "name": "CCanBaoJunWc::CalcRadar",
+    "symbols": [
+      "_ZN12CCanBaoJunWc9CalcRadarEh"
+    ],
+    "source": "abi/radar_conversions.cpp",
+    "second_argument": null,
+    "tables": [
+      {
+        "address": "0x244114",
+        "bytes": [
+          1,
+          3,
+          6,
+          9
+        ]
+      }
+    ]
+  },
+  {
+    "addr": "0x194f98",
+    "name": "CCanHondaAccord7Cyt::CalcRadar",
+    "symbols": [
+      "_ZN19CCanHondaAccord7Cyt9CalcRadarEh"
+    ],
+    "source": "abi/radar_conversions.cpp",
+    "second_argument": null,
+    "tables": [
+      {
+        "address": "0x2447a8",
+        "bytes": [
+          1,
+          3,
+          6,
+          9
+        ]
+      }
+    ]
+  },
+  {
+    "addr": "0x195680",
+    "name": "CCanSciDst::CalcRadar",
+    "symbols": [
+      "_ZN10CCanSciDst9CalcRadarEh"
+    ],
+    "source": "abi/radar_conversions.cpp",
+    "second_argument": null,
+    "tables": []
+  },
+  {
+    "addr": "0x195ea0",
+    "name": "CCanSciLz::CalcRadar",
+    "symbols": [
+      "_ZN9CCanSciLz9CalcRadarEhh"
+    ],
+    "source": "abi/radar_conversions.cpp",
+    "second_argument": "byte",
+    "tables": []
+  },
+  {
+    "addr": "0x196ed4",
+    "name": "CCanLexus_ZMYT::CalcRadar",
+    "symbols": [
+      "_ZN14CCanLexus_ZMYT9CalcRadarEh"
+    ],
+    "source": "abi/radar_conversions.cpp",
+    "second_argument": null,
+    "tables": []
+  },
+  {
+    "addr": "0x190fa8",
+    "name": "CCanHondaAccord9Wc::CalcRadar",
+    "symbols": [
+      "_ZN18CCanHondaAccord9Wc9CalcRadarEh"
+    ],
+    "source": "abi/radar_conversions.cpp",
+    "second_argument": null,
+    "tables": [
+      {
+        "address": "0x2445d8",
+        "bytes": [
+          1,
+          3,
+          6,
+          9
+        ]
+      }
+    ]
+  },
+  {
+    "addr": "0x1916ac",
+    "name": "CCanBaicHsS6Wc::CalcRadar",
+    "symbols": [
+      "_ZN14CCanBaicHsS6Wc9CalcRadarEh"
+    ],
+    "source": "abi/radar_conversions.cpp",
+    "second_argument": null,
+    "tables": [
+      {
+        "address": "0x244770",
+        "bytes": [
+          1,
+          3,
+          6
+        ]
+      }
+    ]
+  },
+  {
+    "addr": "0x192298",
+    "name": "CCanProscheOd::CalcRadarValue",
+    "symbols": [
+      "_ZN13CCanProscheOd14CalcRadarValueEhh"
+    ],
+    "source": "abi/radar_conversions.cpp",
+    "second_argument": "byte",
+    "tables": []
+  },
+  {
+    "addr": "0x1933fc",
+    "name": "CCanNissanRzc::CalcRadar",
+    "symbols": [
+      "_ZN13CCanNissanRzc9CalcRadarEh"
+    ],
+    "source": "abi/radar_conversions.cpp",
+    "second_argument": null,
+    "tables": [
+      {
+        "address": "0x24477c",
+        "bytes": [
+          9,
+          6,
+          3,
+          1
+        ]
+      }
+    ]
+  },
+  {
+    "addr": "0x194904",
+    "name": "CCanBydS6Sr::CalcRadar",
+    "symbols": [
+      "_ZN11CCanBydS6Sr9CalcRadarEh"
+    ],
+    "source": "abi/radar_conversions.cpp",
+    "second_argument": null,
+    "tables": []
+  },
+  {
+    "addr": "0x19f4d0",
+    "name": "CCanSenovaOd::CalcRadar",
+    "symbols": [
+      "_ZN12CCanSenovaOd9CalcRadarEh"
+    ],
+    "source": "abi/radar_conversions.cpp",
+    "second_argument": null,
+    "tables": [
+      {
+        "address": "0x244b2c",
+        "bytes": [
+          9,
+          6,
+          3,
+          1
+        ]
+      }
+    ]
+  },
+  {
+    "addr": "0x19fbc4",
+    "name": "CCanX80Rzc::CalcRadar",
+    "symbols": [
+      "_ZN10CCanX80Rzc9CalcRadarEhh"
+    ],
+    "source": "abi/radar_conversions.cpp",
+    "second_argument": "byte",
+    "tables": []
+  },
+  {
+    "addr": "0x19ab4c",
+    "name": "CCanBencRzc::CalcRadar",
+    "symbols": [
+      "_ZN11CCanBencRzc9CalcRadarEh"
+    ],
+    "source": "abi/radar_conversions.cpp",
+    "second_argument": null,
+    "tables": []
+  },
+  {
+    "addr": "0x19bbd8",
+    "name": "CCanChanAWc::CalcRadar",
+    "symbols": [
+      "_ZN11CCanChanAWc9CalcRadarEh"
+    ],
+    "source": "abi/radar_conversions.cpp",
+    "second_argument": null,
+    "tables": [
+      {
+        "address": "0x244944",
+        "bytes": [
+          2,
+          5,
+          9
+        ]
+      }
+    ]
+  },
+  {
+    "addr": "0x19cc28",
+    "name": "CCanRenaultWc::CalcRadar",
+    "symbols": [
+      "_ZN13CCanRenaultWc9CalcRadarEh"
+    ],
+    "source": "abi/radar_conversions.cpp",
+    "second_argument": null,
+    "tables": [
+      {
+        "address": "0x24494f",
+        "bytes": [
+          9,
+          6,
+          3,
+          1
+        ]
+      }
+    ]
+  },
+  {
+    "addr": "0x19e0dc",
+    "name": "CCanVenuciaM50fWc::CalcRadar",
+    "symbols": [
+      "_ZN17CCanVenuciaM50fWc9CalcRadarEh"
+    ],
+    "source": "abi/radar_conversions.cpp",
+    "second_argument": null,
+    "tables": []
+  },
+  {
+    "addr": "0x19e6d0",
+    "name": "CCanChanACx70Wc::CalcRadar",
+    "symbols": [
+      "_ZN15CCanChanACx70Wc9CalcRadarEh"
+    ],
+    "source": "abi/radar_conversions.cpp",
+    "second_argument": null,
+    "tables": [
+      {
+        "address": "0x244b24",
+        "bytes": [
+          2,
+          5,
+          9
+        ]
+      }
+    ]
+  },
+  {
+    "addr": "0x19eb70",
+    "name": "CCanPorsCheLz::CalcRadar",
+    "symbols": [
+      "_ZN13CCanPorsCheLz9CalcRadarEh"
+    ],
+    "source": "abi/radar_conversions.cpp",
+    "second_argument": null,
+    "tables": [
+      {
+        "address": "0x244b28",
+        "bytes": [
+          1,
+          3,
+          6,
+          9
+        ]
+      }
+    ]
+  },
+  {
+    "addr": "0x1a3eac",
+    "name": "CCanSeDx7Rzc::CalcRadar",
+    "symbols": [
+      "_ZN12CCanSeDx7Rzc9CalcRadarEh"
+    ],
+    "source": "abi/radar_conversions.cpp",
+    "second_argument": null,
+    "tables": [
+      {
+        "address": "0x244ccc",
+        "bytes": [
+          1,
+          3,
+          6,
+          9
+        ]
+      }
+    ]
+  },
+  {
+    "addr": "0x1a0ef0",
+    "name": "CCanVolvoXfy::CalcRadar",
+    "symbols": [
+      "_ZN12CCanVolvoXfy9CalcRadarEh"
+    ],
+    "source": "abi/radar_conversions.cpp",
+    "second_argument": null,
+    "tables": [
+      {
+        "address": "0x244b30",
+        "bytes": [
+          1,
+          3,
+          6,
+          9
+        ]
+      }
+    ]
+  },
+  {
+    "addr": "0x1a162c",
+    "name": "CCanCcHfDj::CalcRadar",
+    "symbols": [
+      "_ZN10CCanCcHfDj9CalcRadarEh"
+    ],
+    "source": "abi/radar_conversions.cpp",
+    "second_argument": null,
+    "tables": []
+  },
+  {
+    "addr": "0x1a53d8",
+    "name": "CCanBydM6Dj::CalcRadar",
+    "symbols": [
+      "_ZN11CCanBydM6Dj9CalcRadarEh"
+    ],
+    "source": "abi/radar_conversions.cpp",
+    "second_argument": null,
+    "tables": [
+      {
+        "address": "0x244cd0",
+        "bytes": [
+          3,
+          6,
+          0,
+          9
+        ]
+      }
+    ]
+  },
+  {
+    "addr": "0x19a0e0",
+    "name": "CCanBydS_Od::CalcRadar",
+    "symbols": [
+      "_ZN11CCanBydS_Od9CalcRadarEh"
+    ],
+    "source": "abi/radar_conversions.cpp",
+    "second_argument": null,
+    "tables": []
+  },
+  {
+    "addr": "0x1a7f66",
+    "name": "CCanMgZsWc::CalcRadar",
+    "symbols": [
+      "_ZN10CCanMgZsWc9CalcRadarEh"
+    ],
+    "source": "abi/radar_conversions.cpp",
+    "second_argument": null,
+    "tables": []
+  },
+  {
+    "addr": "0x1a9848",
+    "name": "CCanChanACos1Wc::CalcRadar",
+    "symbols": [
+      "_ZN15CCanChanACos1Wc9CalcRadarEh"
+    ],
+    "source": "abi/radar_conversions.cpp",
+    "second_argument": null,
+    "tables": [
+      {
+        "address": "0x244f30",
+        "bytes": [
+          2,
+          5,
+          9
+        ]
+      }
+    ]
+  },
+  {
+    "addr": "0x1aa64c",
+    "name": "CCanMZD3_Cx4_Bnr::CalcRadar",
+    "symbols": [
+      "_ZN16CCanMZD3_Cx4_Bnr9CalcRadarEh"
+    ],
+    "source": "abi/radar_conversions.cpp",
+    "second_argument": null,
+    "tables": [
+      {
+        "address": "0x244f3a",
+        "bytes": [
+          1,
+          3,
+          6,
+          9
+        ]
+      }
+    ]
+  },
+  {
+    "addr": "0x1aade8",
+    "name": "CCanVolvoXc60Lz::CalcRadar",
+    "symbols": [
+      "_ZN15CCanVolvoXc60Lz9CalcRadarEh"
+    ],
+    "source": "abi/radar_conversions.cpp",
+    "second_argument": null,
+    "tables": [
+      {
+        "address": "0x244f3e",
+        "bytes": [
+          1,
+          3,
+          6,
+          9
+        ]
+      }
+    ]
+  },
+  {
+    "addr": "0x1ab7f4",
+    "name": "CCanDfJyX5Wc::CalcRadar",
+    "symbols": [
+      "_ZN12CCanDfJyX5Wc9CalcRadarEh"
+    ],
+    "source": "abi/radar_conversions.cpp",
+    "second_argument": null,
+    "tables": []
+  },
+  {
+    "addr": "0x1ac17a",
+    "name": "CCanBlsuOd::CalcRadar",
+    "symbols": [
+      "_ZN10CCanBlsuOd9CalcRadarEh"
+    ],
+    "source": "abi/radar_conversions.cpp",
+    "second_argument": null,
+    "tables": []
+  },
+  {
+    "addr": "0x1ac7b4",
+    "name": "CCanMZD_Rzc::CalcRadar",
+    "symbols": [
+      "_ZN11CCanMZD_Rzc9CalcRadarEh"
+    ],
+    "source": "abi/radar_conversions.cpp",
+    "second_argument": null,
+    "tables": [
+      {
+        "address": "0x244f70",
+        "bytes": [
+          1,
+          3,
+          6,
+          9
+        ]
+      }
+    ]
+  },
+  {
+    "addr": "0x1b0b40",
+    "name": "CCanFengshenAX7_Od::CalcRadar",
+    "symbols": [
+      "_ZN18CCanFengshenAX7_Od9CalcRadarEh"
+    ],
+    "source": "abi/radar_conversions.cpp",
+    "second_argument": null,
+    "tables": [
+      {
+        "address": "0x2450f0",
+        "bytes": [
+          1,
+          3,
+          5,
+          7,
+          9,
+          10
+        ]
+      }
+    ]
+  },
+  {
+    "addr": "0x1b10c8",
+    "name": "CCanBydRsw::CalcRadar",
+    "symbols": [
+      "_ZN10CCanBydRsw9CalcRadarEh"
+    ],
+    "source": "abi/radar_conversions.cpp",
+    "second_argument": null,
+    "tables": [
+      {
+        "address": "0x2450f6",
+        "bytes": [
+          1,
+          3,
+          6,
+          9
+        ]
+      }
+    ]
+  },
+  {
+    "addr": "0x1ae5fc",
+    "name": "CCanFiatAllWc::CalcRadar",
+    "symbols": [
+      "_ZN13CCanFiatAllWc9CalcRadarEh"
+    ],
+    "source": "abi/radar_conversions.cpp",
+    "second_argument": null,
+    "tables": []
+  },
+  {
+    "addr": "0x1af7a0",
+    "name": "CCanMitSubishiRzc::CalcRadar",
+    "symbols": [
+      "_ZN17CCanMitSubishiRzc9CalcRadarEh"
+    ],
+    "source": "abi/radar_conversions.cpp",
+    "second_argument": null,
+    "tables": [
+      {
+        "address": "0x2450e8",
+        "bytes": [
+          9,
+          6,
+          3,
+          1
+        ]
+      }
+    ]
+  },
+  {
+    "addr": "0x1b02b0",
+    "name": "CCanToyotaDj::CalcRadar",
+    "symbols": [
+      "_ZN12CCanToyotaDj9CalcRadarEh"
+    ],
+    "source": "abi/radar_conversions.cpp",
+    "second_argument": null,
+    "tables": [
+      {
+        "address": "0x2450ec",
+        "bytes": [
+          1,
+          3,
+          6,
+          9
+        ]
+      }
+    ]
+  },
+  {
+    "addr": "0x1b53f2",
+    "name": "CCanBmw2_Lz::CalcRadar",
+    "symbols": [
+      "_ZN11CCanBmw2_Lz9CalcRadarEh"
+    ],
+    "source": "abi/radar_conversions.cpp",
+    "second_argument": null,
+    "tables": []
+  },
+  {
+    "addr": "0x1b5a58",
+    "name": "CCanTaTaWc::CalcRadar",
+    "symbols": [
+      "_ZN10CCanTaTaWc9CalcRadarEh"
+    ],
+    "source": "abi/radar_conversions.cpp",
+    "second_argument": null,
+    "tables": []
+  },
+  {
+    "addr": "0x1b6394",
+    "name": "CCanMahindraWc::CalcRadar",
+    "symbols": [
+      "_ZN14CCanMahindraWc9CalcRadarEh"
+    ],
+    "source": "abi/radar_conversions.cpp",
+    "second_argument": null,
+    "tables": []
+  },
+  {
+    "addr": "0x1b4050",
+    "name": "CCanLandWind_OD::CalcRadar",
+    "symbols": [
+      "_ZN15CCanLandWind_OD9CalcRadarEh"
+    ],
+    "source": "abi/radar_conversions.cpp",
+    "second_argument": null,
+    "tables": [
+      {
+        "address": "0x245190",
+        "bytes": [
+          1,
+          3,
+          6,
+          9
+        ]
+      }
+    ]
+  },
+  {
+    "addr": "0x1b4bce",
+    "name": "CCanLexusH_ZMYT::CalcRadar",
+    "symbols": [
+      "_ZN15CCanLexusH_ZMYT9CalcRadarEh"
+    ],
+    "source": "abi/radar_conversions.cpp",
+    "second_argument": null,
+    "tables": []
+  },
+  {
+    "addr": "0x1b2330",
+    "name": "CCanAccord_Bnr::CalcRadar",
+    "symbols": [
+      "_ZN14CCanAccord_Bnr9CalcRadarEh"
+    ],
+    "source": "abi/radar_conversions.cpp",
+    "second_argument": null,
+    "tables": [
+      {
+        "address": "0x24518c",
+        "bytes": [
+          1,
+          3,
+          6,
+          9
+        ]
+      }
+    ]
+  },
+  {
+    "addr": "0x1b90d8",
+    "name": "CCanKaWeiWc::CalcRadar",
+    "symbols": [
+      "_ZN11CCanKaWeiWc9CalcRadarEh"
+    ],
+    "source": "abi/radar_conversions.cpp",
+    "second_argument": null,
+    "tables": []
+  },
+  {
+    "addr": "0x1b9e84",
+    "name": "CCanHondaDARzc::CalcRadar",
+    "symbols": [
+      "_ZN14CCanHondaDARzc9CalcRadarEh"
+    ],
+    "source": "abi/radar_conversions.cpp",
+    "second_argument": null,
+    "tables": [
+      {
+        "address": "0x2454bc",
+        "bytes": [
+          1,
+          3,
+          6,
+          9
+        ]
+      }
+    ]
+  },
+  {
+    "addr": "0x1b72be",
+    "name": "CCanSwmRzc::CalcRadar",
+    "symbols": [
+      "_ZN10CCanSwmRzc9CalcRadarEhh"
+    ],
+    "source": "abi/radar_conversions.cpp",
+    "second_argument": "byte",
+    "tables": []
+  },
+  {
+    "addr": "0x1b7a6c",
+    "name": "CCanPsaScrRzc::CalcRadar",
+    "symbols": [
+      "_ZN13CCanPsaScrRzc9CalcRadarEh"
+    ],
+    "source": "abi/radar_conversions.cpp",
+    "second_argument": null,
+    "tables": [
+      {
+        "address": "0x2452f4",
+        "bytes": [
+          8,
+          6,
+          4,
+          2
+        ]
+      }
+    ]
+  },
+  {
+    "addr": "0x1b81b0",
+    "name": "CCanSubuarXp::CalcRadar",
+    "symbols": [
+      "_ZN12CCanSubuarXp9CalcRadarEh"
+    ],
+    "source": "abi/radar_conversions.cpp",
+    "second_argument": null,
+    "tables": [
+      {
+        "address": "0x245350",
+        "bytes": [
+          9,
+          6,
+          3,
+          1
+        ]
+      }
+    ]
+  },
+  {
+    "addr": "0x1bb4fe",
+    "name": "CCanLandRoverZmyt::CalcRadar",
+    "symbols": [
+      "_ZN17CCanLandRoverZmyt9CalcRadarEh"
+    ],
+    "source": "abi/radar_conversions.cpp",
+    "second_argument": null,
+    "tables": []
+  },
+  {
+    "addr": "0x1bbcf8",
+    "name": "CCanWeiChaiWc::CalcRadar",
+    "symbols": [
+      "_ZN13CCanWeiChaiWc9CalcRadarEh"
+    ],
+    "source": "abi/radar_conversions.cpp",
+    "second_argument": null,
+    "tables": []
+  },
+  {
+    "addr": "0x146610",
+    "name": "CCanMZD3_Cx4::CalcRadar",
+    "symbols": [
+      "_ZN12CCanMZD3_Cx49CalcRadarEh"
+    ],
+    "source": "abi/radar_conversions.cpp",
+    "second_argument": null,
+    "tables": [
+      {
+        "address": "0x242260",
+        "bytes": [
+          1,
+          3,
+          6,
+          9
+        ]
+      }
+    ]
+  },
+  {
+    "addr": "0x1479a4",
+    "name": "CCanB50_2016::CalcRadar",
+    "symbols": [
+      "_ZN12CCanB50_20169CalcRadarEh"
+    ],
+    "source": "abi/radar_conversions.cpp",
+    "second_argument": null,
+    "tables": [
+      {
+        "address": "0x242264",
+        "bytes": [
+          9,
+          6,
+          3,
+          1
+        ]
+      }
+    ]
+  },
+  {
+    "addr": "0x1be88c",
+    "name": "CCanAudiWithCd_Lz::CalcRadar",
+    "symbols": [
+      "_ZN17CCanAudiWithCd_Lz9CalcRadarEh"
+    ],
+    "source": "abi/radar_conversions.cpp",
+    "second_argument": null,
+    "tables": []
+  },
+  {
+    "addr": "0x1bf9d8",
+    "name": "CCanGmEnclaveWc::CalcRadar",
+    "symbols": [
+      "_ZN15CCanGmEnclaveWc9CalcRadarEh"
+    ],
+    "source": "abi/radar_conversions.cpp",
+    "second_argument": null,
+    "tables": []
+  },
+  {
+    "addr": "0x1c12e0",
+    "name": "CCanAudiWithCdXbs::CalcRadar",
+    "symbols": [
+      "_ZN17CCanAudiWithCdXbs9CalcRadarEh"
+    ],
+    "source": "abi/radar_conversions.cpp",
+    "second_argument": null,
+    "tables": []
+  },
+  {
+    "addr": "0x1c1ca6",
+    "name": "CCanMitSubishiOutLanderWc::CalcRadar",
+    "symbols": [
+      "_ZN25CCanMitSubishiOutLanderWc9CalcRadarEh"
+    ],
+    "source": "abi/radar_conversions.cpp",
+    "second_argument": null,
+    "tables": []
+  },
+  {
+    "addr": "0x1c2420",
+    "name": "CCanVolvoRzc::CalcRadar",
+    "symbols": [
+      "_ZN12CCanVolvoRzc9CalcRadarEh"
+    ],
+    "source": "abi/radar_conversions.cpp",
+    "second_argument": null,
+    "tables": [
+      {
+        "address": "0x2456c0",
+        "bytes": [
+          9,
+          6,
+          3,
+          1
+        ]
+      }
+    ]
+  },
+  {
+    "addr": "0x1c6890",
+    "name": "CCanSaicAllWc::CalcRadar",
+    "symbols": [
+      "_ZN13CCanSaicAllWc9CalcRadarEh"
+    ],
+    "source": "abi/radar_conversions.cpp",
+    "second_argument": null,
+    "tables": []
+  },
+  {
+    "addr": "0x1c48e8",
+    "name": "CCanInfinitiWc::CalcRadar",
+    "symbols": [
+      "_ZN14CCanInfinitiWc9CalcRadarEh"
+    ],
+    "source": "abi/radar_conversions.cpp",
+    "second_argument": null,
+    "tables": [
+      {
+        "address": "0x245858",
+        "bytes": [
+          1,
+          3,
+          6,
+          9
+        ]
+      }
+    ]
+  },
+  {
+    "addr": "0x1c54e8",
+    "name": "CCanSubuarRzc::CalcRadar",
+    "symbols": [
+      "_ZN13CCanSubuarRzc9CalcRadarEh"
+    ],
+    "source": "abi/radar_conversions.cpp",
+    "second_argument": null,
+    "tables": [
+      {
+        "address": "0x245864",
+        "bytes": [
+          9,
+          6,
+          3,
+          1
+        ]
+      }
+    ]
+  },
+  {
+    "addr": "0x1c7678",
+    "name": "CCanMzdTs::CalcRadar",
+    "symbols": [
+      "_ZN9CCanMzdTs9CalcRadarEh"
+    ],
+    "source": "abi/radar_conversions.cpp",
+    "second_argument": null,
+    "tables": [
+      {
+        "address": "0x2459e0",
+        "bytes": [
+          1,
+          3,
+          6,
+          9
+        ]
+      }
+    ]
+  },
+  {
+    "addr": "0x1cc730",
+    "name": "CCanFordEdgeExplorerWc::CalcRadar",
+    "symbols": [
+      "_ZN22CCanFordEdgeExplorerWc9CalcRadarEh"
+    ],
+    "source": "abi/radar_conversions.cpp",
+    "second_argument": null,
+    "tables": []
+  },
+  {
+    "addr": "0x1cd14c",
+    "name": "CCanToyotaXfy::CalcRadar",
+    "symbols": [
+      "_ZN13CCanToyotaXfy9CalcRadarEh"
+    ],
+    "source": "abi/radar_conversions.cpp",
+    "second_argument": null,
+    "tables": [
+      {
+        "address": "0x245ce8",
+        "bytes": [
+          1,
+          3,
+          6,
+          9
+        ]
+      }
+    ]
+  },
+  {
+    "addr": "0x1c91d6",
+    "name": "CCanFordXc::CalcRadar",
+    "symbols": [
+      "_ZN10CCanFordXc9CalcRadarEh"
+    ],
+    "source": "abi/radar_conversions.cpp",
+    "second_argument": null,
+    "tables": []
+  },
+  {
+    "addr": "0x1c9bd4",
+    "name": "CCanVolvoOd::CalcRadar",
+    "symbols": [
+      "_ZN11CCanVolvoOd9CalcRadarEh"
+    ],
+    "source": "abi/radar_conversions.cpp",
+    "second_argument": null,
+    "tables": []
+  },
+  {
+    "addr": "0x1ce0dc",
+    "name": "CCanBenzVitoKx::CalcRadar",
+    "symbols": [
+      "_ZN14CCanBenzVitoKx9CalcRadarEhi"
+    ],
+    "source": "abi/radar_conversions.cpp",
+    "second_argument": "int",
+    "tables": []
+  },
+  {
+    "addr": "0x1cedd0",
+    "name": "CCanNissanBnr::CalcRadar",
+    "symbols": [
+      "_ZN13CCanNissanBnr9CalcRadarEh"
+    ],
+    "source": "abi/radar_conversions.cpp",
+    "second_argument": null,
+    "tables": [
+      {
+        "address": "0x245cec",
+        "bytes": [
+          9,
+          6,
+          3,
+          1
+        ]
+      }
+    ]
+  },
+  {
+    "addr": "0x1cae3c",
+    "name": "CCanNissanQuestOd::CalcRadar",
+    "symbols": [
+      "_ZN17CCanNissanQuestOd9CalcRadarEh"
+    ],
+    "source": "abi/radar_conversions.cpp",
+    "second_argument": null,
+    "tables": [
+      {
+        "address": "0x245b24",
+        "bytes": [
+          9,
+          6,
+          3,
+          1
+        ]
+      }
+    ]
+  },
+  {
+    "addr": "0x1d1b34",
+    "name": "CCanWingle6_Od::CalcRadar",
+    "symbols": [
+      "_ZN14CCanWingle6_Od9CalcRadarEh"
+    ],
+    "source": "abi/radar_conversions.cpp",
+    "second_argument": null,
+    "tables": []
+  },
+  {
+    "addr": "0x1cfb0c",
+    "name": "CCanBenzLht::CalcRadar",
+    "symbols": [
+      "_ZN11CCanBenzLht9CalcRadarEh"
+    ],
+    "source": "abi/radar_conversions.cpp",
+    "second_argument": null,
+    "tables": []
+  },
+  {
+    "addr": "0x1d61b0",
+    "name": "CCanSkyWorthRzc::CalcRadar",
+    "symbols": [
+      "_ZN15CCanSkyWorthRzc9CalcRadarEh"
+    ],
+    "source": "abi/radar_conversions.cpp",
+    "second_argument": null,
+    "tables": []
+  },
+  {
+    "addr": "0x1d6ad4",
+    "name": "CCanBmwMiniOd::CalcRadarValue",
+    "symbols": [
+      "_ZN13CCanBmwMiniOd14CalcRadarValueEh"
+    ],
+    "source": "abi/radar_conversions.cpp",
+    "second_argument": null,
+    "tables": []
+  },
+  {
+    "addr": "0x1d3798",
+    "name": "CCanToyotaXc::CalcRadar",
+    "symbols": [
+      "_ZN12CCanToyotaXc9CalcRadarEh"
+    ],
+    "source": "abi/radar_conversions.cpp",
+    "second_argument": null,
+    "tables": [
+      {
+        "address": "0x245d68",
+        "bytes": [
+          1,
+          3,
+          6,
+          9
+        ]
+      }
+    ]
+  },
+  {
+    "addr": "0x1d9564",
+    "name": "CCanToyotaRdw::CalcRadar",
+    "symbols": [
+      "_ZN13CCanToyotaRdw9CalcRadarEh"
+    ],
+    "source": "abi/radar_conversions.cpp",
+    "second_argument": null,
+    "tables": [
+      {
+        "address": "0x245d70",
+        "bytes": [
+          1,
+          3,
+          6,
+          9
+        ]
+      }
+    ]
+  },
+  {
+    "addr": "0x1dc010",
+    "name": "CCanHondaSpiriorLz::CalcRadar",
+    "symbols": [
+      "_ZN18CCanHondaSpiriorLz9CalcRadarEh"
+    ],
+    "source": "abi/radar_conversions.cpp",
+    "second_argument": null,
+    "tables": [
+      {
+        "address": "0x245e5c",
+        "bytes": [
+          1,
+          3,
+          6,
+          9
+        ]
+      }
+    ]
+  },
+  {
+    "addr": "0x1dcaa4",
+    "name": "CCanToyotaBnr::CalcRadar",
+    "symbols": [
+      "_ZN13CCanToyotaBnr9CalcRadarEh"
+    ],
+    "source": "abi/radar_conversions.cpp",
+    "second_argument": null,
+    "tables": [
+      {
+        "address": "0x245e68",
+        "bytes": [
+          1,
+          3,
+          6,
+          9
+        ]
+      }
+    ]
+  },
+  {
+    "addr": "0x1de206",
+    "name": "CCanBzC200Lz::CalcRadar",
+    "symbols": [
+      "_ZN12CCanBzC200Lz9CalcRadarEh"
+    ],
+    "source": "abi/radar_conversions.cpp",
+    "second_argument": null,
+    "tables": []
+  },
+  {
+    "addr": "0x1de9b4",
+    "name": "CCanFordTransitOd::CalcRadar",
+    "symbols": [
+      "_ZN17CCanFordTransitOd9CalcRadarEh"
+    ],
+    "source": "abi/radar_conversions.cpp",
+    "second_argument": null,
+    "tables": [
+      {
+        "address": "0x245f6c",
+        "bytes": [
+          1,
+          3,
+          6,
+          9
+        ]
+      }
+    ]
+  },
+  {
+    "addr": "0x1e64a0",
+    "name": "CCanBenzSpinterMrw::CalcRadar",
+    "symbols": [
+      "_ZN18CCanBenzSpinterMrw9CalcRadarEh"
+    ],
+    "source": "abi/radar_conversions.cpp",
+    "second_argument": null,
+    "tables": []
+  },
+  {
+    "addr": "0x1e70b8",
+    "name": "CCanBaicEleOd::CalcRadar",
+    "symbols": [
+      "_ZN13CCanBaicEleOd9CalcRadarEh"
+    ],
+    "source": "abi/radar_conversions.cpp",
+    "second_argument": null,
+    "tables": [
+      {
+        "address": "0x246134",
+        "bytes": [
+          1,
+          3,
+          6,
+          9
+        ]
+      }
+    ]
+  },
+  {
+    "addr": "0x1e7ea6",
+    "name": "CCanLincolnOd::CalcRadar",
+    "symbols": [
+      "_ZN13CCanLincolnOd9CalcRadarEh"
+    ],
+    "source": "abi/radar_conversions.cpp",
+    "second_argument": null,
+    "tables": []
+  },
+  {
+    "addr": "0x1e1e68",
+    "name": "CCanToyotaAlphaTy::CalcRadar",
+    "symbols": [
+      "_ZN17CCanToyotaAlphaTy9CalcRadarEh"
+    ],
+    "source": "abi/radar_conversions.cpp",
+    "second_argument": null,
+    "tables": []
+  },
+  {
+    "addr": "0x1e27e8",
+    "name": "CCanAudi2Lz::CalcRadar",
+    "symbols": [
+      "_ZN11CCanAudi2Lz9CalcRadarEh"
+    ],
+    "source": "abi/radar_conversions.cpp",
+    "second_argument": null,
+    "tables": []
+  },
+  {
+    "addr": "0x1e9240",
+    "name": "CCanPorscheMrw::CalcRadar",
+    "symbols": [
+      "_ZN14CCanPorscheMrw9CalcRadarEh"
+    ],
+    "source": "abi/radar_conversions.cpp",
+    "second_argument": null,
+    "tables": []
+  },
+  {
+    "addr": "0x1e9cc8",
+    "name": "CCanNissanBy::CalcRadar",
+    "symbols": [
+      "_ZN12CCanNissanBy9CalcRadarEh"
+    ],
+    "source": "abi/radar_conversions.cpp",
+    "second_argument": null,
+    "tables": [
+      {
+        "address": "0x24619c",
+        "bytes": [
+          9,
+          6,
+          3,
+          1
+        ]
+      }
+    ]
+  },
+  {
+    "addr": "0x1eb3d0",
+    "name": "CCanPeroduaWc::CalcRadar",
+    "symbols": [
+      "_ZN13CCanPeroduaWc9CalcRadarEh"
+    ],
+    "source": "abi/radar_conversions.cpp",
+    "second_argument": null,
+    "tables": [
+      {
+        "address": "0x2461a4",
+        "bytes": [
+          1,
+          3,
+          6,
+          9
+        ]
+      }
+    ]
+  },
+  {
+    "addr": "0x11bda6",
+    "name": "CCanGolfBase::CalcRadarValue",
+    "symbols": [
+      "_ZN12CCanGolfBase14CalcRadarValueEhh"
+    ],
+    "source": "abi/radar_conversions.cpp",
+    "second_argument": "byte",
+    "tables": []
+  },
+  {
+    "addr": "0x1e0f20",
+    "name": "CCanHondaAccord9Dj::CalcRadar",
+    "symbols": [
+      "_ZN18CCanHondaAccord9Dj9CalcRadarEh"
+    ],
+    "source": "abi/radar_conversions.cpp",
+    "second_argument": null,
+    "tables": [
+      {
+        "address": "0x245f9c",
+        "bytes": [
+          1,
+          3,
+          6,
+          9
+        ]
+      }
+    ]
+  },
+  {
+    "addr": "0x1e4ff8",
+    "name": "CCanHondaAccord7Wc::CalcRadar",
+    "symbols": [
+      "_ZN18CCanHondaAccord7Wc9CalcRadarEh"
+    ],
+    "source": "abi/radar_conversions.cpp",
+    "second_argument": null,
+    "tables": [
+      {
+        "address": "0x246130",
+        "bytes": [
+          1,
+          3,
+          6,
+          9
+        ]
+      }
+    ]
+  },
+  {
+    "addr": "0x1e56cc",
+    "name": "CCanBenzVitoMrw::CalcRadar",
+    "symbols": [
+      "_ZN15CCanBenzVitoMrw9CalcRadarEh"
+    ],
+    "source": "abi/radar_conversions.cpp",
+    "second_argument": null,
+    "tables": []
+  },
+  {
+    "addr": "0x1e5d68",
+    "name": "CCanToyotaMrw::CalcRadar",
+    "symbols": [
+      "_ZN13CCanToyotaMrw9CalcRadarEh"
+    ],
+    "source": "abi/radar_conversions.cpp",
+    "second_argument": null,
+    "tables": []
+  },
+  {
+    "addr": "0x1e3d08",
+    "name": "CCanMaserati04_12Lz::CalcRadar",
+    "symbols": [
+      "_ZN19CCanMaserati04_12Lz9CalcRadarEh"
+    ],
+    "source": "abi/radar_conversions.cpp",
+    "second_argument": null,
+    "tables": [
+      {
+        "address": "0x245fa0",
+        "bytes": [
+          1,
+          3,
+          6
+        ]
+      }
+    ]
+  },
+  {
+    "addr": "0x1e47c0",
+    "name": "CCanBenzVitoLz::CalcRadar",
+    "symbols": [
+      "_ZN14CCanBenzVitoLz9CalcRadarEh"
+    ],
+    "source": "abi/radar_conversions.cpp",
+    "second_argument": null,
+    "tables": []
+  },
+  {
+    "addr": "0x1ebb10",
+    "name": "CCanNissanPatrolMrw::CalcRadar",
+    "symbols": [
+      "_ZN19CCanNissanPatrolMrw9CalcRadarEh"
+    ],
+    "source": "abi/radar_conversions.cpp",
+    "second_argument": null,
+    "tables": []
+  },
+  {
+    "addr": "0x1ed90a",
+    "name": "CCan_BaicQd_Fl::CalcRadar",
+    "symbols": [
+      "_ZN14CCan_BaicQd_Fl9CalcRadarEh"
+    ],
+    "source": "abi/radar_conversions.cpp",
+    "second_argument": null,
+    "tables": []
+  },
+  {
+    "addr": "0x1efb34",
+    "name": "CCanNissanInfiniti2Lz::CalcRadar",
+    "symbols": [
+      "_ZN21CCanNissanInfiniti2Lz9CalcRadarEh"
+    ],
+    "source": "abi/radar_conversions.cpp",
+    "second_argument": null,
+    "tables": [
+      {
+        "address": "0x2461a8",
+        "bytes": [
+          9,
+          6,
+          3,
+          1
+        ]
+      }
+    ]
+  },
+  {
+    "addr": "0x1f922e",
+    "name": "CCanInfinitiRzc::CalcRadar",
+    "symbols": [
+      "_ZN15CCanInfinitiRzc9CalcRadarEh"
+    ],
+    "source": "abi/radar_conversions.cpp",
+    "second_argument": null,
+    "tables": []
+  },
+  {
+    "addr": "0x1f37b0",
+    "name": "CCanPeroduaRzc::CalcRadar",
+    "symbols": [
+      "_ZN14CCanPeroduaRzc9CalcRadarEh"
+    ],
+    "source": "abi/radar_conversions.cpp",
+    "second_argument": null,
+    "tables": [
+      {
+        "address": "0x2461b4",
+        "bytes": [
+          1,
+          3,
+          5,
+          7,
+          9
+        ]
+      }
+    ]
+  },
+  {
+    "addr": "0x1fa2c2",
+    "name": "CCan_Zlzk_Yjy01_Ts::CalcRadar",
+    "symbols": [
+      "_ZN18CCan_Zlzk_Yjy01_Ts9CalcRadarEh"
+    ],
+    "source": "abi/radar_conversions.cpp",
+    "second_argument": null,
+    "tables": []
+  },
+  {
+    "addr": "0x1fa688",
+    "name": "CCanZxAutoOD::CalcRadar",
+    "symbols": [
+      "_ZN12CCanZxAutoOD9CalcRadarEh"
+    ],
+    "source": "abi/radar_conversions.cpp",
+    "second_argument": null,
+    "tables": [
+      {
+        "address": "0x246554",
+        "bytes": [
+          1,
+          3,
+          6,
+          9
+        ]
+      }
+    ]
+  },
+  {
+    "addr": "0x1fac24",
+    "name": "CCanDffgSx5Xzc::CalcRadar",
+    "symbols": [
+      "_ZN14CCanDffgSx5Xzc9CalcRadarEh"
+    ],
+    "source": "abi/radar_conversions.cpp",
+    "second_argument": null,
+    "tables": []
+  },
+  {
+    "addr": "0x1f53c4",
+    "name": "CCanNissanTeanaLz::CalcRadar",
+    "symbols": [
+      "_ZN17CCanNissanTeanaLz9CalcRadarEh"
+    ],
+    "source": "abi/radar_conversions.cpp",
+    "second_argument": null,
+    "tables": [
+      {
+        "address": "0x24638c",
+        "bytes": [
+          9,
+          6,
+          3,
+          1
+        ]
+      }
+    ]
+  },
+  {
+    "addr": "0x1f23d8",
+    "name": "CCanToyotaTs::CalcRadar",
+    "symbols": [
+      "_ZN12CCanToyotaTs9CalcRadarEh"
+    ],
+    "source": "abi/radar_conversions.cpp",
+    "second_argument": null,
+    "tables": [
+      {
+        "address": "0x2461af",
+        "bytes": [
+          1,
+          3,
+          5,
+          7,
+          9
+        ]
+      }
+    ]
+  },
+  {
+    "addr": "0x1f6c96",
+    "name": "CCan_Naveco_Ts::CalcRadar",
+    "symbols": [
+      "_ZN14CCan_Naveco_Ts9CalcRadarEh"
+    ],
+    "source": "abi/radar_conversions.cpp",
+    "second_argument": null,
+    "tables": []
+  },
+  {
+    "addr": "0x1f7eec",
+    "name": "CCanToyotaTd::CalcRadar",
+    "symbols": [
+      "_ZN12CCanToyotaTd9CalcRadarEh"
+    ],
+    "source": "abi/radar_conversions.cpp",
+    "second_argument": null,
+    "tables": [
+      {
+        "address": "0x246394",
+        "bytes": [
+          1,
+          3,
+          6,
+          9
+        ]
+      }
+    ]
+  },
+  {
+    "addr": "0x1fbcec",
+    "name": "CCanNissanCimaLz::CalcRadar",
+    "symbols": [
+      "_ZN16CCanNissanCimaLz9CalcRadarEh"
+    ],
+    "source": "abi/radar_conversions.cpp",
+    "second_argument": null,
+    "tables": [
+      {
+        "address": "0x246558",
+        "bytes": [
+          9,
+          6,
+          3,
+          1
+        ]
+      }
+    ]
+  },
+  {
+    "addr": "0x1fc24c",
+    "name": "CCanDaFaWc::CalcRadar",
+    "symbols": [
+      "_ZN10CCanDaFaWc9CalcRadarEh"
+    ],
+    "source": "abi/radar_conversions.cpp",
+    "second_argument": null,
+    "tables": []
+  },
+  {
+    "addr": "0x1fd488",
+    "name": "CCanFotonOd::CalcRadar",
+    "symbols": [
+      "_ZN11CCanFotonOd9CalcRadarEh"
+    ],
+    "source": "abi/radar_conversions.cpp",
+    "second_argument": null,
+    "tables": [
+      {
+        "address": "0x24656c",
+        "bytes": [
+          1,
+          3,
+          6,
+          9
+        ]
+      }
+    ]
+  },
+  {
+    "addr": "0x13d4e8",
+    "name": "CCanFengshenAX7::CalcRadar",
+    "symbols": [
+      "_ZN15CCanFengshenAX79CalcRadarEh"
+    ],
+    "source": "abi/radar_conversions.cpp",
+    "second_argument": null,
+    "tables": [
+      {
+        "address": "0x242034",
+        "bytes": [
+          1,
+          3,
+          5,
+          7,
+          9,
+          10
+        ]
+      }
+    ]
+  },
+  {
+    "addr": "0x13d554",
+    "name": "CCanFengshenAX7::CalcRadar2",
+    "symbols": [
+      "_ZN15CCanFengshenAX710CalcRadar2Eh"
+    ],
+    "source": "abi/radar_conversions.cpp",
+    "second_argument": null,
+    "tables": [
+      {
+        "address": "0x24203a",
+        "bytes": [
+          2,
+          4,
+          6,
+          8,
+          10
+        ]
+      }
+    ]
+  },
+  {
+    "addr": "0x13e44c",
+    "name": "CCanCheryTiggo::CalcRadar",
+    "symbols": [
+      "_ZN14CCanCheryTiggo9CalcRadarEh"
+    ],
+    "source": "abi/radar_conversions.cpp",
+    "second_argument": null,
+    "tables": [
+      {
+        "address": "0x242078",
+        "bytes": [
+          1,
+          4,
+          7
+        ]
+      }
+    ]
+  }
+]

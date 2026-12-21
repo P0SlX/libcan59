@@ -1,0 +1,82 @@
+{
+  "module": "Ford Rzc native profile and dedicated JNI readers",
+  "sources": [
+    "abi/ford_rzc_profile.cpp",
+    "abi/ford_rzc_getters.cpp"
+  ],
+  "new_native_methods": 18,
+  "new_jni_exports": 4,
+  "class_inventory": {
+    "class": "CCanFordRzc",
+    "addresses": 62,
+    "symbols_including_aliases": 64
+  },
+  "FordRzc_JNI_exports": 20,
+  "factory": {
+    "type": 146,
+    "allocation": 13320,
+    "cache": "0x25b024"
+  },
+  "factory_proof": [
+    "reports/factory.json",
+    "abi/startup.cpp"
+  ],
+  "evidence": [
+    "../reverse-engineering/evidence/ford-rzc-profile.asm",
+    "../reverse-engineering/evidence/typed-ford-rzc-profile/batch.json",
+    "../reverse-engineering/evidence/ford-rzc-getters.asm",
+    "../reverse-engineering/evidence/typed-ford-rzc-getters/batch.json"
+  ],
+  "native_contracts": {
+    "SendLightSta": "Payload [0xa2,(argument&1)*6|(GetDiscSta()!=2)], compare/save two bytes at0x33dc before virtual command0xc6 slot0x2c.",
+    "DealSyncMenuItem": "Reset word0x3384 clears18 updateOnce words, leaving loop index0xb20 at18. Header pointer0x3220, selectors1..18 and header byte2>=4. Records stride88 at0xf70; clear64 text bytes atrecord+24, copy at most48 atrecord+26, count16-bit units, log, reload selected byte0xbcc, write byte length. Actual shared Ford JNI menu helpers consume these records.",
+    "DealSyncMediaInfo/PhoneInfo": "Media flags0xf34/0xf30 and three input bytes at0xf38..0xf40; phone flags0xf18/0xf1c, input1/2 at0xf24/0xf28. Low32 tick at0xf44/0xf2c.",
+    "DealSyncSrtUp/Dn/Short": "Clear32 bytes at0x15b4/0x15dc/0x1604 then copy20/20/5 bytes; cleared tail supplies terminator for shared JNI readers.",
+    "DealSyncStatus": "Decode11-word record0x1624, retain packet+1 at0x918. Compare previous voice/call words0x33a0/0x33a4, conditionally invoke callback0x41 before copying44 bytes to0x3388. Callback changes retained. Timer0x337c==1 becomes2 and records low32 tick0x3380.",
+    "DealActivePark": "Flags0x16e0/0x16e4, values input0&1/input1 at0x16e8/0x16ec; compare previous bytes0x33f0/0x33f1 and GotoWin0x43 on change.",
+    "DealDriveData": "Flags0x20ac/0x20b0. BE24 input0..2 and BE16 input3/4, bytes5/6, alternating four-element pressure/temperature arrays from input7..14, packed nibbles15/16 and byte17. Ordered reads/writes retained for bounded aliases.",
+    "DealHostSrc": "Requires byte0x3404. Flags0x2134/0x2138, captured selector0x213c, shared source BSS0x25bd5c updated before GotoWin0xd1. Reload input after callback. Selector1 decodes radio record0x2140, selector2 CD record0x2154.",
+    "DealHostListInfo": "Signed length0xefc>=4. Selector1 index1..6 records0x219c; selector2 index0..2 records0x22a4; selector3 index0..5 records0x2328. Stride44, two update words, input1 type, clear30 bytes atrecord+12 then copy min(length-3,30) frominput+3. Preserve final two padding bytes and original index reloads. No NUL guarantee; JNI consumes fixed30-byte arrays.",
+    "DealChargeInfo": "Record0x3114 flags, input0 raw, input1/2 passed to actual reconstructed Rzc BcdToDec0x172336, input3/4/5 raw. Result consumed by existing FordRzcGetChargeInfo.",
+    "DealSyncAudioReq": "Flags0x1650/0x1654, request0x1658, transient0x1668, saved status byte0x33b4, timer0x337c/0x3380. Mode12 mute/time logic, conditional callback0x40 forstatus2, callback0x30 forstatus1/4. Clear transient then actual SendCmd0x83 emits0xc6/0xa1/0x83. No Ford factory226 special case.",
+    "DealSyncCmd1Deal": "Host-enabled byte0x3404 selects actual CarSet command route versus direct keys and ARM commands. Selector2 sends key0x10015 or CarSet0xa9/0x20. Selector1 switches radio when needed, reloads packet after callbacks, maps byte1 selectors1/2/0x11/0x12 with original ordering.",
+    "CarSet2(unsigned char,unsigned char,unsigned char)": "Distinct from two-byte overload. Virtual slot0x38 sends command0xc6 plus all three byte arguments; fifth C argument resides on ARM stack. Typed Kuna plus Thumb confirms third byte.",
+    "DealSyncCmd2Deal": "Selectors1,2,0x11,0x12 retain host/nonhost branches, LE16 argument, preset/key mapping, byte narrowing and callback reloads. Actual CarSet/three-byte CarSet2 emitters run in differential fixture.",
+    "SendCarType()": "Compare unsigned previous0x33f8+900 strictly below low32 tick, preserving wrap. Save time, capture first subtype query, then short-circuit queries7/8/9/10/11/14/13/16/17 map1/2/4/5/7/8/9/13/14; default captured subtype+1 narrowed. GetYw2 low nibble and actual SendCarType(two bytes) produce command0x91."
+  },
+  "jni_contracts": {
+    "common": "Dedicated readers use cache0x25b024, capture pointer before InitDataClass and intentionally ignore InitDataClass return. Preserve exact field names, order, array extents and update clears.",
+    "FordRzcGetAmpSet": "Record0x2080,11 scalar fields/update flags then clear0x2080.",
+    "FordRzcGetCarDriveData": "Record0x20ac, trip/fuel scalars, PreVal4 at0x20c4, TempVal4 at0x20d4, PreSta4 at0x20e4 and Jysm0x20f4; clear0x20ac.",
+    "FordRzcGetChairMsjData": "Record0x20f8, three scalar values then arrays of3/2/3/2 words at0x210c/0x2118/0x2120/0x212c; clear0x20f8.",
+    "FordRzcGetHostInfo": "Record0x2134; radio fields then clear0x2140 before publishing CD fields, followed by clears0x2154 and0x2134.",
+    "shared_readers": "Seven SYNC inputs plus active park use already reconstructed FordGet readers with only Ford Rzc cache populated; dedicated lists and charge use existing media/JNI sources. Amplifier/seat decoders execute actual previously reconstructed state_functions bodies."
+  },
+  "validation": {
+    "native": {
+      "report": "reports/arm-ford-rzc-profile-differential.json",
+      "comparisons": 3981312,
+      "returncode": 0
+    },
+    "jni": {
+      "report": "reports/arm-ford-rzc-getters-differential.json",
+      "comparisons": 196608,
+      "returncode": 0
+    },
+    "integrated": {
+      "report": "reports/arm-ford-rzc-profile-integrated-differential.json",
+      "pipelines": 17,
+      "comparisons": 3342336,
+      "returncode": 0
+    },
+    "total_comparisons": 7520256
+  },
+  "domain_limits": [
+    "Offline ARM fixtures compare complete bounded state/input, callback traces and shared BSS; no hardware or JVM integration.",
+    "Native alias tests remain within16KiB storage. SYNC menu source/destination copies do not overlap and headers provide valid storage.",
+    "Host-list JNI readers retain original signed upper-bound-only checks. Negative indices are excluded from defined-memory tests; tested nonnegative indices cover valid ranges and positive early returns.",
+    "CD-list JNI accepts indices below80 although this decoder writes only six records; tests preserve preexisting contents of other bounded records.",
+    "Host-list text is exactly30 bytes and is never assumed NUL-terminated.",
+    "All class/JNI symbols supplied does not prove complete runtime integration or universal equivalence; other profile dependencies still prevent a full replacement library."
+  ]
+}

@@ -1,0 +1,68 @@
+{
+  "0xc553a": {
+    "addr": "0xc553a",
+    "name": "CCan::HandleDoor()",
+    "symbol": "_ZN4CCan10HandleDoorEv",
+    "types": [
+      "void*"
+    ],
+    "return": "unsigned int",
+    "member": true,
+    "inferred_kuna_return": "unsigned int"
+  },
+  "0xc48d0": {
+    "addr": "0xc48d0",
+    "name": "CCan::GotoWin(int)",
+    "symbol": "_ZN4CCan7GotoWinEi",
+    "types": [
+      "void*",
+      "int"
+    ],
+    "return": "unsigned int",
+    "member": true,
+    "inferred_kuna_return": "unsigned int"
+  },
+  "0x127d08": {
+    "addr": "0x127d08",
+    "name": "CCanPSA::DealLang()",
+    "symbol": "_ZN7CCanPSA8DealLangEv",
+    "types": [
+      "void*"
+    ],
+    "return": "void",
+    "member": true,
+    "inferred_kuna_return": "void"
+  },
+  "0xc48ca": {
+    "addr": "0xc48ca",
+    "name": "CCan::GetCanSubType() const",
+    "symbol": "_ZNK4CCan13GetCanSubTypeEv",
+    "types": [
+      "void*"
+    ],
+    "return": "unsigned int",
+    "member": true,
+    "inferred_kuna_return": "unsigned int"
+  },
+  "0xc8b08": {
+    "addr": "0xc8b08",
+    "name": "Can_GetUIMode()",
+    "symbol": "_Z13Can_GetUIModev",
+    "types": [],
+    "return": "unsigned int",
+    "member": false,
+    "inferred_kuna_return": "unsigned int"
+  },
+  "0x191030": {
+    "addr": "0x191030",
+    "name": "CCanHondaAccord9Wc::CallRCamer(int)",
+    "symbol": "_ZN18CCanHondaAccord9Wc10CallRCamerEi",
+    "types": [
+      "void*",
+      "int"
+    ],
+    "return": "void",
+    "member": true,
+    "inferred_kuna_return": "void"
+  }
+}

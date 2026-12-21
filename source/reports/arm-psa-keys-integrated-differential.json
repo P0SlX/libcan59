@@ -1,0 +1,32 @@
+{
+  "functions": 1,
+  "linked_profile_functions": 14,
+  "cases_per_function": 2162688,
+  "repeats": 5,
+  "comparisons": 10813440,
+  "recording_dependencies": 4,
+  "reference_call_sites": 28,
+  "globals": 4,
+  "returncode": 0,
+  "stdout": "PASS: panel key handlers, objects, debounce state and ordered calls match original ARM\n",
+  "stderr": "",
+  "source_sha256": {
+    "../libcan59.so": "2b2b7f57833299ce909706a4e23549bcfe0f1d106ef3204243a0fc4098e45a84",
+    "../reverse-engineering/recovered/index.json": "7852b78f9e76af7d9d7b2dcdf6b82eb92a8d782e9da8106342f30c7caeda02ac",
+    "../reverse-engineering/scripts/inventory.py": "3e0d6f0f5af8b921d15ee902aed0e13ceb7c4ff3965ee3f6407729552b6c0240",
+    "abi/p_keys.cpp": "644627a7ca19fa20fdc45e475c106dd2bb4bded1699b53ccf2a20c6fdf4052af",
+    "abi/pan_keys.cpp": "d3a189e21f3976a500018d6aa4231b9204aec8da5253b39c81272ab14c7dbb3b",
+    "include/can59/abi/PKeys.hpp": "ce77865432eb27f2e5ef6297ac525f750ac01579751d58eaf328c9e848d49d66",
+    "include/can59/abi/PanKeys.hpp": "593090047dfe6e27bc0c086ff5c5b97618077d4d05f1b5b726e80d4dbc42b2dc",
+    "reports/p-keys-globals.json": "81bae476bfaf71ea47c14da98517dabb98dafeb78996b7702aea5711cf308ace",
+    "reports/p-keys.json": "c78d4839398aef7e675b193e7bc56080098baf61d33143b27182cddba651c24c",
+    "reports/pan-keys.json": "7688126d49408ad73aea4f681a97eb0bc419e218edf3b9c8569a8462bd778893",
+    "reports/typed-p-keys.json": "8007e07a85185f8ecd483749edd8b6b26bb48d34ea580fe61e87bbdfac30d5ec",
+    "reports/typed-pan-keys.json": "6a05207771c68453807db2c2a8f9a90313154ac2b561453ceaf4151884f27f79",
+    "tests/support/legacy_symbols.hpp": "122fbb4a0acb8908e20ddf59b02134c6052b84bb9962091f1faf5e5e34926f76",
+    "tools/test_provenance.py": "a3f50e9681685ddcbec00b70afe27d0838b5a59346caf37f287c621e5e9a9ebb",
+    "tools/test_psa_keys_integrated_arm.py": "3cbf289eb0cd85f6b0f404bba42da64a4b252100034d185503371d02729c1df5",
+    "tools/toolchain.py": "ea525fa4ab4b06c3fc3c2c41c3f3ca70de20e403104288cc658a43c309c50120"
+  },
+  "scope": "Actual PSA panel dispatcher (signed event ABI) linked to all fourteen reconstructed profile handlers. Exhaust all 256 keys and 256 byte patterns of the signed event for subtypes 0..31 and UINT_MAX. Each case repeats the original event twice then 2,0,1 with retained state. Compare full guarded objects, the shared PSA cache and three other globals, exact ordered dependency calls and cache state at dispatch. Member dependency doubles may mutate the shared cache to expose ordering. Calls between the dispatcher and profile methods remain original in the reference; only the external dependency boundaries are recorded."
+}

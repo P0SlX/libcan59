@@ -1,0 +1,1180 @@
+[
+  {
+    "index": "72",
+    "table_vma": "0x253364",
+    "name": "ToyotaGetSetup",
+    "signature": "(Lcom/lgb/canmodule/CanDataInfo$ToyotaSet;)V",
+    "pointer": "0xd0ba9",
+    "addr": "0xd0ba8",
+    "thumb": "True",
+    "symbols": [
+      "ToyotaGetSetup"
+    ],
+    "dependencies": [
+      "_ZN11CJNIHandler11SetIntFieldEPKci",
+      "_ZN11CJNIHandler13InitDataClassEP7_JNIEnvP8_jobjectPKc"
+    ],
+    "return": "void",
+    "arguments": [
+      {
+        "type": "void*",
+        "jni_type": "jobject",
+        "name": "arg0",
+        "signature": "Lcom/lgb/canmodule/CanDataInfo$ToyotaSet;"
+      }
+    ],
+    "source": "abi/toyota_honda_gm_getters.cpp",
+    "returncode": 0,
+    "error": null,
+    "output": "evidence/typed-toyota-honda-gm-getters/d0ba8.c",
+    "assertions": "evidence/typed-toyota-honda-gm-getters/batch.assertions",
+    "assertions_sha256": "9e02a4d36e9eab6db17473b43faf630f7a0d88049fff8823de51746e6035258f",
+    "output_sha256": "019001cd253765e6891e3436569f229a424aebb541575c6cf85bc754c9a56593",
+    "json_output": "evidence/typed-toyota-honda-gm-getters/batch.json",
+    "json_sha256": "b5c50bf4785cefa05806d5f1d4682768266afc6d3bdab2d008b78f3c51b9926e",
+    "caches": [
+      "0x25ae98",
+      "0x25afe4",
+      "0x25b254",
+      "0x25b260",
+      "0x25b290",
+      "0x25b2b4",
+      "0x25b2c8",
+      "0x25b394"
+    ],
+    "evidence": "evidence/toyota-honda-gm-getters.asm",
+    "assembly_corrections": [
+      "Use the shared dataHandler and original nativeCache slot identities; preserve cached pointer selection, scalar/array field order and interleaved update clears."
+    ]
+  },
+  {
+    "index": "73",
+    "table_vma": "0x253370",
+    "name": "ToyotaGetAmp",
+    "signature": "(Lcom/lgb/canmodule/CanDataInfo$ToyotaAMPInfo;)V",
+    "pointer": "0xd0e45",
+    "addr": "0xd0e44",
+    "thumb": "True",
+    "symbols": [
+      "ToyotaGetAmp"
+    ],
+    "dependencies": [
+      "_ZN11CJNIHandler11SetIntFieldEPKci",
+      "_ZN11CJNIHandler13InitDataClassEP7_JNIEnvP8_jobjectPKc"
+    ],
+    "return": "void",
+    "arguments": [
+      {
+        "type": "void*",
+        "jni_type": "jobject",
+        "name": "arg0",
+        "signature": "Lcom/lgb/canmodule/CanDataInfo$ToyotaAMPInfo;"
+      }
+    ],
+    "source": "abi/toyota_honda_gm_getters.cpp",
+    "returncode": 0,
+    "error": null,
+    "output": "evidence/typed-toyota-honda-gm-getters/d0e44.c",
+    "assertions": "evidence/typed-toyota-honda-gm-getters/batch.assertions",
+    "assertions_sha256": "9e02a4d36e9eab6db17473b43faf630f7a0d88049fff8823de51746e6035258f",
+    "output_sha256": "ed1344c20ea9df2fa7f3680b6f132777f326a7c4cd92562581b1a99d6a414739",
+    "json_output": "evidence/typed-toyota-honda-gm-getters/batch.json",
+    "json_sha256": "b5c50bf4785cefa05806d5f1d4682768266afc6d3bdab2d008b78f3c51b9926e",
+    "caches": [
+      "0x25ae98",
+      "0x25afe4",
+      "0x25b254",
+      "0x25b260",
+      "0x25b2b4",
+      "0x25b2c8",
+      "0x25b394"
+    ],
+    "evidence": "evidence/toyota-honda-gm-getters.asm",
+    "assembly_corrections": [
+      "Use the shared dataHandler and original nativeCache slot identities; preserve cached pointer selection, scalar/array field order and interleaved update clears."
+    ]
+  },
+  {
+    "index": "74",
+    "table_vma": "0x25337c",
+    "name": "ToyotaGetSysInfo",
+    "signature": "(Lcom/lgb/canmodule/CanDataInfo$ToyotaSysInfo;)V",
+    "pointer": "0xd0f59",
+    "addr": "0xd0f58",
+    "thumb": "True",
+    "symbols": [
+      "ToyotaGetSysInfo"
+    ],
+    "dependencies": [
+      "_ZN11CJNIHandler11SetIntFieldEPKci",
+      "_ZN11CJNIHandler13InitDataClassEP7_JNIEnvP8_jobjectPKc"
+    ],
+    "return": "void",
+    "arguments": [
+      {
+        "type": "void*",
+        "jni_type": "jobject",
+        "name": "arg0",
+        "signature": "Lcom/lgb/canmodule/CanDataInfo$ToyotaSysInfo;"
+      }
+    ],
+    "source": "abi/toyota_honda_gm_getters.cpp",
+    "returncode": 0,
+    "error": null,
+    "output": "evidence/typed-toyota-honda-gm-getters/d0f58.c",
+    "assertions": "evidence/typed-toyota-honda-gm-getters/batch.assertions",
+    "assertions_sha256": "9e02a4d36e9eab6db17473b43faf630f7a0d88049fff8823de51746e6035258f",
+    "output_sha256": "c5d5d89103f9498d89269dca4af86974dfa237c141a19cb7ce03f21775beb877",
+    "json_output": "evidence/typed-toyota-honda-gm-getters/batch.json",
+    "json_sha256": "b5c50bf4785cefa05806d5f1d4682768266afc6d3bdab2d008b78f3c51b9926e",
+    "caches": [
+      "0x25ae98",
+      "0x25afe4",
+      "0x25b260",
+      "0x25b2b4",
+      "0x25b2c8",
+      "0x25b394"
+    ],
+    "evidence": "evidence/toyota-honda-gm-getters.asm",
+    "assembly_corrections": [
+      "Use the shared dataHandler and original nativeCache slot identities; preserve cached pointer selection, scalar/array field order and interleaved update clears."
+    ]
+  },
+  {
+    "index": "75",
+    "table_vma": "0x253388",
+    "name": "ToyotaGetCtrlInfo",
+    "signature": "(Lcom/lgb/canmodule/CanDataInfo$ToyotaCtrlInfo;)V",
+    "pointer": "0xd1045",
+    "addr": "0xd1044",
+    "thumb": "True",
+    "symbols": [
+      "ToyotaGetCtrlInfo"
+    ],
+    "dependencies": [
+      "_ZN11CJNIHandler11SetIntFieldEPKci",
+      "_ZN11CJNIHandler13InitDataClassEP7_JNIEnvP8_jobjectPKc"
+    ],
+    "return": "void",
+    "arguments": [
+      {
+        "type": "void*",
+        "jni_type": "jobject",
+        "name": "arg0",
+        "signature": "Lcom/lgb/canmodule/CanDataInfo$ToyotaCtrlInfo;"
+      }
+    ],
+    "source": "abi/toyota_honda_gm_getters.cpp",
+    "returncode": 0,
+    "error": null,
+    "output": "evidence/typed-toyota-honda-gm-getters/d1044.c",
+    "assertions": "evidence/typed-toyota-honda-gm-getters/batch.assertions",
+    "assertions_sha256": "9e02a4d36e9eab6db17473b43faf630f7a0d88049fff8823de51746e6035258f",
+    "output_sha256": "547a60ee7293a6719589e54081b5f9bc873f0e00f4ba0de63ed1b9a7eea3719a",
+    "json_output": "evidence/typed-toyota-honda-gm-getters/batch.json",
+    "json_sha256": "b5c50bf4785cefa05806d5f1d4682768266afc6d3bdab2d008b78f3c51b9926e",
+    "caches": [
+      "0x25ae98",
+      "0x25afe4",
+      "0x25b254",
+      "0x25b290",
+      "0x25b2c8",
+      "0x25b364",
+      "0x25b394"
+    ],
+    "evidence": "evidence/toyota-honda-gm-getters.asm",
+    "assembly_corrections": [
+      "Use the shared dataHandler and original nativeCache slot identities; preserve cached pointer selection, scalar/array field order and interleaved update clears."
+    ]
+  },
+  {
+    "index": "76",
+    "table_vma": "0x253394",
+    "name": "ToyotaGetAdaptive",
+    "signature": "(Lcom/lgb/canmodule/CanDataInfo$ToyotaSelfAdaptive;)V",
+    "pointer": "0xd1175",
+    "addr": "0xd1174",
+    "thumb": "True",
+    "symbols": [
+      "ToyotaGetAdaptive"
+    ],
+    "dependencies": [
+      "_ZN11CJNIHandler11SetIntFieldEPKci",
+      "_ZN11CJNIHandler13InitDataClassEP7_JNIEnvP8_jobjectPKc"
+    ],
+    "return": "void",
+    "arguments": [
+      {
+        "type": "void*",
+        "jni_type": "jobject",
+        "name": "arg0",
+        "signature": "Lcom/lgb/canmodule/CanDataInfo$ToyotaSelfAdaptive;"
+      }
+    ],
+    "source": "abi/toyota_honda_gm_getters.cpp",
+    "returncode": 0,
+    "error": null,
+    "output": "evidence/typed-toyota-honda-gm-getters/d1174.c",
+    "assertions": "evidence/typed-toyota-honda-gm-getters/batch.assertions",
+    "assertions_sha256": "9e02a4d36e9eab6db17473b43faf630f7a0d88049fff8823de51746e6035258f",
+    "output_sha256": "2a9f09b1236b051855789113070bbfacb9a43d8b420c8b876f0acc569015e8da",
+    "json_output": "evidence/typed-toyota-honda-gm-getters/batch.json",
+    "json_sha256": "b5c50bf4785cefa05806d5f1d4682768266afc6d3bdab2d008b78f3c51b9926e",
+    "caches": [
+      "0x25ae98",
+      "0x25afe4"
+    ],
+    "evidence": "evidence/toyota-honda-gm-getters.asm",
+    "assembly_corrections": [
+      "Use the shared dataHandler and original nativeCache slot identities; preserve cached pointer selection, scalar/array field order and interleaved update clears."
+    ]
+  },
+  {
+    "index": "77",
+    "table_vma": "0x2533a0",
+    "name": "ToyotaGetHybrid",
+    "signature": "(Lcom/lgb/canmodule/CanDataInfo$ToyotaHybrid;)V",
+    "pointer": "0xd1375",
+    "addr": "0xd1374",
+    "thumb": "True",
+    "symbols": [
+      "ToyotaGetHybrid"
+    ],
+    "dependencies": [
+      "_ZN11CJNIHandler11SetIntFieldEPKci",
+      "_ZN11CJNIHandler13InitDataClassEP7_JNIEnvP8_jobjectPKc"
+    ],
+    "return": "void",
+    "arguments": [
+      {
+        "type": "void*",
+        "jni_type": "jobject",
+        "name": "arg0",
+        "signature": "Lcom/lgb/canmodule/CanDataInfo$ToyotaHybrid;"
+      }
+    ],
+    "source": "abi/toyota_honda_gm_getters.cpp",
+    "returncode": 0,
+    "error": null,
+    "output": "evidence/typed-toyota-honda-gm-getters/d1374.c",
+    "assertions": "evidence/typed-toyota-honda-gm-getters/batch.assertions",
+    "assertions_sha256": "9e02a4d36e9eab6db17473b43faf630f7a0d88049fff8823de51746e6035258f",
+    "output_sha256": "5b0813367d73966d263a290df697b780ae4cac74426e3f092b75dd4da51ef989",
+    "json_output": "evidence/typed-toyota-honda-gm-getters/batch.json",
+    "json_sha256": "b5c50bf4785cefa05806d5f1d4682768266afc6d3bdab2d008b78f3c51b9926e",
+    "caches": [
+      "0x25ae98",
+      "0x25afb8",
+      "0x25afe4",
+      "0x25b260",
+      "0x25b2b4",
+      "0x25b2c0",
+      "0x25b2c8",
+      "0x25b394"
+    ],
+    "evidence": "evidence/toyota-honda-gm-getters.asm",
+    "assembly_corrections": [
+      "Use the shared dataHandler and original nativeCache slot identities; preserve cached pointer selection, scalar/array field order and interleaved update clears."
+    ]
+  },
+  {
+    "index": "79",
+    "table_vma": "0x2533b8",
+    "name": "ToyotaGetGear",
+    "signature": "()I",
+    "pointer": "0xd14c9",
+    "addr": "0xd14c8",
+    "thumb": "True",
+    "symbols": [
+      "ToyotaGetGear"
+    ],
+    "dependencies": [],
+    "return": "int",
+    "arguments": [],
+    "source": "abi/toyota_honda_gm_getters.cpp",
+    "returncode": 0,
+    "error": null,
+    "output": "evidence/typed-toyota-honda-gm-getters/d14c8.c",
+    "assertions": "evidence/typed-toyota-honda-gm-getters/batch.assertions",
+    "assertions_sha256": "9e02a4d36e9eab6db17473b43faf630f7a0d88049fff8823de51746e6035258f",
+    "output_sha256": "6d867bf2dfb4d7a95fd1f751c83f6944f518669aabe8e7e179bdaeebd6984de0",
+    "json_output": "evidence/typed-toyota-honda-gm-getters/batch.json",
+    "json_sha256": "b5c50bf4785cefa05806d5f1d4682768266afc6d3bdab2d008b78f3c51b9926e",
+    "caches": [
+      "0x25ae98",
+      "0x25afe4"
+    ],
+    "evidence": "evidence/toyota-honda-gm-getters.asm",
+    "assembly_corrections": [
+      "Use the shared dataHandler and original nativeCache slot identities; preserve cached pointer selection, scalar/array field order and interleaved update clears."
+    ]
+  },
+  {
+    "index": "87",
+    "table_vma": "0x253418",
+    "name": "HondaDAGetBatInfo",
+    "signature": "(Lcom/lgb/canmodule/CanDataInfo$HondaYLLCData_3;)V",
+    "pointer": "0xd1955",
+    "addr": "0xd1954",
+    "thumb": "True",
+    "symbols": [
+      "HondaDAGetBatInfo"
+    ],
+    "dependencies": [
+      "_ZN11CJNIHandler11SetIntFieldEPKci",
+      "_ZN11CJNIHandler13InitDataClassEP7_JNIEnvP8_jobjectPKc"
+    ],
+    "return": "void",
+    "arguments": [
+      {
+        "type": "void*",
+        "jni_type": "jobject",
+        "name": "arg0",
+        "signature": "Lcom/lgb/canmodule/CanDataInfo$HondaYLLCData_3;"
+      }
+    ],
+    "source": "abi/toyota_honda_gm_getters.cpp",
+    "returncode": 0,
+    "error": null,
+    "output": "evidence/typed-toyota-honda-gm-getters/d1954.c",
+    "assertions": "evidence/typed-toyota-honda-gm-getters/batch.assertions",
+    "assertions_sha256": "9e02a4d36e9eab6db17473b43faf630f7a0d88049fff8823de51746e6035258f",
+    "output_sha256": "e6727f4cac77940a740c655859cbd80c0c8561482746b754484793aed06dd272",
+    "json_output": "evidence/typed-toyota-honda-gm-getters/batch.json",
+    "json_sha256": "b5c50bf4785cefa05806d5f1d4682768266afc6d3bdab2d008b78f3c51b9926e",
+    "caches": [
+      "0x25b1d8"
+    ],
+    "evidence": "evidence/toyota-honda-gm-getters.asm",
+    "assembly_corrections": [
+      "Use the shared dataHandler and original nativeCache slot identities; preserve cached pointer selection, scalar/array field order and interleaved update clears."
+    ]
+  },
+  {
+    "index": "88",
+    "table_vma": "0x253424",
+    "name": "HondaDAGetCameraSta",
+    "signature": "(Lcom/lgb/canmodule/CanDataInfo$HondaCameraSta;)V",
+    "pointer": "0xd19c1",
+    "addr": "0xd19c0",
+    "thumb": "True",
+    "symbols": [
+      "HondaDAGetCameraSta"
+    ],
+    "dependencies": [
+      "_ZN11CJNIHandler11SetIntFieldEPKci",
+      "_ZN11CJNIHandler13InitDataClassEP7_JNIEnvP8_jobjectPKc"
+    ],
+    "return": "void",
+    "arguments": [
+      {
+        "type": "void*",
+        "jni_type": "jobject",
+        "name": "arg0",
+        "signature": "Lcom/lgb/canmodule/CanDataInfo$HondaCameraSta;"
+      }
+    ],
+    "source": "abi/toyota_honda_gm_getters.cpp",
+    "returncode": 0,
+    "error": null,
+    "output": "evidence/typed-toyota-honda-gm-getters/d19c0.c",
+    "assertions": "evidence/typed-toyota-honda-gm-getters/batch.assertions",
+    "assertions_sha256": "9e02a4d36e9eab6db17473b43faf630f7a0d88049fff8823de51746e6035258f",
+    "output_sha256": "552b3e92b4c8829eb789f4737da72434d587b86e8bdd6dc8959e5090722894c5",
+    "json_output": "evidence/typed-toyota-honda-gm-getters/batch.json",
+    "json_sha256": "b5c50bf4785cefa05806d5f1d4682768266afc6d3bdab2d008b78f3c51b9926e",
+    "caches": [
+      "0x25aea0",
+      "0x25b1d8"
+    ],
+    "evidence": "evidence/toyota-honda-gm-getters.asm",
+    "assembly_corrections": [
+      "Use the shared dataHandler and original nativeCache slot identities; preserve cached pointer selection, scalar/array field order and interleaved update clears."
+    ]
+  },
+  {
+    "index": "92",
+    "table_vma": "0x253454",
+    "name": "HondaDAGetCarSet",
+    "signature": "(Lcom/lgb/canmodule/CanDataInfo$HondaSetData;)V",
+    "pointer": "0xd1d15",
+    "addr": "0xd1d14",
+    "thumb": "True",
+    "symbols": [
+      "HondaDAGetCarSet"
+    ],
+    "dependencies": [
+      "_ZN11CJNIHandler11SetIntFieldEPKci",
+      "_ZN11CJNIHandler13InitDataClassEP7_JNIEnvP8_jobjectPKc"
+    ],
+    "return": "void",
+    "arguments": [
+      {
+        "type": "void*",
+        "jni_type": "jobject",
+        "name": "arg0",
+        "signature": "Lcom/lgb/canmodule/CanDataInfo$HondaSetData;"
+      }
+    ],
+    "source": "abi/toyota_honda_gm_getters.cpp",
+    "returncode": 0,
+    "error": null,
+    "output": "evidence/typed-toyota-honda-gm-getters/d1d14.c",
+    "assertions": "evidence/typed-toyota-honda-gm-getters/batch.assertions",
+    "assertions_sha256": "9e02a4d36e9eab6db17473b43faf630f7a0d88049fff8823de51746e6035258f",
+    "output_sha256": "1b0be0da221aa04454d257e343c62e38072084f2a1e4f68ab1e739f91341e17c",
+    "json_output": "evidence/typed-toyota-honda-gm-getters/batch.json",
+    "json_sha256": "b5c50bf4785cefa05806d5f1d4682768266afc6d3bdab2d008b78f3c51b9926e",
+    "caches": [
+      "0x25aea0",
+      "0x25b1d8"
+    ],
+    "evidence": "evidence/toyota-honda-gm-getters.asm",
+    "assembly_corrections": [
+      "Use the shared dataHandler and original nativeCache slot identities; preserve cached pointer selection, scalar/array field order and interleaved update clears."
+    ]
+  },
+  {
+    "index": "93",
+    "table_vma": "0x253460",
+    "name": "HondaDAGetCarTftSet",
+    "signature": "(Lcom/lgb/canmodule/CanDataInfo$HondaTftData;)V",
+    "pointer": "0xd243d",
+    "addr": "0xd243c",
+    "thumb": "True",
+    "symbols": [
+      "HondaDAGetCarTftSet"
+    ],
+    "dependencies": [
+      "_ZN11CJNIHandler11SetIntFieldEPKci",
+      "_ZN11CJNIHandler13InitDataClassEP7_JNIEnvP8_jobjectPKc"
+    ],
+    "return": "void",
+    "arguments": [
+      {
+        "type": "void*",
+        "jni_type": "jobject",
+        "name": "arg0",
+        "signature": "Lcom/lgb/canmodule/CanDataInfo$HondaTftData;"
+      }
+    ],
+    "source": "abi/toyota_honda_gm_getters.cpp",
+    "returncode": 0,
+    "error": null,
+    "output": "evidence/typed-toyota-honda-gm-getters/d243c.c",
+    "assertions": "evidence/typed-toyota-honda-gm-getters/batch.assertions",
+    "assertions_sha256": "9e02a4d36e9eab6db17473b43faf630f7a0d88049fff8823de51746e6035258f",
+    "output_sha256": "f2dd8ffc5f3cbd6d85fd24f69f639a32153f4157ff16d9611ad2119f781edbf8",
+    "json_output": "evidence/typed-toyota-honda-gm-getters/batch.json",
+    "json_sha256": "b5c50bf4785cefa05806d5f1d4682768266afc6d3bdab2d008b78f3c51b9926e",
+    "caches": [
+      "0x25aea0",
+      "0x25b1d8"
+    ],
+    "evidence": "evidence/toyota-honda-gm-getters.asm",
+    "assembly_corrections": [
+      "Use the shared dataHandler and original nativeCache slot identities; preserve cached pointer selection, scalar/array field order and interleaved update clears."
+    ]
+  },
+  {
+    "index": "95",
+    "table_vma": "0x253478",
+    "name": "GMGetCarSet",
+    "signature": "(Lcom/lgb/canmodule/CanDataInfo$GM_CarSet;)V",
+    "pointer": "0xd2531",
+    "addr": "0xd2530",
+    "thumb": "True",
+    "symbols": [
+      "GMGetCarSet"
+    ],
+    "dependencies": [
+      "_ZN11CJNIHandler11SetIntFieldEPKci",
+      "_ZN11CJNIHandler13InitDataClassEP7_JNIEnvP8_jobjectPKc"
+    ],
+    "return": "void",
+    "arguments": [
+      {
+        "type": "void*",
+        "jni_type": "jobject",
+        "name": "arg0",
+        "signature": "Lcom/lgb/canmodule/CanDataInfo$GM_CarSet;"
+      }
+    ],
+    "source": "abi/toyota_honda_gm_getters.cpp",
+    "returncode": 0,
+    "error": null,
+    "output": "evidence/typed-toyota-honda-gm-getters/d2530.c",
+    "assertions": "evidence/typed-toyota-honda-gm-getters/batch.assertions",
+    "assertions_sha256": "9e02a4d36e9eab6db17473b43faf630f7a0d88049fff8823de51746e6035258f",
+    "output_sha256": "6b09f2f92cbae36a2775334caa833ea71a47967d9e67760f5f68b3e83635e8a0",
+    "json_output": "evidence/typed-toyota-honda-gm-getters/batch.json",
+    "json_sha256": "b5c50bf4785cefa05806d5f1d4682768266afc6d3bdab2d008b78f3c51b9926e",
+    "caches": [
+      "0x25aea8",
+      "0x25b0ec"
+    ],
+    "evidence": "evidence/toyota-honda-gm-getters.asm",
+    "assembly_corrections": [
+      "Use the shared dataHandler and original nativeCache slot identities; preserve cached pointer selection, scalar/array field order and interleaved update clears."
+    ]
+  },
+  {
+    "index": "96",
+    "table_vma": "0x253484",
+    "name": "GMGetACSet",
+    "signature": "(Lcom/lgb/canmodule/CanDataInfo$GM_ACSet;)V",
+    "pointer": "0xd290d",
+    "addr": "0xd290c",
+    "thumb": "True",
+    "symbols": [
+      "GMGetACSet"
+    ],
+    "dependencies": [
+      "_ZN11CJNIHandler11SetIntFieldEPKci",
+      "_ZN11CJNIHandler13InitDataClassEP7_JNIEnvP8_jobjectPKc"
+    ],
+    "return": "void",
+    "arguments": [
+      {
+        "type": "void*",
+        "jni_type": "jobject",
+        "name": "arg0",
+        "signature": "Lcom/lgb/canmodule/CanDataInfo$GM_ACSet;"
+      }
+    ],
+    "source": "abi/toyota_honda_gm_getters.cpp",
+    "returncode": 0,
+    "error": null,
+    "output": "evidence/typed-toyota-honda-gm-getters/d290c.c",
+    "assertions": "evidence/typed-toyota-honda-gm-getters/batch.assertions",
+    "assertions_sha256": "9e02a4d36e9eab6db17473b43faf630f7a0d88049fff8823de51746e6035258f",
+    "output_sha256": "eb2110719989dbffea7065ab088863f429b5c068452884327058a520167917b9",
+    "json_output": "evidence/typed-toyota-honda-gm-getters/batch.json",
+    "json_sha256": "b5c50bf4785cefa05806d5f1d4682768266afc6d3bdab2d008b78f3c51b9926e",
+    "caches": [
+      "0x25aea8",
+      "0x25b0ec"
+    ],
+    "evidence": "evidence/toyota-honda-gm-getters.asm",
+    "assembly_corrections": [
+      "Use the shared dataHandler and original nativeCache slot identities; preserve cached pointer selection, scalar/array field order and interleaved update clears."
+    ]
+  },
+  {
+    "index": "97",
+    "table_vma": "0x253490",
+    "name": "GMGetLight",
+    "signature": "(Lcom/lgb/canmodule/CanDataInfo$GM_Light;)V",
+    "pointer": "0xd2afd",
+    "addr": "0xd2afc",
+    "thumb": "True",
+    "symbols": [
+      "GMGetLight"
+    ],
+    "dependencies": [
+      "_ZN11CJNIHandler11SetIntFieldEPKci",
+      "_ZN11CJNIHandler13InitDataClassEP7_JNIEnvP8_jobjectPKc"
+    ],
+    "return": "void",
+    "arguments": [
+      {
+        "type": "void*",
+        "jni_type": "jobject",
+        "name": "arg0",
+        "signature": "Lcom/lgb/canmodule/CanDataInfo$GM_Light;"
+      }
+    ],
+    "source": "abi/toyota_honda_gm_getters.cpp",
+    "returncode": 0,
+    "error": null,
+    "output": "evidence/typed-toyota-honda-gm-getters/d2afc.c",
+    "assertions": "evidence/typed-toyota-honda-gm-getters/batch.assertions",
+    "assertions_sha256": "9e02a4d36e9eab6db17473b43faf630f7a0d88049fff8823de51746e6035258f",
+    "output_sha256": "24be95229dc14dbe758bc3ff86ca58650e9a64953b14c48495464714af244afa",
+    "json_output": "evidence/typed-toyota-honda-gm-getters/batch.json",
+    "json_sha256": "b5c50bf4785cefa05806d5f1d4682768266afc6d3bdab2d008b78f3c51b9926e",
+    "caches": [
+      "0x25aea8",
+      "0x25b0ec"
+    ],
+    "evidence": "evidence/toyota-honda-gm-getters.asm",
+    "assembly_corrections": [
+      "Use the shared dataHandler and original nativeCache slot identities; preserve cached pointer selection, scalar/array field order and interleaved update clears."
+    ]
+  },
+  {
+    "index": "98",
+    "table_vma": "0x25349c",
+    "name": "GMGetCarRadar",
+    "signature": "(Lcom/lgb/canmodule/CanDataInfo$GM_Radar;)V",
+    "pointer": "0xd2b81",
+    "addr": "0xd2b80",
+    "thumb": "True",
+    "symbols": [
+      "GMGetCarRadar"
+    ],
+    "dependencies": [
+      "_ZN11CJNIHandler11SetIntFieldEPKci",
+      "_ZN11CJNIHandler13InitDataClassEP7_JNIEnvP8_jobjectPKc"
+    ],
+    "return": "void",
+    "arguments": [
+      {
+        "type": "void*",
+        "jni_type": "jobject",
+        "name": "arg0",
+        "signature": "Lcom/lgb/canmodule/CanDataInfo$GM_Radar;"
+      }
+    ],
+    "source": "abi/toyota_honda_gm_getters.cpp",
+    "returncode": 0,
+    "error": null,
+    "output": "evidence/typed-toyota-honda-gm-getters/d2b80.c",
+    "assertions": "evidence/typed-toyota-honda-gm-getters/batch.assertions",
+    "assertions_sha256": "9e02a4d36e9eab6db17473b43faf630f7a0d88049fff8823de51746e6035258f",
+    "output_sha256": "f6320da3d171fd693e0a5eafa90dc8ab794ae069278f7c6d3b5ee0038d3e5098",
+    "json_output": "evidence/typed-toyota-honda-gm-getters/batch.json",
+    "json_sha256": "b5c50bf4785cefa05806d5f1d4682768266afc6d3bdab2d008b78f3c51b9926e",
+    "caches": [
+      "0x25aea8",
+      "0x25b0ec"
+    ],
+    "evidence": "evidence/toyota-honda-gm-getters.asm",
+    "assembly_corrections": [
+      "Use the shared dataHandler and original nativeCache slot identities; preserve cached pointer selection, scalar/array field order and interleaved update clears."
+    ]
+  },
+  {
+    "index": "99",
+    "table_vma": "0x2534a8",
+    "name": "GMGetOnStar",
+    "signature": "(Lcom/lgb/canmodule/CanDataInfo$GM_OnStarSta;Lcom/lgb/canmodule/CanDataInfo$GM_PhoneInfo;)V",
+    "pointer": "0xd2bf5",
+    "addr": "0xd2bf4",
+    "thumb": "True",
+    "symbols": [
+      "GMGetOnStar"
+    ],
+    "dependencies": [
+      "_ZN11CJNIHandler11SetIntFieldEPKci",
+      "_ZN11CJNIHandler13InitDataClassEP7_JNIEnvP8_jobjectPKc",
+      "_ZN11CJNIHandler17SetByteArrayFieldEPKciS1_i",
+      "strlen"
+    ],
+    "return": "void",
+    "arguments": [
+      {
+        "type": "void*",
+        "jni_type": "jobject",
+        "name": "arg0",
+        "signature": "Lcom/lgb/canmodule/CanDataInfo$GM_OnStarSta;"
+      },
+      {
+        "type": "void*",
+        "jni_type": "jobject",
+        "name": "arg1",
+        "signature": "Lcom/lgb/canmodule/CanDataInfo$GM_PhoneInfo;"
+      }
+    ],
+    "source": "abi/toyota_honda_gm_getters.cpp",
+    "returncode": 0,
+    "error": null,
+    "output": "evidence/typed-toyota-honda-gm-getters/d2bf4.c",
+    "assertions": "evidence/typed-toyota-honda-gm-getters/batch.assertions",
+    "assertions_sha256": "9e02a4d36e9eab6db17473b43faf630f7a0d88049fff8823de51746e6035258f",
+    "output_sha256": "d545c0b4cbb6e2e83e1e24c1ba6d328d859bda52f7c6c19ad515b766bd2cc4f8",
+    "json_output": "evidence/typed-toyota-honda-gm-getters/batch.json",
+    "json_sha256": "b5c50bf4785cefa05806d5f1d4682768266afc6d3bdab2d008b78f3c51b9926e",
+    "caches": [
+      "0x25aea8",
+      "0x25b038",
+      "0x25b0ec",
+      "0x25b208"
+    ],
+    "evidence": "evidence/toyota-honda-gm-getters.asm",
+    "assembly_corrections": [
+      "Use the shared dataHandler and original nativeCache slot identities; preserve cached pointer selection, scalar/array field order and interleaved update clears."
+    ]
+  },
+  {
+    "index": "100",
+    "table_vma": "0x2534b4",
+    "name": "GMGetLang",
+    "signature": "(Lcom/lgb/canmodule/CanDataInfo$GM_Lang;)V",
+    "pointer": "0xd2d19",
+    "addr": "0xd2d18",
+    "thumb": "True",
+    "symbols": [
+      "GMGetLang"
+    ],
+    "dependencies": [
+      "_ZN11CJNIHandler11SetIntFieldEPKci",
+      "_ZN11CJNIHandler13InitDataClassEP7_JNIEnvP8_jobjectPKc"
+    ],
+    "return": "void",
+    "arguments": [
+      {
+        "type": "void*",
+        "jni_type": "jobject",
+        "name": "arg0",
+        "signature": "Lcom/lgb/canmodule/CanDataInfo$GM_Lang;"
+      }
+    ],
+    "source": "abi/toyota_honda_gm_getters.cpp",
+    "returncode": 0,
+    "error": null,
+    "output": "evidence/typed-toyota-honda-gm-getters/d2d18.c",
+    "assertions": "evidence/typed-toyota-honda-gm-getters/batch.assertions",
+    "assertions_sha256": "9e02a4d36e9eab6db17473b43faf630f7a0d88049fff8823de51746e6035258f",
+    "output_sha256": "ac0821d7082f6ad7f46c85aa2b0e7ef7a32b65ef037ed8f14b4ec6db1acebbac",
+    "json_output": "evidence/typed-toyota-honda-gm-getters/batch.json",
+    "json_sha256": "b5c50bf4785cefa05806d5f1d4682768266afc6d3bdab2d008b78f3c51b9926e",
+    "caches": [
+      "0x25aea8",
+      "0x25b0ec"
+    ],
+    "evidence": "evidence/toyota-honda-gm-getters.asm",
+    "assembly_corrections": [
+      "Use the shared dataHandler and original nativeCache slot identities; preserve cached pointer selection, scalar/array field order and interleaved update clears."
+    ]
+  },
+  {
+    "index": "102",
+    "table_vma": "0x2534cc",
+    "name": "GMGetGps",
+    "signature": "(Lcom/lgb/canmodule/CanDataInfo$GM_GpsStr;Lcom/lgb/canmodule/CanDataInfo$GM_GpsStr;Lcom/lgb/canmodule/CanDataInfo$GM_Trip;)V",
+    "pointer": "0xd2e01",
+    "addr": "0xd2e00",
+    "thumb": "True",
+    "symbols": [
+      "GMGetGps"
+    ],
+    "dependencies": [
+      "_ZN11CJNIHandler11SetIntFieldEPKci",
+      "_ZN11CJNIHandler13InitDataClassEP7_JNIEnvP8_jobjectPKc",
+      "_ZN11CJNIHandler17SetByteArrayFieldEPKciS1_i",
+      "strlen"
+    ],
+    "return": "void",
+    "arguments": [
+      {
+        "type": "void*",
+        "jni_type": "jobject",
+        "name": "arg0",
+        "signature": "Lcom/lgb/canmodule/CanDataInfo$GM_GpsStr;"
+      },
+      {
+        "type": "void*",
+        "jni_type": "jobject",
+        "name": "arg1",
+        "signature": "Lcom/lgb/canmodule/CanDataInfo$GM_GpsStr;"
+      },
+      {
+        "type": "void*",
+        "jni_type": "jobject",
+        "name": "arg2",
+        "signature": "Lcom/lgb/canmodule/CanDataInfo$GM_Trip;"
+      }
+    ],
+    "source": "abi/toyota_honda_gm_getters.cpp",
+    "returncode": 0,
+    "error": null,
+    "output": "evidence/typed-toyota-honda-gm-getters/d2e00.c",
+    "assertions": "evidence/typed-toyota-honda-gm-getters/batch.assertions",
+    "assertions_sha256": "9e02a4d36e9eab6db17473b43faf630f7a0d88049fff8823de51746e6035258f",
+    "output_sha256": "c70a3fcf41c6a8104d01cd3758ec3b55ea687b9f33a839e06d27e2732151061e",
+    "json_output": "evidence/typed-toyota-honda-gm-getters/batch.json",
+    "json_sha256": "b5c50bf4785cefa05806d5f1d4682768266afc6d3bdab2d008b78f3c51b9926e",
+    "caches": [
+      "0x25aea8",
+      "0x25b0ec"
+    ],
+    "evidence": "evidence/toyota-honda-gm-getters.asm",
+    "assembly_corrections": [
+      "Use the shared dataHandler and original nativeCache slot identities; preserve cached pointer selection, scalar/array field order and interleaved update clears."
+    ]
+  },
+  {
+    "index": "103",
+    "table_vma": "0x2534d8",
+    "name": "GMGetCompass",
+    "signature": "(Lcom/lgb/canmodule/CanDataInfo$GM_Compass;)V",
+    "pointer": "0xd2f8d",
+    "addr": "0xd2f8c",
+    "thumb": "True",
+    "symbols": [
+      "GMGetCompass"
+    ],
+    "dependencies": [
+      "_ZN11CJNIHandler11SetIntFieldEPKci",
+      "_ZN11CJNIHandler13InitDataClassEP7_JNIEnvP8_jobjectPKc"
+    ],
+    "return": "void",
+    "arguments": [
+      {
+        "type": "void*",
+        "jni_type": "jobject",
+        "name": "arg0",
+        "signature": "Lcom/lgb/canmodule/CanDataInfo$GM_Compass;"
+      }
+    ],
+    "source": "abi/toyota_honda_gm_getters.cpp",
+    "returncode": 0,
+    "error": null,
+    "output": "evidence/typed-toyota-honda-gm-getters/d2f8c.c",
+    "assertions": "evidence/typed-toyota-honda-gm-getters/batch.assertions",
+    "assertions_sha256": "9e02a4d36e9eab6db17473b43faf630f7a0d88049fff8823de51746e6035258f",
+    "output_sha256": "0b5a8bff2815aa118aa1b2ba0cd83f4c6a50cb96158a4f6362c08d0afa49e823",
+    "json_output": "evidence/typed-toyota-honda-gm-getters/batch.json",
+    "json_sha256": "b5c50bf4785cefa05806d5f1d4682768266afc6d3bdab2d008b78f3c51b9926e",
+    "caches": [
+      "0x25aea8",
+      "0x25b0ec"
+    ],
+    "evidence": "evidence/toyota-honda-gm-getters.asm",
+    "assembly_corrections": [
+      "Use the shared dataHandler and original nativeCache slot identities; preserve cached pointer selection, scalar/array field order and interleaved update clears."
+    ]
+  },
+  {
+    "index": "105",
+    "table_vma": "0x2534f0",
+    "name": "GMGetAdtAll",
+    "signature": "(Lcom/lgb/canmodule/CanDataInfo$GM_AdtAll;)V",
+    "pointer": "0xd30b1",
+    "addr": "0xd30b0",
+    "thumb": "True",
+    "symbols": [
+      "GMGetAdtAll"
+    ],
+    "dependencies": [
+      "_ZN11CJNIHandler11SetIntFieldEPKci",
+      "_ZN11CJNIHandler13InitDataClassEP7_JNIEnvP8_jobjectPKc"
+    ],
+    "return": "void",
+    "arguments": [
+      {
+        "type": "void*",
+        "jni_type": "jobject",
+        "name": "arg0",
+        "signature": "Lcom/lgb/canmodule/CanDataInfo$GM_AdtAll;"
+      }
+    ],
+    "source": "abi/toyota_honda_gm_getters.cpp",
+    "returncode": 0,
+    "error": null,
+    "output": "evidence/typed-toyota-honda-gm-getters/d30b0.c",
+    "assertions": "evidence/typed-toyota-honda-gm-getters/batch.assertions",
+    "assertions_sha256": "9e02a4d36e9eab6db17473b43faf630f7a0d88049fff8823de51746e6035258f",
+    "output_sha256": "d05f45b7f2e7826aeb8192e9f2a778129b45316ae787af970b0b11b40d0070d2",
+    "json_output": "evidence/typed-toyota-honda-gm-getters/batch.json",
+    "json_sha256": "b5c50bf4785cefa05806d5f1d4682768266afc6d3bdab2d008b78f3c51b9926e",
+    "caches": [
+      "0x25aea8",
+      "0x25b0ec"
+    ],
+    "evidence": "evidence/toyota-honda-gm-getters.asm",
+    "assembly_corrections": [
+      "Use the shared dataHandler and original nativeCache slot identities; preserve cached pointer selection, scalar/array field order and interleaved update clears."
+    ]
+  },
+  {
+    "index": "106",
+    "table_vma": "0x2534fc",
+    "name": "GMGetAdtCarSet",
+    "signature": "(Lcom/lgb/canmodule/CanDataInfo$GM_AdtAutoLock;Lcom/lgb/canmodule/CanDataInfo$GM_AdtRmtLock;)V",
+    "pointer": "0xd318d",
+    "addr": "0xd318c",
+    "thumb": "True",
+    "symbols": [
+      "GMGetAdtCarSet"
+    ],
+    "dependencies": [
+      "_ZN11CJNIHandler11SetIntFieldEPKci",
+      "_ZN11CJNIHandler13InitDataClassEP7_JNIEnvP8_jobjectPKc"
+    ],
+    "return": "void",
+    "arguments": [
+      {
+        "type": "void*",
+        "jni_type": "jobject",
+        "name": "arg0",
+        "signature": "Lcom/lgb/canmodule/CanDataInfo$GM_AdtAutoLock;"
+      },
+      {
+        "type": "void*",
+        "jni_type": "jobject",
+        "name": "arg1",
+        "signature": "Lcom/lgb/canmodule/CanDataInfo$GM_AdtRmtLock;"
+      }
+    ],
+    "source": "abi/toyota_honda_gm_getters.cpp",
+    "returncode": 0,
+    "error": null,
+    "output": "evidence/typed-toyota-honda-gm-getters/d318c.c",
+    "assertions": "evidence/typed-toyota-honda-gm-getters/batch.assertions",
+    "assertions_sha256": "9e02a4d36e9eab6db17473b43faf630f7a0d88049fff8823de51746e6035258f",
+    "output_sha256": "f6b4771d21086a66a488255ed2faf933461ab0254d702a7da55b28ec6bc87e1f",
+    "json_output": "evidence/typed-toyota-honda-gm-getters/batch.json",
+    "json_sha256": "b5c50bf4785cefa05806d5f1d4682768266afc6d3bdab2d008b78f3c51b9926e",
+    "caches": [
+      "0x25aea8",
+      "0x25b0ec"
+    ],
+    "evidence": "evidence/toyota-honda-gm-getters.asm",
+    "assembly_corrections": [
+      "Use the shared dataHandler and original nativeCache slot identities; preserve cached pointer selection, scalar/array field order and interleaved update clears."
+    ]
+  },
+  {
+    "index": "107",
+    "table_vma": "0x253508",
+    "name": "GMGetAdtAC",
+    "signature": "(Lcom/lgb/canmodule/CanDataInfo$GM_AdtAC;)V",
+    "pointer": "0xd3365",
+    "addr": "0xd3364",
+    "thumb": "True",
+    "symbols": [
+      "GMGetAdtAC"
+    ],
+    "dependencies": [
+      "_ZN11CJNIHandler11SetIntFieldEPKci",
+      "_ZN11CJNIHandler13InitDataClassEP7_JNIEnvP8_jobjectPKc"
+    ],
+    "return": "void",
+    "arguments": [
+      {
+        "type": "void*",
+        "jni_type": "jobject",
+        "name": "arg0",
+        "signature": "Lcom/lgb/canmodule/CanDataInfo$GM_AdtAC;"
+      }
+    ],
+    "source": "abi/toyota_honda_gm_getters.cpp",
+    "returncode": 0,
+    "error": null,
+    "output": "evidence/typed-toyota-honda-gm-getters/d3364.c",
+    "assertions": "evidence/typed-toyota-honda-gm-getters/batch.assertions",
+    "assertions_sha256": "9e02a4d36e9eab6db17473b43faf630f7a0d88049fff8823de51746e6035258f",
+    "output_sha256": "3ab9bf05a4c2fae11c8e73f462f898f276dbe366bf8715c10bca786f28ac26dd",
+    "json_output": "evidence/typed-toyota-honda-gm-getters/batch.json",
+    "json_sha256": "b5c50bf4785cefa05806d5f1d4682768266afc6d3bdab2d008b78f3c51b9926e",
+    "caches": [
+      "0x25aea8",
+      "0x25b0ec"
+    ],
+    "evidence": "evidence/toyota-honda-gm-getters.asm",
+    "assembly_corrections": [
+      "Use the shared dataHandler and original nativeCache slot identities; preserve cached pointer selection, scalar/array field order and interleaved update clears."
+    ]
+  },
+  {
+    "index": "108",
+    "table_vma": "0x253514",
+    "name": "GMGetAdtPzjc",
+    "signature": "(Lcom/lgb/canmodule/CanDataInfo$GM_AdtPzjc;)V",
+    "pointer": "0xd34a1",
+    "addr": "0xd34a0",
+    "thumb": "True",
+    "symbols": [
+      "GMGetAdtPzjc"
+    ],
+    "dependencies": [
+      "_ZN11CJNIHandler11SetIntFieldEPKci",
+      "_ZN11CJNIHandler13InitDataClassEP7_JNIEnvP8_jobjectPKc"
+    ],
+    "return": "void",
+    "arguments": [
+      {
+        "type": "void*",
+        "jni_type": "jobject",
+        "name": "arg0",
+        "signature": "Lcom/lgb/canmodule/CanDataInfo$GM_AdtPzjc;"
+      }
+    ],
+    "source": "abi/toyota_honda_gm_getters.cpp",
+    "returncode": 0,
+    "error": null,
+    "output": "evidence/typed-toyota-honda-gm-getters/d34a0.c",
+    "assertions": "evidence/typed-toyota-honda-gm-getters/batch.assertions",
+    "assertions_sha256": "9e02a4d36e9eab6db17473b43faf630f7a0d88049fff8823de51746e6035258f",
+    "output_sha256": "8f2a9f36b6f00344beb3e8fe6c76d17154b38c995362c9a50408a3f7f7405960",
+    "json_output": "evidence/typed-toyota-honda-gm-getters/batch.json",
+    "json_sha256": "b5c50bf4785cefa05806d5f1d4682768266afc6d3bdab2d008b78f3c51b9926e",
+    "caches": [
+      "0x25aea8",
+      "0x25b0ec"
+    ],
+    "evidence": "evidence/toyota-honda-gm-getters.asm",
+    "assembly_corrections": [
+      "Use the shared dataHandler and original nativeCache slot identities; preserve cached pointer selection, scalar/array field order and interleaved update clears."
+    ]
+  },
+  {
+    "index": "109",
+    "table_vma": "0x253520",
+    "name": "GMGetAdtConv",
+    "signature": "(Lcom/lgb/canmodule/CanDataInfo$GM_AdtConv;)V",
+    "pointer": "0xd35ad",
+    "addr": "0xd35ac",
+    "thumb": "True",
+    "symbols": [
+      "GMGetAdtConv"
+    ],
+    "dependencies": [
+      "_ZN11CJNIHandler11SetIntFieldEPKci",
+      "_ZN11CJNIHandler13InitDataClassEP7_JNIEnvP8_jobjectPKc"
+    ],
+    "return": "void",
+    "arguments": [
+      {
+        "type": "void*",
+        "jni_type": "jobject",
+        "name": "arg0",
+        "signature": "Lcom/lgb/canmodule/CanDataInfo$GM_AdtConv;"
+      }
+    ],
+    "source": "abi/toyota_honda_gm_getters.cpp",
+    "returncode": 0,
+    "error": null,
+    "output": "evidence/typed-toyota-honda-gm-getters/d35ac.c",
+    "assertions": "evidence/typed-toyota-honda-gm-getters/batch.assertions",
+    "assertions_sha256": "9e02a4d36e9eab6db17473b43faf630f7a0d88049fff8823de51746e6035258f",
+    "output_sha256": "445d512d991907ae0424c62dee184d6ed08d0526a524f41695828312cae48a52",
+    "json_output": "evidence/typed-toyota-honda-gm-getters/batch.json",
+    "json_sha256": "b5c50bf4785cefa05806d5f1d4682768266afc6d3bdab2d008b78f3c51b9926e",
+    "caches": [
+      "0x25aea8",
+      "0x25b0ec"
+    ],
+    "evidence": "evidence/toyota-honda-gm-getters.asm",
+    "assembly_corrections": [
+      "Use the shared dataHandler and original nativeCache slot identities; preserve cached pointer selection, scalar/array field order and interleaved update clears."
+    ]
+  },
+  {
+    "index": "110",
+    "table_vma": "0x25352c",
+    "name": "GMGetAdtLight",
+    "signature": "(Lcom/lgb/canmodule/CanDataInfo$GM_AdtLight;)V",
+    "pointer": "0xd3719",
+    "addr": "0xd3718",
+    "thumb": "True",
+    "symbols": [
+      "GMGetAdtLight"
+    ],
+    "dependencies": [
+      "_ZN11CJNIHandler11SetIntFieldEPKci",
+      "_ZN11CJNIHandler13InitDataClassEP7_JNIEnvP8_jobjectPKc"
+    ],
+    "return": "void",
+    "arguments": [
+      {
+        "type": "void*",
+        "jni_type": "jobject",
+        "name": "arg0",
+        "signature": "Lcom/lgb/canmodule/CanDataInfo$GM_AdtLight;"
+      }
+    ],
+    "source": "abi/toyota_honda_gm_getters.cpp",
+    "returncode": 0,
+    "error": null,
+    "output": "evidence/typed-toyota-honda-gm-getters/d3718.c",
+    "assertions": "evidence/typed-toyota-honda-gm-getters/batch.assertions",
+    "assertions_sha256": "9e02a4d36e9eab6db17473b43faf630f7a0d88049fff8823de51746e6035258f",
+    "output_sha256": "fb46622212fac3b73c7ed7d1615cf5e2b6c47e53d207d83496f5eb33d1c000e7",
+    "json_output": "evidence/typed-toyota-honda-gm-getters/batch.json",
+    "json_sha256": "b5c50bf4785cefa05806d5f1d4682768266afc6d3bdab2d008b78f3c51b9926e",
+    "caches": [
+      "0x25aea8",
+      "0x25b0ec"
+    ],
+    "evidence": "evidence/toyota-honda-gm-getters.asm",
+    "assembly_corrections": [
+      "Use the shared dataHandler and original nativeCache slot identities; preserve cached pointer selection, scalar/array field order and interleaved update clears."
+    ]
+  },
+  {
+    "index": "111",
+    "table_vma": "0x253538",
+    "name": "GMGetHyBridInfo",
+    "signature": "(Lcom/lgb/canmodule/CanDataInfo$GM_Hybrid;)V",
+    "pointer": "0xd37b1",
+    "addr": "0xd37b0",
+    "thumb": "True",
+    "symbols": [
+      "GMGetHyBridInfo"
+    ],
+    "dependencies": [
+      "_ZN11CJNIHandler11SetIntFieldEPKci",
+      "_ZN11CJNIHandler13InitDataClassEP7_JNIEnvP8_jobjectPKc"
+    ],
+    "return": "void",
+    "arguments": [
+      {
+        "type": "void*",
+        "jni_type": "jobject",
+        "name": "arg0",
+        "signature": "Lcom/lgb/canmodule/CanDataInfo$GM_Hybrid;"
+      }
+    ],
+    "source": "abi/toyota_honda_gm_getters.cpp",
+    "returncode": 0,
+    "error": null,
+    "output": "evidence/typed-toyota-honda-gm-getters/d37b0.c",
+    "assertions": "evidence/typed-toyota-honda-gm-getters/batch.assertions",
+    "assertions_sha256": "9e02a4d36e9eab6db17473b43faf630f7a0d88049fff8823de51746e6035258f",
+    "output_sha256": "efb6d1a174e810f3a1320efbcf6ddc0568bb838e70fbca12d05f8acaf7a10ffd",
+    "json_output": "evidence/typed-toyota-honda-gm-getters/batch.json",
+    "json_sha256": "b5c50bf4785cefa05806d5f1d4682768266afc6d3bdab2d008b78f3c51b9926e",
+    "caches": [
+      "0x25aea8",
+      "0x25b0ec"
+    ],
+    "evidence": "evidence/toyota-honda-gm-getters.asm",
+    "assembly_corrections": [
+      "Use the shared dataHandler and original nativeCache slot identities; preserve cached pointer selection, scalar/array field order and interleaved update clears."
+    ]
+  },
+  {
+    "index": "553",
+    "table_vma": "0x2549f0",
+    "name": "HondaDaGetAmp",
+    "signature": "(Lcom/lgb/canmodule/CanDataInfo$HondaAmpData;)V",
+    "pointer": "0xe6dc5",
+    "addr": "0xe6dc4",
+    "thumb": "True",
+    "symbols": [
+      "HondaDaGetAmp"
+    ],
+    "dependencies": [
+      "_ZN11CJNIHandler11SetIntFieldEPKci",
+      "_ZN11CJNIHandler13InitDataClassEP7_JNIEnvP8_jobjectPKc"
+    ],
+    "return": "void",
+    "arguments": [
+      {
+        "type": "void*",
+        "jni_type": "jobject",
+        "name": "arg0",
+        "signature": "Lcom/lgb/canmodule/CanDataInfo$HondaAmpData;"
+      }
+    ],
+    "source": "abi/toyota_honda_gm_getters.cpp",
+    "returncode": 0,
+    "error": null,
+    "output": "evidence/typed-toyota-honda-gm-getters/e6dc4.c",
+    "assertions": "evidence/typed-toyota-honda-gm-getters/batch.assertions",
+    "assertions_sha256": "9e02a4d36e9eab6db17473b43faf630f7a0d88049fff8823de51746e6035258f",
+    "output_sha256": "8d9c6cc34f104b8c69ba03bdc29f5a68e43412bd07b4b3175c8a6a27ac47dfe0",
+    "json_output": "evidence/typed-toyota-honda-gm-getters/batch.json",
+    "json_sha256": "b5c50bf4785cefa05806d5f1d4682768266afc6d3bdab2d008b78f3c51b9926e",
+    "caches": [
+      "0x25aea0"
+    ],
+    "evidence": "evidence/toyota-honda-gm-getters.asm",
+    "assembly_corrections": [
+      "Use the shared dataHandler and original nativeCache slot identities; preserve cached pointer selection, scalar/array field order and interleaved update clears."
+    ]
+  }
+]

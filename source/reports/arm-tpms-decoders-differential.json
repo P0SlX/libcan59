@@ -1,0 +1,27 @@
+{
+  "functions": 63,
+  "cases_per_function": 106496,
+  "repeats": 3,
+  "comparisons": 20127744,
+  "recording_dependencies": 1,
+  "reference_call_sites": 24,
+  "globals": 11,
+  "returncode": 0,
+  "stdout": "PASS: TPMS decoders and actual CalcWarn, mutable packets, caches, call ordering and objects match original ARM\n",
+  "stderr": "",
+  "source_sha256": {
+    "../libcan59.so": "2b2b7f57833299ce909706a4e23549bcfe0f1d106ef3204243a0fc4098e45a84",
+    "../reverse-engineering/recovered/index.json": "7852b78f9e76af7d9d7b2dcdf6b82eb92a8d782e9da8106342f30c7caeda02ac",
+    "../reverse-engineering/scripts/inventory.py": "3e0d6f0f5af8b921d15ee902aed0e13ceb7c4ff3965ee3f6407729552b6c0240",
+    "abi/tpms_decoders.cpp": "705d876523ca1313fc27b18f7532d9a6806da63a429744b9ce06bb3364251c7e",
+    "include/can59/abi/TpmsDecoders.hpp": "31137796eb1365c238f3174808c6e92db6eee1c42cc3e755d0dead82781bd6a5",
+    "reports/tpms-decoders-dependencies.json": "0dfb4b64451f0af3de2e844a2d11cde16acd839dcdc795d844b9473bdeb9ea04",
+    "reports/tpms-decoders-globals.json": "10a46fc3f0ab8c10ff73736521ff32d2a558a524bf0b4f997d8f010290634520",
+    "reports/tpms-decoders.json": "5f4c6bc77f052862c9d45169bb79e764a169930ad3574ce830450dc63759e899",
+    "tests/support/legacy_symbols.hpp": "122fbb4a0acb8908e20ddf59b02134c6052b84bb9962091f1faf5e5e34926f76",
+    "tools/test_provenance.py": "a3f50e9681685ddcbec00b70afe27d0838b5a59346caf37f287c621e5e9a9ebb",
+    "tools/test_tpms_decoders_arm.py": "73beac688a67c9eccc55b167e66b7b90905b36d6f901eca1a70dc2a995c198b2",
+    "tools/toolchain.py": "ea525fa4ab4b06c3fc3c2c41c3f3ca70de20e403104288cc658a43c309c50120"
+  },
+  "scope": "62 TPMS decoders plus actual CalcWarn: all 65536 packet selector/value pairs, 32768 per-byte sweeps in four contexts and 8192 mixed packets. Sixty-four object-state configurations; three calls retain state and test duplicate/changed messages. Full guarded factory allocations, guarded 128-byte input and 11 globals (15 bytes) compared. The optional callback at this+0xb30 receives 3 and records object/global state before optional mutations. GotoWin is a recording boundary; CalcWarn executes as reconstructed source and original instructions."
+}

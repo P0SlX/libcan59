@@ -1,0 +1,218 @@
+{
+  "globals": 11,
+  "bytes": 15,
+  "resolved_accesses": {
+    "0x25bbd8": [
+      {
+        "function": "0x131840",
+        "instruction": "0x131890",
+        "operation": "ldrb",
+        "width": 1,
+        "text": "131890: 781a         \tldrb\tr2, [r3]"
+      },
+      {
+        "function": "0x131840",
+        "instruction": "0x131898",
+        "operation": "strb",
+        "width": 1,
+        "text": "131898: 701a         \tstrb\tr2, [r3]"
+      },
+      {
+        "function": "0x131840",
+        "instruction": "0x1318aa",
+        "operation": "strb",
+        "width": 1,
+        "text": "1318aa: 701a         \tstrb\tr2, [r3]"
+      }
+    ],
+    "0x25bc0c": [
+      {
+        "function": "0x13ec38",
+        "instruction": "0x13ec4e",
+        "operation": "ldrb",
+        "width": 1,
+        "text": "13ec4e: 7819         \tldrb\tr1, [r3]"
+      },
+      {
+        "function": "0x13ec38",
+        "instruction": "0x13ec58",
+        "operation": "strb",
+        "width": 1,
+        "text": "13ec58: 701a         \tstrb\tr2, [r3]"
+      }
+    ],
+    "0x25bc74": [
+      {
+        "function": "0x14884c",
+        "instruction": "0x1488b8",
+        "operation": "ldrb",
+        "width": 1,
+        "text": "1488b8: 781a         \tldrb\tr2, [r3]"
+      },
+      {
+        "function": "0x14884c",
+        "instruction": "0x1488c0",
+        "operation": "strb",
+        "width": 1,
+        "text": "1488c0: 701a         \tstrb\tr2, [r3]"
+      },
+      {
+        "function": "0x14884c",
+        "instruction": "0x1488ce",
+        "operation": "strb",
+        "width": 1,
+        "text": "1488ce: 701a         \tstrb\tr2, [r3]"
+      }
+    ],
+    "0x25bc92": [
+      {
+        "function": "0x14a7dc",
+        "instruction": "0x14a814",
+        "operation": "ldrb",
+        "width": 1,
+        "text": "14a814: 789a         \tldrb\tr2, [r3, #0x2]"
+      },
+      {
+        "function": "0x14a7dc",
+        "instruction": "0x14a81c",
+        "operation": "strb",
+        "width": 1,
+        "text": "14a81c: 709a         \tstrb\tr2, [r3, #0x2]"
+      },
+      {
+        "function": "0x14a7dc",
+        "instruction": "0x14a82c",
+        "operation": "strb",
+        "width": 1,
+        "text": "14a82c: 709a         \tstrb\tr2, [r3, #0x2]"
+      }
+    ],
+    "0x25bd80": [
+      {
+        "function": "0x1782f8",
+        "instruction": "0x178348",
+        "operation": "ldrb",
+        "width": 1,
+        "text": "178348: 781a         \tldrb\tr2, [r3]"
+      },
+      {
+        "function": "0x1782f8",
+        "instruction": "0x178350",
+        "operation": "strb",
+        "width": 1,
+        "text": "178350: 701a         \tstrb\tr2, [r3]"
+      },
+      {
+        "function": "0x1782f8",
+        "instruction": "0x178362",
+        "operation": "strb",
+        "width": 1,
+        "text": "178362: 701a         \tstrb\tr2, [r3]"
+      }
+    ],
+    "0x25be85": [
+      {
+        "function": "0x18f1fc",
+        "instruction": "0x18f25c",
+        "operation": "memcmp",
+        "width": 5,
+        "evidence": "R0=PC-relative base+5; R2=5 at 18f25a"
+      },
+      {
+        "function": "0x18f1fc",
+        "instruction": "0x18f268",
+        "operation": "memcpy",
+        "width": 5,
+        "evidence": "same R6 destination, R2=5 at 18f262"
+      }
+    ],
+    "0x25bf88": [
+      {
+        "function": "0x1b6464",
+        "instruction": "0x1b648e",
+        "operation": "ldrb",
+        "width": 1,
+        "text": "1b648e: 7918         \tldrb\tr0, [r3, #0x4]"
+      },
+      {
+        "function": "0x1b6464",
+        "instruction": "0x1b6494",
+        "operation": "strb",
+        "width": 1,
+        "text": "1b6494: 711a         \tstrb\tr2, [r3, #0x4]"
+      }
+    ],
+    "0x25bf8c": [
+      {
+        "function": "0x1b6938",
+        "instruction": "0x1b6a08",
+        "operation": "ldrb",
+        "width": 1,
+        "text": "1b6a08: 781a         \tldrb\tr2, [r3]"
+      },
+      {
+        "function": "0x1b6938",
+        "instruction": "0x1b6a10",
+        "operation": "strb",
+        "width": 1,
+        "text": "1b6a10: 701a         \tstrb\tr2, [r3]"
+      }
+    ],
+    "0x25bfe0": [
+      {
+        "function": "0x1c6170",
+        "instruction": "0x1c61b2",
+        "operation": "ldrb",
+        "width": 1,
+        "text": "1c61b2: 781b         \tldrb\tr3, [r3]"
+      },
+      {
+        "function": "0x1c6170",
+        "instruction": "0x1c61ca",
+        "operation": "strb",
+        "width": 1,
+        "text": "1c61ca: 701a         \tstrb\tr2, [r3]"
+      }
+    ],
+    "0x25c0c0": [
+      {
+        "function": "0x1deb90",
+        "instruction": "0x1debcc",
+        "operation": "ldrb",
+        "width": 1,
+        "text": "1debcc: 781a         \tldrb\tr2, [r3]"
+      },
+      {
+        "function": "0x1deb90",
+        "instruction": "0x1debd4",
+        "operation": "strb",
+        "width": 1,
+        "text": "1debd4: 701a         \tstrb\tr2, [r3]"
+      },
+      {
+        "function": "0x1deb90",
+        "instruction": "0x1debe2",
+        "operation": "strb",
+        "width": 1,
+        "text": "1debe2: 701a         \tstrb\tr2, [r3]"
+      }
+    ],
+    "0x25c110": [
+      {
+        "function": "0x1f6d94",
+        "instruction": "0x1f6e64",
+        "operation": "ldrb",
+        "width": 1,
+        "text": "1f6e64: 781a         \tldrb\tr2, [r3]"
+      },
+      {
+        "function": "0x1f6d94",
+        "instruction": "0x1f6e6c",
+        "operation": "strb",
+        "width": 1,
+        "text": "1f6e6c: 701a         \tstrb\tr2, [r3]"
+      }
+    ]
+  },
+  "scope": "Original PC-relative load/store width evidence in selected function bodies; concrete references, not a whole-program alias analysis."
+}

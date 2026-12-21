@@ -1,0 +1,28 @@
+{
+  "functions": 27,
+  "trials_per_function": 32768,
+  "start_case": 0,
+  "debug_address": null,
+  "repeats": 3,
+  "comparisons": 2654208,
+  "returncode": 0,
+  "stdout": "PASS: complete Toyota/Honda/GM JNI signatures, fields, arrays, return values, cache priorities/reloads and update clears match original ARM\n",
+  "stderr": "",
+  "source_sha256": {
+    "../libcan59.so": "2b2b7f57833299ce909706a4e23549bcfe0f1d106ef3204243a0fc4098e45a84",
+    "../reverse-engineering/recovered/index.json": "7852b78f9e76af7d9d7b2dcdf6b82eb92a8d782e9da8106342f30c7caeda02ac",
+    "../reverse-engineering/scripts/inventory.py": "3e0d6f0f5af8b921d15ee902aed0e13ceb7c4ff3965ee3f6407729552b6c0240",
+    "abi/jni_getters.cpp": "6e134e1f0cde98d0fa1bc9f7d367a5caafe1bd2acb210ce406d4c28bffc5a8c6",
+    "abi/toyota_honda_gm_getters.cpp": "9ed154188c04d5393622378f50f19654ee5770634cecca9e083a29cc17e6dcd8",
+    "include/can59/abi/CJNIHandler.hpp": "5c9b6bb321f2d66baffd604324d84762da9e855e93782413e56639defcded60a",
+    "include/can59/abi/JniGetters.hpp": "d81b0f2ba63013e3c6622797d73fe091b9dd74b6717e8d16e1d1f0f3daf8ffec",
+    "include/can59/abi/Runtime.hpp": "719a0450b0e628272a36245d42b4b7172c44432c88837d0c9594e49dff26ac1f",
+    "include/can59/abi/ToyotaHondaGmGetters.hpp": "a42eab43307a4101dc341c40330d272d355a6efedb7035cb274e3f113fa2d972",
+    "reports/toyota-honda-gm-getters.json": "a4e64f0e4c988984ac5dae7087c18bffc82a264ff40fa6ebb6265088e3329950",
+    "tests/support/legacy_symbols.hpp": "122fbb4a0acb8908e20ddf59b02134c6052b84bb9962091f1faf5e5e34926f76",
+    "tools/test_provenance.py": "a3f50e9681685ddcbec00b70afe27d0838b5a59346caf37f287c621e5e9a9ebb",
+    "tools/test_toyota_honda_gm_getters_arm.py": "e6639eb607745a74382e5de89ea751198531dbba588649afd7a5a7adba049ebf",
+    "tools/toolchain.py": "ea525fa4ab4b06c3fc3c2c41c3f3ca70de20e403104288cc658a43c309c50120"
+  },
+  "scope": "27 complete Toyota/Honda/GM ARM JNI getters, exact signatures including three Java destinations and integer gear return. All presence combinations of up to eight shared caches, two 8-KiB banks per cache, init results 0/1/-1/2, 32 scalar patterns and distinct bank patterns, ordered fields and full byte arrays, non-null cache swaps and state/array mutations over three calls. GM phone and GPS strings are NUL-terminated in their 32/40-byte fields; arbitrary native callback mutation skips those string regions to preserve terminators. Shared nativeCache/dataHandler, actual strlen implementation; JNI recording boundaries and no hardware or Android VM."
+}

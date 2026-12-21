@@ -1,0 +1,170 @@
+{
+  "new_functions": 8,
+  "classes": [
+    {
+      "name": "CCanFordMondeoXfy",
+      "addresses": 23,
+      "symbols": 25,
+      "all_addresses": [
+        "0x1a56aa",
+        "0x1a56ae",
+        "0x1a56b4",
+        "0x1a56d0",
+        "0x1a56e4",
+        "0x1a5748",
+        "0x1a57c0",
+        "0x1a5820",
+        "0x1a585c",
+        "0x1a5888",
+        "0x1a58c0",
+        "0x1a5920",
+        "0x1a5a80",
+        "0x1a5ace",
+        "0x1a5b2c",
+        "0x1a5b30",
+        "0x1a5cb0",
+        "0x1a5f24",
+        "0x1a5f52",
+        "0x1a5fa8",
+        "0x1a605c",
+        "0x1a607a",
+        "0x1a60b2"
+      ],
+      "factory_type": 245,
+      "allocation_bytes": 4296,
+      "cache": "0x25b154",
+      "aliases": "Constructor C1/C2 and destructor D1/D2 share code addresses."
+    },
+    {
+      "name": "CCanFordEdgeXfy",
+      "addresses": 18,
+      "symbols": 20,
+      "all_addresses": [
+        "0x1a641a",
+        "0x1a641e",
+        "0x1a6422",
+        "0x1a643c",
+        "0x1a6458",
+        "0x1a646c",
+        "0x1a64b4",
+        "0x1a654c",
+        "0x1a65ac",
+        "0x1a65e4",
+        "0x1a664c",
+        "0x1a67a8",
+        "0x1a6824",
+        "0x1a683c",
+        "0x1a688c",
+        "0x1a68a2",
+        "0x1a6916",
+        "0x1a6950"
+      ],
+      "factory_type": 247,
+      "allocation_bytes": 3876,
+      "cache": "0x25b148",
+      "aliases": "Constructor C1/C2 and destructor D1/D2 share code addresses."
+    }
+  ],
+  "existing_jni_exports": [
+    "FordMondeoXfyQueryData",
+    "FordMondeoXfyAcKey",
+    "FordEdgeXfyQueryData",
+    "FordEdgeXfyAcKey"
+  ],
+  "manifest": "reports/ford-xfy-profile.json",
+  "sources": [
+    "abi/ford_xfy_profile.cpp",
+    "include/can59/abi/FordXfyProfile.hpp"
+  ],
+  "dependencies": {
+    "_ZN4CCan15HandleKeyDirectEi": {
+      "addr": "0xc500c",
+      "source": "abi/native_can.cpp",
+      "within_this_lot": false
+    },
+    "_ZN17CCanFordMondeoXfy12DealBaseInfoEPh": {
+      "addr": "0x1a57c0",
+      "source": "abi/packet_decoders.cpp",
+      "within_this_lot": false
+    },
+    "_ZN17CCanFordMondeoXfy12DealModeCtrlEPh": {
+      "addr": "0x1a585c",
+      "source": "abi/ford_xfy_profile.cpp",
+      "within_this_lot": true
+    },
+    "_ZN17CCanFordMondeoXfy12DealTuneCtrlEPh": {
+      "addr": "0x1a5820",
+      "source": "abi/ford_xfy_profile.cpp",
+      "within_this_lot": true
+    },
+    "_ZN17CCanFordMondeoXfy13DealTrackCtrlEPh": {
+      "addr": "0x1a5888",
+      "source": "abi/ford_xfy_profile.cpp",
+      "within_this_lot": true
+    },
+    "_ZN17CCanFordMondeoXfy6DealACEPh": {
+      "addr": "0x1a5920",
+      "source": "abi/climate_decoders.cpp",
+      "within_this_lot": false
+    },
+    "_ZN17CCanFordMondeoXfy7DealVerEPh": {
+      "addr": "0x1a5a80",
+      "source": "abi/version_messages.cpp",
+      "within_this_lot": false
+    },
+    "_ZN17CCanFordMondeoXfy9DealSWKeyEhh": {
+      "addr": "0x1a5748",
+      "source": "abi/sw_keys.cpp",
+      "within_this_lot": false
+    },
+    "_Z12GetTickCountv": {
+      "addr": "0xc8034",
+      "source": "abi/runtime.cpp",
+      "within_this_lot": false
+    },
+    "_ZN4CCan9GetBtInfoEv": {
+      "addr": "0xc4f9c",
+      "source": "abi/base_control.cpp",
+      "within_this_lot": false
+    },
+    "_Z13Can_GetUIModev": {
+      "addr": "0xc8b08",
+      "source": "abi/navigation_bridge.cpp",
+      "within_this_lot": false
+    },
+    "_ZN4CCan12GetRadioInfoEv": {
+      "addr": "0xc4fb4",
+      "source": "abi/base_control.cpp",
+      "within_this_lot": false
+    }
+  },
+  "contracts": {
+    "DealTuneCtrl": "byte0=0 maps byte1=1..6 to keys0x10007..0x1000c; selectors1..4 map0x1001f; selector5 maps0x10020; others return.",
+    "DealModeCtrl": "selectors0/1/2\u2192keys0x10016/0x10015/0x10017; others return.",
+    "DealTrackCtrl": "Exact four-byte patterns [0,0x50,0,0x52]\u2192key0x10043 and [0,0x4e,0,0x45]\u2192key0x10044; all guard failures return.",
+    "HandleCanCmd": "Store packet2 as uint32 received length at0xefc before reading packet1. Selector20hex calls SWKey with packet3/4;24\u2192BaseInfo;28\u2192TrackCtrl;30\u2192Ver;40\u2192ModeCtrl;55\u2192AC;c2\u2192TuneCtrl; remaining selectors return. Pointer payload begins packet+3.",
+    "DealBtSta": "First GetTickCount precedes previous timestamp load; compare low32 against previous10c0+1200 with unsigned wrap. If due, query tick again and save low32 before real GetBtInfo. BTstate2/3/4\u2192payload1/2/3; otherstates0. Send cmdc5 with exactly1 byte via slot2c.",
+    "DealRadioList": "Same double-tick behavior at timestamp10b0. Timestamp is saved before querying UIMode; send only if mode1. Real GetRadioInfo fills base recordca8. Band0/1/2/3/other\u21921/2/3/3/5. Payload11 bytes comprises band then low16 bits of five preset words cb0..cc0, big-endian. The sixth preset is not sent.",
+    "AcKey": "Both methods toggle a byte (Mondeo10c4,Edgef21), saving0 when previouslynonzero and1 when previouslyzero. Send four bytes [key,previous?cc:22,0,0] cmd33 via virtualslot2c; toggle changes before callback. Upper2bytes are explicitly zero in original ARM."
+  },
+  "assembly_review": "Typed Kuna omitted exact stack payload modeling and produced apparent uninitialized upper bits in DealBtSta. Only initialized low1byte is transmitted; source models a single byte. RadioList reads allfive preset words; no uninitialized payload bytes. Timer previous-state load follows first tick callback in assembly.",
+  "validation": {
+    "native": "reports/arm-ford-xfy-profile-differential.json",
+    "native_comparisons": 1769472,
+    "jni_integration": "reports/arm-ford-xfy-profile-jni-differential.json",
+    "native_actual_dependencies": [
+      "three nested control handlers",
+      "CCan::GetBtInfo",
+      "CCan::GetRadioInfo"
+    ],
+    "native_recorded_boundaries": [
+      "DealBaseInfo",
+      "DealAC",
+      "DealVer",
+      "DealSWKey",
+      "external key/time/UI/media callbacks"
+    ],
+    "domain": "Backing storage is bounded and contains every read/write. Dispatcher packet lengths are treated as metadata; tests never use the recorded boundary to dereference outside the256-byte testpacket or16-KiB state bank. No hardware or VM.",
+    "jni_comparisons": 442368
+  }
+}

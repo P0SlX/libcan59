@@ -1,0 +1,497 @@
+[
+  {
+    "addr": "0x15f00e",
+    "name": "CCanGolfBaseXp::DealEraGlonass",
+    "symbols": [
+      "_ZN14CCanGolfBaseXp14DealEraGlonassEPh"
+    ],
+    "dependencies": {
+      "_Z11Can_MuteSeth": {
+        "addr": "0xc8c18",
+        "name": "Can_MuteSet(unsigned char)",
+        "symbol": "_Z11Can_MuteSeth",
+        "types": [
+          "unsigned char"
+        ],
+        "return": "unsigned int",
+        "member": false,
+        "inferred_kuna_return": "unsigned int"
+      }
+    },
+    "types": [
+      "void*",
+      "unsigned char*"
+    ],
+    "return": "void",
+    "source": "abi/golf_base_xp_profile.cpp",
+    "output": "evidence/typed-golf-base-xp-profile/15f00e.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-golf-base-xp-profile/batch.assertions",
+    "assertions_sha256": "ef5d8a19734ac4ffb6503b561caf07218238e7a4f4bac87fa1b9641dc95a11f1",
+    "output_sha256": "0a7cfabcea4b1abdca7d08ac30e1309ccb9b0d4f2bb66220e7eebd7af4f0c6c9",
+    "json_output": "evidence/typed-golf-base-xp-profile/batch.json",
+    "json_sha256": "8b3af5f799dd85da8319e8c0d1b909dc9edd244ae068a8e704cbb00b048289f0",
+    "evidence": "evidence/golf-base-xp-profile.asm",
+    "assembly_corrections": [
+      "Preserve exact field widths, selector branches, unsigned arithmetic and read/write order, including packet/object aliases."
+    ]
+  },
+  {
+    "addr": "0x15f044",
+    "name": "CCanGolfBaseXp::Deal_SWKey",
+    "symbols": [
+      "_ZN14CCanGolfBaseXp10Deal_SWKeyEhh"
+    ],
+    "dependencies": {
+      "_ZN4CCan15HandleKeyDirectEi": {
+        "addr": "0xc500c",
+        "name": "CCan::HandleKeyDirect(int)",
+        "symbol": "_ZN4CCan15HandleKeyDirectEi",
+        "types": [
+          "void*",
+          "int"
+        ],
+        "return": "unsigned int",
+        "member": true,
+        "inferred_kuna_return": "unsigned int"
+      }
+    },
+    "types": [
+      "void*",
+      "unsigned char",
+      "unsigned char"
+    ],
+    "return": "void",
+    "source": "abi/golf_base_xp_profile.cpp",
+    "output": "evidence/typed-golf-base-xp-profile/15f044.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-golf-base-xp-profile/batch.assertions",
+    "assertions_sha256": "ef5d8a19734ac4ffb6503b561caf07218238e7a4f4bac87fa1b9641dc95a11f1",
+    "output_sha256": "8207866a13eaeb5f8892899aa1b167c5e1223e173e8abfc5a4410d2b701e61a1",
+    "json_output": "evidence/typed-golf-base-xp-profile/batch.json",
+    "json_sha256": "8b3af5f799dd85da8319e8c0d1b909dc9edd244ae068a8e704cbb00b048289f0",
+    "evidence": "evidence/golf-base-xp-profile.asm",
+    "assembly_corrections": [
+      "Preserve exact field widths, selector branches, unsigned arithmetic and read/write order, including packet/object aliases."
+    ]
+  },
+  {
+    "addr": "0x15f09c",
+    "name": "CCanGolfBaseXp::Deal_AirCare",
+    "symbols": [
+      "_ZN14CCanGolfBaseXp12Deal_AirCareEPh"
+    ],
+    "dependencies": {},
+    "types": [
+      "void*",
+      "unsigned char*"
+    ],
+    "return": "void",
+    "source": "abi/golf_base_xp_profile.cpp",
+    "output": "evidence/typed-golf-base-xp-profile/15f09c.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-golf-base-xp-profile/batch.assertions",
+    "assertions_sha256": "ef5d8a19734ac4ffb6503b561caf07218238e7a4f4bac87fa1b9641dc95a11f1",
+    "output_sha256": "acb9e4449580edf19278ba2fea8111e6ed9942277bce24413e4bae7dd292905a",
+    "json_output": "evidence/typed-golf-base-xp-profile/batch.json",
+    "json_sha256": "8b3af5f799dd85da8319e8c0d1b909dc9edd244ae068a8e704cbb00b048289f0",
+    "evidence": "evidence/golf-base-xp-profile.asm",
+    "assembly_corrections": [
+      "Preserve exact field widths, selector branches, unsigned arithmetic and read/write order, including packet/object aliases."
+    ]
+  },
+  {
+    "addr": "0x15f2f2",
+    "name": "CCanGolfBaseXp::Deal_BaseInfo",
+    "symbols": [
+      "_ZN14CCanGolfBaseXp13Deal_BaseInfoEPh"
+    ],
+    "dependencies": {
+      "_ZN4CCan7GotoWinEi": {
+        "addr": "0xc48d0",
+        "name": "CCan::GotoWin(int)",
+        "symbol": "_ZN4CCan7GotoWinEi",
+        "types": [
+          "void*",
+          "int"
+        ],
+        "return": "unsigned int",
+        "member": true,
+        "inferred_kuna_return": "unsigned int"
+      }
+    },
+    "types": [
+      "void*",
+      "unsigned char*"
+    ],
+    "return": "void",
+    "source": "abi/golf_base_xp_profile.cpp",
+    "output": "evidence/typed-golf-base-xp-profile/15f2f2.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-golf-base-xp-profile/batch.assertions",
+    "assertions_sha256": "ef5d8a19734ac4ffb6503b561caf07218238e7a4f4bac87fa1b9641dc95a11f1",
+    "output_sha256": "dcee8476258911822b25ed70c2046f2cb9b67c5e378b90074fb1704a6000abf8",
+    "json_output": "evidence/typed-golf-base-xp-profile/batch.json",
+    "json_sha256": "8b3af5f799dd85da8319e8c0d1b909dc9edd244ae068a8e704cbb00b048289f0",
+    "evidence": "evidence/golf-base-xp-profile.asm",
+    "assembly_corrections": [
+      "Preserve exact field widths, selector branches, unsigned arithmetic and read/write order, including packet/object aliases."
+    ]
+  },
+  {
+    "addr": "0x15f3a4",
+    "name": "CCanGolfBaseXp::Deal_SWCmd",
+    "symbols": [
+      "_ZN14CCanGolfBaseXp10Deal_SWCmdEhh"
+    ],
+    "dependencies": {
+      "_ZN4CCan15HandleKeyDirectEi": {
+        "addr": "0xc500c",
+        "name": "CCan::HandleKeyDirect(int)",
+        "symbol": "_ZN4CCan15HandleKeyDirectEi",
+        "types": [
+          "void*",
+          "int"
+        ],
+        "return": "unsigned int",
+        "member": true,
+        "inferred_kuna_return": "unsigned int"
+      }
+    },
+    "types": [
+      "void*",
+      "unsigned char",
+      "unsigned char"
+    ],
+    "return": "void",
+    "source": "abi/golf_base_xp_profile.cpp",
+    "output": "evidence/typed-golf-base-xp-profile/15f3a4.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-golf-base-xp-profile/batch.assertions",
+    "assertions_sha256": "ef5d8a19734ac4ffb6503b561caf07218238e7a4f4bac87fa1b9641dc95a11f1",
+    "output_sha256": "86b6e8a5cb45394e670bdf2fc193101f258f6aeb021172584d8e1537f5941de1",
+    "json_output": "evidence/typed-golf-base-xp-profile/batch.json",
+    "json_sha256": "8b3af5f799dd85da8319e8c0d1b909dc9edd244ae068a8e704cbb00b048289f0",
+    "evidence": "evidence/golf-base-xp-profile.asm",
+    "assembly_corrections": [
+      "Preserve exact field widths, selector branches, unsigned arithmetic and read/write order, including packet/object aliases."
+    ]
+  },
+  {
+    "addr": "0x15f416",
+    "name": "CCanGolfBaseXp::Deal_CarTime",
+    "symbols": [
+      "_ZN14CCanGolfBaseXp12Deal_CarTimeEPh"
+    ],
+    "dependencies": {},
+    "types": [
+      "void*",
+      "unsigned char*"
+    ],
+    "return": "void",
+    "source": "abi/golf_base_xp_profile.cpp",
+    "output": "evidence/typed-golf-base-xp-profile/15f416.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-golf-base-xp-profile/batch.assertions",
+    "assertions_sha256": "ef5d8a19734ac4ffb6503b561caf07218238e7a4f4bac87fa1b9641dc95a11f1",
+    "output_sha256": "465d98842f8b239d61c82570b1b2a7fa24a729dedb7529bee6d1f855cdbbbff6",
+    "json_output": "evidence/typed-golf-base-xp-profile/batch.json",
+    "json_sha256": "8b3af5f799dd85da8319e8c0d1b909dc9edd244ae068a8e704cbb00b048289f0",
+    "evidence": "evidence/golf-base-xp-profile.asm",
+    "assembly_corrections": [
+      "Preserve exact field widths, selector branches, unsigned arithmetic and read/write order, including packet/object aliases."
+    ]
+  },
+  {
+    "addr": "0x15f510",
+    "name": "CCanGolfBaseXp::Deal_CarStatus",
+    "symbols": [
+      "_ZN14CCanGolfBaseXp14Deal_CarStatusEPh"
+    ],
+    "dependencies": {
+      "_ZN4CCan7GotoWinEi": {
+        "addr": "0xc48d0",
+        "name": "CCan::GotoWin(int)",
+        "symbol": "_ZN4CCan7GotoWinEi",
+        "types": [
+          "void*",
+          "int"
+        ],
+        "return": "unsigned int",
+        "member": true,
+        "inferred_kuna_return": "unsigned int"
+      }
+    },
+    "types": [
+      "void*",
+      "unsigned char*"
+    ],
+    "return": "void",
+    "source": "abi/golf_base_xp_profile.cpp",
+    "output": "evidence/typed-golf-base-xp-profile/15f510.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-golf-base-xp-profile/batch.assertions",
+    "assertions_sha256": "ef5d8a19734ac4ffb6503b561caf07218238e7a4f4bac87fa1b9641dc95a11f1",
+    "output_sha256": "5faff4d843946a9d527ba4b9d3f45bbae6eab4e38b4e430b76b2b798931bbc0e",
+    "json_output": "evidence/typed-golf-base-xp-profile/batch.json",
+    "json_sha256": "8b3af5f799dd85da8319e8c0d1b909dc9edd244ae068a8e704cbb00b048289f0",
+    "evidence": "evidence/golf-base-xp-profile.asm",
+    "assembly_corrections": [
+      "Preserve exact field widths, selector branches, unsigned arithmetic and read/write order, including packet/object aliases."
+    ]
+  },
+  {
+    "addr": "0x15f9dc",
+    "name": "CCanGolfBaseXp::Deal_SelfAdt",
+    "symbols": [
+      "_ZN14CCanGolfBaseXp12Deal_SelfAdtEPh"
+    ],
+    "dependencies": {},
+    "types": [
+      "void*",
+      "unsigned char*"
+    ],
+    "return": "void",
+    "source": "abi/golf_base_xp_profile.cpp",
+    "output": "evidence/typed-golf-base-xp-profile/15f9dc.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-golf-base-xp-profile/batch.assertions",
+    "assertions_sha256": "ef5d8a19734ac4ffb6503b561caf07218238e7a4f4bac87fa1b9641dc95a11f1",
+    "output_sha256": "b9291ca54d3677ec55c21f29a9c5164d1b9c31dd8988c6a8a03a073e659b8d63",
+    "json_output": "evidence/typed-golf-base-xp-profile/batch.json",
+    "json_sha256": "8b3af5f799dd85da8319e8c0d1b909dc9edd244ae068a8e704cbb00b048289f0",
+    "evidence": "evidence/golf-base-xp-profile.asm",
+    "assembly_corrections": [
+      "Preserve exact field widths, selector branches, unsigned arithmetic and read/write order, including packet/object aliases."
+    ]
+  },
+  {
+    "addr": "0x15fcba",
+    "name": "CCanGolfBaseXp::Deal_DrivingData",
+    "symbols": [
+      "_ZN14CCanGolfBaseXp16Deal_DrivingDataEPh"
+    ],
+    "dependencies": {},
+    "types": [
+      "void*",
+      "unsigned char*"
+    ],
+    "return": "void",
+    "source": "abi/golf_base_xp_profile.cpp",
+    "output": "evidence/typed-golf-base-xp-profile/15fcba.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-golf-base-xp-profile/batch.assertions",
+    "assertions_sha256": "ef5d8a19734ac4ffb6503b561caf07218238e7a4f4bac87fa1b9641dc95a11f1",
+    "output_sha256": "5b54649d462d3366932bb454030a8cb0c3060bc015dcb409c325efed6665bf60",
+    "json_output": "evidence/typed-golf-base-xp-profile/batch.json",
+    "json_sha256": "8b3af5f799dd85da8319e8c0d1b909dc9edd244ae068a8e704cbb00b048289f0",
+    "evidence": "evidence/golf-base-xp-profile.asm",
+    "assembly_corrections": [
+      "Preserve exact field widths, selector branches, unsigned arithmetic and read/write order, including packet/object aliases."
+    ]
+  },
+  {
+    "addr": "0x15fe4e",
+    "name": "CCanGolfBaseXp::Deal_CarTip",
+    "symbols": [
+      "_ZN14CCanGolfBaseXp11Deal_CarTipEPh"
+    ],
+    "dependencies": {},
+    "types": [
+      "void*",
+      "unsigned char*"
+    ],
+    "return": "void",
+    "source": "abi/golf_base_xp_profile.cpp",
+    "output": "evidence/typed-golf-base-xp-profile/15fe4e.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-golf-base-xp-profile/batch.assertions",
+    "assertions_sha256": "ef5d8a19734ac4ffb6503b561caf07218238e7a4f4bac87fa1b9641dc95a11f1",
+    "output_sha256": "53fc9ab60176a183279b090201e2b287141fc9abdbacbbc81db83a7ea36c95e9",
+    "json_output": "evidence/typed-golf-base-xp-profile/batch.json",
+    "json_sha256": "8b3af5f799dd85da8319e8c0d1b909dc9edd244ae068a8e704cbb00b048289f0",
+    "evidence": "evidence/golf-base-xp-profile.asm",
+    "assembly_corrections": [
+      "Preserve exact field widths, selector branches, unsigned arithmetic and read/write order, including packet/object aliases."
+    ]
+  },
+  {
+    "addr": "0x15fea6",
+    "name": "CCanGolfBaseXp::Deal_CarReports",
+    "symbols": [
+      "_ZN14CCanGolfBaseXp15Deal_CarReportsEPh"
+    ],
+    "dependencies": {},
+    "types": [
+      "void*",
+      "unsigned char*"
+    ],
+    "return": "void",
+    "source": "abi/golf_base_xp_profile.cpp",
+    "output": "evidence/typed-golf-base-xp-profile/15fea6.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-golf-base-xp-profile/batch.assertions",
+    "assertions_sha256": "ef5d8a19734ac4ffb6503b561caf07218238e7a4f4bac87fa1b9641dc95a11f1",
+    "output_sha256": "0d010e4004ee176f74d2385111f7738e38aa332e1f8dad69de0fab2a07f30dac",
+    "json_output": "evidence/typed-golf-base-xp-profile/batch.json",
+    "json_sha256": "8b3af5f799dd85da8319e8c0d1b909dc9edd244ae068a8e704cbb00b048289f0",
+    "evidence": "evidence/golf-base-xp-profile.asm",
+    "assembly_corrections": [
+      "Preserve exact field widths, selector branches, unsigned arithmetic and read/write order, including packet/object aliases."
+    ]
+  },
+  {
+    "addr": "0x15fefa",
+    "name": "CCanGolfBaseXp::Deal_Convconsumers",
+    "symbols": [
+      "_ZN14CCanGolfBaseXp18Deal_ConvconsumersEPh"
+    ],
+    "dependencies": {},
+    "types": [
+      "void*",
+      "unsigned char*"
+    ],
+    "return": "void",
+    "source": "abi/golf_base_xp_profile.cpp",
+    "output": "evidence/typed-golf-base-xp-profile/15fefa.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-golf-base-xp-profile/batch.assertions",
+    "assertions_sha256": "ef5d8a19734ac4ffb6503b561caf07218238e7a4f4bac87fa1b9641dc95a11f1",
+    "output_sha256": "4dd80ec92e0729a9db750020f66ebfde782d644669474738d811ffa22d79d52f",
+    "json_output": "evidence/typed-golf-base-xp-profile/batch.json",
+    "json_sha256": "8b3af5f799dd85da8319e8c0d1b909dc9edd244ae068a8e704cbb00b048289f0",
+    "evidence": "evidence/golf-base-xp-profile.asm",
+    "assembly_corrections": [
+      "Preserve exact field widths, selector branches, unsigned arithmetic and read/write order, including packet/object aliases."
+    ]
+  },
+  {
+    "addr": "0x15ff3c",
+    "name": "CCanGolfBaseXp::Deal_Service",
+    "symbols": [
+      "_ZN14CCanGolfBaseXp12Deal_ServiceEPhh"
+    ],
+    "dependencies": {},
+    "types": [
+      "void*",
+      "unsigned char*",
+      "unsigned char"
+    ],
+    "return": "void",
+    "source": "abi/golf_base_xp_profile.cpp",
+    "output": "evidence/typed-golf-base-xp-profile/15ff3c.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-golf-base-xp-profile/batch.assertions",
+    "assertions_sha256": "ef5d8a19734ac4ffb6503b561caf07218238e7a4f4bac87fa1b9641dc95a11f1",
+    "output_sha256": "fed39b7ddd869ea222376e526893641b96c28d515c357a4ec65dcaa32bd70b68",
+    "json_output": "evidence/typed-golf-base-xp-profile/batch.json",
+    "json_sha256": "8b3af5f799dd85da8319e8c0d1b909dc9edd244ae068a8e704cbb00b048289f0",
+    "evidence": "evidence/golf-base-xp-profile.asm",
+    "assembly_corrections": [
+      "Preserve exact field widths, selector branches, unsigned arithmetic and read/write order, including packet/object aliases."
+    ]
+  },
+  {
+    "addr": "0x16057c",
+    "name": "CCanGolfBaseXp::SendParaCmd",
+    "symbols": [
+      "_ZN14CCanGolfBaseXp11SendParaCmdEhh"
+    ],
+    "dependencies": {},
+    "types": [
+      "void*",
+      "unsigned char",
+      "unsigned char"
+    ],
+    "return": "void",
+    "source": "abi/golf_base_xp_profile.cpp",
+    "output": "evidence/typed-golf-base-xp-profile/16057c.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-golf-base-xp-profile/batch.assertions",
+    "assertions_sha256": "ef5d8a19734ac4ffb6503b561caf07218238e7a4f4bac87fa1b9641dc95a11f1",
+    "output_sha256": "4df8a5bbbc2f7ef4b0e26c2a9678c9bdaf7c0038816c4fa0b92f52bbe519ce7e",
+    "json_output": "evidence/typed-golf-base-xp-profile/batch.json",
+    "json_sha256": "8b3af5f799dd85da8319e8c0d1b909dc9edd244ae068a8e704cbb00b048289f0",
+    "evidence": "evidence/golf-base-xp-profile.asm",
+    "assembly_corrections": [
+      "Preserve the command allowlist: unsupported IDs cause no transmission. Only 0x70..0x73 remap to 0x65..0x68.",
+      "Discard artificial fifth Kuna argument; transmit the two initialized bytes through the original four-register virtual ABI."
+    ]
+  },
+  {
+    "addr": "0x160b38",
+    "name": "CCanGolfBaseXp::SetCarTime",
+    "symbols": [
+      "_ZN14CCanGolfBaseXp10SetCarTimeER8GolfTime"
+    ],
+    "dependencies": {},
+    "types": [
+      "void*",
+      "void*"
+    ],
+    "return": "void",
+    "source": "abi/golf_base_xp_profile.cpp",
+    "output": "evidence/typed-golf-base-xp-profile/160b38.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-golf-base-xp-profile/batch.assertions",
+    "assertions_sha256": "ef5d8a19734ac4ffb6503b561caf07218238e7a4f4bac87fa1b9641dc95a11f1",
+    "output_sha256": "8f18fd54e9d6cb75c8ee3f519f762feeeb5eedade2ab7c9819f4dc2d941a5e31",
+    "json_output": "evidence/typed-golf-base-xp-profile/batch.json",
+    "json_sha256": "8b3af5f799dd85da8319e8c0d1b909dc9edd244ae068a8e704cbb00b048289f0",
+    "evidence": "evidence/golf-base-xp-profile.asm",
+    "assembly_corrections": [
+      "Rebuild the zeroed eight-byte local buffer and send its first seven bytes; original shared GolfTime layout and stack guard retained."
+    ]
+  },
+  {
+    "addr": "0x160e9e",
+    "name": "CCanGolfBaseXp::Deal_Eps",
+    "symbols": [
+      "_ZN14CCanGolfBaseXp8Deal_EpsEPh"
+    ],
+    "dependencies": {
+      "_Z12GetTickCountv": {
+        "addr": "0xc8034",
+        "name": "GetTickCount()",
+        "symbol": "_Z12GetTickCountv",
+        "types": [],
+        "return": "unsigned int",
+        "member": false,
+        "inferred_kuna_return": "int4"
+      }
+    },
+    "types": [
+      "void*",
+      "unsigned char*"
+    ],
+    "return": "void",
+    "source": "abi/golf_base_xp_profile.cpp",
+    "output": "evidence/typed-golf-base-xp-profile/160e9e.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-golf-base-xp-profile/batch.assertions",
+    "assertions_sha256": "ef5d8a19734ac4ffb6503b561caf07218238e7a4f4bac87fa1b9641dc95a11f1",
+    "output_sha256": "a5e08a2e7c8c5387e29c09cdc7b68058592203eb81cdb3dcbd3e83e038277001",
+    "json_output": "evidence/typed-golf-base-xp-profile/batch.json",
+    "json_sha256": "8b3af5f799dd85da8319e8c0d1b909dc9edd244ae068a8e704cbb00b048289f0",
+    "evidence": "evidence/golf-base-xp-profile.asm",
+    "assembly_corrections": [
+      "Preserve exact field widths, selector branches, unsigned arithmetic and read/write order, including packet/object aliases."
+    ]
+  }
+]

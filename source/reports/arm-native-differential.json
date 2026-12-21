@@ -1,0 +1,28 @@
+{
+  "methods": 18,
+  "bmw_comparisons": 4096,
+  "iap_comparisons": 4608,
+  "comparisons": 8704,
+  "returncode": 0,
+  "stdout": "PASS: native BMWX1 object state and dependency effects match original ARM functions\n",
+  "stderr": "",
+  "scope": "Native BMWX1 constructor, CCan/BMWX1 non-deleting destructors and packet/control methods versus original ARM; all object bytes except relocated vptr, ticks, logs count, callbacks, sleeps, outgoing messages. Dependency hooks replace physical I/O. Also IAP command/status formats and JNI refresh dependency; malformed oversized copies and diagnostic text excluded.",
+  "source_sha256": {
+    "../libcan59.so": "2b2b7f57833299ce909706a4e23549bcfe0f1d106ef3204243a0fc4098e45a84",
+    "../reverse-engineering/recovered/index.json": "7852b78f9e76af7d9d7b2dcdf6b82eb92a8d782e9da8106342f30c7caeda02ac",
+    "../reverse-engineering/scripts/inventory.py": "3e0d6f0f5af8b921d15ee902aed0e13ceb7c4ff3965ee3f6407729552b6c0240",
+    "abi/native_can.cpp": "613327e3eeeb370240ec0918a1390e4f13ffaf4a37111811a7ae54492916407f",
+    "abi/native_can_iap.cpp": "f869ea48b991f7511246f7172932e53f93a5433ca12780eb8c275c661fee9d66",
+    "include/can59/CCan.hpp": "4565531ece7f481b69e92f78d6319d1503e8052990dddf94323a6833465c568f",
+    "include/can59/CCanBMWX1.hpp": "ba6c606fbb18c6aee3f38f90ac2fe1f7fe2f5b93141031d7443979b9b28328b3",
+    "include/can59/NativeState.hpp": "b4e66ce0b3147261f7190efa1cd2327bd5590fe60158a540da6153f0664d8ad2",
+    "include/can59/abi/CCan.hpp": "fd6fc65fc413e86b11ca92f407d78328ef0d83a46e555df35c8cfcd0e1fa79b3",
+    "include/can59/abi/Runtime.hpp": "719a0450b0e628272a36245d42b4b7172c44432c88837d0c9594e49dff26ac1f",
+    "src/CCan.cpp": "4a39b7af79d17e678b45b8de18c895ecee808aeb0bf0cf83eb710f1747460046",
+    "src/CCanBMWX1.cpp": "8182ecdf142b6d631e2f563bf1985bf9093da6202e08e9c169e379260133904d",
+    "tests/support/legacy_symbols.hpp": "122fbb4a0acb8908e20ddf59b02134c6052b84bb9962091f1faf5e5e34926f76",
+    "tools/test_native_can_arm.py": "8332caeb3c4e060883b9dee00bdf01a374b0457cdb66abdb823d05bd39880698",
+    "tools/test_provenance.py": "a3f50e9681685ddcbec00b70afe27d0838b5a59346caf37f287c621e5e9a9ebb",
+    "tools/toolchain.py": "ea525fa4ab4b06c3fc3c2c41c3f3ca70de20e403104288cc658a43c309c50120"
+  }
+}

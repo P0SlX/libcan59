@@ -1,0 +1,33 @@
+{
+  "functions": 73,
+  "linked_base_methods": 4,
+  "cases_per_function": 8192,
+  "event_repeats": 20,
+  "periodic_repeats": 20,
+  "comparisons": 11960320,
+  "recording_dependencies": 24,
+  "reference_call_sites": 249,
+  "globals": 3,
+  "returncode": 0,
+  "stdout": "PASS: key handlers, periodic counters, virtual calls, packets and objects match original ARM\n",
+  "stderr": "",
+  "source_sha256": {
+    "../libcan59.so": "2b2b7f57833299ce909706a4e23549bcfe0f1d106ef3204243a0fc4098e45a84",
+    "../reverse-engineering/recovered/index.json": "7852b78f9e76af7d9d7b2dcdf6b82eb92a8d782e9da8106342f30c7caeda02ac",
+    "../reverse-engineering/scripts/inventory.py": "3e0d6f0f5af8b921d15ee902aed0e13ceb7c4ff3965ee3f6407729552b6c0240",
+    "abi/base_control.cpp": "12eba14c10fefe68e4cb23826737e86d6a5e526e4f84f7a9a89a2d0cc087bfb1",
+    "abi/keys.cpp": "fcff576ff242f03f4fb62ab422ecca99452c771a3c10f603c5623dd976d75c72",
+    "include/can59/NativeState.hpp": "b4e66ce0b3147261f7190efa1cd2327bd5590fe60158a540da6153f0664d8ad2",
+    "include/can59/abi/CCan.hpp": "fd6fc65fc413e86b11ca92f407d78328ef0d83a46e555df35c8cfcd0e1fa79b3",
+    "include/can59/abi/Keys.hpp": "5e5c590e5fe8ca3cb5c3488c4546b7f7ef40fd6e2ee8797fffee53226c5374d6",
+    "include/can59/abi/Runtime.hpp": "719a0450b0e628272a36245d42b4b7172c44432c88837d0c9594e49dff26ac1f",
+    "reports/keys-dependencies.json": "23b7f6d360e9c639eb6ea34e618fd969a83e619d1ae816a4b8496c4b962bb628",
+    "reports/keys-globals.json": "9273c2061ce3540bebad4723fa0648fc98613c893e797843ad2196f53b34c60b",
+    "reports/keys.json": "1d9f64ed074caf766f0075da8d9d0d7091a14716dd1d824a843c564fe4e51c08",
+    "tests/support/legacy_symbols.hpp": "122fbb4a0acb8908e20ddf59b02134c6052b84bb9962091f1faf5e5e34926f76",
+    "tools/test_keys_integrated_arm.py": "57303dc3349bbd7f073ed257f8bf1a4514badec46048a24000a512fc0cf2dfda",
+    "tools/test_provenance.py": "a3f50e9681685ddcbec00b70afe27d0838b5a59346caf37f287c621e5e9a9ebb",
+    "tools/toolchain.py": "ea525fa4ab4b06c3fc3c2c41c3f3ca70de20e403104288cc658a43c309c50120"
+  },
+  "scope": "Every byte-valued key across 32 subtype/state configurations, each with an initial press, seventeen repeats, key-0 release and a fresh press while retaining state. Five periodic handlers execute twenty ticks. The four actual base methods DealLongPressKey, DealVolKey, GetBtInfo and CurrenPower are linked, with the free Bluetooth bridge supplying status to the real getter. Compare full guarded objects, three byte globals, Benz input packet, BYD vtable slot 0x30 calls, defined returns and ordered dependency calls. Original call sites between roots and real base methods remain unmodified; only external recording boundaries are patched. No hardware, Java or vehicle effects execute."
+}

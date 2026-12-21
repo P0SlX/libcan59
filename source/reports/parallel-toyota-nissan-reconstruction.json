@@ -1,0 +1,413 @@
+{
+  "organization": "Three independent child agents for Toyota base, Toyota Rzc and Nissan Rzc, plus parent for common JNI sources, integration and global validation. Reused an idle child for Ford-to-common-reader pipelines and JNI unload; another prepared the next three lots.",
+  "new_functions": 43,
+  "differential_comparisons": 11452416,
+  "suites": 12,
+  "before": {
+    "reconstructed_exports": 10978,
+    "pending": 1151,
+    "percent": 90.51034710198698
+  },
+  "after": {
+    "inventory_functions": 12129,
+    "reconstructed_exports": 11021,
+    "pending": 1108,
+    "differential_verified_functions": 10936,
+    "drop_in_library_ready": false
+  },
+  "reconstructed_function_percent": 90.86486932146096,
+  "current_validation_checks": 168,
+  "validation_ok": true,
+  "unresolved_original_internal_dependencies": 945,
+  "duplicate_strong_definitions": {},
+  "families": {
+    "toyota_profile_exports": {
+      "expected": 54,
+      "supplied": 54,
+      "missing": []
+    },
+    "toyota_jni_exports": {
+      "expected": 14,
+      "supplied": 14,
+      "missing": []
+    },
+    "toyota_rzc_profile_exports": {
+      "expected": 63,
+      "supplied": 63,
+      "missing": []
+    },
+    "toyota_rzc_jni_exports": {
+      "expected": 7,
+      "supplied": 7,
+      "missing": []
+    },
+    "nissan_rzc_profile_exports": {
+      "expected": 56,
+      "supplied": 56,
+      "missing": []
+    },
+    "nissan_rzc_jni_exports": {
+      "expected": 4,
+      "supplied": 4,
+      "missing": []
+    },
+    "car_info_getter_exports": {
+      "expected": 2,
+      "supplied": 2,
+      "missing": []
+    },
+    "jni_unload_exports": {
+      "expected": 2,
+      "supplied": 2,
+      "missing": []
+    }
+  },
+  "entries": [
+    {
+      "addr": "0x11ef4e",
+      "name": "CCanToyota::DealSet",
+      "source": "abi/toyota_profile.cpp",
+      "manifest": "reports/toyota-profile.json"
+    },
+    {
+      "addr": "0x11f27c",
+      "name": "CCanToyota::DealAdaptive",
+      "source": "abi/toyota_profile.cpp",
+      "manifest": "reports/toyota-profile.json"
+    },
+    {
+      "addr": "0x11f3bc",
+      "name": "CCanToyota::DealMediaCrl",
+      "source": "abi/toyota_profile.cpp",
+      "manifest": "reports/toyota-profile.json"
+    },
+    {
+      "addr": "0x11f9f6",
+      "name": "CCanToyota::SaveLang",
+      "source": "abi/toyota_profile.cpp",
+      "manifest": "reports/toyota-profile.json"
+    },
+    {
+      "addr": "0x11fea6",
+      "name": "CCanToyota::GetLang",
+      "source": "abi/toyota_profile.cpp",
+      "manifest": "reports/toyota-profile.json"
+    },
+    {
+      "addr": "0x11feda",
+      "name": "CCanToyota::AirKey",
+      "source": "abi/toyota_profile.cpp",
+      "manifest": "reports/toyota-profile.json"
+    },
+    {
+      "addr": "0x11ff46",
+      "name": "CCanToyota::Timer",
+      "source": "abi/toyota_profile.cpp",
+      "manifest": "reports/toyota-profile.json"
+    },
+    {
+      "addr": "0x11fffe",
+      "name": "CCanToyota::AmpDetect",
+      "source": "abi/toyota_profile.cpp",
+      "manifest": "reports/toyota-profile.json"
+    },
+    {
+      "addr": "0x12003c",
+      "name": "CCanToyota::AmpSend",
+      "source": "abi/toyota_profile.cpp",
+      "manifest": "reports/toyota-profile.json"
+    },
+    {
+      "addr": "0x120078",
+      "name": "CCanToyota::SendConfigData",
+      "source": "abi/toyota_profile.cpp",
+      "manifest": "reports/toyota-profile.json"
+    },
+    {
+      "addr": "0x12043c",
+      "name": "CCanToyota::SetCarType",
+      "source": "abi/toyota_profile.cpp",
+      "manifest": "reports/toyota-profile.json"
+    },
+    {
+      "addr": "0x163f4c",
+      "name": "CCanToyotaRzc::DealPan2Key",
+      "source": "abi/toyota_rzc_profile.cpp",
+      "manifest": "reports/toyota-rzc-profile.json"
+    },
+    {
+      "addr": "0x164050",
+      "name": "CCanToyotaRzc::DealSW2Key",
+      "source": "abi/toyota_rzc_profile.cpp",
+      "manifest": "reports/toyota-rzc-profile.json"
+    },
+    {
+      "addr": "0x16425e",
+      "name": "CCanToyotaRzc::DealSet",
+      "source": "abi/toyota_rzc_profile.cpp",
+      "manifest": "reports/toyota-rzc-profile.json"
+    },
+    {
+      "addr": "0x1643b2",
+      "name": "CCanToyotaRzc::DealAc2Info",
+      "source": "abi/toyota_rzc_profile.cpp",
+      "manifest": "reports/toyota-rzc-profile.json"
+    },
+    {
+      "addr": "0x16496c",
+      "name": "CCanToyotaRzc::DealSysInfo",
+      "source": "abi/toyota_rzc_profile.cpp",
+      "manifest": "reports/toyota-rzc-profile.json"
+    },
+    {
+      "addr": "0x164c48",
+      "name": "CCanToyotaRzc::DealTouchCmd",
+      "source": "abi/toyota_rzc_profile.cpp",
+      "manifest": "reports/toyota-rzc-profile.json"
+    },
+    {
+      "addr": "0x165230",
+      "name": "CCanToyotaRzc::DealInfoRzcUser",
+      "source": "abi/toyota_rzc_profile.cpp",
+      "manifest": "reports/toyota-rzc-profile.json"
+    },
+    {
+      "addr": "0x16524e",
+      "name": "CCanToyotaRzc::DealInfoRzc",
+      "source": "abi/toyota_rzc_profile.cpp",
+      "manifest": "reports/toyota-rzc-profile.json"
+    },
+    {
+      "addr": "0x165a0c",
+      "name": "CCanToyotaRzc::AmpDetect",
+      "source": "abi/toyota_rzc_profile.cpp",
+      "manifest": "reports/toyota-rzc-profile.json"
+    },
+    {
+      "addr": "0x165a4c",
+      "name": "CCanToyotaRzc::AmpSend",
+      "source": "abi/toyota_rzc_profile.cpp",
+      "manifest": "reports/toyota-rzc-profile.json"
+    },
+    {
+      "addr": "0x165b28",
+      "name": "CCanToyotaRzc::SendConfigData",
+      "source": "abi/toyota_rzc_profile.cpp",
+      "manifest": "reports/toyota-rzc-profile.json"
+    },
+    {
+      "addr": "0xfe2fc",
+      "name": "ToyotaRzcGetXdpData",
+      "source": "abi/toyota_rzc_getters.cpp",
+      "manifest": "reports/toyota-rzc-getters.json"
+    },
+    {
+      "addr": "0xfe3bc",
+      "name": "ToyotaRzcGetSetData3",
+      "source": "abi/toyota_rzc_getters.cpp",
+      "manifest": "reports/toyota-rzc-getters.json"
+    },
+    {
+      "addr": "0xfca5c",
+      "name": "ToyotaRzcAirCmd",
+      "source": "abi/toyota_rzc_commands.cpp",
+      "manifest": "reports/toyota-rzc-commands.json"
+    },
+    {
+      "addr": "0x192ec8",
+      "name": "CCanNissanRzc::DealInfoRzc",
+      "source": "abi/nissan_rzc_profile.cpp",
+      "manifest": "reports/nissan-rzc-profile.json"
+    },
+    {
+      "addr": "0x193578",
+      "name": "CCanNissanRzc::DealMode",
+      "source": "abi/nissan_rzc_profile.cpp",
+      "manifest": "reports/nissan-rzc-profile.json"
+    },
+    {
+      "addr": "0x1935c8",
+      "name": "CCanNissanRzc::DealBtKey",
+      "source": "abi/nissan_rzc_profile.cpp",
+      "manifest": "reports/nissan-rzc-profile.json"
+    },
+    {
+      "addr": "0x1937bc",
+      "name": "CCanNissanRzc::DealTimeData",
+      "source": "abi/nissan_rzc_profile.cpp",
+      "manifest": "reports/nissan-rzc-profile.json"
+    },
+    {
+      "addr": "0x193868",
+      "name": "CCanNissanRzc::DealRadioText",
+      "source": "abi/nissan_rzc_profile.cpp",
+      "manifest": "reports/nissan-rzc-profile.json"
+    },
+    {
+      "addr": "0x19399c",
+      "name": "CCanNissanRzc::DealVol",
+      "source": "abi/nissan_rzc_profile.cpp",
+      "manifest": "reports/nissan-rzc-profile.json"
+    },
+    {
+      "addr": "0x1939c6",
+      "name": "CCanNissanRzc::DealCarMode",
+      "source": "abi/nissan_rzc_profile.cpp",
+      "manifest": "reports/nissan-rzc-profile.json"
+    },
+    {
+      "addr": "0x193a3a",
+      "name": "CCanNissanRzc::DealEraGlonass",
+      "source": "abi/nissan_rzc_profile.cpp",
+      "manifest": "reports/nissan-rzc-profile.json"
+    },
+    {
+      "addr": "0x193bc2",
+      "name": "CCanNissanRzc::DealInfoRzcUser",
+      "source": "abi/nissan_rzc_profile.cpp",
+      "manifest": "reports/nissan-rzc-profile.json"
+    },
+    {
+      "addr": "0x193cac",
+      "name": "CCanNissanRzc::SendCameraKey",
+      "source": "abi/nissan_rzc_profile.cpp",
+      "manifest": "reports/nissan-rzc-profile.json"
+    },
+    {
+      "addr": "0x19425a",
+      "name": "CCanNissanRzc::AmpConfigTask",
+      "source": "abi/nissan_rzc_profile.cpp",
+      "manifest": "reports/nissan-rzc-profile.json"
+    },
+    {
+      "addr": "0x1945fa",
+      "name": "CCanNissanRzc::AirKey",
+      "source": "abi/nissan_rzc_profile.cpp",
+      "manifest": "reports/nissan-rzc-profile.json"
+    },
+    {
+      "addr": "0xf9728",
+      "name": "NissanRzcAirKey",
+      "source": "abi/nissan_rzc_jni.cpp",
+      "manifest": "reports/nissan-rzc-jni.json"
+    },
+    {
+      "addr": "0x11ae38",
+      "name": "NissanRzcGetMeterInfo",
+      "source": "abi/nissan_rzc_jni.cpp",
+      "manifest": "reports/nissan-rzc-jni.json"
+    },
+    {
+      "addr": "0xe4a98",
+      "name": "GetCarInfo",
+      "source": "abi/car_info_getters.cpp",
+      "manifest": "reports/car-info-getters.json"
+    },
+    {
+      "addr": "0xe4fa8",
+      "name": "GetCarInfoAidl",
+      "source": "abi/car_info_getters.cpp",
+      "manifest": "reports/car-info-getters.json"
+    },
+    {
+      "addr": "0xc44b8",
+      "name": "JNI_OnUnLoad",
+      "source": "abi/jni_unload.cpp",
+      "manifest": "reports/jni-unload.json"
+    },
+    {
+      "addr": "0xcabc0",
+      "name": "CanJniFuncUnRegister",
+      "source": "abi/jni_unload.cpp",
+      "manifest": "reports/jni-unload.json"
+    }
+  ],
+  "evidence": [
+    {
+      "report": "reports/arm-toyota-profile-differential.json",
+      "comparisons": 2433024,
+      "executed_test": "tools/test_toyota_profile_arm.py",
+      "strict_provenance_valid": true,
+      "sha256": "ffc7f1cbd5a75677c8ce4f5d619c116bd4cac8109555918497edf047c1db7089"
+    },
+    {
+      "report": "reports/arm-toyota-profile-integrated-differential.json",
+      "comparisons": 393216,
+      "executed_test": "tools/test_toyota_profile_integrated_arm.py",
+      "strict_provenance_valid": true,
+      "sha256": "7f0732fdffb18deea35d6aba929b56e3c0f7fc6bf9bb3455486e25dd4d783792"
+    },
+    {
+      "report": "reports/arm-toyota-rzc-profile-differential.json",
+      "comparisons": 2433024,
+      "executed_test": "tools/test_toyota_rzc_profile_arm.py",
+      "strict_provenance_valid": true,
+      "sha256": "bdabedfce829ec553b6f9c089e3f14dc8c0028a9f97affd4135b717edafab91c"
+    },
+    {
+      "report": "reports/arm-toyota-rzc-getters-differential.json",
+      "comparisons": 98304,
+      "executed_test": "tools/test_toyota_rzc_getters_arm.py",
+      "strict_provenance_valid": true,
+      "sha256": "c30b7ad22c99af65a63c4aaccb692c96bcead8e21a091ae913dc8d89a8f3a857"
+    },
+    {
+      "report": "reports/arm-toyota-rzc-commands-integrated-differential.json",
+      "comparisons": 196608,
+      "executed_test": "tools/test_toyota_rzc_commands_integrated_arm.py",
+      "strict_provenance_valid": true,
+      "sha256": "576e1ac5a40435c0b8d6a7e87e13a30683848912dab1bbab74d7e44eb7920ad1"
+    },
+    {
+      "report": "reports/arm-toyota-rzc-profile-integrated-differential.json",
+      "comparisons": 786432,
+      "executed_test": "tools/test_toyota_rzc_profile_integrated_arm.py",
+      "strict_provenance_valid": true,
+      "sha256": "1bb606fe74000e11cc899bd108e8f29273d1790dab14c17d4ae0476c71371846"
+    },
+    {
+      "report": "reports/arm-nissan-rzc-profile-differential.json",
+      "comparisons": 2654208,
+      "executed_test": "tools/test_nissan_rzc_profile_arm.py",
+      "strict_provenance_valid": true,
+      "sha256": "5c48177a632cc02bf42be33aba3759fe22e93f87c2d5d2e75bb4726e11b4b7c1"
+    },
+    {
+      "report": "reports/arm-nissan-rzc-jni-integrated-differential.json",
+      "comparisons": 589824,
+      "executed_test": "tools/test_nissan_rzc_jni_integrated_arm.py",
+      "strict_provenance_valid": true,
+      "sha256": "cabf856df0e6b2d06fb7b20c5441ade56135ed86a7e2a87255403ab4a973e019"
+    },
+    {
+      "report": "reports/arm-nissan-rzc-profile-integrated-differential.json",
+      "comparisons": 786432,
+      "executed_test": "tools/test_nissan_rzc_profile_integrated_arm.py",
+      "strict_provenance_valid": true,
+      "sha256": "962a8d62f638124300ca6e38869586f4c4dff97e434de46ade3887472df3e939"
+    },
+    {
+      "report": "reports/arm-car-info-getters-differential.json",
+      "comparisons": 196608,
+      "executed_test": "tools/test_car_info_getters_arm.py",
+      "strict_provenance_valid": true,
+      "sha256": "dfb761e1eac2f8f18cd3129e1d3044e9222a1416941f358fc339ca623909adb2"
+    },
+    {
+      "report": "reports/arm-car-info-ford-integrated-differential.json",
+      "comparisons": 786432,
+      "executed_test": "tools/test_car_info_ford_integrated_arm.py",
+      "strict_provenance_valid": true,
+      "sha256": "f6bf4763cabb9b8f7a7e3fe3d226c9019a8c6fd17ff462b116c89a99196c2465"
+    },
+    {
+      "report": "reports/arm-jni-unload-differential.json",
+      "comparisons": 98304,
+      "executed_test": "tools/test_jni_unload_arm.py",
+      "strict_provenance_valid": true,
+      "sha256": "c4ca406fa8632f1acd4e9a78d26bcad99d9f7e9c672d59d3dfa9f7df0ede5af1"
+    }
+  ],
+  "next_parallel_inventory": "reports/next-parallel-profiles.json",
+  "scope": "Functional source reconstruction and ARM32 compile/symbol checks against the original library. Differential comparisons cover initialized bounded inputs and documented callbacks; they do not claim universal equivalence, Android VM or hardware validation. Percentage counts functions in the unchanged12129-entry inventory, not remaining engineering effort. Full replacement still pending."
+}

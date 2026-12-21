@@ -1,0 +1,796 @@
+[
+  {
+    "addr": "0xc9f18",
+    "name": "CCanVolkswagen::DealCarInfo",
+    "symbols": [
+      "_ZN14CCanVolkswagen11DealCarInfoEPhh"
+    ],
+    "dependencies": {
+      "_ZN10CCanHanler10GetFsCanTpEv": {
+        "addr": "0xc7e16",
+        "name": "CCanHanler::GetFsCanTp()",
+        "symbol": "_ZN10CCanHanler10GetFsCanTpEv",
+        "types": [],
+        "return": "unsigned int",
+        "member": false,
+        "inferred_kuna_return": "void"
+      },
+      "_ZN4CCan7GotoWinEi": {
+        "addr": "0xc48d0",
+        "name": "CCan::GotoWin(int)",
+        "symbol": "_ZN4CCan7GotoWinEi",
+        "types": [
+          "void*",
+          "int"
+        ],
+        "return": "unsigned int",
+        "member": true,
+        "inferred_kuna_return": "unsigned int"
+      }
+    },
+    "types": [
+      "void*",
+      "unsigned char*",
+      "unsigned char"
+    ],
+    "return": "void",
+    "source": "abi/vehicle_info.cpp",
+    "output": "evidence/typed-vehicle-info/c9f18.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-vehicle-info/batch.assertions",
+    "assertions_sha256": "36db91bed92e082984b13d0b3c66cc8463d30861ff1b917b30f8d922ec28ada3",
+    "output_sha256": "10b247ee6a878e1221a15936048762ceb2fc5047748cd2286bb6d83fa77704aa",
+    "json_output": "evidence/typed-vehicle-info/batch.json",
+    "json_sha256": "475a67a7882e52583c4ad739a7af80f39db50223ef305c81ea5d6c53f9310ed7"
+  },
+  {
+    "addr": "0x11d0f8",
+    "name": "CCanGolfBase::DealCarInfo",
+    "symbols": [
+      "_ZN12CCanGolfBase11DealCarInfoEPh"
+    ],
+    "dependencies": {
+      "_Z12GetTickCountv": {
+        "addr": "0xc8034",
+        "name": "GetTickCount()",
+        "symbol": "_Z12GetTickCountv",
+        "types": [],
+        "return": "unsigned int",
+        "member": false,
+        "inferred_kuna_return": "int4"
+      },
+      "_Z13Can_IsCamModev": {
+        "addr": "0xc8be0",
+        "name": "Can_IsCamMode()",
+        "symbol": "_Z13Can_IsCamModev",
+        "types": [],
+        "return": "unsigned int",
+        "member": false,
+        "inferred_kuna_return": "unsigned int"
+      },
+      "_Z16Can_IsAvmCamModev": {
+        "addr": "0xc8bf8",
+        "name": "Can_IsAvmCamMode()",
+        "symbol": "_Z16Can_IsAvmCamModev",
+        "types": [],
+        "return": "unsigned int",
+        "member": false,
+        "inferred_kuna_return": "unsigned int"
+      }
+    },
+    "types": [
+      "void*",
+      "unsigned char*"
+    ],
+    "return": "void",
+    "source": "abi/vehicle_info.cpp",
+    "output": "evidence/typed-vehicle-info/11d0f8.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-vehicle-info/batch.assertions",
+    "assertions_sha256": "36db91bed92e082984b13d0b3c66cc8463d30861ff1b917b30f8d922ec28ada3",
+    "output_sha256": "953fb4c0c1391dd01834b2a7a36cca07241aa22c7b2565f0031cebd308702a6f",
+    "json_output": "evidence/typed-vehicle-info/batch.json",
+    "json_sha256": "475a67a7882e52583c4ad739a7af80f39db50223ef305c81ea5d6c53f9310ed7"
+  },
+  {
+    "addr": "0x11f218",
+    "name": "CCanToyota::DealCarInfo",
+    "symbols": [
+      "_ZN10CCanToyota11DealCarInfoEPh"
+    ],
+    "dependencies": {
+      "_Z17Can_UpdateOutTempv": {
+        "addr": "0xc8bd4",
+        "name": "Can_UpdateOutTemp()",
+        "symbol": "_Z17Can_UpdateOutTempv",
+        "types": [],
+        "return": "unsigned int",
+        "member": false,
+        "inferred_kuna_return": "unsigned int"
+      }
+    },
+    "types": [
+      "void*",
+      "unsigned char*"
+    ],
+    "return": "void",
+    "source": "abi/vehicle_info.cpp",
+    "output": "evidence/typed-vehicle-info/11f218.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-vehicle-info/batch.assertions",
+    "assertions_sha256": "36db91bed92e082984b13d0b3c66cc8463d30861ff1b917b30f8d922ec28ada3",
+    "output_sha256": "54764d3b5ac1fd9e8dcb1801a3920788065d329fc8c151572532af0c93d88fec",
+    "json_output": "evidence/typed-vehicle-info/batch.json",
+    "json_sha256": "475a67a7882e52583c4ad739a7af80f39db50223ef305c81ea5d6c53f9310ed7"
+  },
+  {
+    "addr": "0x126590",
+    "name": "CCanSailWc::DealCarInfo",
+    "symbols": [
+      "_ZN10CCanSailWc11DealCarInfoEPh"
+    ],
+    "dependencies": {
+      "_ZN10CCanSailWc9DealSWKeyEhh": {
+        "addr": "0x126524",
+        "name": "CCanSailWc::DealSWKey(unsigned char, unsigned char)",
+        "symbol": "_ZN10CCanSailWc9DealSWKeyEhh",
+        "types": [
+          "void*",
+          "unsigned char",
+          "unsigned char"
+        ],
+        "return": "void",
+        "member": true,
+        "inferred_kuna_return": "void"
+      }
+    },
+    "types": [
+      "void*",
+      "unsigned char*"
+    ],
+    "return": "void",
+    "source": "abi/vehicle_info.cpp",
+    "output": "evidence/typed-vehicle-info/126590.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-vehicle-info/batch.assertions",
+    "assertions_sha256": "36db91bed92e082984b13d0b3c66cc8463d30861ff1b917b30f8d922ec28ada3",
+    "output_sha256": "1981c5c613c7963d0bd79bb184f836048dabf51b8ff756a1663671398725187b",
+    "json_output": "evidence/typed-vehicle-info/batch.json",
+    "json_sha256": "475a67a7882e52583c4ad739a7af80f39db50223ef305c81ea5d6c53f9310ed7"
+  },
+  {
+    "addr": "0x12e144",
+    "name": "CCanCrosstour14::DealCarInfo",
+    "symbols": [
+      "_ZN15CCanCrosstour1411DealCarInfoEPh"
+    ],
+    "dependencies": {
+      "_ZN4CCan10HandleDoorEv": {
+        "addr": "0xc553a",
+        "name": "CCan::HandleDoor()",
+        "symbol": "_ZN4CCan10HandleDoorEv",
+        "types": [
+          "void*"
+        ],
+        "return": "unsigned int",
+        "member": true,
+        "inferred_kuna_return": "unsigned int"
+      }
+    },
+    "types": [
+      "void*",
+      "unsigned char*"
+    ],
+    "return": "void",
+    "source": "abi/vehicle_info.cpp",
+    "output": "evidence/typed-vehicle-info/12e144.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-vehicle-info/batch.assertions",
+    "assertions_sha256": "36db91bed92e082984b13d0b3c66cc8463d30861ff1b917b30f8d922ec28ada3",
+    "output_sha256": "c69036a60c36b2ccac5221661ea8d75f77f23a28b0b031368152ca1c50eb433f",
+    "json_output": "evidence/typed-vehicle-info/batch.json",
+    "json_sha256": "475a67a7882e52583c4ad739a7af80f39db50223ef305c81ea5d6c53f9310ed7"
+  },
+  {
+    "addr": "0x13dde4",
+    "name": "CCanOldFiesta::GetInfoText",
+    "symbols": [
+      "_ZN13CCanOldFiesta11GetInfoTextEh"
+    ],
+    "dependencies": {},
+    "types": [
+      "void*",
+      "unsigned char"
+    ],
+    "return": "unsigned int",
+    "source": "abi/vehicle_info.cpp",
+    "output": "evidence/typed-vehicle-info/13dde4.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-vehicle-info/batch.assertions",
+    "assertions_sha256": "36db91bed92e082984b13d0b3c66cc8463d30861ff1b917b30f8d922ec28ada3",
+    "output_sha256": "4d82dc741315a4e3dc32a1067a63a7804b9d470833a82357aaa277467f4ceee5",
+    "json_output": "evidence/typed-vehicle-info/batch.json",
+    "json_sha256": "475a67a7882e52583c4ad739a7af80f39db50223ef305c81ea5d6c53f9310ed7"
+  },
+  {
+    "addr": "0x13dfc4",
+    "name": "CCanOldFiesta::DealCarInfo",
+    "symbols": [
+      "_ZN13CCanOldFiesta11DealCarInfoEPh"
+    ],
+    "dependencies": {
+      "_ZN13CCanOldFiesta11GetInfoTextEh": {
+        "addr": "0x13dde4",
+        "name": "CCanOldFiesta::GetInfoText(unsigned char)",
+        "symbol": "_ZN13CCanOldFiesta11GetInfoTextEh",
+        "types": [
+          "void*",
+          "unsigned char"
+        ],
+        "return": "unsigned int",
+        "member": true,
+        "inferred_kuna_return": "unsigned int"
+      },
+      "_ZN4CCan7GotoWinEi": {
+        "addr": "0xc48d0",
+        "name": "CCan::GotoWin(int)",
+        "symbol": "_ZN4CCan7GotoWinEi",
+        "types": [
+          "void*",
+          "int"
+        ],
+        "return": "unsigned int",
+        "member": true,
+        "inferred_kuna_return": "unsigned int"
+      }
+    },
+    "types": [
+      "void*",
+      "unsigned char*"
+    ],
+    "return": "void",
+    "source": "abi/vehicle_info.cpp",
+    "output": "evidence/typed-vehicle-info/13dfc4.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-vehicle-info/batch.assertions",
+    "assertions_sha256": "36db91bed92e082984b13d0b3c66cc8463d30861ff1b917b30f8d922ec28ada3",
+    "output_sha256": "44dbe197e87270430c1f16f0b67d2af00e9a4d02a0c6a9d6eae904f59fbe40e0",
+    "json_output": "evidence/typed-vehicle-info/batch.json",
+    "json_sha256": "475a67a7882e52583c4ad739a7af80f39db50223ef305c81ea5d6c53f9310ed7"
+  },
+  {
+    "addr": "0x14a15c",
+    "name": "CCanCS75::DealCarInfo1",
+    "symbols": [
+      "_ZN8CCanCS7512DealCarInfo1EPh"
+    ],
+    "dependencies": {
+      "_ZN4CCan7GotoWinEi": {
+        "addr": "0xc48d0",
+        "name": "CCan::GotoWin(int)",
+        "symbol": "_ZN4CCan7GotoWinEi",
+        "types": [
+          "void*",
+          "int"
+        ],
+        "return": "unsigned int",
+        "member": true,
+        "inferred_kuna_return": "unsigned int"
+      },
+      "_ZNK4CCan13GetCanSubTypeEv": {
+        "addr": "0xc48ca",
+        "name": "CCan::GetCanSubType() const",
+        "symbol": "_ZNK4CCan13GetCanSubTypeEv",
+        "types": [
+          "void*"
+        ],
+        "return": "unsigned int",
+        "member": true,
+        "inferred_kuna_return": "unsigned int"
+      }
+    },
+    "types": [
+      "void*",
+      "unsigned char*"
+    ],
+    "return": "void",
+    "source": "abi/vehicle_info.cpp",
+    "output": "evidence/typed-vehicle-info/14a15c.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-vehicle-info/batch.assertions",
+    "assertions_sha256": "36db91bed92e082984b13d0b3c66cc8463d30861ff1b917b30f8d922ec28ada3",
+    "output_sha256": "8344fed15e070b68f88568c85a316d503a61e5e5fbc0a459b75a941c8bafbc2e",
+    "json_output": "evidence/typed-vehicle-info/batch.json",
+    "json_sha256": "475a67a7882e52583c4ad739a7af80f39db50223ef305c81ea5d6c53f9310ed7"
+  },
+  {
+    "addr": "0x154f54",
+    "name": "CCanBaicEC180::DealCarInfo",
+    "symbols": [
+      "_ZN13CCanBaicEC18011DealCarInfoEPh"
+    ],
+    "dependencies": {
+      "_ZNK4CCan13GetCanSubTypeEv": {
+        "addr": "0xc48ca",
+        "name": "CCan::GetCanSubType() const",
+        "symbol": "_ZNK4CCan13GetCanSubTypeEv",
+        "types": [
+          "void*"
+        ],
+        "return": "unsigned int",
+        "member": true,
+        "inferred_kuna_return": "unsigned int"
+      }
+    },
+    "types": [
+      "void*",
+      "unsigned char*"
+    ],
+    "return": "void",
+    "source": "abi/vehicle_info.cpp",
+    "output": "evidence/typed-vehicle-info/154f54.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-vehicle-info/batch.assertions",
+    "assertions_sha256": "36db91bed92e082984b13d0b3c66cc8463d30861ff1b917b30f8d922ec28ada3",
+    "output_sha256": "87b39a2da760069a4fd4860a8d05e9efe7b11ca09b0262c6d003394fe37adb09",
+    "json_output": "evidence/typed-vehicle-info/batch.json",
+    "json_sha256": "475a67a7882e52583c4ad739a7af80f39db50223ef305c81ea5d6c53f9310ed7"
+  },
+  {
+    "addr": "0x1677f4",
+    "name": "CCanQorosBnr::DealCarInfo1",
+    "symbols": [
+      "_ZN12CCanQorosBnr12DealCarInfo1EPh"
+    ],
+    "dependencies": {},
+    "types": [
+      "void*",
+      "unsigned char*"
+    ],
+    "return": "void",
+    "source": "abi/vehicle_info.cpp",
+    "output": "evidence/typed-vehicle-info/1677f4.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-vehicle-info/batch.assertions",
+    "assertions_sha256": "36db91bed92e082984b13d0b3c66cc8463d30861ff1b917b30f8d922ec28ada3",
+    "output_sha256": "53639f59d08e40fa76c4c647660a640111a1a556de9f5641edffcd2c9883765c",
+    "json_output": "evidence/typed-vehicle-info/batch.json",
+    "json_sha256": "475a67a7882e52583c4ad739a7af80f39db50223ef305c81ea5d6c53f9310ed7"
+  },
+  {
+    "addr": "0x16cdc0",
+    "name": "CCanGolfWc::DealCarInfo1",
+    "symbols": [
+      "_ZN10CCanGolfWc12DealCarInfo1EPh"
+    ],
+    "dependencies": {
+      "_ZN4CCan7GotoWinEi": {
+        "addr": "0xc48d0",
+        "name": "CCan::GotoWin(int)",
+        "symbol": "_ZN4CCan7GotoWinEi",
+        "types": [
+          "void*",
+          "int"
+        ],
+        "return": "unsigned int",
+        "member": true,
+        "inferred_kuna_return": "unsigned int"
+      }
+    },
+    "types": [
+      "void*",
+      "unsigned char*"
+    ],
+    "return": "void",
+    "source": "abi/vehicle_info.cpp",
+    "output": "evidence/typed-vehicle-info/16cdc0.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-vehicle-info/batch.assertions",
+    "assertions_sha256": "36db91bed92e082984b13d0b3c66cc8463d30861ff1b917b30f8d922ec28ada3",
+    "output_sha256": "d41e3a52ca227f72bf26ed141ff476896570a704f99a5dce9430c91ae71991c6",
+    "json_output": "evidence/typed-vehicle-info/batch.json",
+    "json_sha256": "475a67a7882e52583c4ad739a7af80f39db50223ef305c81ea5d6c53f9310ed7"
+  },
+  {
+    "addr": "0x16f240",
+    "name": "CCanVwWc::DealCarInfo1",
+    "symbols": [
+      "_ZN8CCanVwWc12DealCarInfo1EPh"
+    ],
+    "dependencies": {
+      "_ZN4CCan7GotoWinEi": {
+        "addr": "0xc48d0",
+        "name": "CCan::GotoWin(int)",
+        "symbol": "_ZN4CCan7GotoWinEi",
+        "types": [
+          "void*",
+          "int"
+        ],
+        "return": "unsigned int",
+        "member": true,
+        "inferred_kuna_return": "unsigned int"
+      }
+    },
+    "types": [
+      "void*",
+      "unsigned char*"
+    ],
+    "return": "void",
+    "source": "abi/vehicle_info.cpp",
+    "output": "evidence/typed-vehicle-info/16f240.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-vehicle-info/batch.assertions",
+    "assertions_sha256": "36db91bed92e082984b13d0b3c66cc8463d30861ff1b917b30f8d922ec28ada3",
+    "output_sha256": "c8837539d671d63625b1231001a7d77662032d96ff2cf4f5e89f83a79b46f448",
+    "json_output": "evidence/typed-vehicle-info/batch.json",
+    "json_sha256": "475a67a7882e52583c4ad739a7af80f39db50223ef305c81ea5d6c53f9310ed7"
+  },
+  {
+    "addr": "0x178996",
+    "name": "CCanGmWc::DealCarInfo1",
+    "symbols": [
+      "_ZN8CCanGmWc12DealCarInfo1EPh"
+    ],
+    "dependencies": {},
+    "types": [
+      "void*",
+      "unsigned char*"
+    ],
+    "return": "void",
+    "source": "abi/vehicle_info.cpp",
+    "output": "evidence/typed-vehicle-info/178996.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-vehicle-info/batch.assertions",
+    "assertions_sha256": "36db91bed92e082984b13d0b3c66cc8463d30861ff1b917b30f8d922ec28ada3",
+    "output_sha256": "7c67f7140eefa1dd0c316c8050f7af706491a11170116a7826dc2f05d330bc41",
+    "json_output": "evidence/typed-vehicle-info/batch.json",
+    "json_sha256": "475a67a7882e52583c4ad739a7af80f39db50223ef305c81ea5d6c53f9310ed7"
+  },
+  {
+    "addr": "0x185d08",
+    "name": "CCanCrownWc::DealCarInfo",
+    "symbols": [
+      "_ZN11CCanCrownWc11DealCarInfoEPh"
+    ],
+    "dependencies": {
+      "_Z12GetTickCountv": {
+        "addr": "0xc8034",
+        "name": "GetTickCount()",
+        "symbol": "_Z12GetTickCountv",
+        "types": [],
+        "return": "unsigned int",
+        "member": false,
+        "inferred_kuna_return": "int4"
+      },
+      "_ZN4CCan7GotoWinEi": {
+        "addr": "0xc48d0",
+        "name": "CCan::GotoWin(int)",
+        "symbol": "_ZN4CCan7GotoWinEi",
+        "types": [
+          "void*",
+          "int"
+        ],
+        "return": "unsigned int",
+        "member": true,
+        "inferred_kuna_return": "unsigned int"
+      }
+    },
+    "types": [
+      "void*",
+      "unsigned char*"
+    ],
+    "return": "void",
+    "source": "abi/vehicle_info.cpp",
+    "output": "evidence/typed-vehicle-info/185d08.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-vehicle-info/batch.assertions",
+    "assertions_sha256": "36db91bed92e082984b13d0b3c66cc8463d30861ff1b917b30f8d922ec28ada3",
+    "output_sha256": "ede5e410b69661a5ca7eca812c61e798933518d5c35999c424c77d5efe2c1e70",
+    "json_output": "evidence/typed-vehicle-info/batch.json",
+    "json_sha256": "475a67a7882e52583c4ad739a7af80f39db50223ef305c81ea5d6c53f9310ed7"
+  },
+  {
+    "addr": "0x1991e6",
+    "name": "CCanGM_Rzc::DealCarInfo1",
+    "symbols": [
+      "_ZN10CCanGM_Rzc12DealCarInfo1EPh"
+    ],
+    "dependencies": {
+      "_ZN10CCanHanler10GetFsCanTpEv": {
+        "addr": "0xc7e16",
+        "name": "CCanHanler::GetFsCanTp()",
+        "symbol": "_ZN10CCanHanler10GetFsCanTpEv",
+        "types": [],
+        "return": "unsigned int",
+        "member": false,
+        "inferred_kuna_return": "void"
+      }
+    },
+    "types": [
+      "void*",
+      "unsigned char*"
+    ],
+    "return": "void",
+    "source": "abi/vehicle_info.cpp",
+    "output": "evidence/typed-vehicle-info/1991e6.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-vehicle-info/batch.assertions",
+    "assertions_sha256": "36db91bed92e082984b13d0b3c66cc8463d30861ff1b917b30f8d922ec28ada3",
+    "output_sha256": "99d0f87c33d501d470b73712ebd3cde36c4225b526798399423309d5395df3ba",
+    "json_output": "evidence/typed-vehicle-info/batch.json",
+    "json_sha256": "475a67a7882e52583c4ad739a7af80f39db50223ef305c81ea5d6c53f9310ed7"
+  },
+  {
+    "addr": "0x19ac84",
+    "name": "CCanBencRzc::DealCarInfo",
+    "symbols": [
+      "_ZN11CCanBencRzc11DealCarInfoEPh"
+    ],
+    "dependencies": {
+      "_ZN4CCan7GotoWinEi": {
+        "addr": "0xc48d0",
+        "name": "CCan::GotoWin(int)",
+        "symbol": "_ZN4CCan7GotoWinEi",
+        "types": [
+          "void*",
+          "int"
+        ],
+        "return": "unsigned int",
+        "member": true,
+        "inferred_kuna_return": "unsigned int"
+      }
+    },
+    "types": [
+      "void*",
+      "unsigned char*"
+    ],
+    "return": "void",
+    "source": "abi/vehicle_info.cpp",
+    "output": "evidence/typed-vehicle-info/19ac84.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-vehicle-info/batch.assertions",
+    "assertions_sha256": "36db91bed92e082984b13d0b3c66cc8463d30861ff1b917b30f8d922ec28ada3",
+    "output_sha256": "dfca1f67023ecf0c59fbb0298e88b6a52c3108eceda7ae4dfff1f8132c0d48da",
+    "json_output": "evidence/typed-vehicle-info/batch.json",
+    "json_sha256": "475a67a7882e52583c4ad739a7af80f39db50223ef305c81ea5d6c53f9310ed7"
+  },
+  {
+    "addr": "0x1a4ed0",
+    "name": "CCanSitechDevCw::DealCarInfo",
+    "symbols": [
+      "_ZN15CCanSitechDevCw11DealCarInfoEPh"
+    ],
+    "dependencies": {},
+    "types": [
+      "void*",
+      "unsigned char*"
+    ],
+    "return": "void",
+    "source": "abi/vehicle_info.cpp",
+    "output": "evidence/typed-vehicle-info/1a4ed0.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-vehicle-info/batch.assertions",
+    "assertions_sha256": "36db91bed92e082984b13d0b3c66cc8463d30861ff1b917b30f8d922ec28ada3",
+    "output_sha256": "6c5efa445e8f8d7eed603bdac15ba84307a14b985bdecb2c5d64ea7c8f94502a",
+    "json_output": "evidence/typed-vehicle-info/batch.json",
+    "json_sha256": "475a67a7882e52583c4ad739a7af80f39db50223ef305c81ea5d6c53f9310ed7"
+  },
+  {
+    "addr": "0x1acb14",
+    "name": "CCanMZD_Rzc::DealCarInfo",
+    "symbols": [
+      "_ZN11CCanMZD_Rzc11DealCarInfoEPh"
+    ],
+    "dependencies": {},
+    "types": [
+      "void*",
+      "unsigned char*"
+    ],
+    "return": "void",
+    "source": "abi/vehicle_info.cpp",
+    "output": "evidence/typed-vehicle-info/1acb14.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-vehicle-info/batch.assertions",
+    "assertions_sha256": "36db91bed92e082984b13d0b3c66cc8463d30861ff1b917b30f8d922ec28ada3",
+    "output_sha256": "5e920e2d9b4e671cb3c7e18e5db665b95cd05f6ba6d6b58f177db8938b2ce906",
+    "json_output": "evidence/typed-vehicle-info/batch.json",
+    "json_sha256": "475a67a7882e52583c4ad739a7af80f39db50223ef305c81ea5d6c53f9310ed7"
+  },
+  {
+    "addr": "0x1b19be",
+    "name": "CCanChanAOd::DealCarInfo1",
+    "symbols": [
+      "_ZN11CCanChanAOd12DealCarInfo1EPh"
+    ],
+    "dependencies": {},
+    "types": [
+      "void*",
+      "unsigned char*"
+    ],
+    "return": "void",
+    "source": "abi/vehicle_info.cpp",
+    "output": "evidence/typed-vehicle-info/1b19be.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-vehicle-info/batch.assertions",
+    "assertions_sha256": "36db91bed92e082984b13d0b3c66cc8463d30861ff1b917b30f8d922ec28ada3",
+    "output_sha256": "61117061898766fccc8790f36ff8026aacbc0b7158db2b7bd9e34d93241d5ec8",
+    "json_output": "evidence/typed-vehicle-info/batch.json",
+    "json_sha256": "475a67a7882e52583c4ad739a7af80f39db50223ef305c81ea5d6c53f9310ed7"
+  },
+  {
+    "addr": "0x1b46a8",
+    "name": "CCanLexusH_ZMYT::DealCarInfo",
+    "symbols": [
+      "_ZN15CCanLexusH_ZMYT11DealCarInfoEPh"
+    ],
+    "dependencies": {},
+    "types": [
+      "void*",
+      "unsigned char*"
+    ],
+    "return": "void",
+    "source": "abi/vehicle_info.cpp",
+    "output": "evidence/typed-vehicle-info/1b46a8.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-vehicle-info/batch.assertions",
+    "assertions_sha256": "36db91bed92e082984b13d0b3c66cc8463d30861ff1b917b30f8d922ec28ada3",
+    "output_sha256": "f27c1452a80b59e51bbde7c1881c55aeb28cb61dd30283b34c125fe5efa09c0f",
+    "json_output": "evidence/typed-vehicle-info/batch.json",
+    "json_sha256": "475a67a7882e52583c4ad739a7af80f39db50223ef305c81ea5d6c53f9310ed7"
+  },
+  {
+    "addr": "0x1bd578",
+    "name": "CCanAudiRzc::DealCarInfo",
+    "symbols": [
+      "_ZN11CCanAudiRzc11DealCarInfoEPh"
+    ],
+    "dependencies": {
+      "_ZN4CCan7GotoWinEi": {
+        "addr": "0xc48d0",
+        "name": "CCan::GotoWin(int)",
+        "symbol": "_ZN4CCan7GotoWinEi",
+        "types": [
+          "void*",
+          "int"
+        ],
+        "return": "unsigned int",
+        "member": true,
+        "inferred_kuna_return": "unsigned int"
+      }
+    },
+    "types": [
+      "void*",
+      "unsigned char*"
+    ],
+    "return": "void",
+    "source": "abi/vehicle_info.cpp",
+    "output": "evidence/typed-vehicle-info/1bd578.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-vehicle-info/batch.assertions",
+    "assertions_sha256": "36db91bed92e082984b13d0b3c66cc8463d30861ff1b917b30f8d922ec28ada3",
+    "output_sha256": "4ee8ef19e3f773777891dae7f1b6e38960643ae088bede43764ac003d3027a2b",
+    "json_output": "evidence/typed-vehicle-info/batch.json",
+    "json_sha256": "475a67a7882e52583c4ad739a7af80f39db50223ef305c81ea5d6c53f9310ed7"
+  },
+  {
+    "addr": "0x1c06e4",
+    "name": "CCanCrownhWc::DealCarInfo",
+    "symbols": [
+      "_ZN12CCanCrownhWc11DealCarInfoEPh"
+    ],
+    "dependencies": {
+      "_Z12GetTickCountv": {
+        "addr": "0xc8034",
+        "name": "GetTickCount()",
+        "symbol": "_Z12GetTickCountv",
+        "types": [],
+        "return": "unsigned int",
+        "member": false,
+        "inferred_kuna_return": "int4"
+      },
+      "_ZN4CCan7GotoWinEi": {
+        "addr": "0xc48d0",
+        "name": "CCan::GotoWin(int)",
+        "symbol": "_ZN4CCan7GotoWinEi",
+        "types": [
+          "void*",
+          "int"
+        ],
+        "return": "unsigned int",
+        "member": true,
+        "inferred_kuna_return": "unsigned int"
+      }
+    },
+    "types": [
+      "void*",
+      "unsigned char*"
+    ],
+    "return": "void",
+    "source": "abi/vehicle_info.cpp",
+    "output": "evidence/typed-vehicle-info/1c06e4.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-vehicle-info/batch.assertions",
+    "assertions_sha256": "36db91bed92e082984b13d0b3c66cc8463d30861ff1b917b30f8d922ec28ada3",
+    "output_sha256": "a30b0f6ba4903e28a966741e32e57d121309d0917513373ab436f70844f2289c",
+    "json_output": "evidence/typed-vehicle-info/batch.json",
+    "json_sha256": "475a67a7882e52583c4ad739a7af80f39db50223ef305c81ea5d6c53f9310ed7"
+  },
+  {
+    "addr": "0x1e7120",
+    "name": "CCanBaicEleOd::DealCarInfo",
+    "symbols": [
+      "_ZN13CCanBaicEleOd11DealCarInfoEPh"
+    ],
+    "dependencies": {
+      "_ZNK4CCan13GetCanSubTypeEv": {
+        "addr": "0xc48ca",
+        "name": "CCan::GetCanSubType() const",
+        "symbol": "_ZNK4CCan13GetCanSubTypeEv",
+        "types": [
+          "void*"
+        ],
+        "return": "unsigned int",
+        "member": true,
+        "inferred_kuna_return": "unsigned int"
+      }
+    },
+    "types": [
+      "void*",
+      "unsigned char*"
+    ],
+    "return": "void",
+    "source": "abi/vehicle_info.cpp",
+    "output": "evidence/typed-vehicle-info/1e7120.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-vehicle-info/batch.assertions",
+    "assertions_sha256": "36db91bed92e082984b13d0b3c66cc8463d30861ff1b917b30f8d922ec28ada3",
+    "output_sha256": "86378e74b6d3b4a4035ef4c52b9c7b7891313c28be3601e7d09151801b1673e9",
+    "json_output": "evidence/typed-vehicle-info/batch.json",
+    "json_sha256": "475a67a7882e52583c4ad739a7af80f39db50223ef305c81ea5d6c53f9310ed7"
+  },
+  {
+    "addr": "0x1f9c1a",
+    "name": "CCan_Zlzk_Yjy01_Ts::DealCarInfo1",
+    "symbols": [
+      "_ZN18CCan_Zlzk_Yjy01_Ts12DealCarInfo1EPh"
+    ],
+    "dependencies": {},
+    "types": [
+      "void*",
+      "unsigned char*"
+    ],
+    "return": "void",
+    "source": "abi/vehicle_info.cpp",
+    "output": "evidence/typed-vehicle-info/1f9c1a.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-vehicle-info/batch.assertions",
+    "assertions_sha256": "36db91bed92e082984b13d0b3c66cc8463d30861ff1b917b30f8d922ec28ada3",
+    "output_sha256": "9803f058c8d9439160515507853ea121dcd1f8fa6bcf435354aead9804d6d551",
+    "json_output": "evidence/typed-vehicle-info/batch.json",
+    "json_sha256": "475a67a7882e52583c4ad739a7af80f39db50223ef305c81ea5d6c53f9310ed7"
+  }
+]

@@ -1,0 +1,85 @@
+{
+  "functions": 23,
+  "globals": {
+    "0x25c074": [
+      "0x1d7910"
+    ]
+  },
+  "dependencies": {
+    "_ZN4CCan10HandleDoorEv": {
+      "addr": "0xc553a",
+      "name": "CCan::HandleDoor()",
+      "symbol": "_ZN4CCan10HandleDoorEv",
+      "types": [
+        "void*"
+      ],
+      "return": "unsigned int",
+      "member": true,
+      "inferred_kuna_return": "unsigned int"
+    },
+    "_ZN4CCan7GotoWinEi": {
+      "addr": "0xc48d0",
+      "name": "CCan::GotoWin(int)",
+      "symbol": "_ZN4CCan7GotoWinEi",
+      "types": [
+        "void*",
+        "int"
+      ],
+      "return": "unsigned int",
+      "member": true,
+      "inferred_kuna_return": "unsigned int"
+    },
+    "_ZN7CCanPSA8DealLangEv": {
+      "addr": "0x127d08",
+      "name": "CCanPSA::DealLang()",
+      "symbol": "_ZN7CCanPSA8DealLangEv",
+      "types": [
+        "void*"
+      ],
+      "return": "void",
+      "member": true,
+      "inferred_kuna_return": "void"
+    },
+    "_ZNK4CCan13GetCanSubTypeEv": {
+      "addr": "0xc48ca",
+      "name": "CCan::GetCanSubType() const",
+      "symbol": "_ZNK4CCan13GetCanSubTypeEv",
+      "types": [
+        "void*"
+      ],
+      "return": "unsigned int",
+      "member": true,
+      "inferred_kuna_return": "unsigned int"
+    },
+    "_Z13Can_GetUIModev": {
+      "addr": "0xc8b08",
+      "name": "Can_GetUIMode()",
+      "symbol": "_Z13Can_GetUIModev",
+      "types": [],
+      "return": "unsigned int",
+      "member": false,
+      "inferred_kuna_return": "unsigned int"
+    },
+    "_ZN18CCanHondaAccord9Wc10CallRCamerEi": {
+      "addr": "0x191030",
+      "name": "CCanHondaAccord9Wc::CallRCamer(int)",
+      "symbol": "_ZN18CCanHondaAccord9Wc10CallRCamerEi",
+      "types": [
+        "void*",
+        "int"
+      ],
+      "return": "void",
+      "member": true,
+      "inferred_kuna_return": "void"
+    }
+  },
+  "reconstruction_notes": [
+    "The twelve DealDoor and ten DealCarSta methods retain their own bit masks, door order, previous-state bytes and open/close notification conditions.",
+    "PSA DealLang at 0x127d08 is reconstructed and linked directly into DealCarSta, with the original 0x1df8 enable and 0x1df4 value fields.",
+    "Four exported DealCarSta signatures retain their unsigned-char third argument. Only PSA uses it to enable fields at length >= 6; the other three retain the unused ABI argument.",
+    "BZ self byte 0x865a gates the entire decoder at <=3. The subtype-4 branch is covered explicitly.",
+    "Honda Accord9 executes the previously reconstructed CallRCamer. Its callback at self+0x1058 is read after GotoWin, and its argument depends on input byte 3 after that call.",
+    "The JiMai cache at original 0x25c074 is a four-byte word, proven by ldr/str in door-state-global-widths.json.",
+    "Boundary callbacks, memory clear spans, complete objects with guards, full input buffers, lengths, and valid aliases are compared over three calls. GotoWin, HandleDoor, UI mode and subtype are recording doubles."
+  ]
+}

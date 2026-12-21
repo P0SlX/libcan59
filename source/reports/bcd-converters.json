@@ -1,0 +1,266 @@
+[
+  {
+    "addr": "0x132504",
+    "name": "CCanChryslerOther::BcdToDec",
+    "symbols": [
+      "_ZN17CCanChryslerOther8BcdToDecEh"
+    ],
+    "dependencies": {},
+    "types": [
+      "void*",
+      "unsigned char"
+    ],
+    "return": "unsigned int",
+    "source": "abi/bcd_converters.cpp",
+    "output": "evidence/typed-bcd-converters/132504.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-bcd-converters/batch.assertions",
+    "assertions_sha256": "35236f621cfa181519a6080604cd24d0172e90537eaef111660e55c34b1f3248",
+    "output_sha256": "6ba2d9e9cf6ac2c55649c20685cfbf2892cfb127c200ee2c11bb1d8843429934",
+    "json_output": "evidence/typed-bcd-converters/batch.json",
+    "json_sha256": "1fa8b482471336594c22692ba959c200739c772dd5676d3da26c8ddb5cf585ac",
+    "evidence": "evidence/bcd-converters.asm",
+    "invalid_digit_policy": "each_invalid_nibble_contributes_zero"
+  },
+  {
+    "addr": "0x135958",
+    "name": "CCanChrOthRZ::BcdToDec",
+    "symbols": [
+      "_ZN12CCanChrOthRZ8BcdToDecEh"
+    ],
+    "dependencies": {},
+    "types": [
+      "void*",
+      "unsigned char"
+    ],
+    "return": "unsigned int",
+    "source": "abi/bcd_converters.cpp",
+    "output": "evidence/typed-bcd-converters/135958.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-bcd-converters/batch.assertions",
+    "assertions_sha256": "35236f621cfa181519a6080604cd24d0172e90537eaef111660e55c34b1f3248",
+    "output_sha256": "5f76564536d15d7b2c90965d5e37711faf5e489f4118b5587e25e14273d75a58",
+    "json_output": "evidence/typed-bcd-converters/batch.json",
+    "json_sha256": "1fa8b482471336594c22692ba959c200739c772dd5676d3da26c8ddb5cf585ac",
+    "evidence": "evidence/bcd-converters.asm",
+    "invalid_digit_policy": "each_invalid_nibble_contributes_zero"
+  },
+  {
+    "addr": "0x13ec80",
+    "name": "CCanKadjar::BcdToDec",
+    "symbols": [
+      "_ZN10CCanKadjar8BcdToDecEh"
+    ],
+    "dependencies": {},
+    "types": [
+      "void*",
+      "unsigned char"
+    ],
+    "return": "unsigned int",
+    "source": "abi/bcd_converters.cpp",
+    "output": "evidence/typed-bcd-converters/13ec80.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-bcd-converters/batch.assertions",
+    "assertions_sha256": "35236f621cfa181519a6080604cd24d0172e90537eaef111660e55c34b1f3248",
+    "output_sha256": "a30fccb5517611fbd23a7f40ec38c6c65c547c8573cfd269a249f085b998cfec",
+    "json_output": "evidence/typed-bcd-converters/batch.json",
+    "json_sha256": "1fa8b482471336594c22692ba959c200739c772dd5676d3da26c8ddb5cf585ac",
+    "evidence": "evidence/bcd-converters.asm",
+    "invalid_digit_policy": "reject_entire_byte_with_255"
+  },
+  {
+    "addr": "0x1591e8",
+    "name": "CCanTeanaOld::BcdToDec",
+    "symbols": [
+      "_ZN12CCanTeanaOld8BcdToDecEh"
+    ],
+    "dependencies": {},
+    "types": [
+      "void*",
+      "unsigned char"
+    ],
+    "return": "unsigned int",
+    "source": "abi/bcd_converters.cpp",
+    "output": "evidence/typed-bcd-converters/1591e8.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-bcd-converters/batch.assertions",
+    "assertions_sha256": "35236f621cfa181519a6080604cd24d0172e90537eaef111660e55c34b1f3248",
+    "output_sha256": "7357d3876e407ae6e4d5c883e533781aad1322734b167269dd216f14af9558f8",
+    "json_output": "evidence/typed-bcd-converters/batch.json",
+    "json_sha256": "1fa8b482471336594c22692ba959c200739c772dd5676d3da26c8ddb5cf585ac",
+    "evidence": "evidence/bcd-converters.asm",
+    "invalid_digit_policy": "reject_entire_byte_with_255"
+  },
+  {
+    "addr": "0x15cb5a",
+    "name": "CCanAccord8::BcdToDec",
+    "symbols": [
+      "_ZN11CCanAccord88BcdToDecEh"
+    ],
+    "dependencies": {},
+    "types": [
+      "void*",
+      "unsigned char"
+    ],
+    "return": "unsigned int",
+    "source": "abi/bcd_converters.cpp",
+    "output": "evidence/typed-bcd-converters/15cb5a.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-bcd-converters/batch.assertions",
+    "assertions_sha256": "35236f621cfa181519a6080604cd24d0172e90537eaef111660e55c34b1f3248",
+    "output_sha256": "43c6b4bf21b12d1d748dd49bba7ea33f9b252c2b8c4ac16af9c60bb6b5f02376",
+    "json_output": "evidence/typed-bcd-converters/batch.json",
+    "json_sha256": "1fa8b482471336594c22692ba959c200739c772dd5676d3da26c8ddb5cf585ac",
+    "evidence": "evidence/bcd-converters.asm",
+    "invalid_digit_policy": "each_invalid_nibble_contributes_zero"
+  },
+  {
+    "addr": "0x170828",
+    "name": "CCanToyotaWc::BcdToDec",
+    "symbols": [
+      "_ZN12CCanToyotaWc8BcdToDecEh"
+    ],
+    "dependencies": {},
+    "types": [
+      "void*",
+      "unsigned char"
+    ],
+    "return": "unsigned int",
+    "source": "abi/bcd_converters.cpp",
+    "output": "evidence/typed-bcd-converters/170828.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-bcd-converters/batch.assertions",
+    "assertions_sha256": "35236f621cfa181519a6080604cd24d0172e90537eaef111660e55c34b1f3248",
+    "output_sha256": "fc9f31fd0e500fba8e50aaf81cf764f77bbde9489d2b1d00bdf9fce12f4227d2",
+    "json_output": "evidence/typed-bcd-converters/batch.json",
+    "json_sha256": "1fa8b482471336594c22692ba959c200739c772dd5676d3da26c8ddb5cf585ac",
+    "evidence": "evidence/bcd-converters.asm",
+    "invalid_digit_policy": "each_invalid_nibble_contributes_zero"
+  },
+  {
+    "addr": "0x172336",
+    "name": "CCanFordRzc::BcdToDec",
+    "symbols": [
+      "_ZN11CCanFordRzc8BcdToDecEh"
+    ],
+    "dependencies": {},
+    "types": [
+      "void*",
+      "unsigned char"
+    ],
+    "return": "unsigned int",
+    "source": "abi/bcd_converters.cpp",
+    "output": "evidence/typed-bcd-converters/172336.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-bcd-converters/batch.assertions",
+    "assertions_sha256": "35236f621cfa181519a6080604cd24d0172e90537eaef111660e55c34b1f3248",
+    "output_sha256": "bb01de3bff506b5b3f0549b1fdcae385be5d7dd9d65acc0bddbd22de3348b756",
+    "json_output": "evidence/typed-bcd-converters/batch.json",
+    "json_sha256": "1fa8b482471336594c22692ba959c200739c772dd5676d3da26c8ddb5cf585ac",
+    "evidence": "evidence/bcd-converters.asm",
+    "invalid_digit_policy": "each_invalid_nibble_contributes_zero"
+  },
+  {
+    "addr": "0x185c34",
+    "name": "CCanCrownWc::BcdToDec",
+    "symbols": [
+      "_ZN11CCanCrownWc8BcdToDecEh"
+    ],
+    "dependencies": {},
+    "types": [
+      "void*",
+      "unsigned char"
+    ],
+    "return": "unsigned int",
+    "source": "abi/bcd_converters.cpp",
+    "output": "evidence/typed-bcd-converters/185c34.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-bcd-converters/batch.assertions",
+    "assertions_sha256": "35236f621cfa181519a6080604cd24d0172e90537eaef111660e55c34b1f3248",
+    "output_sha256": "9860be6fa35441a16f3b5b2c4b862b8b1a1c3c463a04f34fff1b8af9d142b779",
+    "json_output": "evidence/typed-bcd-converters/batch.json",
+    "json_sha256": "1fa8b482471336594c22692ba959c200739c772dd5676d3da26c8ddb5cf585ac",
+    "evidence": "evidence/bcd-converters.asm",
+    "invalid_digit_policy": "each_invalid_nibble_contributes_zero"
+  },
+  {
+    "addr": "0x1937a2",
+    "name": "CCanNissanRzc::BcdToDec",
+    "symbols": [
+      "_ZN13CCanNissanRzc8BcdToDecEh"
+    ],
+    "dependencies": {},
+    "types": [
+      "void*",
+      "unsigned char"
+    ],
+    "return": "unsigned int",
+    "source": "abi/bcd_converters.cpp",
+    "output": "evidence/typed-bcd-converters/1937a2.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-bcd-converters/batch.assertions",
+    "assertions_sha256": "35236f621cfa181519a6080604cd24d0172e90537eaef111660e55c34b1f3248",
+    "output_sha256": "d1149d817171e5769d67bbcf764976199524b52a35ad65f8d8bd8e1b403afcd1",
+    "json_output": "evidence/typed-bcd-converters/batch.json",
+    "json_sha256": "1fa8b482471336594c22692ba959c200739c772dd5676d3da26c8ddb5cf585ac",
+    "evidence": "evidence/bcd-converters.asm",
+    "invalid_digit_policy": "each_invalid_nibble_contributes_zero"
+  },
+  {
+    "addr": "0x1ad89c",
+    "name": "CCanAccord8_Xbs::BcdToDec",
+    "symbols": [
+      "_ZN15CCanAccord8_Xbs8BcdToDecEh"
+    ],
+    "dependencies": {},
+    "types": [
+      "void*",
+      "unsigned char"
+    ],
+    "return": "unsigned int",
+    "source": "abi/bcd_converters.cpp",
+    "output": "evidence/typed-bcd-converters/1ad89c.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-bcd-converters/batch.assertions",
+    "assertions_sha256": "35236f621cfa181519a6080604cd24d0172e90537eaef111660e55c34b1f3248",
+    "output_sha256": "e66fedde31f5814d5a3fff546b53256494ce51ef31c20c2d4d72f74a44f82e77",
+    "json_output": "evidence/typed-bcd-converters/batch.json",
+    "json_sha256": "1fa8b482471336594c22692ba959c200739c772dd5676d3da26c8ddb5cf585ac",
+    "evidence": "evidence/bcd-converters.asm",
+    "invalid_digit_policy": "each_invalid_nibble_contributes_zero"
+  },
+  {
+    "addr": "0x1c0af8",
+    "name": "CCanCrownhWc::BcdToDec",
+    "symbols": [
+      "_ZN12CCanCrownhWc8BcdToDecEh"
+    ],
+    "dependencies": {},
+    "types": [
+      "void*",
+      "unsigned char"
+    ],
+    "return": "unsigned int",
+    "source": "abi/bcd_converters.cpp",
+    "output": "evidence/typed-bcd-converters/1c0af8.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-bcd-converters/batch.assertions",
+    "assertions_sha256": "35236f621cfa181519a6080604cd24d0172e90537eaef111660e55c34b1f3248",
+    "output_sha256": "653ed379e7bcf5accf97954d9fc4063dde9b02013e83da7879590e660b402111",
+    "json_output": "evidence/typed-bcd-converters/batch.json",
+    "json_sha256": "1fa8b482471336594c22692ba959c200739c772dd5676d3da26c8ddb5cf585ac",
+    "evidence": "evidence/bcd-converters.asm",
+    "invalid_digit_policy": "each_invalid_nibble_contributes_zero"
+  }
+]

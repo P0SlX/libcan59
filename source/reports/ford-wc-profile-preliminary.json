@@ -1,0 +1,10 @@
+{
+  "status": "implemented; superseded by ford-wc-profile-analysis.json",
+  "functions": 11,
+  "evidence": "../reverse-engineering/evidence/ford-wc-profile.asm",
+  "findings": {
+    "DealSyncInfo": "Different from Mustang: clear0x7b0 bytes at0xf20 on channel change,10 text rows stride0xc4; high nibble selects1..5,10..13,15, low nibble0..2 chooses16-word segment. Captured second byte survives log callback but subsequent data bytes are reloaded.",
+    "DealSyncStatus": "Byte update flags0x16dc/0x16dd, data words0x16e0/0x16e4/0x16e8; previous bytes0x1942/0x1943 saved before optional callbacks0xd7/0xd8, with input/callback reloads between.",
+    "SendTime": "Thumb corrects omitted raw-Kuna fields: low32 unsigned tick >= previous0x1124+2000 with wrap. Save tick then GetLocalTime, send command0xcb length10 using slot0x2c and Sleep5. Payload [0,hour,minute,0,0,1,yearMinus2000,month,day,0]. Year byte is assigned only when unsigned16 year>2000; original leaves byte6 indeterminate otherwise. Do not reproduce uninitialized output; retain explicit domain limitation or documented deterministic repair when implementing."
+  }
+}

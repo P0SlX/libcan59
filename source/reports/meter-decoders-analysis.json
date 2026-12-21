@@ -1,0 +1,86 @@
+{
+  "functions": 23,
+  "globals": {
+    "0x25c018": [
+      "0x1cb9b0"
+    ]
+  },
+  "dependencies": {
+    "_Z7GetLgb1v": {
+      "addr": "0xc8324",
+      "name": "GetLgb1()",
+      "symbol": "_Z7GetLgb1v",
+      "types": [],
+      "return": "unsigned int",
+      "member": false,
+      "inferred_kuna_return": "unsigned int"
+    },
+    "_Z7GetLgb2v": {
+      "addr": "0xc8334",
+      "name": "GetLgb2()",
+      "symbol": "_Z7GetLgb2v",
+      "types": [],
+      "return": "unsigned int",
+      "member": false,
+      "inferred_kuna_return": "unsigned int"
+    },
+    "_ZN4CCan7GotoWinEi": {
+      "addr": "0xc48d0",
+      "name": "CCan::GotoWin(int)",
+      "symbol": "_ZN4CCan7GotoWinEi",
+      "types": [
+        "void*",
+        "int"
+      ],
+      "return": "unsigned int",
+      "member": true,
+      "inferred_kuna_return": "unsigned int"
+    }
+  },
+  "numeric_evidence": [
+    {
+      "addr": "0x1cb9b0",
+      "corrections": [
+        "0x1cba72 sxtb: signed temperature byte; plain ARM char would be unsigned."
+      ]
+    },
+    {
+      "addr": "0x1d6350",
+      "corrections": [
+        "0x1d635e..0x1d636e: signed int32 to double, multiply by exact binary64 literal 0x3faccccccccccccd, truncate to int32. Packet range is 0..65535 before >>3."
+      ]
+    }
+  ],
+  "special_cases": [
+    {
+      "addr": "0x1dec44",
+      "behavior": "Preserve FordTransitOd high-byte multiplier 0xfe01 (65025), not the more common 65536."
+    },
+    {
+      "addr": "0x1cb9b0",
+      "behavior": "Three byte-width accesses at 0x1cba0c, 0x1cba12 and 0x1cba22 reference cache 0x25c018. Update before GetLgb1/GetLgb2 and reload before GotoWin selection."
+    },
+    {
+      "addr": "0x1e3e86",
+      "behavior": "Maserati04_12 temperature multiplier changes from 5 to 9 only when self bytes 0xf19 and 0xf1c equal 1."
+    }
+  ],
+  "families": {
+    "DealMeterInfo": 15,
+    "DealSpeedInfo": 8
+  },
+  "validation_domain": {
+    "input_packet_bytes": 32,
+    "case_count_per_function": 106496,
+    "repeated_calls": 3,
+    "first_two_bytes": "all 65536 pairs",
+    "unit_flags": "Maserati 0xf19 and 0xf1c crossed over 0,1,2,255",
+    "boundaries": [
+      "GetLgb1",
+      "GetLgb2",
+      "GotoWin",
+      "__android_log_print"
+    ],
+    "state": "complete factory allocation plus guard bytes, full input buffer, original one-byte static cache"
+  }
+}

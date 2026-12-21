@@ -1,0 +1,46 @@
+[
+  {
+    "addr": "0x13933e",
+    "name": "CCanBZ::DealFuncInfo",
+    "symbols": [
+      "_ZN6CCanBZ12DealFuncInfoEPh"
+    ],
+    "dependencies": {},
+    "types": [
+      "void*",
+      "unsigned char*"
+    ],
+    "return": "void",
+    "source": "abi/bz_log_decoders.cpp",
+    "output": "evidence/typed-bz-log-decoders/13933e.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-bz-log-decoders/batch.assertions",
+    "assertions_sha256": "2b48c3acb9863f61a74b8c2a9b5c9d12eb4851b4c757c0c1d7f48d34461190c7",
+    "output_sha256": "43cf964bcfb996cff055f6faaa6228a6626f84be49be26ba574d4cfc6ff45381",
+    "json_output": "evidence/typed-bz-log-decoders/batch.json",
+    "json_sha256": "7fcfe3052a022b686cd8e73dc1c9ce3183322ff988ec0d9de1a80a1613ada4a1"
+  },
+  {
+    "addr": "0x1393b8",
+    "name": "CCanBZ::DealCheckInfo",
+    "symbols": [
+      "_ZN6CCanBZ13DealCheckInfoEPh"
+    ],
+    "dependencies": {},
+    "types": [
+      "void*",
+      "unsigned char*"
+    ],
+    "return": "void",
+    "source": "abi/bz_log_decoders.cpp",
+    "output": "evidence/typed-bz-log-decoders/1393b8.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-bz-log-decoders/batch.assertions",
+    "assertions_sha256": "2b48c3acb9863f61a74b8c2a9b5c9d12eb4851b4c757c0c1d7f48d34461190c7",
+    "output_sha256": "153eb6ad6d3274e5b91114d98f89366fbee32f63acf4420eb9f754a8a83eab5f",
+    "json_output": "evidence/typed-bz-log-decoders/batch.json",
+    "json_sha256": "7fcfe3052a022b686cd8e73dc1c9ce3183322ff988ec0d9de1a80a1613ada4a1"
+  }
+]

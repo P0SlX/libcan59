@@ -1,0 +1,106 @@
+{
+  "0xc7e16": {
+    "addr": "0xc7e16",
+    "name": "CCanHanler::GetFsCanTp()",
+    "symbol": "_ZN10CCanHanler10GetFsCanTpEv",
+    "types": [],
+    "return": "unsigned int",
+    "member": false,
+    "inferred_kuna_return": "void"
+  },
+  "0xc48d0": {
+    "addr": "0xc48d0",
+    "name": "CCan::GotoWin(int)",
+    "symbol": "_ZN4CCan7GotoWinEi",
+    "types": [
+      "void*",
+      "int"
+    ],
+    "return": "unsigned int",
+    "member": true,
+    "inferred_kuna_return": "unsigned int"
+  },
+  "0xc8034": {
+    "addr": "0xc8034",
+    "name": "GetTickCount()",
+    "symbol": "_Z12GetTickCountv",
+    "types": [],
+    "return": "unsigned int",
+    "member": false,
+    "inferred_kuna_return": "int4"
+  },
+  "0xc8be0": {
+    "addr": "0xc8be0",
+    "name": "Can_IsCamMode()",
+    "symbol": "_Z13Can_IsCamModev",
+    "types": [],
+    "return": "unsigned int",
+    "member": false,
+    "inferred_kuna_return": "unsigned int"
+  },
+  "0xc8bf8": {
+    "addr": "0xc8bf8",
+    "name": "Can_IsAvmCamMode()",
+    "symbol": "_Z16Can_IsAvmCamModev",
+    "types": [],
+    "return": "unsigned int",
+    "member": false,
+    "inferred_kuna_return": "unsigned int"
+  },
+  "0xc8bd4": {
+    "addr": "0xc8bd4",
+    "name": "Can_UpdateOutTemp()",
+    "symbol": "_Z17Can_UpdateOutTempv",
+    "types": [],
+    "return": "unsigned int",
+    "member": false,
+    "inferred_kuna_return": "unsigned int"
+  },
+  "0x126524": {
+    "addr": "0x126524",
+    "name": "CCanSailWc::DealSWKey(unsigned char, unsigned char)",
+    "symbol": "_ZN10CCanSailWc9DealSWKeyEhh",
+    "types": [
+      "void*",
+      "unsigned char",
+      "unsigned char"
+    ],
+    "return": "void",
+    "member": true,
+    "inferred_kuna_return": "void"
+  },
+  "0xc553a": {
+    "addr": "0xc553a",
+    "name": "CCan::HandleDoor()",
+    "symbol": "_ZN4CCan10HandleDoorEv",
+    "types": [
+      "void*"
+    ],
+    "return": "unsigned int",
+    "member": true,
+    "inferred_kuna_return": "unsigned int"
+  },
+  "0x13dde4": {
+    "addr": "0x13dde4",
+    "name": "CCanOldFiesta::GetInfoText(unsigned char)",
+    "symbol": "_ZN13CCanOldFiesta11GetInfoTextEh",
+    "types": [
+      "void*",
+      "unsigned char"
+    ],
+    "return": "unsigned int",
+    "member": true,
+    "inferred_kuna_return": "unsigned int"
+  },
+  "0xc48ca": {
+    "addr": "0xc48ca",
+    "name": "CCan::GetCanSubType() const",
+    "symbol": "_ZNK4CCan13GetCanSubTypeEv",
+    "types": [
+      "void*"
+    ],
+    "return": "unsigned int",
+    "member": true,
+    "inferred_kuna_return": "unsigned int"
+  }
+}

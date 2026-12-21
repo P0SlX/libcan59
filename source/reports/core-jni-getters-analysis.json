@@ -1,0 +1,68 @@
+{
+  "functions": 16,
+  "jni_entry_points": 15,
+  "configuration_helpers": 1,
+  "jni_registration_verified": 15,
+  "jni_helper_call_sites": {
+    "InitDataClass": 9,
+    "SetIntField": 117,
+    "SetByteArrayField": 3,
+    "SetStringCharField": 5,
+    "SetEnv": 1,
+    "FindDataClass": 1,
+    "SetObj": 2
+  },
+  "reconstruction_notes": [
+    "Version, factory versions, climate, doors, steering angle, radar, seat belt, equipment flags, radar-update status, outside temperature and speed JNI entry points now use the existing active CCan handler and shared dataHandler.",
+    "GetSpeed invokes CCan virtual QuerySpeed at slot 0x0c with the active object, then checks UpdateOnce and reads speed fields. The original cached object remains in use even when callbacks change the handler selection.",
+    "GetRadarInfo performs SetEnv then FindDataClass once, selects front/back objects separately with SetObj, clears each update flag before emitting Update=1, and leaves the other record untouched if it has no update.",
+    "GetACInfo uses a default maximum fan value of 7 only when the original native value is zero. The GetACTempSwap helper reads the signed configuration word at ftsetting+0x72c and returns true exactly when it equals 1.",
+    "Climate-side swapping affects both numeric left/right temperature fields and their strings. GetACTempSwap is reconstructed and executed directly on both sides of the test, rather than replaced by a constant or recording callback.",
+    "IsHaveLrRadar uses the actual GetCans(0x4b) configuration-byte reader when native cache 0x25ae90 is present; otherwise it reads byte 0x434 from the active object. GetCans from media_bridge.cpp is linked unchanged in the fixture.",
+    "Equipment flags retain byte return values. Steering angle uses a signed halfword, while door and seat-belt flags use byte loads. Null-object log priorities, tags and format messages are retained.",
+    "Kuna materialized uninitialized extra variadic registers for three log calls whose constant format strings have no conversions. Those unused arguments are omitted; the observable log content remains unchanged.",
+    "All native and configuration memory, ordered events, JNI destinations/environments, return values and selection changes are compared over three calls. Active object, virtual QuerySpeed and radar get/reset are recording boundaries; their original production implementations remain linked by CMake.",
+    "The offline fixture does not exercise an Android VM or hardware. Component evidence does not establish universal equivalence or complete-library readiness."
+  ],
+  "domain_preconditions": [
+    {
+      "functions": [
+        "GetVersion",
+        "GetFactoryVersion",
+        "GetFactoryVersion2",
+        "GetACInfo"
+      ],
+      "domain": "Version strings are NUL-terminated in 70/50-byte fields and climate strings in 8-byte fields. All lengths within each capacity are exercised; arbitrary native callback mutation skips string regions to preserve terminators, while byte/string callbacks may mutate copied characters. Production strlen and string-helper calls preserve the original behavior."
+    }
+  ],
+  "validation_design": {
+    "trials_per_function": 16384,
+    "repeats": 3,
+    "native_banks": 2,
+    "native_bank_bytes": 4096,
+    "configuration_bytes": 4096,
+    "init_results": [
+      0,
+      1,
+      -1,
+      2
+    ],
+    "find_results": [
+      0,
+      1,
+      -1,
+      2
+    ],
+    "word_patterns": 32
+  },
+  "fixture_corrections": [
+    "Original GetCanInfo/SetEnv/SetObj are only four bytes and radar get-status is six. Test interception uses a four-byte Thumb B.W so adjacent original functions are never overwritten."
+  ],
+  "evidence": [
+    "reports/typed-core-jni-getters.json",
+    "reports/core-jni-getters.json",
+    "../reverse-engineering/evidence/core-jni-getters.asm",
+    "../reverse-engineering/inventory/jni-methods.tsv"
+  ],
+  "differential_report": "reports/arm-core-jni-getters-differential.json"
+}

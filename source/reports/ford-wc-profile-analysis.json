@@ -1,0 +1,93 @@
+{
+  "module": "Ford Wc and Mondeo 2013 remaining native methods, JNI readers and commands",
+  "sources": [
+    "abi/ford_wc_profile.cpp",
+    "abi/ford_wc_getters.cpp",
+    "abi/ford_wc_commands.cpp"
+  ],
+  "new_native_methods": 11,
+  "new_jni_readers": 4,
+  "new_jni_commands": 3,
+  "class_inventory": [
+    {
+      "class": "CCanFordWc",
+      "addresses": 59,
+      "symbols_including_aliases": 61
+    },
+    {
+      "class": "CCanFordMondeo2013Wc",
+      "addresses": 34,
+      "symbols_including_aliases": 36
+    }
+  ],
+  "FordWc_JNI_exports": 43,
+  "factory": [
+    {
+      "type": 157,
+      "allocation": 6932,
+      "cache": "0x25b050"
+    },
+    {
+      "type": 194,
+      "allocation": 4392,
+      "cache": "0x25b0b8"
+    }
+  ],
+  "factory_proof": [
+    "reports/factory.json",
+    "abi/startup.cpp"
+  ],
+  "evidence": [
+    "../reverse-engineering/evidence/ford-wc-profile.asm",
+    "../reverse-engineering/evidence/typed-ford-wc-profile/batch.json",
+    "reports/ford-wc-getters-analysis.json",
+    "reports/ford-wc-commands-analysis.json"
+  ],
+  "native_contracts": {
+    "DealVehicleStatus Wc": "Gate input2 bit0, then byte flags0x438/0x439 and bit7,6,5,4,3 at0x43a..0x43e. Compare previous0x1930 against input2&0xf8, save before GotoWin0x80.",
+    "DealVehicleStatus Mondeo": "Same byte fields but no bit0 gate; previous snapshot at0xf70. Preserve ordered input reloads.",
+    "DealSyncInfo": "On source/channel byte change against0x1948, clear0x7b0 bytes at0xf20 and set update/updateOnce bytes for all10 rows. Set UI flags0xf20/0xf21 and channel word0xf24; save channel before reading byte1. Low nibble0..2 selects16-word segment, high nibble1..5/10..13/15 selects10rows. Log high/low; row/segment selectors are captured before log callback, data bytes input2..17 reloaded after it. Row stride196, first0xf28; each segment expands16 unsigned bytes to32-bit words. Padding bytes remain untouched outside explicit clear.",
+    "DealSyncStatus": "Byte flags0x16dc/0x16dd, three byte-to-word values0x16e0/0x16e4/0x16e8. Compare/save previous bytes0x1942/0x1943 before callbacks0xd7/0xd8; reload subsequent input and callback pointer after each callback.",
+    "DealSyncSmartSpeech": "Selectors1/2/3 optionally switch UI to radio, then reload payload for band/frequency ARM commands. Selector1 maps1..5 to0..4, selectors2/3 form input1*100+input2. Selector4 presets1..6; selectors5/7 map previous/next or call keys. Preserve unsupported return paths and ordered calls.",
+    "DealCarId": "Byte update flags0x1774/0x1775 then17 ordered unsigned-byte-to-word writes at0x1778.",
+    "DealRadioListInfo": "Byte flags0x1818/0x1819. Selector1 consumes12 little-endian16-bit pairs atinput1..24 into words0x1864. Other selectors consume36 pairs atinput1..72 into words0x181c. Full write extent compared, including words not exposed by JNI reader.",
+    "DealCdId3Info": "Word flags0x18b8/0x18bc. Selector1 copies48 input bytes1..48 at0x18c0, others at0x18f0. No clearing or NUL assumption.",
+    "SyncKey": "Virtual slot0x38, command0xda and three byte parameters. Third payload byte is fifth C argument on stack. Raw Kuna extra sixth argument is a register/stack artifact, excluded after assembly verification.",
+    "RadioCmd": "Virtual slot0x3c, command0xf1 and four byte parameters, preserving two outgoing stack arguments.",
+    "SendTime": "Low32 tick compared unsigned against wrapping previous0x1124+2000, inclusive threshold. Save tick before GetLocalTime. Command0xcb,10-byte payload [0,hour,minute,0,0,1,year-2000,month,day,0] with byte narrowing, virtual slot0x2c; Sleep5 after transmission. Header fields omitted by raw and typed Kuna restored from ldrh/strb assembly. Source defines year byte0 when year<=2000; see explicit exception."
+  },
+  "jni_contracts": {
+    "readers": "Exact field names and layouts in ford-wc-getters-analysis.json. Capture cache25b050 before InitDataClass; ignore its return. SyncText has10rows,three16-element integer arrays; LightSet five scalars; CarID17-element integer array; AcSet two scalars and word flags. Clear original selected Update after callbacks.",
+    "commands": "All three Java signatures(IIII)V narrow four independent integers tobytes. FordWcCarSet andRadioCmd use25b050; Mondeo2013CarSet uses25b0b8. Typed Kuna overwrites the third Java parameter with fourth; ARM r5/stack evidence fixes this. Actual car_settings.cpp emitters and reconstructed RadioCmd execute in integrated tests."
+  },
+  "validation": {
+    "native": {
+      "report": "reports/arm-ford-wc-profile-differential.json",
+      "comparisons": 2433024,
+      "returncode": 0
+    },
+    "readers": {
+      "report": "reports/arm-ford-wc-getters-differential.json",
+      "comparisons": 196608,
+      "returncode": 0
+    },
+    "commands": {
+      "report": "reports/arm-ford-wc-commands-integrated-differential.json",
+      "comparisons": 589824,
+      "returncode": 0
+    },
+    "pipelines": {
+      "report": "reports/arm-ford-wc-profile-integrated-differential.json",
+      "comparisons": 1572864,
+      "returncode": 0
+    },
+    "total_differential_comparisons": 4792320,
+    "source_only_repair_checks": 4002
+  },
+  "domain_limits": [
+    "Offline bounded ARM fixtures; no JVM or hardware execution. Full state, input and ordered boundary traces compared, including valid scalar aliases and callback mutations.",
+    "SyncText tests cover indices0..9 and positive rejected values; negative indices excluded because original lacks lower-bound checking.",
+    "SendTime original year byte is indeterminate for uint16 year<=2000. Source explicitly writes0 in that case. Original differential tests execute only initialized year>2000;4002 additional source-only checks cover repaired output for each earlier year and skipped timer path. No claim of equivalence for indeterminate original output.",
+    "All selected class/JNI exports supplied does not complete global shared-library integration. Other profiles remain pending."
+  ]
+}

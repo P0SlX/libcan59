@@ -1,0 +1,90 @@
+[
+  {
+    "addr": "0x25bbd8",
+    "size": 1,
+    "initial": 0,
+    "symbol": "tpmsState_25bbd8",
+    "type": "uint8_t",
+    "external": false
+  },
+  {
+    "addr": "0x25bc0c",
+    "size": 1,
+    "initial": 0,
+    "symbol": "tpmsState_25bc0c",
+    "type": "uint8_t",
+    "external": false
+  },
+  {
+    "addr": "0x25bc74",
+    "size": 1,
+    "initial": 0,
+    "symbol": "tpmsState_25bc74",
+    "type": "uint8_t",
+    "external": false
+  },
+  {
+    "addr": "0x25bc92",
+    "size": 1,
+    "initial": 0,
+    "symbol": "tpmsState_25bc92",
+    "type": "uint8_t",
+    "external": false
+  },
+  {
+    "addr": "0x25bd80",
+    "size": 1,
+    "initial": 0,
+    "symbol": "tpmsState_25bd80",
+    "type": "uint8_t",
+    "external": false
+  },
+  {
+    "addr": "0x25be85",
+    "size": 5,
+    "initial": 0,
+    "symbol": "tpmsState_25be85",
+    "type": "uint8_t[5]",
+    "external": false
+  },
+  {
+    "addr": "0x25bf88",
+    "size": 1,
+    "initial": 0,
+    "symbol": "tpmsState_25bf88",
+    "type": "uint8_t",
+    "external": false
+  },
+  {
+    "addr": "0x25bf8c",
+    "size": 1,
+    "initial": 0,
+    "symbol": "tpmsState_25bf8c",
+    "type": "uint8_t",
+    "external": false
+  },
+  {
+    "addr": "0x25bfe0",
+    "size": 1,
+    "initial": 0,
+    "symbol": "tpmsState_25bfe0",
+    "type": "uint8_t",
+    "external": false
+  },
+  {
+    "addr": "0x25c0c0",
+    "size": 1,
+    "initial": 0,
+    "symbol": "tpmsState_25c0c0",
+    "type": "uint8_t",
+    "external": false
+  },
+  {
+    "addr": "0x25c110",
+    "size": 1,
+    "initial": 0,
+    "symbol": "tpmsState_25c110",
+    "type": "uint8_t",
+    "external": false
+  }
+]

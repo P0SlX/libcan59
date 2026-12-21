@@ -1,0 +1,22 @@
+[
+  {
+    "index": "449",
+    "table_vma": "0x254510",
+    "name": "TeramontGetRearAir",
+    "signature": "(Lcom/lgb/canmodule/CanDataInfo$GolfRearAir;)V",
+    "pointer": "0xe2bad",
+    "addr": "0xe2bac",
+    "thumb": "True",
+    "symbols": "TeramontGetRearAir"
+  },
+  {
+    "index": "1821",
+    "table_vma": "0x258560",
+    "name": "GolfRzcGetEleManageInfo",
+    "signature": "(Lcom/lgb/canmodule/CanDataInfo$GolfElePartManageInfo;I)V",
+    "pointer": "0x10e089",
+    "addr": "0x10e088",
+    "thumb": "True",
+    "symbols": "GolfRzcGetEleManageInfo"
+  }
+]

@@ -1,0 +1,5126 @@
+[
+  {
+    "addr": "0xca110",
+    "name": "CCanVolkswagen::QueryEPS",
+    "symbols": [
+      "_ZN14CCanVolkswagen8QueryEPSEv"
+    ],
+    "source": "abi/query_senders.cpp",
+    "return": "void",
+    "types": [
+      "void*"
+    ],
+    "output": "evidence/typed-query-senders/ca110.c",
+    "output_sha256": "bfc98da85a1465a53d0c2f80ddae97ef5f88a719b2305550a854dc58baae4a40",
+    "assertions": "evidence/typed-query-senders/ca110.assertions",
+    "assertions_sha256": "1ad03642730a29bb4ea787670a63c0f72ba093a3ed7e3ea57723deb55fc085dc",
+    "json_evidence": "evidence/typed-query-senders-json/ca110.json",
+    "json_evidence_sha256": "b57caf1cb4aeab0a421c12f19f3519e179d8e23e3f430c53bc22a1ca2dda722a",
+    "evidence": "evidence/query-senders.asm",
+    "assembly_corrections": [
+      "Saved R1 high half lies beyond the two-byte packet. Preserve the two explicit STRB values and remove the unused high-half read.",
+      "Recreate contiguous scratch storage using the original stack offsets; preserve adjacent bytes during copies."
+    ],
+    "dependencies": [
+      "_Z12GetTickCountv",
+      "_Z13Can_IsCamModev",
+      "_Z16Can_IsAvmCamModev"
+    ]
+  },
+  {
+    "addr": "0x11e7b2",
+    "name": "CCanGolfBase::QueryEPS",
+    "symbols": [
+      "_ZN12CCanGolfBase8QueryEPSEv"
+    ],
+    "source": "abi/query_senders.cpp",
+    "return": "void",
+    "types": [
+      "void*"
+    ],
+    "output": "evidence/typed-query-senders/11e7b2.c",
+    "output_sha256": "93f765c2411e44ff8c6bff403c4eb6a75022368d2ed1a835d3a4d2f17de5f55f",
+    "assertions": "evidence/typed-query-senders/11e7b2.assertions",
+    "assertions_sha256": "9ac1c5d667649ba5101211b9b12b5f09a64483975ae16d32ce5cf4bf7b38e1ed",
+    "json_evidence": "evidence/typed-query-senders-json/11e7b2.json",
+    "json_evidence_sha256": "30c7b95683f512cc662ba9019ffd4e54d799257ae2e3c0658aa7b0e0be5ce8ea",
+    "evidence": "evidence/query-senders.asm",
+    "assembly_corrections": [
+      "Saved R1 high half lies beyond the two-byte packet. Preserve the two explicit STRB values and remove the unused high-half read.",
+      "Recreate contiguous scratch storage using the original stack offsets; preserve adjacent bytes during copies."
+    ],
+    "dependencies": [
+      "_Z12GetTickCountv",
+      "_Z13Can_IsCamModev",
+      "_Z16Can_IsAvmCamModev"
+    ]
+  },
+  {
+    "addr": "0x1209bc",
+    "name": "CCanHondaOldSys::Query",
+    "symbols": [
+      "_ZN15CCanHondaOldSys5QueryEhh"
+    ],
+    "source": "abi/query_senders.cpp",
+    "return": "void",
+    "types": [
+      "void*",
+      "unsigned char",
+      "unsigned char"
+    ],
+    "output": "evidence/typed-query-senders/1209bc.c",
+    "output_sha256": "a39d75c46ca84d448ed5546be05eb2fa2919beb427455151f320fd90755449b7",
+    "assertions": "evidence/typed-query-senders/1209bc.assertions",
+    "assertions_sha256": "768fefad5ee10b43d1bb5c5692c4e8fb07d6b6ef3873728355f89b717bded68a",
+    "json_evidence": "evidence/typed-query-senders-json/1209bc.json",
+    "json_evidence_sha256": "aa9c75e2226e626c4358870afba057023ee76df07404e213cc35d8a37de3dc26",
+    "evidence": "evidence/query-senders.asm",
+    "assembly_corrections": [],
+    "dependencies": []
+  },
+  {
+    "addr": "0x1209d8",
+    "name": "CCanHondaOldSys::QueryEPS",
+    "symbols": [
+      "_ZN15CCanHondaOldSys8QueryEPSEv"
+    ],
+    "source": "abi/query_senders.cpp",
+    "return": "void",
+    "types": [
+      "void*"
+    ],
+    "output": "evidence/typed-query-senders/1209d8.c",
+    "output_sha256": "c77bcd33011f253b60af4ff35bc88f1b0f64b360ff4ee01905ace91ee3b145c5",
+    "assertions": "evidence/typed-query-senders/1209d8.assertions",
+    "assertions_sha256": "1dae08fcf7a6abbb1ece01c00c78c2c236d2432373d7a849f649cc8be00df45c",
+    "json_evidence": "evidence/typed-query-senders-json/1209d8.json",
+    "json_evidence_sha256": "0744d971f5a40ef039f5532b4a0cf2f38e74dc4355d0e40e66680b4eca24933b",
+    "evidence": "evidence/query-senders.asm",
+    "assembly_corrections": [],
+    "dependencies": [
+      "_Z12GetTickCountv",
+      "_Z13Can_IsCamModev",
+      "_Z16Can_IsAvmCamModev",
+      "_ZN15CCanHondaOldSys5QueryEhh"
+    ]
+  },
+  {
+    "addr": "0x121e40",
+    "name": "CCanHondaDA::QueryEPS",
+    "symbols": [
+      "_ZN11CCanHondaDA8QueryEPSEv"
+    ],
+    "source": "abi/query_senders.cpp",
+    "return": "void",
+    "types": [
+      "void*"
+    ],
+    "output": "evidence/typed-query-senders/121e40.c",
+    "output_sha256": "b10dd33717f442054accc4afbd1316b227f09be7d93e7fe6478342d6df464cb5",
+    "assertions": "evidence/typed-query-senders/121e40.assertions",
+    "assertions_sha256": "219b2f1772b9841e78fca4209312f601352f922223120ce77dce9e30676c5a7e",
+    "json_evidence": "evidence/typed-query-senders-json/121e40.json",
+    "json_evidence_sha256": "b85f9e93c2ee2fc55ae275c2b6c1d8a6283909f9eeee0b11e0c12aed07eece6e",
+    "evidence": "evidence/query-senders.asm",
+    "assembly_corrections": [
+      "Saved R1 high half lies beyond the two-byte packet. Preserve the two explicit STRB values and remove the unused high-half read.",
+      "Recreate contiguous scratch storage using the original stack offsets; preserve adjacent bytes during copies."
+    ],
+    "dependencies": [
+      "_Z12GetTickCountv",
+      "_Z13Can_IsCamModev",
+      "_Z16Can_IsAvmCamModev"
+    ]
+  },
+  {
+    "addr": "0x1232ee",
+    "name": "CCanNissan::Query",
+    "symbols": [
+      "_ZN10CCanNissan5QueryEhh"
+    ],
+    "source": "abi/query_senders.cpp",
+    "return": "void",
+    "types": [
+      "void*",
+      "unsigned char",
+      "unsigned char"
+    ],
+    "output": "evidence/typed-query-senders/1232ee.c",
+    "output_sha256": "0b69337c6ab4e73ccf5db74aef8d4a17cf65821d68356cd37cc5ee268774ece7",
+    "assertions": "evidence/typed-query-senders/1232ee.assertions",
+    "assertions_sha256": "d112f7739c1240e3d703ab75fd8b1811aff0494d09bd8a204f0c023d2ef9d990",
+    "json_evidence": "evidence/typed-query-senders-json/1232ee.json",
+    "json_evidence_sha256": "39e3965bdc17deed501df5c409fabe53f0d4b2475b7c0560ad8ee06548b1483e",
+    "evidence": "evidence/query-senders.asm",
+    "assembly_corrections": [
+      "Recreate contiguous scratch storage using the original stack offsets; preserve adjacent bytes during copies."
+    ],
+    "dependencies": [
+      "_Z5Sleepi"
+    ]
+  },
+  {
+    "addr": "0x12640e",
+    "name": "CCanAccord::QueryEPS",
+    "symbols": [
+      "_ZN10CCanAccord8QueryEPSEv"
+    ],
+    "source": "abi/query_senders.cpp",
+    "return": "void",
+    "types": [
+      "void*"
+    ],
+    "output": "evidence/typed-query-senders/12640e.c",
+    "output_sha256": "2d5804456b7929cc5aea13f974f790da312e1b2fa13d804379f881ed48d6d923",
+    "assertions": "evidence/typed-query-senders/12640e.assertions",
+    "assertions_sha256": "f49522dbe98b1ab4eef11880ba5efd046c6f6371060e57b756e13cd83cda9da8",
+    "json_evidence": "evidence/typed-query-senders-json/12640e.json",
+    "json_evidence_sha256": "01a0121aa1dad33335bbf65f29b6e14ee40fce3e4c39881b0ef18c72487b8c35",
+    "evidence": "evidence/query-senders.asm",
+    "assembly_corrections": [
+      "Saved R1 high half lies beyond the two-byte packet. Preserve the two explicit STRB values and remove the unused high-half read.",
+      "Recreate contiguous scratch storage using the original stack offsets; preserve adjacent bytes during copies."
+    ],
+    "dependencies": [
+      "_Z12GetTickCountv",
+      "_Z13Can_IsCamModev",
+      "_Z16Can_IsAvmCamModev"
+    ]
+  },
+  {
+    "addr": "0x12789c",
+    "name": "CCanPSA::QueryEPS",
+    "symbols": [
+      "_ZN7CCanPSA8QueryEPSEv"
+    ],
+    "source": "abi/query_senders.cpp",
+    "return": "void",
+    "types": [
+      "void*"
+    ],
+    "output": "evidence/typed-query-senders/12789c.c",
+    "output_sha256": "3bd96c51dab32857336d9eac3a40a0c08b3c09803ae48128b231a7b76aa9f9e5",
+    "assertions": "evidence/typed-query-senders/12789c.assertions",
+    "assertions_sha256": "c66bfd30e92b14c18cdb80f75d9fded420512feb14c5f711dbbe71d6136a2c4d",
+    "json_evidence": "evidence/typed-query-senders-json/12789c.json",
+    "json_evidence_sha256": "c72f94dfd971adcf45de5924d6b4f1b5419a2031c05cfd4c8e5a87b4540e6612",
+    "evidence": "evidence/query-senders.asm",
+    "assembly_corrections": [],
+    "dependencies": [
+      "_Z12GetTickCountv",
+      "_Z13Can_IsCamModev",
+      "_Z16Can_IsAvmCamModev",
+      "_ZN7CCanPSA5QueryEhh"
+    ]
+  },
+  {
+    "addr": "0x12a3a0",
+    "name": "CCanFord::QueryEPS",
+    "symbols": [
+      "_ZN8CCanFord8QueryEPSEv"
+    ],
+    "source": "abi/query_senders.cpp",
+    "return": "void",
+    "types": [
+      "void*"
+    ],
+    "output": "evidence/typed-query-senders/12a3a0.c",
+    "output_sha256": "0f9dce549ad514c518ffa10160bd01478ecd9ff0d7db5f4974a4070ab98355e6",
+    "assertions": "evidence/typed-query-senders/12a3a0.assertions",
+    "assertions_sha256": "07c20376af38d9b7aa48701d3e76ab1862219710701c1d3f4f0f6d5e0a2a9d73",
+    "json_evidence": "evidence/typed-query-senders-json/12a3a0.json",
+    "json_evidence_sha256": "13f49fb22860b799e923b473988a35ab80ad70616485486a6e82e6db6859564b",
+    "evidence": "evidence/query-senders.asm",
+    "assembly_corrections": [],
+    "dependencies": [
+      "_Z12GetTickCountv",
+      "_Z13Can_IsCamModev",
+      "_Z16Can_IsAvmCamModev",
+      "_ZN8CCanFord5QueryEhh",
+      "_ZNK4CCan13GetCanSubTypeEv"
+    ]
+  },
+  {
+    "addr": "0x12b46e",
+    "name": "CCanHyundai::QueryEPS",
+    "symbols": [
+      "_ZN11CCanHyundai8QueryEPSEv"
+    ],
+    "source": "abi/query_senders.cpp",
+    "return": "void",
+    "types": [
+      "void*"
+    ],
+    "output": "evidence/typed-query-senders/12b46e.c",
+    "output_sha256": "a36b28512fd6639aeaaf3db6fde4b521b0e74cfd4265f5715f410a519d332606",
+    "assertions": "evidence/typed-query-senders/12b46e.assertions",
+    "assertions_sha256": "a9d14c70d41043b4f0f89fe83c3f4f01753218db8ae27a251ac15d7172a75429",
+    "json_evidence": "evidence/typed-query-senders-json/12b46e.json",
+    "json_evidence_sha256": "33b71819ebdfb2d5331232d340328353068adf36784bfbf5558bc7bd35ce1416",
+    "evidence": "evidence/query-senders.asm",
+    "assembly_corrections": [],
+    "dependencies": [
+      "_Z12GetTickCountv",
+      "_Z13Can_IsCamModev",
+      "_Z16Can_IsAvmCamModev",
+      "_ZN11CCanHyundai5QueryEhh",
+      "_ZNK4CCan13GetCanSubTypeEv"
+    ]
+  },
+  {
+    "addr": "0x12bd28",
+    "name": "CCanChrysler::QueryEPS",
+    "symbols": [
+      "_ZN12CCanChrysler8QueryEPSEv"
+    ],
+    "source": "abi/query_senders.cpp",
+    "return": "void",
+    "types": [
+      "void*"
+    ],
+    "output": "evidence/typed-query-senders/12bd28.c",
+    "output_sha256": "8c2878538bfbec0011073d95665a34b8584c3cdf040022e0c093d0086c0dcf27",
+    "assertions": "evidence/typed-query-senders/12bd28.assertions",
+    "assertions_sha256": "52e7b3c425d40561482b7674a1caf9af2055850a93a42fd77d1b8c155e94fe17",
+    "json_evidence": "evidence/typed-query-senders-json/12bd28.json",
+    "json_evidence_sha256": "857ab05596f0d83449f163b43107bddd6adc8db3edb6f8483ab8b8c04d4cad5a",
+    "evidence": "evidence/query-senders.asm",
+    "assembly_corrections": [],
+    "dependencies": [
+      "_Z12GetTickCountv",
+      "_Z13Can_IsCamModev",
+      "_Z16Can_IsAvmCamModev",
+      "_ZN12CCanChrysler5QueryEhh"
+    ]
+  },
+  {
+    "addr": "0x13104c",
+    "name": "CCanMG_GS::Query",
+    "symbols": [
+      "_ZN9CCanMG_GS5QueryEh"
+    ],
+    "source": "abi/query_senders.cpp",
+    "return": "void",
+    "types": [
+      "void*",
+      "unsigned char"
+    ],
+    "output": "evidence/typed-query-senders/13104c.c",
+    "output_sha256": "477f5892743feaa9b9bfd8be5793f10ce1ef4a8d04ad9cbc211574d7111ff230",
+    "assertions": "evidence/typed-query-senders/13104c.assertions",
+    "assertions_sha256": "9faed8108457ca18319160940464ddbaa8a4e03e9528788554973cfb02c25f71",
+    "json_evidence": "evidence/typed-query-senders-json/13104c.json",
+    "json_evidence_sha256": "d4156f329f9f2d46b42849c5728979dd3154f9b0f82633205e014eac6eadb383",
+    "evidence": "evidence/query-senders.asm",
+    "assembly_corrections": [
+      "Predecrement STRB writes param1 at SP+7, and SendCanData receives that single byte; reconstruct the escaped scalar explicitly."
+    ],
+    "dependencies": []
+  },
+  {
+    "addr": "0x131df2",
+    "name": "CCanChryslerOther::Query",
+    "symbols": [
+      "_ZN17CCanChryslerOther5QueryEhhhh"
+    ],
+    "source": "abi/query_senders.cpp",
+    "return": "void",
+    "types": [
+      "void*",
+      "unsigned char",
+      "unsigned char",
+      "unsigned char",
+      "unsigned char"
+    ],
+    "output": "evidence/typed-query-senders/131df2.c",
+    "output_sha256": "5434f721e0ae41453b01b69956581e730ae5636cabcf9f679831f65387e26bdb",
+    "assertions": "evidence/typed-query-senders/131df2.assertions",
+    "assertions_sha256": "a48451b3152b6f5e587f3d656d06dbd253b6f3dc2b8114bcb64a9360f5c21bcc",
+    "json_evidence": "evidence/typed-query-senders-json/131df2.json",
+    "json_evidence_sha256": "a14a825482fec8301b96c15852650a77265c358a4e160d81f41688a6c620635a",
+    "evidence": "evidence/query-senders.asm",
+    "assembly_corrections": [],
+    "dependencies": []
+  },
+  {
+    "addr": "0x131ef6",
+    "name": "CCanChryslerOther::QueryEPS",
+    "symbols": [
+      "_ZN17CCanChryslerOther8QueryEPSEv"
+    ],
+    "source": "abi/query_senders.cpp",
+    "return": "void",
+    "types": [
+      "void*"
+    ],
+    "output": "evidence/typed-query-senders/131ef6.c",
+    "output_sha256": "14bad300ea2c5c5389be1d713665d645a408c145788b69710155cd57a0399a13",
+    "assertions": "evidence/typed-query-senders/131ef6.assertions",
+    "assertions_sha256": "6e28a0dc5b1bddc507a4df3ce50e1044efc25f2ff258bcfdf0d0f9127a949924",
+    "json_evidence": "evidence/typed-query-senders-json/131ef6.json",
+    "json_evidence_sha256": "81a93295667906e09b6b8ee0e6133d3124e2842ac79e9804f14f06fd75dfc133",
+    "evidence": "evidence/query-senders.asm",
+    "assembly_corrections": [],
+    "dependencies": [
+      "_Z12GetTickCountv",
+      "_Z13Can_IsCamModev",
+      "_Z16Can_IsAvmCamModev"
+    ]
+  },
+  {
+    "addr": "0x135204",
+    "name": "CCanChrOthRZ::QueryEPS",
+    "symbols": [
+      "_ZN12CCanChrOthRZ8QueryEPSEv"
+    ],
+    "source": "abi/query_senders.cpp",
+    "return": "void",
+    "types": [
+      "void*"
+    ],
+    "output": "evidence/typed-query-senders/135204.c",
+    "output_sha256": "23f93c23d8e96fd7a7915d56cd760cd3bad18edf040d51390149f08347bd3c6a",
+    "assertions": "evidence/typed-query-senders/135204.assertions",
+    "assertions_sha256": "d3d116c7aa7fbdccc04dff42b777324558023f0d8b20b17cb24db691d7409003",
+    "json_evidence": "evidence/typed-query-senders-json/135204.json",
+    "json_evidence_sha256": "9d108aa72cf7b70f26a274eb9627500f2922a722ea71637f177d8414b79bd83a",
+    "evidence": "evidence/query-senders.asm",
+    "assembly_corrections": [],
+    "dependencies": [
+      "_Z12GetTickCountv",
+      "_Z13Can_IsCamModev",
+      "_Z16Can_IsAvmCamModev"
+    ]
+  },
+  {
+    "addr": "0x137eb8",
+    "name": "CCanBenzSmart::QueryEps",
+    "symbols": [
+      "_ZN13CCanBenzSmart8QueryEpsEv"
+    ],
+    "source": "abi/query_senders.cpp",
+    "return": "void",
+    "types": [
+      "void*"
+    ],
+    "output": "evidence/typed-query-senders/137eb8.c",
+    "output_sha256": "102e7ec0f5b36a3d500b5fd2a7e5f89c98919a6f91617e02d68ed2c305fa8a5b",
+    "assertions": "evidence/typed-query-senders/137eb8.assertions",
+    "assertions_sha256": "2dd88ea78ac34583a35433a6df3491c081114bac6ec7e1f5e1487254cccc187a",
+    "json_evidence": "evidence/typed-query-senders-json/137eb8.json",
+    "json_evidence_sha256": "2d923bfa66c1f9fc6473c27e2f2295168ded3edc1132ae1c9b9e748a813c2f97",
+    "evidence": "evidence/query-senders.asm",
+    "assembly_corrections": [],
+    "dependencies": [
+      "_Z12GetTickCountv",
+      "_Z16Can_IsAvmCamModev",
+      "_ZN13CCanBenzSmart5QueryEhh"
+    ]
+  },
+  {
+    "addr": "0x13ce2a",
+    "name": "CCanHM_M5::Query",
+    "symbols": [
+      "_ZN9CCanHM_M55QueryEhh"
+    ],
+    "source": "abi/query_senders.cpp",
+    "return": "void",
+    "types": [
+      "void*",
+      "unsigned char",
+      "unsigned char"
+    ],
+    "output": "evidence/typed-query-senders/13ce2a.c",
+    "output_sha256": "bd0556157db1b53a5d1292f238905edb6c6f11a85cdcd098f3ff73e6790ae292",
+    "assertions": "evidence/typed-query-senders/13ce2a.assertions",
+    "assertions_sha256": "c620f85add37b8edb5e4401f6ffb1eb567e1b17f2081e88da3b2201dbb866dc5",
+    "json_evidence": "evidence/typed-query-senders-json/13ce2a.json",
+    "json_evidence_sha256": "070987523c88b0dc7b60f59a2b938b20d34e5804428b9662086ff686b8708482",
+    "evidence": "evidence/query-senders.asm",
+    "assembly_corrections": [
+      "Recreate contiguous scratch storage using the original stack offsets; preserve adjacent bytes during copies."
+    ],
+    "dependencies": [
+      "_Z5Sleepi"
+    ]
+  },
+  {
+    "addr": "0x1404b0",
+    "name": "CCanSLOutLander::QueryEps",
+    "symbols": [
+      "_ZN15CCanSLOutLander8QueryEpsEv"
+    ],
+    "source": "abi/query_senders.cpp",
+    "return": "void",
+    "types": [
+      "void*"
+    ],
+    "output": "evidence/typed-query-senders/1404b0.c",
+    "output_sha256": "3cb92867dd1cc8f9e63d825892caf57dd1a1f5543227188f6cc02cb169facb14",
+    "assertions": "evidence/typed-query-senders/1404b0.assertions",
+    "assertions_sha256": "f2f10873c928c86e4661393165cda0a8011e51a22502caaed447204479062de1",
+    "json_evidence": "evidence/typed-query-senders-json/1404b0.json",
+    "json_evidence_sha256": "6fce6d91abd00ccbc529cfe24458ad9f1ef065adadf6c0201cf1c70a556db5c2",
+    "evidence": "evidence/query-senders.asm",
+    "assembly_corrections": [],
+    "dependencies": [
+      "_Z12GetTickCountv",
+      "_Z16Can_IsAvmCamModev",
+      "_ZN15CCanSLOutLander5QueryEhh"
+    ]
+  },
+  {
+    "addr": "0x14205c",
+    "name": "CCanZHV3::QueryEPS",
+    "symbols": [
+      "_ZN8CCanZHV38QueryEPSEv"
+    ],
+    "source": "abi/query_senders.cpp",
+    "return": "void",
+    "types": [
+      "void*"
+    ],
+    "output": "evidence/typed-query-senders/14205c.c",
+    "output_sha256": "94d69bc77224db9f037cb6008637c2463031f173358306b4750f4b7047490cf4",
+    "assertions": "evidence/typed-query-senders/14205c.assertions",
+    "assertions_sha256": "eb0d011c85b843ca5c8920d2d2d2c61306b69e4922243210c33e4384818aafeb",
+    "json_evidence": "evidence/typed-query-senders-json/14205c.json",
+    "json_evidence_sha256": "3ad0afc8274cb4d8369da1285565443b7343a85429dfde162d0d4270bf5c0a1a",
+    "evidence": "evidence/query-senders.asm",
+    "assembly_corrections": [],
+    "dependencies": [
+      "_Z12GetTickCountv",
+      "_Z13Can_IsCamModev",
+      "_Z16Can_IsAvmCamModev",
+      "_ZN8CCanZHV35QueryEh"
+    ]
+  },
+  {
+    "addr": "0x1441d6",
+    "name": "CCanDoblo::Query",
+    "symbols": [
+      "_ZN9CCanDoblo5QueryEhhhh"
+    ],
+    "source": "abi/query_senders.cpp",
+    "return": "void",
+    "types": [
+      "void*",
+      "unsigned char",
+      "unsigned char",
+      "unsigned char",
+      "unsigned char"
+    ],
+    "output": "evidence/typed-query-senders/1441d6.c",
+    "output_sha256": "e0a0f1bb880d525cf68a312e796aa1d776a83e00bf2e4a7e5b2f0149093e138a",
+    "assertions": "evidence/typed-query-senders/1441d6.assertions",
+    "assertions_sha256": "56b3c903fcc18f6e07dafec203fe5d9f46fbfb18dabe9bc5918d95b75d387884",
+    "json_evidence": "evidence/typed-query-senders-json/1441d6.json",
+    "json_evidence_sha256": "b1ddccb1a2b1c49fce3f73ec28b26b984c7669452aa4fff5a165abacb86525e3",
+    "evidence": "evidence/query-senders.asm",
+    "assembly_corrections": [],
+    "dependencies": []
+  },
+  {
+    "addr": "0x1451bc",
+    "name": "CCanBMW_Mini::QueryEps",
+    "symbols": [
+      "_ZN12CCanBMW_Mini8QueryEpsEv"
+    ],
+    "source": "abi/query_senders.cpp",
+    "return": "void",
+    "types": [
+      "void*"
+    ],
+    "output": "evidence/typed-query-senders/1451bc.c",
+    "output_sha256": "fc4fb5081a1ab4e1d0bc0dc35f1d39f617fdab77fe854feb37a62e6a3de62a5e",
+    "assertions": "evidence/typed-query-senders/1451bc.assertions",
+    "assertions_sha256": "bb688a79e42f6174998b7c3fe54315d5bfe48d8624fc536db2162fd601935a54",
+    "json_evidence": "evidence/typed-query-senders-json/1451bc.json",
+    "json_evidence_sha256": "9c0c3aeae73390208bcee68894191eeabbe5cfa7e1c997b8ef7b3bcb6af6774a",
+    "evidence": "evidence/query-senders.asm",
+    "assembly_corrections": [],
+    "dependencies": [
+      "_Z12GetTickCountv",
+      "_Z16Can_IsAvmCamModev",
+      "_ZN12CCanBMW_Mini9QueryInfoEh"
+    ]
+  },
+  {
+    "addr": "0x147656",
+    "name": "CCanDffg::Query",
+    "symbols": [
+      "_ZN8CCanDffg5QueryEh"
+    ],
+    "source": "abi/query_senders.cpp",
+    "return": "void",
+    "types": [
+      "void*",
+      "unsigned char"
+    ],
+    "output": "evidence/typed-query-senders/147656.c",
+    "output_sha256": "b4c4f51e67b7c2cd6378234fb31d0a68b9cbb42fa79a91e9322f668c658082ff",
+    "assertions": "evidence/typed-query-senders/147656.assertions",
+    "assertions_sha256": "71f10e94e33011f8dcecd06ca67f10ee0a7b1e14db22a109d070b1613a6ed085",
+    "json_evidence": "evidence/typed-query-senders-json/147656.json",
+    "json_evidence_sha256": "136aede04ea9a60f1d40410a76dba080ee5c1b4c2f425e4bd25a84e375e2bcf1",
+    "evidence": "evidence/query-senders.asm",
+    "assembly_corrections": [
+      "Recreate contiguous scratch storage using the original stack offsets; preserve adjacent bytes during copies."
+    ],
+    "dependencies": []
+  },
+  {
+    "addr": "0x1495fc",
+    "name": "CCanGeelyEC7::Query",
+    "symbols": [
+      "_ZN12CCanGeelyEC75QueryEhh"
+    ],
+    "source": "abi/query_senders.cpp",
+    "return": "void",
+    "types": [
+      "void*",
+      "unsigned char",
+      "unsigned char"
+    ],
+    "output": "evidence/typed-query-senders/1495fc.c",
+    "output_sha256": "4821d8f5f72b92de1e69777cfdabe89c17508d952b5a72951b32a88c3ab2aebb",
+    "assertions": "evidence/typed-query-senders/1495fc.assertions",
+    "assertions_sha256": "2688f239ed024449e34d098d88daec799d610129037ea28f9e7343a0d7fca102",
+    "json_evidence": "evidence/typed-query-senders-json/1495fc.json",
+    "json_evidence_sha256": "df6e9cd34960028b401c069c2bceddcc65192cf7bf0b2b6521d2f79d799b6b92",
+    "evidence": "evidence/query-senders.asm",
+    "assembly_corrections": [
+      "Recreate contiguous scratch storage using the original stack offsets; preserve adjacent bytes during copies."
+    ],
+    "dependencies": [
+      "_Z5Sleepi"
+    ]
+  },
+  {
+    "addr": "0x14961a",
+    "name": "CCanGeelyEC7::QueryEps",
+    "symbols": [
+      "_ZN12CCanGeelyEC78QueryEpsEv"
+    ],
+    "source": "abi/query_senders.cpp",
+    "return": "void",
+    "types": [
+      "void*"
+    ],
+    "output": "evidence/typed-query-senders/14961a.c",
+    "output_sha256": "81662603199a32ff036b716d19245a944295d64aa8c72f5376fd9a01e24d99f4",
+    "assertions": "evidence/typed-query-senders/14961a.assertions",
+    "assertions_sha256": "11ff471e36b7ce3d322aeb9d7c5e73b91bbd9a7d32c11c6e4aa959f0366503c8",
+    "json_evidence": "evidence/typed-query-senders-json/14961a.json",
+    "json_evidence_sha256": "52e42662b76f9b2a28cd7fce9fca62868519f6b646c1207bec8e486feb391cf8",
+    "evidence": "evidence/query-senders.asm",
+    "assembly_corrections": [],
+    "dependencies": [
+      "_Z12GetTickCountv",
+      "_Z16Can_IsAvmCamModev",
+      "_ZN12CCanGeelyEC75QueryEhh"
+    ]
+  },
+  {
+    "addr": "0x14e7b4",
+    "name": "CCanHM_FML::Query",
+    "symbols": [
+      "_ZN10CCanHM_FML5QueryEh"
+    ],
+    "source": "abi/query_senders.cpp",
+    "return": "void",
+    "types": [
+      "void*",
+      "unsigned char"
+    ],
+    "output": "evidence/typed-query-senders/14e7b4.c",
+    "output_sha256": "04a58275f3dbe83c6ae119fba915aea1cbfe4b7c93121620fc8a149b367c3f96",
+    "assertions": "evidence/typed-query-senders/14e7b4.assertions",
+    "assertions_sha256": "ae9bf0e72982a80eef2a4a770fb8c75b1f9ac0fcec972405e3d087039841f690",
+    "json_evidence": "evidence/typed-query-senders-json/14e7b4.json",
+    "json_evidence_sha256": "4de50f47550105382f935c2a39dd9537380949bba85d1eb58658b7fac0446aa1",
+    "evidence": "evidence/query-senders.asm",
+    "assembly_corrections": [
+      "Recreate contiguous scratch storage using the original stack offsets; preserve adjacent bytes during copies."
+    ],
+    "dependencies": []
+  },
+  {
+    "addr": "0x14fe98",
+    "name": "CCanHT_X7::Query",
+    "symbols": [
+      "_ZN9CCanHT_X75QueryEh"
+    ],
+    "source": "abi/query_senders.cpp",
+    "return": "void",
+    "types": [
+      "void*",
+      "unsigned char"
+    ],
+    "output": "evidence/typed-query-senders/14fe98.c",
+    "output_sha256": "098245bf709abba173f821e5dd3c79d8669df2701175048dedb08278ff2e719a",
+    "assertions": "evidence/typed-query-senders/14fe98.assertions",
+    "assertions_sha256": "8872867a99b8aecf87e2f1e3eb0991026130f3886e10ba77d3e1542bb59ebf82",
+    "json_evidence": "evidence/typed-query-senders-json/14fe98.json",
+    "json_evidence_sha256": "aebca8e0be9101313c543bf6b3774f61c98b391a568945d4f5eb0f818d61e511",
+    "evidence": "evidence/query-senders.asm",
+    "assembly_corrections": [
+      "Recreate contiguous scratch storage using the original stack offsets; preserve adjacent bytes during copies."
+    ],
+    "dependencies": []
+  },
+  {
+    "addr": "0x1512e6",
+    "name": "CCanGmSb::QueryEps",
+    "symbols": [
+      "_ZN8CCanGmSb8QueryEpsEv"
+    ],
+    "source": "abi/query_senders.cpp",
+    "return": "void",
+    "types": [
+      "void*"
+    ],
+    "output": "evidence/typed-query-senders/1512e6.c",
+    "output_sha256": "93b59abf48a2af0baed18a9a14a12f2514cc9b0ce360d8e3a8be787c24492427",
+    "assertions": "evidence/typed-query-senders/1512e6.assertions",
+    "assertions_sha256": "85f1a21d5fc11b34babf590cc1419f75c46e1d323a6b291a2a4dcc691c3cb6bb",
+    "json_evidence": "evidence/typed-query-senders-json/1512e6.json",
+    "json_evidence_sha256": "822680aa48b2bef8e47a803e3346319558ac344e1a8004ddefce7eab4239b5ff",
+    "evidence": "evidence/query-senders.asm",
+    "assembly_corrections": [
+      "0x151316 writes the sole transmitted byte to zero. The remaining saved R1 bytes are outside the length-one packet.",
+      "Recreate contiguous scratch storage using the original stack offsets; preserve adjacent bytes during copies."
+    ],
+    "dependencies": [
+      "_Z12GetTickCountv",
+      "_Z16Can_IsAvmCamModev"
+    ]
+  },
+  {
+    "addr": "0x152722",
+    "name": "CCanGeelyBoy::Query",
+    "symbols": [
+      "_ZN12CCanGeelyBoy5QueryEhh"
+    ],
+    "source": "abi/query_senders.cpp",
+    "return": "void",
+    "types": [
+      "void*",
+      "unsigned char",
+      "unsigned char"
+    ],
+    "output": "evidence/typed-query-senders/152722.c",
+    "output_sha256": "7b8c37479b4bd29cfe10e719db105a2e161dc8f9ec7c8ba5dd5c1016852e699e",
+    "assertions": "evidence/typed-query-senders/152722.assertions",
+    "assertions_sha256": "f2a854ba2b5f36ad0cbb6a377329a47ce9eec01e98985e9b5974abbe78a5c990",
+    "json_evidence": "evidence/typed-query-senders-json/152722.json",
+    "json_evidence_sha256": "15061382a80a3343aa318073c17cbc5c4897b7cc473d86edfd9902d96e34fd7e",
+    "evidence": "evidence/query-senders.asm",
+    "assembly_corrections": [
+      "Recreate contiguous scratch storage using the original stack offsets; preserve adjacent bytes during copies."
+    ],
+    "dependencies": [
+      "_Z5Sleepi"
+    ]
+  },
+  {
+    "addr": "0x152ffc",
+    "name": "CCanDfJyX5::Query",
+    "symbols": [
+      "_ZN10CCanDfJyX55QueryEh"
+    ],
+    "source": "abi/query_senders.cpp",
+    "return": "void",
+    "types": [
+      "void*",
+      "unsigned char"
+    ],
+    "output": "evidence/typed-query-senders/152ffc.c",
+    "output_sha256": "3a51ffc043161bc06afa66ec2892a347813b534f1d8d23d5458bb93e726581a1",
+    "assertions": "evidence/typed-query-senders/152ffc.assertions",
+    "assertions_sha256": "1c2e76a1705ca64453bf0fd3f0fd7227336598e4ac4992e12f8cb2cc26d708b3",
+    "json_evidence": "evidence/typed-query-senders-json/152ffc.json",
+    "json_evidence_sha256": "50616926016051e839301ff1859567ddd391954bb25b214a7259b90bab78442a",
+    "evidence": "evidence/query-senders.asm",
+    "assembly_corrections": [
+      "Recreate contiguous scratch storage using the original stack offsets; preserve adjacent bytes during copies."
+    ],
+    "dependencies": []
+  },
+  {
+    "addr": "0x1544fa",
+    "name": "CCanAccordXbs::QueryEPS",
+    "symbols": [
+      "_ZN13CCanAccordXbs8QueryEPSEv"
+    ],
+    "source": "abi/query_senders.cpp",
+    "return": "void",
+    "types": [
+      "void*"
+    ],
+    "output": "evidence/typed-query-senders/1544fa.c",
+    "output_sha256": "7348fcaafccd3528d5537edb4f5b9b6277b5a2656be5700eabdfee1f799263b5",
+    "assertions": "evidence/typed-query-senders/1544fa.assertions",
+    "assertions_sha256": "72ac19cd8d95297d55c75514ff3ba0412d75a0a4373de6294797e06ed1267a94",
+    "json_evidence": "evidence/typed-query-senders-json/1544fa.json",
+    "json_evidence_sha256": "bd966f36df27156bf9ba62b113387ac07b55a691c7a52c8a44c5f453e83bd48c",
+    "evidence": "evidence/query-senders.asm",
+    "assembly_corrections": [
+      "Saved R1 high half lies beyond the two-byte packet. Preserve the two explicit STRB values and remove the unused high-half read.",
+      "Recreate contiguous scratch storage using the original stack offsets; preserve adjacent bytes during copies."
+    ],
+    "dependencies": [
+      "_Z12GetTickCountv",
+      "_Z13Can_IsCamModev",
+      "_Z16Can_IsAvmCamModev"
+    ]
+  },
+  {
+    "addr": "0x155492",
+    "name": "CCanBaicEC180::Query",
+    "symbols": [
+      "_ZN13CCanBaicEC1805QueryEh"
+    ],
+    "source": "abi/query_senders.cpp",
+    "return": "void",
+    "types": [
+      "void*",
+      "unsigned char"
+    ],
+    "output": "evidence/typed-query-senders/155492.c",
+    "output_sha256": "2f24e3555f9ad1b7ebe96544a672626d90b97f9c318dd6284bc9225733278ec4",
+    "assertions": "evidence/typed-query-senders/155492.assertions",
+    "assertions_sha256": "aa69482210766bbbf89e13abfca6153005d6ed087810e6480ead44bbd24a7b46",
+    "json_evidence": "evidence/typed-query-senders-json/155492.json",
+    "json_evidence_sha256": "6c634dbbcc783f2516c32308d59227d14d142294aadb04e2ba5c4e19bd036b10",
+    "evidence": "evidence/query-senders.asm",
+    "assembly_corrections": [
+      "Recreate contiguous scratch storage using the original stack offsets; preserve adjacent bytes during copies."
+    ],
+    "dependencies": []
+  },
+  {
+    "addr": "0x15634a",
+    "name": "CCanAccordLowXbs::QueryEPS",
+    "symbols": [
+      "_ZN16CCanAccordLowXbs8QueryEPSEv"
+    ],
+    "source": "abi/query_senders.cpp",
+    "return": "void",
+    "types": [
+      "void*"
+    ],
+    "output": "evidence/typed-query-senders/15634a.c",
+    "output_sha256": "d1b58b53cf444bdd93db9f6903c8f7339358adf66a64b5b35f8bcad97cca76f4",
+    "assertions": "evidence/typed-query-senders/15634a.assertions",
+    "assertions_sha256": "e5d8113ac3e7c234186db1bea8652c9e372f428c5f256b238b3a91a6dc9d4dee",
+    "json_evidence": "evidence/typed-query-senders-json/15634a.json",
+    "json_evidence_sha256": "d6d8b9a8a0746c0f915007916e107ae6359ce5e3cb5fc206fdd4c23d5eb7324c",
+    "evidence": "evidence/query-senders.asm",
+    "assembly_corrections": [
+      "Saved R1 high half lies beyond the two-byte packet. Preserve the two explicit STRB values and remove the unused high-half read.",
+      "Recreate contiguous scratch storage using the original stack offsets; preserve adjacent bytes during copies."
+    ],
+    "dependencies": [
+      "_Z12GetTickCountv",
+      "_Z13Can_IsCamModev",
+      "_Z16Can_IsAvmCamModev"
+    ]
+  },
+  {
+    "addr": "0x15a452",
+    "name": "CCanMZD_CX5::Query",
+    "symbols": [
+      "_ZN11CCanMZD_CX55QueryEh"
+    ],
+    "source": "abi/query_senders.cpp",
+    "return": "void",
+    "types": [
+      "void*",
+      "unsigned char"
+    ],
+    "output": "evidence/typed-query-senders/15a452.c",
+    "output_sha256": "e4ed077c47abcdea75951524c9d0cfefd5359db4a6c466233046d3c8c1d19b5a",
+    "assertions": "evidence/typed-query-senders/15a452.assertions",
+    "assertions_sha256": "0e3f3c08487ca6cd96da7f94bb7b06be45e16a7dc7ebd6b550b848dd3b0057fb",
+    "json_evidence": "evidence/typed-query-senders-json/15a452.json",
+    "json_evidence_sha256": "778657199fe53462433c27fc52d21c5664f1b8bb2cbe27964c258034015cb019",
+    "evidence": "evidence/query-senders.asm",
+    "assembly_corrections": [
+      "Recreate contiguous scratch storage using the original stack offsets; preserve adjacent bytes during copies."
+    ],
+    "dependencies": []
+  },
+  {
+    "addr": "0x15a990",
+    "name": "CCanToyotaSpy::QueryEPS",
+    "symbols": [
+      "_ZN13CCanToyotaSpy8QueryEPSEv"
+    ],
+    "source": "abi/query_senders.cpp",
+    "return": "void",
+    "types": [
+      "void*"
+    ],
+    "output": "evidence/typed-query-senders/15a990.c",
+    "output_sha256": "a468b73aa1152bd468bc726296144f90118ccbf1d63d227a535cfa54775af976",
+    "assertions": "evidence/typed-query-senders/15a990.assertions",
+    "assertions_sha256": "08f85b27b6f236cee3057d70c817e00329cf33aa28e41fd312c61cff54f3e875",
+    "json_evidence": "evidence/typed-query-senders-json/15a990.json",
+    "json_evidence_sha256": "cfefcc4d4f09c5b64c2db090cb9b2b108345c8c525769f921c2e52ade5026a27",
+    "evidence": "evidence/query-senders.asm",
+    "assembly_corrections": [
+      "Saved R1 high half lies beyond the two-byte packet. Preserve the two explicit STRB values and remove the unused high-half read.",
+      "Recreate contiguous scratch storage using the original stack offsets; preserve adjacent bytes during copies."
+    ],
+    "dependencies": [
+      "_Z12GetTickCountv",
+      "_Z13Can_IsCamModev",
+      "_Z16Can_IsAvmCamModev"
+    ]
+  },
+  {
+    "addr": "0x15e212",
+    "name": "CCanCadillacWithCD::Query",
+    "symbols": [
+      "_ZN18CCanCadillacWithCD5QueryEh"
+    ],
+    "source": "abi/query_senders.cpp",
+    "return": "void",
+    "types": [
+      "void*",
+      "unsigned char"
+    ],
+    "output": "evidence/typed-query-senders/15e212.c",
+    "output_sha256": "acfd45dd90a01fec0911b32873111e151665f58be972898e63e323af5b7c1f35",
+    "assertions": "evidence/typed-query-senders/15e212.assertions",
+    "assertions_sha256": "6330bf4ab40cd3ed7bbc2fcc6c74ee0c2e4a054eba740fb6cdad5d7b5cdeab98",
+    "json_evidence": "evidence/typed-query-senders-json/15e212.json",
+    "json_evidence_sha256": "31d1b20056c9b1637f2cec24da6cc49b58fe96f5ecd76bb22fcc0cdf8d43ae80",
+    "evidence": "evidence/query-senders.asm",
+    "assembly_corrections": [
+      "Predecrement STRB writes param1 at SP+7, and SendCanData receives that single byte; reconstruct the escaped scalar explicitly."
+    ],
+    "dependencies": []
+  },
+  {
+    "addr": "0x15eafa",
+    "name": "CCanObd::Query",
+    "symbols": [
+      "_ZN7CCanObd5QueryEh"
+    ],
+    "source": "abi/query_senders.cpp",
+    "return": "void",
+    "types": [
+      "void*",
+      "unsigned char"
+    ],
+    "output": "evidence/typed-query-senders/15eafa.c",
+    "output_sha256": "8db0f8be6824c5c9258de8c514d09d034d60d4d8fca95c8f88c55b6f0d5730cc",
+    "assertions": "evidence/typed-query-senders/15eafa.assertions",
+    "assertions_sha256": "d515ba9999f82b7a3354bbf7d0b188ab2617576ec9d4ee9daf75e426e23056ea",
+    "json_evidence": "evidence/typed-query-senders-json/15eafa.json",
+    "json_evidence_sha256": "265db2d1c3baef487b6bed25818322b80e6481eba6cc2bbe9ed5af3534741142",
+    "evidence": "evidence/query-senders.asm",
+    "assembly_corrections": [
+      "Recreate contiguous scratch storage using the original stack offsets; preserve adjacent bytes during copies."
+    ],
+    "dependencies": []
+  },
+  {
+    "addr": "0x161024",
+    "name": "CCanGolfBaseXp::QueryEPS",
+    "symbols": [
+      "_ZN14CCanGolfBaseXp8QueryEPSEv"
+    ],
+    "source": "abi/query_senders.cpp",
+    "return": "void",
+    "types": [
+      "void*"
+    ],
+    "output": "evidence/typed-query-senders/161024.c",
+    "output_sha256": "b668bf49587a1939cb732283637a325e8e377811efdddc0f7bb98c4205c327a1",
+    "assertions": "evidence/typed-query-senders/161024.assertions",
+    "assertions_sha256": "b2a1886187a482b880034def2c8c65575cf9cb7fab1e28de3f0093cdf2027b99",
+    "json_evidence": "evidence/typed-query-senders-json/161024.json",
+    "json_evidence_sha256": "d219c61d79ed41f2ed6b6927480d1dad5a179d761b4bc73848efbd26e4bd5091",
+    "evidence": "evidence/query-senders.asm",
+    "assembly_corrections": [
+      "Saved R1 high half lies beyond the two-byte packet. Preserve the two explicit STRB values and remove the unused high-half read.",
+      "Recreate contiguous scratch storage using the original stack offsets; preserve adjacent bytes during copies."
+    ],
+    "dependencies": [
+      "_Z12GetTickCountv",
+      "_Z13Can_IsCamModev",
+      "_Z16Can_IsAvmCamModev"
+    ]
+  },
+  {
+    "addr": "0x161d40",
+    "name": "CCanGMC::QueryEPS",
+    "symbols": [
+      "_ZN7CCanGMC8QueryEPSEv"
+    ],
+    "source": "abi/query_senders.cpp",
+    "return": "void",
+    "types": [
+      "void*"
+    ],
+    "output": "evidence/typed-query-senders/161d40.c",
+    "output_sha256": "01361ed2db91f2d0cdd4e237fb90864bcbc827ba6ba19069cdf2f1411f87e1d8",
+    "assertions": "evidence/typed-query-senders/161d40.assertions",
+    "assertions_sha256": "fc01ebd032d8d2af94cb78ea392af08f111969bfaa99640da02e8c6bd4e2f53a",
+    "json_evidence": "evidence/typed-query-senders-json/161d40.json",
+    "json_evidence_sha256": "05ec0348544de00fe38790ab9573b5e66ab1cd3180d9ad2b396e278490b1b0e7",
+    "evidence": "evidence/query-senders.asm",
+    "assembly_corrections": [],
+    "dependencies": [
+      "_Z12GetTickCountv",
+      "_Z13Can_IsCamModev",
+      "_Z16Can_IsAvmCamModev",
+      "_ZN7CCanGMC5QueryEhh"
+    ]
+  },
+  {
+    "addr": "0x166856",
+    "name": "CCanTouaregWc::QueryEps",
+    "symbols": [
+      "_ZN13CCanTouaregWc8QueryEpsEv"
+    ],
+    "source": "abi/query_senders.cpp",
+    "return": "void",
+    "types": [
+      "void*"
+    ],
+    "output": "evidence/typed-query-senders/166856.c",
+    "output_sha256": "0ebaa288fb37a327ee46875284d2ef85369fdfd02c2bd1504de2f3f8825b6038",
+    "assertions": "evidence/typed-query-senders/166856.assertions",
+    "assertions_sha256": "91fdf393d15d299ab4f0d97d76a24d61efe017a223afc8a6dce4002cabd34c7b",
+    "json_evidence": "evidence/typed-query-senders-json/166856.json",
+    "json_evidence_sha256": "ec117d5f7e6e027079e324ada66dc9413431a0d7462260f3de3394bfcbf395b5",
+    "evidence": "evidence/query-senders.asm",
+    "assembly_corrections": [],
+    "dependencies": [
+      "_Z12GetTickCountv",
+      "_Z16Can_IsAvmCamModev",
+      "_ZN13CCanTouaregWc5QueryEhhh"
+    ]
+  },
+  {
+    "addr": "0x166e16",
+    "name": "CCanQorosDj::Query",
+    "symbols": [
+      "_ZN11CCanQorosDj5QueryEh"
+    ],
+    "source": "abi/query_senders.cpp",
+    "return": "void",
+    "types": [
+      "void*",
+      "unsigned char"
+    ],
+    "output": "evidence/typed-query-senders/166e16.c",
+    "output_sha256": "9163e3706e6a5753034e013f3e71bc4d586ae72cc2c45df8f0afcdfcb09eeefa",
+    "assertions": "evidence/typed-query-senders/166e16.assertions",
+    "assertions_sha256": "f8dbfea431c572cdeb9d2a55681dc7a40c94b110307a6ed21bc17c505e516204",
+    "json_evidence": "evidence/typed-query-senders-json/166e16.json",
+    "json_evidence_sha256": "b1883a7af6e868198ac749110e12f8510940d90dd847b937e6e32ff91732bf0c",
+    "evidence": "evidence/query-senders.asm",
+    "assembly_corrections": [
+      "Recreate contiguous scratch storage using the original stack offsets; preserve adjacent bytes during copies."
+    ],
+    "dependencies": []
+  },
+  {
+    "addr": "0x1695d8",
+    "name": "CCanHanT_OD::Query",
+    "symbols": [
+      "_ZN11CCanHanT_OD5QueryEh"
+    ],
+    "source": "abi/query_senders.cpp",
+    "return": "void",
+    "types": [
+      "void*",
+      "unsigned char"
+    ],
+    "output": "evidence/typed-query-senders/1695d8.c",
+    "output_sha256": "ee1e99dace1c130fdf3906a3412afdec2446cece7a2db5a367ed61625eb85ca9",
+    "assertions": "evidence/typed-query-senders/1695d8.assertions",
+    "assertions_sha256": "972f2c522a04b7e48d15cd2a9e7f277e156143bdc577d033788a095692a8f419",
+    "json_evidence": "evidence/typed-query-senders-json/1695d8.json",
+    "json_evidence_sha256": "c20d1f9d2ab20caca6f9206caf1bceeab0ae4f83d483ecb6620a68d55b6d5244",
+    "evidence": "evidence/query-senders.asm",
+    "assembly_corrections": [
+      "Recreate contiguous scratch storage using the original stack offsets; preserve adjacent bytes during copies."
+    ],
+    "dependencies": []
+  },
+  {
+    "addr": "0x1695ec",
+    "name": "CCanHanT_OD::QueryEps",
+    "symbols": [
+      "_ZN11CCanHanT_OD8QueryEpsEv"
+    ],
+    "source": "abi/query_senders.cpp",
+    "return": "void",
+    "types": [
+      "void*"
+    ],
+    "output": "evidence/typed-query-senders/1695ec.c",
+    "output_sha256": "a8685d5ed65ab6ab10caf2b072eab3ed7490934d6ddfd35737a7f47aabe157d7",
+    "assertions": "evidence/typed-query-senders/1695ec.assertions",
+    "assertions_sha256": "da959de624a4c2f232daa5ed62e42ab1282f92f0f4d29fc87fcc607fa878bee3",
+    "json_evidence": "evidence/typed-query-senders-json/1695ec.json",
+    "json_evidence_sha256": "9c0eba870955899c84029854946bf90d7dc2923906f4372a55e816c679d53292",
+    "evidence": "evidence/query-senders.asm",
+    "assembly_corrections": [],
+    "dependencies": [
+      "_Z12GetTickCountv",
+      "_Z16Can_IsAvmCamModev",
+      "_ZN11CCanHanT_OD5QueryEh"
+    ]
+  },
+  {
+    "addr": "0x169e5c",
+    "name": "CCanBenzHz::QueryEps",
+    "symbols": [
+      "_ZN10CCanBenzHz8QueryEpsEv"
+    ],
+    "source": "abi/query_senders.cpp",
+    "return": "void",
+    "types": [
+      "void*"
+    ],
+    "output": "evidence/typed-query-senders/169e5c.c",
+    "output_sha256": "b6c100f0d8d5a5e0bd26516f3b8ece45db402e4a7b0a76e3b94a749e3cbb5eea",
+    "assertions": "evidence/typed-query-senders/169e5c.assertions",
+    "assertions_sha256": "6808e7f948f0c8b1c9139ed03d2fe4505f46e216aed2d1fff064aa1995f982e1",
+    "json_evidence": "evidence/typed-query-senders-json/169e5c.json",
+    "json_evidence_sha256": "1f7cfe8212887366b3f178b5453d1ed5be0572215300fd0fe5cb9273b6883a20",
+    "evidence": "evidence/query-senders.asm",
+    "assembly_corrections": [],
+    "dependencies": [
+      "_Z12GetTickCountv",
+      "_Z16Can_IsAvmCamModev",
+      "_ZN10CCanBenzHz5QueryEhh"
+    ]
+  },
+  {
+    "addr": "0x16bf36",
+    "name": "CCanBC_ZMYT::Query",
+    "symbols": [
+      "_ZN11CCanBC_ZMYT5QueryEh"
+    ],
+    "source": "abi/query_senders.cpp",
+    "return": "void",
+    "types": [
+      "void*",
+      "unsigned char"
+    ],
+    "output": "evidence/typed-query-senders/16bf36.c",
+    "output_sha256": "6f813f1bc2b29efac6e23ce61d6f17a940c9d86a7413abadcd6893be123352ad",
+    "assertions": "evidence/typed-query-senders/16bf36.assertions",
+    "assertions_sha256": "7360259f04e4804828535f6d252ca2b70cc42cb6a8af833b34e48778932eaa6c",
+    "json_evidence": "evidence/typed-query-senders-json/16bf36.json",
+    "json_evidence_sha256": "35b34551460d73f9bf0e12c752c2ae0b41c47240f46f04cde9309fd248dd80ca",
+    "evidence": "evidence/query-senders.asm",
+    "assembly_corrections": [
+      "Recreate contiguous scratch storage using the original stack offsets; preserve adjacent bytes during copies."
+    ],
+    "dependencies": []
+  },
+  {
+    "addr": "0x16bf4a",
+    "name": "CCanBC_ZMYT::QueryEps",
+    "symbols": [
+      "_ZN11CCanBC_ZMYT8QueryEpsEv"
+    ],
+    "source": "abi/query_senders.cpp",
+    "return": "void",
+    "types": [
+      "void*"
+    ],
+    "output": "evidence/typed-query-senders/16bf4a.c",
+    "output_sha256": "0355fc5a3e9700a7c9d9189a1b7e300531e3a113b01ed3524648e2d251f80310",
+    "assertions": "evidence/typed-query-senders/16bf4a.assertions",
+    "assertions_sha256": "584b9192a075a8a48469c0e6f73fa1840137bc4398c0edaa444ba3f2d47daa90",
+    "json_evidence": "evidence/typed-query-senders-json/16bf4a.json",
+    "json_evidence_sha256": "c9bb2dc7592597456cf1595acd2ecfdccb3b2925881cd1d6286131f3c1ce47f5",
+    "evidence": "evidence/query-senders.asm",
+    "assembly_corrections": [],
+    "dependencies": [
+      "_Z12GetTickCountv",
+      "_Z16Can_IsAvmCamModev",
+      "_ZN11CCanBC_ZMYT5QueryEh"
+    ]
+  },
+  {
+    "addr": "0x174430",
+    "name": "CCanLandWindRzc::Query",
+    "symbols": [
+      "_ZN15CCanLandWindRzc5QueryEh"
+    ],
+    "source": "abi/query_senders.cpp",
+    "return": "void",
+    "types": [
+      "void*",
+      "unsigned char"
+    ],
+    "output": "evidence/typed-query-senders/174430.c",
+    "output_sha256": "fe2875ba4b8fe59c615a30b4a164aba2c5fb9af63c13c1a7000f1c14cde7cc07",
+    "assertions": "evidence/typed-query-senders/174430.assertions",
+    "assertions_sha256": "d3380985136025ab7f97ed440f3dee7c66ac71a0ebd66f1c81129eab7af4d9e3",
+    "json_evidence": "evidence/typed-query-senders-json/174430.json",
+    "json_evidence_sha256": "c1d93d932ec8ad2783fa0a7677d8fe8d30fc81b1f7fc88253060dc4c852d8637",
+    "evidence": "evidence/query-senders.asm",
+    "assembly_corrections": [
+      "Recreate contiguous scratch storage using the original stack offsets; preserve adjacent bytes during copies."
+    ],
+    "dependencies": []
+  },
+  {
+    "addr": "0x179748",
+    "name": "CCanGmWc::Query",
+    "symbols": [
+      "_ZN8CCanGmWc5QueryEhhh"
+    ],
+    "source": "abi/query_senders.cpp",
+    "return": "void",
+    "types": [
+      "void*",
+      "unsigned char",
+      "unsigned char",
+      "unsigned char"
+    ],
+    "output": "evidence/typed-query-senders/179748.c",
+    "output_sha256": "0e8a0aca295a16ca6cfdfe64059ac6a31618e5ad2995b061872f981a450cf1cf",
+    "assertions": "evidence/typed-query-senders/179748.assertions",
+    "assertions_sha256": "b3537768b6f863f597661a628bc5834f80ecadb36cf4be99fc11d7a6221efa1d",
+    "json_evidence": "evidence/typed-query-senders-json/179748.json",
+    "json_evidence_sha256": "1ff278a05a90e218eb5c5048fec2b009e8424cde4bb712759f016de05db3a040",
+    "evidence": "evidence/query-senders.asm",
+    "assembly_corrections": [],
+    "dependencies": []
+  },
+  {
+    "addr": "0x17a322",
+    "name": "CCanAudi_ZMYT::Query",
+    "symbols": [
+      "_ZN13CCanAudi_ZMYT5QueryEh"
+    ],
+    "source": "abi/query_senders.cpp",
+    "return": "void",
+    "types": [
+      "void*",
+      "unsigned char"
+    ],
+    "output": "evidence/typed-query-senders/17a322.c",
+    "output_sha256": "9f4a799c28806e8f9a9da0123b1968ab851fc7da55c792852002fc8a840cc29f",
+    "assertions": "evidence/typed-query-senders/17a322.assertions",
+    "assertions_sha256": "9f6a1194e41609db1147b11f413283d710e67c454d3f7094df29d33b57a6b3a9",
+    "json_evidence": "evidence/typed-query-senders-json/17a322.json",
+    "json_evidence_sha256": "456a3a51003790b85c764af04c06c32d836a03e9a79d2e32777d28a9e65ccfff",
+    "evidence": "evidence/query-senders.asm",
+    "assembly_corrections": [
+      "Recreate contiguous scratch storage using the original stack offsets; preserve adjacent bytes during copies."
+    ],
+    "dependencies": []
+  },
+  {
+    "addr": "0x17a336",
+    "name": "CCanAudi_ZMYT::QueryEps",
+    "symbols": [
+      "_ZN13CCanAudi_ZMYT8QueryEpsEv"
+    ],
+    "source": "abi/query_senders.cpp",
+    "return": "void",
+    "types": [
+      "void*"
+    ],
+    "output": "evidence/typed-query-senders/17a336.c",
+    "output_sha256": "2feeb151640c771dda254d2ac8b251477653cae0d30d14a9f5d36e11553028e8",
+    "assertions": "evidence/typed-query-senders/17a336.assertions",
+    "assertions_sha256": "b2af99897297319bea608d473d207277792a54281c46017ec66c2473a62aca4c",
+    "json_evidence": "evidence/typed-query-senders-json/17a336.json",
+    "json_evidence_sha256": "0a8886cd050e5b75cd75435024b6bb55f4ec755f38dac7f334f3e57c88b529f1",
+    "evidence": "evidence/query-senders.asm",
+    "assembly_corrections": [],
+    "dependencies": [
+      "_Z12GetTickCountv",
+      "_Z16Can_IsAvmCamModev",
+      "_ZN13CCanAudi_ZMYT5QueryEh"
+    ]
+  },
+  {
+    "addr": "0x17b9ec",
+    "name": "CCanCCWc::Query",
+    "symbols": [
+      "_ZN8CCanCCWc5QueryEhhh"
+    ],
+    "source": "abi/query_senders.cpp",
+    "return": "void",
+    "types": [
+      "void*",
+      "unsigned char",
+      "unsigned char",
+      "unsigned char"
+    ],
+    "output": "evidence/typed-query-senders/17b9ec.c",
+    "output_sha256": "a5919d05cb440294777fab9ee2008bae58e582d794bc778e3a2c4b50df867fcc",
+    "assertions": "evidence/typed-query-senders/17b9ec.assertions",
+    "assertions_sha256": "e3957b5e969970b951ad0dd16c2ec20e4bda14a08a081e403ac9f90c61220a00",
+    "json_evidence": "evidence/typed-query-senders-json/17b9ec.json",
+    "json_evidence_sha256": "3daaab2fd78b1289d536ce40048d762832baf9016c21261b0a77b2dd87889436",
+    "evidence": "evidence/query-senders.asm",
+    "assembly_corrections": [],
+    "dependencies": []
+  },
+  {
+    "addr": "0x17bfbc",
+    "name": "CCanDffgS560::Query",
+    "symbols": [
+      "_ZN12CCanDffgS5605QueryEh"
+    ],
+    "source": "abi/query_senders.cpp",
+    "return": "void",
+    "types": [
+      "void*",
+      "unsigned char"
+    ],
+    "output": "evidence/typed-query-senders/17bfbc.c",
+    "output_sha256": "4c90d490af2a54c5dc4c6652c56314d9c640fc762de3ecf033a2b37b69f29d81",
+    "assertions": "evidence/typed-query-senders/17bfbc.assertions",
+    "assertions_sha256": "23351dbfdfaa857a4edfbe435a076fcc3648a6948cfa82d94ae5857d5e3edab4",
+    "json_evidence": "evidence/typed-query-senders-json/17bfbc.json",
+    "json_evidence_sha256": "d8270dc827b57bd11631588f5dedeb185d2998ad3392806c240e52ac348a5c99",
+    "evidence": "evidence/query-senders.asm",
+    "assembly_corrections": [
+      "Recreate contiguous scratch storage using the original stack offsets; preserve adjacent bytes during copies."
+    ],
+    "dependencies": []
+  },
+  {
+    "addr": "0x17d78c",
+    "name": "CCanHondaWc::Query",
+    "symbols": [
+      "_ZN11CCanHondaWc5QueryEhhh"
+    ],
+    "source": "abi/query_senders.cpp",
+    "return": "void",
+    "types": [
+      "void*",
+      "unsigned char",
+      "unsigned char",
+      "unsigned char"
+    ],
+    "output": "evidence/typed-query-senders/17d78c.c",
+    "output_sha256": "eef47a5627bfb9203cd4d5b50dffbb82fd51bac8a3b6f0f4aadb6cbda4acb941",
+    "assertions": "evidence/typed-query-senders/17d78c.assertions",
+    "assertions_sha256": "a9dbb169f6e0859753191b9557180d8e24d49366932d932b89c3a41a85b2326d",
+    "json_evidence": "evidence/typed-query-senders-json/17d78c.json",
+    "json_evidence_sha256": "da65c18be8488156e101b1e22a12b26252ae40ebb29b99a82fa00f86231dd663",
+    "evidence": "evidence/query-senders.asm",
+    "assembly_corrections": [],
+    "dependencies": []
+  },
+  {
+    "addr": "0x17f4aa",
+    "name": "CCanFordWc::Query",
+    "symbols": [
+      "_ZN10CCanFordWc5QueryEhhh"
+    ],
+    "source": "abi/query_senders.cpp",
+    "return": "void",
+    "types": [
+      "void*",
+      "unsigned char",
+      "unsigned char",
+      "unsigned char"
+    ],
+    "output": "evidence/typed-query-senders/17f4aa.c",
+    "output_sha256": "ce27aca1b4267a580baa6d14a18f49a119888040087afca8ec7822ebd495b366",
+    "assertions": "evidence/typed-query-senders/17f4aa.assertions",
+    "assertions_sha256": "b9f908bc036b332b321ad4fce7b4e9d4453e6a7a968b23d258d6c16dc9e42e0f",
+    "json_evidence": "evidence/typed-query-senders-json/17f4aa.json",
+    "json_evidence_sha256": "551154077f7085e5d0c957b94eed2001a20f5932083b6dbb7b48b857ab7b8b57",
+    "evidence": "evidence/query-senders.asm",
+    "assembly_corrections": [],
+    "dependencies": []
+  },
+  {
+    "addr": "0x17fb14",
+    "name": "CCanBJ20Wc::Query",
+    "symbols": [
+      "_ZN10CCanBJ20Wc5QueryEhhh"
+    ],
+    "source": "abi/query_senders.cpp",
+    "return": "void",
+    "types": [
+      "void*",
+      "unsigned char",
+      "unsigned char",
+      "unsigned char"
+    ],
+    "output": "evidence/typed-query-senders/17fb14.c",
+    "output_sha256": "239ac50b081981e64bfa45304ddbd0b969da345cb0084279f8e436f02b0bc8f6",
+    "assertions": "evidence/typed-query-senders/17fb14.assertions",
+    "assertions_sha256": "ff81dd56fdf0409b9549580a44929305cee3648375c1fa939989d9f58c3ad72f",
+    "json_evidence": "evidence/typed-query-senders-json/17fb14.json",
+    "json_evidence_sha256": "55321b6d77729f8c09b0d3bf7d2ea9c2ebc84c727beaf9e09ee95ea45d91875b",
+    "evidence": "evidence/query-senders.asm",
+    "assembly_corrections": [],
+    "dependencies": []
+  },
+  {
+    "addr": "0x180234",
+    "name": "CCanDFWc::Query",
+    "symbols": [
+      "_ZN8CCanDFWc5QueryEhhh"
+    ],
+    "source": "abi/query_senders.cpp",
+    "return": "void",
+    "types": [
+      "void*",
+      "unsigned char",
+      "unsigned char",
+      "unsigned char"
+    ],
+    "output": "evidence/typed-query-senders/180234.c",
+    "output_sha256": "387e638b33a5a50d4367723b1b0993e0d4eb941cffe7252f22b154c23f18de38",
+    "assertions": "evidence/typed-query-senders/180234.assertions",
+    "assertions_sha256": "4783e4fe65deddbf09c94faa71081f9e44e73810ddc3af81e07dd37e26a56c51",
+    "json_evidence": "evidence/typed-query-senders-json/180234.json",
+    "json_evidence_sha256": "11b17c46e6eb1f402de9068a316dcec9d6a6fec9e5dd10125c0062c9fe14ef74",
+    "evidence": "evidence/query-senders.asm",
+    "assembly_corrections": [],
+    "dependencies": []
+  },
+  {
+    "addr": "0x180a02",
+    "name": "CCanChanACs75Wc::Query",
+    "symbols": [
+      "_ZN15CCanChanACs75Wc5QueryEhhh"
+    ],
+    "source": "abi/query_senders.cpp",
+    "return": "void",
+    "types": [
+      "void*",
+      "unsigned char",
+      "unsigned char",
+      "unsigned char"
+    ],
+    "output": "evidence/typed-query-senders/180a02.c",
+    "output_sha256": "6293fcb905633c5de59ebbb05255430d44861593c4fa3d9284f134472faeb13c",
+    "assertions": "evidence/typed-query-senders/180a02.assertions",
+    "assertions_sha256": "2aa89a130464f40699c9a52e9fba1a1510d74d4d858a79ce831840ac0e8937cb",
+    "json_evidence": "evidence/typed-query-senders-json/180a02.json",
+    "json_evidence_sha256": "b7561318337f9a8c1d9a8ac4f7319f37fb2c36cadacf6c808dd909eb5b0aa329",
+    "evidence": "evidence/query-senders.asm",
+    "assembly_corrections": [],
+    "dependencies": []
+  },
+  {
+    "addr": "0x183f98",
+    "name": "CCanMzdWc::Query",
+    "symbols": [
+      "_ZN9CCanMzdWc5QueryEhhh"
+    ],
+    "source": "abi/query_senders.cpp",
+    "return": "void",
+    "types": [
+      "void*",
+      "unsigned char",
+      "unsigned char",
+      "unsigned char"
+    ],
+    "output": "evidence/typed-query-senders/183f98.c",
+    "output_sha256": "f61ed401aa64417901dd581cbb4bec30c70edd3dd40b06a1f37342f7ad6f4321",
+    "assertions": "evidence/typed-query-senders/183f98.assertions",
+    "assertions_sha256": "c1b23d2e917fd24ee007078baf023c597ed24dd9200e16b3fe684e02cb3f9a83",
+    "json_evidence": "evidence/typed-query-senders-json/183f98.json",
+    "json_evidence_sha256": "71da6c0df1c9c0a682ca33ef3788f0c92526b32caedcde5c5705a1af41cafe4f",
+    "evidence": "evidence/query-senders.asm",
+    "assembly_corrections": [],
+    "dependencies": []
+  },
+  {
+    "addr": "0x1850b0",
+    "name": "CCanVenuciaWc::Query",
+    "symbols": [
+      "_ZN13CCanVenuciaWc5QueryEhhh"
+    ],
+    "source": "abi/query_senders.cpp",
+    "return": "void",
+    "types": [
+      "void*",
+      "unsigned char",
+      "unsigned char",
+      "unsigned char"
+    ],
+    "output": "evidence/typed-query-senders/1850b0.c",
+    "output_sha256": "6c3f2c060e6d6aeba83139e369a92384b80c6465f192336114508243693d08b3",
+    "assertions": "evidence/typed-query-senders/1850b0.assertions",
+    "assertions_sha256": "21aa25ed624712459c3b8dc2643fc22ea43aa4df09831a3ff581ccedf7853750",
+    "json_evidence": "evidence/typed-query-senders-json/1850b0.json",
+    "json_evidence_sha256": "8b997ecd7e144d6a2a99c881994529b7b26a34cbe63d5d3b8e752e8597c9733f",
+    "evidence": "evidence/query-senders.asm",
+    "assembly_corrections": [],
+    "dependencies": []
+  },
+  {
+    "addr": "0x188e8c",
+    "name": "CCanChryslerCompassWc::Query",
+    "symbols": [
+      "_ZN21CCanChryslerCompassWc5QueryEhh"
+    ],
+    "source": "abi/query_senders.cpp",
+    "return": "void",
+    "types": [
+      "void*",
+      "unsigned char",
+      "unsigned char"
+    ],
+    "output": "evidence/typed-query-senders/188e8c.c",
+    "output_sha256": "5d183e48b2a4b589e2326182f3a4b4afcf5f65e334265c8a233522416cefa8bd",
+    "assertions": "evidence/typed-query-senders/188e8c.assertions",
+    "assertions_sha256": "5a0594a6082c9df16625af78eaa48d4d6111e575fb80ef7075106c82a192c8d8",
+    "json_evidence": "evidence/typed-query-senders-json/188e8c.json",
+    "json_evidence_sha256": "09a218a6879c685a8136f22402261c1633d483392d83728eff7b5f7c2e96cc73",
+    "evidence": "evidence/query-senders.asm",
+    "assembly_corrections": [],
+    "dependencies": []
+  },
+  {
+    "addr": "0x1895bc",
+    "name": "CCanCcH2Wc::Query",
+    "symbols": [
+      "_ZN10CCanCcH2Wc5QueryEhhh"
+    ],
+    "source": "abi/query_senders.cpp",
+    "return": "void",
+    "types": [
+      "void*",
+      "unsigned char",
+      "unsigned char",
+      "unsigned char"
+    ],
+    "output": "evidence/typed-query-senders/1895bc.c",
+    "output_sha256": "33e6fdc1bcac37113aacd2dcf4f665bdb35afa072fb3e7f00ffac96bae3ecd3d",
+    "assertions": "evidence/typed-query-senders/1895bc.assertions",
+    "assertions_sha256": "e8e8c1d4321cde68d25e6632d4a3b0494337164c735f5905c10bdf61b969de9c",
+    "json_evidence": "evidence/typed-query-senders-json/1895bc.json",
+    "json_evidence_sha256": "5637d2486afa09bc1c375da367534d456e1bad618d7b2abd0726be2642d37da0",
+    "evidence": "evidence/query-senders.asm",
+    "assembly_corrections": [],
+    "dependencies": []
+  },
+  {
+    "addr": "0x189904",
+    "name": "CCanVolvoLz::QueryEPS",
+    "symbols": [
+      "_ZN11CCanVolvoLz8QueryEPSEv"
+    ],
+    "source": "abi/query_senders.cpp",
+    "return": "void",
+    "types": [
+      "void*"
+    ],
+    "output": "evidence/typed-query-senders/189904.c",
+    "output_sha256": "49f4c33075e4b79c7e849dbb6edd6065c5d250514c49d85a89c23e2f71ae9f8b",
+    "assertions": "evidence/typed-query-senders/189904.assertions",
+    "assertions_sha256": "4dbbd7a54bfe239e0c01aa0f2a8e2d0e64f8574008f3f7285951b4a4c1916859",
+    "json_evidence": "evidence/typed-query-senders-json/189904.json",
+    "json_evidence_sha256": "ef388f538d579d79294737628075772ea57d43401c23da9e1a7b0d40da5ad0da",
+    "evidence": "evidence/query-senders.asm",
+    "assembly_corrections": [],
+    "dependencies": [
+      "_Z12GetTickCountv",
+      "_Z13Can_IsCamModev",
+      "_Z16Can_IsAvmCamModev",
+      "_ZN11CCanVolvoLz5QueryEh"
+    ]
+  },
+  {
+    "addr": "0x18a0c0",
+    "name": "CCanBMW_ZMYT::Query",
+    "symbols": [
+      "_ZN12CCanBMW_ZMYT5QueryEh"
+    ],
+    "source": "abi/query_senders.cpp",
+    "return": "void",
+    "types": [
+      "void*",
+      "unsigned char"
+    ],
+    "output": "evidence/typed-query-senders/18a0c0.c",
+    "output_sha256": "2747da670c2a6a155dec9483a432be09788d3039792e7ca1f19b503a037bce81",
+    "assertions": "evidence/typed-query-senders/18a0c0.assertions",
+    "assertions_sha256": "9ebc986d9121817acdbf5b44fc348bd9177749b6d637d32740c0cfefab6a8aac",
+    "json_evidence": "evidence/typed-query-senders-json/18a0c0.json",
+    "json_evidence_sha256": "a7ee3b8dbeabd20efe7eccf1de34d60f4472080bf0327d229cf45789dc402cb6",
+    "evidence": "evidence/query-senders.asm",
+    "assembly_corrections": [
+      "Recreate contiguous scratch storage using the original stack offsets; preserve adjacent bytes during copies."
+    ],
+    "dependencies": []
+  },
+  {
+    "addr": "0x18a0d4",
+    "name": "CCanBMW_ZMYT::QueryEps",
+    "symbols": [
+      "_ZN12CCanBMW_ZMYT8QueryEpsEv"
+    ],
+    "source": "abi/query_senders.cpp",
+    "return": "void",
+    "types": [
+      "void*"
+    ],
+    "output": "evidence/typed-query-senders/18a0d4.c",
+    "output_sha256": "09acdd19248f386189cd54a81a35715606564e0814534ec473bf04221e139efe",
+    "assertions": "evidence/typed-query-senders/18a0d4.assertions",
+    "assertions_sha256": "b6210245b736db02d6b7a06d30009166a7567f9bd33fdd63c286b3b3c739cd4c",
+    "json_evidence": "evidence/typed-query-senders-json/18a0d4.json",
+    "json_evidence_sha256": "9b6cf5ab3c2c1034652ec5eac6424ceafb41f92d3f07aa901c34e2592a7be233",
+    "evidence": "evidence/query-senders.asm",
+    "assembly_corrections": [],
+    "dependencies": [
+      "_Z12GetTickCountv",
+      "_Z16Can_IsAvmCamModev",
+      "_ZN12CCanBMW_ZMYT5QueryEh"
+    ]
+  },
+  {
+    "addr": "0x18aaba",
+    "name": "CCanSailRwMgWc::Query",
+    "symbols": [
+      "_ZN14CCanSailRwMgWc5QueryEhhh"
+    ],
+    "source": "abi/query_senders.cpp",
+    "return": "void",
+    "types": [
+      "void*",
+      "unsigned char",
+      "unsigned char",
+      "unsigned char"
+    ],
+    "output": "evidence/typed-query-senders/18aaba.c",
+    "output_sha256": "d504c8b72dd51032b13735c05139998aed1e30dd8a759aa41473ad3dbbd707ee",
+    "assertions": "evidence/typed-query-senders/18aaba.assertions",
+    "assertions_sha256": "9b2ab43dc05611e44a524009025e9d1b33332526dea73e9ab47dd25fdc0d9601",
+    "json_evidence": "evidence/typed-query-senders-json/18aaba.json",
+    "json_evidence_sha256": "0095a1a5435c7611c48f058c17f6385f170843ffbca08b24d97cb5eacec91306",
+    "evidence": "evidence/query-senders.asm",
+    "assembly_corrections": [],
+    "dependencies": []
+  },
+  {
+    "addr": "0x18b4a8",
+    "name": "CCanBydWc::Query",
+    "symbols": [
+      "_ZN9CCanBydWc5QueryEhhh"
+    ],
+    "source": "abi/query_senders.cpp",
+    "return": "void",
+    "types": [
+      "void*",
+      "unsigned char",
+      "unsigned char",
+      "unsigned char"
+    ],
+    "output": "evidence/typed-query-senders/18b4a8.c",
+    "output_sha256": "767e14636ffb0f585b32d6815efb60cfb3286733856231ab4185594034f669ac",
+    "assertions": "evidence/typed-query-senders/18b4a8.assertions",
+    "assertions_sha256": "afe124c575fe0c4dcc7cc14cfa913c89ddb1c8cace75cc93ec280552b380b166",
+    "json_evidence": "evidence/typed-query-senders-json/18b4a8.json",
+    "json_evidence_sha256": "7e8105e712f21062b9ac3cf0743512a1f2f5f2e76a1bef8d3f8daf8ef8cb1ebf",
+    "evidence": "evidence/query-senders.asm",
+    "assembly_corrections": [],
+    "dependencies": []
+  },
+  {
+    "addr": "0x18c15a",
+    "name": "CCanCheryWc::Query",
+    "symbols": [
+      "_ZN11CCanCheryWc5QueryEhhh"
+    ],
+    "source": "abi/query_senders.cpp",
+    "return": "void",
+    "types": [
+      "void*",
+      "unsigned char",
+      "unsigned char",
+      "unsigned char"
+    ],
+    "output": "evidence/typed-query-senders/18c15a.c",
+    "output_sha256": "d4573b104cffd349b30b9eb37cdb08032c956160488bafc20509fc21003f61e5",
+    "assertions": "evidence/typed-query-senders/18c15a.assertions",
+    "assertions_sha256": "c92c8a48ed4daf60b78c39a78594040b95d71cb22bfe5cda63b382864a61c131",
+    "json_evidence": "evidence/typed-query-senders-json/18c15a.json",
+    "json_evidence_sha256": "0720f431d6adc4e2e9835627a7715abb0cee3b6d7df972c7a8975b72395758bb",
+    "evidence": "evidence/query-senders.asm",
+    "assembly_corrections": [],
+    "dependencies": []
+  },
+  {
+    "addr": "0x18d00e",
+    "name": "CCanBaoJunWc::Query",
+    "symbols": [
+      "_ZN12CCanBaoJunWc5QueryEhhh"
+    ],
+    "source": "abi/query_senders.cpp",
+    "return": "void",
+    "types": [
+      "void*",
+      "unsigned char",
+      "unsigned char",
+      "unsigned char"
+    ],
+    "output": "evidence/typed-query-senders/18d00e.c",
+    "output_sha256": "c10c8072b6ce4a6ecd7473e16aaf7817306510eb9118d5e6a19368c68bf53a27",
+    "assertions": "evidence/typed-query-senders/18d00e.assertions",
+    "assertions_sha256": "8b5c350f6dbdba6dab761e27828e3d2049518fde61179864d344ebaadd8a4c9f",
+    "json_evidence": "evidence/typed-query-senders-json/18d00e.json",
+    "json_evidence_sha256": "7df4c79837a5e9233e20fec0f05780613af20364cce3edaefe6666742ee2a7c3",
+    "evidence": "evidence/query-senders.asm",
+    "assembly_corrections": [],
+    "dependencies": []
+  },
+  {
+    "addr": "0x18d56a",
+    "name": "CCanTeanaOldWc::Query",
+    "symbols": [
+      "_ZN14CCanTeanaOldWc5QueryEhhh"
+    ],
+    "source": "abi/query_senders.cpp",
+    "return": "void",
+    "types": [
+      "void*",
+      "unsigned char",
+      "unsigned char",
+      "unsigned char"
+    ],
+    "output": "evidence/typed-query-senders/18d56a.c",
+    "output_sha256": "356cf1f1034ef166fcd187f701781b9e65f4cf0d5a62d91c858bc58977c128be",
+    "assertions": "evidence/typed-query-senders/18d56a.assertions",
+    "assertions_sha256": "9cc6532f4afc2bdb337fc8cf6356c5b6ab5dbf2084740b63cea18dfd10e165d8",
+    "json_evidence": "evidence/typed-query-senders-json/18d56a.json",
+    "json_evidence_sha256": "08bf3e04ca323ec73cfde232b69a3f548469e1ada0aba6511cabfd58c7d8d291",
+    "evidence": "evidence/query-senders.asm",
+    "assembly_corrections": [],
+    "dependencies": []
+  },
+  {
+    "addr": "0x18d802",
+    "name": "CCanCcH1Wc::Query",
+    "symbols": [
+      "_ZN10CCanCcH1Wc5QueryEhhh"
+    ],
+    "source": "abi/query_senders.cpp",
+    "return": "void",
+    "types": [
+      "void*",
+      "unsigned char",
+      "unsigned char",
+      "unsigned char"
+    ],
+    "output": "evidence/typed-query-senders/18d802.c",
+    "output_sha256": "162256c38a543318bc6fc41b47f92ecf4fdc3c1bc083267d22b7461b4ef4ae4a",
+    "assertions": "evidence/typed-query-senders/18d802.assertions",
+    "assertions_sha256": "21df8523ca252a7d81fa6130463c829a6bdeaf70c92ad70e21ed7d16f5672781",
+    "json_evidence": "evidence/typed-query-senders-json/18d802.json",
+    "json_evidence_sha256": "8ffa1506ed3ca5a9694b79673e8526be20ac4ac7057d1d6035799c489ff88f6b",
+    "evidence": "evidence/query-senders.asm",
+    "assembly_corrections": [],
+    "dependencies": []
+  },
+  {
+    "addr": "0x18e4d8",
+    "name": "CCanX40Wc::Query",
+    "symbols": [
+      "_ZN9CCanX40Wc5QueryEhhh"
+    ],
+    "source": "abi/query_senders.cpp",
+    "return": "void",
+    "types": [
+      "void*",
+      "unsigned char",
+      "unsigned char",
+      "unsigned char"
+    ],
+    "output": "evidence/typed-query-senders/18e4d8.c",
+    "output_sha256": "e4e85374d0b8440fc0074711573f30b1a2e20e2ccce88ce53d5ea4898058807a",
+    "assertions": "evidence/typed-query-senders/18e4d8.assertions",
+    "assertions_sha256": "b56583f4bab19b03040dc0446c76bcdb4b00f9c506c128528494d3b2e155eb73",
+    "json_evidence": "evidence/typed-query-senders-json/18e4d8.json",
+    "json_evidence_sha256": "b5ffd6bf194ac3a7fa761389e3f0e9757db9121b692127fa24409bc9e9f60e78",
+    "evidence": "evidence/query-senders.asm",
+    "assembly_corrections": [],
+    "dependencies": []
+  },
+  {
+    "addr": "0x18ea34",
+    "name": "CCanB502016Wc::Query",
+    "symbols": [
+      "_ZN13CCanB502016Wc5QueryEhhh"
+    ],
+    "source": "abi/query_senders.cpp",
+    "return": "void",
+    "types": [
+      "void*",
+      "unsigned char",
+      "unsigned char",
+      "unsigned char"
+    ],
+    "output": "evidence/typed-query-senders/18ea34.c",
+    "output_sha256": "ad12f7e1cc1727da0664079c305f08b273ec863088c288ce4c5e873e6133e323",
+    "assertions": "evidence/typed-query-senders/18ea34.assertions",
+    "assertions_sha256": "f510ced916f231ed82e4225ff4cd6ae66cc8cf15a41244477da33133affb2ebc",
+    "json_evidence": "evidence/typed-query-senders-json/18ea34.json",
+    "json_evidence_sha256": "817deb181c595ec335ddc66ce9978a356911850e7126a2ab56bf97c02d3b6060",
+    "evidence": "evidence/query-senders.asm",
+    "assembly_corrections": [],
+    "dependencies": []
+  },
+  {
+    "addr": "0x18f016",
+    "name": "CCanX802017Wc::Query",
+    "symbols": [
+      "_ZN13CCanX802017Wc5QueryEhhh"
+    ],
+    "source": "abi/query_senders.cpp",
+    "return": "void",
+    "types": [
+      "void*",
+      "unsigned char",
+      "unsigned char",
+      "unsigned char"
+    ],
+    "output": "evidence/typed-query-senders/18f016.c",
+    "output_sha256": "c87a8f317d0877c106bfa7d90b52bdbd3aa2977830cb63ff3582d3a293322c59",
+    "assertions": "evidence/typed-query-senders/18f016.assertions",
+    "assertions_sha256": "f1c2c94f6238f3baf7939b8521e3d5957332916d06fc3e091289b621bc3024cc",
+    "json_evidence": "evidence/typed-query-senders-json/18f016.json",
+    "json_evidence_sha256": "31700888e570715efe37faaa1224453cc898aeedfab3abb43e7dfea53a68f3b9",
+    "evidence": "evidence/query-senders.asm",
+    "assembly_corrections": [],
+    "dependencies": []
+  },
+  {
+    "addr": "0x18f958",
+    "name": "CCanHmV70Wc::Query",
+    "symbols": [
+      "_ZN11CCanHmV70Wc5QueryEhhh"
+    ],
+    "source": "abi/query_senders.cpp",
+    "return": "void",
+    "types": [
+      "void*",
+      "unsigned char",
+      "unsigned char",
+      "unsigned char"
+    ],
+    "output": "evidence/typed-query-senders/18f958.c",
+    "output_sha256": "5e6671aea2a58a9f1d87ce5f7035ec9ff257d6eb9df6ee2165210a85e25de26c",
+    "assertions": "evidence/typed-query-senders/18f958.assertions",
+    "assertions_sha256": "2fa288eaf9ded65cbbdd83bc60e6056f8f5a72f9b02f06a142cf12c610d3af1a",
+    "json_evidence": "evidence/typed-query-senders-json/18f958.json",
+    "json_evidence_sha256": "8c8dd2cb7420f148162ea62770fe1017ca2bb300a931301a882052a5d5960744",
+    "evidence": "evidence/query-senders.asm",
+    "assembly_corrections": [],
+    "dependencies": []
+  },
+  {
+    "addr": "0x18fc76",
+    "name": "CCanHmFmlWc::Query",
+    "symbols": [
+      "_ZN11CCanHmFmlWc5QueryEhhh"
+    ],
+    "source": "abi/query_senders.cpp",
+    "return": "void",
+    "types": [
+      "void*",
+      "unsigned char",
+      "unsigned char",
+      "unsigned char"
+    ],
+    "output": "evidence/typed-query-senders/18fc76.c",
+    "output_sha256": "9df0dc290412e22285ddf07e85aecb9d6f8fea41f9d5cf8d89d81b7eb43fd1d9",
+    "assertions": "evidence/typed-query-senders/18fc76.assertions",
+    "assertions_sha256": "bbc7e8120e0b1250715d72ae6b1304834fa61e3b9f1ba67f840b7706a8ac23dc",
+    "json_evidence": "evidence/typed-query-senders-json/18fc76.json",
+    "json_evidence_sha256": "1aefb22d5e8ad8e1644e23b1d21ff96b80a7473e6583d2b22c31990de58edcef",
+    "evidence": "evidence/query-senders.asm",
+    "assembly_corrections": [],
+    "dependencies": []
+  },
+  {
+    "addr": "0x19206c",
+    "name": "CCanBaicHsS6Wc::Query",
+    "symbols": [
+      "_ZN14CCanBaicHsS6Wc5QueryEhhh"
+    ],
+    "source": "abi/query_senders.cpp",
+    "return": "void",
+    "types": [
+      "void*",
+      "unsigned char",
+      "unsigned char",
+      "unsigned char"
+    ],
+    "output": "evidence/typed-query-senders/19206c.c",
+    "output_sha256": "ea7301d99d90b8df8cf718a43b1536f369c2513cc998f3c3ec6c7dc824958fa0",
+    "assertions": "evidence/typed-query-senders/19206c.assertions",
+    "assertions_sha256": "b0eae1d509d64b27b280c0c5e23044411ceeef9077019b776f7e86e635d7c77f",
+    "json_evidence": "evidence/typed-query-senders-json/19206c.json",
+    "json_evidence_sha256": "50d409d47d4f261896bdba4d007d1e23ef0ba6fbfa068024b9299c237b430c76",
+    "evidence": "evidence/query-senders.asm",
+    "assembly_corrections": [],
+    "dependencies": []
+  },
+  {
+    "addr": "0x192c88",
+    "name": "CCanProscheOd::QueryEPS",
+    "symbols": [
+      "_ZN13CCanProscheOd8QueryEPSEv"
+    ],
+    "source": "abi/query_senders.cpp",
+    "return": "void",
+    "types": [
+      "void*"
+    ],
+    "output": "evidence/typed-query-senders/192c88.c",
+    "output_sha256": "9b1dd37b448bac440336d800c72202a559efd241fc14904c59709237cb2a4f19",
+    "assertions": "evidence/typed-query-senders/192c88.assertions",
+    "assertions_sha256": "65cbc3a4ba1bd12bcbd3c304aa8e41f48dbddb979c774df1c542572cdfdabbe2",
+    "json_evidence": "evidence/typed-query-senders-json/192c88.json",
+    "json_evidence_sha256": "bd9c14fd562d79f2864d99a18badc4ebc1df1cd4559d4d68e5aeca10dcdd59d1",
+    "evidence": "evidence/query-senders.asm",
+    "assembly_corrections": [
+      "Saved R1 high half lies beyond the two-byte packet. Preserve the two explicit STRB values and remove the unused high-half read.",
+      "Recreate contiguous scratch storage using the original stack offsets; preserve adjacent bytes during copies."
+    ],
+    "dependencies": [
+      "_Z12GetTickCountv",
+      "_Z13Can_IsCamModev",
+      "_Z16Can_IsAvmCamModev"
+    ]
+  },
+  {
+    "addr": "0x194294",
+    "name": "CCanNissanRzc::Query",
+    "symbols": [
+      "_ZN13CCanNissanRzc5QueryEhh"
+    ],
+    "source": "abi/query_senders.cpp",
+    "return": "void",
+    "types": [
+      "void*",
+      "unsigned char",
+      "unsigned char"
+    ],
+    "output": "evidence/typed-query-senders/194294.c",
+    "output_sha256": "528d78517f7ac7579bf2dbc620e46b82b58d7318a8b83fe86ddaf219acf44e7e",
+    "assertions": "evidence/typed-query-senders/194294.assertions",
+    "assertions_sha256": "b62597a7622e55f85f057d00f9abf4a83fefe0cb6ff63b6555aa541549974c18",
+    "json_evidence": "evidence/typed-query-senders-json/194294.json",
+    "json_evidence_sha256": "bdcaab14a41930dede901fdab8953c929600fe033def7ac18b326e3a7bb5b0af",
+    "evidence": "evidence/query-senders.asm",
+    "assembly_corrections": [
+      "Recreate contiguous scratch storage using the original stack offsets; preserve adjacent bytes during copies."
+    ],
+    "dependencies": [
+      "_Z5Sleepi"
+    ]
+  },
+  {
+    "addr": "0x1942da",
+    "name": "CCanNissanRzc::QueryEps",
+    "symbols": [
+      "_ZN13CCanNissanRzc8QueryEpsEv"
+    ],
+    "source": "abi/query_senders.cpp",
+    "return": "void",
+    "types": [
+      "void*"
+    ],
+    "output": "evidence/typed-query-senders/1942da.c",
+    "output_sha256": "b2f977ad8fb1030f58db4bdb3564ae781577b485057e14f77dca16f84237dfe1",
+    "assertions": "evidence/typed-query-senders/1942da.assertions",
+    "assertions_sha256": "cf07fb11f104da8e993de58ea43292bfa77c3374b17aab3b9a409d53020a4196",
+    "json_evidence": "evidence/typed-query-senders-json/1942da.json",
+    "json_evidence_sha256": "5f30e37a43c2ffb96217f7eb23c217af07d228c55b8168d2e99554e97027140d",
+    "evidence": "evidence/query-senders.asm",
+    "assembly_corrections": [],
+    "dependencies": [
+      "_Z12GetTickCountv",
+      "_Z16Can_IsAvmCamModev",
+      "_ZN13CCanNissanRzc5QueryEhh"
+    ]
+  },
+  {
+    "addr": "0x196a78",
+    "name": "CCanLexusLz::QueryEps",
+    "symbols": [
+      "_ZN11CCanLexusLz8QueryEpsEv"
+    ],
+    "source": "abi/query_senders.cpp",
+    "return": "void",
+    "types": [
+      "void*"
+    ],
+    "output": "evidence/typed-query-senders/196a78.c",
+    "output_sha256": "8eebed2d9c772257941fdccc89d2af610ed78da923684eb91cf66a7e890f2828",
+    "assertions": "evidence/typed-query-senders/196a78.assertions",
+    "assertions_sha256": "f8890e61a4b43e9789240ef1e11d107edfc239e3728eed58f90c581c26ab02bc",
+    "json_evidence": "evidence/typed-query-senders-json/196a78.json",
+    "json_evidence_sha256": "c4ed786c5f12fbe877f59afc10879430f1052b5414d73756ba016b7f6c827bab",
+    "evidence": "evidence/query-senders.asm",
+    "assembly_corrections": [],
+    "dependencies": [
+      "_Z12GetTickCountv",
+      "_Z16Can_IsAvmCamModev",
+      "_ZN11CCanLexusLz5QueryEhh"
+    ]
+  },
+  {
+    "addr": "0x197636",
+    "name": "CCanLexus_ZMYT::Query",
+    "symbols": [
+      "_ZN14CCanLexus_ZMYT5QueryEh"
+    ],
+    "source": "abi/query_senders.cpp",
+    "return": "void",
+    "types": [
+      "void*",
+      "unsigned char"
+    ],
+    "output": "evidence/typed-query-senders/197636.c",
+    "output_sha256": "337c5cb2249ad4229fece199e62848b7dc3f61dbedd18d0d78f3870f4f890421",
+    "assertions": "evidence/typed-query-senders/197636.assertions",
+    "assertions_sha256": "0e3bc283fbe9d1c6a250c093c55101a465cf2835cc7d4ae6833113c4390ce609",
+    "json_evidence": "evidence/typed-query-senders-json/197636.json",
+    "json_evidence_sha256": "dfeea7174b349e0731ef7db68cf09dc2307ac91130afa2b0dcdddbb5bb48ebc5",
+    "evidence": "evidence/query-senders.asm",
+    "assembly_corrections": [
+      "Recreate contiguous scratch storage using the original stack offsets; preserve adjacent bytes during copies."
+    ],
+    "dependencies": []
+  },
+  {
+    "addr": "0x19764a",
+    "name": "CCanLexus_ZMYT::QueryEps",
+    "symbols": [
+      "_ZN14CCanLexus_ZMYT8QueryEpsEv"
+    ],
+    "source": "abi/query_senders.cpp",
+    "return": "void",
+    "types": [
+      "void*"
+    ],
+    "output": "evidence/typed-query-senders/19764a.c",
+    "output_sha256": "23d8355bbe70de03342c2ef3c25c3337d0fb934e0b7af3c7b1502000c02ebb46",
+    "assertions": "evidence/typed-query-senders/19764a.assertions",
+    "assertions_sha256": "df2d354c07fadf8657a7c64b94ce437cf27b43fedcc1b2577ff457911c60fb2f",
+    "json_evidence": "evidence/typed-query-senders-json/19764a.json",
+    "json_evidence_sha256": "74a5862cf5bd9c7e428843be9abd88d076afb1bea2f0a91b999805829c0daab1",
+    "evidence": "evidence/query-senders.asm",
+    "assembly_corrections": [],
+    "dependencies": [
+      "_Z12GetTickCountv",
+      "_Z16Can_IsAvmCamModev",
+      "_ZN14CCanLexus_ZMYT5QueryEh"
+    ]
+  },
+  {
+    "addr": "0x19a868",
+    "name": "CCanHanTang_ElectCar::Query",
+    "symbols": [
+      "_ZN20CCanHanTang_ElectCar5QueryEh"
+    ],
+    "source": "abi/query_senders.cpp",
+    "return": "void",
+    "types": [
+      "void*",
+      "unsigned char"
+    ],
+    "output": "evidence/typed-query-senders/19a868.c",
+    "output_sha256": "eef5c996062c6fe1bdb391dc9c68834f326814b5121c159f7cc8f4bc2ea3f817",
+    "assertions": "evidence/typed-query-senders/19a868.assertions",
+    "assertions_sha256": "6be440f38b0c3907b1b46ec526f7acd25d13e57fdb493cfb3ff1a3d34ad6baaf",
+    "json_evidence": "evidence/typed-query-senders-json/19a868.json",
+    "json_evidence_sha256": "16d29cb72d86aaa40917620b490eef1c657c5193f129edf33f0dad9aeeb59a60",
+    "evidence": "evidence/query-senders.asm",
+    "assembly_corrections": [
+      "Recreate contiguous scratch storage using the original stack offsets; preserve adjacent bytes during copies."
+    ],
+    "dependencies": []
+  },
+  {
+    "addr": "0x19b7b8",
+    "name": "CCanBencRzc::QueryEps",
+    "symbols": [
+      "_ZN11CCanBencRzc8QueryEpsEv"
+    ],
+    "source": "abi/query_senders.cpp",
+    "return": "void",
+    "types": [
+      "void*"
+    ],
+    "output": "evidence/typed-query-senders/19b7b8.c",
+    "output_sha256": "1724720efb1df4f1cf81c550d94128a795c2dcf5a7a50973e0aa08e63296f0a5",
+    "assertions": "evidence/typed-query-senders/19b7b8.assertions",
+    "assertions_sha256": "408e15a537e0a0190c04252e27623803f6503511ffb93404209d359820f33eef",
+    "json_evidence": "evidence/typed-query-senders-json/19b7b8.json",
+    "json_evidence_sha256": "7dcece3be0eccf3b2a248c7a0b839834a756515349ed857b6b1c5e9a06a87390",
+    "evidence": "evidence/query-senders.asm",
+    "assembly_corrections": [],
+    "dependencies": [
+      "_Z12GetTickCountv",
+      "_Z16Can_IsAvmCamModev",
+      "_ZN11CCanBencRzc5QueryEhh"
+    ]
+  },
+  {
+    "addr": "0x19be8e",
+    "name": "CCanChanAWc::Query",
+    "symbols": [
+      "_ZN11CCanChanAWc5QueryEhhh"
+    ],
+    "source": "abi/query_senders.cpp",
+    "return": "void",
+    "types": [
+      "void*",
+      "unsigned char",
+      "unsigned char",
+      "unsigned char"
+    ],
+    "output": "evidence/typed-query-senders/19be8e.c",
+    "output_sha256": "6319b5eca2e1900e3c74e6736275519637b97e739d6298412bf87f5e0c660fd8",
+    "assertions": "evidence/typed-query-senders/19be8e.assertions",
+    "assertions_sha256": "76ed9c0b21a9a02c1c8f22dbb9f8ea8dec43d9037f092d304d33c6650f493bfa",
+    "json_evidence": "evidence/typed-query-senders-json/19be8e.json",
+    "json_evidence_sha256": "4414309cdaaf49e7b75cc1d1058974dbe7fc46d300f17a5e96b017144a97a795",
+    "evidence": "evidence/query-senders.asm",
+    "assembly_corrections": [],
+    "dependencies": []
+  },
+  {
+    "addr": "0x19dcf2",
+    "name": "CCanVenuciaM50vWc::Query",
+    "symbols": [
+      "_ZN17CCanVenuciaM50vWc5QueryEhhh"
+    ],
+    "source": "abi/query_senders.cpp",
+    "return": "void",
+    "types": [
+      "void*",
+      "unsigned char",
+      "unsigned char",
+      "unsigned char"
+    ],
+    "output": "evidence/typed-query-senders/19dcf2.c",
+    "output_sha256": "57c6c275c072f63454a32d24029c55dfbad7fa5bf12ca197eaae6de34cbcf48d",
+    "assertions": "evidence/typed-query-senders/19dcf2.assertions",
+    "assertions_sha256": "5f03cbd7d4dbe5c365d3fc29cd3821bc30026e7e2f3c743590ce96146099cb2f",
+    "json_evidence": "evidence/typed-query-senders-json/19dcf2.json",
+    "json_evidence_sha256": "450ed08d92115e5a7784c3d0311242722ad6af80e9f35dab30b120b6353a11b8",
+    "evidence": "evidence/query-senders.asm",
+    "assembly_corrections": [],
+    "dependencies": []
+  },
+  {
+    "addr": "0x19e532",
+    "name": "CCanVenuciaM50fWc::Query",
+    "symbols": [
+      "_ZN17CCanVenuciaM50fWc5QueryEhhh"
+    ],
+    "source": "abi/query_senders.cpp",
+    "return": "void",
+    "types": [
+      "void*",
+      "unsigned char",
+      "unsigned char",
+      "unsigned char"
+    ],
+    "output": "evidence/typed-query-senders/19e532.c",
+    "output_sha256": "c06cc685b09a09e8b6e6cdf215cc67cf193838e8f46c27ead28ef1f59594d59d",
+    "assertions": "evidence/typed-query-senders/19e532.assertions",
+    "assertions_sha256": "8f8680384bee5d7e35a6f5ac73c0e79b0c2f8b66f13ed9ad574050e9b073accb",
+    "json_evidence": "evidence/typed-query-senders-json/19e532.json",
+    "json_evidence_sha256": "c9bf719874af1568094dcf92ebd373215c7510fca1c9fe254bfb5b461aa714f9",
+    "evidence": "evidence/query-senders.asm",
+    "assembly_corrections": [],
+    "dependencies": []
+  },
+  {
+    "addr": "0x19e9b6",
+    "name": "CCanChanACx70Wc::Query",
+    "symbols": [
+      "_ZN15CCanChanACx70Wc5QueryEhhh"
+    ],
+    "source": "abi/query_senders.cpp",
+    "return": "void",
+    "types": [
+      "void*",
+      "unsigned char",
+      "unsigned char",
+      "unsigned char"
+    ],
+    "output": "evidence/typed-query-senders/19e9b6.c",
+    "output_sha256": "1cf43a7be6b38fbc3a20186a22b6abf93387dff632b6b2e142a62674a56ea2a1",
+    "assertions": "evidence/typed-query-senders/19e9b6.assertions",
+    "assertions_sha256": "d16e2781c7da29c2dc867dd7dcedc95d652a9957d78577a6dda5d11eaef4994d",
+    "json_evidence": "evidence/typed-query-senders-json/19e9b6.json",
+    "json_evidence_sha256": "c733a6cdd6af8acccf46132a14ac0cc25f06c5873900b1e1c436e5709c1b2830",
+    "evidence": "evidence/query-senders.asm",
+    "assembly_corrections": [],
+    "dependencies": []
+  },
+  {
+    "addr": "0x19f222",
+    "name": "CCanPorsCheLz::QueryEPS",
+    "symbols": [
+      "_ZN13CCanPorsCheLz8QueryEPSEv"
+    ],
+    "source": "abi/query_senders.cpp",
+    "return": "void",
+    "types": [
+      "void*"
+    ],
+    "output": "evidence/typed-query-senders/19f222.c",
+    "output_sha256": "7ca4bcbc6e9185cc292a16ee8a719e21e40fa17ee3bb46b04d9d67d23fa0359f",
+    "assertions": "evidence/typed-query-senders/19f222.assertions",
+    "assertions_sha256": "7f0277928233ce87522e03669c56e1c50e59fc7b2896316d1d6936bce278a2a0",
+    "json_evidence": "evidence/typed-query-senders-json/19f222.json",
+    "json_evidence_sha256": "2599b7b25e949c1090cba0bb6256ca34e874c68fa47c8f80b2bb6d1134f9c815",
+    "evidence": "evidence/query-senders.asm",
+    "assembly_corrections": [],
+    "dependencies": [
+      "_Z12GetTickCountv",
+      "_Z13Can_IsCamModev",
+      "_Z16Can_IsAvmCamModev",
+      "_ZN13CCanPorsCheLz5QueryEh"
+    ]
+  },
+  {
+    "addr": "0x1a0674",
+    "name": "CCanJiangling_Myx::Query",
+    "symbols": [
+      "_ZN17CCanJiangling_Myx5QueryEh"
+    ],
+    "source": "abi/query_senders.cpp",
+    "return": "void",
+    "types": [
+      "void*",
+      "unsigned char"
+    ],
+    "output": "evidence/typed-query-senders/1a0674.c",
+    "output_sha256": "408cd88877bb5dd3d0eb4b0ffa9a170659ecad6b5e7f304412611a9830ffa402",
+    "assertions": "evidence/typed-query-senders/1a0674.assertions",
+    "assertions_sha256": "a04f38952e828b47bef5c17ec0cb580c71dac3c7c4b2b55b3c2173e3058cecda",
+    "json_evidence": "evidence/typed-query-senders-json/1a0674.json",
+    "json_evidence_sha256": "f8343e0b1360090c2bf2f5ae808dab023cff12ec0eb673439e983c94dafd8f98",
+    "evidence": "evidence/query-senders.asm",
+    "assembly_corrections": [
+      "Recreate contiguous scratch storage using the original stack offsets; preserve adjacent bytes during copies."
+    ],
+    "dependencies": []
+  },
+  {
+    "addr": "0x1a1c4a",
+    "name": "CCanCcHfDj::Query",
+    "symbols": [
+      "_ZN10CCanCcHfDj5QueryEh"
+    ],
+    "source": "abi/query_senders.cpp",
+    "return": "void",
+    "types": [
+      "void*",
+      "unsigned char"
+    ],
+    "output": "evidence/typed-query-senders/1a1c4a.c",
+    "output_sha256": "418509867dac36f1221669872f2ea73e6e4d8447b1871cc452cf79f52787b525",
+    "assertions": "evidence/typed-query-senders/1a1c4a.assertions",
+    "assertions_sha256": "781efb4d7de56c749a8bd65bd17a04df35b3aa5c8e30724cca5bdc495e8b408e",
+    "json_evidence": "evidence/typed-query-senders-json/1a1c4a.json",
+    "json_evidence_sha256": "f8df88a3502ba11d11037aad250df55719da720f04b197773c8163cf21ded62b",
+    "evidence": "evidence/query-senders.asm",
+    "assembly_corrections": [
+      "Recreate contiguous scratch storage using the original stack offsets; preserve adjacent bytes during copies."
+    ],
+    "dependencies": []
+  },
+  {
+    "addr": "0x1a326c",
+    "name": "CCanZHWc::Query",
+    "symbols": [
+      "_ZN8CCanZHWc5QueryEhhh"
+    ],
+    "source": "abi/query_senders.cpp",
+    "return": "void",
+    "types": [
+      "void*",
+      "unsigned char",
+      "unsigned char",
+      "unsigned char"
+    ],
+    "output": "evidence/typed-query-senders/1a326c.c",
+    "output_sha256": "b09e43c68705b4517984c8c532f2c5693f2d8ac21963359ef6327f58ba7081f9",
+    "assertions": "evidence/typed-query-senders/1a326c.assertions",
+    "assertions_sha256": "f084e404c2051e2dc028664341f78d419bf857e000a11837e13fe03459a8140d",
+    "json_evidence": "evidence/typed-query-senders-json/1a326c.json",
+    "json_evidence_sha256": "90f6d78f265b7084e13cd869a2718dbb52053cfc1b0b361a4ce1fbb921ff9d4f",
+    "evidence": "evidence/query-senders.asm",
+    "assembly_corrections": [],
+    "dependencies": []
+  },
+  {
+    "addr": "0x1a3c24",
+    "name": "CCanNissanRich6Wc::Query",
+    "symbols": [
+      "_ZN17CCanNissanRich6Wc5QueryEhhh"
+    ],
+    "source": "abi/query_senders.cpp",
+    "return": "void",
+    "types": [
+      "void*",
+      "unsigned char",
+      "unsigned char",
+      "unsigned char"
+    ],
+    "output": "evidence/typed-query-senders/1a3c24.c",
+    "output_sha256": "652dc2775a454e89eee78983e0c05827aeb9c35c6deb2f851886692cd60fc904",
+    "assertions": "evidence/typed-query-senders/1a3c24.assertions",
+    "assertions_sha256": "2d3f16b75edf93badbd80fa8463d8b0ca0c39aa29db7feafc122d0da5a61c237",
+    "json_evidence": "evidence/typed-query-senders-json/1a3c24.json",
+    "json_evidence_sha256": "c1dd30ba17cdac96e5ee4da0058f190da02bd954321252b8da0ce16de4d90690",
+    "evidence": "evidence/query-senders.asm",
+    "assembly_corrections": [],
+    "dependencies": []
+  },
+  {
+    "addr": "0x1a567e",
+    "name": "CCanBydM6Dj::Query",
+    "symbols": [
+      "_ZN11CCanBydM6Dj5QueryEh"
+    ],
+    "source": "abi/query_senders.cpp",
+    "return": "void",
+    "types": [
+      "void*",
+      "unsigned char"
+    ],
+    "output": "evidence/typed-query-senders/1a567e.c",
+    "output_sha256": "f18a4ff125851b8cf6705af4506a01600117354e36d2da26c9b4eeb5692d57d6",
+    "assertions": "evidence/typed-query-senders/1a567e.assertions",
+    "assertions_sha256": "1eface7ad9544cc2f002fb74f5942757bd71ee826d08d41df64a5c9ded8b08d9",
+    "json_evidence": "evidence/typed-query-senders-json/1a567e.json",
+    "json_evidence_sha256": "05215274d2d37ef2a854ddd7cd2f35be9c769776bd5f7e4b1569bc6f255f132f",
+    "evidence": "evidence/query-senders.asm",
+    "assembly_corrections": [
+      "Recreate contiguous scratch storage using the original stack offsets; preserve adjacent bytes during copies."
+    ],
+    "dependencies": []
+  },
+  {
+    "addr": "0x1a8442",
+    "name": "CCanMgZsWc::Query",
+    "symbols": [
+      "_ZN10CCanMgZsWc5QueryEhhh"
+    ],
+    "source": "abi/query_senders.cpp",
+    "return": "void",
+    "types": [
+      "void*",
+      "unsigned char",
+      "unsigned char",
+      "unsigned char"
+    ],
+    "output": "evidence/typed-query-senders/1a8442.c",
+    "output_sha256": "6f2efd73cc632db27f69b5b4151d432f5023fb904f0b35bde51d7d4f68403fe0",
+    "assertions": "evidence/typed-query-senders/1a8442.assertions",
+    "assertions_sha256": "7f4568a473c45613b7872532593df85b7df83dfb99681d7cee654fd341c8a67d",
+    "json_evidence": "evidence/typed-query-senders-json/1a8442.json",
+    "json_evidence_sha256": "b71a9b2d8f265bb503a8ac212154e7a4255f0e9d3340ea2b4c2a4c139b5a9de3",
+    "evidence": "evidence/query-senders.asm",
+    "assembly_corrections": [],
+    "dependencies": []
+  },
+  {
+    "addr": "0x1a9fd6",
+    "name": "CCanChanACos1Wc::Query",
+    "symbols": [
+      "_ZN15CCanChanACos1Wc5QueryEhhh"
+    ],
+    "source": "abi/query_senders.cpp",
+    "return": "void",
+    "types": [
+      "void*",
+      "unsigned char",
+      "unsigned char",
+      "unsigned char"
+    ],
+    "output": "evidence/typed-query-senders/1a9fd6.c",
+    "output_sha256": "75be27196f3f70f790996e27498a813b4109abcf1f2da96d5d843a1c8018bd6c",
+    "assertions": "evidence/typed-query-senders/1a9fd6.assertions",
+    "assertions_sha256": "f43895f099fa2cb75f3bda3bfcbddda3aa985f61625c3a70a34f693a7c56b90e",
+    "json_evidence": "evidence/typed-query-senders-json/1a9fd6.json",
+    "json_evidence_sha256": "7147aa7b6dd1b19a36791da89d14d6a5189c26ff79a3624344bfc65725220b54",
+    "evidence": "evidence/query-senders.asm",
+    "assembly_corrections": [],
+    "dependencies": []
+  },
+  {
+    "addr": "0x1abd82",
+    "name": "CCanDfJyX5Wc::Query",
+    "symbols": [
+      "_ZN12CCanDfJyX5Wc5QueryEhhh"
+    ],
+    "source": "abi/query_senders.cpp",
+    "return": "void",
+    "types": [
+      "void*",
+      "unsigned char",
+      "unsigned char",
+      "unsigned char"
+    ],
+    "output": "evidence/typed-query-senders/1abd82.c",
+    "output_sha256": "b3a4829c1dcdf7bf2b4dab6b52d21ae2cbe6b2096b51179c486bcdb25f59ea77",
+    "assertions": "evidence/typed-query-senders/1abd82.assertions",
+    "assertions_sha256": "8316a93dbe0acebc6b6ab4d2d9073d46164ba4f7837a3a57f0460fe13f31ecbf",
+    "json_evidence": "evidence/typed-query-senders-json/1abd82.json",
+    "json_evidence_sha256": "e5b0f225c079cee4f2d2c42f869a599fd8e60970a8041fa3d69c3ec291393b98",
+    "evidence": "evidence/query-senders.asm",
+    "assembly_corrections": [],
+    "dependencies": []
+  },
+  {
+    "addr": "0x1ac3c2",
+    "name": "CCanBlsuOd::Query",
+    "symbols": [
+      "_ZN10CCanBlsuOd5QueryEh"
+    ],
+    "source": "abi/query_senders.cpp",
+    "return": "void",
+    "types": [
+      "void*",
+      "unsigned char"
+    ],
+    "output": "evidence/typed-query-senders/1ac3c2.c",
+    "output_sha256": "da3b2b6edd0bcb374701ffc3f556a06bced18683f654972dd06ef3a3336e132f",
+    "assertions": "evidence/typed-query-senders/1ac3c2.assertions",
+    "assertions_sha256": "dfd11e6a7ceb7e2037c23b2ae1d41ba680f989be4e6f9b00b4c4a38dfe5a6bcf",
+    "json_evidence": "evidence/typed-query-senders-json/1ac3c2.json",
+    "json_evidence_sha256": "78b3072673cd036200898de399d6a87beb5eec3191f8b4cf38a68a74e81558cc",
+    "evidence": "evidence/query-senders.asm",
+    "assembly_corrections": [
+      "Recreate contiguous scratch storage using the original stack offsets; preserve adjacent bytes during copies."
+    ],
+    "dependencies": []
+  },
+  {
+    "addr": "0x1ad02c",
+    "name": "CCanMZD_Rzc::Query",
+    "symbols": [
+      "_ZN11CCanMZD_Rzc5QueryEh"
+    ],
+    "source": "abi/query_senders.cpp",
+    "return": "void",
+    "types": [
+      "void*",
+      "unsigned char"
+    ],
+    "output": "evidence/typed-query-senders/1ad02c.c",
+    "output_sha256": "cb9e2f5b5775da281bf8968a9616b253611a9f07ec7934a51c1047307176dd1f",
+    "assertions": "evidence/typed-query-senders/1ad02c.assertions",
+    "assertions_sha256": "6587ecd469888f5f44740cad05a38423edd289244719ec38206be5094a45a380",
+    "json_evidence": "evidence/typed-query-senders-json/1ad02c.json",
+    "json_evidence_sha256": "2ec7bc8c85914a51a813f2b096576c2646c1fb38d08d2e48344f121dea1f9224",
+    "evidence": "evidence/query-senders.asm",
+    "assembly_corrections": [
+      "Recreate contiguous scratch storage using the original stack offsets; preserve adjacent bytes during copies."
+    ],
+    "dependencies": []
+  },
+  {
+    "addr": "0x1adeae",
+    "name": "CCanAccord8_Xbs::Query",
+    "symbols": [
+      "_ZN15CCanAccord8_Xbs5QueryEh"
+    ],
+    "source": "abi/query_senders.cpp",
+    "return": "void",
+    "types": [
+      "void*",
+      "unsigned char"
+    ],
+    "output": "evidence/typed-query-senders/1adeae.c",
+    "output_sha256": "59cdc14f21a65311e628a3c0692c3e9d3c14e555458d2b911242fc355ac58f2b",
+    "assertions": "evidence/typed-query-senders/1adeae.assertions",
+    "assertions_sha256": "a23556f99a9d38a02889aaec21f3b170f230b376bff6740ae231f81faf68e285",
+    "json_evidence": "evidence/typed-query-senders-json/1adeae.json",
+    "json_evidence_sha256": "be22b608d5c9bf7c9c08bfe8e73c67ed82c916299a0ca6eeb0faa69ea9c7208a",
+    "evidence": "evidence/query-senders.asm",
+    "assembly_corrections": [
+      "Recreate contiguous scratch storage using the original stack offsets; preserve adjacent bytes during copies."
+    ],
+    "dependencies": []
+  },
+  {
+    "addr": "0x1b157e",
+    "name": "CCanBydRsw::Query",
+    "symbols": [
+      "_ZN10CCanBydRsw5QueryEhhhh"
+    ],
+    "source": "abi/query_senders.cpp",
+    "return": "void",
+    "types": [
+      "void*",
+      "unsigned char",
+      "unsigned char",
+      "unsigned char",
+      "unsigned char"
+    ],
+    "output": "evidence/typed-query-senders/1b157e.c",
+    "output_sha256": "d9193ea5e33a65a7e8ac681755ef64e7f8a3357d8a078aad51fdd441dd7803d5",
+    "assertions": "evidence/typed-query-senders/1b157e.assertions",
+    "assertions_sha256": "c762367354114534cc0bea9238b537969bf48f92dd156d05ac3a5c760aaaeb32",
+    "json_evidence": "evidence/typed-query-senders-json/1b157e.json",
+    "json_evidence_sha256": "d4743d3e2de91fb003a68a8bde53a537bcf95c59445e445aec6d8d96c8b0281a",
+    "evidence": "evidence/query-senders.asm",
+    "assembly_corrections": [],
+    "dependencies": []
+  },
+  {
+    "addr": "0x1b2ce6",
+    "name": "CCanAccord_Bnr::QueryEPS",
+    "symbols": [
+      "_ZN14CCanAccord_Bnr8QueryEPSEv"
+    ],
+    "source": "abi/query_senders.cpp",
+    "return": "void",
+    "types": [
+      "void*"
+    ],
+    "output": "evidence/typed-query-senders/1b2ce6.c",
+    "output_sha256": "30ceabc4360d69554618a6f1409d9b663cd5394e65f7ecf65f2d9117a581c8e3",
+    "assertions": "evidence/typed-query-senders/1b2ce6.assertions",
+    "assertions_sha256": "b96f901883d6ab77294d5feed3e4f5c477696beee500db77cc1f996fe83e9e2c",
+    "json_evidence": "evidence/typed-query-senders-json/1b2ce6.json",
+    "json_evidence_sha256": "1db01581710ed355d7cb662c976a9af0b32b4d91113b096b47aad217921a90e0",
+    "evidence": "evidence/query-senders.asm",
+    "assembly_corrections": [
+      "Saved R1 high half lies beyond the two-byte packet. Preserve the two explicit STRB values and remove the unused high-half read.",
+      "Recreate contiguous scratch storage using the original stack offsets; preserve adjacent bytes during copies."
+    ],
+    "dependencies": [
+      "_Z12GetTickCountv",
+      "_Z13Can_IsCamModev",
+      "_Z16Can_IsAvmCamModev"
+    ]
+  },
+  {
+    "addr": "0x1b44b2",
+    "name": "CCanLandWind_OD::Query",
+    "symbols": [
+      "_ZN15CCanLandWind_OD5QueryEh"
+    ],
+    "source": "abi/query_senders.cpp",
+    "return": "void",
+    "types": [
+      "void*",
+      "unsigned char"
+    ],
+    "output": "evidence/typed-query-senders/1b44b2.c",
+    "output_sha256": "ba020c046325b1a43dbbb85045b9ef7c83a4ea2a0fc864e16b3d1db4eda1773a",
+    "assertions": "evidence/typed-query-senders/1b44b2.assertions",
+    "assertions_sha256": "5eb4508cf1ee9970ed5ed60fa8f31d60296e79892b8015889edecd3dd56d6c55",
+    "json_evidence": "evidence/typed-query-senders-json/1b44b2.json",
+    "json_evidence_sha256": "c9a23949b49559d37c5a96d8c635bd2e686868803b4a3d574cad6f5e8249ae5b",
+    "evidence": "evidence/query-senders.asm",
+    "assembly_corrections": [
+      "Recreate contiguous scratch storage using the original stack offsets; preserve adjacent bytes during copies."
+    ],
+    "dependencies": []
+  },
+  {
+    "addr": "0x1b506c",
+    "name": "CCanLexusH_ZMYT::Query",
+    "symbols": [
+      "_ZN15CCanLexusH_ZMYT5QueryEh"
+    ],
+    "source": "abi/query_senders.cpp",
+    "return": "void",
+    "types": [
+      "void*",
+      "unsigned char"
+    ],
+    "output": "evidence/typed-query-senders/1b506c.c",
+    "output_sha256": "197a1cd87023a0b9642fd2bdc9fa07530f445f33041fea8fe3921d3a2819d1a1",
+    "assertions": "evidence/typed-query-senders/1b506c.assertions",
+    "assertions_sha256": "c2b47d0e2c1b3956f362429255dd48cb88b78f981b5ce06b6ce33f0da981d243",
+    "json_evidence": "evidence/typed-query-senders-json/1b506c.json",
+    "json_evidence_sha256": "cbb3b214e9bb80c29359ebd48ccda4d1fdb9a56ad1c289c6dda0a94cad83d4ea",
+    "evidence": "evidence/query-senders.asm",
+    "assembly_corrections": [
+      "Recreate contiguous scratch storage using the original stack offsets; preserve adjacent bytes during copies."
+    ],
+    "dependencies": []
+  },
+  {
+    "addr": "0x1b5080",
+    "name": "CCanLexusH_ZMYT::QueryEps",
+    "symbols": [
+      "_ZN15CCanLexusH_ZMYT8QueryEpsEv"
+    ],
+    "source": "abi/query_senders.cpp",
+    "return": "void",
+    "types": [
+      "void*"
+    ],
+    "output": "evidence/typed-query-senders/1b5080.c",
+    "output_sha256": "419b1aa6563f25564a4306a10b2e8de274df7b2fe84adb64180632cc9e9c2445",
+    "assertions": "evidence/typed-query-senders/1b5080.assertions",
+    "assertions_sha256": "fb7f0f2e619b1429fd7437c60e69186eb61cc942795ed279c3f8b54fdb53a7af",
+    "json_evidence": "evidence/typed-query-senders-json/1b5080.json",
+    "json_evidence_sha256": "d436e0b0aa525f3086358445dae261fe6090f859781c21c28e82b20f4c5cc918",
+    "evidence": "evidence/query-senders.asm",
+    "assembly_corrections": [],
+    "dependencies": [
+      "_Z12GetTickCountv",
+      "_Z16Can_IsAvmCamModev",
+      "_ZN15CCanLexusH_ZMYT5QueryEh"
+    ]
+  },
+  {
+    "addr": "0x1b55b0",
+    "name": "CCanBmw2_Lz::Query",
+    "symbols": [
+      "_ZN11CCanBmw2_Lz5QueryEh"
+    ],
+    "source": "abi/query_senders.cpp",
+    "return": "void",
+    "types": [
+      "void*",
+      "unsigned char"
+    ],
+    "output": "evidence/typed-query-senders/1b55b0.c",
+    "output_sha256": "5ea98d067ecb477e7b003e9e753d3d4b5531ac2cfc0e713e59090e7721c80d01",
+    "assertions": "evidence/typed-query-senders/1b55b0.assertions",
+    "assertions_sha256": "8b0b42bfafa1dc8fcbf07646b93c105f91d21dcf2f2e6d61125dc48c7006b791",
+    "json_evidence": "evidence/typed-query-senders-json/1b55b0.json",
+    "json_evidence_sha256": "50758d91694ed2ccc0324dc948f75685ea7ff29189d63225bb7f5810f0447d95",
+    "evidence": "evidence/query-senders.asm",
+    "assembly_corrections": [
+      "Recreate contiguous scratch storage using the original stack offsets; preserve adjacent bytes during copies."
+    ],
+    "dependencies": []
+  },
+  {
+    "addr": "0x1b5cd2",
+    "name": "CCanTaTaWc::Query",
+    "symbols": [
+      "_ZN10CCanTaTaWc5QueryEhhh"
+    ],
+    "source": "abi/query_senders.cpp",
+    "return": "void",
+    "types": [
+      "void*",
+      "unsigned char",
+      "unsigned char",
+      "unsigned char"
+    ],
+    "output": "evidence/typed-query-senders/1b5cd2.c",
+    "output_sha256": "d4fe92708002781e0ea256a8c52189e278eb2ff156fd2c6d618c637dbcbdc209",
+    "assertions": "evidence/typed-query-senders/1b5cd2.assertions",
+    "assertions_sha256": "193d0624f04409f332a2a8751c5ed14d141cf50487c1e56290d58f0b8a299888",
+    "json_evidence": "evidence/typed-query-senders-json/1b5cd2.json",
+    "json_evidence_sha256": "f67dfba888b32d2bf1ccd59662e7ac2a62e7f23005d4433ec38d72a05571ee2c",
+    "evidence": "evidence/query-senders.asm",
+    "assembly_corrections": [],
+    "dependencies": []
+  },
+  {
+    "addr": "0x1b5ff2",
+    "name": "CCanEhs3T3::Query",
+    "symbols": [
+      "_ZN10CCanEhs3T35QueryEh"
+    ],
+    "source": "abi/query_senders.cpp",
+    "return": "void",
+    "types": [
+      "void*",
+      "unsigned char"
+    ],
+    "output": "evidence/typed-query-senders/1b5ff2.c",
+    "output_sha256": "acb1c66bd6a699bc2f679c98b46fcb7e5da695ae8578711815c7534a42cf435f",
+    "assertions": "evidence/typed-query-senders/1b5ff2.assertions",
+    "assertions_sha256": "ff529a59b6ad68020731c4c56159334cee0b65b275de269f53055015b46c55e1",
+    "json_evidence": "evidence/typed-query-senders-json/1b5ff2.json",
+    "json_evidence_sha256": "54dc0e7cfa70f53fef029313b935c74b7ebfa3c4abff605a9041182b2780c897",
+    "evidence": "evidence/query-senders.asm",
+    "assembly_corrections": [
+      "Recreate contiguous scratch storage using the original stack offsets; preserve adjacent bytes during copies."
+    ],
+    "dependencies": []
+  },
+  {
+    "addr": "0x1b65bc",
+    "name": "CCanMahindraWc::Query",
+    "symbols": [
+      "_ZN14CCanMahindraWc5QueryEh"
+    ],
+    "source": "abi/query_senders.cpp",
+    "return": "void",
+    "types": [
+      "void*",
+      "unsigned char"
+    ],
+    "output": "evidence/typed-query-senders/1b65bc.c",
+    "output_sha256": "d7133785acdcf8b91102bba73fafe3a6f470254acca13d03c9c7aee04c483083",
+    "assertions": "evidence/typed-query-senders/1b65bc.assertions",
+    "assertions_sha256": "da55e95fb11633700579c8bb7f877497b73584c083cf5cce1b384ae71e498a4b",
+    "json_evidence": "evidence/typed-query-senders-json/1b65bc.json",
+    "json_evidence_sha256": "7455f706c0279bc8b6e706f3641865390ce59370ac407861c8bd5e46e6b8087d",
+    "evidence": "evidence/query-senders.asm",
+    "assembly_corrections": [],
+    "dependencies": []
+  },
+  {
+    "addr": "0x1b7f62",
+    "name": "CCanPsaScrRzc::Query",
+    "symbols": [
+      "_ZN13CCanPsaScrRzc5QueryEh"
+    ],
+    "source": "abi/query_senders.cpp",
+    "return": "void",
+    "types": [
+      "void*",
+      "unsigned char"
+    ],
+    "output": "evidence/typed-query-senders/1b7f62.c",
+    "output_sha256": "545e86ebf99e33ff31cce00d707e53312a35457bc2fff2fdb98ef51811563d64",
+    "assertions": "evidence/typed-query-senders/1b7f62.assertions",
+    "assertions_sha256": "7093738826f7112a1ca2f99d2338f94b1f688f629bcc9a827201089203c61d17",
+    "json_evidence": "evidence/typed-query-senders-json/1b7f62.json",
+    "json_evidence_sha256": "500e28b281d34d5832cb238e2f969f41464462a3445bfa875d1a9fc92a7445ce",
+    "evidence": "evidence/query-senders.asm",
+    "assembly_corrections": [
+      "Recreate contiguous scratch storage using the original stack offsets; preserve adjacent bytes during copies."
+    ],
+    "dependencies": []
+  },
+  {
+    "addr": "0x1b89e2",
+    "name": "CCanSubuarXp::Query",
+    "symbols": [
+      "_ZN12CCanSubuarXp5QueryEhh"
+    ],
+    "source": "abi/query_senders.cpp",
+    "return": "void",
+    "types": [
+      "void*",
+      "unsigned char",
+      "unsigned char"
+    ],
+    "output": "evidence/typed-query-senders/1b89e2.c",
+    "output_sha256": "8348ea1c9e1117395ff9b124f9fe7d284d1459cece6ce2a3eebafb31eb793851",
+    "assertions": "evidence/typed-query-senders/1b89e2.assertions",
+    "assertions_sha256": "a6f82f21cd9dca83cded1e3762fd2235bba085e01ac65ba09c03b606208e9038",
+    "json_evidence": "evidence/typed-query-senders-json/1b89e2.json",
+    "json_evidence_sha256": "605a46bad579c570fc4117c5626754d1d9c01a515dce6f6aea957dd6665f71fa",
+    "evidence": "evidence/query-senders.asm",
+    "assembly_corrections": [
+      "Recreate contiguous scratch storage using the original stack offsets; preserve adjacent bytes during copies."
+    ],
+    "dependencies": [
+      "_Z5Sleepi"
+    ]
+  },
+  {
+    "addr": "0x1b8a00",
+    "name": "CCanSubuarXp::QueryEPS",
+    "symbols": [
+      "_ZN12CCanSubuarXp8QueryEPSEv"
+    ],
+    "source": "abi/query_senders.cpp",
+    "return": "void",
+    "types": [
+      "void*"
+    ],
+    "output": "evidence/typed-query-senders/1b8a00.c",
+    "output_sha256": "280f3b3f36821e1f6cf3e47723e01f936b7f54c48788d49b315b8cc50737d8b2",
+    "assertions": "evidence/typed-query-senders/1b8a00.assertions",
+    "assertions_sha256": "596bf44e3e107afd1f3ed7970b48c552b22a4ed24f073131486655d46f1e26a4",
+    "json_evidence": "evidence/typed-query-senders-json/1b8a00.json",
+    "json_evidence_sha256": "26d106b0b595ec259059dcd069ad3edca1a98dc9d5e5d5f3b27b691e0abdf716",
+    "evidence": "evidence/query-senders.asm",
+    "assembly_corrections": [],
+    "dependencies": [
+      "_Z12GetTickCountv",
+      "_Z13Can_IsCamModev",
+      "_Z16Can_IsAvmCamModev",
+      "_ZN12CCanSubuarXp5QueryEhh"
+    ]
+  },
+  {
+    "addr": "0x1b8dd4",
+    "name": "CCanB30T3::Query",
+    "symbols": [
+      "_ZN9CCanB30T35QueryEh"
+    ],
+    "source": "abi/query_senders.cpp",
+    "return": "void",
+    "types": [
+      "void*",
+      "unsigned char"
+    ],
+    "output": "evidence/typed-query-senders/1b8dd4.c",
+    "output_sha256": "c964e13d2c3ea9c868067f67459e4301a4abe38a13b5f2041bac19465f058a0a",
+    "assertions": "evidence/typed-query-senders/1b8dd4.assertions",
+    "assertions_sha256": "6a3df16c18f5d673283682085fae057958b762e5d8596dc3c0dc3b5cdd3a1366",
+    "json_evidence": "evidence/typed-query-senders-json/1b8dd4.json",
+    "json_evidence_sha256": "388d7803734032a203762cfea9eb3b6044991d994c3eb6660908fa87df5fa309",
+    "evidence": "evidence/query-senders.asm",
+    "assembly_corrections": [
+      "Recreate contiguous scratch storage using the original stack offsets; preserve adjacent bytes during copies."
+    ],
+    "dependencies": []
+  },
+  {
+    "addr": "0x1b91ea",
+    "name": "CCanKaWeiWc::Query",
+    "symbols": [
+      "_ZN11CCanKaWeiWc5QueryEhhh"
+    ],
+    "source": "abi/query_senders.cpp",
+    "return": "void",
+    "types": [
+      "void*",
+      "unsigned char",
+      "unsigned char",
+      "unsigned char"
+    ],
+    "output": "evidence/typed-query-senders/1b91ea.c",
+    "output_sha256": "e5643c4467191003b7b8fb101d0e00a0b299617434db341c95b1d8fd327966d6",
+    "assertions": "evidence/typed-query-senders/1b91ea.assertions",
+    "assertions_sha256": "56e6a88b09acbabcc32e9fbd5246cb25feb6de8de20eb7b16777d797f6188068",
+    "json_evidence": "evidence/typed-query-senders-json/1b91ea.json",
+    "json_evidence_sha256": "e6028ad6e2bc119701d09022b1bee5ca50cf9abb15a8ba867b70f6183a4127e4",
+    "evidence": "evidence/query-senders.asm",
+    "assembly_corrections": [],
+    "dependencies": []
+  },
+  {
+    "addr": "0x1b9ffc",
+    "name": "CCanHondaDARzc::QueryEPS",
+    "symbols": [
+      "_ZN14CCanHondaDARzc8QueryEPSEv"
+    ],
+    "source": "abi/query_senders.cpp",
+    "return": "void",
+    "types": [
+      "void*"
+    ],
+    "output": "evidence/typed-query-senders/1b9ffc.c",
+    "output_sha256": "600e58113b296e933f1051872a3b0c81a9cad91e149d02194b33f86b6063de59",
+    "assertions": "evidence/typed-query-senders/1b9ffc.assertions",
+    "assertions_sha256": "88116b0281625c010e6268ad90e6bc4ba09de9508efdbb21795ef9c77f199144",
+    "json_evidence": "evidence/typed-query-senders-json/1b9ffc.json",
+    "json_evidence_sha256": "073074cde1ffb9ff8d969c42f4880341e71b0d99cd8b411a520e378e5f1dc3b0",
+    "evidence": "evidence/query-senders.asm",
+    "assembly_corrections": [
+      "Saved R1 high half lies beyond the two-byte packet. Preserve the two explicit STRB values and remove the unused high-half read.",
+      "Recreate contiguous scratch storage using the original stack offsets; preserve adjacent bytes during copies."
+    ],
+    "dependencies": [
+      "_Z12GetTickCountv",
+      "_Z13Can_IsCamModev",
+      "_Z16Can_IsAvmCamModev"
+    ]
+  },
+  {
+    "addr": "0x1bb9a4",
+    "name": "CCanLandRoverZmyt::Query",
+    "symbols": [
+      "_ZN17CCanLandRoverZmyt5QueryEh"
+    ],
+    "source": "abi/query_senders.cpp",
+    "return": "void",
+    "types": [
+      "void*",
+      "unsigned char"
+    ],
+    "output": "evidence/typed-query-senders/1bb9a4.c",
+    "output_sha256": "fa15e9bb61c157b4763fba8583b947d1722ba15af1acdbde896d1816dfa6651d",
+    "assertions": "evidence/typed-query-senders/1bb9a4.assertions",
+    "assertions_sha256": "ea85164422c1cee131164c6313a84017b0ef68b606c70ff7bb6805e9c468ea21",
+    "json_evidence": "evidence/typed-query-senders-json/1bb9a4.json",
+    "json_evidence_sha256": "5f566a610055ce79b780d9c2d9a028e9afb4557e3babe54da8778cbb2a1c6bde",
+    "evidence": "evidence/query-senders.asm",
+    "assembly_corrections": [
+      "Recreate contiguous scratch storage using the original stack offsets; preserve adjacent bytes during copies."
+    ],
+    "dependencies": []
+  },
+  {
+    "addr": "0x1bb9b8",
+    "name": "CCanLandRoverZmyt::QueryEps",
+    "symbols": [
+      "_ZN17CCanLandRoverZmyt8QueryEpsEv"
+    ],
+    "source": "abi/query_senders.cpp",
+    "return": "void",
+    "types": [
+      "void*"
+    ],
+    "output": "evidence/typed-query-senders/1bb9b8.c",
+    "output_sha256": "ff969fc968bf7eddbd60bd57b7c42bf7efe9e1a0895fca1603d4a3e21d442c6c",
+    "assertions": "evidence/typed-query-senders/1bb9b8.assertions",
+    "assertions_sha256": "25f49161fb13af77b396903b7bb8119fbed7ee26b6bae649dea38fe9041a60fd",
+    "json_evidence": "evidence/typed-query-senders-json/1bb9b8.json",
+    "json_evidence_sha256": "3a85e9e3be30cb969a9de6d4083f9e018feb9799b035aaf906650dd92eaf7451",
+    "evidence": "evidence/query-senders.asm",
+    "assembly_corrections": [],
+    "dependencies": [
+      "_Z12GetTickCountv",
+      "_Z16Can_IsAvmCamModev",
+      "_ZN17CCanLandRoverZmyt5QueryEh"
+    ]
+  },
+  {
+    "addr": "0x1bc086",
+    "name": "CCanWeiChaiWc::Query",
+    "symbols": [
+      "_ZN13CCanWeiChaiWc5QueryEhhh"
+    ],
+    "source": "abi/query_senders.cpp",
+    "return": "void",
+    "types": [
+      "void*",
+      "unsigned char",
+      "unsigned char",
+      "unsigned char"
+    ],
+    "output": "evidence/typed-query-senders/1bc086.c",
+    "output_sha256": "1aa41ead4ea8676b961944c9b90046d99aedaa3914ae0c432957a34598c92908",
+    "assertions": "evidence/typed-query-senders/1bc086.assertions",
+    "assertions_sha256": "ca8d51f5f6b2998e68edb3c05dbd89390abcbf8f5add0298baf8880e725a1bec",
+    "json_evidence": "evidence/typed-query-senders-json/1bc086.json",
+    "json_evidence_sha256": "8aad225688e5e98fa33f0b4367d995ceb840ca22f430f5bdab68f5a17fc46c07",
+    "evidence": "evidence/query-senders.asm",
+    "assembly_corrections": [],
+    "dependencies": []
+  },
+  {
+    "addr": "0x1becaa",
+    "name": "CCanAudiWithCd_Lz::Query",
+    "symbols": [
+      "_ZN17CCanAudiWithCd_Lz5QueryEh"
+    ],
+    "source": "abi/query_senders.cpp",
+    "return": "void",
+    "types": [
+      "void*",
+      "unsigned char"
+    ],
+    "output": "evidence/typed-query-senders/1becaa.c",
+    "output_sha256": "9a897e453edb290e9bef108adda7a9cb230acaae3697ce17cd8b5aa7e7dfbd34",
+    "assertions": "evidence/typed-query-senders/1becaa.assertions",
+    "assertions_sha256": "bcea0d1e22371f3bde5599ceadd4837569f2370e80fb5df1a8c6c9a7092f24f2",
+    "json_evidence": "evidence/typed-query-senders-json/1becaa.json",
+    "json_evidence_sha256": "8a8418e15b0e361c80e58345e81735e962169d540939e276ace3fd2243535ab3",
+    "evidence": "evidence/query-senders.asm",
+    "assembly_corrections": [
+      "Recreate contiguous scratch storage using the original stack offsets; preserve adjacent bytes during copies."
+    ],
+    "dependencies": []
+  },
+  {
+    "addr": "0x1bf54c",
+    "name": "CCanT3Fl::Query",
+    "symbols": [
+      "_ZN8CCanT3Fl5QueryEh"
+    ],
+    "source": "abi/query_senders.cpp",
+    "return": "void",
+    "types": [
+      "void*",
+      "unsigned char"
+    ],
+    "output": "evidence/typed-query-senders/1bf54c.c",
+    "output_sha256": "cffa8a737f8d2a008b479dd952f03b38bce182ab2d58f518022feaa5dc215690",
+    "assertions": "evidence/typed-query-senders/1bf54c.assertions",
+    "assertions_sha256": "84867a86cef5d297f1eda0f85086e16e211be38bd40920639e67afa7019c49eb",
+    "json_evidence": "evidence/typed-query-senders-json/1bf54c.json",
+    "json_evidence_sha256": "d1c0e74a2ccb974505d1608d9cf588d96d1b022f358fa0268c066d7bbe1302be",
+    "evidence": "evidence/query-senders.asm",
+    "assembly_corrections": [
+      "Recreate contiguous scratch storage using the original stack offsets; preserve adjacent bytes during copies."
+    ],
+    "dependencies": []
+  },
+  {
+    "addr": "0x1c05ce",
+    "name": "CCanCheryTiggoXp::QueryEPS",
+    "symbols": [
+      "_ZN16CCanCheryTiggoXp8QueryEPSEv"
+    ],
+    "source": "abi/query_senders.cpp",
+    "return": "void",
+    "types": [
+      "void*"
+    ],
+    "output": "evidence/typed-query-senders/1c05ce.c",
+    "output_sha256": "d0090eed558cdc85c04b1107ef4aea8fe005d6859768cadc458e2e71e61e3652",
+    "assertions": "evidence/typed-query-senders/1c05ce.assertions",
+    "assertions_sha256": "f76048960a8f43b3dfc435d2d691505da4706771e17c734ef40ad5c8a954739a",
+    "json_evidence": "evidence/typed-query-senders-json/1c05ce.json",
+    "json_evidence_sha256": "f14b9b713b7d781ef6aa9196f5f1a4b48e3e8bd9fd240fe8819d1d34675a4df6",
+    "evidence": "evidence/query-senders.asm",
+    "assembly_corrections": [],
+    "dependencies": [
+      "_Z12GetTickCountv",
+      "_Z13Can_IsCamModev",
+      "_Z16Can_IsAvmCamModev",
+      "_ZN16CCanCheryTiggoXp5QueryEhh"
+    ]
+  },
+  {
+    "addr": "0x1c0c82",
+    "name": "CCanCrownhWc::Query",
+    "symbols": [
+      "_ZN12CCanCrownhWc5QueryEhhh"
+    ],
+    "source": "abi/query_senders.cpp",
+    "return": "void",
+    "types": [
+      "void*",
+      "unsigned char",
+      "unsigned char",
+      "unsigned char"
+    ],
+    "output": "evidence/typed-query-senders/1c0c82.c",
+    "output_sha256": "1f5747941653315401d3c108fb259b7e207d4d464f16b563785d256ac904f5e3",
+    "assertions": "evidence/typed-query-senders/1c0c82.assertions",
+    "assertions_sha256": "169d3612717435a3546f0288434d6a45a03f988cf9fd2401eee507ad4826f634",
+    "json_evidence": "evidence/typed-query-senders-json/1c0c82.json",
+    "json_evidence_sha256": "88fb057d978e4ab13a385c05bfdbfafaab1505d616325c9bb88d2ab7d6e1b4d8",
+    "evidence": "evidence/query-senders.asm",
+    "assembly_corrections": [],
+    "dependencies": []
+  },
+  {
+    "addr": "0x1c176a",
+    "name": "CCanAudiWithCdXbs::Query",
+    "symbols": [
+      "_ZN17CCanAudiWithCdXbs5QueryEh"
+    ],
+    "source": "abi/query_senders.cpp",
+    "return": "void",
+    "types": [
+      "void*",
+      "unsigned char"
+    ],
+    "output": "evidence/typed-query-senders/1c176a.c",
+    "output_sha256": "51b3489123788ea679fcd7b622d6712e11d6cb638b7208b2edb6e7e4897eba59",
+    "assertions": "evidence/typed-query-senders/1c176a.assertions",
+    "assertions_sha256": "dfe3698d91ff8c958c1650f2b5a859a03111ea10bc56189388e800aeb619a5cc",
+    "json_evidence": "evidence/typed-query-senders-json/1c176a.json",
+    "json_evidence_sha256": "a62991ff1b1be470d4e04e1f43b8b19752391e478fbb11f3eb5b1b7b9cd9e0c0",
+    "evidence": "evidence/query-senders.asm",
+    "assembly_corrections": [
+      "Recreate contiguous scratch storage using the original stack offsets; preserve adjacent bytes during copies."
+    ],
+    "dependencies": []
+  },
+  {
+    "addr": "0x1c2224",
+    "name": "CCanMitSubishiOutLanderWc::Query",
+    "symbols": [
+      "_ZN25CCanMitSubishiOutLanderWc5QueryEhhh"
+    ],
+    "source": "abi/query_senders.cpp",
+    "return": "void",
+    "types": [
+      "void*",
+      "unsigned char",
+      "unsigned char",
+      "unsigned char"
+    ],
+    "output": "evidence/typed-query-senders/1c2224.c",
+    "output_sha256": "2b05e59f7d3da676d67f3b19f8dff533a716208967da1cb61e8b3f0c614df0d1",
+    "assertions": "evidence/typed-query-senders/1c2224.assertions",
+    "assertions_sha256": "1e81a93b8957f038d6669b44b5bb6ae0e610fbb7a843b201ef0cbe3c404dc0b1",
+    "json_evidence": "evidence/typed-query-senders-json/1c2224.json",
+    "json_evidence_sha256": "51befd30458bcf5567ba16b22d50d280bbbea0323aed62a004f241dcdb428de7",
+    "evidence": "evidence/query-senders.asm",
+    "assembly_corrections": [],
+    "dependencies": []
+  },
+  {
+    "addr": "0x1c328a",
+    "name": "CCanRenaulKoleosBaogu::QueryEPS",
+    "symbols": [
+      "_ZN21CCanRenaulKoleosBaogu8QueryEPSEv"
+    ],
+    "source": "abi/query_senders.cpp",
+    "return": "void",
+    "types": [
+      "void*"
+    ],
+    "output": "evidence/typed-query-senders/1c328a.c",
+    "output_sha256": "bd680c6b6d2df4a157710d52e5e2334f12ebf8684dc93dfba8e559c08905f4e6",
+    "assertions": "evidence/typed-query-senders/1c328a.assertions",
+    "assertions_sha256": "4ed0d7836ada8adf56c39a14a8f8b1f3346678bac49a79e9f9e4c712113fea35",
+    "json_evidence": "evidence/typed-query-senders-json/1c328a.json",
+    "json_evidence_sha256": "c2d08092075c1a6026a4657b29fc27ae0d6f7001f730fdce57189ea582c310de",
+    "evidence": "evidence/query-senders.asm",
+    "assembly_corrections": [],
+    "dependencies": [
+      "_Z12GetTickCountv",
+      "_Z13Can_IsCamModev",
+      "_Z16Can_IsAvmCamModev",
+      "_ZN21CCanRenaulKoleosBaogu5QueryEhh"
+    ]
+  },
+  {
+    "addr": "0x1c5082",
+    "name": "CCanInfinitiWc::Query",
+    "symbols": [
+      "_ZN14CCanInfinitiWc5QueryEhhh"
+    ],
+    "source": "abi/query_senders.cpp",
+    "return": "void",
+    "types": [
+      "void*",
+      "unsigned char",
+      "unsigned char",
+      "unsigned char"
+    ],
+    "output": "evidence/typed-query-senders/1c5082.c",
+    "output_sha256": "1526af5c8f7e50307751e0cbd3d930f40f4dfd323c4d442d5ccc9c7f44db9b2b",
+    "assertions": "evidence/typed-query-senders/1c5082.assertions",
+    "assertions_sha256": "cc92bbfb14fe0956a8b9c2d3258ee9681dbf139ee4f4a323d9933f0c949bbf1c",
+    "json_evidence": "evidence/typed-query-senders-json/1c5082.json",
+    "json_evidence_sha256": "2aa4aad2fee46940389cba3ce8ad01237dba4af26ac05292db0b9d54fddc4842",
+    "evidence": "evidence/query-senders.asm",
+    "assembly_corrections": [],
+    "dependencies": []
+  },
+  {
+    "addr": "0x1c7240",
+    "name": "CCanSaicAllWc::Query",
+    "symbols": [
+      "_ZN13CCanSaicAllWc5QueryEhhh"
+    ],
+    "source": "abi/query_senders.cpp",
+    "return": "void",
+    "types": [
+      "void*",
+      "unsigned char",
+      "unsigned char",
+      "unsigned char"
+    ],
+    "output": "evidence/typed-query-senders/1c7240.c",
+    "output_sha256": "8c02201de0858c3b1b35d0b4d7bc529e680fc78ff3f1a38d01fa84dedb15da4c",
+    "assertions": "evidence/typed-query-senders/1c7240.assertions",
+    "assertions_sha256": "54bea95a1cf18f6ff04511554c9d657ee78e3f80f7a88442c0c9f3669344a277",
+    "json_evidence": "evidence/typed-query-senders-json/1c7240.json",
+    "json_evidence_sha256": "dd4ebc52c31c7b45a18766566be145d728ba8e2f942b34aab5c2d635aaa78caf",
+    "evidence": "evidence/query-senders.asm",
+    "assembly_corrections": [],
+    "dependencies": []
+  },
+  {
+    "addr": "0x1ca95e",
+    "name": "CCanNeZaFl::Query",
+    "symbols": [
+      "_ZN10CCanNeZaFl5QueryEii"
+    ],
+    "source": "abi/query_senders.cpp",
+    "return": "void",
+    "types": [
+      "void*",
+      "int",
+      "int"
+    ],
+    "output": "evidence/typed-query-senders/1ca95e.c",
+    "output_sha256": "50e62aa778ee693118089f2e953327f9c624ab1eecd02163388e269893244804",
+    "assertions": "evidence/typed-query-senders/1ca95e.assertions",
+    "assertions_sha256": "d80b3edee77833735e9b0f06ee15c6bcac897d89efb64dca7e436a1e9648fb7d",
+    "json_evidence": "evidence/typed-query-senders-json/1ca95e.json",
+    "json_evidence_sha256": "c77e15f3a9997ba3abedbc2a78b873f79a96d89effcac90fc2b05a02201ead10",
+    "evidence": "evidence/query-senders.asm",
+    "assembly_corrections": [
+      "Recreate contiguous scratch storage using the original stack offsets; preserve adjacent bytes during copies.",
+      "Use int8_t for recovered signed-byte arithmetic/branches (LDRSB/SXTB); byte stores retain the same low eight bits."
+    ],
+    "dependencies": []
+  },
+  {
+    "addr": "0x1cbde2",
+    "name": "CCanLexushLz::QueryEps",
+    "symbols": [
+      "_ZN12CCanLexushLz8QueryEpsEv"
+    ],
+    "source": "abi/query_senders.cpp",
+    "return": "void",
+    "types": [
+      "void*"
+    ],
+    "output": "evidence/typed-query-senders/1cbde2.c",
+    "output_sha256": "f8ac3f28fbe27bef173994fcb76094f091aceb1ab90812212b75e51a63efdaf8",
+    "assertions": "evidence/typed-query-senders/1cbde2.assertions",
+    "assertions_sha256": "704d3f3d0e11ae4dd2cbf28124466be940eb4521f3f179d44773a1d10fd2fc0e",
+    "json_evidence": "evidence/typed-query-senders-json/1cbde2.json",
+    "json_evidence_sha256": "dbdc94061b52ba2d88026a7955425fd8ddbe57c98015adf0ac7ea1eb239b4e77",
+    "evidence": "evidence/query-senders.asm",
+    "assembly_corrections": [],
+    "dependencies": [
+      "_Z12GetTickCountv",
+      "_Z16Can_IsAvmCamModev",
+      "_ZN12CCanLexushLz5QueryEhh"
+    ]
+  },
+  {
+    "addr": "0x1cf190",
+    "name": "CCanNissanBnr::Query",
+    "symbols": [
+      "_ZN13CCanNissanBnr5QueryEh"
+    ],
+    "source": "abi/query_senders.cpp",
+    "return": "void",
+    "types": [
+      "void*",
+      "unsigned char"
+    ],
+    "output": "evidence/typed-query-senders/1cf190.c",
+    "output_sha256": "c18a7743ab579e6de46047e91532fbb0b92dc42c991f5b941f786427af7ac3f4",
+    "assertions": "evidence/typed-query-senders/1cf190.assertions",
+    "assertions_sha256": "c78341e3a93d389ef5989e40bd5bbc277ba0b1e09765e30c2ab71210ab2367af",
+    "json_evidence": "evidence/typed-query-senders-json/1cf190.json",
+    "json_evidence_sha256": "646ebeab18b4f0bd9368d0d6cfba54b71593b56f309333cbafb4eda63fedf6e8",
+    "evidence": "evidence/query-senders.asm",
+    "assembly_corrections": [
+      "Recreate contiguous scratch storage using the original stack offsets; preserve adjacent bytes during copies."
+    ],
+    "dependencies": [
+      "_Z5Sleepi"
+    ]
+  },
+  {
+    "addr": "0x1cf1aa",
+    "name": "CCanNissanBnr::QueryEPS",
+    "symbols": [
+      "_ZN13CCanNissanBnr8QueryEPSEv"
+    ],
+    "source": "abi/query_senders.cpp",
+    "return": "void",
+    "types": [
+      "void*"
+    ],
+    "output": "evidence/typed-query-senders/1cf1aa.c",
+    "output_sha256": "d5bfc4c31ac988bafc1a9cbb9940b191616512b5402e87d2491f7ec706d8099c",
+    "assertions": "evidence/typed-query-senders/1cf1aa.assertions",
+    "assertions_sha256": "c87ece9b1548785d72e6e660e9c7785da6c4e6efbd9ddb36df93c3ed40a83ef0",
+    "json_evidence": "evidence/typed-query-senders-json/1cf1aa.json",
+    "json_evidence_sha256": "99b8441876d0bd63cd2ae49c5af7b5ddb83656ab88f898f5ce907754098661fa",
+    "evidence": "evidence/query-senders.asm",
+    "assembly_corrections": [],
+    "dependencies": [
+      "_Z12GetTickCountv",
+      "_Z13Can_IsCamModev",
+      "_Z16Can_IsAvmCamModev",
+      "_ZN13CCanNissanBnr5QueryEh"
+    ]
+  },
+  {
+    "addr": "0x1d036e",
+    "name": "CCanOpelAntaraLz::Query",
+    "symbols": [
+      "_ZN16CCanOpelAntaraLz5QueryEh"
+    ],
+    "source": "abi/query_senders.cpp",
+    "return": "void",
+    "types": [
+      "void*",
+      "unsigned char"
+    ],
+    "output": "evidence/typed-query-senders/1d036e.c",
+    "output_sha256": "ddbc2ff216a653e9b8037dc2e6d5f07a9b7c37ca7819c717a3a948795fc9e2a2",
+    "assertions": "evidence/typed-query-senders/1d036e.assertions",
+    "assertions_sha256": "594e983f74e0779945c521e92a008f4453805147b148a899fbd863ea9c4882b2",
+    "json_evidence": "evidence/typed-query-senders-json/1d036e.json",
+    "json_evidence_sha256": "d623af9952570d731d3891d3703a52a3662ca09c91005db10b3c31494bda39ef",
+    "evidence": "evidence/query-senders.asm",
+    "assembly_corrections": [
+      "Recreate contiguous scratch storage using the original stack offsets; preserve adjacent bytes during copies."
+    ],
+    "dependencies": []
+  },
+  {
+    "addr": "0x1d13ca",
+    "name": "CCanLandRover_Lz::Query",
+    "symbols": [
+      "_ZN16CCanLandRover_Lz5QueryEh"
+    ],
+    "source": "abi/query_senders.cpp",
+    "return": "void",
+    "types": [
+      "void*",
+      "unsigned char"
+    ],
+    "output": "evidence/typed-query-senders/1d13ca.c",
+    "output_sha256": "2da46a85cff23a5f64057bbdd9c0115c0351d960f8ccba3eb40d5ccad4b5d12d",
+    "assertions": "evidence/typed-query-senders/1d13ca.assertions",
+    "assertions_sha256": "7de3cfd634aeffc521da6cf456012f50e14a584c058214742d1c239dfe778528",
+    "json_evidence": "evidence/typed-query-senders-json/1d13ca.json",
+    "json_evidence_sha256": "fecf2d79f6ce8477eeadeabe53fcd942e33f89f9b897e01c2e7058c08faaf401",
+    "evidence": "evidence/query-senders.asm",
+    "assembly_corrections": [
+      "Recreate contiguous scratch storage using the original stack offsets; preserve adjacent bytes during copies."
+    ],
+    "dependencies": []
+  },
+  {
+    "addr": "0x1d3088",
+    "name": "CCanBwmMiniLz::Query",
+    "symbols": [
+      "_ZN13CCanBwmMiniLz5QueryEh"
+    ],
+    "source": "abi/query_senders.cpp",
+    "return": "void",
+    "types": [
+      "void*",
+      "unsigned char"
+    ],
+    "output": "evidence/typed-query-senders/1d3088.c",
+    "output_sha256": "e851dca8219a93e2358361d0c82acab3465e8ad3197ffafb2b17c5911a64ac7d",
+    "assertions": "evidence/typed-query-senders/1d3088.assertions",
+    "assertions_sha256": "8f6cbeb1e70fb14bdf2bd8d28d521c455df5953eb9be4811022432b9850467c5",
+    "json_evidence": "evidence/typed-query-senders-json/1d3088.json",
+    "json_evidence_sha256": "401dafbe73a421fd1f1900e52e55c729717e6a4ef0401d39f2d1995198fdcc9f",
+    "evidence": "evidence/query-senders.asm",
+    "assembly_corrections": [
+      "Recreate contiguous scratch storage using the original stack offsets; preserve adjacent bytes during copies."
+    ],
+    "dependencies": []
+  },
+  {
+    "addr": "0x1d309c",
+    "name": "CCanBwmMiniLz::QueryEps",
+    "symbols": [
+      "_ZN13CCanBwmMiniLz8QueryEpsEv"
+    ],
+    "source": "abi/query_senders.cpp",
+    "return": "void",
+    "types": [
+      "void*"
+    ],
+    "output": "evidence/typed-query-senders/1d309c.c",
+    "output_sha256": "fba70a07293447b3356c748b4ad22a66589b411834cd09a6719f70129560428e",
+    "assertions": "evidence/typed-query-senders/1d309c.assertions",
+    "assertions_sha256": "6a4f5b0a93f70ab832074ffe22f8dddb9a4f270032aeb7c113ec441b6511ec65",
+    "json_evidence": "evidence/typed-query-senders-json/1d309c.json",
+    "json_evidence_sha256": "41b8f2d14f72470b154a30d0627e3325212ef0943e303bc164fa725100752c34",
+    "evidence": "evidence/query-senders.asm",
+    "assembly_corrections": [],
+    "dependencies": [
+      "_Z12GetTickCountv",
+      "_Z16Can_IsAvmCamModev",
+      "_ZN13CCanBwmMiniLz5QueryEh"
+    ]
+  },
+  {
+    "addr": "0x1d4664",
+    "name": "CCanJaguarLz::QueryEps",
+    "symbols": [
+      "_ZN12CCanJaguarLz8QueryEpsEv"
+    ],
+    "source": "abi/query_senders.cpp",
+    "return": "void",
+    "types": [
+      "void*"
+    ],
+    "output": "evidence/typed-query-senders/1d4664.c",
+    "output_sha256": "b9b4bb69c7a5ea4ebb058fca27ae1525d4e32965e162fb25608dd77bbb14c401",
+    "assertions": "evidence/typed-query-senders/1d4664.assertions",
+    "assertions_sha256": "e031dbc294f6dd2908d931dcb4795c9a1ee20286e4938027a13ff81f9997fdcb",
+    "json_evidence": "evidence/typed-query-senders-json/1d4664.json",
+    "json_evidence_sha256": "d44a96289d7e267be8458bcbada2716ebfb86a5fa809bfd507f86e1c1dfa1179",
+    "evidence": "evidence/query-senders.asm",
+    "assembly_corrections": [],
+    "dependencies": [
+      "_Z12GetTickCountv",
+      "_Z16Can_IsAvmCamModev",
+      "_ZN12CCanJaguarLz5QueryEh"
+    ]
+  },
+  {
+    "addr": "0x1d558a",
+    "name": "CCanUazWc::Query",
+    "symbols": [
+      "_ZN9CCanUazWc5QueryEhhh"
+    ],
+    "source": "abi/query_senders.cpp",
+    "return": "void",
+    "types": [
+      "void*",
+      "unsigned char",
+      "unsigned char",
+      "unsigned char"
+    ],
+    "output": "evidence/typed-query-senders/1d558a.c",
+    "output_sha256": "ce647cb8f671cc863a554c11b88d02e6f7875b8f88edfb441bc09affd743bdf0",
+    "assertions": "evidence/typed-query-senders/1d558a.assertions",
+    "assertions_sha256": "a3fd9751704ef277af76a15ae220d5d66e3537535415df706c961a7f7df51822",
+    "json_evidence": "evidence/typed-query-senders-json/1d558a.json",
+    "json_evidence_sha256": "9c81f496df549526e708addea0ce8936067e7289b5c4848c4eac7665635dcaac",
+    "evidence": "evidence/query-senders.asm",
+    "assembly_corrections": [],
+    "dependencies": []
+  },
+  {
+    "addr": "0x1d5b3c",
+    "name": "CCanCadillacEscaladeOd::QueryEps",
+    "symbols": [
+      "_ZN22CCanCadillacEscaladeOd8QueryEpsEv"
+    ],
+    "source": "abi/query_senders.cpp",
+    "return": "void",
+    "types": [
+      "void*"
+    ],
+    "output": "evidence/typed-query-senders/1d5b3c.c",
+    "output_sha256": "f426aa36dc1bd6de951106410045ea75e2e2306755ca142ea85171bfd566574b",
+    "assertions": "evidence/typed-query-senders/1d5b3c.assertions",
+    "assertions_sha256": "164383dfc28d3154671a807c637cf8dcde4e7cc80e36d70caffd74d0215b1bc3",
+    "json_evidence": "evidence/typed-query-senders-json/1d5b3c.json",
+    "json_evidence_sha256": "ab5349d37dcecfdd6f0c6dc781719b24d44b53e58dfb21716b13886139940375",
+    "evidence": "evidence/query-senders.asm",
+    "assembly_corrections": [],
+    "dependencies": [
+      "_Z12GetTickCountv",
+      "_Z16Can_IsAvmCamModev",
+      "_ZN22CCanCadillacEscaladeOd5QueryEh"
+    ]
+  },
+  {
+    "addr": "0x1d6026",
+    "name": "CCan_CCPoer_Lz::Query",
+    "symbols": [
+      "_ZN14CCan_CCPoer_Lz5QueryEh"
+    ],
+    "source": "abi/query_senders.cpp",
+    "return": "void",
+    "types": [
+      "void*",
+      "unsigned char"
+    ],
+    "output": "evidence/typed-query-senders/1d6026.c",
+    "output_sha256": "4fec8a407cf9d22b59907e423083df081745d238b18bcb89b683949ba5ee9b0f",
+    "assertions": "evidence/typed-query-senders/1d6026.assertions",
+    "assertions_sha256": "ded86dd54cea69e99b0ee85be7914024226275d2701b1cd8a2fee3dbb192ad21",
+    "json_evidence": "evidence/typed-query-senders-json/1d6026.json",
+    "json_evidence_sha256": "8e1cfe415f6d02a39c3b0c85ce553c8a016eff0e3cffffd0caa049c5ebfc5485",
+    "evidence": "evidence/query-senders.asm",
+    "assembly_corrections": [
+      "Recreate contiguous scratch storage using the original stack offsets; preserve adjacent bytes during copies."
+    ],
+    "dependencies": []
+  },
+  {
+    "addr": "0x1d603a",
+    "name": "CCan_CCPoer_Lz::QueryEps",
+    "symbols": [
+      "_ZN14CCan_CCPoer_Lz8QueryEpsEv"
+    ],
+    "source": "abi/query_senders.cpp",
+    "return": "void",
+    "types": [
+      "void*"
+    ],
+    "output": "evidence/typed-query-senders/1d603a.c",
+    "output_sha256": "4d29c055f61608d29d78c8b615051bb6c2518515488ecf9176355da1290769a9",
+    "assertions": "evidence/typed-query-senders/1d603a.assertions",
+    "assertions_sha256": "ed7d99c46bfdd3e669daad782a18d492a7d7180f787ca8cd003b0fc1c7055281",
+    "json_evidence": "evidence/typed-query-senders-json/1d603a.json",
+    "json_evidence_sha256": "0b69c5d3553380aa5978f8d7539fd63f4afc44b2982fa2fe2cc081dbfa78cc44",
+    "evidence": "evidence/query-senders.asm",
+    "assembly_corrections": [],
+    "dependencies": [
+      "_Z12GetTickCountv",
+      "_Z16Can_IsAvmCamModev",
+      "_ZN14CCan_CCPoer_Lz5QueryEh"
+    ]
+  },
+  {
+    "addr": "0x1d6f4e",
+    "name": "CCanBmwMiniOd::QueryEPS",
+    "symbols": [
+      "_ZN13CCanBmwMiniOd8QueryEPSEv"
+    ],
+    "source": "abi/query_senders.cpp",
+    "return": "void",
+    "types": [
+      "void*"
+    ],
+    "output": "evidence/typed-query-senders/1d6f4e.c",
+    "output_sha256": "6ce2807090fde77c0c6cefeb95a42b6e1131bb72e722937987000965e6c0ebc3",
+    "assertions": "evidence/typed-query-senders/1d6f4e.assertions",
+    "assertions_sha256": "ba84d74d88d0cb86ffbb5db9d6bfad976144cb625605d29006a8989f1e016ba7",
+    "json_evidence": "evidence/typed-query-senders-json/1d6f4e.json",
+    "json_evidence_sha256": "961fc8d57a32e58bdc424f82cf0c58483cec02b59c9dc804c4e4e750168a054b",
+    "evidence": "evidence/query-senders.asm",
+    "assembly_corrections": [],
+    "dependencies": [
+      "_Z12GetTickCountv",
+      "_Z13Can_IsCamModev",
+      "_Z16Can_IsAvmCamModev",
+      "_ZN13CCanBmwMiniOd9QueryDataEhh"
+    ]
+  },
+  {
+    "addr": "0x1d7a3e",
+    "name": "CCanJiMaiFl::Query",
+    "symbols": [
+      "_ZN11CCanJiMaiFl5QueryEh"
+    ],
+    "source": "abi/query_senders.cpp",
+    "return": "void",
+    "types": [
+      "void*",
+      "unsigned char"
+    ],
+    "output": "evidence/typed-query-senders/1d7a3e.c",
+    "output_sha256": "f5146221f892227e60fa9a2c3d7c26c6239ff44c6b5e7fcb3085b07c69f536a9",
+    "assertions": "evidence/typed-query-senders/1d7a3e.assertions",
+    "assertions_sha256": "575e85aac5cb3d7f32cdc13dcb81adf6f1f03de972f9b3fc18a202e4f22ae38c",
+    "json_evidence": "evidence/typed-query-senders-json/1d7a3e.json",
+    "json_evidence_sha256": "5f180a9ca5fea5a974a5ead2c699176a4bbfb6d80b69f64850c9049407a0be27",
+    "evidence": "evidence/query-senders.asm",
+    "assembly_corrections": [
+      "Recreate contiguous scratch storage using the original stack offsets; preserve adjacent bytes during copies."
+    ],
+    "dependencies": []
+  },
+  {
+    "addr": "0x1d89da",
+    "name": "CCanJaguar2Lz::QueryEps",
+    "symbols": [
+      "_ZN13CCanJaguar2Lz8QueryEpsEv"
+    ],
+    "source": "abi/query_senders.cpp",
+    "return": "void",
+    "types": [
+      "void*"
+    ],
+    "output": "evidence/typed-query-senders/1d89da.c",
+    "output_sha256": "c8c79453c7be91052d35e550126cde099604f0af9c163f93842940ae00d4119d",
+    "assertions": "evidence/typed-query-senders/1d89da.assertions",
+    "assertions_sha256": "41be3b680e826c1d9f8ba0197ffb3d578f2a463afb060298c32bc872619cd7dd",
+    "json_evidence": "evidence/typed-query-senders-json/1d89da.json",
+    "json_evidence_sha256": "33cc340425ae3b246fbd6e79b8708b87917e999cfed809bbed3f4bdfef9671a5",
+    "evidence": "evidence/query-senders.asm",
+    "assembly_corrections": [],
+    "dependencies": [
+      "_Z12GetTickCountv",
+      "_Z16Can_IsAvmCamModev",
+      "_ZN13CCanJaguar2Lz5QueryEhh"
+    ]
+  },
+  {
+    "addr": "0x1d9bee",
+    "name": "CCanToyotaRdw::QueryEps",
+    "symbols": [
+      "_ZN13CCanToyotaRdw8QueryEpsEv"
+    ],
+    "source": "abi/query_senders.cpp",
+    "return": "void",
+    "types": [
+      "void*"
+    ],
+    "output": "evidence/typed-query-senders/1d9bee.c",
+    "output_sha256": "2971ff7e77abeae4b108cfe7c89c38c26625ec7b47c31298b73fea79fcadd45d",
+    "assertions": "evidence/typed-query-senders/1d9bee.assertions",
+    "assertions_sha256": "ee4db29e87c9d7f31124a9bb96179e7d448cc645a89ccc76580c405ec19c4a72",
+    "json_evidence": "evidence/typed-query-senders-json/1d9bee.json",
+    "json_evidence_sha256": "1f3815e076b944b9c72aa2905121b1cb9ea46e8c44fadba7dc2f11656dbb69ed",
+    "evidence": "evidence/query-senders.asm",
+    "assembly_corrections": [],
+    "dependencies": [
+      "_Z12GetTickCountv",
+      "_Z16Can_IsAvmCamModev",
+      "_ZN13CCanToyotaRdw5QueryEhh"
+    ]
+  },
+  {
+    "addr": "0x1da576",
+    "name": "CCan_SGMW_Fl::Query",
+    "symbols": [
+      "_ZN12CCan_SGMW_Fl5QueryEh"
+    ],
+    "source": "abi/query_senders.cpp",
+    "return": "void",
+    "types": [
+      "void*",
+      "unsigned char"
+    ],
+    "output": "evidence/typed-query-senders/1da576.c",
+    "output_sha256": "2f80abf6d5849d7dc3252b6ec88476178509206e74f8938a7e19ff099549a21e",
+    "assertions": "evidence/typed-query-senders/1da576.assertions",
+    "assertions_sha256": "a4c2951916735dce3a4cc03a21461b3b84eab596a57ab23b569a7b5300cd5456",
+    "json_evidence": "evidence/typed-query-senders-json/1da576.json",
+    "json_evidence_sha256": "d78524152f8369a51dd83ccdaecfa7f8984efc00978c82ad147069e43813b12e",
+    "evidence": "evidence/query-senders.asm",
+    "assembly_corrections": [
+      "Recreate contiguous scratch storage using the original stack offsets; preserve adjacent bytes during copies."
+    ],
+    "dependencies": []
+  },
+  {
+    "addr": "0x1dadca",
+    "name": "CCanFiatDj::Query",
+    "symbols": [
+      "_ZN10CCanFiatDj5QueryEh"
+    ],
+    "source": "abi/query_senders.cpp",
+    "return": "void",
+    "types": [
+      "void*",
+      "unsigned char"
+    ],
+    "output": "evidence/typed-query-senders/1dadca.c",
+    "output_sha256": "fe5c3f1f9d925310cb894e33f7f56ad8fba27ebddab3cf1deffd828a6cffac9a",
+    "assertions": "evidence/typed-query-senders/1dadca.assertions",
+    "assertions_sha256": "d2266fa6b605f43449abf48f8612fc0b2e36ffebdcdc9a1b7de30e0dd3e1628c",
+    "json_evidence": "evidence/typed-query-senders-json/1dadca.json",
+    "json_evidence_sha256": "60e201ac5a42467f57a7f2912a6823089bdefd6ba4603fb5341aa139656d0492",
+    "evidence": "evidence/query-senders.asm",
+    "assembly_corrections": [
+      "Recreate contiguous scratch storage using the original stack offsets; preserve adjacent bytes during copies."
+    ],
+    "dependencies": []
+  },
+  {
+    "addr": "0x1dadde",
+    "name": "CCanFiatDj::QueryEps",
+    "symbols": [
+      "_ZN10CCanFiatDj8QueryEpsEv"
+    ],
+    "source": "abi/query_senders.cpp",
+    "return": "void",
+    "types": [
+      "void*"
+    ],
+    "output": "evidence/typed-query-senders/1dadde.c",
+    "output_sha256": "78f0285a7baae779e5a23adeaa4d6e569e38600df868d57b75f435144f0b30bd",
+    "assertions": "evidence/typed-query-senders/1dadde.assertions",
+    "assertions_sha256": "cfad33808503bb7b15c59fcc5e1b5a04a73c8b8a1edae53b241da8eb09a2217d",
+    "json_evidence": "evidence/typed-query-senders-json/1dadde.json",
+    "json_evidence_sha256": "796519713976ba128bdad91ea6689ff23e953be6d18bbddf3de31bcde7482ce4",
+    "evidence": "evidence/query-senders.asm",
+    "assembly_corrections": [],
+    "dependencies": [
+      "_Z12GetTickCountv",
+      "_Z16Can_IsAvmCamModev",
+      "_ZN10CCanFiatDj5QueryEh"
+    ]
+  },
+  {
+    "addr": "0x1db872",
+    "name": "CCanToyotaPriusLz::QueryEps",
+    "symbols": [
+      "_ZN17CCanToyotaPriusLz8QueryEpsEv"
+    ],
+    "source": "abi/query_senders.cpp",
+    "return": "void",
+    "types": [
+      "void*"
+    ],
+    "output": "evidence/typed-query-senders/1db872.c",
+    "output_sha256": "475da1bde840e7ddc55f4724fca7780cef16e207fd0ab6b83474345442872fc1",
+    "assertions": "evidence/typed-query-senders/1db872.assertions",
+    "assertions_sha256": "19019d0f819dbe910c9a69ca6bbd178106b7f2543343d26ad37a3ad43624253c",
+    "json_evidence": "evidence/typed-query-senders-json/1db872.json",
+    "json_evidence_sha256": "140df637e18827ff7a044a60be200ce7437a5ee06d95cb9f1e19a662388d2b9a",
+    "evidence": "evidence/query-senders.asm",
+    "assembly_corrections": [],
+    "dependencies": [
+      "_Z12GetTickCountv",
+      "_Z16Can_IsAvmCamModev",
+      "_ZN17CCanToyotaPriusLz5QueryEhh"
+    ]
+  },
+  {
+    "addr": "0x1dc340",
+    "name": "CCanHondaSpiriorLz::QueryEPS",
+    "symbols": [
+      "_ZN18CCanHondaSpiriorLz8QueryEPSEv"
+    ],
+    "source": "abi/query_senders.cpp",
+    "return": "void",
+    "types": [
+      "void*"
+    ],
+    "output": "evidence/typed-query-senders/1dc340.c",
+    "output_sha256": "8868772fbfae6a5c132884df786aa98ea01e0ca0e9dbb45ab255a9390cc95efd",
+    "assertions": "evidence/typed-query-senders/1dc340.assertions",
+    "assertions_sha256": "38c357deeb35a5225e6c6bc8259c508d960f0c9792237bc3c7c46e4617612242",
+    "json_evidence": "evidence/typed-query-senders-json/1dc340.json",
+    "json_evidence_sha256": "e2df4bd166d609700c035528b0a0a7cb36ed0db8d79e43aa8e99cea7929b3e29",
+    "evidence": "evidence/query-senders.asm",
+    "assembly_corrections": [
+      "Saved R1 high half lies beyond the two-byte packet. Preserve the two explicit STRB values and remove the unused high-half read.",
+      "Recreate contiguous scratch storage using the original stack offsets; preserve adjacent bytes during copies."
+    ],
+    "dependencies": [
+      "_Z12GetTickCountv",
+      "_Z13Can_IsCamModev",
+      "_Z16Can_IsAvmCamModev"
+    ]
+  },
+  {
+    "addr": "0x1dd100",
+    "name": "CCanToyotaBnr::QueryEPS",
+    "symbols": [
+      "_ZN13CCanToyotaBnr8QueryEPSEv"
+    ],
+    "source": "abi/query_senders.cpp",
+    "return": "void",
+    "types": [
+      "void*"
+    ],
+    "output": "evidence/typed-query-senders/1dd100.c",
+    "output_sha256": "ed80837ac6dd38d612481cdea8a41ed4284d78897583bdc3ac3e1c408f1c1dda",
+    "assertions": "evidence/typed-query-senders/1dd100.assertions",
+    "assertions_sha256": "1f67c1ee02031e42f3d731754072a27429238877d0b1ef5a40c67091dd22503d",
+    "json_evidence": "evidence/typed-query-senders-json/1dd100.json",
+    "json_evidence_sha256": "a9543b9cfe613ca88e680865a0203d8df65824b9745add4f5e79719cc3953f1d",
+    "evidence": "evidence/query-senders.asm",
+    "assembly_corrections": [],
+    "dependencies": [
+      "_Z12GetTickCountv",
+      "_Z13Can_IsCamModev",
+      "_Z16Can_IsAvmCamModev",
+      "_ZN13CCanToyotaBnr5QueryEhh"
+    ]
+  },
+  {
+    "addr": "0x1ddc44",
+    "name": "CCanLandRover_Rzc::QueryEPS",
+    "symbols": [
+      "_ZN17CCanLandRover_Rzc8QueryEPSEv"
+    ],
+    "source": "abi/query_senders.cpp",
+    "return": "void",
+    "types": [
+      "void*"
+    ],
+    "output": "evidence/typed-query-senders/1ddc44.c",
+    "output_sha256": "b4b1f91b5d4cb6285e36d9bd719dfcfa027a60a278e3e899c995d2ac36c2a3cf",
+    "assertions": "evidence/typed-query-senders/1ddc44.assertions",
+    "assertions_sha256": "313903b2988f12f96c996e4e123c2f74baa8591ad2885e3d836b3b6ce16212bd",
+    "json_evidence": "evidence/typed-query-senders-json/1ddc44.json",
+    "json_evidence_sha256": "d7e779118e89d37159f76a329d5d1cceeb4ceac47f9817dde82db0041980e656",
+    "evidence": "evidence/query-senders.asm",
+    "assembly_corrections": [],
+    "dependencies": [
+      "_Z12GetTickCountv",
+      "_Z13Can_IsCamModev",
+      "_Z16Can_IsAvmCamModev",
+      "_ZN17CCanLandRover_Rzc5QueryEhh"
+    ]
+  },
+  {
+    "addr": "0x1de39a",
+    "name": "CCanBzC200Lz::QueryEps",
+    "symbols": [
+      "_ZN12CCanBzC200Lz8QueryEpsEv"
+    ],
+    "source": "abi/query_senders.cpp",
+    "return": "void",
+    "types": [
+      "void*"
+    ],
+    "output": "evidence/typed-query-senders/1de39a.c",
+    "output_sha256": "ade7dbd510e996e379cf1eaa14355d4c48fc70cd00b946cc4e5000ca32551896",
+    "assertions": "evidence/typed-query-senders/1de39a.assertions",
+    "assertions_sha256": "e33499c56ea50780246cd5a1835f8f88b68e28a5480948e7b7bd946f6845ee8f",
+    "json_evidence": "evidence/typed-query-senders-json/1de39a.json",
+    "json_evidence_sha256": "12bcfdcd1cb1011f5afd816b5b92f5d474fd864378b5069e6699600189e5ce94",
+    "evidence": "evidence/query-senders.asm",
+    "assembly_corrections": [],
+    "dependencies": [
+      "_Z12GetTickCountv",
+      "_Z16Can_IsAvmCamModev",
+      "_ZN12CCanBzC200Lz5QueryEhh"
+    ]
+  },
+  {
+    "addr": "0x1dee36",
+    "name": "CCanFordTransitOd::Query",
+    "symbols": [
+      "_ZN17CCanFordTransitOd5QueryEh"
+    ],
+    "source": "abi/query_senders.cpp",
+    "return": "void",
+    "types": [
+      "void*",
+      "unsigned char"
+    ],
+    "output": "evidence/typed-query-senders/1dee36.c",
+    "output_sha256": "d9875d89b4388da4085d5db8f604a72784552cd482a77e67bda1d02f84db8866",
+    "assertions": "evidence/typed-query-senders/1dee36.assertions",
+    "assertions_sha256": "e7a07cada5da99270d56625df76544dc2db399dcf690efa791371360b7f33be2",
+    "json_evidence": "evidence/typed-query-senders-json/1dee36.json",
+    "json_evidence_sha256": "3b28e3a9bcf3330367b5b3287ecd0e5e059402e4415913b17ee917dcfd05debd",
+    "evidence": "evidence/query-senders.asm",
+    "assembly_corrections": [
+      "Recreate contiguous scratch storage using the original stack offsets; preserve adjacent bytes during copies."
+    ],
+    "dependencies": []
+  },
+  {
+    "addr": "0x1e0366",
+    "name": "CCanFordRp3Xp::QueryEPS",
+    "symbols": [
+      "_ZN13CCanFordRp3Xp8QueryEPSEv"
+    ],
+    "source": "abi/query_senders.cpp",
+    "return": "void",
+    "types": [
+      "void*"
+    ],
+    "output": "evidence/typed-query-senders/1e0366.c",
+    "output_sha256": "a8aef614a7c8110c7835fde45db6f76aae1ff575d3ec05b1ad3fd9992d1e6d74",
+    "assertions": "evidence/typed-query-senders/1e0366.assertions",
+    "assertions_sha256": "bc4e2f2bf941d8c24fd7128ba2dcffbf94ebcd922407e41be080ab394b3354ab",
+    "json_evidence": "evidence/typed-query-senders-json/1e0366.json",
+    "json_evidence_sha256": "8591140bbf5a8819e71c3cb0da2ffcde8cffa437f9bfe6c3e12b08a694b8c055",
+    "evidence": "evidence/query-senders.asm",
+    "assembly_corrections": [],
+    "dependencies": [
+      "_Z12GetTickCountv",
+      "_Z13Can_IsCamModev",
+      "_Z16Can_IsAvmCamModev",
+      "_ZN13CCanFordRp3Xp5QueryEhh"
+    ]
+  },
+  {
+    "addr": "0x1e0a9a",
+    "name": "CCanBaicYuanbaoFl::Query",
+    "symbols": [
+      "_ZN17CCanBaicYuanbaoFl5QueryEh"
+    ],
+    "source": "abi/query_senders.cpp",
+    "return": "void",
+    "types": [
+      "void*",
+      "unsigned char"
+    ],
+    "output": "evidence/typed-query-senders/1e0a9a.c",
+    "output_sha256": "afa15ae913a3d4784b94df16e01a090ea9a244ec46494a6e1bed8c8e65455555",
+    "assertions": "evidence/typed-query-senders/1e0a9a.assertions",
+    "assertions_sha256": "360b757d75449e8b9ebfbe77b2f9f44c87b94a417bb595a489e8dff04535e45e",
+    "json_evidence": "evidence/typed-query-senders-json/1e0a9a.json",
+    "json_evidence_sha256": "16f982e8ab2c886bdb51da1796dca456ebce2a3ef4ed0e601c5768fea4847778",
+    "evidence": "evidence/query-senders.asm",
+    "assembly_corrections": [
+      "Recreate contiguous scratch storage using the original stack offsets; preserve adjacent bytes during copies."
+    ],
+    "dependencies": []
+  },
+  {
+    "addr": "0x1e1068",
+    "name": "CCanHondaAccord9Dj::QueryEPS",
+    "symbols": [
+      "_ZN18CCanHondaAccord9Dj8QueryEPSEv"
+    ],
+    "source": "abi/query_senders.cpp",
+    "return": "void",
+    "types": [
+      "void*"
+    ],
+    "output": "evidence/typed-query-senders/1e1068.c",
+    "output_sha256": "57562be02bdc2405048e51c7743b98d5fe756956cb150333527a6d8d47e361c8",
+    "assertions": "evidence/typed-query-senders/1e1068.assertions",
+    "assertions_sha256": "89f12835a4990fe4f5ab83f0ad47608964b419f25d1779eea94524e0963113bf",
+    "json_evidence": "evidence/typed-query-senders-json/1e1068.json",
+    "json_evidence_sha256": "f2c26c0691c5f3381d354ca4432fc4a22c2fb12e065f04f5fa0624aa0bdec2c8",
+    "evidence": "evidence/query-senders.asm",
+    "assembly_corrections": [
+      "Saved R1 high half lies beyond the two-byte packet. Preserve the two explicit STRB values and remove the unused high-half read.",
+      "Recreate contiguous scratch storage using the original stack offsets; preserve adjacent bytes during copies."
+    ],
+    "dependencies": [
+      "_Z12GetTickCountv",
+      "_Z13Can_IsCamModev",
+      "_Z16Can_IsAvmCamModev"
+    ]
+  },
+  {
+    "addr": "0x1e158c",
+    "name": "CCanLandRoverFreelander_Lz::Query",
+    "symbols": [
+      "_ZN26CCanLandRoverFreelander_Lz5QueryEh"
+    ],
+    "source": "abi/query_senders.cpp",
+    "return": "void",
+    "types": [
+      "void*",
+      "unsigned char"
+    ],
+    "output": "evidence/typed-query-senders/1e158c.c",
+    "output_sha256": "9fc81d6d97e764259fd4e06b9296148b53dc7ff597d4bdb83dd7fc714f2d46a4",
+    "assertions": "evidence/typed-query-senders/1e158c.assertions",
+    "assertions_sha256": "31be5c9b036ea6bd02f46b2f796f91d6f6905eb7f20b53f7a290fff0a525c6a9",
+    "json_evidence": "evidence/typed-query-senders-json/1e158c.json",
+    "json_evidence_sha256": "99d2f02760dbc2f00cd4b417a2a250a8a64d7ad7e4ef21dc824376ed8eb8a7d8",
+    "evidence": "evidence/query-senders.asm",
+    "assembly_corrections": [
+      "Recreate contiguous scratch storage using the original stack offsets; preserve adjacent bytes during copies."
+    ],
+    "dependencies": []
+  },
+  {
+    "addr": "0x1e15a0",
+    "name": "CCanLandRoverFreelander_Lz::QueryEps",
+    "symbols": [
+      "_ZN26CCanLandRoverFreelander_Lz8QueryEpsEv"
+    ],
+    "source": "abi/query_senders.cpp",
+    "return": "void",
+    "types": [
+      "void*"
+    ],
+    "output": "evidence/typed-query-senders/1e15a0.c",
+    "output_sha256": "ffd5b90336a09a86f7e4adf0ef3ae21d800980d095c8b2b3a31144abc6f6c64e",
+    "assertions": "evidence/typed-query-senders/1e15a0.assertions",
+    "assertions_sha256": "43240a9a41be2c780edab913d4e994464e3ca38a39986b3c086259018941f470",
+    "json_evidence": "evidence/typed-query-senders-json/1e15a0.json",
+    "json_evidence_sha256": "35c9b5cd305713c23065d7a43093bd3e12de7aca62c1f8260dbffa20a325e1ef",
+    "evidence": "evidence/query-senders.asm",
+    "assembly_corrections": [],
+    "dependencies": [
+      "_Z12GetTickCountv",
+      "_Z16Can_IsAvmCamModev",
+      "_ZN26CCanLandRoverFreelander_Lz5QueryEh"
+    ]
+  },
+  {
+    "addr": "0x1e21d4",
+    "name": "CCanToyotaAlphaTy::Query",
+    "symbols": [
+      "_ZN17CCanToyotaAlphaTy5QueryEh"
+    ],
+    "source": "abi/query_senders.cpp",
+    "return": "void",
+    "types": [
+      "void*",
+      "unsigned char"
+    ],
+    "output": "evidence/typed-query-senders/1e21d4.c",
+    "output_sha256": "4e12945a9a9b1db7d480da14c6f6762896a3f13421ec072f6225126d7d911cd9",
+    "assertions": "evidence/typed-query-senders/1e21d4.assertions",
+    "assertions_sha256": "4bd2ec12e9626d0f6aad4ac76925e375f1349927ea134e8bb018c96dcb0bb3c0",
+    "json_evidence": "evidence/typed-query-senders-json/1e21d4.json",
+    "json_evidence_sha256": "a9d19231a34e9175348019ea9fb30c2c1f46b47e1404c7957ed2c6ab2163378d",
+    "evidence": "evidence/query-senders.asm",
+    "assembly_corrections": [
+      "Recreate contiguous scratch storage using the original stack offsets; preserve adjacent bytes during copies."
+    ],
+    "dependencies": []
+  },
+  {
+    "addr": "0x1e223c",
+    "name": "CCanToyotaAlphaTy::QueryEps",
+    "symbols": [
+      "_ZN17CCanToyotaAlphaTy8QueryEpsEv"
+    ],
+    "source": "abi/query_senders.cpp",
+    "return": "void",
+    "types": [
+      "void*"
+    ],
+    "output": "evidence/typed-query-senders/1e223c.c",
+    "output_sha256": "b2dbfa209e8b10ac5552e92081141e50484a20ea13a569d97f35537cac994021",
+    "assertions": "evidence/typed-query-senders/1e223c.assertions",
+    "assertions_sha256": "5815080ff55a07e5abb3c8d852bfbcba199d4912417c7dcd7ca2d78e0ac2aa60",
+    "json_evidence": "evidence/typed-query-senders-json/1e223c.json",
+    "json_evidence_sha256": "6f5bbd7c3d4775c829aac7fa5083beefdf0bfedb06d7558879ad2d1e04c17f5c",
+    "evidence": "evidence/query-senders.asm",
+    "assembly_corrections": [],
+    "dependencies": [
+      "_Z12GetTickCountv",
+      "_Z16Can_IsAvmCamModev",
+      "_ZN17CCanToyotaAlphaTy5QueryEh"
+    ]
+  },
+  {
+    "addr": "0x1e2d3a",
+    "name": "CCanAudi2Lz::Query",
+    "symbols": [
+      "_ZN11CCanAudi2Lz5QueryEh"
+    ],
+    "source": "abi/query_senders.cpp",
+    "return": "void",
+    "types": [
+      "void*",
+      "unsigned char"
+    ],
+    "output": "evidence/typed-query-senders/1e2d3a.c",
+    "output_sha256": "1a50da41efad5979e7bb3304594dad890f109ef0b57019bbdd60ffad8f758fbd",
+    "assertions": "evidence/typed-query-senders/1e2d3a.assertions",
+    "assertions_sha256": "7c95ff7dd09c4745b7bd293b000dd9abb596eb38ffa0ccb21e2022cee27b04ee",
+    "json_evidence": "evidence/typed-query-senders-json/1e2d3a.json",
+    "json_evidence_sha256": "ba4a71df42beb745933187407ad341e7844fa2264e3fa0ed0c757711998e2fda",
+    "evidence": "evidence/query-senders.asm",
+    "assembly_corrections": [
+      "Recreate contiguous scratch storage using the original stack offsets; preserve adjacent bytes during copies."
+    ],
+    "dependencies": []
+  },
+  {
+    "addr": "0x1e2d4e",
+    "name": "CCanAudi2Lz::QueryEps",
+    "symbols": [
+      "_ZN11CCanAudi2Lz8QueryEpsEv"
+    ],
+    "source": "abi/query_senders.cpp",
+    "return": "void",
+    "types": [
+      "void*"
+    ],
+    "output": "evidence/typed-query-senders/1e2d4e.c",
+    "output_sha256": "79a19f6250821496f331e93f1cf4750fce4679ffc5214c94e5e1d5bd4e4cee59",
+    "assertions": "evidence/typed-query-senders/1e2d4e.assertions",
+    "assertions_sha256": "017c54a4de9a3a872a6ef0b4a11911fdbd28ab5a35a08702b19aaebe802ea79e",
+    "json_evidence": "evidence/typed-query-senders-json/1e2d4e.json",
+    "json_evidence_sha256": "067d33abfeb7bc426d215d7311db8d729132c1682cd5255ad416584e13a00bf8",
+    "evidence": "evidence/query-senders.asm",
+    "assembly_corrections": [],
+    "dependencies": [
+      "_Z12GetTickCountv",
+      "_Z16Can_IsAvmCamModev",
+      "_ZN11CCanAudi2Lz5QueryEh"
+    ]
+  },
+  {
+    "addr": "0x1e37e0",
+    "name": "CCanMaserati13_19Lz::QueryEps",
+    "symbols": [
+      "_ZN19CCanMaserati13_19Lz8QueryEpsEv"
+    ],
+    "source": "abi/query_senders.cpp",
+    "return": "void",
+    "types": [
+      "void*"
+    ],
+    "output": "evidence/typed-query-senders/1e37e0.c",
+    "output_sha256": "d70aac1e6301622163ed5d291d06dd98b8011a598b09054c10d4efc0a8f189cb",
+    "assertions": "evidence/typed-query-senders/1e37e0.assertions",
+    "assertions_sha256": "bb48e319c9d9a4e3a08dd1e2bfac6a3a25071f7a5b3b76427df08a8e773b7a15",
+    "json_evidence": "evidence/typed-query-senders-json/1e37e0.json",
+    "json_evidence_sha256": "81247076f1199f00816eb53bb94f8721193df6bf67ab2127a24360d43b645bcb",
+    "evidence": "evidence/query-senders.asm",
+    "assembly_corrections": [],
+    "dependencies": [
+      "_Z12GetTickCountv",
+      "_Z16Can_IsAvmCamModev",
+      "_ZN19CCanMaserati13_19Lz5QueryEh"
+    ]
+  },
+  {
+    "addr": "0x1e4126",
+    "name": "CCanMaserati04_12Lz::QueryEps",
+    "symbols": [
+      "_ZN19CCanMaserati04_12Lz8QueryEpsEv"
+    ],
+    "source": "abi/query_senders.cpp",
+    "return": "void",
+    "types": [
+      "void*"
+    ],
+    "output": "evidence/typed-query-senders/1e4126.c",
+    "output_sha256": "c094033f03c0d782594ac3995e9d4779c8a0c5c9cc2614f03ec9e09aaa8d7ba8",
+    "assertions": "evidence/typed-query-senders/1e4126.assertions",
+    "assertions_sha256": "e653026690eced548c7b5443cb43111865761d8958f65cac67c1bb44be4857df",
+    "json_evidence": "evidence/typed-query-senders-json/1e4126.json",
+    "json_evidence_sha256": "bbb61c0cab6f7b8eb3f52318dc37a16e25b8c2991da8bc37c054f4c247f48d06",
+    "evidence": "evidence/query-senders.asm",
+    "assembly_corrections": [],
+    "dependencies": [
+      "_Z12GetTickCountv",
+      "_Z16Can_IsAvmCamModev",
+      "_ZN19CCanMaserati04_12Lz5QueryEh"
+    ]
+  },
+  {
+    "addr": "0x1e4b5c",
+    "name": "CCanBenzVitoLz::QueryEps",
+    "symbols": [
+      "_ZN14CCanBenzVitoLz8QueryEpsEv"
+    ],
+    "source": "abi/query_senders.cpp",
+    "return": "void",
+    "types": [
+      "void*"
+    ],
+    "output": "evidence/typed-query-senders/1e4b5c.c",
+    "output_sha256": "f55718d35a156e37f0c545e3bd5a1cadd05c95aeaf264e95eaf0574ca5ab68ad",
+    "assertions": "evidence/typed-query-senders/1e4b5c.assertions",
+    "assertions_sha256": "26e9739593f86c1cf1c8f388661d48b2333cf0c81a1f8e78bf57439cdc6a35ee",
+    "json_evidence": "evidence/typed-query-senders-json/1e4b5c.json",
+    "json_evidence_sha256": "8f9b57266ff6d16577ed826bb4b634e83ba3eafb3fd67da7fdef5a7c7e9fd8ab",
+    "evidence": "evidence/query-senders.asm",
+    "assembly_corrections": [],
+    "dependencies": [
+      "_Z12GetTickCountv",
+      "_Z16Can_IsAvmCamModev",
+      "_ZN14CCanBenzVitoLz5QueryEhh"
+    ]
+  },
+  {
+    "addr": "0x1e5808",
+    "name": "CCanBenzVitoMrw::Query",
+    "symbols": [
+      "_ZN15CCanBenzVitoMrw5QueryEh"
+    ],
+    "source": "abi/query_senders.cpp",
+    "return": "void",
+    "types": [
+      "void*",
+      "unsigned char"
+    ],
+    "output": "evidence/typed-query-senders/1e5808.c",
+    "output_sha256": "ee20c65d722160cb00aa0ebd97d285bd6ff87971648faac34696e86b0da2597b",
+    "assertions": "evidence/typed-query-senders/1e5808.assertions",
+    "assertions_sha256": "e6d3cadb64a4c3120a8004a865a8760f743b8b127dbae9f9b6e29aa9990b8d76",
+    "json_evidence": "evidence/typed-query-senders-json/1e5808.json",
+    "json_evidence_sha256": "e9445f3af0f1661cc4447f82a93d622bcf272ae96276500ac4fa495258aaaeb8",
+    "evidence": "evidence/query-senders.asm",
+    "assembly_corrections": [
+      "Recreate contiguous scratch storage using the original stack offsets; preserve adjacent bytes during copies."
+    ],
+    "dependencies": []
+  },
+  {
+    "addr": "0x1e584a",
+    "name": "CCanBenzVitoMrw::QueryEps",
+    "symbols": [
+      "_ZN15CCanBenzVitoMrw8QueryEpsEv"
+    ],
+    "source": "abi/query_senders.cpp",
+    "return": "void",
+    "types": [
+      "void*"
+    ],
+    "output": "evidence/typed-query-senders/1e584a.c",
+    "output_sha256": "2f0eb8d72ea6349aa2b07a3157a47fe93dcf0ae93b5f47ad56cd9b6d26068891",
+    "assertions": "evidence/typed-query-senders/1e584a.assertions",
+    "assertions_sha256": "96753bebeed72c81fd65ed28451ec894e13c3819d4f5ded84f2e222c078d2df1",
+    "json_evidence": "evidence/typed-query-senders-json/1e584a.json",
+    "json_evidence_sha256": "d42f38b4f1350a7e6eb2d733361acf9d5ab82fcf7de7e7291abd8c72f8ace85e",
+    "evidence": "evidence/query-senders.asm",
+    "assembly_corrections": [],
+    "dependencies": [
+      "_Z12GetTickCountv",
+      "_Z16Can_IsAvmCamModev",
+      "_ZN15CCanBenzVitoMrw5QueryEh"
+    ]
+  },
+  {
+    "addr": "0x1e5f4a",
+    "name": "CCanToyotaMrw::Query",
+    "symbols": [
+      "_ZN13CCanToyotaMrw5QueryEh"
+    ],
+    "source": "abi/query_senders.cpp",
+    "return": "void",
+    "types": [
+      "void*",
+      "unsigned char"
+    ],
+    "output": "evidence/typed-query-senders/1e5f4a.c",
+    "output_sha256": "d2da0f66372b4bdac13c78cc5d866fc4206ae6aeb6b29b98b0ee80c6e4dc6bfd",
+    "assertions": "evidence/typed-query-senders/1e5f4a.assertions",
+    "assertions_sha256": "1be4dfb46424e627f214c6479479c518e3777acbffec94ca3f8052f5b7e086c1",
+    "json_evidence": "evidence/typed-query-senders-json/1e5f4a.json",
+    "json_evidence_sha256": "f224c8d85541374b9014dc574141142f7bdff79bf3397718a3165826ecce08d5",
+    "evidence": "evidence/query-senders.asm",
+    "assembly_corrections": [
+      "Recreate contiguous scratch storage using the original stack offsets; preserve adjacent bytes during copies."
+    ],
+    "dependencies": []
+  },
+  {
+    "addr": "0x1e5f8c",
+    "name": "CCanToyotaMrw::QueryEps",
+    "symbols": [
+      "_ZN13CCanToyotaMrw8QueryEpsEv"
+    ],
+    "source": "abi/query_senders.cpp",
+    "return": "void",
+    "types": [
+      "void*"
+    ],
+    "output": "evidence/typed-query-senders/1e5f8c.c",
+    "output_sha256": "618dfcf37caa75f2ad4c327d2078092f182a2ec2887b13e06b13ee752f62fa62",
+    "assertions": "evidence/typed-query-senders/1e5f8c.assertions",
+    "assertions_sha256": "02f0108d2cdd0ba3577a368de971f7dcdaea7e7b1ed6d08b54439bf9de4bc246",
+    "json_evidence": "evidence/typed-query-senders-json/1e5f8c.json",
+    "json_evidence_sha256": "6d33cd7fe07840c11411df4a67e311c0aceb76edc10c276af482165ee044a971",
+    "evidence": "evidence/query-senders.asm",
+    "assembly_corrections": [],
+    "dependencies": [
+      "_Z12GetTickCountv",
+      "_Z16Can_IsAvmCamModev",
+      "_ZN13CCanToyotaMrw5QueryEh"
+    ]
+  },
+  {
+    "addr": "0x1e6640",
+    "name": "CCanBenzSpinterMrw::Query",
+    "symbols": [
+      "_ZN18CCanBenzSpinterMrw5QueryEh"
+    ],
+    "source": "abi/query_senders.cpp",
+    "return": "void",
+    "types": [
+      "void*",
+      "unsigned char"
+    ],
+    "output": "evidence/typed-query-senders/1e6640.c",
+    "output_sha256": "df1204cc593c00bee3ce6ba0acf248b364ff9c8aeb2d112e8da48d79693fd5ab",
+    "assertions": "evidence/typed-query-senders/1e6640.assertions",
+    "assertions_sha256": "332f2021ceaceae8959e5b8a5b3cf6db1856d4648754a05f7d55e604a6a8fadb",
+    "json_evidence": "evidence/typed-query-senders-json/1e6640.json",
+    "json_evidence_sha256": "55acdaac3e04b0df7d53c6a3e16ff21443917c487781a2b56acf5da09755e58b",
+    "evidence": "evidence/query-senders.asm",
+    "assembly_corrections": [
+      "Recreate contiguous scratch storage using the original stack offsets; preserve adjacent bytes during copies."
+    ],
+    "dependencies": []
+  },
+  {
+    "addr": "0x1e6682",
+    "name": "CCanBenzSpinterMrw::QueryEps",
+    "symbols": [
+      "_ZN18CCanBenzSpinterMrw8QueryEpsEv"
+    ],
+    "source": "abi/query_senders.cpp",
+    "return": "void",
+    "types": [
+      "void*"
+    ],
+    "output": "evidence/typed-query-senders/1e6682.c",
+    "output_sha256": "d1629723afeb2ae3769f830aaf154fa51a1adac6be3fabfe77c0cd1174cd7867",
+    "assertions": "evidence/typed-query-senders/1e6682.assertions",
+    "assertions_sha256": "f6bee71e6eb29eeb212086e58c9bf199ba6e54a33e71248dec1e1f7cffb1b4b3",
+    "json_evidence": "evidence/typed-query-senders-json/1e6682.json",
+    "json_evidence_sha256": "1e92e0189632c2c9e573635ee39630d35396b81fa568e2edd8e95a30a3c3fa52",
+    "evidence": "evidence/query-senders.asm",
+    "assembly_corrections": [],
+    "dependencies": [
+      "_Z12GetTickCountv",
+      "_Z16Can_IsAvmCamModev",
+      "_ZN18CCanBenzSpinterMrw5QueryEh"
+    ]
+  },
+  {
+    "addr": "0x1e6c80",
+    "name": "CCanGeelyBoyOd::Query",
+    "symbols": [
+      "_ZN14CCanGeelyBoyOd5QueryEhh"
+    ],
+    "source": "abi/query_senders.cpp",
+    "return": "void",
+    "types": [
+      "void*",
+      "unsigned char",
+      "unsigned char"
+    ],
+    "output": "evidence/typed-query-senders/1e6c80.c",
+    "output_sha256": "86a5b6caf6f5d31f39b2c757ef9e45f2c26ac78e183eb34b747f527ecca18306",
+    "assertions": "evidence/typed-query-senders/1e6c80.assertions",
+    "assertions_sha256": "18eb3b2d66225fe578db3a2a483e9a92094ef598d6de603a00ef97642fc2bc2c",
+    "json_evidence": "evidence/typed-query-senders-json/1e6c80.json",
+    "json_evidence_sha256": "f3300d09ee0cbc5c95d0b39ea3fb6d5f8d48f761e4076fffdef0ef90bad7c05e",
+    "evidence": "evidence/query-senders.asm",
+    "assembly_corrections": [
+      "Recreate contiguous scratch storage using the original stack offsets; preserve adjacent bytes during copies."
+    ],
+    "dependencies": [
+      "_Z5Sleepi"
+    ]
+  },
+  {
+    "addr": "0x1e6c9e",
+    "name": "CCanGeelyBoyOd::QueryEps",
+    "symbols": [
+      "_ZN14CCanGeelyBoyOd8QueryEpsEv"
+    ],
+    "source": "abi/query_senders.cpp",
+    "return": "void",
+    "types": [
+      "void*"
+    ],
+    "output": "evidence/typed-query-senders/1e6c9e.c",
+    "output_sha256": "38108ebe2c06243dcc4d70ee819b6c8494eeb7b589f45f7312b1d2bc650aed7c",
+    "assertions": "evidence/typed-query-senders/1e6c9e.assertions",
+    "assertions_sha256": "0d5ae431eba5ae8f8b66911d3e11cc01c10c2ace6609b665a9d2a55bb60e75dc",
+    "json_evidence": "evidence/typed-query-senders-json/1e6c9e.json",
+    "json_evidence_sha256": "9b6a2e7da9a7d98cdfcacfa3d148aa3f73e8ba24c462629d4b7627a46fae462c",
+    "evidence": "evidence/query-senders.asm",
+    "assembly_corrections": [],
+    "dependencies": [
+      "_Z12GetTickCountv",
+      "_Z16Can_IsAvmCamModev",
+      "_ZN14CCanGeelyBoyOd5QueryEhh"
+    ]
+  },
+  {
+    "addr": "0x1e767e",
+    "name": "CCanBaicEleOd::Query",
+    "symbols": [
+      "_ZN13CCanBaicEleOd5QueryEh"
+    ],
+    "source": "abi/query_senders.cpp",
+    "return": "void",
+    "types": [
+      "void*",
+      "unsigned char"
+    ],
+    "output": "evidence/typed-query-senders/1e767e.c",
+    "output_sha256": "07be716779c94e61ed26792e732e857ccd7c31eb26b72fee81938231a894c7c9",
+    "assertions": "evidence/typed-query-senders/1e767e.assertions",
+    "assertions_sha256": "db6521743ec2576149d00f31a95ad635fc86073075a6fbccd777a4bf85974408",
+    "json_evidence": "evidence/typed-query-senders-json/1e767e.json",
+    "json_evidence_sha256": "c17a6b468b1043fde5bbce577a9097a43e5e80a9c13ad5252123b493ac05cdbf",
+    "evidence": "evidence/query-senders.asm",
+    "assembly_corrections": [
+      "Recreate contiguous scratch storage using the original stack offsets; preserve adjacent bytes during copies."
+    ],
+    "dependencies": []
+  },
+  {
+    "addr": "0x1e994c",
+    "name": "CCanPorscheMrw::Query",
+    "symbols": [
+      "_ZN14CCanPorscheMrw5QueryEh"
+    ],
+    "source": "abi/query_senders.cpp",
+    "return": "void",
+    "types": [
+      "void*",
+      "unsigned char"
+    ],
+    "output": "evidence/typed-query-senders/1e994c.c",
+    "output_sha256": "74cbff2ad758c5c69b54723611562bc7a753929d693654c692d9dece21026f98",
+    "assertions": "evidence/typed-query-senders/1e994c.assertions",
+    "assertions_sha256": "c554a7edcafc3a535f767c80f079778717e3abe999e89eadc90e5a470af9ed06",
+    "json_evidence": "evidence/typed-query-senders-json/1e994c.json",
+    "json_evidence_sha256": "1fdf80e0f56820efcf3f9bf9c2194a6a7743a3102727f799d1f3eca354de9a14",
+    "evidence": "evidence/query-senders.asm",
+    "assembly_corrections": [
+      "Recreate contiguous scratch storage using the original stack offsets; preserve adjacent bytes during copies."
+    ],
+    "dependencies": []
+  },
+  {
+    "addr": "0x1e99b4",
+    "name": "CCanPorscheMrw::QueryEps",
+    "symbols": [
+      "_ZN14CCanPorscheMrw8QueryEpsEv"
+    ],
+    "source": "abi/query_senders.cpp",
+    "return": "void",
+    "types": [
+      "void*"
+    ],
+    "output": "evidence/typed-query-senders/1e99b4.c",
+    "output_sha256": "0302e43011cad2eb7b8906e6c80985fdd8bc4b47ddc14f176d625e5b6e683f3a",
+    "assertions": "evidence/typed-query-senders/1e99b4.assertions",
+    "assertions_sha256": "7a94c417dc8a50f1bcfd22c20c6e81ee1ec27735274cd4c41ca21893f574c5a5",
+    "json_evidence": "evidence/typed-query-senders-json/1e99b4.json",
+    "json_evidence_sha256": "a75e32dbd7bc77beae2247f88f2b32d29aa6ee4a62e2be203adf5c7bf371ebd9",
+    "evidence": "evidence/query-senders.asm",
+    "assembly_corrections": [],
+    "dependencies": [
+      "_Z12GetTickCountv",
+      "_Z16Can_IsAvmCamModev",
+      "_ZN14CCanPorscheMrw5QueryEh"
+    ]
+  },
+  {
+    "addr": "0x1ea154",
+    "name": "CCanNissanBy::Query",
+    "symbols": [
+      "_ZN12CCanNissanBy5QueryEhh"
+    ],
+    "source": "abi/query_senders.cpp",
+    "return": "void",
+    "types": [
+      "void*",
+      "unsigned char",
+      "unsigned char"
+    ],
+    "output": "evidence/typed-query-senders/1ea154.c",
+    "output_sha256": "12e6418118caaf394e4e7c1fe09dde9c07d2e82e4ec828f433ac34c350470ffb",
+    "assertions": "evidence/typed-query-senders/1ea154.assertions",
+    "assertions_sha256": "1d0db558d3bdaedecd3bc86d049dea5a1f885a92a5a21d0a71b6c65f0b62aa9a",
+    "json_evidence": "evidence/typed-query-senders-json/1ea154.json",
+    "json_evidence_sha256": "94582bc99a190d9a0d01364889a0bab57d4e1bc8bd157cc5dbf40c4c0436b0d1",
+    "evidence": "evidence/query-senders.asm",
+    "assembly_corrections": [
+      "Recreate contiguous scratch storage using the original stack offsets; preserve adjacent bytes during copies."
+    ],
+    "dependencies": [
+      "_Z5Sleepi"
+    ]
+  },
+  {
+    "addr": "0x1ea172",
+    "name": "CCanNissanBy::QueryEps",
+    "symbols": [
+      "_ZN12CCanNissanBy8QueryEpsEv"
+    ],
+    "source": "abi/query_senders.cpp",
+    "return": "void",
+    "types": [
+      "void*"
+    ],
+    "output": "evidence/typed-query-senders/1ea172.c",
+    "output_sha256": "bebcc7efd406b56217761b6172739a6ad9995db3b084a384d1dc1add6ec31ad8",
+    "assertions": "evidence/typed-query-senders/1ea172.assertions",
+    "assertions_sha256": "4591a92c113b495dce31d59271899b899df5e57ae40d8c2ff6a77691a28b5081",
+    "json_evidence": "evidence/typed-query-senders-json/1ea172.json",
+    "json_evidence_sha256": "aeb5cf2f177a80543c58440a6ba66b904d6c9330103d1a8c232a6bdfb7d142f2",
+    "evidence": "evidence/query-senders.asm",
+    "assembly_corrections": [],
+    "dependencies": [
+      "_Z12GetTickCountv",
+      "_Z16Can_IsAvmCamModev",
+      "_ZN12CCanNissanBy5QueryEhh"
+    ]
+  },
+  {
+    "addr": "0x1eaef4",
+    "name": "CCanToyotaLandCruiserLz::QueryEps",
+    "symbols": [
+      "_ZN23CCanToyotaLandCruiserLz8QueryEpsEv"
+    ],
+    "source": "abi/query_senders.cpp",
+    "return": "void",
+    "types": [
+      "void*"
+    ],
+    "output": "evidence/typed-query-senders/1eaef4.c",
+    "output_sha256": "899c7c28432dba925ec94d4b022c6673d0312c271053674e8076c0951441b255",
+    "assertions": "evidence/typed-query-senders/1eaef4.assertions",
+    "assertions_sha256": "fc04fdb6a88075a16a0b561437531b8ec5ecaa19395ee56bf696feda86ca0e5c",
+    "json_evidence": "evidence/typed-query-senders-json/1eaef4.json",
+    "json_evidence_sha256": "4351bc227a5def8988ef55f2abb7bcb6022f41defdec0303eaf398ae0defaed2",
+    "evidence": "evidence/query-senders.asm",
+    "assembly_corrections": [],
+    "dependencies": [
+      "_Z12GetTickCountv",
+      "_Z16Can_IsAvmCamModev",
+      "_ZN23CCanToyotaLandCruiserLz5QueryEhh"
+    ]
+  },
+  {
+    "addr": "0x1eb534",
+    "name": "CCanPeroduaWc::Query",
+    "symbols": [
+      "_ZN13CCanPeroduaWc5QueryEhhh"
+    ],
+    "source": "abi/query_senders.cpp",
+    "return": "void",
+    "types": [
+      "void*",
+      "unsigned char",
+      "unsigned char",
+      "unsigned char"
+    ],
+    "output": "evidence/typed-query-senders/1eb534.c",
+    "output_sha256": "ab6f13ffb857c1b8e4570a484a032f483e39416540961b002d160bc61c1ba5ad",
+    "assertions": "evidence/typed-query-senders/1eb534.assertions",
+    "assertions_sha256": "2fd3686dcf36ca20bee56a5e7ee0a516a92680cbcfa76c8de5605b0049c8e005",
+    "json_evidence": "evidence/typed-query-senders-json/1eb534.json",
+    "json_evidence_sha256": "ab02a8d24756829902898f4e8e9a7c0268059b073d3ea92c5bf5dce4aba904eb",
+    "evidence": "evidence/query-senders.asm",
+    "assembly_corrections": [],
+    "dependencies": []
+  },
+  {
+    "addr": "0x1ebc4c",
+    "name": "CCanNissanPatrolMrw::Query",
+    "symbols": [
+      "_ZN19CCanNissanPatrolMrw5QueryEh"
+    ],
+    "source": "abi/query_senders.cpp",
+    "return": "void",
+    "types": [
+      "void*",
+      "unsigned char"
+    ],
+    "output": "evidence/typed-query-senders/1ebc4c.c",
+    "output_sha256": "e316275c0d4c41a892c14c70dbc5435843ce16218ad4c934f0457f8f26fcf20d",
+    "assertions": "evidence/typed-query-senders/1ebc4c.assertions",
+    "assertions_sha256": "67a2ff65c6f128225a882c9e6f67f1515793a3e6df2c563cabc627b793c8886b",
+    "json_evidence": "evidence/typed-query-senders-json/1ebc4c.json",
+    "json_evidence_sha256": "2653c7fd531a2629d7cb8d9aa4dcd4b860d1d8f5eca6a98a6252f666adbdef94",
+    "evidence": "evidence/query-senders.asm",
+    "assembly_corrections": [
+      "Recreate contiguous scratch storage using the original stack offsets; preserve adjacent bytes during copies."
+    ],
+    "dependencies": []
+  },
+  {
+    "addr": "0x1ed080",
+    "name": "CCanFordMustangLz::QueryEPS",
+    "symbols": [
+      "_ZN17CCanFordMustangLz8QueryEPSEv"
+    ],
+    "source": "abi/query_senders.cpp",
+    "return": "void",
+    "types": [
+      "void*"
+    ],
+    "output": "evidence/typed-query-senders/1ed080.c",
+    "output_sha256": "bbf0947cacacd3e501ab63bf71476c358738f3b1c42d69c718f2819d19ae7816",
+    "assertions": "evidence/typed-query-senders/1ed080.assertions",
+    "assertions_sha256": "a2ffe086d48a3561fb74187b53f655c07b2b4444b16aa4f934cda73c5c601d32",
+    "json_evidence": "evidence/typed-query-senders-json/1ed080.json",
+    "json_evidence_sha256": "31b0a2e3fe90aa222d576b06e95768edf389e96f7f4250a5cc3399fa3067bca3",
+    "evidence": "evidence/query-senders.asm",
+    "assembly_corrections": [],
+    "dependencies": [
+      "_Z12GetTickCountv",
+      "_Z16Can_IsAvmCamModev",
+      "_ZN17CCanFordMustangLz5QueryEhh"
+    ]
+  },
+  {
+    "addr": "0x1edd56",
+    "name": "CCan_BaicQd_Fl::Query",
+    "symbols": [
+      "_ZN14CCan_BaicQd_Fl5QueryEh"
+    ],
+    "source": "abi/query_senders.cpp",
+    "return": "void",
+    "types": [
+      "void*",
+      "unsigned char"
+    ],
+    "output": "evidence/typed-query-senders/1edd56.c",
+    "output_sha256": "e0f1ece4442105f8de1215519c32edd3223f9d5a8206cda46c5286200cd132da",
+    "assertions": "evidence/typed-query-senders/1edd56.assertions",
+    "assertions_sha256": "c54cf7357948b5ddbfcfb86bcce363d503168324d7b3749f35e0b7546289e99f",
+    "json_evidence": "evidence/typed-query-senders-json/1edd56.json",
+    "json_evidence_sha256": "1c40b586fe69f91e9cfd54a5c34823d19c45560648657495964fc98886aac978",
+    "evidence": "evidence/query-senders.asm",
+    "assembly_corrections": [
+      "Recreate contiguous scratch storage using the original stack offsets; preserve adjacent bytes during copies."
+    ],
+    "dependencies": []
+  },
+  {
+    "addr": "0x1edd6a",
+    "name": "CCan_BaicQd_Fl::QueryEps",
+    "symbols": [
+      "_ZN14CCan_BaicQd_Fl8QueryEpsEv"
+    ],
+    "source": "abi/query_senders.cpp",
+    "return": "void",
+    "types": [
+      "void*"
+    ],
+    "output": "evidence/typed-query-senders/1edd6a.c",
+    "output_sha256": "87061096a0787f96c1273a7954153a87d4d668feb24278d71108b5e6a746442a",
+    "assertions": "evidence/typed-query-senders/1edd6a.assertions",
+    "assertions_sha256": "01cde80edba0bb060c3637a40f79081036fbf79eb70a33c76bd11add46272d11",
+    "json_evidence": "evidence/typed-query-senders-json/1edd6a.json",
+    "json_evidence_sha256": "28226932b78031c210cc76162e593e3ede31c3d4e33d6caae360011ee9f7be27",
+    "evidence": "evidence/query-senders.asm",
+    "assembly_corrections": [],
+    "dependencies": [
+      "_Z12GetTickCountv",
+      "_Z16Can_IsAvmCamModev",
+      "_ZN14CCan_BaicQd_Fl5QueryEh"
+    ]
+  },
+  {
+    "addr": "0x1ee75e",
+    "name": "CCanAlfaRomeoLz::QueryEps",
+    "symbols": [
+      "_ZN15CCanAlfaRomeoLz8QueryEpsEv"
+    ],
+    "source": "abi/query_senders.cpp",
+    "return": "void",
+    "types": [
+      "void*"
+    ],
+    "output": "evidence/typed-query-senders/1ee75e.c",
+    "output_sha256": "f1c2db3261d7afa84cae527d54ded31a04d5d430818ce857136884164509630e",
+    "assertions": "evidence/typed-query-senders/1ee75e.assertions",
+    "assertions_sha256": "34f73931cb61ea5ceb2767f6bf69c6eb5523051bd883104c969092eba117dd09",
+    "json_evidence": "evidence/typed-query-senders-json/1ee75e.json",
+    "json_evidence_sha256": "e9c2b92831b89ef06d577d95d1214e44ea6fddbffe217d4ec784a62e6773df4a",
+    "evidence": "evidence/query-senders.asm",
+    "assembly_corrections": [],
+    "dependencies": [
+      "_Z12GetTickCountv",
+      "_Z16Can_IsAvmCamModev",
+      "_ZN15CCanAlfaRomeoLz5QueryEhh"
+    ]
+  },
+  {
+    "addr": "0x1eec28",
+    "name": "CCanBaicYxX5Ts::QueryEps",
+    "symbols": [
+      "_ZN14CCanBaicYxX5Ts8QueryEpsEv"
+    ],
+    "source": "abi/query_senders.cpp",
+    "return": "void",
+    "types": [
+      "void*"
+    ],
+    "output": "evidence/typed-query-senders/1eec28.c",
+    "output_sha256": "786643e71aae9c9c012fc62a7f0355bc1edf52a6e6a8371504ab49891c510e56",
+    "assertions": "evidence/typed-query-senders/1eec28.assertions",
+    "assertions_sha256": "a74471b3e850f00de43d40536b92c4b2249ebe2c542a3016122e968b9d8ac352",
+    "json_evidence": "evidence/typed-query-senders-json/1eec28.json",
+    "json_evidence_sha256": "0e2d28114496d5e29ab00200df4a4e10f9778d9d58d1f867dba11b4c717ad40f",
+    "evidence": "evidence/query-senders.asm",
+    "assembly_corrections": [],
+    "dependencies": [
+      "_Z12GetTickCountv",
+      "_Z16Can_IsAvmCamModev",
+      "_ZN14CCanBaicYxX5Ts5QueryEhh"
+    ]
+  },
+  {
+    "addr": "0x1ef43e",
+    "name": "CCan_WanXiang_Fl::Query",
+    "symbols": [
+      "_ZN16CCan_WanXiang_Fl5QueryEh"
+    ],
+    "source": "abi/query_senders.cpp",
+    "return": "void",
+    "types": [
+      "void*",
+      "unsigned char"
+    ],
+    "output": "evidence/typed-query-senders/1ef43e.c",
+    "output_sha256": "3c68f97e7f3a9230b66f605c2807bd3f97eb1503c58b8b00dbede6fa4d795fd8",
+    "assertions": "evidence/typed-query-senders/1ef43e.assertions",
+    "assertions_sha256": "96ae515ee2d61ecda607dec5535f2b2596751a67d3e6d31d73aa290fec34ddd0",
+    "json_evidence": "evidence/typed-query-senders-json/1ef43e.json",
+    "json_evidence_sha256": "dfc61f0a50630e81e2221d62ff771637fa07c42a9cb29e4204cb9ae87faaa12d",
+    "evidence": "evidence/query-senders.asm",
+    "assembly_corrections": [
+      "Recreate contiguous scratch storage using the original stack offsets; preserve adjacent bytes during copies."
+    ],
+    "dependencies": []
+  },
+  {
+    "addr": "0x1eff52",
+    "name": "CCanNissanInfiniti2Lz::QueryEPS",
+    "symbols": [
+      "_ZN21CCanNissanInfiniti2Lz8QueryEPSEv"
+    ],
+    "source": "abi/query_senders.cpp",
+    "return": "void",
+    "types": [
+      "void*"
+    ],
+    "output": "evidence/typed-query-senders/1eff52.c",
+    "output_sha256": "780f676877b1bcb86320c31869144c0400ab6c2212e19bdd66b604ddb1aa428b",
+    "assertions": "evidence/typed-query-senders/1eff52.assertions",
+    "assertions_sha256": "c0951ba707f4ba8dd14dbeac6d2bcc46318f11da21c84c60e8b7bbc9ed2f6f79",
+    "json_evidence": "evidence/typed-query-senders-json/1eff52.json",
+    "json_evidence_sha256": "c6c7526f6e4471c0ecf6dc5352840c8465040387b5b9bcbc0dbc76af91d35d5c",
+    "evidence": "evidence/query-senders.asm",
+    "assembly_corrections": [],
+    "dependencies": [
+      "_Z12GetTickCountv",
+      "_Z16Can_IsAvmCamModev",
+      "_ZN21CCanNissanInfiniti2Lz5QueryEhh"
+    ]
+  },
+  {
+    "addr": "0x1f0628",
+    "name": "CCanSLOutLanderYs::QueryEps",
+    "symbols": [
+      "_ZN17CCanSLOutLanderYs8QueryEpsEv"
+    ],
+    "source": "abi/query_senders.cpp",
+    "return": "void",
+    "types": [
+      "void*"
+    ],
+    "output": "evidence/typed-query-senders/1f0628.c",
+    "output_sha256": "6629086449a251f71da86260cb08f8843bfcd2b7fa73d21e384409238d06f1fe",
+    "assertions": "evidence/typed-query-senders/1f0628.assertions",
+    "assertions_sha256": "d4e68deb8ed6c8f1a12a4f7f87e45ba63b5668f5353aa1523d8deffbb824651a",
+    "json_evidence": "evidence/typed-query-senders-json/1f0628.json",
+    "json_evidence_sha256": "2342f64a2345f03ccc230faafa127b8a14e9d5cefb5831c9786b3d3a2c5f008d",
+    "evidence": "evidence/query-senders.asm",
+    "assembly_corrections": [],
+    "dependencies": [
+      "_Z12GetTickCountv",
+      "_Z16Can_IsAvmCamModev",
+      "_ZN17CCanSLOutLanderYs5QueryEhh"
+    ]
+  },
+  {
+    "addr": "0x1f10a6",
+    "name": "CCanLandRover2Lz::QueryEps",
+    "symbols": [
+      "_ZN16CCanLandRover2Lz8QueryEpsEv"
+    ],
+    "source": "abi/query_senders.cpp",
+    "return": "void",
+    "types": [
+      "void*"
+    ],
+    "output": "evidence/typed-query-senders/1f10a6.c",
+    "output_sha256": "92493a9bd1fc5a5bd4e5bce4099e3e74937c6acc1a13615ec9a439615019e42a",
+    "assertions": "evidence/typed-query-senders/1f10a6.assertions",
+    "assertions_sha256": "c9b30fba96f32e8e67b11c4d6c45469fec5811808567936899ad6708557f10fb",
+    "json_evidence": "evidence/typed-query-senders-json/1f10a6.json",
+    "json_evidence_sha256": "eff87c315a9919025d394ae01562533e87d7e3b8233c49f0f0455168cad02472",
+    "evidence": "evidence/query-senders.asm",
+    "assembly_corrections": [],
+    "dependencies": [
+      "_Z12GetTickCountv",
+      "_Z16Can_IsAvmCamModev",
+      "_ZN16CCanLandRover2Lz5QueryEhh"
+    ]
+  },
+  {
+    "addr": "0x1f2f10",
+    "name": "CCanToyotaTs::QueryEps",
+    "symbols": [
+      "_ZN12CCanToyotaTs8QueryEpsEv"
+    ],
+    "source": "abi/query_senders.cpp",
+    "return": "void",
+    "types": [
+      "void*"
+    ],
+    "output": "evidence/typed-query-senders/1f2f10.c",
+    "output_sha256": "cf3ec0ad559bc43bcbde75a5b5fd9c1c37a4055e37a4a8e40badda87e8ba9d6a",
+    "assertions": "evidence/typed-query-senders/1f2f10.assertions",
+    "assertions_sha256": "3ab65c1f449a9d6d7abe69ff82f49e77125d3ad9d1163ed0d9ea7c17a71a0c5e",
+    "json_evidence": "evidence/typed-query-senders-json/1f2f10.json",
+    "json_evidence_sha256": "f44e42eb671d8b3169a71958bc0679f066b36180a5212d5474602e3f827dd990",
+    "evidence": "evidence/query-senders.asm",
+    "assembly_corrections": [],
+    "dependencies": [
+      "_Z12GetTickCountv",
+      "_Z13Can_IsCamModev",
+      "_Z16Can_IsAvmCamModev",
+      "_ZN12CCanToyotaTs5QueryEhh"
+    ]
+  },
+  {
+    "addr": "0x1f34d8",
+    "name": "CCanDfXnyOd::Query",
+    "symbols": [
+      "_ZN11CCanDfXnyOd5QueryEh"
+    ],
+    "source": "abi/query_senders.cpp",
+    "return": "void",
+    "types": [
+      "void*",
+      "unsigned char"
+    ],
+    "output": "evidence/typed-query-senders/1f34d8.c",
+    "output_sha256": "4f7f55f0207e0e264afffcca141b14739812949635d710ae23f4649b35866202",
+    "assertions": "evidence/typed-query-senders/1f34d8.assertions",
+    "assertions_sha256": "98cc294e6622c61c8683541843e05032e8029bd53355fd24ec8a39388f6dcdab",
+    "json_evidence": "evidence/typed-query-senders-json/1f34d8.json",
+    "json_evidence_sha256": "93570ceedf2dee245b011147c00474247f859c6cd92542b29e4e7b95e947837b",
+    "evidence": "evidence/query-senders.asm",
+    "assembly_corrections": [
+      "Recreate contiguous scratch storage using the original stack offsets; preserve adjacent bytes during copies."
+    ],
+    "dependencies": []
+  },
+  {
+    "addr": "0x1f3ef8",
+    "name": "CCanMahinddaRzc::Query",
+    "symbols": [
+      "_ZN15CCanMahinddaRzc5QueryEh"
+    ],
+    "source": "abi/query_senders.cpp",
+    "return": "void",
+    "types": [
+      "void*",
+      "unsigned char"
+    ],
+    "output": "evidence/typed-query-senders/1f3ef8.c",
+    "output_sha256": "6bb1e315af5c84785fb513e24641f9ae428d1aeb0fd1b32fe13c54d004c94d73",
+    "assertions": "evidence/typed-query-senders/1f3ef8.assertions",
+    "assertions_sha256": "1aacff1508fe0079a47f87018e40d577811e00b3351604a810bbc9432266571b",
+    "json_evidence": "evidence/typed-query-senders-json/1f3ef8.json",
+    "json_evidence_sha256": "9e3f61a12599a694deaee03ee0ff7411cf6904dab9f3804b89883b2016da573a",
+    "evidence": "evidence/query-senders.asm",
+    "assembly_corrections": [
+      "Recreate contiguous scratch storage using the original stack offsets; preserve adjacent bytes during copies."
+    ],
+    "dependencies": []
+  },
+  {
+    "addr": "0x1f470a",
+    "name": "CCanAudiWc::Query",
+    "symbols": [
+      "_ZN10CCanAudiWc5QueryEhhh"
+    ],
+    "source": "abi/query_senders.cpp",
+    "return": "void",
+    "types": [
+      "void*",
+      "unsigned char",
+      "unsigned char",
+      "unsigned char"
+    ],
+    "output": "evidence/typed-query-senders/1f470a.c",
+    "output_sha256": "88fa4a94714ff76387d3ac97b5e07d650ed1561bd1a4c8483f5cfe0bc3d51dc5",
+    "assertions": "evidence/typed-query-senders/1f470a.assertions",
+    "assertions_sha256": "22c46f84844e5dccbaf6a2f24ca81cb232ba841be9ea284a3788665020eddb53",
+    "json_evidence": "evidence/typed-query-senders-json/1f470a.json",
+    "json_evidence_sha256": "19368954439da5201ec10ae254eab2d760151a0bfcb7c1f17f646ff5104f1d1e",
+    "evidence": "evidence/query-senders.asm",
+    "assembly_corrections": [],
+    "dependencies": []
+  },
+  {
+    "addr": "0x1f4bac",
+    "name": "CCan_NewGoNow_Fl::Query",
+    "symbols": [
+      "_ZN16CCan_NewGoNow_Fl5QueryEh"
+    ],
+    "source": "abi/query_senders.cpp",
+    "return": "void",
+    "types": [
+      "void*",
+      "unsigned char"
+    ],
+    "output": "evidence/typed-query-senders/1f4bac.c",
+    "output_sha256": "79a57fd12f38247fea7c4b2b511e77fc3a5d4414d423b0d76d036a7b4bac75a0",
+    "assertions": "evidence/typed-query-senders/1f4bac.assertions",
+    "assertions_sha256": "36d16f1b80d34d5ac663efde689bd369c7b5d655b35bbb715de234d57e1aefb9",
+    "json_evidence": "evidence/typed-query-senders-json/1f4bac.json",
+    "json_evidence_sha256": "72f782f4027b9d7eb5b3883e49ec3dd15854e84e6232de4c5503ba0a449b3cb8",
+    "evidence": "evidence/query-senders.asm",
+    "assembly_corrections": [
+      "Recreate contiguous scratch storage using the original stack offsets; preserve adjacent bytes during copies."
+    ],
+    "dependencies": []
+  },
+  {
+    "addr": "0x1f58f4",
+    "name": "CCanNissanTeanaLz::QueryEPS",
+    "symbols": [
+      "_ZN17CCanNissanTeanaLz8QueryEPSEv"
+    ],
+    "source": "abi/query_senders.cpp",
+    "return": "void",
+    "types": [
+      "void*"
+    ],
+    "output": "evidence/typed-query-senders/1f58f4.c",
+    "output_sha256": "0daab655b5754ad720f0670fa99292bdc3993e8352e08d680f4435b7a5e07e49",
+    "assertions": "evidence/typed-query-senders/1f58f4.assertions",
+    "assertions_sha256": "817d40b7c939ecd61ed424c0981592d14bbd4fb3914ade5a4d96085e6f86fda3",
+    "json_evidence": "evidence/typed-query-senders-json/1f58f4.json",
+    "json_evidence_sha256": "eb0a9c2fd9a0683f79b2b5540e94a66f9e612db7f471603771a1f715f45af461",
+    "evidence": "evidence/query-senders.asm",
+    "assembly_corrections": [],
+    "dependencies": [
+      "_Z12GetTickCountv",
+      "_Z16Can_IsAvmCamModev",
+      "_ZN17CCanNissanTeanaLz5QueryEhh"
+    ]
+  },
+  {
+    "addr": "0x1f68d4",
+    "name": "CCanHondaCivicLz::QueryEps",
+    "symbols": [
+      "_ZN16CCanHondaCivicLz8QueryEpsEv"
+    ],
+    "source": "abi/query_senders.cpp",
+    "return": "void",
+    "types": [
+      "void*"
+    ],
+    "output": "evidence/typed-query-senders/1f68d4.c",
+    "output_sha256": "a42c41c0e7a0c995406ea0705fe6d77645bf67b8db9a13d2058b5087a81b1709",
+    "assertions": "evidence/typed-query-senders/1f68d4.assertions",
+    "assertions_sha256": "b74edf8145a749dc25a6d5fb736ad2eae9270b531ff8394d9a682da9c9841094",
+    "json_evidence": "evidence/typed-query-senders-json/1f68d4.json",
+    "json_evidence_sha256": "70966b9dde68ccc6c4a2213dfcf6f62c33cfefbec3fb92494929acb0892faabc",
+    "evidence": "evidence/query-senders.asm",
+    "assembly_corrections": [],
+    "dependencies": [
+      "_Z12GetTickCountv",
+      "_Z16Can_IsAvmCamModev",
+      "_ZN16CCanHondaCivicLz5QueryEhh"
+    ]
+  },
+  {
+    "addr": "0x1f7240",
+    "name": "CCan_Naveco_Ts::QueryEps",
+    "symbols": [
+      "_ZN14CCan_Naveco_Ts8QueryEpsEv"
+    ],
+    "source": "abi/query_senders.cpp",
+    "return": "void",
+    "types": [
+      "void*"
+    ],
+    "output": "evidence/typed-query-senders/1f7240.c",
+    "output_sha256": "6a528eaed69ef702df93eb4d6bd236e702a949f4fb4ca87c1135e74ea993fbf1",
+    "assertions": "evidence/typed-query-senders/1f7240.assertions",
+    "assertions_sha256": "525efa2ec06412af3f3dd8849e097465bb8bd8c6d853531091dc36851fee7632",
+    "json_evidence": "evidence/typed-query-senders-json/1f7240.json",
+    "json_evidence_sha256": "c23d1e5890e6d5bcfddacfbd4205b542f17bfa583bd2007e14439e323a97cf3e",
+    "evidence": "evidence/query-senders.asm",
+    "assembly_corrections": [],
+    "dependencies": [
+      "_Z12GetTickCountv",
+      "_Z13Can_IsCamModev",
+      "_Z16Can_IsAvmCamModev",
+      "_ZN14CCan_Naveco_Ts5QueryEhh"
+    ]
+  },
+  {
+    "addr": "0x1f859c",
+    "name": "CCanToyotaTd::QueryEPS",
+    "symbols": [
+      "_ZN12CCanToyotaTd8QueryEPSEv"
+    ],
+    "source": "abi/query_senders.cpp",
+    "return": "void",
+    "types": [
+      "void*"
+    ],
+    "output": "evidence/typed-query-senders/1f859c.c",
+    "output_sha256": "b06fab08c6de4b2d9a40ca4119a9b37e30b6607ca35c24b5d0b9201d6730f5ef",
+    "assertions": "evidence/typed-query-senders/1f859c.assertions",
+    "assertions_sha256": "4e24e9a66aa8dfa0e5a1a25db1a93b5b7cec1bc632e06b5f4dd9b7665ac3dc36",
+    "json_evidence": "evidence/typed-query-senders-json/1f859c.json",
+    "json_evidence_sha256": "bf2fb78d9fcac830d0f3b065789cdc1a9d47b6abc37d7f324b77917a2524bfaa",
+    "evidence": "evidence/query-senders.asm",
+    "assembly_corrections": [],
+    "dependencies": [
+      "_Z12GetTickCountv",
+      "_Z13Can_IsCamModev",
+      "_Z16Can_IsAvmCamModev",
+      "_ZN12CCanToyotaTd5QueryEhh"
+    ]
+  },
+  {
+    "addr": "0x1f99b6",
+    "name": "CCanInfinitiRzc::QueryEps",
+    "symbols": [
+      "_ZN15CCanInfinitiRzc8QueryEpsEv"
+    ],
+    "source": "abi/query_senders.cpp",
+    "return": "void",
+    "types": [
+      "void*"
+    ],
+    "output": "evidence/typed-query-senders/1f99b6.c",
+    "output_sha256": "651558dd4bf69f02c46db55ed37ccd8918d184050ee6cdeb2df5f9184d48e120",
+    "assertions": "evidence/typed-query-senders/1f99b6.assertions",
+    "assertions_sha256": "e1d263c42e09f48e9da1bc00e55779b11e87fd4b5f41eddd550183c6266e4a3a",
+    "json_evidence": "evidence/typed-query-senders-json/1f99b6.json",
+    "json_evidence_sha256": "ea71300b2eb4898688e8de692133581464ae97acd58ca92cc52289d61b8889a3",
+    "evidence": "evidence/query-senders.asm",
+    "assembly_corrections": [],
+    "dependencies": [
+      "_Z12GetTickCountv",
+      "_Z16Can_IsAvmCamModev",
+      "_ZN15CCanInfinitiRzc5QueryEhh"
+    ]
+  },
+  {
+    "addr": "0x1faa0e",
+    "name": "CCanZxAutoOD::Query",
+    "symbols": [
+      "_ZN12CCanZxAutoOD5QueryEh"
+    ],
+    "source": "abi/query_senders.cpp",
+    "return": "void",
+    "types": [
+      "void*",
+      "unsigned char"
+    ],
+    "output": "evidence/typed-query-senders/1faa0e.c",
+    "output_sha256": "90a8b680bc10a3330b0477af210543ed02cf01fc39416d96c2a2aa05f2bd08ed",
+    "assertions": "evidence/typed-query-senders/1faa0e.assertions",
+    "assertions_sha256": "cb383bc0338a44953e6ef7bdc0e5716e7cca1fd67054b886ad66e8c6da43976c",
+    "json_evidence": "evidence/typed-query-senders-json/1faa0e.json",
+    "json_evidence_sha256": "ec130b66dcd9b6aaf1fe6b2d047248033d45f8710bd471977ebe76f1672a8200",
+    "evidence": "evidence/query-senders.asm",
+    "assembly_corrections": [
+      "Recreate contiguous scratch storage using the original stack offsets; preserve adjacent bytes during copies."
+    ],
+    "dependencies": []
+  },
+  {
+    "addr": "0x1faa22",
+    "name": "CCanZxAutoOD::QueryEps",
+    "symbols": [
+      "_ZN12CCanZxAutoOD8QueryEpsEv"
+    ],
+    "source": "abi/query_senders.cpp",
+    "return": "void",
+    "types": [
+      "void*"
+    ],
+    "output": "evidence/typed-query-senders/1faa22.c",
+    "output_sha256": "25179299430981c1160ae70638d48efea75047a91f2039d53709f1562ba4db77",
+    "assertions": "evidence/typed-query-senders/1faa22.assertions",
+    "assertions_sha256": "b7f93faf01f1f0b6a4906c0c0dc18b3e68b84573df2e0d638999886b29d414df",
+    "json_evidence": "evidence/typed-query-senders-json/1faa22.json",
+    "json_evidence_sha256": "c93f5d9e2c7a2ae6420bfcecfb23031f6e4286587361447e986c24043ee65afb",
+    "evidence": "evidence/query-senders.asm",
+    "assembly_corrections": [],
+    "dependencies": [
+      "_Z12GetTickCountv",
+      "_Z16Can_IsAvmCamModev",
+      "_ZN12CCanZxAutoOD5QueryEh"
+    ]
+  },
+  {
+    "addr": "0x1faffc",
+    "name": "CCanDffgSx5Xzc::Query",
+    "symbols": [
+      "_ZN14CCanDffgSx5Xzc5QueryEh"
+    ],
+    "source": "abi/query_senders.cpp",
+    "return": "void",
+    "types": [
+      "void*",
+      "unsigned char"
+    ],
+    "output": "evidence/typed-query-senders/1faffc.c",
+    "output_sha256": "18e93a72e93170fa947482d9266b0239765d8ef3c0b2e30edb7501c3843c8436",
+    "assertions": "evidence/typed-query-senders/1faffc.assertions",
+    "assertions_sha256": "6563604167933ee6af6ce8472164b234282022b00f27d30e4394b1fb517e6f70",
+    "json_evidence": "evidence/typed-query-senders-json/1faffc.json",
+    "json_evidence_sha256": "e1c190f239b77b76231217467c2c0725dd380eb69e7bf86411594a58f1147ffc",
+    "evidence": "evidence/query-senders.asm",
+    "assembly_corrections": [
+      "Recreate contiguous scratch storage using the original stack offsets; preserve adjacent bytes during copies."
+    ],
+    "dependencies": []
+  },
+  {
+    "addr": "0x1fc0ec",
+    "name": "CCanNissanCimaLz::QueryEPS",
+    "symbols": [
+      "_ZN16CCanNissanCimaLz8QueryEPSEv"
+    ],
+    "source": "abi/query_senders.cpp",
+    "return": "void",
+    "types": [
+      "void*"
+    ],
+    "output": "evidence/typed-query-senders/1fc0ec.c",
+    "output_sha256": "be3ebe70fcae981375d9572222026ea0997a0429968488eff094fd5d428a35a4",
+    "assertions": "evidence/typed-query-senders/1fc0ec.assertions",
+    "assertions_sha256": "bb492af8c72c0b93488f74bbdc28945623c641d28fc9231bffaea94a8d06cd8c",
+    "json_evidence": "evidence/typed-query-senders-json/1fc0ec.json",
+    "json_evidence_sha256": "5ec9f9426b1a51e19ccaf51db8989c77fcbed02da652f67014ea53b553aaa684",
+    "evidence": "evidence/query-senders.asm",
+    "assembly_corrections": [],
+    "dependencies": [
+      "_Z12GetTickCountv",
+      "_Z16Can_IsAvmCamModev",
+      "_ZN16CCanNissanCimaLz5QueryEhh"
+    ]
+  },
+  {
+    "addr": "0x1fd08a",
+    "name": "CCanBaoTengWc::Query",
+    "symbols": [
+      "_ZN13CCanBaoTengWc5QueryEhhh"
+    ],
+    "source": "abi/query_senders.cpp",
+    "return": "void",
+    "types": [
+      "void*",
+      "unsigned char",
+      "unsigned char",
+      "unsigned char"
+    ],
+    "output": "evidence/typed-query-senders/1fd08a.c",
+    "output_sha256": "8c58f259c818de95dee26e664471f4a72fd857d4b1071b7cb82f0847e4090eec",
+    "assertions": "evidence/typed-query-senders/1fd08a.assertions",
+    "assertions_sha256": "9896e3377fdc046b8d5ca13a2a39894d01483a82a15b339f274f6cb1f0b4bfe4",
+    "json_evidence": "evidence/typed-query-senders-json/1fd08a.json",
+    "json_evidence_sha256": "033d1b3cf8c266501aa8d7b64b5ca7deafbb61a7bd3606a0d64e54df7b0e9fdc",
+    "evidence": "evidence/query-senders.asm",
+    "assembly_corrections": [],
+    "dependencies": []
+  },
+  {
+    "addr": "0x1fd958",
+    "name": "CCanFotonOd::Query",
+    "symbols": [
+      "_ZN11CCanFotonOd5QueryEh"
+    ],
+    "source": "abi/query_senders.cpp",
+    "return": "void",
+    "types": [
+      "void*",
+      "unsigned char"
+    ],
+    "output": "evidence/typed-query-senders/1fd958.c",
+    "output_sha256": "44319d4c97690130a8788652c51406e90841a607ba47c8f071d2341fc233bb67",
+    "assertions": "evidence/typed-query-senders/1fd958.assertions",
+    "assertions_sha256": "083f3581ac5abe75f787557c9162db5461669e20f6ce4bd2188806e9f05d478c",
+    "json_evidence": "evidence/typed-query-senders-json/1fd958.json",
+    "json_evidence_sha256": "2c646b226162e5b03c9e6a285f4347d3375574c5a1a768aa84d4ec14f778c533",
+    "evidence": "evidence/query-senders.asm",
+    "assembly_corrections": [
+      "Recreate contiguous scratch storage using the original stack offsets; preserve adjacent bytes during copies."
+    ],
+    "dependencies": [
+      "_Z5Sleepi"
+    ]
+  },
+  {
+    "addr": "0x1fd972",
+    "name": "CCanFotonOd::QueryEps",
+    "symbols": [
+      "_ZN11CCanFotonOd8QueryEpsEv"
+    ],
+    "source": "abi/query_senders.cpp",
+    "return": "void",
+    "types": [
+      "void*"
+    ],
+    "output": "evidence/typed-query-senders/1fd972.c",
+    "output_sha256": "b8d61eb7418dceada0effbeeca7f70abe137efa96cd77af893e3e152c01430d5",
+    "assertions": "evidence/typed-query-senders/1fd972.assertions",
+    "assertions_sha256": "e8e80aeb30b17625ed6d09e9406e5b80a8cf8eee8514d6546a1a2b2712d44ff1",
+    "json_evidence": "evidence/typed-query-senders-json/1fd972.json",
+    "json_evidence_sha256": "bf2114974f989f0490ca60b1318a72afba0552fa794fa9c27f562613758c69ac",
+    "evidence": "evidence/query-senders.asm",
+    "assembly_corrections": [],
+    "dependencies": [
+      "_Z12GetTickCountv",
+      "_Z16Can_IsAvmCamModev",
+      "_ZN11CCanFotonOd5QueryEh"
+    ]
+  }
+]

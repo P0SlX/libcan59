@@ -1,0 +1,1590 @@
+[
+  {
+    "addr": "0x11e3a4",
+    "name": "CCanGolfBase::SendPhoneInfo",
+    "symbols": [
+      "_ZN12CCanGolfBase13SendPhoneInfoEv"
+    ],
+    "dependencies": {
+      "_Z12GetTickCountv": {
+        "addr": "0xc8034",
+        "name": "GetTickCount()",
+        "symbol": "_Z12GetTickCountv",
+        "types": [],
+        "return": "unsigned int",
+        "member": false,
+        "inferred_kuna_return": "int4"
+      },
+      "_Z13Can_GetBtInfoR9CanBTInfo": {
+        "addr": "0xc8418",
+        "name": "Can_GetBtInfo(CanBTInfo&)",
+        "symbol": "_Z13Can_GetBtInfoR9CanBTInfo",
+        "types": [
+          "void*"
+        ],
+        "return": "unsigned int",
+        "member": false,
+        "inferred_kuna_return": "unsigned int"
+      }
+    },
+    "types": [
+      "void*"
+    ],
+    "return": "unsigned int",
+    "source": "abi/phone_senders.cpp",
+    "output": "evidence/typed-phone-senders/11e3a4.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-phone-senders/batch.assertions",
+    "assertions_sha256": "2296903606623561e1cea5a65d866cf13362d41338a75bb802ff40eef92d0cb2",
+    "output_sha256": "2085983be72c1d55bc2b60b80dae1c1a27a0b3b64f3cb7b679fd905813a68867",
+    "json_output": "evidence/typed-phone-senders/batch.json",
+    "json_sha256": "6e5a66714645833dbd1221a482b8ea0f5711a4db2c4e26d8022c9169a4169f17"
+  },
+  {
+    "addr": "0x11fc9c",
+    "name": "CCanToyota::SendPhoneNo",
+    "symbols": [
+      "_ZN10CCanToyota11SendPhoneNoEv"
+    ],
+    "dependencies": {},
+    "types": [
+      "void*"
+    ],
+    "return": "void",
+    "source": "abi/phone_senders.cpp",
+    "output": "evidence/typed-phone-senders/11fc9c.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-phone-senders/batch.assertions",
+    "assertions_sha256": "2296903606623561e1cea5a65d866cf13362d41338a75bb802ff40eef92d0cb2",
+    "output_sha256": "1faacf2c35cee4b77d1841b055b17c07c6e63b545a0891058ddc5ffc4c4d7c55",
+    "json_output": "evidence/typed-phone-senders/batch.json",
+    "json_sha256": "6e5a66714645833dbd1221a482b8ea0f5711a4db2c4e26d8022c9169a4169f17"
+  },
+  {
+    "addr": "0x11fd10",
+    "name": "CCanToyota::SendPhoneName",
+    "symbols": [
+      "_ZN10CCanToyota13SendPhoneNameEv"
+    ],
+    "dependencies": {
+      "_Z12GetTickCountv": {
+        "addr": "0xc8034",
+        "name": "GetTickCount()",
+        "symbol": "_Z12GetTickCountv",
+        "types": [],
+        "return": "unsigned int",
+        "member": false,
+        "inferred_kuna_return": "int4"
+      }
+    },
+    "types": [
+      "void*"
+    ],
+    "return": "void",
+    "source": "abi/phone_senders.cpp",
+    "output": "evidence/typed-phone-senders/11fd10.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-phone-senders/batch.assertions",
+    "assertions_sha256": "2296903606623561e1cea5a65d866cf13362d41338a75bb802ff40eef92d0cb2",
+    "output_sha256": "d11f02815818cf63c17aa46b74c7a8b27840a58d66fb7de5e2cf944a878b2f0a",
+    "json_output": "evidence/typed-phone-senders/batch.json",
+    "json_sha256": "6e5a66714645833dbd1221a482b8ea0f5711a4db2c4e26d8022c9169a4169f17"
+  },
+  {
+    "addr": "0x125cc8",
+    "name": "CCanAccord::SendPhoneInfo",
+    "symbols": [
+      "_ZN10CCanAccord13SendPhoneInfoEv"
+    ],
+    "dependencies": {
+      "_ZN4CCan10IsDevExistEi": {
+        "addr": "0xc48b2",
+        "name": "CCan::IsDevExist(int)",
+        "symbol": "_ZN4CCan10IsDevExistEi",
+        "types": [
+          "void*",
+          "int"
+        ],
+        "return": "unsigned int",
+        "member": true,
+        "inferred_kuna_return": "unsigned int"
+      }
+    },
+    "types": [
+      "void*"
+    ],
+    "return": "unsigned int",
+    "source": "abi/phone_senders.cpp",
+    "output": "evidence/typed-phone-senders/125cc8.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-phone-senders/batch.assertions",
+    "assertions_sha256": "2296903606623561e1cea5a65d866cf13362d41338a75bb802ff40eef92d0cb2",
+    "output_sha256": "de7c885b45571ffc969fc28e57701991c54ee3a59307bb75e97542ef5b2cb5fe",
+    "json_output": "evidence/typed-phone-senders/batch.json",
+    "json_sha256": "6e5a66714645833dbd1221a482b8ea0f5711a4db2c4e26d8022c9169a4169f17"
+  },
+  {
+    "addr": "0x125e98",
+    "name": "CCanAccord::SendPhoneNo",
+    "symbols": [
+      "_ZN10CCanAccord11SendPhoneNoEv"
+    ],
+    "dependencies": {},
+    "types": [
+      "void*"
+    ],
+    "return": "void",
+    "source": "abi/phone_senders.cpp",
+    "output": "evidence/typed-phone-senders/125e98.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-phone-senders/batch.assertions",
+    "assertions_sha256": "2296903606623561e1cea5a65d866cf13362d41338a75bb802ff40eef92d0cb2",
+    "output_sha256": "7fa2f01990f36bba52b418514c077648c96e2a42bea018ca4a12216616445f54",
+    "json_output": "evidence/typed-phone-senders/batch.json",
+    "json_sha256": "6e5a66714645833dbd1221a482b8ea0f5711a4db2c4e26d8022c9169a4169f17"
+  },
+  {
+    "addr": "0x127924",
+    "name": "CCanPSA::SendPhone",
+    "symbols": [
+      "_ZN7CCanPSA9SendPhoneEv"
+    ],
+    "dependencies": {
+      "_Z5Sleepi": {
+        "addr": "0xc8ca8",
+        "name": "Sleep(int)",
+        "symbol": "_Z5Sleepi",
+        "types": [
+          "int"
+        ],
+        "return": "unsigned int",
+        "member": false,
+        "inferred_kuna_return": "cxa_finalize(void)"
+      },
+      "_ZN4CCan9GetBtInfoEv": {
+        "addr": "0xc4f9c",
+        "name": "CCan::GetBtInfo()",
+        "symbol": "_ZN4CCan9GetBtInfoEv",
+        "types": [
+          "void*"
+        ],
+        "return": "unsigned int",
+        "member": true,
+        "inferred_kuna_return": "unsigned int"
+      }
+    },
+    "types": [
+      "void*"
+    ],
+    "return": "void",
+    "source": "abi/phone_senders.cpp",
+    "output": "evidence/typed-phone-senders/127924.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-phone-senders/batch.assertions",
+    "assertions_sha256": "2296903606623561e1cea5a65d866cf13362d41338a75bb802ff40eef92d0cb2",
+    "output_sha256": "55fa366c694a33e50d4d5ddf988a2d321992437abeb2211f81b1a30aa5f7a036",
+    "json_output": "evidence/typed-phone-senders/batch.json",
+    "json_sha256": "6e5a66714645833dbd1221a482b8ea0f5711a4db2c4e26d8022c9169a4169f17"
+  },
+  {
+    "addr": "0x134060",
+    "name": "CCanHcBZCommon::SendPhoneInfo",
+    "symbols": [
+      "_ZN14CCanHcBZCommon13SendPhoneInfoEv"
+    ],
+    "dependencies": {
+      "_Z13Can_GetBtInfoR9CanBTInfo": {
+        "addr": "0xc8418",
+        "name": "Can_GetBtInfo(CanBTInfo&)",
+        "symbol": "_Z13Can_GetBtInfoR9CanBTInfo",
+        "types": [
+          "void*"
+        ],
+        "return": "unsigned int",
+        "member": false,
+        "inferred_kuna_return": "unsigned int"
+      }
+    },
+    "types": [
+      "void*"
+    ],
+    "return": "void",
+    "source": "abi/phone_senders.cpp",
+    "output": "evidence/typed-phone-senders/134060.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-phone-senders/batch.assertions",
+    "assertions_sha256": "2296903606623561e1cea5a65d866cf13362d41338a75bb802ff40eef92d0cb2",
+    "output_sha256": "f2c210a0cab2e800c64cd44debd44a9ab947203cda1f1c5148c295f807ca7dd3",
+    "json_output": "evidence/typed-phone-senders/batch.json",
+    "json_sha256": "6e5a66714645833dbd1221a482b8ea0f5711a4db2c4e26d8022c9169a4169f17"
+  },
+  {
+    "addr": "0x13bb78",
+    "name": "CCanSenova::SendPhoneInfo",
+    "symbols": [
+      "_ZN10CCanSenova13SendPhoneInfoEv"
+    ],
+    "dependencies": {
+      "_Z12GetTickCountv": {
+        "addr": "0xc8034",
+        "name": "GetTickCount()",
+        "symbol": "_Z12GetTickCountv",
+        "types": [],
+        "return": "unsigned int",
+        "member": false,
+        "inferred_kuna_return": "int4"
+      },
+      "_Z13Can_GetBtInfoR9CanBTInfo": {
+        "addr": "0xc8418",
+        "name": "Can_GetBtInfo(CanBTInfo&)",
+        "symbol": "_Z13Can_GetBtInfoR9CanBTInfo",
+        "types": [
+          "void*"
+        ],
+        "return": "unsigned int",
+        "member": false,
+        "inferred_kuna_return": "unsigned int"
+      }
+    },
+    "types": [
+      "void*"
+    ],
+    "return": "unsigned int",
+    "source": "abi/phone_senders.cpp",
+    "output": "evidence/typed-phone-senders/13bb78.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-phone-senders/batch.assertions",
+    "assertions_sha256": "2296903606623561e1cea5a65d866cf13362d41338a75bb802ff40eef92d0cb2",
+    "output_sha256": "483b69c8388513d10fb0dcd63f4a4a06b8603ba61336348d563aa8e9ffdbc006",
+    "json_output": "evidence/typed-phone-senders/batch.json",
+    "json_sha256": "6e5a66714645833dbd1221a482b8ea0f5711a4db2c4e26d8022c9169a4169f17"
+  },
+  {
+    "addr": "0x14026c",
+    "name": "CCanSLOutLander::SendPhoneNo",
+    "symbols": [
+      "_ZN15CCanSLOutLander11SendPhoneNoEv"
+    ],
+    "dependencies": {},
+    "types": [
+      "void*"
+    ],
+    "return": "void",
+    "source": "abi/phone_senders.cpp",
+    "output": "evidence/typed-phone-senders/14026c.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-phone-senders/batch.assertions",
+    "assertions_sha256": "2296903606623561e1cea5a65d866cf13362d41338a75bb802ff40eef92d0cb2",
+    "output_sha256": "fb0a36ec90354e30098e4afcc5c0ac0c1835179729e71c72723290d343a15f14",
+    "json_output": "evidence/typed-phone-senders/batch.json",
+    "json_sha256": "6e5a66714645833dbd1221a482b8ea0f5711a4db2c4e26d8022c9169a4169f17"
+  },
+  {
+    "addr": "0x1402e0",
+    "name": "CCanSLOutLander::SendPhoneName",
+    "symbols": [
+      "_ZN15CCanSLOutLander13SendPhoneNameEv"
+    ],
+    "dependencies": {
+      "_Z6ucslenPKt": {
+        "addr": "0xc8098",
+        "name": "ucslen(unsigned short const*)",
+        "symbol": "_Z6ucslenPKt",
+        "types": [
+          "unsigned short const*"
+        ],
+        "return": "unsigned int",
+        "member": false,
+        "inferred_kuna_return": "int4"
+      },
+      "_Z8ucsncpyhPcPKtj": {
+        "addr": "0xc80cc",
+        "name": "ucsncpyh(char*, unsigned short const*, unsigned int)",
+        "symbol": "_Z8ucsncpyhPcPKtj",
+        "types": [
+          "char*",
+          "unsigned short const*",
+          "unsigned int"
+        ],
+        "return": "void",
+        "member": false,
+        "inferred_kuna_return": "void"
+      }
+    },
+    "types": [
+      "void*"
+    ],
+    "return": "void",
+    "source": "abi/phone_senders.cpp",
+    "output": "evidence/typed-phone-senders/1402e0.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-phone-senders/batch.assertions",
+    "assertions_sha256": "2296903606623561e1cea5a65d866cf13362d41338a75bb802ff40eef92d0cb2",
+    "output_sha256": "cf9dc32da4b2ff84db0c5f7c763c0f264b8ff7bdd290ebc09f3564f0030aab40",
+    "json_output": "evidence/typed-phone-senders/batch.json",
+    "json_sha256": "6e5a66714645833dbd1221a482b8ea0f5711a4db2c4e26d8022c9169a4169f17"
+  },
+  {
+    "addr": "0x141fe0",
+    "name": "CCanZHV3::SendBtSta",
+    "symbols": [
+      "_ZN8CCanZHV39SendBtStaEv"
+    ],
+    "dependencies": {
+      "_ZN4CCan9GetBtInfoEv": {
+        "addr": "0xc4f9c",
+        "name": "CCan::GetBtInfo()",
+        "symbol": "_ZN4CCan9GetBtInfoEv",
+        "types": [
+          "void*"
+        ],
+        "return": "unsigned int",
+        "member": true,
+        "inferred_kuna_return": "unsigned int"
+      }
+    },
+    "types": [
+      "void*"
+    ],
+    "return": "void",
+    "source": "abi/phone_senders.cpp",
+    "output": "evidence/typed-phone-senders/141fe0.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-phone-senders/batch.assertions",
+    "assertions_sha256": "2296903606623561e1cea5a65d866cf13362d41338a75bb802ff40eef92d0cb2",
+    "output_sha256": "e13cb33cb4125c162b3adf8db97e61eeca002f29e2d234aaa140bd3b039f9755",
+    "json_output": "evidence/typed-phone-senders/batch.json",
+    "json_sha256": "6e5a66714645833dbd1221a482b8ea0f5711a4db2c4e26d8022c9169a4169f17"
+  },
+  {
+    "addr": "0x147dd4",
+    "name": "CCanB50_2016::SendPhoneInfo",
+    "symbols": [
+      "_ZN12CCanB50_201613SendPhoneInfoEv"
+    ],
+    "dependencies": {
+      "_Z12GetTickCountv": {
+        "addr": "0xc8034",
+        "name": "GetTickCount()",
+        "symbol": "_Z12GetTickCountv",
+        "types": [],
+        "return": "unsigned int",
+        "member": false,
+        "inferred_kuna_return": "int4"
+      },
+      "_Z13Can_GetBtInfoR9CanBTInfo": {
+        "addr": "0xc8418",
+        "name": "Can_GetBtInfo(CanBTInfo&)",
+        "symbol": "_Z13Can_GetBtInfoR9CanBTInfo",
+        "types": [
+          "void*"
+        ],
+        "return": "unsigned int",
+        "member": false,
+        "inferred_kuna_return": "unsigned int"
+      }
+    },
+    "types": [
+      "void*"
+    ],
+    "return": "unsigned int",
+    "source": "abi/phone_senders.cpp",
+    "output": "evidence/typed-phone-senders/147dd4.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-phone-senders/batch.assertions",
+    "assertions_sha256": "2296903606623561e1cea5a65d866cf13362d41338a75bb802ff40eef92d0cb2",
+    "output_sha256": "525de58a7574463bdb1c3880dd3b2c38ccba0af0f655a771d12c72048e84ceb3",
+    "json_output": "evidence/typed-phone-senders/batch.json",
+    "json_sha256": "6e5a66714645833dbd1221a482b8ea0f5711a4db2c4e26d8022c9169a4169f17"
+  },
+  {
+    "addr": "0x14d0b8",
+    "name": "CCanCcH2::SendPhoneInfo",
+    "symbols": [
+      "_ZN8CCanCcH213SendPhoneInfoEv"
+    ],
+    "dependencies": {
+      "_Z12GetTickCountv": {
+        "addr": "0xc8034",
+        "name": "GetTickCount()",
+        "symbol": "_Z12GetTickCountv",
+        "types": [],
+        "return": "unsigned int",
+        "member": false,
+        "inferred_kuna_return": "int4"
+      },
+      "_Z13Can_GetBtInfoR9CanBTInfo": {
+        "addr": "0xc8418",
+        "name": "Can_GetBtInfo(CanBTInfo&)",
+        "symbol": "_Z13Can_GetBtInfoR9CanBTInfo",
+        "types": [
+          "void*"
+        ],
+        "return": "unsigned int",
+        "member": false,
+        "inferred_kuna_return": "unsigned int"
+      }
+    },
+    "types": [
+      "void*"
+    ],
+    "return": "unsigned int",
+    "source": "abi/phone_senders.cpp",
+    "output": "evidence/typed-phone-senders/14d0b8.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-phone-senders/batch.assertions",
+    "assertions_sha256": "2296903606623561e1cea5a65d866cf13362d41338a75bb802ff40eef92d0cb2",
+    "output_sha256": "96692ecdf329af465a83c578be91df0fe97e4b01a873ea5d2ad38eb37fbd65f6",
+    "json_output": "evidence/typed-phone-senders/batch.json",
+    "json_sha256": "6e5a66714645833dbd1221a482b8ea0f5711a4db2c4e26d8022c9169a4169f17"
+  },
+  {
+    "addr": "0x14e3d8",
+    "name": "CCanHM_FML::SendPhoneInfo",
+    "symbols": [
+      "_ZN10CCanHM_FML13SendPhoneInfoEv"
+    ],
+    "dependencies": {
+      "_Z12GetTickCountv": {
+        "addr": "0xc8034",
+        "name": "GetTickCount()",
+        "symbol": "_Z12GetTickCountv",
+        "types": [],
+        "return": "unsigned int",
+        "member": false,
+        "inferred_kuna_return": "int4"
+      },
+      "_Z13Can_GetBtInfoR9CanBTInfo": {
+        "addr": "0xc8418",
+        "name": "Can_GetBtInfo(CanBTInfo&)",
+        "symbol": "_Z13Can_GetBtInfoR9CanBTInfo",
+        "types": [
+          "void*"
+        ],
+        "return": "unsigned int",
+        "member": false,
+        "inferred_kuna_return": "unsigned int"
+      }
+    },
+    "types": [
+      "void*"
+    ],
+    "return": "unsigned int",
+    "source": "abi/phone_senders.cpp",
+    "output": "evidence/typed-phone-senders/14e3d8.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-phone-senders/batch.assertions",
+    "assertions_sha256": "2296903606623561e1cea5a65d866cf13362d41338a75bb802ff40eef92d0cb2",
+    "output_sha256": "df1d5e3a96c35dfc6bd813fe54667ab45f75c8c6995cb0a93fa05f6c1c135902",
+    "json_output": "evidence/typed-phone-senders/batch.json",
+    "json_sha256": "6e5a66714645833dbd1221a482b8ea0f5711a4db2c4e26d8022c9169a4169f17"
+  },
+  {
+    "addr": "0x1551cc",
+    "name": "CCanBaicEC180::SendPhoneInfo",
+    "symbols": [
+      "_ZN13CCanBaicEC18013SendPhoneInfoEv"
+    ],
+    "dependencies": {
+      "_Z12GetTickCountv": {
+        "addr": "0xc8034",
+        "name": "GetTickCount()",
+        "symbol": "_Z12GetTickCountv",
+        "types": [],
+        "return": "unsigned int",
+        "member": false,
+        "inferred_kuna_return": "int4"
+      },
+      "_Z13Can_GetBtInfoR9CanBTInfo": {
+        "addr": "0xc8418",
+        "name": "Can_GetBtInfo(CanBTInfo&)",
+        "symbol": "_Z13Can_GetBtInfoR9CanBTInfo",
+        "types": [
+          "void*"
+        ],
+        "return": "unsigned int",
+        "member": false,
+        "inferred_kuna_return": "unsigned int"
+      }
+    },
+    "types": [
+      "void*"
+    ],
+    "return": "unsigned int",
+    "source": "abi/phone_senders.cpp",
+    "output": "evidence/typed-phone-senders/1551cc.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-phone-senders/batch.assertions",
+    "assertions_sha256": "2296903606623561e1cea5a65d866cf13362d41338a75bb802ff40eef92d0cb2",
+    "output_sha256": "ad4a22e8cf12f90e225be252fe4ffe96d29001c02cca4759d878c72b0a8360c2",
+    "json_output": "evidence/typed-phone-senders/batch.json",
+    "json_sha256": "6e5a66714645833dbd1221a482b8ea0f5711a4db2c4e26d8022c9169a4169f17"
+  },
+  {
+    "addr": "0x165648",
+    "name": "CCanToyotaRzc::SendBtInfo",
+    "symbols": [
+      "_ZN13CCanToyotaRzc10SendBtInfoEv"
+    ],
+    "dependencies": {
+      "_Z12GetTickCountv": {
+        "addr": "0xc8034",
+        "name": "GetTickCount()",
+        "symbol": "_Z12GetTickCountv",
+        "types": [],
+        "return": "unsigned int",
+        "member": false,
+        "inferred_kuna_return": "int4"
+      },
+      "_Z13Can_GetBtInfoR9CanBTInfo": {
+        "addr": "0xc8418",
+        "name": "Can_GetBtInfo(CanBTInfo&)",
+        "symbol": "_Z13Can_GetBtInfoR9CanBTInfo",
+        "types": [
+          "void*"
+        ],
+        "return": "unsigned int",
+        "member": false,
+        "inferred_kuna_return": "unsigned int"
+      }
+    },
+    "types": [
+      "void*"
+    ],
+    "return": "unsigned int",
+    "source": "abi/phone_senders.cpp",
+    "output": "evidence/typed-phone-senders/165648.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-phone-senders/batch.assertions",
+    "assertions_sha256": "2296903606623561e1cea5a65d866cf13362d41338a75bb802ff40eef92d0cb2",
+    "output_sha256": "201d625aca9d0db8912a53828274a09fccea51213e97f9c32a0f1de89b88aff1",
+    "json_output": "evidence/typed-phone-senders/batch.json",
+    "json_sha256": "6e5a66714645833dbd1221a482b8ea0f5711a4db2c4e26d8022c9169a4169f17"
+  },
+  {
+    "addr": "0x1689e8",
+    "name": "CCanRenaulKoleos::SendPhoneNo",
+    "symbols": [
+      "_ZN16CCanRenaulKoleos11SendPhoneNoEv"
+    ],
+    "dependencies": {},
+    "types": [
+      "void*"
+    ],
+    "return": "void",
+    "source": "abi/phone_senders.cpp",
+    "output": "evidence/typed-phone-senders/1689e8.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-phone-senders/batch.assertions",
+    "assertions_sha256": "2296903606623561e1cea5a65d866cf13362d41338a75bb802ff40eef92d0cb2",
+    "output_sha256": "a5cfe16f064af2046f59b4199d4d273dbc700972169019dcd239e000322883ac",
+    "json_output": "evidence/typed-phone-senders/batch.json",
+    "json_sha256": "6e5a66714645833dbd1221a482b8ea0f5711a4db2c4e26d8022c9169a4169f17"
+  },
+  {
+    "addr": "0x169cc0",
+    "name": "CCanBenzHz::SendPhoneInfo",
+    "symbols": [
+      "_ZN10CCanBenzHz13SendPhoneInfoEv"
+    ],
+    "dependencies": {
+      "_Z13Can_GetBtInfoR9CanBTInfo": {
+        "addr": "0xc8418",
+        "name": "Can_GetBtInfo(CanBTInfo&)",
+        "symbol": "_Z13Can_GetBtInfoR9CanBTInfo",
+        "types": [
+          "void*"
+        ],
+        "return": "unsigned int",
+        "member": false,
+        "inferred_kuna_return": "unsigned int"
+      }
+    },
+    "types": [
+      "void*"
+    ],
+    "return": "void",
+    "source": "abi/phone_senders.cpp",
+    "output": "evidence/typed-phone-senders/169cc0.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-phone-senders/batch.assertions",
+    "assertions_sha256": "2296903606623561e1cea5a65d866cf13362d41338a75bb802ff40eef92d0cb2",
+    "output_sha256": "a93ea1aa739384f6472c88e5f7e3fb5e8485f16072d13f9c1bc84311912bb471",
+    "json_output": "evidence/typed-phone-senders/batch.json",
+    "json_sha256": "6e5a66714645833dbd1221a482b8ea0f5711a4db2c4e26d8022c9169a4169f17"
+  },
+  {
+    "addr": "0x170d8c",
+    "name": "CCanToyotaWc::SendBtInfo",
+    "symbols": [
+      "_ZN12CCanToyotaWc10SendBtInfoEv"
+    ],
+    "dependencies": {
+      "_Z12GetTickCountv": {
+        "addr": "0xc8034",
+        "name": "GetTickCount()",
+        "symbol": "_Z12GetTickCountv",
+        "types": [],
+        "return": "unsigned int",
+        "member": false,
+        "inferred_kuna_return": "int4"
+      },
+      "_Z13Can_GetBtInfoR9CanBTInfo": {
+        "addr": "0xc8418",
+        "name": "Can_GetBtInfo(CanBTInfo&)",
+        "symbol": "_Z13Can_GetBtInfoR9CanBTInfo",
+        "types": [
+          "void*"
+        ],
+        "return": "unsigned int",
+        "member": false,
+        "inferred_kuna_return": "unsigned int"
+      }
+    },
+    "types": [
+      "void*"
+    ],
+    "return": "unsigned int",
+    "source": "abi/phone_senders.cpp",
+    "output": "evidence/typed-phone-senders/170d8c.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-phone-senders/batch.assertions",
+    "assertions_sha256": "2296903606623561e1cea5a65d866cf13362d41338a75bb802ff40eef92d0cb2",
+    "output_sha256": "89da5f8491e79316254ad625bb3ec0d4e782a0e19c41be82819ee29437a2ba9e",
+    "json_output": "evidence/typed-phone-senders/batch.json",
+    "json_sha256": "6e5a66714645833dbd1221a482b8ea0f5711a4db2c4e26d8022c9169a4169f17"
+  },
+  {
+    "addr": "0x172778",
+    "name": "CCanFordRzc::SendBtInfo",
+    "symbols": [
+      "_ZN11CCanFordRzc10SendBtInfoEv"
+    ],
+    "dependencies": {
+      "_Z12GetTickCountv": {
+        "addr": "0xc8034",
+        "name": "GetTickCount()",
+        "symbol": "_Z12GetTickCountv",
+        "types": [],
+        "return": "unsigned int",
+        "member": false,
+        "inferred_kuna_return": "int4"
+      },
+      "_Z13Can_GetBtInfoR9CanBTInfo": {
+        "addr": "0xc8418",
+        "name": "Can_GetBtInfo(CanBTInfo&)",
+        "symbol": "_Z13Can_GetBtInfoR9CanBTInfo",
+        "types": [
+          "void*"
+        ],
+        "return": "unsigned int",
+        "member": false,
+        "inferred_kuna_return": "unsigned int"
+      }
+    },
+    "types": [
+      "void*"
+    ],
+    "return": "void",
+    "source": "abi/phone_senders.cpp",
+    "output": "evidence/typed-phone-senders/172778.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-phone-senders/batch.assertions",
+    "assertions_sha256": "2296903606623561e1cea5a65d866cf13362d41338a75bb802ff40eef92d0cb2",
+    "output_sha256": "85a1641e10e023d0afbcd4c473bc81bb289ce2d8ff470517c0396b6c22794cf5",
+    "json_output": "evidence/typed-phone-senders/batch.json",
+    "json_sha256": "6e5a66714645833dbd1221a482b8ea0f5711a4db2c4e26d8022c9169a4169f17"
+  },
+  {
+    "addr": "0x17d52c",
+    "name": "CCanHondaWc::SendBtInfo",
+    "symbols": [
+      "_ZN11CCanHondaWc10SendBtInfoEv"
+    ],
+    "dependencies": {
+      "_Z12GetTickCountv": {
+        "addr": "0xc8034",
+        "name": "GetTickCount()",
+        "symbol": "_Z12GetTickCountv",
+        "types": [],
+        "return": "unsigned int",
+        "member": false,
+        "inferred_kuna_return": "int4"
+      },
+      "_Z13Can_GetBtInfoR9CanBTInfo": {
+        "addr": "0xc8418",
+        "name": "Can_GetBtInfo(CanBTInfo&)",
+        "symbol": "_Z13Can_GetBtInfoR9CanBTInfo",
+        "types": [
+          "void*"
+        ],
+        "return": "unsigned int",
+        "member": false,
+        "inferred_kuna_return": "unsigned int"
+      },
+      "_ZNK4CCan13GetCanSubTypeEv": {
+        "addr": "0xc48ca",
+        "name": "CCan::GetCanSubType() const",
+        "symbol": "_ZNK4CCan13GetCanSubTypeEv",
+        "types": [
+          "void*"
+        ],
+        "return": "unsigned int",
+        "member": true,
+        "inferred_kuna_return": "unsigned int"
+      }
+    },
+    "types": [
+      "void*"
+    ],
+    "return": "void",
+    "source": "abi/phone_senders.cpp",
+    "output": "evidence/typed-phone-senders/17d52c.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-phone-senders/batch.assertions",
+    "assertions_sha256": "2296903606623561e1cea5a65d866cf13362d41338a75bb802ff40eef92d0cb2",
+    "output_sha256": "5d3add8fe2f675c6e529191db4edceadc219386d82c938bbed52c43f198a237e",
+    "json_output": "evidence/typed-phone-senders/batch.json",
+    "json_sha256": "6e5a66714645833dbd1221a482b8ea0f5711a4db2c4e26d8022c9169a4169f17"
+  },
+  {
+    "addr": "0x17ea18",
+    "name": "CCanFordWc::SendBtInfo",
+    "symbols": [
+      "_ZN10CCanFordWc10SendBtInfoEv"
+    ],
+    "dependencies": {
+      "_Z12GetTickCountv": {
+        "addr": "0xc8034",
+        "name": "GetTickCount()",
+        "symbol": "_Z12GetTickCountv",
+        "types": [],
+        "return": "unsigned int",
+        "member": false,
+        "inferred_kuna_return": "int4"
+      },
+      "_Z13Can_GetBtInfoR9CanBTInfo": {
+        "addr": "0xc8418",
+        "name": "Can_GetBtInfo(CanBTInfo&)",
+        "symbol": "_Z13Can_GetBtInfoR9CanBTInfo",
+        "types": [
+          "void*"
+        ],
+        "return": "unsigned int",
+        "member": false,
+        "inferred_kuna_return": "unsigned int"
+      }
+    },
+    "types": [
+      "void*"
+    ],
+    "return": "unsigned int",
+    "source": "abi/phone_senders.cpp",
+    "output": "evidence/typed-phone-senders/17ea18.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-phone-senders/batch.assertions",
+    "assertions_sha256": "2296903606623561e1cea5a65d866cf13362d41338a75bb802ff40eef92d0cb2",
+    "output_sha256": "0c004f03570a9b9a1b965383402c8bb10aef58c6613c7ab8f76a93b63ea16ee8",
+    "json_output": "evidence/typed-phone-senders/batch.json",
+    "json_sha256": "6e5a66714645833dbd1221a482b8ea0f5711a4db2c4e26d8022c9169a4169f17"
+  },
+  {
+    "addr": "0x184b30",
+    "name": "CCanBenzWc::SendBtInfo",
+    "symbols": [
+      "_ZN10CCanBenzWc10SendBtInfoEv"
+    ],
+    "dependencies": {
+      "_Z12GetTickCountv": {
+        "addr": "0xc8034",
+        "name": "GetTickCount()",
+        "symbol": "_Z12GetTickCountv",
+        "types": [],
+        "return": "unsigned int",
+        "member": false,
+        "inferred_kuna_return": "int4"
+      },
+      "_Z13Can_GetBtInfoR9CanBTInfo": {
+        "addr": "0xc8418",
+        "name": "Can_GetBtInfo(CanBTInfo&)",
+        "symbol": "_Z13Can_GetBtInfoR9CanBTInfo",
+        "types": [
+          "void*"
+        ],
+        "return": "unsigned int",
+        "member": false,
+        "inferred_kuna_return": "unsigned int"
+      }
+    },
+    "types": [
+      "void*"
+    ],
+    "return": "unsigned int",
+    "source": "abi/phone_senders.cpp",
+    "output": "evidence/typed-phone-senders/184b30.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-phone-senders/batch.assertions",
+    "assertions_sha256": "2296903606623561e1cea5a65d866cf13362d41338a75bb802ff40eef92d0cb2",
+    "output_sha256": "eba8e7ca3b26be2fd509dbd40ffa2576307dab2ca5972383f11941949338401b",
+    "json_output": "evidence/typed-phone-senders/batch.json",
+    "json_sha256": "6e5a66714645833dbd1221a482b8ea0f5711a4db2c4e26d8022c9169a4169f17"
+  },
+  {
+    "addr": "0x187ff0",
+    "name": "CCanCcH6Wc::SendBtInfo",
+    "symbols": [
+      "_ZN10CCanCcH6Wc10SendBtInfoEv"
+    ],
+    "dependencies": {
+      "_Z12GetTickCountv": {
+        "addr": "0xc8034",
+        "name": "GetTickCount()",
+        "symbol": "_Z12GetTickCountv",
+        "types": [],
+        "return": "unsigned int",
+        "member": false,
+        "inferred_kuna_return": "int4"
+      },
+      "_Z13Can_GetBtInfoR9CanBTInfo": {
+        "addr": "0xc8418",
+        "name": "Can_GetBtInfo(CanBTInfo&)",
+        "symbol": "_Z13Can_GetBtInfoR9CanBTInfo",
+        "types": [
+          "void*"
+        ],
+        "return": "unsigned int",
+        "member": false,
+        "inferred_kuna_return": "unsigned int"
+      }
+    },
+    "types": [
+      "void*"
+    ],
+    "return": "unsigned int",
+    "source": "abi/phone_senders.cpp",
+    "output": "evidence/typed-phone-senders/187ff0.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-phone-senders/batch.assertions",
+    "assertions_sha256": "2296903606623561e1cea5a65d866cf13362d41338a75bb802ff40eef92d0cb2",
+    "output_sha256": "fe7b1aa0a94fca0420f99daffffb7b0f633dd6a9c6515ef2505239a10fdc363c",
+    "json_output": "evidence/typed-phone-senders/batch.json",
+    "json_sha256": "6e5a66714645833dbd1221a482b8ea0f5711a4db2c4e26d8022c9169a4169f17"
+  },
+  {
+    "addr": "0x18cee4",
+    "name": "CCanBaoJunWc::SendBtInfo",
+    "symbols": [
+      "_ZN12CCanBaoJunWc10SendBtInfoEv"
+    ],
+    "dependencies": {
+      "_Z12GetTickCountv": {
+        "addr": "0xc8034",
+        "name": "GetTickCount()",
+        "symbol": "_Z12GetTickCountv",
+        "types": [],
+        "return": "unsigned int",
+        "member": false,
+        "inferred_kuna_return": "int4"
+      },
+      "_Z13Can_GetBtInfoR9CanBTInfo": {
+        "addr": "0xc8418",
+        "name": "Can_GetBtInfo(CanBTInfo&)",
+        "symbol": "_Z13Can_GetBtInfoR9CanBTInfo",
+        "types": [
+          "void*"
+        ],
+        "return": "unsigned int",
+        "member": false,
+        "inferred_kuna_return": "unsigned int"
+      }
+    },
+    "types": [
+      "void*"
+    ],
+    "return": "unsigned int",
+    "source": "abi/phone_senders.cpp",
+    "output": "evidence/typed-phone-senders/18cee4.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-phone-senders/batch.assertions",
+    "assertions_sha256": "2296903606623561e1cea5a65d866cf13362d41338a75bb802ff40eef92d0cb2",
+    "output_sha256": "bc2da9f4acd3d56425f2827478f437c00267bfc49217db304418baa8bddfb3a2",
+    "json_output": "evidence/typed-phone-senders/batch.json",
+    "json_sha256": "6e5a66714645833dbd1221a482b8ea0f5711a4db2c4e26d8022c9169a4169f17"
+  },
+  {
+    "addr": "0x1906e0",
+    "name": "CCanFordMondeo2013Wc::SendBtInfo",
+    "symbols": [
+      "_ZN20CCanFordMondeo2013Wc10SendBtInfoEv"
+    ],
+    "dependencies": {
+      "_Z12GetTickCountv": {
+        "addr": "0xc8034",
+        "name": "GetTickCount()",
+        "symbol": "_Z12GetTickCountv",
+        "types": [],
+        "return": "unsigned int",
+        "member": false,
+        "inferred_kuna_return": "int4"
+      },
+      "_Z13Can_GetBtInfoR9CanBTInfo": {
+        "addr": "0xc8418",
+        "name": "Can_GetBtInfo(CanBTInfo&)",
+        "symbol": "_Z13Can_GetBtInfoR9CanBTInfo",
+        "types": [
+          "void*"
+        ],
+        "return": "unsigned int",
+        "member": false,
+        "inferred_kuna_return": "unsigned int"
+      }
+    },
+    "types": [
+      "void*"
+    ],
+    "return": "unsigned int",
+    "source": "abi/phone_senders.cpp",
+    "output": "evidence/typed-phone-senders/1906e0.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-phone-senders/batch.assertions",
+    "assertions_sha256": "2296903606623561e1cea5a65d866cf13362d41338a75bb802ff40eef92d0cb2",
+    "output_sha256": "ddcb04aab10c0be35a0fa66cb9ad115593ad1d808331ad87de62330dc0168e3d",
+    "json_output": "evidence/typed-phone-senders/batch.json",
+    "json_sha256": "6e5a66714645833dbd1221a482b8ea0f5711a4db2c4e26d8022c9169a4169f17"
+  },
+  {
+    "addr": "0x19a260",
+    "name": "CCanBydS_Od::SendPhoneInfo",
+    "symbols": [
+      "_ZN11CCanBydS_Od13SendPhoneInfoEv"
+    ],
+    "dependencies": {
+      "_Z13Can_GetBtInfoR9CanBTInfo": {
+        "addr": "0xc8418",
+        "name": "Can_GetBtInfo(CanBTInfo&)",
+        "symbol": "_Z13Can_GetBtInfoR9CanBTInfo",
+        "types": [
+          "void*"
+        ],
+        "return": "unsigned int",
+        "member": false,
+        "inferred_kuna_return": "unsigned int"
+      }
+    },
+    "types": [
+      "void*"
+    ],
+    "return": "void",
+    "source": "abi/phone_senders.cpp",
+    "output": "evidence/typed-phone-senders/19a260.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-phone-senders/batch.assertions",
+    "assertions_sha256": "2296903606623561e1cea5a65d866cf13362d41338a75bb802ff40eef92d0cb2",
+    "output_sha256": "bb0ccadc20e324d95edd74a7d47bdd73cacdf01c6a2e47955588361835461732",
+    "json_output": "evidence/typed-phone-senders/batch.json",
+    "json_sha256": "6e5a66714645833dbd1221a482b8ea0f5711a4db2c4e26d8022c9169a4169f17"
+  },
+  {
+    "addr": "0x19b0a0",
+    "name": "CCanBencRzc::SendPhoneInfo",
+    "symbols": [
+      "_ZN11CCanBencRzc13SendPhoneInfoEv"
+    ],
+    "dependencies": {
+      "_Z12GetTickCountv": {
+        "addr": "0xc8034",
+        "name": "GetTickCount()",
+        "symbol": "_Z12GetTickCountv",
+        "types": [],
+        "return": "unsigned int",
+        "member": false,
+        "inferred_kuna_return": "int4"
+      },
+      "_Z13Can_GetBtInfoR9CanBTInfo": {
+        "addr": "0xc8418",
+        "name": "Can_GetBtInfo(CanBTInfo&)",
+        "symbol": "_Z13Can_GetBtInfoR9CanBTInfo",
+        "types": [
+          "void*"
+        ],
+        "return": "unsigned int",
+        "member": false,
+        "inferred_kuna_return": "unsigned int"
+      }
+    },
+    "types": [
+      "void*"
+    ],
+    "return": "unsigned int",
+    "source": "abi/phone_senders.cpp",
+    "output": "evidence/typed-phone-senders/19b0a0.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-phone-senders/batch.assertions",
+    "assertions_sha256": "2296903606623561e1cea5a65d866cf13362d41338a75bb802ff40eef92d0cb2",
+    "output_sha256": "8f4e6416f8321a891950d25b4ba2e653f747c22bb31591fc37caa2cf43969c89",
+    "json_output": "evidence/typed-phone-senders/batch.json",
+    "json_sha256": "6e5a66714645833dbd1221a482b8ea0f5711a4db2c4e26d8022c9169a4169f17"
+  },
+  {
+    "addr": "0x19c738",
+    "name": "CCanRenaultWc::SendBtInfo",
+    "symbols": [
+      "_ZN13CCanRenaultWc10SendBtInfoEv"
+    ],
+    "dependencies": {
+      "_Z12GetTickCountv": {
+        "addr": "0xc8034",
+        "name": "GetTickCount()",
+        "symbol": "_Z12GetTickCountv",
+        "types": [],
+        "return": "unsigned int",
+        "member": false,
+        "inferred_kuna_return": "int4"
+      },
+      "_Z13Can_GetBtInfoR9CanBTInfo": {
+        "addr": "0xc8418",
+        "name": "Can_GetBtInfo(CanBTInfo&)",
+        "symbol": "_Z13Can_GetBtInfoR9CanBTInfo",
+        "types": [
+          "void*"
+        ],
+        "return": "unsigned int",
+        "member": false,
+        "inferred_kuna_return": "unsigned int"
+      }
+    },
+    "types": [
+      "void*"
+    ],
+    "return": "unsigned int",
+    "source": "abi/phone_senders.cpp",
+    "output": "evidence/typed-phone-senders/19c738.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-phone-senders/batch.assertions",
+    "assertions_sha256": "2296903606623561e1cea5a65d866cf13362d41338a75bb802ff40eef92d0cb2",
+    "output_sha256": "81927b0adc34c3c0e107b13172b45536ddf140f1ae71fb0df1516be9fed3d4a0",
+    "json_output": "evidence/typed-phone-senders/batch.json",
+    "json_sha256": "6e5a66714645833dbd1221a482b8ea0f5711a4db2c4e26d8022c9169a4169f17"
+  },
+  {
+    "addr": "0x1a90e4",
+    "name": "CCanFlatRzc::SendBtInfo",
+    "symbols": [
+      "_ZN11CCanFlatRzc10SendBtInfoEv"
+    ],
+    "dependencies": {
+      "_Z12GetTickCountv": {
+        "addr": "0xc8034",
+        "name": "GetTickCount()",
+        "symbol": "_Z12GetTickCountv",
+        "types": [],
+        "return": "unsigned int",
+        "member": false,
+        "inferred_kuna_return": "int4"
+      },
+      "_Z13Can_GetBtInfoR9CanBTInfo": {
+        "addr": "0xc8418",
+        "name": "Can_GetBtInfo(CanBTInfo&)",
+        "symbol": "_Z13Can_GetBtInfoR9CanBTInfo",
+        "types": [
+          "void*"
+        ],
+        "return": "unsigned int",
+        "member": false,
+        "inferred_kuna_return": "unsigned int"
+      }
+    },
+    "types": [
+      "void*"
+    ],
+    "return": "void",
+    "source": "abi/phone_senders.cpp",
+    "output": "evidence/typed-phone-senders/1a90e4.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-phone-senders/batch.assertions",
+    "assertions_sha256": "2296903606623561e1cea5a65d866cf13362d41338a75bb802ff40eef92d0cb2",
+    "output_sha256": "23167f9cd6d1af0a2c6d468886fa99f2f0d65050d84de2bd9d87a6a537b89597",
+    "json_output": "evidence/typed-phone-senders/batch.json",
+    "json_sha256": "6e5a66714645833dbd1221a482b8ea0f5711a4db2c4e26d8022c9169a4169f17"
+  },
+  {
+    "addr": "0x1b24fc",
+    "name": "CCanAccord_Bnr::SendPhoneInfo",
+    "symbols": [
+      "_ZN14CCanAccord_Bnr13SendPhoneInfoEv"
+    ],
+    "dependencies": {
+      "_ZN4CCan10IsDevExistEi": {
+        "addr": "0xc48b2",
+        "name": "CCan::IsDevExist(int)",
+        "symbol": "_ZN4CCan10IsDevExistEi",
+        "types": [
+          "void*",
+          "int"
+        ],
+        "return": "unsigned int",
+        "member": true,
+        "inferred_kuna_return": "unsigned int"
+      }
+    },
+    "types": [
+      "void*"
+    ],
+    "return": "unsigned int",
+    "source": "abi/phone_senders.cpp",
+    "output": "evidence/typed-phone-senders/1b24fc.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-phone-senders/batch.assertions",
+    "assertions_sha256": "2296903606623561e1cea5a65d866cf13362d41338a75bb802ff40eef92d0cb2",
+    "output_sha256": "c8b5a92c26e8adb413b8257963b49a5b27e311fe971f8055e7e5fd4bcc7cef6a",
+    "json_output": "evidence/typed-phone-senders/batch.json",
+    "json_sha256": "6e5a66714645833dbd1221a482b8ea0f5711a4db2c4e26d8022c9169a4169f17"
+  },
+  {
+    "addr": "0x1b26cc",
+    "name": "CCanAccord_Bnr::SendPhoneNo",
+    "symbols": [
+      "_ZN14CCanAccord_Bnr11SendPhoneNoEv"
+    ],
+    "dependencies": {},
+    "types": [
+      "void*"
+    ],
+    "return": "void",
+    "source": "abi/phone_senders.cpp",
+    "output": "evidence/typed-phone-senders/1b26cc.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-phone-senders/batch.assertions",
+    "assertions_sha256": "2296903606623561e1cea5a65d866cf13362d41338a75bb802ff40eef92d0cb2",
+    "output_sha256": "f784bea0a11d319877870406232f127442290df6451f707560d3f99c556350c2",
+    "json_output": "evidence/typed-phone-senders/batch.json",
+    "json_sha256": "6e5a66714645833dbd1221a482b8ea0f5711a4db2c4e26d8022c9169a4169f17"
+  },
+  {
+    "addr": "0x1b34d4",
+    "name": "CCanMzdHc::SendPhoneInfo",
+    "symbols": [
+      "_ZN9CCanMzdHc13SendPhoneInfoEv"
+    ],
+    "dependencies": {
+      "_Z13Can_GetBtInfoR9CanBTInfo": {
+        "addr": "0xc8418",
+        "name": "Can_GetBtInfo(CanBTInfo&)",
+        "symbol": "_Z13Can_GetBtInfoR9CanBTInfo",
+        "types": [
+          "void*"
+        ],
+        "return": "unsigned int",
+        "member": false,
+        "inferred_kuna_return": "unsigned int"
+      }
+    },
+    "types": [
+      "void*"
+    ],
+    "return": "void",
+    "source": "abi/phone_senders.cpp",
+    "output": "evidence/typed-phone-senders/1b34d4.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-phone-senders/batch.assertions",
+    "assertions_sha256": "2296903606623561e1cea5a65d866cf13362d41338a75bb802ff40eef92d0cb2",
+    "output_sha256": "98c68b86282dbda7896744ebda0be15357b7c9eed94a427c3ddd3ae33a243453",
+    "json_output": "evidence/typed-phone-senders/batch.json",
+    "json_sha256": "6e5a66714645833dbd1221a482b8ea0f5711a4db2c4e26d8022c9169a4169f17"
+  },
+  {
+    "addr": "0x1b87e8",
+    "name": "CCanSubuarXp::SendPhoneNo",
+    "symbols": [
+      "_ZN12CCanSubuarXp11SendPhoneNoEv"
+    ],
+    "dependencies": {},
+    "types": [
+      "void*"
+    ],
+    "return": "void",
+    "source": "abi/phone_senders.cpp",
+    "output": "evidence/typed-phone-senders/1b87e8.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-phone-senders/batch.assertions",
+    "assertions_sha256": "2296903606623561e1cea5a65d866cf13362d41338a75bb802ff40eef92d0cb2",
+    "output_sha256": "694466d660485982bd5d7591881c2ebf6a5fb8314a777541412ee18b26c4b482",
+    "json_output": "evidence/typed-phone-senders/batch.json",
+    "json_sha256": "6e5a66714645833dbd1221a482b8ea0f5711a4db2c4e26d8022c9169a4169f17"
+  },
+  {
+    "addr": "0x1bda44",
+    "name": "CCanAudiRzc::SendPhoneInfo",
+    "symbols": [
+      "_ZN11CCanAudiRzc13SendPhoneInfoEv"
+    ],
+    "dependencies": {
+      "_Z12GetTickCountv": {
+        "addr": "0xc8034",
+        "name": "GetTickCount()",
+        "symbol": "_Z12GetTickCountv",
+        "types": [],
+        "return": "unsigned int",
+        "member": false,
+        "inferred_kuna_return": "int4"
+      },
+      "_Z13Can_GetBtInfoR9CanBTInfo": {
+        "addr": "0xc8418",
+        "name": "Can_GetBtInfo(CanBTInfo&)",
+        "symbol": "_Z13Can_GetBtInfoR9CanBTInfo",
+        "types": [
+          "void*"
+        ],
+        "return": "unsigned int",
+        "member": false,
+        "inferred_kuna_return": "unsigned int"
+      }
+    },
+    "types": [
+      "void*"
+    ],
+    "return": "unsigned int",
+    "source": "abi/phone_senders.cpp",
+    "output": "evidence/typed-phone-senders/1bda44.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-phone-senders/batch.assertions",
+    "assertions_sha256": "2296903606623561e1cea5a65d866cf13362d41338a75bb802ff40eef92d0cb2",
+    "output_sha256": "bfe7858efe8b140348179193156c9061c2ec7b31f02f6e4e7ea0bab55593134d",
+    "json_output": "evidence/typed-phone-senders/batch.json",
+    "json_sha256": "6e5a66714645833dbd1221a482b8ea0f5711a4db2c4e26d8022c9169a4169f17"
+  },
+  {
+    "addr": "0x1c4298",
+    "name": "CCanBmwRzc::SendPhoneInfo",
+    "symbols": [
+      "_ZN10CCanBmwRzc13SendPhoneInfoEv"
+    ],
+    "dependencies": {
+      "_Z12GetTickCountv": {
+        "addr": "0xc8034",
+        "name": "GetTickCount()",
+        "symbol": "_Z12GetTickCountv",
+        "types": [],
+        "return": "unsigned int",
+        "member": false,
+        "inferred_kuna_return": "int4"
+      },
+      "_Z13Can_GetBtInfoR9CanBTInfo": {
+        "addr": "0xc8418",
+        "name": "Can_GetBtInfo(CanBTInfo&)",
+        "symbol": "_Z13Can_GetBtInfoR9CanBTInfo",
+        "types": [
+          "void*"
+        ],
+        "return": "unsigned int",
+        "member": false,
+        "inferred_kuna_return": "unsigned int"
+      }
+    },
+    "types": [
+      "void*"
+    ],
+    "return": "unsigned int",
+    "source": "abi/phone_senders.cpp",
+    "output": "evidence/typed-phone-senders/1c4298.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-phone-senders/batch.assertions",
+    "assertions_sha256": "2296903606623561e1cea5a65d866cf13362d41338a75bb802ff40eef92d0cb2",
+    "output_sha256": "9f18a77e672454ab7c017e5e55133b386715db3c179ecd2b64401f5809827d81",
+    "json_output": "evidence/typed-phone-senders/batch.json",
+    "json_sha256": "6e5a66714645833dbd1221a482b8ea0f5711a4db2c4e26d8022c9169a4169f17"
+  },
+  {
+    "addr": "0x1c57d0",
+    "name": "CCanSubuarRzc::SendPhoneName",
+    "symbols": [
+      "_ZN13CCanSubuarRzc13SendPhoneNameEv"
+    ],
+    "dependencies": {
+      "_Z6ucslenPKt": {
+        "addr": "0xc8098",
+        "name": "ucslen(unsigned short const*)",
+        "symbol": "_Z6ucslenPKt",
+        "types": [
+          "unsigned short const*"
+        ],
+        "return": "unsigned int",
+        "member": false,
+        "inferred_kuna_return": "int4"
+      }
+    },
+    "types": [
+      "void*"
+    ],
+    "return": "void",
+    "source": "abi/phone_senders.cpp",
+    "output": "evidence/typed-phone-senders/1c57d0.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-phone-senders/batch.assertions",
+    "assertions_sha256": "2296903606623561e1cea5a65d866cf13362d41338a75bb802ff40eef92d0cb2",
+    "output_sha256": "aa3e66d74a1e2e27ef2248dfd81e19f7dbe90feaacdebb6e2364db643d27012f",
+    "json_output": "evidence/typed-phone-senders/batch.json",
+    "json_sha256": "6e5a66714645833dbd1221a482b8ea0f5711a4db2c4e26d8022c9169a4169f17"
+  },
+  {
+    "addr": "0x1c5860",
+    "name": "CCanSubuarRzc::SendPhoneNo",
+    "symbols": [
+      "_ZN13CCanSubuarRzc11SendPhoneNoEv"
+    ],
+    "dependencies": {
+      "_Z12GetTickCountv": {
+        "addr": "0xc8034",
+        "name": "GetTickCount()",
+        "symbol": "_Z12GetTickCountv",
+        "types": [],
+        "return": "unsigned int",
+        "member": false,
+        "inferred_kuna_return": "int4"
+      },
+      "_ZN13CCanSubuarRzc13SendPhoneNameEv": {
+        "addr": "0x1c57d0",
+        "name": "CCanSubuarRzc::SendPhoneName()",
+        "symbol": "_ZN13CCanSubuarRzc13SendPhoneNameEv",
+        "types": [
+          "void*"
+        ],
+        "return": "void",
+        "member": true,
+        "inferred_kuna_return": "void"
+      },
+      "_ZN4CCan9GetBtInfoEv": {
+        "addr": "0xc4f9c",
+        "name": "CCan::GetBtInfo()",
+        "symbol": "_ZN4CCan9GetBtInfoEv",
+        "types": [
+          "void*"
+        ],
+        "return": "unsigned int",
+        "member": true,
+        "inferred_kuna_return": "unsigned int"
+      }
+    },
+    "types": [
+      "void*"
+    ],
+    "return": "void",
+    "source": "abi/phone_senders.cpp",
+    "output": "evidence/typed-phone-senders/1c5860.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-phone-senders/batch.assertions",
+    "assertions_sha256": "2296903606623561e1cea5a65d866cf13362d41338a75bb802ff40eef92d0cb2",
+    "output_sha256": "0f47eed6d0831d1d3bad86056b1ebb4494b0e7e478008e60531ae73bcfab4b8b",
+    "json_output": "evidence/typed-phone-senders/batch.json",
+    "json_sha256": "6e5a66714645833dbd1221a482b8ea0f5711a4db2c4e26d8022c9169a4169f17"
+  },
+  {
+    "addr": "0x1dff98",
+    "name": "CCanFordRp3Xp::SendPhoneInfo",
+    "symbols": [
+      "_ZN13CCanFordRp3Xp13SendPhoneInfoEv"
+    ],
+    "dependencies": {
+      "_Z12GetTickCountv": {
+        "addr": "0xc8034",
+        "name": "GetTickCount()",
+        "symbol": "_Z12GetTickCountv",
+        "types": [],
+        "return": "unsigned int",
+        "member": false,
+        "inferred_kuna_return": "int4"
+      },
+      "_Z13Can_GetBtInfoR9CanBTInfo": {
+        "addr": "0xc8418",
+        "name": "Can_GetBtInfo(CanBTInfo&)",
+        "symbol": "_Z13Can_GetBtInfoR9CanBTInfo",
+        "types": [
+          "void*"
+        ],
+        "return": "unsigned int",
+        "member": false,
+        "inferred_kuna_return": "unsigned int"
+      }
+    },
+    "types": [
+      "void*"
+    ],
+    "return": "unsigned int",
+    "source": "abi/phone_senders.cpp",
+    "output": "evidence/typed-phone-senders/1dff98.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-phone-senders/batch.assertions",
+    "assertions_sha256": "2296903606623561e1cea5a65d866cf13362d41338a75bb802ff40eef92d0cb2",
+    "output_sha256": "2e3d93fde5bf80aba55aba29a30bfa699be887ee80c55147bdf77fe3d33312a7",
+    "json_output": "evidence/typed-phone-senders/batch.json",
+    "json_sha256": "6e5a66714645833dbd1221a482b8ea0f5711a4db2c4e26d8022c9169a4169f17"
+  },
+  {
+    "addr": "0x1e4a3c",
+    "name": "CCanBenzVitoLz::SendPhoneInfo",
+    "symbols": [
+      "_ZN14CCanBenzVitoLz13SendPhoneInfoEv"
+    ],
+    "dependencies": {
+      "_Z13Can_GetBtInfoR9CanBTInfo": {
+        "addr": "0xc8418",
+        "name": "Can_GetBtInfo(CanBTInfo&)",
+        "symbol": "_Z13Can_GetBtInfoR9CanBTInfo",
+        "types": [
+          "void*"
+        ],
+        "return": "unsigned int",
+        "member": false,
+        "inferred_kuna_return": "unsigned int"
+      }
+    },
+    "types": [
+      "void*"
+    ],
+    "return": "void",
+    "source": "abi/phone_senders.cpp",
+    "output": "evidence/typed-phone-senders/1e4a3c.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-phone-senders/batch.assertions",
+    "assertions_sha256": "2296903606623561e1cea5a65d866cf13362d41338a75bb802ff40eef92d0cb2",
+    "output_sha256": "f6d28e2ef87584cc32909ea66438fca973addfa7c9e2cce7ad94f0c73c8403d3",
+    "json_output": "evidence/typed-phone-senders/batch.json",
+    "json_sha256": "6e5a66714645833dbd1221a482b8ea0f5711a4db2c4e26d8022c9169a4169f17"
+  },
+  {
+    "addr": "0x1e7380",
+    "name": "CCanBaicEleOd::SendPhoneInfo",
+    "symbols": [
+      "_ZN13CCanBaicEleOd13SendPhoneInfoEv"
+    ],
+    "dependencies": {
+      "_Z12GetTickCountv": {
+        "addr": "0xc8034",
+        "name": "GetTickCount()",
+        "symbol": "_Z12GetTickCountv",
+        "types": [],
+        "return": "unsigned int",
+        "member": false,
+        "inferred_kuna_return": "int4"
+      },
+      "_Z13Can_GetBtInfoR9CanBTInfo": {
+        "addr": "0xc8418",
+        "name": "Can_GetBtInfo(CanBTInfo&)",
+        "symbol": "_Z13Can_GetBtInfoR9CanBTInfo",
+        "types": [
+          "void*"
+        ],
+        "return": "unsigned int",
+        "member": false,
+        "inferred_kuna_return": "unsigned int"
+      }
+    },
+    "types": [
+      "void*"
+    ],
+    "return": "unsigned int",
+    "source": "abi/phone_senders.cpp",
+    "output": "evidence/typed-phone-senders/1e7380.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-phone-senders/batch.assertions",
+    "assertions_sha256": "2296903606623561e1cea5a65d866cf13362d41338a75bb802ff40eef92d0cb2",
+    "output_sha256": "2520810647bfc80041a5460897adef4b576fd7b20905ff050d3aaef54c2ae046",
+    "json_output": "evidence/typed-phone-senders/batch.json",
+    "json_sha256": "6e5a66714645833dbd1221a482b8ea0f5711a4db2c4e26d8022c9169a4169f17"
+  },
+  {
+    "addr": "0x1f2adc",
+    "name": "CCanToyotaTs::SendPhoneNo",
+    "symbols": [
+      "_ZN12CCanToyotaTs11SendPhoneNoEv"
+    ],
+    "dependencies": {},
+    "types": [
+      "void*"
+    ],
+    "return": "void",
+    "source": "abi/phone_senders.cpp",
+    "output": "evidence/typed-phone-senders/1f2adc.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-phone-senders/batch.assertions",
+    "assertions_sha256": "2296903606623561e1cea5a65d866cf13362d41338a75bb802ff40eef92d0cb2",
+    "output_sha256": "a951cf40717e19f982e9ce630cb11b1376c08f5aba168b9dd48f54858dfdec34",
+    "json_output": "evidence/typed-phone-senders/batch.json",
+    "json_sha256": "6e5a66714645833dbd1221a482b8ea0f5711a4db2c4e26d8022c9169a4169f17"
+  },
+  {
+    "addr": "0x1f2b4c",
+    "name": "CCanToyotaTs::SendPhoneName",
+    "symbols": [
+      "_ZN12CCanToyotaTs13SendPhoneNameEv"
+    ],
+    "dependencies": {
+      "_Z6ucslenPKt": {
+        "addr": "0xc8098",
+        "name": "ucslen(unsigned short const*)",
+        "symbol": "_Z6ucslenPKt",
+        "types": [
+          "unsigned short const*"
+        ],
+        "return": "unsigned int",
+        "member": false,
+        "inferred_kuna_return": "int4"
+      }
+    },
+    "types": [
+      "void*"
+    ],
+    "return": "void",
+    "source": "abi/phone_senders.cpp",
+    "output": "evidence/typed-phone-senders/1f2b4c.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-phone-senders/batch.assertions",
+    "assertions_sha256": "2296903606623561e1cea5a65d866cf13362d41338a75bb802ff40eef92d0cb2",
+    "output_sha256": "0ee9f18347df184ca9b1c5d5893eb14d90a4de3eb1c45356e0e3e2ed111c7c0c",
+    "json_output": "evidence/typed-phone-senders/batch.json",
+    "json_sha256": "6e5a66714645833dbd1221a482b8ea0f5711a4db2c4e26d8022c9169a4169f17"
+  }
+]

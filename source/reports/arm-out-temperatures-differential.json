@@ -1,0 +1,27 @@
+{
+  "functions": 29,
+  "cases_per_function": 131072,
+  "repeats": 3,
+  "comparisons": 11403264,
+  "recording_dependencies": 1,
+  "reference_call_sites": 2,
+  "globals": 0,
+  "returncode": 0,
+  "stdout": "PASS: outside temperature packets, ranges, signedness, log values, callbacks and object writes match original ARM\n",
+  "stderr": "",
+  "source_sha256": {
+    "../libcan59.so": "2b2b7f57833299ce909706a4e23549bcfe0f1d106ef3204243a0fc4098e45a84",
+    "../reverse-engineering/recovered/index.json": "7852b78f9e76af7d9d7b2dcdf6b82eb92a8d782e9da8106342f30c7caeda02ac",
+    "../reverse-engineering/scripts/inventory.py": "3e0d6f0f5af8b921d15ee902aed0e13ceb7c4ff3965ee3f6407729552b6c0240",
+    "abi/out_temperatures.cpp": "23da8d19592b76bf3d625e659886675d0394b8a950b8f9a73ad98cb47b4e952f",
+    "include/can59/abi/OutTemperatures.hpp": "cb41c8f8de473024b4ff40c9df71874be0421021de18778e6abf0934cdc77d76",
+    "reports/out-temperatures-dependencies.json": "cd4c0cc6292450f8c8117662881c7a41781f56b42ceaded2e97800b3c7bcd83f",
+    "reports/out-temperatures-globals.json": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+    "reports/out-temperatures.json": "d08e64321d35c4914894d58fd19ee4e69cddfe16d20dfa979df9a5cd20efaaea",
+    "tests/support/legacy_symbols.hpp": "122fbb4a0acb8908e20ddf59b02134c6052b84bb9962091f1faf5e5e34926f76",
+    "tools/test_out_temperatures_arm.py": "52adc507a7f1d921ef14e655188d501e178fb2e3c066106890902220489671f6",
+    "tools/test_provenance.py": "a3f50e9681685ddcbec00b70afe27d0838b5a59346caf37f287c621e5e9a9ebb",
+    "tools/toolchain.py": "ea525fa4ab4b06c3fc3c2c41c3f3ca70de20e403104288cc658a43c309c50120"
+  },
+  "scope": "29 packet decoders. All 65536 two-byte payloads are exercised twice; three-byte messages use both unit-flag values. Single-byte and byte-11 values cover all 256 encodings with object-state contexts. Calls repeat twice then toggle the sign or unit byte. Compare factory-sized guarded objects, all 128 guarded input bytes, log argument values and ordered update callbacks. No actual hardware effects."
+}

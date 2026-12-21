@@ -1,0 +1,352 @@
+{
+  "executed_test": "tools/test_golf_base_xp_profile_integrated_arm.py",
+  "pipelines": 37,
+  "decoder_functions": 9,
+  "getter_functions": 34,
+  "cases_per_pipeline": 8192,
+  "repeats": 3,
+  "comparisons": 909312,
+  "returncode": 0,
+  "stdout": "PASS: thirty-seven GolfBaseXp/GolfBase packet-to-JNI paths, selectors, floating values, complete arrays, cache and memory effects match original ARM\n",
+  "stderr": "",
+  "source_sha256": {
+    "../libcan59.so": "2b2b7f57833299ce909706a4e23549bcfe0f1d106ef3204243a0fc4098e45a84",
+    "../reverse-engineering/recovered/index.json": "7852b78f9e76af7d9d7b2dcdf6b82eb92a8d782e9da8106342f30c7caeda02ac",
+    "../reverse-engineering/scripts/inventory.py": "3e0d6f0f5af8b921d15ee902aed0e13ceb7c4ff3965ee3f6407729552b6c0240",
+    "abi/golf_base_profile.cpp": "ade814fb5d12fa140daedeaf79c842ae23894d07b2d600c1bf69a28847178258",
+    "abi/golf_base_xp_profile.cpp": "319649d977e71ab1a78eb580c435a3b615c9fc8a3b1f6e538de0fb694e7e2025",
+    "abi/golf_getters.cpp": "979e0b243553a0db67fde96a417974fe9a9b6be0e47b2285bf90be6c85abcd77",
+    "abi/jni_getters.cpp": "6e134e1f0cde98d0fa1bc9f7d367a5caafe1bd2acb210ce406d4c28bffc5a8c6",
+    "abi/magoten_getters.cpp": "565c2727d508e7d0dd0f6c072ad1f65c683af06c126963b9505890ca220ddc90",
+    "abi/startup.cpp": "1284cf0ebadb99a1d22e6a639fa2bd4d45def1aa74c2c1625ba460d0afe6040e",
+    "include/can59/abi/CJNIHandler.hpp": "5c9b6bb321f2d66baffd604324d84762da9e855e93782413e56639defcded60a",
+    "include/can59/abi/GolfBaseProfile.hpp": "43ce63bbf42844d7f9f61070609cafe8d8a2ce928b2e1e52e5c09632fc25e1f9",
+    "include/can59/abi/GolfBaseXpProfile.hpp": "48a07ebffcdb75f809c2015d4324fa56266341971161e9f54b6fddbd378a640f",
+    "include/can59/abi/GolfGetters.hpp": "61f327ac1a98ddef5a8fac27e07087e11a5f264c54f6f04e2b686c74f8bac083",
+    "include/can59/abi/GolfWcProfile.hpp": "7a636e0ce3a4402783b0a249a780f3474b68f1849ed56dd14691374a591cceab",
+    "include/can59/abi/JniGetters.hpp": "d81b0f2ba63013e3c6622797d73fe091b9dd74b6717e8d16e1d1f0f3daf8ffec",
+    "include/can59/abi/JniMethods.hpp": "42386520b6988c5110c9860fd6a3d1c7473f1437de06e022187a23c3f6dd358f",
+    "include/can59/abi/MagotenGetters.hpp": "2fc1d45866b79b441a54bc98b572b6c8c69d6eaa0f54af6b11170bcc84376c6e",
+    "include/can59/abi/Runtime.hpp": "719a0450b0e628272a36245d42b4b7172c44432c88837d0c9594e49dff26ac1f",
+    "reports/factory.json": "b763fe0802d2842bb6da0242eb9a3c5c74592360bed5a9edebcffdd6c749f7f0",
+    "reports/golf-base-profile.json": "1a83f9fdb464dbb880e660bc60736cc9a2c71c8a6ded8e42747eb2c9c2016fda",
+    "reports/golf-base-xp-pipeline-map.json": "b181c4f2c585af0b226c5742b9719e89dc0eff3f51913ac02fe884234679f497",
+    "reports/golf-base-xp-profile.json": "0c635ecf3978d187a0c217e770163bcd031cae54b61b8ee5c659458d4f2a23cd",
+    "reports/golf-getters.json": "33b9a39fee8c9591b66132e34d268a5ec63da4b2eee373cb74bca1f0c2718d41",
+    "reports/jni-getters.json": "6c7f6d3f539bcba82aed47151adb345fa6bb3c3afdb97e631dd7395d6cefbe6d",
+    "reports/magoten-getters.json": "762a2cd294c3cdc43c7930fb4811006fa837b9f8b85b1c01a64f0c13d600f15e",
+    "tests/support/legacy_symbols.hpp": "122fbb4a0acb8908e20ddf59b02134c6052b84bb9962091f1faf5e5e34926f76",
+    "tools/test_golf_base_xp_profile_integrated_arm.py": "2028224d42a6cae776503e6049819003acc95313277c7068209a79872eee44a2",
+    "tools/test_golf_getters_arm.py": "119a0e0ecd917c01bcf88fb840c73083429696e48c3a90896878725fe31fb2d7",
+    "tools/test_provenance.py": "a3f50e9681685ddcbec00b70afe27d0838b5a59346caf37f287c621e5e9a9ebb",
+    "tools/toolchain.py": "ea525fa4ab4b06c3fc3c2c41c3f3ca70de20e403104288cc658a43c309c50120"
+  },
+  "links": [
+    {
+      "decoder": "0x15f416",
+      "getter": "0xce2b4",
+      "selectors": [],
+      "cache": "0x25ae90"
+    },
+    {
+      "decoder": "0x15f510",
+      "getter": "0xce474",
+      "selectors": [
+        0
+      ],
+      "cache": "0x25ae90"
+    },
+    {
+      "decoder": "0x15f510",
+      "getter": "0xce4f8",
+      "selectors": [
+        16
+      ],
+      "cache": "0x25ae90"
+    },
+    {
+      "decoder": "0x15f510",
+      "getter": "0xce57c",
+      "selectors": [
+        32
+      ],
+      "cache": "0x25ae90"
+    },
+    {
+      "decoder": "0x15f510",
+      "getter": "0xce634",
+      "selectors": [
+        48,
+        49
+      ],
+      "cache": "0x25ae90"
+    },
+    {
+      "decoder": "0x15f510",
+      "getter": "0xce7f8",
+      "selectors": [
+        64
+      ],
+      "cache": "0x25ae90"
+    },
+    {
+      "decoder": "0x15f510",
+      "getter": "0xce8f0",
+      "selectors": [
+        80,
+        81
+      ],
+      "cache": "0x25ae90"
+    },
+    {
+      "decoder": "0x15f510",
+      "getter": "0xcea98",
+      "selectors": [
+        96
+      ],
+      "cache": "0x25ae90"
+    },
+    {
+      "decoder": "0x15f510",
+      "getter": "0xceb50",
+      "selectors": [
+        112
+      ],
+      "cache": "0x25ae90"
+    },
+    {
+      "decoder": "0x15f510",
+      "getter": "0xcec98",
+      "selectors": [
+        128
+      ],
+      "cache": "0x25ae90"
+    },
+    {
+      "decoder": "0x15f510",
+      "getter": "0xceda0",
+      "selectors": [
+        144
+      ],
+      "cache": "0x25ae90"
+    },
+    {
+      "decoder": "0x15f510",
+      "getter": "0xcef04",
+      "selectors": [
+        160
+      ],
+      "cache": "0x25ae90"
+    },
+    {
+      "decoder": "0x15f9dc",
+      "getter": "0xcfd38",
+      "selectors": [
+        16
+      ],
+      "cache": "0x25ae90"
+    },
+    {
+      "decoder": "0x15f9dc",
+      "getter": "0xcfdac",
+      "selectors": [
+        32
+      ],
+      "cache": "0x25ae90"
+    },
+    {
+      "decoder": "0x15f9dc",
+      "getter": "0xcfe54",
+      "selectors": [
+        48,
+        49
+      ],
+      "cache": "0x25ae90"
+    },
+    {
+      "decoder": "0x15f9dc",
+      "getter": "0xcffb0",
+      "selectors": [
+        64
+      ],
+      "cache": "0x25ae90"
+    },
+    {
+      "decoder": "0x15f9dc",
+      "getter": "0xd0088",
+      "selectors": [
+        80,
+        81
+      ],
+      "cache": "0x25ae90"
+    },
+    {
+      "decoder": "0x15f9dc",
+      "getter": "0xd0240",
+      "selectors": [
+        96
+      ],
+      "cache": "0x25ae90"
+    },
+    {
+      "decoder": "0x15f9dc",
+      "getter": "0xd02f8",
+      "selectors": [
+        112
+      ],
+      "cache": "0x25ae90"
+    },
+    {
+      "decoder": "0x15f9dc",
+      "getter": "0xd03a0",
+      "selectors": [
+        128
+      ],
+      "cache": "0x25ae90"
+    },
+    {
+      "decoder": "0x15f9dc",
+      "getter": "0xd04a8",
+      "selectors": [
+        144
+      ],
+      "cache": "0x25ae90"
+    },
+    {
+      "decoder": "0x15fcba",
+      "getter": "0xcf108",
+      "selectors": [
+        16
+      ],
+      "cache": "0x25ae90"
+    },
+    {
+      "decoder": "0x15fcba",
+      "getter": "0xcf198",
+      "selectors": [
+        32,
+        48,
+        64,
+        80
+      ],
+      "cache": "0x25ae90"
+    },
+    {
+      "decoder": "0x15fcba",
+      "getter": "0xcf3c8",
+      "selectors": [
+        33,
+        49,
+        65,
+        81
+      ],
+      "cache": "0x25ae90"
+    },
+    {
+      "decoder": "0x15fcba",
+      "getter": "0xcf5fc",
+      "selectors": [
+        34,
+        50,
+        66,
+        82
+      ],
+      "cache": "0x25ae90"
+    },
+    {
+      "decoder": "0x15fcba",
+      "getter": "0xcf830",
+      "selectors": [
+        96
+      ],
+      "cache": "0x25ae90"
+    },
+    {
+      "decoder": "0x15fe4e",
+      "getter": "0xcefec",
+      "selectors": [],
+      "cache": "0x25ae90"
+    },
+    {
+      "decoder": "0x15fea6",
+      "getter": "0xcf084",
+      "selectors": [],
+      "cache": "0x25ae90"
+    },
+    {
+      "decoder": "0x15fefa",
+      "getter": "0xcf8f4",
+      "selectors": [],
+      "cache": "0x25ae90"
+    },
+    {
+      "decoder": "0x15ff3c",
+      "getter": "0xcf98c",
+      "selectors": [
+        0,
+        16,
+        17,
+        32,
+        33
+      ],
+      "cache": "0x25ae90"
+    },
+    {
+      "decoder": "0x15f510",
+      "getter": "0xe81f0",
+      "selectors": [
+        192
+      ],
+      "cache": "0x25ae90"
+    },
+    {
+      "decoder": "0x15f510",
+      "getter": "0xdf4a4",
+      "selectors": [
+        82
+      ],
+      "cache": "0x25ae90"
+    },
+    {
+      "decoder": "0x15f510",
+      "getter": "0xdf5f8",
+      "selectors": [
+        176
+      ],
+      "cache": "0x25ae90"
+    },
+    {
+      "decoder": "0x15f510",
+      "getter": "0xdf6a8",
+      "selectors": [
+        208
+      ],
+      "cache": "0x25ae90"
+    },
+    {
+      "decoder": "0x11c0a8",
+      "getter": "0xdf4a4",
+      "selectors": [
+        82
+      ],
+      "cache": "0x25ae8c"
+    },
+    {
+      "decoder": "0x11c0a8",
+      "getter": "0xdf5f8",
+      "selectors": [
+        176
+      ],
+      "cache": "0x25ae8c"
+    },
+    {
+      "decoder": "0x11c0a8",
+      "getter": "0xdf6a8",
+      "selectors": [
+        64
+      ],
+      "cache": "0x25ae8c"
+    }
+  ],
+  "scope": "Thirty-four GolfBaseXp packet-to-JNI paths plus three GolfBase paths for the Magoten readers. Nine actual native receiver bodies, 34 distinct actual JNI readers. Per-link selector sets, byte/word values, invalid markers, floating conversions, complete report/tip/consumer arrays and service strings. XP factory type 122/allocation 5320 and startup cache checked statically. One active profile cache per link, present/absent cases, two 8-KiB state banks, other profile caches absent; mutations in JNI/UI callbacks and cache swaps, init results 0/1/-1/2 and repeated memory effects. Service strings NUL-terminated within 64 bytes. JNI/UI/libc recording boundaries, no VM or hardware."
+}

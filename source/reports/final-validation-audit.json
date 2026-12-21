@@ -1,0 +1,79 @@
+{
+  "status": "pass",
+  "verified_at_utc": "2026-10-04T14:29:54.176047+00:00",
+  "validation_command": "python3 tools/validate.py --jobs 12 --singleton-shards 8 --timeout 3000 --reuse-valid-evidence",
+  "fresh_validation": {
+    "report": "reports/maintenance-fresh-validation.json",
+    "checks": 231,
+    "executed_fresh": 230,
+    "verified_existing": 0,
+    "failures": 0
+  },
+  "final_validation": {
+    "report": "reports/validation.json",
+    "checks": 231,
+    "failures": 0
+  },
+  "inventory": {
+    "application_inventory_functions": 12027,
+    "reconstructed_exports": 12027,
+    "pending": 0,
+    "differential_verified_functions": 11998,
+    "structurally_verified_functions": 29,
+    "exports_without_current_validation": 0,
+    "validation_complete": true
+  },
+  "arm32_abi": {
+    "current": true,
+    "report": "reports/final-abi-build-audit.json",
+    "symbols": {
+      "application_function_symbols": {
+        "expected": 12897,
+        "present": 12897,
+        "missing": [],
+        "mismatches": [],
+        "ok": true
+      },
+      "application_object_symbols": {
+        "expected": 437,
+        "present": 437,
+        "missing": [],
+        "mismatches": [],
+        "ok": true
+      },
+      "duplicate_dynamic_symbols": {}
+    },
+    "vtables": {
+      "tables": 430,
+      "slots": 9036,
+      "mismatches": [],
+      "ok": true
+    }
+  },
+  "maintenance": {
+    "renamed_identifiers": 16426,
+    "code_equivalent_objects": 187,
+    "byte_identical_objects": 173,
+    "equivalence_report": "reports/maintenance-code-equivalence.json",
+    "negative_controls": 9,
+    "sanitizers_report": "reports/maintenance-sanitizers.json",
+    "validation_tooling_report": "reports/maintenance-validation-tooling.json",
+    "cleanup_report": "reports/cleanup-maintenance.json",
+    "generated_bytes_removed": 4857929709
+  },
+  "source_release": {
+    "archive": "dist/libcan59-0.1.0.tar.gz",
+    "sha256": "564ed4859ce8794af909fdcf18ee0c3815bc9b4f6deac7c25ee812142334b562",
+    "source_files": 390,
+    "report": "reports/maintenance-source-release.json"
+  },
+  "limitations": [
+    "Target-device loading and hardware/JVM integration remain outstanding.",
+    "Tests verify specified cases, not universal equivalence.",
+    "FordMondeo2013Wc::SendTime defines its otherwise indeterminate year byte as zero for years<=2000; differential comparisons cover initialized years>2000 and separate source-only tests cover the repair (reports/ford-wc-profile-analysis.json).",
+    "PSA Wc source-display comparisons cover initialized radio-band table entries only; band low bits equal to 7 are outside the original initialized domain (reports/psa-wc-profile-analysis.json).",
+    "ID3 tests exclude indeterminate HondaWc padding and keep text conversion within original local-buffer capacity; see reports/id3-senders-domain.json.",
+    "HondaOldSys mode 9 can read uninitialized local bytes if its time update is skipped; only its initialized domain is compared with the actual no-write iPod getter (reports/honda-ipod-domain.json)."
+  ],
+  "conclusion": "Current source and build evidence passes for the recorded domains. The publication archive contains maintained source and public documentation; target-device hardware/JVM integration remains unverified."
+}

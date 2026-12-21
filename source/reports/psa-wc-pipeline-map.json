@@ -1,0 +1,26 @@
+[
+  {
+    "decoder": "0x17472a",
+    "getter": "PSAGetPage"
+  },
+  {
+    "decoder": "0x174c0c",
+    "getter": "PsaWcGetSet2"
+  },
+  {
+    "decoder": "0x174d08",
+    "getter": "PsaWcGetMemTab"
+  },
+  {
+    "decoder": "0x174da4",
+    "getter": "PsaWcGetCruiseSpeed"
+  },
+  {
+    "decoder": "0x174e92",
+    "getter": "PsaWcGetUnit"
+  },
+  {
+    "decoder": "0x174e92",
+    "getter": "PSAGetPage"
+  }
+]

@@ -1,0 +1,20 @@
+[
+  {"addr":"0x12d4bc","name":"CCanTrumpchi::CarType()","symbols":["_ZN12CCanTrumpchi7CarTypeEv"],"types":["void*"],"return":"void","source":"abi/singleton_profiles_chunk_i.cpp"},
+  {"addr":"0x185426","name":"CCanDtV80::DealBmsMsg4(unsigned char*)","symbols":["_ZN9CCanDtV8011DealBmsMsg4EPh"],"types":["void*","unsigned char*"],"return":"void","source":"abi/singleton_profiles_chunk_i.cpp"},
+  {"addr":"0x1e4418","name":"CCanBenzVitoLz::DealCmd(unsigned char)","symbols":["_ZN14CCanBenzVitoLz7DealCmdEh"],"types":["void*","unsigned char"],"return":"void","source":"abi/singleton_profiles_chunk_i.cpp"},
+  {"addr":"0x1cd798","name":"CCanLuxgen_Rzc::DealInfoRzc(unsigned char*)","symbols":["_ZN14CCanLuxgen_Rzc11DealInfoRzcEPh"],"types":["void*","unsigned char*"],"return":"void","source":"abi/singleton_profiles_chunk_i.cpp"},
+  {"addr":"0x15a1ac","name":"CCanMZD_CX5::dealSWKey(unsigned char,unsigned char)","symbols":["_ZN11CCanMZD_CX59dealSWKeyEhh"],"types":["void*","unsigned char","unsigned char"],"return":"void","source":"abi/singleton_profiles_chunk_i.cpp"},
+  {"addr":"0x1cbb84","name":"CCanLexushLz::DealSet(unsigned char*)","symbols":["_ZN12CCanLexushLz7DealSetEPh"],"types":["void*","unsigned char*"],"return":"void","source":"abi/singleton_profiles_chunk_i.cpp"},
+  {"addr":"0x1dac9c","name":"CCanFiatDj::DealCarType()","symbols":["_ZN10CCanFiatDj11DealCarTypeEv"],"types":["void*"],"return":"void","source":"abi/singleton_profiles_chunk_i.cpp"},
+  {"addr":"0x135030","name":"CCanChrOthRZ::DealRearInfo(unsigned char*)","symbols":["_ZN12CCanChrOthRZ12DealRearInfoEPh"],"types":["void*","unsigned char*"],"return":"void","source":"abi/singleton_profiles_chunk_i.cpp"},
+  {"addr":"0x13a500","name":"CCanHmM3::_DealZtAC(unsigned char*)","symbols":["_ZN8CCanHmM39_DealZtACEPh"],"types":["void*","unsigned char*"],"return":"unsigned int","source":"abi/singleton_profiles_chunk_i.cpp"},
+  {"addr":"0x15c6fe","name":"CCanLexusIs250::AirKey(unsigned char,unsigned char)","symbols":["_ZN14CCanLexusIs2506AirKeyEhh"],"types":["void*","unsigned char","unsigned char"],"return":"void","source":"abi/singleton_profiles_chunk_i.cpp"},
+  {"addr":"0x1c3e30","name":"CCanBmwRzc::Deal_IdriveKey(unsigned char,unsigned char)","symbols":["_ZN10CCanBmwRzc14Deal_IdriveKeyEhh"],"types":["void*","unsigned char","unsigned char"],"return":"void","source":"abi/singleton_profiles_chunk_i.cpp"},
+  {"addr":"0x13648e","name":"CCanChrOthRZ::DealCDText(unsigned char*)","symbols":["_ZN12CCanChrOthRZ10DealCDTextEPh"],"types":["void*","unsigned char*"],"return":"void","source":"abi/singleton_profiles_chunk_i.cpp"},
+  {"addr":"0x15bef4","name":"CCanChrOthXbs::DealCDText(unsigned char*)","symbols":["_ZN13CCanChrOthXbs10DealCDTextEPh"],"types":["void*","unsigned char*"],"return":"void","source":"abi/singleton_profiles_chunk_i.cpp"},
+  {"addr":"0x12da60","name":"CCanRoewe::DealKingAC(unsigned char*)","symbols":["_ZN9CCanRoewe10DealKingACEPh"],"types":["void*","unsigned char*"],"return":"void","source":"abi/singleton_profiles_chunk_i.cpp"},
+  {"addr":"0x16bce2","name":"CCanBC_ZMYT::DealDevInfo(unsigned char*)","symbols":["_ZN11CCanBC_ZMYT11DealDevInfoEPh"],"types":["void*","unsigned char*"],"return":"void","source":"abi/singleton_profiles_chunk_i.cpp"},
+  {"addr":"0x134f18","name":"CCanChrOthRZ::DealMixInfo(unsigned char*)","symbols":["_ZN12CCanChrOthRZ11DealMixInfoEPh"],"types":["void*","unsigned char*"],"return":"void","source":"abi/singleton_profiles_chunk_i.cpp"},
+  {"addr":"0x19eff0","name":"CCanPorsCheLz::SendListInfo()","symbols":["_ZN13CCanPorsCheLz12SendListInfoEv"],"types":["void*"],"return":"bool","source":"abi/singleton_profiles_chunk_i.cpp"},
+  {"addr":"0x195c54","name":"CCanSciLz::DealBaseInfo2(unsigned char*)","symbols":["_ZN9CCanSciLz13DealBaseInfo2EPh"],"types":["void*","unsigned char*"],"return":"void","source":"abi/singleton_profiles_chunk_i.cpp"}
+]

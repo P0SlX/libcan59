@@ -1,0 +1,26 @@
+{
+  "functions": 13,
+  "trials_per_function": 8192,
+  "repeats": 3,
+  "comparisons": 319488,
+  "returncode": 0,
+  "stdout": "PASS: 13 common/time bridges, 319488 comparisons\n",
+  "stderr": "",
+  "source_sha256": {
+    "../libcan59.so": "2b2b7f57833299ce909706a4e23549bcfe0f1d106ef3204243a0fc4098e45a84",
+    "../reverse-engineering/recovered/index.json": "7852b78f9e76af7d9d7b2dcdf6b82eb92a8d782e9da8106342f30c7caeda02ac",
+    "../reverse-engineering/scripts/inventory.py": "3e0d6f0f5af8b921d15ee902aed0e13ceb7c4ff3965ee3f6407729552b6c0240",
+    "abi/common_bridge.cpp": "da24d3a9940d3cbd7aaf6352476bd7c95931c408c705e90136b6b8e9d67922cd",
+    "abi/runtime_time.cpp": "8aacfc4f4ad28138cfadd9510386ac9a5fdf5c6f38f3c8dabf7598536797b9dc",
+    "abi/type_table.cpp": "c6619e2f7fa246cb030cd0af1247dd25a8e54722edc58fdeb1aa09b617c872aa",
+    "include/can59/abi/CommonBridge.hpp": "d12e715231b90b258fa784e54ef4e1c766f26b89b061b52b1db9160ddfc35a3c",
+    "include/can59/abi/MediaBridge.hpp": "24f9a2f5b43a84d9626ee2aeb2807d92ed6b8119832dda477e0f97ce75fc86a6",
+    "include/can59/abi/Runtime.hpp": "719a0450b0e628272a36245d42b4b7172c44432c88837d0c9594e49dff26ac1f",
+    "reports/common-bridge.json": "0d19064a258e2056d164ecf661f77535aafc79e107d181044dc773a2b68471fc",
+    "tests/support/legacy_symbols.hpp": "122fbb4a0acb8908e20ddf59b02134c6052b84bb9962091f1faf5e5e34926f76",
+    "tools/test_common_bridge_arm.py": "b688cd9c02c2fd4b7939f9ad597b617bb674485e1ce593142e73b1d7bd161522",
+    "tools/test_provenance.py": "a3f50e9681685ddcbec00b70afe27d0838b5a59346caf37f287c621e5e9a9ebb",
+    "tools/toolchain.py": "ea525fa4ab4b06c3fc3c2c41c3f3ca70de20e403104288cc658a43c309c50120"
+  },
+  "scope": "Thirteen common/time bridges versus original ARM, with real reconstructed GetLocalTime called by Can_SendClock. Recording external hardware and libc time/localtime/log functions prevent device effects. Compare exact log strings/arguments/order, all eight ABI byte parameters including four stack arguments, R0 passthrough and preservation, input buffer guards and no-write functions. Config counts -2147483648,-1,0..11,15,16, with external and log doubles mutating bytes to test read timing. All 441 table rows compared to ELF; indexed queries span 0..444 and INT_MAX, writable table fields include nonboolean 32-bit values, settings selection includes unsigned extremes. Negative Can_Is2EWithAck indices and null libc localtime results are outside the defined memory domain and excluded. GetLocalTime tests null output, exact 16-byte clearing before time(), 16-bit field truncation and zero milliseconds. Clock cache and language state compared across three calls, with one-second boundaries and uint32 wraparound."
+}

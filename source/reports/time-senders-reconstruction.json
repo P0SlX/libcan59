@@ -1,0 +1,50 @@
+{
+  "family": "TimeSet/SendTime/SendDate",
+  "typed_functions": 123,
+  "reconstructed": 121,
+  "pending": [
+    {
+      "addr": "0x190930",
+      "name": "CCanFordMondeo2013Wc::SendTime",
+      "reason": "ARM packet byte 6 is written only for year > 2000 (0x190986..0x19098a); earlier years transmit an unspecified incoming stack byte. No invented initialization."
+    },
+    {
+      "addr": "0x1c2184",
+      "name": "CCanMitSubishiOutLanderWc::TimeSet",
+      "reason": "ARM transmits ten bytes at SP+0x10; bytes 1 and 2 are never initialized (0x1c21bc..0x1c21f4). No invented initialization."
+    }
+  ],
+  "reconstruction": [
+    "Original mangled symbols and ARM32 parameter contracts from ELF and typed Kuna assertions.",
+    "JSON stack offsets restore contiguous storage for local arrays and overlapping fields. JSON statement line numbers must match the plain-C body exactly.",
+    "402 direct SP-relative field copies recovered from load/store pairs, widths and subsequent statement addresses. No intervening call or branch is accepted by the recovery pass.",
+    "Explicit assembly corrections preserve Cayenne virtual command arguments, Trumpchi unsigned remainder, Volvo hour/minute bytes, Chrysler six-field formatting, and dead entry-register spills.",
+    "Three zero-initialized 32-bit process-wide clocks confirmed inside ELF SHT_NOBITS storage."
+  ],
+  "differential_evidence": "arm-time-senders-differential.json",
+  "undefined_payload_evidence": [
+    {
+      "addr": "0x190930",
+      "packet_command": "0xcb",
+      "packet_size": 10,
+      "undefined_bytes": [
+        6
+      ],
+      "condition": "year <= 2000",
+      "evidence": "0x190986 skips the sole STRB to SP+0x16 at 0x19098a; the entire ten-byte packet at SP+0x10 is subsequently sent at 0x1909b0. No prior packet initialization exists."
+    },
+    {
+      "addr": "0x1c2184",
+      "packet_command": "0xcb",
+      "packet_size": 10,
+      "undefined_bytes": [
+        1,
+        2
+      ],
+      "condition": "every transmitted packet",
+      "evidence": "0x1c21bc..0x1c21ea initialize offsets 0 and 3..9 only; 0x1c21ee..0x1c21f4 transmit ten bytes from SP+0x10. GetLocalTime initializes the separate preceding 16-byte time structure."
+    }
+  ],
+  "assembly_sha256": "e61433f17b4f16d54f36630b19981aed9587ad41de74a91c65307f040353e982",
+  "scope": "Production sources do not load or embed the original ELF. Reference instructions execute only inside the offline QEMU differential fixture. Pending unspecified bytes are not normalized to invented constants."
+}

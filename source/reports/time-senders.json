@@ -1,0 +1,3385 @@
+[
+  {
+    "addr": "0x121e8c",
+    "name": "CCanHondaDA::SendTime",
+    "symbols": [
+      "_ZN11CCanHondaDA8SendTimeEv"
+    ],
+    "source": "abi/time_senders.cpp",
+    "return": "void",
+    "types": [
+      "void*"
+    ],
+    "output": "evidence/typed-time-senders/121e8c.c",
+    "output_sha256": "91b8c63f302eade061effb2b73c345cfc9996e7805e090968ea2fdf8199d110d",
+    "assertions": "evidence/typed-time-senders/121e8c.assertions",
+    "assertions_sha256": "652ee314d1f94d5ea5f361ccb0dca22e8af96a25ee0ae5e5b05ce6e6eb67b33d",
+    "json_evidence": "evidence/typed-time-senders-json/121e8c.json",
+    "json_evidence_sha256": "cb8c693ec67eb17189d756dce0063de4921157ecf3d1262b2076ff843c1224a1",
+    "evidence": "evidence/time-senders.asm",
+    "assembly_corrections": [
+      "Restore direct SP-relative field copies using ARM load/store widths and statement addresses; see time-senders-stack-copies.json.",
+      "Recreate contiguous scratch storage using the original stack offsets; preserve adjacent bytes during copies."
+    ],
+    "dependencies": [
+      "_Z12GetLocalTimeP11_SYSTEMTIME",
+      "_Z12GetTickCountv"
+    ]
+  },
+  {
+    "addr": "0x122bb2",
+    "name": "CCanNissan::SendTime",
+    "symbols": [
+      "_ZN10CCanNissan8SendTimeEv"
+    ],
+    "source": "abi/time_senders.cpp",
+    "return": "unsigned int",
+    "types": [
+      "void*"
+    ],
+    "output": "evidence/typed-time-senders/122bb2.c",
+    "output_sha256": "792f5bd720989d4ec20b2443d9db067380164717410d818a8bd3c73a359ae02d",
+    "assertions": "evidence/typed-time-senders/122bb2.assertions",
+    "assertions_sha256": "1608cd24826093bb4b333031339cb1a577ff2522f123e57887df3411c6185bcc",
+    "json_evidence": "evidence/typed-time-senders-json/122bb2.json",
+    "json_evidence_sha256": "e889cefeac526a379429f62dc00a6ceb5101a94c553d18a955194fa2b785eb5b",
+    "evidence": "evidence/time-senders.asm",
+    "assembly_corrections": [
+      "Restore direct SP-relative field copies using ARM load/store widths and statement addresses; see time-senders-stack-copies.json.",
+      "Recreate contiguous scratch storage using the original stack offsets; preserve adjacent bytes during copies."
+    ],
+    "dependencies": [
+      "_Z12GetLocalTimeP11_SYSTEMTIME",
+      "_Z12GetTickCountv",
+      "_Z14Can_TimeFormatv",
+      "_ZNK4CCan13GetCanSubTypeEv"
+    ]
+  },
+  {
+    "addr": "0x12540e",
+    "name": "CCanAccord::SendTime",
+    "symbols": [
+      "_ZN10CCanAccord8SendTimeEv"
+    ],
+    "source": "abi/time_senders.cpp",
+    "return": "void",
+    "types": [
+      "void*"
+    ],
+    "output": "evidence/typed-time-senders/12540e.c",
+    "output_sha256": "e433ca83ca7ad7a286ea497b83115a98570f93f45a89b49d45f15782c95ad968",
+    "assertions": "evidence/typed-time-senders/12540e.assertions",
+    "assertions_sha256": "d4dd5b95e45b80c6776c961fb85c79cf3a357ef4e7258d5140aee13c1b87130f",
+    "json_evidence": "evidence/typed-time-senders-json/12540e.json",
+    "json_evidence_sha256": "9b2a57ab11f2b5eb705f1cb1453ef152bed7579260c29902a9666f603644c14b",
+    "evidence": "evidence/time-senders.asm",
+    "assembly_corrections": [
+      "Restore direct SP-relative field copies using ARM load/store widths and statement addresses; see time-senders-stack-copies.json.",
+      "Recreate contiguous scratch storage using the original stack offsets; preserve adjacent bytes during copies.",
+      "Use int8_t for recovered signed-byte arithmetic/branches (LDRSB/SXTB); byte stores retain the same low eight bits."
+    ],
+    "dependencies": [
+      "_Z12GetLocalTimeP11_SYSTEMTIME",
+      "_Z12GetTickCountv",
+      "_Z5Sleepi"
+    ]
+  },
+  {
+    "addr": "0x128910",
+    "name": "CCanFord::SendTime",
+    "symbols": [
+      "_ZN8CCanFord8SendTimeEv"
+    ],
+    "source": "abi/time_senders.cpp",
+    "return": "void",
+    "types": [
+      "void*"
+    ],
+    "output": "evidence/typed-time-senders/128910.c",
+    "output_sha256": "6a58c42a3d7518db655575fa423c284c52e76ac74e6f01970b721abf1c8531d0",
+    "assertions": "evidence/typed-time-senders/128910.assertions",
+    "assertions_sha256": "a2c10531061e3f02de613aefe5cc9d22df801610266d05c2953799a612ad03ad",
+    "json_evidence": "evidence/typed-time-senders-json/128910.json",
+    "json_evidence_sha256": "2820679fc13271f9ee9878cc4a4a55997d34a3f44d5f6f5e437491ba79c41957",
+    "evidence": "evidence/time-senders.asm",
+    "assembly_corrections": [
+      "Restore direct SP-relative field copies using ARM load/store widths and statement addresses; see time-senders-stack-copies.json.",
+      "Recreate contiguous scratch storage using the original stack offsets; preserve adjacent bytes during copies.",
+      "Use int8_t for recovered signed-byte arithmetic/branches (LDRSB/SXTB); byte stores retain the same low eight bits."
+    ],
+    "dependencies": [
+      "_Z12GetLocalTimeP11_SYSTEMTIME",
+      "_Z12GetTickCountv"
+    ]
+  },
+  {
+    "addr": "0x12b560",
+    "name": "CCanHyundai::SendTime",
+    "symbols": [
+      "_ZN11CCanHyundai8SendTimeEv"
+    ],
+    "source": "abi/time_senders.cpp",
+    "return": "void",
+    "types": [
+      "void*"
+    ],
+    "output": "evidence/typed-time-senders/12b560.c",
+    "output_sha256": "59c395c43411fee1ddb42a80d2b691d3d83de31655a28a1496f1bef727ac1338",
+    "assertions": "evidence/typed-time-senders/12b560.assertions",
+    "assertions_sha256": "5972cbd66dd5d4bddc0e6345892d17ed595108ac0c7a92fc46d102263e1a0819",
+    "json_evidence": "evidence/typed-time-senders-json/12b560.json",
+    "json_evidence_sha256": "c4d845b6c59b84ac65c8ce3f843e08bcf3489f78a5d8a6399bd783ac39bf064f",
+    "evidence": "evidence/time-senders.asm",
+    "assembly_corrections": [
+      "Restore direct SP-relative field copies using ARM load/store widths and statement addresses; see time-senders-stack-copies.json.",
+      "Recreate contiguous scratch storage using the original stack offsets; preserve adjacent bytes during copies.",
+      "Use int8_t for recovered signed-byte arithmetic/branches (LDRSB/SXTB); byte stores retain the same low eight bits."
+    ],
+    "dependencies": [
+      "_Z12GetLocalTimeP11_SYSTEMTIME"
+    ]
+  },
+  {
+    "addr": "0x12d210",
+    "name": "CCanTrumpchi::SendTime",
+    "symbols": [
+      "_ZN12CCanTrumpchi8SendTimeEv"
+    ],
+    "source": "abi/time_senders.cpp",
+    "return": "void",
+    "types": [
+      "void*"
+    ],
+    "output": "evidence/typed-time-senders/12d210.c",
+    "output_sha256": "72807eb1a075bd9cbae82b86a8460b42e1d9ea274b75efd0a4b00f89e168927b",
+    "assertions": "evidence/typed-time-senders/12d210.assertions",
+    "assertions_sha256": "1b5d3c751251bee56d485b293f8203c2888c710e60709363232b539d4a8e2986",
+    "json_evidence": "evidence/typed-time-senders-json/12d210.json",
+    "json_evidence_sha256": "850cfd0a1d30e22df594094e607ccb3a3fa23ac809dee324c5276043d367cacf",
+    "evidence": "evidence/time-senders.asm",
+    "assembly_corrections": [
+      "Restore direct SP-relative field copies using ARM load/store widths and statement addresses; see time-senders-stack-copies.json.",
+      "0x12d21e: restore unsigned R1 remainder; 0x12d230..0x12d24c: packet is minute, hour, 1, 0.",
+      "Recreate contiguous scratch storage using the original stack offsets; preserve adjacent bytes during copies."
+    ],
+    "dependencies": [
+      "_Z12GetLocalTimeP11_SYSTEMTIME"
+    ]
+  },
+  {
+    "addr": "0x12d678",
+    "name": "CCanRoewe::SendTime",
+    "symbols": [
+      "_ZN9CCanRoewe8SendTimeEv"
+    ],
+    "source": "abi/time_senders.cpp",
+    "return": "void",
+    "types": [
+      "void*"
+    ],
+    "output": "evidence/typed-time-senders/12d678.c",
+    "output_sha256": "c12085758a334991b8df9551305af9063dbe1272f784db460e85850a1af78e74",
+    "assertions": "evidence/typed-time-senders/12d678.assertions",
+    "assertions_sha256": "311065bc536b0240260b26366696919cc2fe80e9f35a5883e464c556a833d9a1",
+    "json_evidence": "evidence/typed-time-senders-json/12d678.json",
+    "json_evidence_sha256": "1b5b68a367fed70b8a42944b3d487c45960e5998e47d363eb5f70004feb6ec30",
+    "evidence": "evidence/time-senders.asm",
+    "assembly_corrections": [
+      "Restore direct SP-relative field copies using ARM load/store widths and statement addresses; see time-senders-stack-copies.json.",
+      "Recreate contiguous scratch storage using the original stack offsets; preserve adjacent bytes during copies.",
+      "Use int8_t for recovered signed-byte arithmetic/branches (LDRSB/SXTB); byte stores retain the same low eight bits."
+    ],
+    "dependencies": [
+      "_Z12GetLocalTimeP11_SYSTEMTIME",
+      "_Z12GetTickCountv"
+    ]
+  },
+  {
+    "addr": "0x12f40e",
+    "name": "CCanB70_14::TimeSet",
+    "symbols": [
+      "_ZN10CCanB70_147TimeSetEh"
+    ],
+    "source": "abi/time_senders.cpp",
+    "return": "void",
+    "types": [
+      "void*",
+      "unsigned char"
+    ],
+    "output": "evidence/typed-time-senders/12f40e.c",
+    "output_sha256": "e69fa43eedf89a94c97883c04d9032f9221bbb441da5d539832a5f9f9ee388b2",
+    "assertions": "evidence/typed-time-senders/12f40e.assertions",
+    "assertions_sha256": "dd134f8e087bcb05c36c61d9e2ff03e23bf893b72e145ee22b0790a789ff9bcc",
+    "json_evidence": "evidence/typed-time-senders-json/12f40e.json",
+    "json_evidence_sha256": "bb4505661463c1887e3d5676c4f73c536aee977f7e002dc610cc309175d7a8a2",
+    "evidence": "evidence/time-senders.asm",
+    "assembly_corrections": [],
+    "dependencies": [
+      "_ZN10CCanB70_146CarSetEhh"
+    ]
+  },
+  {
+    "addr": "0x131b58",
+    "name": "CCanJACRefine::SendTime",
+    "symbols": [
+      "_ZN13CCanJACRefine8SendTimeEv"
+    ],
+    "source": "abi/time_senders.cpp",
+    "return": "void",
+    "types": [
+      "void*"
+    ],
+    "output": "evidence/typed-time-senders/131b58.c",
+    "output_sha256": "1db9df4d9b33d8162b015900f574992516c53ee5d7d788b53b8ea45489f895e0",
+    "assertions": "evidence/typed-time-senders/131b58.assertions",
+    "assertions_sha256": "a0729f739c1209dcda4d0c64995cfc159d1d8e26c3fc4a6ff08fa9b01ef37626",
+    "json_evidence": "evidence/typed-time-senders-json/131b58.json",
+    "json_evidence_sha256": "19977fccbc9c764a1a46e44b22e5314f59055d4fa8b676d3bd90ce2959742b9f",
+    "evidence": "evidence/time-senders.asm",
+    "assembly_corrections": [
+      "Restore direct SP-relative field copies using ARM load/store widths and statement addresses; see time-senders-stack-copies.json.",
+      "Recreate contiguous scratch storage using the original stack offsets; preserve adjacent bytes during copies."
+    ],
+    "dependencies": [
+      "_Z12GetLocalTimeP11_SYSTEMTIME",
+      "_Z12GetTickCountv"
+    ]
+  },
+  {
+    "addr": "0x131f38",
+    "name": "CCanChryslerOther::SendTime",
+    "symbols": [
+      "_ZN17CCanChryslerOther8SendTimeEv"
+    ],
+    "source": "abi/time_senders.cpp",
+    "return": "void",
+    "types": [
+      "void*"
+    ],
+    "output": "evidence/typed-time-senders/131f38.c",
+    "output_sha256": "8e49f511dbc41489aac76d92a246497dcc0a206d45daf5a8efee4e84e1e7b634",
+    "assertions": "evidence/typed-time-senders/131f38.assertions",
+    "assertions_sha256": "aa27e74b3fc14d2915f3e746c660d36d2424e9fd2efeb5f76822281497375555",
+    "json_evidence": "evidence/typed-time-senders-json/131f38.json",
+    "json_evidence_sha256": "8bb075d93fff8311312d6ac2db85a77652d9c5e139727459d76da3efa4eb50c4",
+    "evidence": "evidence/time-senders.asm",
+    "assembly_corrections": [
+      "Restore direct SP-relative field copies using ARM load/store widths and statement addresses; see time-senders-stack-copies.json.",
+      "Recreate contiguous scratch storage using the original stack offsets; preserve adjacent bytes during copies.",
+      "Use int8_t for recovered signed-byte arithmetic/branches (LDRSB/SXTB); byte stores retain the same low eight bits."
+    ],
+    "dependencies": [
+      "_Z12GetLocalTimeP11_SYSTEMTIME",
+      "_Z12GetTickCountv",
+      "_Z5Sleepi",
+      "_ZNK4CCan13GetCanSubTypeEv"
+    ]
+  },
+  {
+    "addr": "0x137276",
+    "name": "CCanChrOthRZ::SendTime",
+    "symbols": [
+      "_ZN12CCanChrOthRZ8SendTimeEv"
+    ],
+    "source": "abi/time_senders.cpp",
+    "return": "void",
+    "types": [
+      "void*"
+    ],
+    "output": "evidence/typed-time-senders/137276.c",
+    "output_sha256": "634e231caaadf11c20013303d6888a29cfd4a5985b9625fe69195ac4afde61a8",
+    "assertions": "evidence/typed-time-senders/137276.assertions",
+    "assertions_sha256": "0e14ab34653bca2f2bbb339e6db154f057a105b15a10843d9d32a70f3bd4ca74",
+    "json_evidence": "evidence/typed-time-senders-json/137276.json",
+    "json_evidence_sha256": "23ac34197c45b1c0eeb53d7577e1e94ea1952808d9b0ce52a3f1903c60031d90",
+    "evidence": "evidence/time-senders.asm",
+    "assembly_corrections": [
+      "Restore direct SP-relative field copies using ARM load/store widths and statement addresses; see time-senders-stack-copies.json.",
+      "Recreate contiguous scratch storage using the original stack offsets; preserve adjacent bytes during copies.",
+      "Use int8_t for recovered signed-byte arithmetic/branches (LDRSB/SXTB); byte stores retain the same low eight bits."
+    ],
+    "dependencies": [
+      "_Z12GetLocalTimeP11_SYSTEMTIME",
+      "_Z12GetTickCountv"
+    ]
+  },
+  {
+    "addr": "0x1382e6",
+    "name": "CCanCayenne::SendTime",
+    "symbols": [
+      "_ZN11CCanCayenne8SendTimeEv"
+    ],
+    "source": "abi/time_senders.cpp",
+    "return": "void",
+    "types": [
+      "void*"
+    ],
+    "output": "evidence/typed-time-senders/1382e6.c",
+    "output_sha256": "46239bc7d5d24c7af722f1a9a036530fa726366f8d0d064667fc39d2cb309e8c",
+    "assertions": "evidence/typed-time-senders/1382e6.assertions",
+    "assertions_sha256": "20b65322f35b24c2f2452e0691c6c0da19e5c117c7ce98611550e214c1d5bf2c",
+    "json_evidence": "evidence/typed-time-senders-json/1382e6.json",
+    "json_evidence_sha256": "b770a1526018d9b46afbcc9a360901491c6961a52583153d7c18d60f803d4a4f",
+    "evidence": "evidence/time-senders.asm",
+    "assembly_corrections": [
+      "0x138306/0x138322/0x138334: recover hour/minute SendCmd2 R2/R3 and the 16-byte SYSTEMTIME output.",
+      "Recreate contiguous scratch storage using the original stack offsets; preserve adjacent bytes during copies.",
+      "Use int8_t for recovered signed-byte arithmetic/branches (LDRSB/SXTB); byte stores retain the same low eight bits."
+    ],
+    "dependencies": [
+      "_Z12GetLocalTimeP11_SYSTEMTIME",
+      "_Z12GetTickCountv"
+    ]
+  },
+  {
+    "addr": "0x1386f2",
+    "name": "CCanBMWHc::TimeSet",
+    "symbols": [
+      "_ZN9CCanBMWHc7TimeSetEv"
+    ],
+    "source": "abi/time_senders.cpp",
+    "return": "void",
+    "types": [
+      "void*"
+    ],
+    "output": "evidence/typed-time-senders/1386f2.c",
+    "output_sha256": "bce9cf79e6e28ec9c57fa77448701b70d0c235be8eb82b380f6bba06ad34413a",
+    "assertions": "evidence/typed-time-senders/1386f2.assertions",
+    "assertions_sha256": "0427dbe43970226c4a258652321ec4fc3001b9ae08ef9b685c14188716874a50",
+    "json_evidence": "evidence/typed-time-senders-json/1386f2.json",
+    "json_evidence_sha256": "7b8df325d05fa9d0f04d9ab396aa56ceceeb91d9c85f43a5d74903c501a318f0",
+    "evidence": "evidence/time-senders.asm",
+    "assembly_corrections": [
+      "Restore direct SP-relative field copies using ARM load/store widths and statement addresses; see time-senders-stack-copies.json.",
+      "Recreate contiguous scratch storage using the original stack offsets; preserve adjacent bytes during copies.",
+      "Use int8_t for recovered signed-byte arithmetic/branches (LDRSB/SXTB); byte stores retain the same low eight bits."
+    ],
+    "dependencies": [
+      "_Z12GetLocalTimeP11_SYSTEMTIME",
+      "_Z12GetTickCountv"
+    ]
+  },
+  {
+    "addr": "0x13bc48",
+    "name": "CCanSenova::TimeSet",
+    "symbols": [
+      "_ZN10CCanSenova7TimeSetEv"
+    ],
+    "source": "abi/time_senders.cpp",
+    "return": "void",
+    "types": [
+      "void*"
+    ],
+    "output": "evidence/typed-time-senders/13bc48.c",
+    "output_sha256": "258c1dbc7d5467befb3b9ff603183450f79c14cdb1c61a618cb31f8a7ae3fd8d",
+    "assertions": "evidence/typed-time-senders/13bc48.assertions",
+    "assertions_sha256": "79bc5432de0f805306917ed733aad8f125624891675d9b5a860a5ef2c0eeef92",
+    "json_evidence": "evidence/typed-time-senders-json/13bc48.json",
+    "json_evidence_sha256": "ffe1f6a0937a220134fcb8878b448851a9bc16992569554efd6b3ee6780d78af",
+    "evidence": "evidence/time-senders.asm",
+    "assembly_corrections": [
+      "Restore direct SP-relative field copies using ARM load/store widths and statement addresses; see time-senders-stack-copies.json.",
+      "Recreate contiguous scratch storage using the original stack offsets; preserve adjacent bytes during copies.",
+      "Use int8_t for recovered signed-byte arithmetic/branches (LDRSB/SXTB); byte stores retain the same low eight bits."
+    ],
+    "dependencies": [
+      "_Z12GetLocalTimeP11_SYSTEMTIME",
+      "_Z12GetTickCountv",
+      "_Z14Can_TimeFormatv"
+    ]
+  },
+  {
+    "addr": "0x13e6de",
+    "name": "CCanCheryTiggo::TimeSet",
+    "symbols": [
+      "_ZN14CCanCheryTiggo7TimeSetEv"
+    ],
+    "source": "abi/time_senders.cpp",
+    "return": "void",
+    "types": [
+      "void*"
+    ],
+    "output": "evidence/typed-time-senders/13e6de.c",
+    "output_sha256": "1025bf98487fd101631770d97a78adbf0d3f3ff008768c05db541e388d71135f",
+    "assertions": "evidence/typed-time-senders/13e6de.assertions",
+    "assertions_sha256": "fac594868a65205bee7ca569100d9593cc3f447cfd78d9129802775864a94454",
+    "json_evidence": "evidence/typed-time-senders-json/13e6de.json",
+    "json_evidence_sha256": "eb8eb2d1d3b85b25864fa5b7001b3d4652e43a01ace2459f075509a82132cdd8",
+    "evidence": "evidence/time-senders.asm",
+    "assembly_corrections": [
+      "Restore direct SP-relative field copies using ARM load/store widths and statement addresses; see time-senders-stack-copies.json.",
+      "Recreate contiguous scratch storage using the original stack offsets; preserve adjacent bytes during copies."
+    ],
+    "dependencies": [
+      "_Z12GetLocalTimeP11_SYSTEMTIME",
+      "_Z12GetTickCountv"
+    ]
+  },
+  {
+    "addr": "0x14118a",
+    "name": "CCanCheryAiRuize::TimeSet",
+    "symbols": [
+      "_ZN16CCanCheryAiRuize7TimeSetEv"
+    ],
+    "source": "abi/time_senders.cpp",
+    "return": "void",
+    "types": [
+      "void*"
+    ],
+    "output": "evidence/typed-time-senders/14118a.c",
+    "output_sha256": "861defa5b67fd3605b7d844be7ee53ed45b0db45d85f25eaec103f3e5d9f26b6",
+    "assertions": "evidence/typed-time-senders/14118a.assertions",
+    "assertions_sha256": "b830e1103db67daa07f1743130c2a3857998b69bee16d4aa14e045a66c3b4cfe",
+    "json_evidence": "evidence/typed-time-senders-json/14118a.json",
+    "json_evidence_sha256": "f5a522cff93fdeee2c63e6da2b933dfb55a20d595938597cbb19d02731e9877e",
+    "evidence": "evidence/time-senders.asm",
+    "assembly_corrections": [
+      "Restore direct SP-relative field copies using ARM load/store widths and statement addresses; see time-senders-stack-copies.json.",
+      "Recreate contiguous scratch storage using the original stack offsets; preserve adjacent bytes during copies.",
+      "Use int8_t for recovered signed-byte arithmetic/branches (LDRSB/SXTB); byte stores retain the same low eight bits."
+    ],
+    "dependencies": [
+      "_Z12GetLocalTimeP11_SYSTEMTIME",
+      "_Z12GetTickCountv"
+    ]
+  },
+  {
+    "addr": "0x141f54",
+    "name": "CCanZHV3::SendTime",
+    "symbols": [
+      "_ZN8CCanZHV38SendTimeEv"
+    ],
+    "source": "abi/time_senders.cpp",
+    "return": "void",
+    "types": [
+      "void*"
+    ],
+    "output": "evidence/typed-time-senders/141f54.c",
+    "output_sha256": "ce96bdb831aeb56a8f4d63592586546cdbb5a894cfb116b6bbc9d47876826fed",
+    "assertions": "evidence/typed-time-senders/141f54.assertions",
+    "assertions_sha256": "f80813ea625e4952fe06e2962c780b8b7a7c70df90bf702e45126626fd000d9a",
+    "json_evidence": "evidence/typed-time-senders-json/141f54.json",
+    "json_evidence_sha256": "c5ca20384aa4452aa688af919b30fcd574490a897ecf8de6dacbe1aae1430c09",
+    "evidence": "evidence/time-senders.asm",
+    "assembly_corrections": [
+      "Restore direct SP-relative field copies using ARM load/store widths and statement addresses; see time-senders-stack-copies.json.",
+      "Recreate contiguous scratch storage using the original stack offsets; preserve adjacent bytes during copies.",
+      "Use int8_t for recovered signed-byte arithmetic/branches (LDRSB/SXTB); byte stores retain the same low eight bits."
+    ],
+    "dependencies": [
+      "_Z12GetLocalTimeP11_SYSTEMTIME"
+    ]
+  },
+  {
+    "addr": "0x142cbc",
+    "name": "CCanZtDMx5::TimeSet",
+    "symbols": [
+      "_ZN10CCanZtDMx57TimeSetEv"
+    ],
+    "source": "abi/time_senders.cpp",
+    "return": "void",
+    "types": [
+      "void*"
+    ],
+    "output": "evidence/typed-time-senders/142cbc.c",
+    "output_sha256": "3c6acea1b4d82ae3c8239c1a9812f02bea14be690cbaa547a5fc3821fc0457e7",
+    "assertions": "evidence/typed-time-senders/142cbc.assertions",
+    "assertions_sha256": "c32e2b95c8a1624ac30195a76bf00e887fe44ccd62af90552bf43565b1f86b5f",
+    "json_evidence": "evidence/typed-time-senders-json/142cbc.json",
+    "json_evidence_sha256": "164e8a8c1e8eb7da301f10e2a9842566fc51e55cf76adb7d1317141d5e1f0e13",
+    "evidence": "evidence/time-senders.asm",
+    "assembly_corrections": [
+      "Restore direct SP-relative field copies using ARM load/store widths and statement addresses; see time-senders-stack-copies.json.",
+      "Recreate contiguous scratch storage using the original stack offsets; preserve adjacent bytes during copies.",
+      "Use int8_t for recovered signed-byte arithmetic/branches (LDRSB/SXTB); byte stores retain the same low eight bits."
+    ],
+    "dependencies": [
+      "_Z12GetLocalTimeP11_SYSTEMTIME",
+      "_Z12GetTickCountv"
+    ]
+  },
+  {
+    "addr": "0x14414a",
+    "name": "CCanDoblo::SendTime",
+    "symbols": [
+      "_ZN9CCanDoblo8SendTimeEv"
+    ],
+    "source": "abi/time_senders.cpp",
+    "return": "void",
+    "types": [
+      "void*"
+    ],
+    "output": "evidence/typed-time-senders/14414a.c",
+    "output_sha256": "9281b28f1c74ee396c3fe639eedab1997017229fda53fd378f385670c6531493",
+    "assertions": "evidence/typed-time-senders/14414a.assertions",
+    "assertions_sha256": "e60e56d9291f2ce00ca33b348a2cc1b422796151b85074e662d4720e066424ec",
+    "json_evidence": "evidence/typed-time-senders-json/14414a.json",
+    "json_evidence_sha256": "9f14e9c2bb5966adb58a1214fcc29fd8d31444d3bda92d81c6abc1760833a2ce",
+    "evidence": "evidence/time-senders.asm",
+    "assembly_corrections": [
+      "Restore direct SP-relative field copies using ARM load/store widths and statement addresses; see time-senders-stack-copies.json.",
+      "Recreate contiguous scratch storage using the original stack offsets; preserve adjacent bytes during copies.",
+      "Use int8_t for recovered signed-byte arithmetic/branches (LDRSB/SXTB); byte stores retain the same low eight bits."
+    ],
+    "dependencies": [
+      "_Z12GetLocalTimeP11_SYSTEMTIME",
+      "_Z12GetTickCountv"
+    ]
+  },
+  {
+    "addr": "0x147184",
+    "name": "CCanDffg::SendTime",
+    "symbols": [
+      "_ZN8CCanDffg8SendTimeEv"
+    ],
+    "source": "abi/time_senders.cpp",
+    "return": "void",
+    "types": [
+      "void*"
+    ],
+    "output": "evidence/typed-time-senders/147184.c",
+    "output_sha256": "7d72b2318f88ff143248b7bbd58b709ceb30250affb76798645006803ebf7c46",
+    "assertions": "evidence/typed-time-senders/147184.assertions",
+    "assertions_sha256": "2d821e0b5ca63406fa790cafd00c4d6b698bfec7820790234dd535c62909d5a1",
+    "json_evidence": "evidence/typed-time-senders-json/147184.json",
+    "json_evidence_sha256": "f3354fed524043cd27c599ca7ec9f49d6e997a13718e0f92d5e4f9c1a46ab15a",
+    "evidence": "evidence/time-senders.asm",
+    "assembly_corrections": [
+      "Recreate contiguous scratch storage using the original stack offsets; preserve adjacent bytes during copies.",
+      "Use int8_t for recovered signed-byte arithmetic/branches (LDRSB/SXTB); byte stores retain the same low eight bits."
+    ],
+    "dependencies": [
+      "_Z12GetLocalTimeP11_SYSTEMTIME",
+      "_Z12GetTickCountv"
+    ]
+  },
+  {
+    "addr": "0x148028",
+    "name": "CCanB50_2016::TimeSet",
+    "symbols": [
+      "_ZN12CCanB50_20167TimeSetEv"
+    ],
+    "source": "abi/time_senders.cpp",
+    "return": "void",
+    "types": [
+      "void*"
+    ],
+    "output": "evidence/typed-time-senders/148028.c",
+    "output_sha256": "ba3947795bf3f603bc7c7176bef0e49d1600db6adc78549c484fc2e95eae5735",
+    "assertions": "evidence/typed-time-senders/148028.assertions",
+    "assertions_sha256": "0b95c40e82f72f9cf792f55d88cb0a78bf6e6dbbc1831284274654a72d73e4d6",
+    "json_evidence": "evidence/typed-time-senders-json/148028.json",
+    "json_evidence_sha256": "c59fb50d2d0c11dc244b0811fb4213f737c201bb593d5f9bcc3e1315e35eb95c",
+    "evidence": "evidence/time-senders.asm",
+    "assembly_corrections": [
+      "Restore direct SP-relative field copies using ARM load/store widths and statement addresses; see time-senders-stack-copies.json.",
+      "Recreate contiguous scratch storage using the original stack offsets; preserve adjacent bytes during copies.",
+      "Use int8_t for recovered signed-byte arithmetic/branches (LDRSB/SXTB); byte stores retain the same low eight bits."
+    ],
+    "dependencies": [
+      "_Z10Can_GetVolv",
+      "_Z12GetLocalTimeP11_SYSTEMTIME",
+      "_Z12GetTickCountv",
+      "_Z13Gan_IsVolMutev",
+      "_Z5Sleepi"
+    ]
+  },
+  {
+    "addr": "0x148d40",
+    "name": "CCanGeelyEC7::SendTime",
+    "symbols": [
+      "_ZN12CCanGeelyEC78SendTimeEv"
+    ],
+    "source": "abi/time_senders.cpp",
+    "return": "void",
+    "types": [
+      "void*"
+    ],
+    "output": "evidence/typed-time-senders/148d40.c",
+    "output_sha256": "9562c6aca7e9fc5f0caa693b0289296c2f63e827406efece26bb1c70d515c7f5",
+    "assertions": "evidence/typed-time-senders/148d40.assertions",
+    "assertions_sha256": "05efda26a88012e7ffe9f16c66e3d83c88a1634e0f045a6c95deb3b1550d031a",
+    "json_evidence": "evidence/typed-time-senders-json/148d40.json",
+    "json_evidence_sha256": "69b28ebe25d947ca31ccb0abe90a72e61cf1edeb4706a15e9456074c367b0808",
+    "evidence": "evidence/time-senders.asm",
+    "assembly_corrections": [
+      "Restore direct SP-relative field copies using ARM load/store widths and statement addresses; see time-senders-stack-copies.json.",
+      "Recreate contiguous scratch storage using the original stack offsets; preserve adjacent bytes during copies.",
+      "Use int8_t for recovered signed-byte arithmetic/branches (LDRSB/SXTB); byte stores retain the same low eight bits."
+    ],
+    "dependencies": [
+      "_Z12GetLocalTimeP11_SYSTEMTIME",
+      "_Z12GetTickCountv"
+    ]
+  },
+  {
+    "addr": "0x14aa3c",
+    "name": "CCanCS75::TimeSet",
+    "symbols": [
+      "_ZN8CCanCS757TimeSetEv"
+    ],
+    "source": "abi/time_senders.cpp",
+    "return": "void",
+    "types": [
+      "void*"
+    ],
+    "output": "evidence/typed-time-senders/14aa3c.c",
+    "output_sha256": "e10792be7dec1c778eef6819bef845b0a8232c3e8be379545711369cf643bbaa",
+    "assertions": "evidence/typed-time-senders/14aa3c.assertions",
+    "assertions_sha256": "0dba8f64d7440c1aeee53117406e07e86c55b24c4108498a046d069b3d34d938",
+    "json_evidence": "evidence/typed-time-senders-json/14aa3c.json",
+    "json_evidence_sha256": "f53e565a59636384bd98c9cf4d4b47eccd6fcabd31df5613494556f78fc59317",
+    "evidence": "evidence/time-senders.asm",
+    "assembly_corrections": [
+      "Restore direct SP-relative field copies using ARM load/store widths and statement addresses; see time-senders-stack-copies.json.",
+      "Recreate contiguous scratch storage using the original stack offsets; preserve adjacent bytes during copies."
+    ],
+    "dependencies": [
+      "_Z12GetLocalTimeP11_SYSTEMTIME",
+      "_Z12GetTickCountv"
+    ]
+  },
+  {
+    "addr": "0x14bc7c",
+    "name": "CCanBydAs::TimeSet",
+    "symbols": [
+      "_ZN9CCanBydAs7TimeSetEv"
+    ],
+    "source": "abi/time_senders.cpp",
+    "return": "void",
+    "types": [
+      "void*"
+    ],
+    "output": "evidence/typed-time-senders/14bc7c.c",
+    "output_sha256": "cc8d2a9912793bf1241643fd0215b1c3c8debd7011fac05f439c7ac167d43269",
+    "assertions": "evidence/typed-time-senders/14bc7c.assertions",
+    "assertions_sha256": "93c7ef9a7153a6751afb835b1a4cc77d94b553136aef994eaaa19b3546dea8a0",
+    "json_evidence": "evidence/typed-time-senders-json/14bc7c.json",
+    "json_evidence_sha256": "88f1f2afca16a9a151253fa4d94597afffe436cd7aa5ac5e805216c24d019bd5",
+    "evidence": "evidence/time-senders.asm",
+    "assembly_corrections": [
+      "Restore direct SP-relative field copies using ARM load/store widths and statement addresses; see time-senders-stack-copies.json.",
+      "Recreate contiguous scratch storage using the original stack offsets; preserve adjacent bytes during copies.",
+      "Use int8_t for recovered signed-byte arithmetic/branches (LDRSB/SXTB); byte stores retain the same low eight bits."
+    ],
+    "dependencies": [
+      "_Z12GetLocalTimeP11_SYSTEMTIME",
+      "_Z12GetTickCountv"
+    ]
+  },
+  {
+    "addr": "0x14cc36",
+    "name": "CCanCcH2::TimeSet",
+    "symbols": [
+      "_ZN8CCanCcH27TimeSetEhh"
+    ],
+    "source": "abi/time_senders.cpp",
+    "return": "void",
+    "types": [
+      "void*",
+      "unsigned char",
+      "unsigned char"
+    ],
+    "output": "evidence/typed-time-senders/14cc36.c",
+    "output_sha256": "bda5b12adebd8f7eef4d3fa9cf9729399cf561b53b97b532a453ff6536ecd0f6",
+    "assertions": "evidence/typed-time-senders/14cc36.assertions",
+    "assertions_sha256": "c0b2a7433a6901a204d3d9837c0508df8272581e45d3db34128f5b64f37c9a30",
+    "json_evidence": "evidence/typed-time-senders-json/14cc36.json",
+    "json_evidence_sha256": "333af7ceef2f8068a7b6b6845112e5bcafcced81ba7fa70d23bc48bed464aa3c",
+    "evidence": "evidence/time-senders.asm",
+    "assembly_corrections": [],
+    "dependencies": [
+      "_ZN8CCanCcH26CarSetEhhh"
+    ]
+  },
+  {
+    "addr": "0x14cca4",
+    "name": "CCanCcH2::SendTime",
+    "symbols": [
+      "_ZN8CCanCcH28SendTimeEv"
+    ],
+    "source": "abi/time_senders.cpp",
+    "return": "unsigned int",
+    "types": [
+      "void*"
+    ],
+    "output": "evidence/typed-time-senders/14cca4.c",
+    "output_sha256": "e4e29f4e91c02b00fbb8ca8f9b000bc143afd937dbed1c6808d9dd9cac91a54d",
+    "assertions": "evidence/typed-time-senders/14cca4.assertions",
+    "assertions_sha256": "03b78a3b1aa26de875a59afad4a922d3a000e0f7b0e452310e91fe4aa545817d",
+    "json_evidence": "evidence/typed-time-senders-json/14cca4.json",
+    "json_evidence_sha256": "ee4d1163e1118488a62ceb6f758fb529adab0c268878aee520b47f8226db503b",
+    "evidence": "evidence/time-senders.asm",
+    "assembly_corrections": [
+      "Entry PUSH saves unspecified R2 in a scratch slot; the slot is overwritten by GetLocalTime before any read. Remove the dead input-register spill.",
+      "Recreate contiguous scratch storage using the original stack offsets; preserve adjacent bytes during copies."
+    ],
+    "dependencies": [
+      "_Z12GetLocalTimeP11_SYSTEMTIME",
+      "_Z12GetTickCountv",
+      "_ZN8CCanCcH27TimeSetEhh"
+    ]
+  },
+  {
+    "addr": "0x14d946",
+    "name": "CCanCC_H6::SendTime",
+    "symbols": [
+      "_ZN9CCanCC_H68SendTimeEv"
+    ],
+    "source": "abi/time_senders.cpp",
+    "return": "void",
+    "types": [
+      "void*"
+    ],
+    "output": "evidence/typed-time-senders/14d946.c",
+    "output_sha256": "a67c087cc2ac09c9ffd79180edcdc599776c0426cf4a30092b8e3a114a0fa579",
+    "assertions": "evidence/typed-time-senders/14d946.assertions",
+    "assertions_sha256": "4859e5ff1f3271e1447359e7fcac19ade09548f377d677091a3138377d970e72",
+    "json_evidence": "evidence/typed-time-senders-json/14d946.json",
+    "json_evidence_sha256": "26eda4de7d7f76b284a29e5a5ab2629539aad516bf4698d876363f29f8687a46",
+    "evidence": "evidence/time-senders.asm",
+    "assembly_corrections": [
+      "Restore direct SP-relative field copies using ARM load/store widths and statement addresses; see time-senders-stack-copies.json.",
+      "Recreate contiguous scratch storage using the original stack offsets; preserve adjacent bytes during copies.",
+      "Use int8_t for recovered signed-byte arithmetic/branches (LDRSB/SXTB); byte stores retain the same low eight bits."
+    ],
+    "dependencies": [
+      "_Z12GetLocalTimeP11_SYSTEMTIME",
+      "_Z12GetTickCountv",
+      "_Z5Sleepi"
+    ]
+  },
+  {
+    "addr": "0x14ea78",
+    "name": "CCanRwRx5::TimeSet",
+    "symbols": [
+      "_ZN9CCanRwRx57TimeSetEv"
+    ],
+    "source": "abi/time_senders.cpp",
+    "return": "void",
+    "types": [
+      "void*"
+    ],
+    "output": "evidence/typed-time-senders/14ea78.c",
+    "output_sha256": "d52c4730b3e0f4423400506e461edb41816603fd18c5ca655f4cabedec4ad736",
+    "assertions": "evidence/typed-time-senders/14ea78.assertions",
+    "assertions_sha256": "3b8ce4b2b8694ff5597f285db48953d2257b042702d39b1da366670b5cc872a5",
+    "json_evidence": "evidence/typed-time-senders-json/14ea78.json",
+    "json_evidence_sha256": "382a0eeef9460b69e223955cfde5d99a6705837aefe70f5f4f052509b3fb2627",
+    "evidence": "evidence/time-senders.asm",
+    "assembly_corrections": [
+      "Restore direct SP-relative field copies using ARM load/store widths and statement addresses; see time-senders-stack-copies.json.",
+      "Recreate contiguous scratch storage using the original stack offsets; preserve adjacent bytes during copies."
+    ],
+    "dependencies": [
+      "_Z12GetLocalTimeP11_SYSTEMTIME",
+      "_Z12GetTickCountv"
+    ]
+  },
+  {
+    "addr": "0x152f38",
+    "name": "CCanDfJyX5::TimeSet",
+    "symbols": [
+      "_ZN10CCanDfJyX57TimeSetEv"
+    ],
+    "source": "abi/time_senders.cpp",
+    "return": "void",
+    "types": [
+      "void*"
+    ],
+    "output": "evidence/typed-time-senders/152f38.c",
+    "output_sha256": "f9a03be3b64f43192300a3489f63a7ed6c843ceef109ae8ef001ad00ecc0d2dd",
+    "assertions": "evidence/typed-time-senders/152f38.assertions",
+    "assertions_sha256": "55824d0fc9c00248619e42e8d17bb170d4594d0b963a96ab917d45882f6cc518",
+    "json_evidence": "evidence/typed-time-senders-json/152f38.json",
+    "json_evidence_sha256": "37164d2683e197290a933c92705325fb12e31a059e5bf1d2909c2519effab247",
+    "evidence": "evidence/time-senders.asm",
+    "assembly_corrections": [
+      "Restore direct SP-relative field copies using ARM load/store widths and statement addresses; see time-senders-stack-copies.json.",
+      "Recreate contiguous scratch storage using the original stack offsets; preserve adjacent bytes during copies."
+    ],
+    "dependencies": [
+      "_Z12GetLocalTimeP11_SYSTEMTIME",
+      "_Z12GetTickCountv"
+    ]
+  },
+  {
+    "addr": "0x1539fc",
+    "name": "CCanAccordXbs::SendTime",
+    "symbols": [
+      "_ZN13CCanAccordXbs8SendTimeEv"
+    ],
+    "source": "abi/time_senders.cpp",
+    "return": "void",
+    "types": [
+      "void*"
+    ],
+    "output": "evidence/typed-time-senders/1539fc.c",
+    "output_sha256": "3a5fc68c3492edd13419bb55013bcafc4bfd9416e7f1b6108fd633a2424cd817",
+    "assertions": "evidence/typed-time-senders/1539fc.assertions",
+    "assertions_sha256": "963b8477f2692556a036a316f1a7898cd27766d1b0fc9668143394647a6809f3",
+    "json_evidence": "evidence/typed-time-senders-json/1539fc.json",
+    "json_evidence_sha256": "529cc42fa731b5d689ec92c99f91be7d094fd8a8cc9fb6be096af17ad713a882",
+    "evidence": "evidence/time-senders.asm",
+    "assembly_corrections": [
+      "Restore direct SP-relative field copies using ARM load/store widths and statement addresses; see time-senders-stack-copies.json.",
+      "Recreate contiguous scratch storage using the original stack offsets; preserve adjacent bytes during copies.",
+      "Use int8_t for recovered signed-byte arithmetic/branches (LDRSB/SXTB); byte stores retain the same low eight bits."
+    ],
+    "dependencies": [
+      "_Z12GetLocalTimeP11_SYSTEMTIME",
+      "_Z12GetTickCountv"
+    ]
+  },
+  {
+    "addr": "0x1553ec",
+    "name": "CCanBaicEC180::TimeSet",
+    "symbols": [
+      "_ZN13CCanBaicEC1807TimeSetEv"
+    ],
+    "source": "abi/time_senders.cpp",
+    "return": "void",
+    "types": [
+      "void*"
+    ],
+    "output": "evidence/typed-time-senders/1553ec.c",
+    "output_sha256": "4d5e872461681dee7a3f880ef1af96103268134c4e5a2ee0ebc42fd9dde824a4",
+    "assertions": "evidence/typed-time-senders/1553ec.assertions",
+    "assertions_sha256": "f96aba11e46d875c475e2d7b9c9cbecbe9dcaffca1d902600ea9cfda1aeb6659",
+    "json_evidence": "evidence/typed-time-senders-json/1553ec.json",
+    "json_evidence_sha256": "395f32c2c1a27686e6dd03132907d2017c691ba7914bb313eea28ce08978549a",
+    "evidence": "evidence/time-senders.asm",
+    "assembly_corrections": [
+      "Restore direct SP-relative field copies using ARM load/store widths and statement addresses; see time-senders-stack-copies.json.",
+      "Recreate contiguous scratch storage using the original stack offsets; preserve adjacent bytes during copies.",
+      "Use int8_t for recovered signed-byte arithmetic/branches (LDRSB/SXTB); byte stores retain the same low eight bits."
+    ],
+    "dependencies": [
+      "_Z12GetLocalTimeP11_SYSTEMTIME",
+      "_Z12GetTickCountv",
+      "_Z14Can_TimeFormatv"
+    ]
+  },
+  {
+    "addr": "0x15598c",
+    "name": "CCanAccordLowXbs::SendTime",
+    "symbols": [
+      "_ZN16CCanAccordLowXbs8SendTimeEv"
+    ],
+    "source": "abi/time_senders.cpp",
+    "return": "void",
+    "types": [
+      "void*"
+    ],
+    "output": "evidence/typed-time-senders/15598c.c",
+    "output_sha256": "5feef0cff9d7cf19aabbbb444ecaeaafb35153161d008bd307de3e1fe34581c9",
+    "assertions": "evidence/typed-time-senders/15598c.assertions",
+    "assertions_sha256": "44a8dca91ab606ed88b17afd24e7c25817dc683bbc8d575db0809ef0164f48db",
+    "json_evidence": "evidence/typed-time-senders-json/15598c.json",
+    "json_evidence_sha256": "83620e5e08bdb0ecb9d44588fe9dedc204089992c9484eae631cefb67545a8c4",
+    "evidence": "evidence/time-senders.asm",
+    "assembly_corrections": [
+      "Restore direct SP-relative field copies using ARM load/store widths and statement addresses; see time-senders-stack-copies.json.",
+      "Recreate contiguous scratch storage using the original stack offsets; preserve adjacent bytes during copies.",
+      "Use int8_t for recovered signed-byte arithmetic/branches (LDRSB/SXTB); byte stores retain the same low eight bits."
+    ],
+    "dependencies": [
+      "_Z12GetLocalTimeP11_SYSTEMTIME",
+      "_Z12GetTickCountv"
+    ]
+  },
+  {
+    "addr": "0x156d98",
+    "name": "CCanKrSeries::SendTime",
+    "symbols": [
+      "_ZN12CCanKrSeries8SendTimeEv"
+    ],
+    "source": "abi/time_senders.cpp",
+    "return": "void",
+    "types": [
+      "void*"
+    ],
+    "output": "evidence/typed-time-senders/156d98.c",
+    "output_sha256": "4a544b3fcc7ee83698e0e8813ca20f61382c7bdd408faec2a24ebefda3aac8f2",
+    "assertions": "evidence/typed-time-senders/156d98.assertions",
+    "assertions_sha256": "6d1b89098de790c4093e61b88136339c4b2b308ab340486150787bcc8f1cea2a",
+    "json_evidence": "evidence/typed-time-senders-json/156d98.json",
+    "json_evidence_sha256": "16d0c6e379df51cd6cb49ad3c1e9fcb128f87e3db7a4e6c4d3106a26fe967a14",
+    "evidence": "evidence/time-senders.asm",
+    "assembly_corrections": [
+      "Restore direct SP-relative field copies using ARM load/store widths and statement addresses; see time-senders-stack-copies.json.",
+      "Recreate contiguous scratch storage using the original stack offsets; preserve adjacent bytes during copies.",
+      "Use int8_t for recovered signed-byte arithmetic/branches (LDRSB/SXTB); byte stores retain the same low eight bits."
+    ],
+    "dependencies": [
+      "_Z12GetLocalTimeP11_SYSTEMTIME",
+      "_Z12GetTickCountv"
+    ]
+  },
+  {
+    "addr": "0x159798",
+    "name": "CCanJACRefineWc::TimeSet",
+    "symbols": [
+      "_ZN15CCanJACRefineWc7TimeSetEv"
+    ],
+    "source": "abi/time_senders.cpp",
+    "return": "void",
+    "types": [
+      "void*"
+    ],
+    "output": "evidence/typed-time-senders/159798.c",
+    "output_sha256": "75b06dd39fda7d7deaa24b13c4628cbc1e4a8a9d3aa544b6577243a8eeda5a08",
+    "assertions": "evidence/typed-time-senders/159798.assertions",
+    "assertions_sha256": "481def3c738d3ed11d5568875c01db4d46b94636946fe0eb2076ca9d592f71b3",
+    "json_evidence": "evidence/typed-time-senders-json/159798.json",
+    "json_evidence_sha256": "32845ea8dc212697b7f84bf3333f35667147cf210c52178f574a7a0e61b3e2ac",
+    "evidence": "evidence/time-senders.asm",
+    "assembly_corrections": [
+      "Restore direct SP-relative field copies using ARM load/store widths and statement addresses; see time-senders-stack-copies.json.",
+      "Recreate contiguous scratch storage using the original stack offsets; preserve adjacent bytes during copies.",
+      "Use int8_t for recovered signed-byte arithmetic/branches (LDRSB/SXTB); byte stores retain the same low eight bits."
+    ],
+    "dependencies": [
+      "_Z12GetLocalTimeP11_SYSTEMTIME",
+      "_Z12GetTickCountv"
+    ]
+  },
+  {
+    "addr": "0x15b1e4",
+    "name": "CCanChrOthXbs::SendTime",
+    "symbols": [
+      "_ZN13CCanChrOthXbs8SendTimeEv"
+    ],
+    "source": "abi/time_senders.cpp",
+    "return": "void",
+    "types": [
+      "void*"
+    ],
+    "output": "evidence/typed-time-senders/15b1e4.c",
+    "output_sha256": "eb13ed84390ed0c39b5dd52a2897957e587d726c667d6310fd623eecaa67e78a",
+    "assertions": "evidence/typed-time-senders/15b1e4.assertions",
+    "assertions_sha256": "c6a3bc44ea96573abb2cdb8af11ec12e9f96d3c367c0f53dfbe2122347f27685",
+    "json_evidence": "evidence/typed-time-senders-json/15b1e4.json",
+    "json_evidence_sha256": "45e201cf1b522f2184fc937d9c4b3decbfd47a8016ae5a558a44865bd30b5f9c",
+    "evidence": "evidence/time-senders.asm",
+    "assembly_corrections": [
+      "Restore direct SP-relative field copies using ARM load/store widths and statement addresses; see time-senders-stack-copies.json.",
+      "Recreate contiguous scratch storage using the original stack offsets; preserve adjacent bytes during copies.",
+      "Use int8_t for recovered signed-byte arithmetic/branches (LDRSB/SXTB); byte stores retain the same low eight bits."
+    ],
+    "dependencies": [
+      "_Z12GetLocalTimeP11_SYSTEMTIME",
+      "_Z12GetTickCountv",
+      "_Z5Sleepi",
+      "_ZNK4CCan13GetCanSubTypeEv"
+    ]
+  },
+  {
+    "addr": "0x162334",
+    "name": "CCanSailDtT60Rzc::TimeSet",
+    "symbols": [
+      "_ZN16CCanSailDtT60Rzc7TimeSetEv"
+    ],
+    "source": "abi/time_senders.cpp",
+    "return": "void",
+    "types": [
+      "void*"
+    ],
+    "output": "evidence/typed-time-senders/162334.c",
+    "output_sha256": "7e05d44f0204a37a43105a2daf379dafd6a8ea0313645d6de9b5ca524d88df4d",
+    "assertions": "evidence/typed-time-senders/162334.assertions",
+    "assertions_sha256": "b459fa472402444e1ba19c52cc6b11c8eeebcd4609827c852f52c3eb4e3137d5",
+    "json_evidence": "evidence/typed-time-senders-json/162334.json",
+    "json_evidence_sha256": "f08de0ec834aeb55d87130630f968de49de7c24016ea8268e12a4f52ca9ddaf3",
+    "evidence": "evidence/time-senders.asm",
+    "assembly_corrections": [
+      "Restore direct SP-relative field copies using ARM load/store widths and statement addresses; see time-senders-stack-copies.json.",
+      "Recreate contiguous scratch storage using the original stack offsets; preserve adjacent bytes during copies.",
+      "Use int8_t for recovered signed-byte arithmetic/branches (LDRSB/SXTB); byte stores retain the same low eight bits."
+    ],
+    "dependencies": [
+      "_Z12GetLocalTimeP11_SYSTEMTIME",
+      "_Z12GetTickCountv"
+    ]
+  },
+  {
+    "addr": "0x165bdc",
+    "name": "CCanToyotaRzc::TimeSet",
+    "symbols": [
+      "_ZN13CCanToyotaRzc7TimeSetEv"
+    ],
+    "source": "abi/time_senders.cpp",
+    "return": "void",
+    "types": [
+      "void*"
+    ],
+    "output": "evidence/typed-time-senders/165bdc.c",
+    "output_sha256": "3e03a39a5d50c78d0ae51481aacfa81c1492eb8bdf0884cd4e956deba32bc40b",
+    "assertions": "evidence/typed-time-senders/165bdc.assertions",
+    "assertions_sha256": "a9207a3cf9361935ca1b58000ee760fab1740986c75b0b7aa4c540850745bbdc",
+    "json_evidence": "evidence/typed-time-senders-json/165bdc.json",
+    "json_evidence_sha256": "1a2fc066e032c406b95428fa78f0c660c66bc558083bd37bfaeab6bdcb81ed05",
+    "evidence": "evidence/time-senders.asm",
+    "assembly_corrections": [
+      "Restore direct SP-relative field copies using ARM load/store widths and statement addresses; see time-senders-stack-copies.json.",
+      "Recreate contiguous scratch storage using the original stack offsets; preserve adjacent bytes during copies."
+    ],
+    "dependencies": [
+      "_Z12GetLocalTimeP11_SYSTEMTIME",
+      "_Z12GetTickCountv"
+    ]
+  },
+  {
+    "addr": "0x166d50",
+    "name": "CCanQorosDj::TimeSet",
+    "symbols": [
+      "_ZN11CCanQorosDj7TimeSetEv"
+    ],
+    "source": "abi/time_senders.cpp",
+    "return": "void",
+    "types": [
+      "void*"
+    ],
+    "output": "evidence/typed-time-senders/166d50.c",
+    "output_sha256": "528902372f8fa41605d9d0a514ed99381b89fb0d27e7f7d71c8c0c5eafbc24cb",
+    "assertions": "evidence/typed-time-senders/166d50.assertions",
+    "assertions_sha256": "5bbd1343d617bb26c738e31a0a6fd3ca040ee3c1bec0545e8abd19c6dadaac61",
+    "json_evidence": "evidence/typed-time-senders-json/166d50.json",
+    "json_evidence_sha256": "47471bb5a44dea403338276d4d60f90064b2a2dee5952af63c9479a7128edb24",
+    "evidence": "evidence/time-senders.asm",
+    "assembly_corrections": [
+      "Restore direct SP-relative field copies using ARM load/store widths and statement addresses; see time-senders-stack-copies.json.",
+      "Recreate contiguous scratch storage using the original stack offsets; preserve adjacent bytes during copies.",
+      "Use int8_t for recovered signed-byte arithmetic/branches (LDRSB/SXTB); byte stores retain the same low eight bits."
+    ],
+    "dependencies": [
+      "_Z12GetLocalTimeP11_SYSTEMTIME",
+      "_Z12GetTickCountv"
+    ]
+  },
+  {
+    "addr": "0x167abc",
+    "name": "CCanQorosBnr::TimeSet",
+    "symbols": [
+      "_ZN12CCanQorosBnr7TimeSetEv"
+    ],
+    "source": "abi/time_senders.cpp",
+    "return": "void",
+    "types": [
+      "void*"
+    ],
+    "output": "evidence/typed-time-senders/167abc.c",
+    "output_sha256": "15166f8bb008846a5ebac3ed5647fc5ef5e750e41ac94a6c51b7133ee3cc6331",
+    "assertions": "evidence/typed-time-senders/167abc.assertions",
+    "assertions_sha256": "103d1bc9f26e1e429f5637e0637671b2a043813ec1b5ed8b8735592beace7007",
+    "json_evidence": "evidence/typed-time-senders-json/167abc.json",
+    "json_evidence_sha256": "b6af1f4baa95c872665992c323d9300bd59d06edf8e82a96ec2d7420590a6e7c",
+    "evidence": "evidence/time-senders.asm",
+    "assembly_corrections": [
+      "Restore direct SP-relative field copies using ARM load/store widths and statement addresses; see time-senders-stack-copies.json.",
+      "Recreate contiguous scratch storage using the original stack offsets; preserve adjacent bytes during copies.",
+      "Use int8_t for recovered signed-byte arithmetic/branches (LDRSB/SXTB); byte stores retain the same low eight bits."
+    ],
+    "dependencies": [
+      "_Z12GetLocalTimeP11_SYSTEMTIME",
+      "_Z12GetTickCountv"
+    ]
+  },
+  {
+    "addr": "0x1693e0",
+    "name": "CCanHanT_OD::TimeSet",
+    "symbols": [
+      "_ZN11CCanHanT_OD7TimeSetEv"
+    ],
+    "source": "abi/time_senders.cpp",
+    "return": "void",
+    "types": [
+      "void*"
+    ],
+    "output": "evidence/typed-time-senders/1693e0.c",
+    "output_sha256": "552048592678f763b2378e9a5423d151281ead6c3aa5def1193183036dc9cc81",
+    "assertions": "evidence/typed-time-senders/1693e0.assertions",
+    "assertions_sha256": "81d320dda5eb995d58000a9b15be351161bebc06f3b1fe445b4162d14a1a6a49",
+    "json_evidence": "evidence/typed-time-senders-json/1693e0.json",
+    "json_evidence_sha256": "3d56080a4fa6d36dda495bf779ba94d79378afdac6808c01e5edb3a135a88392",
+    "evidence": "evidence/time-senders.asm",
+    "assembly_corrections": [
+      "Restore direct SP-relative field copies using ARM load/store widths and statement addresses; see time-senders-stack-copies.json.",
+      "Recreate contiguous scratch storage using the original stack offsets; preserve adjacent bytes during copies."
+    ],
+    "dependencies": [
+      "_Z12GetLocalTimeP11_SYSTEMTIME",
+      "_Z12GetTickCountv"
+    ]
+  },
+  {
+    "addr": "0x16c078",
+    "name": "CCanBC_ZMYT::TimeSet",
+    "symbols": [
+      "_ZN11CCanBC_ZMYT7TimeSetEv"
+    ],
+    "source": "abi/time_senders.cpp",
+    "return": "void",
+    "types": [
+      "void*"
+    ],
+    "output": "evidence/typed-time-senders/16c078.c",
+    "output_sha256": "c5145fdc5ba57a00d24bd8798497944d26844c7ab9c92a8c962de70e53832523",
+    "assertions": "evidence/typed-time-senders/16c078.assertions",
+    "assertions_sha256": "9f1ddbd250a417378d95cce27f29b127860db30de055e1878eea1190b5ac9ea8",
+    "json_evidence": "evidence/typed-time-senders-json/16c078.json",
+    "json_evidence_sha256": "9875e09f6dd91e1c6aabc4148e408776b8baf77a7970853c5552ec46733d9a73",
+    "evidence": "evidence/time-senders.asm",
+    "assembly_corrections": [
+      "Restore direct SP-relative field copies using ARM load/store widths and statement addresses; see time-senders-stack-copies.json.",
+      "Recreate contiguous scratch storage using the original stack offsets; preserve adjacent bytes during copies.",
+      "Use int8_t for recovered signed-byte arithmetic/branches (LDRSB/SXTB); byte stores retain the same low eight bits."
+    ],
+    "dependencies": [
+      "_Z12GetLocalTimeP11_SYSTEMTIME",
+      "_Z12GetTickCountv"
+    ]
+  },
+  {
+    "addr": "0x16c978",
+    "name": "CCanHyundaiXbs::SendTime",
+    "symbols": [
+      "_ZN14CCanHyundaiXbs8SendTimeEv"
+    ],
+    "source": "abi/time_senders.cpp",
+    "return": "void",
+    "types": [
+      "void*"
+    ],
+    "output": "evidence/typed-time-senders/16c978.c",
+    "output_sha256": "0a40aa37453b815fca97b61d0f4d8be9805555ff34e3c8aca8536b866334a963",
+    "assertions": "evidence/typed-time-senders/16c978.assertions",
+    "assertions_sha256": "a7e2714a4bc3ae3f77d5fe06b21926f7a64ee83ac14389dc64ecc2a17804c099",
+    "json_evidence": "evidence/typed-time-senders-json/16c978.json",
+    "json_evidence_sha256": "7d8a7f2af407d15f51449a923582c08b9699cbfc5feacce46d1f3736fec5cdd5",
+    "evidence": "evidence/time-senders.asm",
+    "assembly_corrections": [
+      "Restore direct SP-relative field copies using ARM load/store widths and statement addresses; see time-senders-stack-copies.json.",
+      "Recreate contiguous scratch storage using the original stack offsets; preserve adjacent bytes during copies.",
+      "Use int8_t for recovered signed-byte arithmetic/branches (LDRSB/SXTB); byte stores retain the same low eight bits."
+    ],
+    "dependencies": [
+      "_Z12GetLocalTimeP11_SYSTEMTIME"
+    ]
+  },
+  {
+    "addr": "0x171972",
+    "name": "CCanFordRzc::SendTime",
+    "symbols": [
+      "_ZN11CCanFordRzc8SendTimeEv"
+    ],
+    "source": "abi/time_senders.cpp",
+    "return": "void",
+    "types": [
+      "void*"
+    ],
+    "output": "evidence/typed-time-senders/171972.c",
+    "output_sha256": "1361cf9a6e90dd6c1e6e903cc50421ede92396d4844ce79c016b9c8e6f8d044c",
+    "assertions": "evidence/typed-time-senders/171972.assertions",
+    "assertions_sha256": "c908ee6398e02dba839053e863de23fc271a0f8a94d954692811ccca37bb0111",
+    "json_evidence": "evidence/typed-time-senders-json/171972.json",
+    "json_evidence_sha256": "1a566077f4361f3ff387ff3926e606766dcdec554a05a9fbbda77dd9b44d8dac",
+    "evidence": "evidence/time-senders.asm",
+    "assembly_corrections": [
+      "Restore direct SP-relative field copies using ARM load/store widths and statement addresses; see time-senders-stack-copies.json.",
+      "Recreate contiguous scratch storage using the original stack offsets; preserve adjacent bytes during copies.",
+      "Use int8_t for recovered signed-byte arithmetic/branches (LDRSB/SXTB); byte stores retain the same low eight bits."
+    ],
+    "dependencies": [
+      "_Z12GetLocalTimeP11_SYSTEMTIME",
+      "_Z12GetTickCountv",
+      "_Z5Sleepi"
+    ]
+  },
+  {
+    "addr": "0x174460",
+    "name": "CCanLandWindRzc::SendTime",
+    "symbols": [
+      "_ZN15CCanLandWindRzc8SendTimeEv"
+    ],
+    "source": "abi/time_senders.cpp",
+    "return": "unsigned int",
+    "types": [
+      "void*"
+    ],
+    "output": "evidence/typed-time-senders/174460.c",
+    "output_sha256": "75165ff6c8b5961db3e18ee025bdac8fa252b80a8c6dfce56d3d3004a89788df",
+    "assertions": "evidence/typed-time-senders/174460.assertions",
+    "assertions_sha256": "b81b9309087f4f2f735a63e617b494b26c371b2057f63a246a13beee139d6749",
+    "json_evidence": "evidence/typed-time-senders-json/174460.json",
+    "json_evidence_sha256": "582395a05e3ac605e77ccd0e17bf0d210b541b72e518cbd341ef6f72a63ae47d",
+    "evidence": "evidence/time-senders.asm",
+    "assembly_corrections": [
+      "Entry PUSH saves unspecified R2 in a scratch slot; the slot is overwritten by GetLocalTime before any read. Remove the dead input-register spill.",
+      "Recreate contiguous scratch storage using the original stack offsets; preserve adjacent bytes during copies."
+    ],
+    "dependencies": [
+      "_Z12GetLocalTimeP11_SYSTEMTIME",
+      "_Z12GetTickCountv",
+      "_ZN15CCanLandWindRzc6CarSetEhhh"
+    ]
+  },
+  {
+    "addr": "0x175898",
+    "name": "CCanPsaWc::SendTime",
+    "symbols": [
+      "_ZN9CCanPsaWc8SendTimeEv"
+    ],
+    "source": "abi/time_senders.cpp",
+    "return": "void",
+    "types": [
+      "void*"
+    ],
+    "output": "evidence/typed-time-senders/175898.c",
+    "output_sha256": "2c45c23cb38091e79fe7eb63a0a86270f8530b77ff23b0d8d3ee65d4c70496ff",
+    "assertions": "evidence/typed-time-senders/175898.assertions",
+    "assertions_sha256": "b15e1196b85f4cfd21713413ac090422d25c9f088f0885a7443c599d2bb2d1a8",
+    "json_evidence": "evidence/typed-time-senders-json/175898.json",
+    "json_evidence_sha256": "d0da2017acc8f0e5899bbedc895f45722b487e143410168391b27c1a49f7529c",
+    "evidence": "evidence/time-senders.asm",
+    "assembly_corrections": [
+      "Restore direct SP-relative field copies using ARM load/store widths and statement addresses; see time-senders-stack-copies.json.",
+      "Recreate contiguous scratch storage using the original stack offsets; preserve adjacent bytes during copies.",
+      "Use int8_t for recovered signed-byte arithmetic/branches (LDRSB/SXTB); byte stores retain the same low eight bits."
+    ],
+    "dependencies": [
+      "_Z12GetLocalTimeP11_SYSTEMTIME",
+      "_Z12GetTickCountv"
+    ]
+  },
+  {
+    "addr": "0x177524",
+    "name": "CCanNissanWc::SendTime",
+    "symbols": [
+      "_ZN12CCanNissanWc8SendTimeEv"
+    ],
+    "source": "abi/time_senders.cpp",
+    "return": "void",
+    "types": [
+      "void*"
+    ],
+    "output": "evidence/typed-time-senders/177524.c",
+    "output_sha256": "59b2230582214d0f9bfdb074bbd5ce64c14b6e807ea8f9657fa925b63d370cfe",
+    "assertions": "evidence/typed-time-senders/177524.assertions",
+    "assertions_sha256": "a210d9958c984e2ad96333c9c43d239449160252ae95bb8980c346c7bc34bdbf",
+    "json_evidence": "evidence/typed-time-senders-json/177524.json",
+    "json_evidence_sha256": "75d15b74875021126974caeb8508116629c1a165e8cea33e7f40de7d7e6b5904",
+    "evidence": "evidence/time-senders.asm",
+    "assembly_corrections": [
+      "Restore direct SP-relative field copies using ARM load/store widths and statement addresses; see time-senders-stack-copies.json.",
+      "Recreate contiguous scratch storage using the original stack offsets; preserve adjacent bytes during copies.",
+      "Use int8_t for recovered signed-byte arithmetic/branches (LDRSB/SXTB); byte stores retain the same low eight bits."
+    ],
+    "dependencies": [
+      "_Z12GetLocalTimeP11_SYSTEMTIME",
+      "_Z12GetTickCountv"
+    ]
+  },
+  {
+    "addr": "0x178474",
+    "name": "CCanJACRefineOd::SendTime",
+    "symbols": [
+      "_ZN15CCanJACRefineOd8SendTimeEv"
+    ],
+    "source": "abi/time_senders.cpp",
+    "return": "void",
+    "types": [
+      "void*"
+    ],
+    "output": "evidence/typed-time-senders/178474.c",
+    "output_sha256": "7039ee7a65001404e7c5bb727d4ed1b156e211bb71ffe3b4e541ad625756c87f",
+    "assertions": "evidence/typed-time-senders/178474.assertions",
+    "assertions_sha256": "1c2f4a2e9fddb1189df23e8494a1478b11929ab1c3969a5983be95c337ddb2dc",
+    "json_evidence": "evidence/typed-time-senders-json/178474.json",
+    "json_evidence_sha256": "97c00de164b0a0fa7f1556d3251b4b021684a2062e5b5906db48c59e8a19299d",
+    "evidence": "evidence/time-senders.asm",
+    "assembly_corrections": [
+      "Restore direct SP-relative field copies using ARM load/store widths and statement addresses; see time-senders-stack-copies.json.",
+      "Recreate contiguous scratch storage using the original stack offsets; preserve adjacent bytes during copies."
+    ],
+    "dependencies": [
+      "_Z12GetLocalTimeP11_SYSTEMTIME",
+      "_Z12GetTickCountv"
+    ]
+  },
+  {
+    "addr": "0x17af10",
+    "name": "CCanHyundaiWc::SendTime",
+    "symbols": [
+      "_ZN13CCanHyundaiWc8SendTimeEv"
+    ],
+    "source": "abi/time_senders.cpp",
+    "return": "unsigned int",
+    "types": [
+      "void*"
+    ],
+    "output": "evidence/typed-time-senders/17af10.c",
+    "output_sha256": "03c5d648a2c421597c23d96ad48ac9e2a1890d10c1c26b1b7ba3de257a56c9bf",
+    "assertions": "evidence/typed-time-senders/17af10.assertions",
+    "assertions_sha256": "5c51c0ccb049eb12cc2cf5467009e9a8ab8a01b2e8d1758b674f630ef56a18ec",
+    "json_evidence": "evidence/typed-time-senders-json/17af10.json",
+    "json_evidence_sha256": "f94825aeda281af9f8b37297982e60db36428f856391cca10653648c19647cc2",
+    "evidence": "evidence/time-senders.asm",
+    "assembly_corrections": [
+      "Restore direct SP-relative field copies using ARM load/store widths and statement addresses; see time-senders-stack-copies.json.",
+      "Recreate contiguous scratch storage using the original stack offsets; preserve adjacent bytes during copies."
+    ],
+    "dependencies": [
+      "_Z12GetLocalTimeP11_SYSTEMTIME",
+      "_Z12GetTickCountv"
+    ]
+  },
+  {
+    "addr": "0x17b7e0",
+    "name": "CCanCCWc::SendTime",
+    "symbols": [
+      "_ZN8CCanCCWc8SendTimeEv"
+    ],
+    "source": "abi/time_senders.cpp",
+    "return": "unsigned int",
+    "types": [
+      "void*"
+    ],
+    "output": "evidence/typed-time-senders/17b7e0.c",
+    "output_sha256": "49b9efc546a974292f7343a0030f8d899f4491b06d7ebc820fc70ebc2f487a9d",
+    "assertions": "evidence/typed-time-senders/17b7e0.assertions",
+    "assertions_sha256": "d16722eff70f13e7343b6f2b80438202c5cb517c0c414e8beb736f43ccde8162",
+    "json_evidence": "evidence/typed-time-senders-json/17b7e0.json",
+    "json_evidence_sha256": "f55ca782e20bcd169f7c0b6b643b6659beba9687ba3bc8e12543313dd3a117ad",
+    "evidence": "evidence/time-senders.asm",
+    "assembly_corrections": [
+      "Restore direct SP-relative field copies using ARM load/store widths and statement addresses; see time-senders-stack-copies.json.",
+      "Recreate contiguous scratch storage using the original stack offsets; preserve adjacent bytes during copies."
+    ],
+    "dependencies": [
+      "_Z12GetLocalTimeP11_SYSTEMTIME",
+      "_Z12GetTickCountv"
+    ]
+  },
+  {
+    "addr": "0x17d3b8",
+    "name": "CCanHondaWc::SendTime",
+    "symbols": [
+      "_ZN11CCanHondaWc8SendTimeEv"
+    ],
+    "source": "abi/time_senders.cpp",
+    "return": "void",
+    "types": [
+      "void*"
+    ],
+    "output": "evidence/typed-time-senders/17d3b8.c",
+    "output_sha256": "20b32683f66ce9ca6d466f2025963ebea411028823436da0a6ac438ef97dad66",
+    "assertions": "evidence/typed-time-senders/17d3b8.assertions",
+    "assertions_sha256": "05e2371c4b91739daea1c23f7527279a9726c5bbadab7a47a4f653e2e0d6bee4",
+    "json_evidence": "evidence/typed-time-senders-json/17d3b8.json",
+    "json_evidence_sha256": "eb2f3d6e39ecefae6cf8487b20cc7e18f988a1be3c10aa32b2e4931dc583d2d0",
+    "evidence": "evidence/time-senders.asm",
+    "assembly_corrections": [
+      "Restore direct SP-relative field copies using ARM load/store widths and statement addresses; see time-senders-stack-copies.json.",
+      "Recreate contiguous scratch storage using the original stack offsets; preserve adjacent bytes during copies.",
+      "Use int8_t for recovered signed-byte arithmetic/branches (LDRSB/SXTB); byte stores retain the same low eight bits."
+    ],
+    "dependencies": [
+      "_Z12GetLocalTimeP11_SYSTEMTIME",
+      "_Z12GetTickCountv",
+      "_Z5Sleepi"
+    ]
+  },
+  {
+    "addr": "0x17ec6c",
+    "name": "CCanFordWc::SendTime",
+    "symbols": [
+      "_ZN10CCanFordWc8SendTimeEv"
+    ],
+    "source": "abi/time_senders.cpp",
+    "return": "unsigned int",
+    "types": [
+      "void*"
+    ],
+    "output": "evidence/typed-time-senders/17ec6c.c",
+    "output_sha256": "56e00fdf88ead1b7e6358bcd70f38731488c345be2b5d5d59a1684a42c08d95d",
+    "assertions": "evidence/typed-time-senders/17ec6c.assertions",
+    "assertions_sha256": "1b774b99b7151aa0f4ccb48f2e7e3463ac5953b69148c722be2e911564b0f5d7",
+    "json_evidence": "evidence/typed-time-senders-json/17ec6c.json",
+    "json_evidence_sha256": "92b88fe0e4d33c9d6b92af73dcf49ee9af13a75793079361fba8900c3d4a703e",
+    "evidence": "evidence/time-senders.asm",
+    "assembly_corrections": [
+      "Restore direct SP-relative field copies using ARM load/store widths and statement addresses; see time-senders-stack-copies.json.",
+      "Recreate contiguous scratch storage using the original stack offsets; preserve adjacent bytes during copies.",
+      "Use int8_t for recovered signed-byte arithmetic/branches (LDRSB/SXTB); byte stores retain the same low eight bits."
+    ],
+    "dependencies": [
+      "_Z12GetLocalTimeP11_SYSTEMTIME",
+      "_Z12GetTickCountv"
+    ]
+  },
+  {
+    "addr": "0x1812ec",
+    "name": "CCanTrumpchiWc::SendTime",
+    "symbols": [
+      "_ZN14CCanTrumpchiWc8SendTimeEv"
+    ],
+    "source": "abi/time_senders.cpp",
+    "return": "void",
+    "types": [
+      "void*"
+    ],
+    "output": "evidence/typed-time-senders/1812ec.c",
+    "output_sha256": "41b7c02cf0efabfa7d625b3715002ca5511c0114621b4015ce2ac638dd64503b",
+    "assertions": "evidence/typed-time-senders/1812ec.assertions",
+    "assertions_sha256": "e396dba4560a132fe944ea63fe61572eb1e8a8f4247df08ab53bf1cbd0ce15ec",
+    "json_evidence": "evidence/typed-time-senders-json/1812ec.json",
+    "json_evidence_sha256": "e60f01f9023ace58b4419c2170fe46312c2bfcb93761d3686beaa1531efabf98",
+    "evidence": "evidence/time-senders.asm",
+    "assembly_corrections": [
+      "Restore direct SP-relative field copies using ARM load/store widths and statement addresses; see time-senders-stack-copies.json.",
+      "Recreate contiguous scratch storage using the original stack offsets; preserve adjacent bytes during copies.",
+      "Use int8_t for recovered signed-byte arithmetic/branches (LDRSB/SXTB); byte stores retain the same low eight bits."
+    ],
+    "dependencies": [
+      "_Z12GetLocalTimeP11_SYSTEMTIME",
+      "_Z12GetTickCountv",
+      "_Z5Sleepi"
+    ]
+  },
+  {
+    "addr": "0x182410",
+    "name": "CCanChryslerWc::TimeSet",
+    "symbols": [
+      "_ZN14CCanChryslerWc7TimeSetEv"
+    ],
+    "source": "abi/time_senders.cpp",
+    "return": "void",
+    "types": [
+      "void*"
+    ],
+    "output": "evidence/typed-time-senders/182410.c",
+    "output_sha256": "8ff092268a9308c0c534a330d284581613c746a923e2bf882bd278ce74979914",
+    "assertions": "evidence/typed-time-senders/182410.assertions",
+    "assertions_sha256": "80f2d4937499eaf3d2cd3a32361e6fbf7857504103a319e7ebf27fc1d79c6094",
+    "json_evidence": "evidence/typed-time-senders-json/182410.json",
+    "json_evidence_sha256": "589fd452e7b6cf1bf76ff141b7aa37e75faadcd30e118d347fdbe79d458f3cc7",
+    "evidence": "evidence/time-senders.asm",
+    "assembly_corrections": [
+      "Restore direct SP-relative field copies using ARM load/store widths and statement addresses; see time-senders-stack-copies.json.",
+      "Recreate contiguous scratch storage using the original stack offsets; preserve adjacent bytes during copies.",
+      "Use int8_t for recovered signed-byte arithmetic/branches (LDRSB/SXTB); byte stores retain the same low eight bits."
+    ],
+    "dependencies": [
+      "_Z12GetLocalTimeP11_SYSTEMTIME",
+      "_Z12GetTickCountv"
+    ]
+  },
+  {
+    "addr": "0x182eac",
+    "name": "CCanBmwX1Wc::TimeSet",
+    "symbols": [
+      "_ZN11CCanBmwX1Wc7TimeSetEv"
+    ],
+    "source": "abi/time_senders.cpp",
+    "return": "void",
+    "types": [
+      "void*"
+    ],
+    "output": "evidence/typed-time-senders/182eac.c",
+    "output_sha256": "51b621c94bc4690a9b43dd8bb7cf616d555aa37b8693da95e0e8ea823fae361b",
+    "assertions": "evidence/typed-time-senders/182eac.assertions",
+    "assertions_sha256": "2fd84ac3cde34bbf5d89bda1315cdfd6c6b60eb9794ed74047b2251297d46599",
+    "json_evidence": "evidence/typed-time-senders-json/182eac.json",
+    "json_evidence_sha256": "46c74dc9d0045341c9d15fd28a72872353cd55885115f8cf625ff1fbf13f64d4",
+    "evidence": "evidence/time-senders.asm",
+    "assembly_corrections": [
+      "Restore direct SP-relative field copies using ARM load/store widths and statement addresses; see time-senders-stack-copies.json.",
+      "Recreate contiguous scratch storage using the original stack offsets; preserve adjacent bytes during copies.",
+      "Use int8_t for recovered signed-byte arithmetic/branches (LDRSB/SXTB); byte stores retain the same low eight bits."
+    ],
+    "dependencies": [
+      "_Z12GetLocalTimeP11_SYSTEMTIME",
+      "_Z12GetTickCountv"
+    ]
+  },
+  {
+    "addr": "0x1848d8",
+    "name": "CCanBenzWc::TimeSet",
+    "symbols": [
+      "_ZN10CCanBenzWc7TimeSetEv"
+    ],
+    "source": "abi/time_senders.cpp",
+    "return": "void",
+    "types": [
+      "void*"
+    ],
+    "output": "evidence/typed-time-senders/1848d8.c",
+    "output_sha256": "6c70bd3e7589fb65d460858dd43a1d124f1f632d439d066cd5147ab1d4448f48",
+    "assertions": "evidence/typed-time-senders/1848d8.assertions",
+    "assertions_sha256": "37d8a7a39b0a8141f3559b7d3993b038f5df94223bc65df64e58a8aa1bd3874e",
+    "json_evidence": "evidence/typed-time-senders-json/1848d8.json",
+    "json_evidence_sha256": "6b1d34008c5ee8d7b21cec4fa6ee3c238e7eff4df2ad90c6594b9312349cdb94",
+    "evidence": "evidence/time-senders.asm",
+    "assembly_corrections": [
+      "Restore direct SP-relative field copies using ARM load/store widths and statement addresses; see time-senders-stack-copies.json.",
+      "Recreate contiguous scratch storage using the original stack offsets; preserve adjacent bytes during copies.",
+      "Use int8_t for recovered signed-byte arithmetic/branches (LDRSB/SXTB); byte stores retain the same low eight bits."
+    ],
+    "dependencies": [
+      "_Z12GetLocalTimeP11_SYSTEMTIME",
+      "_Z12GetTickCountv",
+      "_Z14Can_TimeFormatv"
+    ]
+  },
+  {
+    "addr": "0x186d80",
+    "name": "CCanHondaOldSysWc::SendTime",
+    "symbols": [
+      "_ZN17CCanHondaOldSysWc8SendTimeEv"
+    ],
+    "source": "abi/time_senders.cpp",
+    "return": "unsigned int",
+    "types": [
+      "void*"
+    ],
+    "output": "evidence/typed-time-senders/186d80.c",
+    "output_sha256": "ef0972c3230ec2254599b1105183b23ec2c30fce3f4bd83f5878fccefdf10c05",
+    "assertions": "evidence/typed-time-senders/186d80.assertions",
+    "assertions_sha256": "00de4c91210bcc4b21394db6b2cf0add4d6d8d511e77a16c30178f6885121998",
+    "json_evidence": "evidence/typed-time-senders-json/186d80.json",
+    "json_evidence_sha256": "a172db47ed3d3e6a8b482c5c72a98108b2503cf065edca2bbc19842ff4e0f7da",
+    "evidence": "evidence/time-senders.asm",
+    "assembly_corrections": [
+      "Restore direct SP-relative field copies using ARM load/store widths and statement addresses; see time-senders-stack-copies.json.",
+      "Recreate contiguous scratch storage using the original stack offsets; preserve adjacent bytes during copies.",
+      "Use int8_t for recovered signed-byte arithmetic/branches (LDRSB/SXTB); byte stores retain the same low eight bits."
+    ],
+    "dependencies": [
+      "_Z12GetLocalTimeP11_SYSTEMTIME",
+      "_Z12GetTickCountv"
+    ]
+  },
+  {
+    "addr": "0x1879f8",
+    "name": "CCanCcH6Wc::SendTime",
+    "symbols": [
+      "_ZN10CCanCcH6Wc8SendTimeEv"
+    ],
+    "source": "abi/time_senders.cpp",
+    "return": "unsigned int",
+    "types": [
+      "void*"
+    ],
+    "output": "evidence/typed-time-senders/1879f8.c",
+    "output_sha256": "e985b2dbb9aee745b27165975fedc0198eacaa03bd1933e31a3cbaf208b41b8a",
+    "assertions": "evidence/typed-time-senders/1879f8.assertions",
+    "assertions_sha256": "c79263b53224195978241d382a379e5f218167e4c6a603d537d0bca8b8642bf6",
+    "json_evidence": "evidence/typed-time-senders-json/1879f8.json",
+    "json_evidence_sha256": "e9b995764a91740f8e47aeb91f16d1a4e4004ab48e98760dd70c254df788dbd6",
+    "evidence": "evidence/time-senders.asm",
+    "assembly_corrections": [
+      "Restore direct SP-relative field copies using ARM load/store widths and statement addresses; see time-senders-stack-copies.json.",
+      "Recreate contiguous scratch storage using the original stack offsets; preserve adjacent bytes during copies.",
+      "Use int8_t for recovered signed-byte arithmetic/branches (LDRSB/SXTB); byte stores retain the same low eight bits."
+    ],
+    "dependencies": [
+      "_Z12GetLocalTimeP11_SYSTEMTIME",
+      "_Z12GetTickCountv"
+    ]
+  },
+  {
+    "addr": "0x188ba8",
+    "name": "CCanChryslerCompassWc::TimeSet",
+    "symbols": [
+      "_ZN21CCanChryslerCompassWc7TimeSetEv"
+    ],
+    "source": "abi/time_senders.cpp",
+    "return": "void",
+    "types": [
+      "void*"
+    ],
+    "output": "evidence/typed-time-senders/188ba8.c",
+    "output_sha256": "f3f71ed775401d8d24b599c7db0c8050b2a4fef3adad6b42b6eca1b6e8946a7d",
+    "assertions": "evidence/typed-time-senders/188ba8.assertions",
+    "assertions_sha256": "32d2c251c0a9139a460e02f7db476765d139f4e12165f5587198d7c03cd359f7",
+    "json_evidence": "evidence/typed-time-senders-json/188ba8.json",
+    "json_evidence_sha256": "81cc7057180b90a12edc01df6e19d13f81c302e22a152bc051334bfcf6dd9add",
+    "evidence": "evidence/time-senders.asm",
+    "assembly_corrections": [
+      "Restore direct SP-relative field copies using ARM load/store widths and statement addresses; see time-senders-stack-copies.json.",
+      "Recreate contiguous scratch storage using the original stack offsets; preserve adjacent bytes during copies.",
+      "Use int8_t for recovered signed-byte arithmetic/branches (LDRSB/SXTB); byte stores retain the same low eight bits."
+    ],
+    "dependencies": [
+      "_Z12GetLocalTimeP11_SYSTEMTIME",
+      "_Z12GetTickCountv"
+    ]
+  },
+  {
+    "addr": "0x189478",
+    "name": "CCanCcH2Wc::SendTime",
+    "symbols": [
+      "_ZN10CCanCcH2Wc8SendTimeEv"
+    ],
+    "source": "abi/time_senders.cpp",
+    "return": "unsigned int",
+    "types": [
+      "void*"
+    ],
+    "output": "evidence/typed-time-senders/189478.c",
+    "output_sha256": "7c506ab9c6d97cfbd90a0de64ec4771b7101642cba796cb0242e830fb78ace8c",
+    "assertions": "evidence/typed-time-senders/189478.assertions",
+    "assertions_sha256": "2baa75b14c24af3649e4cefa5eb38c8284d6f7c25d68cde4f75a6e64bd5e5a68",
+    "json_evidence": "evidence/typed-time-senders-json/189478.json",
+    "json_evidence_sha256": "90533d5f37602f21e2e8116d24fef7f4dc3fbcd68292b36544bba18dc6a6cfdd",
+    "evidence": "evidence/time-senders.asm",
+    "assembly_corrections": [
+      "Restore direct SP-relative field copies using ARM load/store widths and statement addresses; see time-senders-stack-copies.json.",
+      "Recreate contiguous scratch storage using the original stack offsets; preserve adjacent bytes during copies."
+    ],
+    "dependencies": [
+      "_Z12GetLocalTimeP11_SYSTEMTIME",
+      "_Z12GetTickCountv"
+    ]
+  },
+  {
+    "addr": "0x18a9cc",
+    "name": "CCanSailRwMgWc::SendTime",
+    "symbols": [
+      "_ZN14CCanSailRwMgWc8SendTimeEv"
+    ],
+    "source": "abi/time_senders.cpp",
+    "return": "unsigned int",
+    "types": [
+      "void*"
+    ],
+    "output": "evidence/typed-time-senders/18a9cc.c",
+    "output_sha256": "b779384d01cfae419d68315e7c19a82c1a24d31600b621ae9372551085d5bebc",
+    "assertions": "evidence/typed-time-senders/18a9cc.assertions",
+    "assertions_sha256": "91bae08e11387ad992f1e0043818e77e2c39701bcdf73d701c7139fd364a0a09",
+    "json_evidence": "evidence/typed-time-senders-json/18a9cc.json",
+    "json_evidence_sha256": "3367fd98a735cc06589d3cb3b94dbc511c21b2195cc20cb63a729f266cc862b2",
+    "evidence": "evidence/time-senders.asm",
+    "assembly_corrections": [
+      "Restore direct SP-relative field copies using ARM load/store widths and statement addresses; see time-senders-stack-copies.json.",
+      "Recreate contiguous scratch storage using the original stack offsets; preserve adjacent bytes during copies."
+    ],
+    "dependencies": [
+      "_Z12GetLocalTimeP11_SYSTEMTIME",
+      "_Z12GetTickCountv"
+    ]
+  },
+  {
+    "addr": "0x18b3c0",
+    "name": "CCanBydWc::TimeSet",
+    "symbols": [
+      "_ZN9CCanBydWc7TimeSetEv"
+    ],
+    "source": "abi/time_senders.cpp",
+    "return": "void",
+    "types": [
+      "void*"
+    ],
+    "output": "evidence/typed-time-senders/18b3c0.c",
+    "output_sha256": "f585a2be23c385864c8f7048e11be6ddf371e9a0d876344520fbbc3d550fc006",
+    "assertions": "evidence/typed-time-senders/18b3c0.assertions",
+    "assertions_sha256": "315644c6602c5d6a5f9e5d6eabc2a22ba4d0317950b3b912ba626f9c63cefbee",
+    "json_evidence": "evidence/typed-time-senders-json/18b3c0.json",
+    "json_evidence_sha256": "d7af9a4d897ee389da5b61a3d5322f8c59b1771bc784ae92269ee4d7f8cfc369",
+    "evidence": "evidence/time-senders.asm",
+    "assembly_corrections": [
+      "Restore direct SP-relative field copies using ARM load/store widths and statement addresses; see time-senders-stack-copies.json.",
+      "Recreate contiguous scratch storage using the original stack offsets; preserve adjacent bytes during copies.",
+      "Use int8_t for recovered signed-byte arithmetic/branches (LDRSB/SXTB); byte stores retain the same low eight bits."
+    ],
+    "dependencies": [
+      "_Z12GetLocalTimeP11_SYSTEMTIME",
+      "_Z12GetTickCountv"
+    ]
+  },
+  {
+    "addr": "0x18be48",
+    "name": "CCanCheryWc::SendTime",
+    "symbols": [
+      "_ZN11CCanCheryWc8SendTimeEv"
+    ],
+    "source": "abi/time_senders.cpp",
+    "return": "unsigned int",
+    "types": [
+      "void*"
+    ],
+    "output": "evidence/typed-time-senders/18be48.c",
+    "output_sha256": "e4bf6e1fd447903fd207be5758f6f5554587a4b67aadaaca39368fea19c97075",
+    "assertions": "evidence/typed-time-senders/18be48.assertions",
+    "assertions_sha256": "857009431275b10adb827cdc3324f12f1a35f560de9d3a5257286058631317e6",
+    "json_evidence": "evidence/typed-time-senders-json/18be48.json",
+    "json_evidence_sha256": "416491196672ff11ab82a699ba2ce930a43b7e40d65e18e47aaee1e2793250f5",
+    "evidence": "evidence/time-senders.asm",
+    "assembly_corrections": [
+      "Restore direct SP-relative field copies using ARM load/store widths and statement addresses; see time-senders-stack-copies.json.",
+      "Recreate contiguous scratch storage using the original stack offsets; preserve adjacent bytes during copies.",
+      "Use int8_t for recovered signed-byte arithmetic/branches (LDRSB/SXTB); byte stores retain the same low eight bits."
+    ],
+    "dependencies": [
+      "_Z12GetLocalTimeP11_SYSTEMTIME",
+      "_Z12GetTickCountv"
+    ]
+  },
+  {
+    "addr": "0x191388",
+    "name": "CCanHondaAccord9Wc::SendTime",
+    "symbols": [
+      "_ZN18CCanHondaAccord9Wc8SendTimeEv"
+    ],
+    "source": "abi/time_senders.cpp",
+    "return": "void",
+    "types": [
+      "void*"
+    ],
+    "output": "evidence/typed-time-senders/191388.c",
+    "output_sha256": "8bad2b2fac21b20ebca7b0842f094a2a4cab7bb7b73f1239223753fa60540508",
+    "assertions": "evidence/typed-time-senders/191388.assertions",
+    "assertions_sha256": "f3e339df9c48732e7be0de3ba12dd6e92f0108962984b8b1f878349c05a74dd2",
+    "json_evidence": "evidence/typed-time-senders-json/191388.json",
+    "json_evidence_sha256": "a2c6cc9b0639fc7c534db51f55b45359b3e535b3b7f7ed59d4cbc37601cfa776",
+    "evidence": "evidence/time-senders.asm",
+    "assembly_corrections": [
+      "Restore direct SP-relative field copies using ARM load/store widths and statement addresses; see time-senders-stack-copies.json.",
+      "Recreate contiguous scratch storage using the original stack offsets; preserve adjacent bytes during copies."
+    ],
+    "dependencies": [
+      "_Z12GetLocalTimeP11_SYSTEMTIME",
+      "_Z12GetTickCountv",
+      "_Z5Sleepi"
+    ]
+  },
+  {
+    "addr": "0x191df0",
+    "name": "CCanBaicHsS6Wc::TimeSet",
+    "symbols": [
+      "_ZN14CCanBaicHsS6Wc7TimeSetEv"
+    ],
+    "source": "abi/time_senders.cpp",
+    "return": "void",
+    "types": [
+      "void*"
+    ],
+    "output": "evidence/typed-time-senders/191df0.c",
+    "output_sha256": "3054dbf48845872a05efdff9afa064dc3b800f187f7bd894409e33a97624c76b",
+    "assertions": "evidence/typed-time-senders/191df0.assertions",
+    "assertions_sha256": "dc6aea7101c7a04f511f0a99bf6ebd54838d644b1c9dca12f4a9e1039b728dfa",
+    "json_evidence": "evidence/typed-time-senders-json/191df0.json",
+    "json_evidence_sha256": "6b80561d23f8be14cb99526a209bc57d0eb0aa959cb37095a277d24e8e196a82",
+    "evidence": "evidence/time-senders.asm",
+    "assembly_corrections": [
+      "Restore direct SP-relative field copies using ARM load/store widths and statement addresses; see time-senders-stack-copies.json.",
+      "Recreate contiguous scratch storage using the original stack offsets; preserve adjacent bytes during copies.",
+      "Use int8_t for recovered signed-byte arithmetic/branches (LDRSB/SXTB); byte stores retain the same low eight bits."
+    ],
+    "dependencies": [
+      "_Z12GetLocalTimeP11_SYSTEMTIME",
+      "_Z12GetTickCountv"
+    ]
+  },
+  {
+    "addr": "0x192a4c",
+    "name": "CCanProscheOd::TimeSet",
+    "symbols": [
+      "_ZN13CCanProscheOd7TimeSetEv"
+    ],
+    "source": "abi/time_senders.cpp",
+    "return": "void",
+    "types": [
+      "void*"
+    ],
+    "output": "evidence/typed-time-senders/192a4c.c",
+    "output_sha256": "72e199c8ea146b3520bea9806e347868874950926906be55ab6cd1bc50adfa6d",
+    "assertions": "evidence/typed-time-senders/192a4c.assertions",
+    "assertions_sha256": "66957124037ec0689058fa208ac768e04b2a5b1550f620dbbb737fe042432255",
+    "json_evidence": "evidence/typed-time-senders-json/192a4c.json",
+    "json_evidence_sha256": "4b8205c24d22def2ed2675704b60282a40f590113b899aa2a1687c6be37d9f6e",
+    "evidence": "evidence/time-senders.asm",
+    "assembly_corrections": [
+      "Restore direct SP-relative field copies using ARM load/store widths and statement addresses; see time-senders-stack-copies.json.",
+      "Recreate contiguous scratch storage using the original stack offsets; preserve adjacent bytes during copies.",
+      "Use int8_t for recovered signed-byte arithmetic/branches (LDRSB/SXTB); byte stores retain the same low eight bits."
+    ],
+    "dependencies": [
+      "_Z12GetLocalTimeP11_SYSTEMTIME",
+      "_Z12GetTickCountv"
+    ]
+  },
+  {
+    "addr": "0x193be2",
+    "name": "CCanNissanRzc::SendTime",
+    "symbols": [
+      "_ZN13CCanNissanRzc8SendTimeEv"
+    ],
+    "source": "abi/time_senders.cpp",
+    "return": "unsigned int",
+    "types": [
+      "void*"
+    ],
+    "output": "evidence/typed-time-senders/193be2.c",
+    "output_sha256": "5a4a1f7ef3c5794d6917eacaee7a0e9832ce671af74aacbf42c5a1e31862d88d",
+    "assertions": "evidence/typed-time-senders/193be2.assertions",
+    "assertions_sha256": "1e0b2ecc2c97a9d88b79bccbab9763e28ec403f58ddba46f1cac7da8b2c3120a",
+    "json_evidence": "evidence/typed-time-senders-json/193be2.json",
+    "json_evidence_sha256": "97d3db2a79f74f46fb6f93a4c1c52854e85c9d6e54d904eed90cf5e003921e35",
+    "evidence": "evidence/time-senders.asm",
+    "assembly_corrections": [
+      "Restore direct SP-relative field copies using ARM load/store widths and statement addresses; see time-senders-stack-copies.json.",
+      "Recreate contiguous scratch storage using the original stack offsets; preserve adjacent bytes during copies.",
+      "Use int8_t for recovered signed-byte arithmetic/branches (LDRSB/SXTB); byte stores retain the same low eight bits."
+    ],
+    "dependencies": [
+      "_Z12GetLocalTimeP11_SYSTEMTIME",
+      "_Z12GetTickCountv",
+      "_Z14Can_TimeFormatv",
+      "_ZNK4CCan13GetCanSubTypeEv"
+    ]
+  },
+  {
+    "addr": "0x194aac",
+    "name": "CCanBydS6Sr::TimeSet",
+    "symbols": [
+      "_ZN11CCanBydS6Sr7TimeSetEv"
+    ],
+    "source": "abi/time_senders.cpp",
+    "return": "void",
+    "types": [
+      "void*"
+    ],
+    "output": "evidence/typed-time-senders/194aac.c",
+    "output_sha256": "00e317a45a13ea8f502e1ef5d19f23504a88a707e9a6f7d03869b40395fa15c1",
+    "assertions": "evidence/typed-time-senders/194aac.assertions",
+    "assertions_sha256": "a5b8e32c97e0e82a408adf20365feff35ee696df37e43c6b8cac8f783809e543",
+    "json_evidence": "evidence/typed-time-senders-json/194aac.json",
+    "json_evidence_sha256": "acd2afcd8326934a1a3f92ba426b81c047a074404783e72434ef9b7ecd0cc159",
+    "evidence": "evidence/time-senders.asm",
+    "assembly_corrections": [
+      "Restore direct SP-relative field copies using ARM load/store widths and statement addresses; see time-senders-stack-copies.json.",
+      "Recreate contiguous scratch storage using the original stack offsets; preserve adjacent bytes during copies.",
+      "Use int8_t for recovered signed-byte arithmetic/branches (LDRSB/SXTB); byte stores retain the same low eight bits."
+    ],
+    "dependencies": [
+      "_Z12GetLocalTimeP11_SYSTEMTIME",
+      "_Z12GetTickCountv"
+    ]
+  },
+  {
+    "addr": "0x196d1c",
+    "name": "CCanRw550Wc::SendTime",
+    "symbols": [
+      "_ZN11CCanRw550Wc8SendTimeEv"
+    ],
+    "source": "abi/time_senders.cpp",
+    "return": "unsigned int",
+    "types": [
+      "void*"
+    ],
+    "output": "evidence/typed-time-senders/196d1c.c",
+    "output_sha256": "0b34cf9be183a1cec6343df54ac81718fed5baa414ea5db3f0f1462e6e8565bb",
+    "assertions": "evidence/typed-time-senders/196d1c.assertions",
+    "assertions_sha256": "8a78c57949a803110d3f437f786f9def43f52e3c96d69815c0d45a8043d17a13",
+    "json_evidence": "evidence/typed-time-senders-json/196d1c.json",
+    "json_evidence_sha256": "881bea20d1b332d68eaf479ddb9b95beab766a5513cd2437ea177fe70e974087",
+    "evidence": "evidence/time-senders.asm",
+    "assembly_corrections": [
+      "Restore direct SP-relative field copies using ARM load/store widths and statement addresses; see time-senders-stack-copies.json.",
+      "Recreate contiguous scratch storage using the original stack offsets; preserve adjacent bytes during copies.",
+      "Use int8_t for recovered signed-byte arithmetic/branches (LDRSB/SXTB); byte stores retain the same low eight bits."
+    ],
+    "dependencies": [
+      "_Z12GetLocalTimeP11_SYSTEMTIME",
+      "_Z12GetTickCountv",
+      "_Z7GetLgb5v"
+    ]
+  },
+  {
+    "addr": "0x199794",
+    "name": "CCanGM_Rzc::SendTime",
+    "symbols": [
+      "_ZN10CCanGM_Rzc8SendTimeEv"
+    ],
+    "source": "abi/time_senders.cpp",
+    "return": "void",
+    "types": [
+      "void*"
+    ],
+    "output": "evidence/typed-time-senders/199794.c",
+    "output_sha256": "66b8a1a29f54756d170aa898bc48f53ff13e4714159f25c8bbb264d603cf88e8",
+    "assertions": "evidence/typed-time-senders/199794.assertions",
+    "assertions_sha256": "50a95d611409c0e1dcbbac5d2f301eb4369bf4a748ded6b327fdb4cff31d80cc",
+    "json_evidence": "evidence/typed-time-senders-json/199794.json",
+    "json_evidence_sha256": "2f6d81afbc4b244655c5d7992afe51c49d7b0aa6a12438055b51679720f81a04",
+    "evidence": "evidence/time-senders.asm",
+    "assembly_corrections": [
+      "Restore direct SP-relative field copies using ARM load/store widths and statement addresses; see time-senders-stack-copies.json.",
+      "Recreate contiguous scratch storage using the original stack offsets; preserve adjacent bytes during copies."
+    ],
+    "dependencies": [
+      "_Z12GetLocalTimeP11_SYSTEMTIME",
+      "_Z12GetTickCountv",
+      "_Z7GetCansh"
+    ]
+  },
+  {
+    "addr": "0x19b490",
+    "name": "CCanBencRzc::TimeSet",
+    "symbols": [
+      "_ZN11CCanBencRzc7TimeSetEv"
+    ],
+    "source": "abi/time_senders.cpp",
+    "return": "void",
+    "types": [
+      "void*"
+    ],
+    "output": "evidence/typed-time-senders/19b490.c",
+    "output_sha256": "a37dcca5920ed01f4015843eaf779b478dc4532f0ba95dec3a3093c87c570938",
+    "assertions": "evidence/typed-time-senders/19b490.assertions",
+    "assertions_sha256": "d5f95f01a4e28297c0694914201404da7a9902fdc5ce1b70e7f53f07f4fe1c7c",
+    "json_evidence": "evidence/typed-time-senders-json/19b490.json",
+    "json_evidence_sha256": "dae1969277778cbc1a0fcb776fbdecf2bbce241917f76e1f216c72728e0b374e",
+    "evidence": "evidence/time-senders.asm",
+    "assembly_corrections": [
+      "Restore direct SP-relative field copies using ARM load/store widths and statement addresses; see time-senders-stack-copies.json.",
+      "Recreate contiguous scratch storage using the original stack offsets; preserve adjacent bytes during copies.",
+      "Use int8_t for recovered signed-byte arithmetic/branches (LDRSB/SXTB); byte stores retain the same low eight bits."
+    ],
+    "dependencies": [
+      "_Z12GetLocalTimeP11_SYSTEMTIME",
+      "_Z12GetTickCountv"
+    ]
+  },
+  {
+    "addr": "0x1a1b90",
+    "name": "CCanCcHfDj::SendTime",
+    "symbols": [
+      "_ZN10CCanCcHfDj8SendTimeEv"
+    ],
+    "source": "abi/time_senders.cpp",
+    "return": "void",
+    "types": [
+      "void*"
+    ],
+    "output": "evidence/typed-time-senders/1a1b90.c",
+    "output_sha256": "d6e01c3c5eb5a0956334e73f5f48943e6354a050b51e170a43a7a26d23411979",
+    "assertions": "evidence/typed-time-senders/1a1b90.assertions",
+    "assertions_sha256": "dbaf1fc338f01e7de3f262395fe2d5ca0bf70e3a2430eac59e2fffa69a17230b",
+    "json_evidence": "evidence/typed-time-senders-json/1a1b90.json",
+    "json_evidence_sha256": "0dd8a1abd3eef88fc81dd36a18be683db39035b9e0078c9f9ce2045ae5675235",
+    "evidence": "evidence/time-senders.asm",
+    "assembly_corrections": [
+      "Restore direct SP-relative field copies using ARM load/store widths and statement addresses; see time-senders-stack-copies.json.",
+      "Recreate contiguous scratch storage using the original stack offsets; preserve adjacent bytes during copies."
+    ],
+    "dependencies": [
+      "_Z12GetLocalTimeP11_SYSTEMTIME",
+      "_Z12GetTickCountv"
+    ]
+  },
+  {
+    "addr": "0x1a254a",
+    "name": "CCanBYDS6S7::TimeSet",
+    "symbols": [
+      "_ZN11CCanBYDS6S77TimeSetEv"
+    ],
+    "source": "abi/time_senders.cpp",
+    "return": "void",
+    "types": [
+      "void*"
+    ],
+    "output": "evidence/typed-time-senders/1a254a.c",
+    "output_sha256": "0a934788a41cbdf64f26c77647828977c87ffd542863ee194ab3ab4561a2cc87",
+    "assertions": "evidence/typed-time-senders/1a254a.assertions",
+    "assertions_sha256": "0f328d98e685710818f567de1ce6e79259cf169046282bcf1aa8fe575e922890",
+    "json_evidence": "evidence/typed-time-senders-json/1a254a.json",
+    "json_evidence_sha256": "ab117551b8af524efb4c7a697e65425abed744067d15274c2a0254cd536e0409",
+    "evidence": "evidence/time-senders.asm",
+    "assembly_corrections": [
+      "Restore direct SP-relative field copies using ARM load/store widths and statement addresses; see time-senders-stack-copies.json.",
+      "Recreate contiguous scratch storage using the original stack offsets; preserve adjacent bytes during copies.",
+      "Use int8_t for recovered signed-byte arithmetic/branches (LDRSB/SXTB); byte stores retain the same low eight bits."
+    ],
+    "dependencies": [
+      "_Z12GetLocalTimeP11_SYSTEMTIME",
+      "_Z12GetTickCountv"
+    ]
+  },
+  {
+    "addr": "0x1a3184",
+    "name": "CCanZHWc::SendTime",
+    "symbols": [
+      "_ZN8CCanZHWc8SendTimeEv"
+    ],
+    "source": "abi/time_senders.cpp",
+    "return": "unsigned int",
+    "types": [
+      "void*"
+    ],
+    "output": "evidence/typed-time-senders/1a3184.c",
+    "output_sha256": "946b7e64617112eab1fd0b9170acd6b1e5ef82ea1257f0f3e9e19a1b8fe99407",
+    "assertions": "evidence/typed-time-senders/1a3184.assertions",
+    "assertions_sha256": "aad0a074d10595c506e4244945dd3c71abf4f2d8a8a76d2a7951e65060d74647",
+    "json_evidence": "evidence/typed-time-senders-json/1a3184.json",
+    "json_evidence_sha256": "00ee594cedd25808053eea2937cdea3a76c0b6e79ad87e88e1cc434461e7d176",
+    "evidence": "evidence/time-senders.asm",
+    "assembly_corrections": [
+      "Restore direct SP-relative field copies using ARM load/store widths and statement addresses; see time-senders-stack-copies.json.",
+      "Recreate contiguous scratch storage using the original stack offsets; preserve adjacent bytes during copies."
+    ],
+    "dependencies": [
+      "_Z12GetLocalTimeP11_SYSTEMTIME",
+      "_Z12GetTickCountv"
+    ]
+  },
+  {
+    "addr": "0x1a5f24",
+    "name": "CCanFordMondeoXfy::TimeSet",
+    "symbols": [
+      "_ZN17CCanFordMondeoXfy7TimeSetEv"
+    ],
+    "source": "abi/time_senders.cpp",
+    "return": "unsigned int",
+    "types": [
+      "void*"
+    ],
+    "output": "evidence/typed-time-senders/1a5f24.c",
+    "output_sha256": "321cc61d487448e44b226ce39a4c468a94be48f5410c50dba5a822984ef08491",
+    "assertions": "evidence/typed-time-senders/1a5f24.assertions",
+    "assertions_sha256": "0153e6201d435bb3ee1a969af9d08e1e080b687669366fa9cbf85bcf56167ad8",
+    "json_evidence": "evidence/typed-time-senders-json/1a5f24.json",
+    "json_evidence_sha256": "5ca0646336013369ef9031b5d369eb797a5e06bae1e1e27b6b2bfdfa523249c1",
+    "evidence": "evidence/time-senders.asm",
+    "assembly_corrections": [
+      "Recreate contiguous scratch storage using the original stack offsets; preserve adjacent bytes during copies."
+    ],
+    "dependencies": [
+      "_Z12GetLocalTimeP11_SYSTEMTIME",
+      "_Z12GetTickCountv"
+    ]
+  },
+  {
+    "addr": "0x1a83bc",
+    "name": "CCanMgZsWc::SendTime",
+    "symbols": [
+      "_ZN10CCanMgZsWc8SendTimeEv"
+    ],
+    "source": "abi/time_senders.cpp",
+    "return": "unsigned int",
+    "types": [
+      "void*"
+    ],
+    "output": "evidence/typed-time-senders/1a83bc.c",
+    "output_sha256": "ada2964a518795c46f8623464d84d1d8b84fc0b104aaa4fce41ba35c3b35d164",
+    "assertions": "evidence/typed-time-senders/1a83bc.assertions",
+    "assertions_sha256": "c85bb9055cfb89139e6b4309caa4cb87873eb97165e705685293af34062f214d",
+    "json_evidence": "evidence/typed-time-senders-json/1a83bc.json",
+    "json_evidence_sha256": "608e8351211a61521be8466d4bb247240a5650f5f10ed7f517d87f7d799caebe",
+    "evidence": "evidence/time-senders.asm",
+    "assembly_corrections": [
+      "Restore direct SP-relative field copies using ARM load/store widths and statement addresses; see time-senders-stack-copies.json.",
+      "Recreate contiguous scratch storage using the original stack offsets; preserve adjacent bytes during copies."
+    ],
+    "dependencies": [
+      "_Z12GetLocalTimeP11_SYSTEMTIME",
+      "_Z12GetTickCountv"
+    ]
+  },
+  {
+    "addr": "0x1a8f62",
+    "name": "CCanFlatRzc::SendTime",
+    "symbols": [
+      "_ZN11CCanFlatRzc8SendTimeEv"
+    ],
+    "source": "abi/time_senders.cpp",
+    "return": "void",
+    "types": [
+      "void*"
+    ],
+    "output": "evidence/typed-time-senders/1a8f62.c",
+    "output_sha256": "645887d99b3f0a46549e48e6431f7ae937862ecbd6da43b1553809ed18e32d34",
+    "assertions": "evidence/typed-time-senders/1a8f62.assertions",
+    "assertions_sha256": "0b3bca0705de7dc695bc258a4a33d501911cc8f51ed1bb88f07670b9d78b6cff",
+    "json_evidence": "evidence/typed-time-senders-json/1a8f62.json",
+    "json_evidence_sha256": "66413aaf5fa5e954c1f0af3fec1ef853d257fdd58cf3d6bbac8bbfd1b15b3a32",
+    "evidence": "evidence/time-senders.asm",
+    "assembly_corrections": [
+      "Recreate contiguous scratch storage using the original stack offsets; preserve adjacent bytes during copies.",
+      "Use int8_t for recovered signed-byte arithmetic/branches (LDRSB/SXTB); byte stores retain the same low eight bits."
+    ],
+    "dependencies": [
+      "_Z12GetLocalTimeP11_SYSTEMTIME",
+      "_Z12GetTickCountv",
+      "_ZN11CCanFlatRzc8DecToBcdEi"
+    ]
+  },
+  {
+    "addr": "0x1ab3a0",
+    "name": "CCanVolvoXc60Lz::TimeSet",
+    "symbols": [
+      "_ZN15CCanVolvoXc60Lz7TimeSetEv"
+    ],
+    "source": "abi/time_senders.cpp",
+    "return": "void",
+    "types": [
+      "void*"
+    ],
+    "output": "evidence/typed-time-senders/1ab3a0.c",
+    "output_sha256": "ec502a6fc3061db3face449082c3862a3849cbc815445aff85c0bd8d2cdc6b2f",
+    "assertions": "evidence/typed-time-senders/1ab3a0.assertions",
+    "assertions_sha256": "d6714e435709e9a61d1a7460033289c5e39fafac74c90b0c6c2b67dc86c1bdd1",
+    "json_evidence": "evidence/typed-time-senders-json/1ab3a0.json",
+    "json_evidence_sha256": "e38ab9dfb267d9d502cf774999e2e18b06dc6a141967e1e14e53cd890711234b",
+    "evidence": "evidence/time-senders.asm",
+    "assembly_corrections": [
+      "Restore direct SP-relative field copies using ARM load/store widths and statement addresses; see time-senders-stack-copies.json.",
+      "0x1ab3f0..0x1ab3fc: recover packet bytes four/five from SYSTEMTIME hour/minute.",
+      "Recreate contiguous scratch storage using the original stack offsets; preserve adjacent bytes during copies."
+    ],
+    "dependencies": [
+      "_Z12GetLocalTimeP11_SYSTEMTIME",
+      "_Z12GetTickCountv"
+    ]
+  },
+  {
+    "addr": "0x1abb4c",
+    "name": "CCanDfJyX5Wc::SendTime",
+    "symbols": [
+      "_ZN12CCanDfJyX5Wc8SendTimeEv"
+    ],
+    "source": "abi/time_senders.cpp",
+    "return": "void",
+    "types": [
+      "void*"
+    ],
+    "output": "evidence/typed-time-senders/1abb4c.c",
+    "output_sha256": "2e49b7b02ad8df73b0aa04e8fc2e8da662329035af32ea66839ed10b009a1112",
+    "assertions": "evidence/typed-time-senders/1abb4c.assertions",
+    "assertions_sha256": "1307a0678570458108a2d9a33d6d9825451fc1bc04f4588db6f0912e154361e3",
+    "json_evidence": "evidence/typed-time-senders-json/1abb4c.json",
+    "json_evidence_sha256": "bae9fbde66b1b115e40710e60dab531f849273342d363949604773ff2078d458",
+    "evidence": "evidence/time-senders.asm",
+    "assembly_corrections": [
+      "Restore direct SP-relative field copies using ARM load/store widths and statement addresses; see time-senders-stack-copies.json.",
+      "Recreate contiguous scratch storage using the original stack offsets; preserve adjacent bytes during copies."
+    ],
+    "dependencies": [
+      "_Z12GetLocalTimeP11_SYSTEMTIME",
+      "_Z12GetTickCountv"
+    ]
+  },
+  {
+    "addr": "0x1aeaf4",
+    "name": "CCanFiatAllWc::SendTime",
+    "symbols": [
+      "_ZN13CCanFiatAllWc8SendTimeEv"
+    ],
+    "source": "abi/time_senders.cpp",
+    "return": "void",
+    "types": [
+      "void*"
+    ],
+    "output": "evidence/typed-time-senders/1aeaf4.c",
+    "output_sha256": "6b666147d3eab6d3019bc5ba1608f9f36f6816a6b36edde7944d9e5eb874c9a8",
+    "assertions": "evidence/typed-time-senders/1aeaf4.assertions",
+    "assertions_sha256": "6edc974940e0234f5e02a5bb63493f280028c4674965ccb882887293cdb2c9f5",
+    "json_evidence": "evidence/typed-time-senders-json/1aeaf4.json",
+    "json_evidence_sha256": "bb55cf0688f9014039592ababf533cbf760bc1710f0dc5e3ef0a684bfbb9ed73",
+    "evidence": "evidence/time-senders.asm",
+    "assembly_corrections": [
+      "Restore direct SP-relative field copies using ARM load/store widths and statement addresses; see time-senders-stack-copies.json.",
+      "Recreate contiguous scratch storage using the original stack offsets; preserve adjacent bytes during copies.",
+      "Use int8_t for recovered signed-byte arithmetic/branches (LDRSB/SXTB); byte stores retain the same low eight bits."
+    ],
+    "dependencies": [
+      "_Z12GetLocalTimeP11_SYSTEMTIME",
+      "_Z12GetTickCountv"
+    ]
+  },
+  {
+    "addr": "0x1b14e6",
+    "name": "CCanBydRsw::TimeSet",
+    "symbols": [
+      "_ZN10CCanBydRsw7TimeSetEv"
+    ],
+    "source": "abi/time_senders.cpp",
+    "return": "void",
+    "types": [
+      "void*"
+    ],
+    "output": "evidence/typed-time-senders/1b14e6.c",
+    "output_sha256": "569c652b9e95df0224432475129bdfe6b206d97dafd3f178e4313d877c5fa87c",
+    "assertions": "evidence/typed-time-senders/1b14e6.assertions",
+    "assertions_sha256": "6b730237a319daa7993d998e7f6df1bab38d656a91c3e61419dd5bd5cff07717",
+    "json_evidence": "evidence/typed-time-senders-json/1b14e6.json",
+    "json_evidence_sha256": "ae6986828c53d735ef85b14e7143cce8081828c1df053a0a0a9b60779dc11725",
+    "evidence": "evidence/time-senders.asm",
+    "assembly_corrections": [
+      "Restore direct SP-relative field copies using ARM load/store widths and statement addresses; see time-senders-stack-copies.json.",
+      "Recreate contiguous scratch storage using the original stack offsets; preserve adjacent bytes during copies.",
+      "Use int8_t for recovered signed-byte arithmetic/branches (LDRSB/SXTB); byte stores retain the same low eight bits."
+    ],
+    "dependencies": [
+      "_Z12GetLocalTimeP11_SYSTEMTIME",
+      "_Z12GetTickCountv"
+    ]
+  },
+  {
+    "addr": "0x1b1c4e",
+    "name": "CCanAccord_Bnr::SendTime",
+    "symbols": [
+      "_ZN14CCanAccord_Bnr8SendTimeEv"
+    ],
+    "source": "abi/time_senders.cpp",
+    "return": "void",
+    "types": [
+      "void*"
+    ],
+    "output": "evidence/typed-time-senders/1b1c4e.c",
+    "output_sha256": "9fc74786ec684697a2c1be657a56b39a4c92c7b43320a3fed80c3d5b7a3d8579",
+    "assertions": "evidence/typed-time-senders/1b1c4e.assertions",
+    "assertions_sha256": "fa0951bf5ccfe95515e8ac56c08f6054fb9379ca36debe32e8d41b96b34e3ac9",
+    "json_evidence": "evidence/typed-time-senders-json/1b1c4e.json",
+    "json_evidence_sha256": "e98c57f9bfa158f133199a1ae9322fe73638bc38535e88985dd51e0de46a8e7c",
+    "evidence": "evidence/time-senders.asm",
+    "assembly_corrections": [
+      "Restore direct SP-relative field copies using ARM load/store widths and statement addresses; see time-senders-stack-copies.json.",
+      "Recreate contiguous scratch storage using the original stack offsets; preserve adjacent bytes during copies.",
+      "Use int8_t for recovered signed-byte arithmetic/branches (LDRSB/SXTB); byte stores retain the same low eight bits."
+    ],
+    "dependencies": [
+      "_Z12GetLocalTimeP11_SYSTEMTIME",
+      "_Z12GetTickCountv",
+      "_Z5Sleepi"
+    ]
+  },
+  {
+    "addr": "0x1b4406",
+    "name": "CCanLandWind_OD::TimeSet",
+    "symbols": [
+      "_ZN15CCanLandWind_OD7TimeSetEv"
+    ],
+    "source": "abi/time_senders.cpp",
+    "return": "void",
+    "types": [
+      "void*"
+    ],
+    "output": "evidence/typed-time-senders/1b4406.c",
+    "output_sha256": "acdf2aed4749fcebbc068c6fad7b3dc03c309002e2322bd699c608bbadbd6a35",
+    "assertions": "evidence/typed-time-senders/1b4406.assertions",
+    "assertions_sha256": "50987a0ebe1b0923a071aa25c59e92045de8dd76bc274eb0b901525b76b08ee8",
+    "json_evidence": "evidence/typed-time-senders-json/1b4406.json",
+    "json_evidence_sha256": "24586c4b0700a21ccd10840f3d5c9809ef07b14410a64a84f754476eef0d8bd8",
+    "evidence": "evidence/time-senders.asm",
+    "assembly_corrections": [
+      "Restore direct SP-relative field copies using ARM load/store widths and statement addresses; see time-senders-stack-copies.json.",
+      "Recreate contiguous scratch storage using the original stack offsets; preserve adjacent bytes during copies."
+    ],
+    "dependencies": [
+      "_Z12GetLocalTimeP11_SYSTEMTIME",
+      "_Z12GetTickCountv"
+    ]
+  },
+  {
+    "addr": "0x1b5c10",
+    "name": "CCanTaTaWc::SendTime",
+    "symbols": [
+      "_ZN10CCanTaTaWc8SendTimeEv"
+    ],
+    "source": "abi/time_senders.cpp",
+    "return": "unsigned int",
+    "types": [
+      "void*"
+    ],
+    "output": "evidence/typed-time-senders/1b5c10.c",
+    "output_sha256": "0d9ba6ca4742f71b9ef9d81ca5279cff1f679fbcfc405e2e4434003285a17fc5",
+    "assertions": "evidence/typed-time-senders/1b5c10.assertions",
+    "assertions_sha256": "8eadbeadac92d16e5da89ab36404f802c97f458733da8957d07872dec56394ef",
+    "json_evidence": "evidence/typed-time-senders-json/1b5c10.json",
+    "json_evidence_sha256": "1d3b16ba4741fca09a64859aed6b188ece135f609654181467eb158a19c4a22e",
+    "evidence": "evidence/time-senders.asm",
+    "assembly_corrections": [
+      "Restore direct SP-relative field copies using ARM load/store widths and statement addresses; see time-senders-stack-copies.json.",
+      "Recreate contiguous scratch storage using the original stack offsets; preserve adjacent bytes during copies."
+    ],
+    "dependencies": [
+      "_Z12GetLocalTimeP11_SYSTEMTIME",
+      "_Z12GetTickCountv"
+    ]
+  },
+  {
+    "addr": "0x1b5f44",
+    "name": "CCanEhs3T3::TimeSet",
+    "symbols": [
+      "_ZN10CCanEhs3T37TimeSetEv"
+    ],
+    "source": "abi/time_senders.cpp",
+    "return": "void",
+    "types": [
+      "void*"
+    ],
+    "output": "evidence/typed-time-senders/1b5f44.c",
+    "output_sha256": "45e06a8038f2c48789b63216153a52cc6363ab025e450fa3d1f610d1c478b3d9",
+    "assertions": "evidence/typed-time-senders/1b5f44.assertions",
+    "assertions_sha256": "4fab137b97590537062eb73152a8a7f32af6fcc1c9280a3be10a6fc1f96f9b95",
+    "json_evidence": "evidence/typed-time-senders-json/1b5f44.json",
+    "json_evidence_sha256": "f62d2d71816fdae27f3f6560eb9aa8ff6e6e85ef7d1d697850883e1d759ece0b",
+    "evidence": "evidence/time-senders.asm",
+    "assembly_corrections": [
+      "Restore direct SP-relative field copies using ARM load/store widths and statement addresses; see time-senders-stack-copies.json.",
+      "Recreate contiguous scratch storage using the original stack offsets; preserve adjacent bytes during copies.",
+      "Use int8_t for recovered signed-byte arithmetic/branches (LDRSB/SXTB); byte stores retain the same low eight bits."
+    ],
+    "dependencies": [
+      "_Z12GetLocalTimeP11_SYSTEMTIME",
+      "_Z12GetTickCountv",
+      "_ZN10CCanHanler10GetFsCanTpEv"
+    ]
+  },
+  {
+    "addr": "0x1b6c68",
+    "name": "CCan_Iveco_Rzc::SendTime",
+    "symbols": [
+      "_ZN14CCan_Iveco_Rzc8SendTimeEv"
+    ],
+    "source": "abi/time_senders.cpp",
+    "return": "void",
+    "types": [
+      "void*"
+    ],
+    "output": "evidence/typed-time-senders/1b6c68.c",
+    "output_sha256": "669a43f46ffa8d322c5533308bd2f38d753a5853f6f782708e46d39d8c354583",
+    "assertions": "evidence/typed-time-senders/1b6c68.assertions",
+    "assertions_sha256": "1538eb23f01c54356d3510d7fcbaeaddb48b45f14653187bb992611ec9eac6a0",
+    "json_evidence": "evidence/typed-time-senders-json/1b6c68.json",
+    "json_evidence_sha256": "27ba1af6af6fe345d6bd3409a1e8908b4acd49f20ccf46199b8cb92aaccd343e",
+    "evidence": "evidence/time-senders.asm",
+    "assembly_corrections": [
+      "Restore direct SP-relative field copies using ARM load/store widths and statement addresses; see time-senders-stack-copies.json.",
+      "Recreate contiguous scratch storage using the original stack offsets; preserve adjacent bytes during copies.",
+      "Use int8_t for recovered signed-byte arithmetic/branches (LDRSB/SXTB); byte stores retain the same low eight bits."
+    ],
+    "dependencies": [
+      "_Z12GetLocalTimeP11_SYSTEMTIME",
+      "_Z12GetTickCountv"
+    ]
+  },
+  {
+    "addr": "0x1b73ba",
+    "name": "CCanSwmRzc::TimeSet",
+    "symbols": [
+      "_ZN10CCanSwmRzc7TimeSetEv"
+    ],
+    "source": "abi/time_senders.cpp",
+    "return": "void",
+    "types": [
+      "void*"
+    ],
+    "output": "evidence/typed-time-senders/1b73ba.c",
+    "output_sha256": "ca7a1ebb51041ba0ba405156b707567948abf797cbbe0022865c395a3dcbf215",
+    "assertions": "evidence/typed-time-senders/1b73ba.assertions",
+    "assertions_sha256": "4325ea2d4d167bb88fb1f1602a653061353df90a721842625d32f5053ee2f069",
+    "json_evidence": "evidence/typed-time-senders-json/1b73ba.json",
+    "json_evidence_sha256": "803c36c56aaf0efcc645fdf6a4d956949744b6b3207956656adb031223bb4ead",
+    "evidence": "evidence/time-senders.asm",
+    "assembly_corrections": [
+      "Restore direct SP-relative field copies using ARM load/store widths and statement addresses; see time-senders-stack-copies.json.",
+      "Recreate contiguous scratch storage using the original stack offsets; preserve adjacent bytes during copies.",
+      "Use int8_t for recovered signed-byte arithmetic/branches (LDRSB/SXTB); byte stores retain the same low eight bits."
+    ],
+    "dependencies": [
+      "_Z12GetLocalTimeP11_SYSTEMTIME",
+      "_Z12GetTickCountv"
+    ]
+  },
+  {
+    "addr": "0x1b8910",
+    "name": "CCanSubuarXp::TimeSet",
+    "symbols": [
+      "_ZN12CCanSubuarXp7TimeSetEv"
+    ],
+    "source": "abi/time_senders.cpp",
+    "return": "void",
+    "types": [
+      "void*"
+    ],
+    "output": "evidence/typed-time-senders/1b8910.c",
+    "output_sha256": "a7a8168af65271ee4d3a2b3a39c636218d4c6e8f8f3d4683d38d3668e99d0a1b",
+    "assertions": "evidence/typed-time-senders/1b8910.assertions",
+    "assertions_sha256": "9d733c53ceae7c61fdb7732aaa19699bff8ed9f3356fe1863d2a8b93292b2ae8",
+    "json_evidence": "evidence/typed-time-senders-json/1b8910.json",
+    "json_evidence_sha256": "ae6a4b562225794c03bcb08987fcced5734bbdb2d2349c60ae770d392463b22a",
+    "evidence": "evidence/time-senders.asm",
+    "assembly_corrections": [
+      "Restore direct SP-relative field copies using ARM load/store widths and statement addresses; see time-senders-stack-copies.json.",
+      "Recreate contiguous scratch storage using the original stack offsets; preserve adjacent bytes during copies.",
+      "Use int8_t for recovered signed-byte arithmetic/branches (LDRSB/SXTB); byte stores retain the same low eight bits."
+    ],
+    "dependencies": [
+      "_Z12GetLocalTimeP11_SYSTEMTIME",
+      "_Z12GetTickCountv",
+      "_Z14Can_TimeFormatv"
+    ]
+  },
+  {
+    "addr": "0x1ba044",
+    "name": "CCanHondaDARzc::SendTime",
+    "symbols": [
+      "_ZN14CCanHondaDARzc8SendTimeEv"
+    ],
+    "source": "abi/time_senders.cpp",
+    "return": "void",
+    "types": [
+      "void*"
+    ],
+    "output": "evidence/typed-time-senders/1ba044.c",
+    "output_sha256": "9a7628badbfad66c11f284afa027a4728e41eb420059a77304c04a2946886ed4",
+    "assertions": "evidence/typed-time-senders/1ba044.assertions",
+    "assertions_sha256": "4827a8b3984efc77cfb669e8d3beb40d66fd321d3f82e6256fb4c14329d6f221",
+    "json_evidence": "evidence/typed-time-senders-json/1ba044.json",
+    "json_evidence_sha256": "61c6d79afd72685d21ba786463fba2ee58f8b009f854fcdff510b4bd3e145b43",
+    "evidence": "evidence/time-senders.asm",
+    "assembly_corrections": [
+      "Restore direct SP-relative field copies using ARM load/store widths and statement addresses; see time-senders-stack-copies.json.",
+      "Recreate contiguous scratch storage using the original stack offsets; preserve adjacent bytes during copies."
+    ],
+    "dependencies": [
+      "_Z12GetLocalTimeP11_SYSTEMTIME",
+      "_Z12GetTickCountv"
+    ]
+  },
+  {
+    "addr": "0x1c03d4",
+    "name": "CCanCheryTiggoXp::TimeSet",
+    "symbols": [
+      "_ZN16CCanCheryTiggoXp7TimeSetEv"
+    ],
+    "source": "abi/time_senders.cpp",
+    "return": "void",
+    "types": [
+      "void*"
+    ],
+    "output": "evidence/typed-time-senders/1c03d4.c",
+    "output_sha256": "f0f15b58f6244a4bb40ccbf16d0ad680bec3adba09d3d87e86ef9916cb7c57b2",
+    "assertions": "evidence/typed-time-senders/1c03d4.assertions",
+    "assertions_sha256": "d61209479a2820203ec737c2d639c5a71d686608b8061bdef14e12f2de8b05e9",
+    "json_evidence": "evidence/typed-time-senders-json/1c03d4.json",
+    "json_evidence_sha256": "83ceca5a9ccd69e4b032f259feea31e5aadb62efb22c0ea7d6c08c65fb9e8fe8",
+    "evidence": "evidence/time-senders.asm",
+    "assembly_corrections": [
+      "Restore direct SP-relative field copies using ARM load/store widths and statement addresses; see time-senders-stack-copies.json.",
+      "Recreate contiguous scratch storage using the original stack offsets; preserve adjacent bytes during copies."
+    ],
+    "dependencies": [
+      "_Z12GetLocalTimeP11_SYSTEMTIME",
+      "_Z12GetTickCountv"
+    ]
+  },
+  {
+    "addr": "0x1c388c",
+    "name": "CCanTaTaLz::SendTime",
+    "symbols": [
+      "_ZN10CCanTaTaLz8SendTimeEv"
+    ],
+    "source": "abi/time_senders.cpp",
+    "return": "void",
+    "types": [
+      "void*"
+    ],
+    "output": "evidence/typed-time-senders/1c388c.c",
+    "output_sha256": "0d31c286171fcabf5e7bf88da2a485f3478a5a391dbcfa05b161fc879f029e0f",
+    "assertions": "evidence/typed-time-senders/1c388c.assertions",
+    "assertions_sha256": "c38f18f80b31a2c63eedba7f221d4a26fa1db9eb4103cec877eb0682c1c9f1c2",
+    "json_evidence": "evidence/typed-time-senders-json/1c388c.json",
+    "json_evidence_sha256": "bc07a62cf1a87d3d87559481eef3bf506b41c50909c17a4a5e89c763af2d37b9",
+    "evidence": "evidence/time-senders.asm",
+    "assembly_corrections": [
+      "Restore direct SP-relative field copies using ARM load/store widths and statement addresses; see time-senders-stack-copies.json.",
+      "Recreate contiguous scratch storage using the original stack offsets; preserve adjacent bytes during copies.",
+      "Use int8_t for recovered signed-byte arithmetic/branches (LDRSB/SXTB); byte stores retain the same low eight bits."
+    ],
+    "dependencies": [
+      "_Z12GetLocalTimeP11_SYSTEMTIME",
+      "_Z12GetTickCountv",
+      "_Z5Sleepi"
+    ]
+  },
+  {
+    "addr": "0x1c436c",
+    "name": "CCanBmwRzc::TimeSet",
+    "symbols": [
+      "_ZN10CCanBmwRzc7TimeSetEv"
+    ],
+    "source": "abi/time_senders.cpp",
+    "return": "void",
+    "types": [
+      "void*"
+    ],
+    "output": "evidence/typed-time-senders/1c436c.c",
+    "output_sha256": "4ccafc63f11bb91ad216be6ceb9da39bc0617ef206b7b1b3ebee51a5d30843bf",
+    "assertions": "evidence/typed-time-senders/1c436c.assertions",
+    "assertions_sha256": "cf396c474f8b2459aa4f685c98ffe9064f7ef547dea44709dafc48d17aded3dd",
+    "json_evidence": "evidence/typed-time-senders-json/1c436c.json",
+    "json_evidence_sha256": "c5f17747dfcd1793378ae071a14352733e9762ced1b91080c5dbb531be19b65d",
+    "evidence": "evidence/time-senders.asm",
+    "assembly_corrections": [
+      "Restore direct SP-relative field copies using ARM load/store widths and statement addresses; see time-senders-stack-copies.json.",
+      "Recreate contiguous scratch storage using the original stack offsets; preserve adjacent bytes during copies.",
+      "Use int8_t for recovered signed-byte arithmetic/branches (LDRSB/SXTB); byte stores retain the same low eight bits."
+    ],
+    "dependencies": [
+      "_Z12GetLocalTimeP11_SYSTEMTIME",
+      "_Z12GetTickCountv"
+    ]
+  },
+  {
+    "addr": "0x1c7048",
+    "name": "CCanSaicAllWc::SendTime",
+    "symbols": [
+      "_ZN13CCanSaicAllWc8SendTimeEv"
+    ],
+    "source": "abi/time_senders.cpp",
+    "return": "unsigned int",
+    "types": [
+      "void*"
+    ],
+    "output": "evidence/typed-time-senders/1c7048.c",
+    "output_sha256": "83157cac64b2d5208cbe47cec28f3a37918e33ac5fa6b551ca4fdf646de08d79",
+    "assertions": "evidence/typed-time-senders/1c7048.assertions",
+    "assertions_sha256": "e7c60538d2028166a1c8e3ff22a69551ff22882487f7848e213dad6a4da296b4",
+    "json_evidence": "evidence/typed-time-senders-json/1c7048.json",
+    "json_evidence_sha256": "dc31d24838dbf94183e303f77836ea6113048902f83232b302d400bfeeb00d5f",
+    "evidence": "evidence/time-senders.asm",
+    "assembly_corrections": [
+      "Restore direct SP-relative field copies using ARM load/store widths and statement addresses; see time-senders-stack-copies.json.",
+      "Recreate contiguous scratch storage using the original stack offsets; preserve adjacent bytes during copies.",
+      "Use int8_t for recovered signed-byte arithmetic/branches (LDRSB/SXTB); byte stores retain the same low eight bits."
+    ],
+    "dependencies": [
+      "_Z12GetLocalTimeP11_SYSTEMTIME",
+      "_Z12GetTickCountv"
+    ]
+  },
+  {
+    "addr": "0x1c87b0",
+    "name": "CCanChryslerCnbt::SendTime",
+    "symbols": [
+      "_ZN16CCanChryslerCnbt8SendTimeEv"
+    ],
+    "source": "abi/time_senders.cpp",
+    "return": "void",
+    "types": [
+      "void*"
+    ],
+    "output": "evidence/typed-time-senders/1c87b0.c",
+    "output_sha256": "28045d49cde3435b5960988ca6c7eb2747991aeb90955fdac9ae5e8cf34468d6",
+    "assertions": "evidence/typed-time-senders/1c87b0.assertions",
+    "assertions_sha256": "a2fad418dd3461cb94fce2a2ab2afab327329f0040760e6723821eede297610d",
+    "json_evidence": "evidence/typed-time-senders-json/1c87b0.json",
+    "json_evidence_sha256": "e99180cdcf49b0da73199bd2528b6ef3cd5d1bb62e172592e57862426858b941",
+    "evidence": "evidence/time-senders.asm",
+    "assembly_corrections": [
+      "0x1c87da..0x1c880c: sprintf receives year/month in R2/R3 and day/hour/minute/second in four outgoing stack words; text begins at packet+2.",
+      "Recreate contiguous scratch storage using the original stack offsets; preserve adjacent bytes during copies."
+    ],
+    "dependencies": [
+      "_Z12GetLocalTimeP11_SYSTEMTIME",
+      "_Z12GetTickCountv"
+    ]
+  },
+  {
+    "addr": "0x1c9590",
+    "name": "CCanFordXc::SendTime",
+    "symbols": [
+      "_ZN10CCanFordXc8SendTimeEv"
+    ],
+    "source": "abi/time_senders.cpp",
+    "return": "void",
+    "types": [
+      "void*"
+    ],
+    "output": "evidence/typed-time-senders/1c9590.c",
+    "output_sha256": "869a52bd83b4769fda4072ed7f2c8fd00ccac7192b9bd647a8a1f85e55755265",
+    "assertions": "evidence/typed-time-senders/1c9590.assertions",
+    "assertions_sha256": "1017b905efad846cb303228a6ce4ee3916b3a53b5ae4cb4d7dd054c27e58ef10",
+    "json_evidence": "evidence/typed-time-senders-json/1c9590.json",
+    "json_evidence_sha256": "79385adc7d030b4609f145ce31f816c4e852cf85dc4868fd03bdff0d16bcc35a",
+    "evidence": "evidence/time-senders.asm",
+    "assembly_corrections": [
+      "Restore direct SP-relative field copies using ARM load/store widths and statement addresses; see time-senders-stack-copies.json.",
+      "Recreate contiguous scratch storage using the original stack offsets; preserve adjacent bytes during copies."
+    ],
+    "dependencies": [
+      "_Z12GetLocalTimeP11_SYSTEMTIME",
+      "_Z12GetTickCountv"
+    ]
+  },
+  {
+    "addr": "0x1cf0e0",
+    "name": "CCanNissanBnr::SendTime",
+    "symbols": [
+      "_ZN13CCanNissanBnr8SendTimeEv"
+    ],
+    "source": "abi/time_senders.cpp",
+    "return": "unsigned int",
+    "types": [
+      "void*"
+    ],
+    "output": "evidence/typed-time-senders/1cf0e0.c",
+    "output_sha256": "194631319ffa8466a80fecd6e619677886dfddfae469444ad6e0175e6b0ceb73",
+    "assertions": "evidence/typed-time-senders/1cf0e0.assertions",
+    "assertions_sha256": "0dded60364255507468689a9c43c04fccb9e18c629fc0ae92c96a7777c90f3ff",
+    "json_evidence": "evidence/typed-time-senders-json/1cf0e0.json",
+    "json_evidence_sha256": "e0d01c851de2d19594db5425958cd91226b9478f6524b4b38add8ab3c95e0237",
+    "evidence": "evidence/time-senders.asm",
+    "assembly_corrections": [
+      "Restore direct SP-relative field copies using ARM load/store widths and statement addresses; see time-senders-stack-copies.json.",
+      "Recreate contiguous scratch storage using the original stack offsets; preserve adjacent bytes during copies."
+    ],
+    "dependencies": [
+      "_Z12GetLocalTimeP11_SYSTEMTIME",
+      "_Z12GetTickCountv"
+    ]
+  },
+  {
+    "addr": "0x1d24ae",
+    "name": "CCanFreemontXc::SendTime",
+    "symbols": [
+      "_ZN14CCanFreemontXc8SendTimeEv"
+    ],
+    "source": "abi/time_senders.cpp",
+    "return": "void",
+    "types": [
+      "void*"
+    ],
+    "output": "evidence/typed-time-senders/1d24ae.c",
+    "output_sha256": "8e34eca3e3720454eef2f33097353f4379ae49203605ff3d3d24f353308c0501",
+    "assertions": "evidence/typed-time-senders/1d24ae.assertions",
+    "assertions_sha256": "58fdb5173ef7035788fda40020b554ec05d67a1ac1b1abf7c3fdef288479c6fc",
+    "json_evidence": "evidence/typed-time-senders-json/1d24ae.json",
+    "json_evidence_sha256": "323309414647b920db945124190a388139fdf9a10f0fa59c3e189c46c5d215a1",
+    "evidence": "evidence/time-senders.asm",
+    "assembly_corrections": [
+      "Restore direct SP-relative field copies using ARM load/store widths and statement addresses; see time-senders-stack-copies.json.",
+      "Recreate contiguous scratch storage using the original stack offsets; preserve adjacent bytes during copies."
+    ],
+    "dependencies": [
+      "_Z12GetLocalTimeP11_SYSTEMTIME",
+      "_Z12GetTickCountv"
+    ]
+  },
+  {
+    "addr": "0x1d2fb4",
+    "name": "CCanBwmMiniLz::SendTime",
+    "symbols": [
+      "_ZN13CCanBwmMiniLz8SendTimeEv"
+    ],
+    "source": "abi/time_senders.cpp",
+    "return": "void",
+    "types": [
+      "void*"
+    ],
+    "output": "evidence/typed-time-senders/1d2fb4.c",
+    "output_sha256": "0eaa37ee68519687a95a731db1647010ea290ab63f4bcd0835e03e86c4a5515a",
+    "assertions": "evidence/typed-time-senders/1d2fb4.assertions",
+    "assertions_sha256": "b12b5e8d6b1659ac6ce292f6106b83e8a5c3fdc6920bd8bb4130a59de9154830",
+    "json_evidence": "evidence/typed-time-senders-json/1d2fb4.json",
+    "json_evidence_sha256": "c5ea111b171c930ee8a981a8c3e3bbec2e61a7875f206318d1e9c00fa639d216",
+    "evidence": "evidence/time-senders.asm",
+    "assembly_corrections": [
+      "Restore direct SP-relative field copies using ARM load/store widths and statement addresses; see time-senders-stack-copies.json.",
+      "Recreate contiguous scratch storage using the original stack offsets; preserve adjacent bytes during copies.",
+      "Use int8_t for recovered signed-byte arithmetic/branches (LDRSB/SXTB); byte stores retain the same low eight bits."
+    ],
+    "dependencies": [
+      "_Z12GetLocalTimeP11_SYSTEMTIME",
+      "_Z12GetTickCountv"
+    ]
+  },
+  {
+    "addr": "0x1d5504",
+    "name": "CCanUazWc::SendTime",
+    "symbols": [
+      "_ZN9CCanUazWc8SendTimeEv"
+    ],
+    "source": "abi/time_senders.cpp",
+    "return": "unsigned int",
+    "types": [
+      "void*"
+    ],
+    "output": "evidence/typed-time-senders/1d5504.c",
+    "output_sha256": "8e48d501cb0f9cff9f02b0cff4a062a2d2d0ca3f1bf1bb19bb41966c9741797d",
+    "assertions": "evidence/typed-time-senders/1d5504.assertions",
+    "assertions_sha256": "b0b76660d287776c0157581a43e6591ca3ab2b34272a02538cfd5970e234ec7d",
+    "json_evidence": "evidence/typed-time-senders-json/1d5504.json",
+    "json_evidence_sha256": "f183db90b9c60b4d5ea84ee92059593284b920f0bf4c3cd013727fd00073a297",
+    "evidence": "evidence/time-senders.asm",
+    "assembly_corrections": [
+      "Restore direct SP-relative field copies using ARM load/store widths and statement addresses; see time-senders-stack-copies.json.",
+      "Recreate contiguous scratch storage using the original stack offsets; preserve adjacent bytes during copies."
+    ],
+    "dependencies": [
+      "_Z12GetLocalTimeP11_SYSTEMTIME",
+      "_Z12GetTickCountv"
+    ]
+  },
+  {
+    "addr": "0x1dae84",
+    "name": "CCanFiatDj::TimeSet",
+    "symbols": [
+      "_ZN10CCanFiatDj7TimeSetEhhhhhhhh"
+    ],
+    "source": "abi/time_senders.cpp",
+    "return": "void",
+    "types": [
+      "void*",
+      "unsigned char",
+      "unsigned char",
+      "unsigned char",
+      "unsigned char",
+      "unsigned char",
+      "unsigned char",
+      "unsigned char",
+      "unsigned char"
+    ],
+    "output": "evidence/typed-time-senders/1dae84.c",
+    "output_sha256": "d863f3a6b752989730aaa1184487dc93f3e21175d392d0d51c98a3fb56f32f0b",
+    "assertions": "evidence/typed-time-senders/1dae84.assertions",
+    "assertions_sha256": "e0e3c52137494e2050a45973cdd909b1c95583640a0b2ed20b9cb5739d140563",
+    "json_evidence": "evidence/typed-time-senders-json/1dae84.json",
+    "json_evidence_sha256": "202b433fef85de8cfa772be6e6ef62cd8fe1177f6ae5e03235635aa48b0c1cfa",
+    "evidence": "evidence/time-senders.asm",
+    "assembly_corrections": [
+      "Recreate contiguous scratch storage using the original stack offsets; preserve adjacent bytes during copies."
+    ],
+    "dependencies": []
+  },
+  {
+    "addr": "0x1ddba8",
+    "name": "CCanLandRover_Rzc::TimeSet",
+    "symbols": [
+      "_ZN17CCanLandRover_Rzc7TimeSetEv"
+    ],
+    "source": "abi/time_senders.cpp",
+    "return": "void",
+    "types": [
+      "void*"
+    ],
+    "output": "evidence/typed-time-senders/1ddba8.c",
+    "output_sha256": "81b834ab59dcdaac25fa36d31b93598f888cdbd9db18f27ad009d91da1c6bb49",
+    "assertions": "evidence/typed-time-senders/1ddba8.assertions",
+    "assertions_sha256": "05e8c0c516156c36f481a0f715ddce34470dd8a0ed3e88aaaa0c0710ce369a7b",
+    "json_evidence": "evidence/typed-time-senders-json/1ddba8.json",
+    "json_evidence_sha256": "18b1146546def68054353f2a5a69d05a1734c4e6b2195c4c85e87acff52fd773",
+    "evidence": "evidence/time-senders.asm",
+    "assembly_corrections": [
+      "Restore direct SP-relative field copies using ARM load/store widths and statement addresses; see time-senders-stack-copies.json.",
+      "Recreate contiguous scratch storage using the original stack offsets; preserve adjacent bytes during copies.",
+      "Use int8_t for recovered signed-byte arithmetic/branches (LDRSB/SXTB); byte stores retain the same low eight bits."
+    ],
+    "dependencies": [
+      "_Z12GetLocalTimeP11_SYSTEMTIME",
+      "_Z12GetTickCountv"
+    ]
+  },
+  {
+    "addr": "0x1dedac",
+    "name": "CCanFordTransitOd::TimeSet",
+    "symbols": [
+      "_ZN17CCanFordTransitOd7TimeSetEv"
+    ],
+    "source": "abi/time_senders.cpp",
+    "return": "void",
+    "types": [
+      "void*"
+    ],
+    "output": "evidence/typed-time-senders/1dedac.c",
+    "output_sha256": "c241008936bd913c1a3bb0d30e7602db377340a3ab5d7821a2dae2620f7b368b",
+    "assertions": "evidence/typed-time-senders/1dedac.assertions",
+    "assertions_sha256": "40d55f894c5b53d2cffdc9d47ab343d04adec7fa7d52c3a0a606ef6967a99499",
+    "json_evidence": "evidence/typed-time-senders-json/1dedac.json",
+    "json_evidence_sha256": "169e0707d14e19dd53224cb52089f848cf0d26efc528d413024fc0c98f15d671",
+    "evidence": "evidence/time-senders.asm",
+    "assembly_corrections": [
+      "Restore direct SP-relative field copies using ARM load/store widths and statement addresses; see time-senders-stack-copies.json.",
+      "Recreate contiguous scratch storage using the original stack offsets; preserve adjacent bytes during copies.",
+      "Use int8_t for recovered signed-byte arithmetic/branches (LDRSB/SXTB); byte stores retain the same low eight bits."
+    ],
+    "dependencies": [
+      "_Z12GetLocalTimeP11_SYSTEMTIME",
+      "_Z12GetTickCountv",
+      "_Z14Can_TimeFormatv"
+    ]
+  },
+  {
+    "addr": "0x1df39c",
+    "name": "CCanFordRp3Xp::SendTime",
+    "symbols": [
+      "_ZN13CCanFordRp3Xp8SendTimeEv"
+    ],
+    "source": "abi/time_senders.cpp",
+    "return": "void",
+    "types": [
+      "void*"
+    ],
+    "output": "evidence/typed-time-senders/1df39c.c",
+    "output_sha256": "21c77448f1166df3fd01ea231e490aaf4da4e707da44c26284046ab7ecfaac46",
+    "assertions": "evidence/typed-time-senders/1df39c.assertions",
+    "assertions_sha256": "2d58cb8a16d5d9e306ba0821a71c92994d5447014c5b56a027e07ac53c9c0e4a",
+    "json_evidence": "evidence/typed-time-senders-json/1df39c.json",
+    "json_evidence_sha256": "71c38653ab46da46f6096a1e26a9c0be45251670633ca45d8c9bfa69f8d2caa9",
+    "evidence": "evidence/time-senders.asm",
+    "assembly_corrections": [
+      "Restore direct SP-relative field copies using ARM load/store widths and statement addresses; see time-senders-stack-copies.json.",
+      "Recreate contiguous scratch storage using the original stack offsets; preserve adjacent bytes during copies.",
+      "Use int8_t for recovered signed-byte arithmetic/branches (LDRSB/SXTB); byte stores retain the same low eight bits."
+    ],
+    "dependencies": [
+      "_Z12GetLocalTimeP11_SYSTEMTIME",
+      "_Z12GetTickCountv"
+    ]
+  },
+  {
+    "addr": "0x1e0562",
+    "name": "CCanJnzq24VTS::TimeSet",
+    "symbols": [
+      "_ZN13CCanJnzq24VTS7TimeSetEv"
+    ],
+    "source": "abi/time_senders.cpp",
+    "return": "void",
+    "types": [
+      "void*"
+    ],
+    "output": "evidence/typed-time-senders/1e0562.c",
+    "output_sha256": "00178753e1afafd61013483a34a9597bdd63bcdc7dad0885a1da489b8e6f2578",
+    "assertions": "evidence/typed-time-senders/1e0562.assertions",
+    "assertions_sha256": "ee82bea001d0ddc455f6a11676d0cfdba2baaedaad02373ad7bd11ecbbf6174c",
+    "json_evidence": "evidence/typed-time-senders-json/1e0562.json",
+    "json_evidence_sha256": "001e683119b681bd5e06496c4d7bb43f8d7f8cddb80173d801300a7921d9b9c6",
+    "evidence": "evidence/time-senders.asm",
+    "assembly_corrections": [
+      "Restore direct SP-relative field copies using ARM load/store widths and statement addresses; see time-senders-stack-copies.json.",
+      "Recreate contiguous scratch storage using the original stack offsets; preserve adjacent bytes during copies.",
+      "Use int8_t for recovered signed-byte arithmetic/branches (LDRSB/SXTB); byte stores retain the same low eight bits."
+    ],
+    "dependencies": [
+      "_Z12GetLocalTimeP11_SYSTEMTIME",
+      "_Z12GetTickCountv"
+    ]
+  },
+  {
+    "addr": "0x1e3732",
+    "name": "CCanMaserati13_19Lz::TimeSet",
+    "symbols": [
+      "_ZN19CCanMaserati13_19Lz7TimeSetEv"
+    ],
+    "source": "abi/time_senders.cpp",
+    "return": "void",
+    "types": [
+      "void*"
+    ],
+    "output": "evidence/typed-time-senders/1e3732.c",
+    "output_sha256": "cea412ff3d6a530ea36baf0b04decbf92860b7d65a8430c2da801d0fe92c0a32",
+    "assertions": "evidence/typed-time-senders/1e3732.assertions",
+    "assertions_sha256": "2dfa40456d3405f1deda062f9a15565b67118439e5c5a6e2ce40ffd189ccc27e",
+    "json_evidence": "evidence/typed-time-senders-json/1e3732.json",
+    "json_evidence_sha256": "1d515e6413137104e818b29d2ff65b1b4ce3158235e25a7ed51e6cf88dc647d4",
+    "evidence": "evidence/time-senders.asm",
+    "assembly_corrections": [
+      "Restore direct SP-relative field copies using ARM load/store widths and statement addresses; see time-senders-stack-copies.json.",
+      "Recreate contiguous scratch storage using the original stack offsets; preserve adjacent bytes during copies.",
+      "Use int8_t for recovered signed-byte arithmetic/branches (LDRSB/SXTB); byte stores retain the same low eight bits."
+    ],
+    "dependencies": [
+      "_Z12GetLocalTimeP11_SYSTEMTIME",
+      "_Z12GetTickCountv",
+      "_Z14Can_TimeFormatv"
+    ]
+  },
+  {
+    "addr": "0x1e4078",
+    "name": "CCanMaserati04_12Lz::TimeSet",
+    "symbols": [
+      "_ZN19CCanMaserati04_12Lz7TimeSetEv"
+    ],
+    "source": "abi/time_senders.cpp",
+    "return": "void",
+    "types": [
+      "void*"
+    ],
+    "output": "evidence/typed-time-senders/1e4078.c",
+    "output_sha256": "2b849c012ca3df5d5a3a3efe583ebe60eeb8ccd59037a5c7ddac4e53b08a308a",
+    "assertions": "evidence/typed-time-senders/1e4078.assertions",
+    "assertions_sha256": "c0acdf8a3ae1e5cf313500a4c09db660ec684980c2f4fee599dd72bbe1e2d95f",
+    "json_evidence": "evidence/typed-time-senders-json/1e4078.json",
+    "json_evidence_sha256": "02c65d6eaa4e8b2aba1f52c8a56b7929d7f2ab3991cf49a47a3aeec054ad37a8",
+    "evidence": "evidence/time-senders.asm",
+    "assembly_corrections": [
+      "Restore direct SP-relative field copies using ARM load/store widths and statement addresses; see time-senders-stack-copies.json.",
+      "Recreate contiguous scratch storage using the original stack offsets; preserve adjacent bytes during copies.",
+      "Use int8_t for recovered signed-byte arithmetic/branches (LDRSB/SXTB); byte stores retain the same low eight bits."
+    ],
+    "dependencies": [
+      "_Z12GetLocalTimeP11_SYSTEMTIME",
+      "_Z12GetTickCountv",
+      "_Z14Can_TimeFormatv"
+    ]
+  },
+  {
+    "addr": "0x1e5ea4",
+    "name": "CCanToyotaMrw::TimeSet",
+    "symbols": [
+      "_ZN13CCanToyotaMrw7TimeSetEv"
+    ],
+    "source": "abi/time_senders.cpp",
+    "return": "void",
+    "types": [
+      "void*"
+    ],
+    "output": "evidence/typed-time-senders/1e5ea4.c",
+    "output_sha256": "ff16c4c4113b716bed44186bc81c41b4c2c86a0a42c13c9d5fdbedff41248ffd",
+    "assertions": "evidence/typed-time-senders/1e5ea4.assertions",
+    "assertions_sha256": "17c207ff925177b7b69986c1dd2b6370fd75d63694e49a2497a7ee015ef457d3",
+    "json_evidence": "evidence/typed-time-senders-json/1e5ea4.json",
+    "json_evidence_sha256": "f2a0590e288b63103c849159e08c92289c4fad436609205b139b3923a41044fd",
+    "evidence": "evidence/time-senders.asm",
+    "assembly_corrections": [
+      "Restore direct SP-relative field copies using ARM load/store widths and statement addresses; see time-senders-stack-copies.json.",
+      "Recreate contiguous scratch storage using the original stack offsets; preserve adjacent bytes during copies.",
+      "Use int8_t for recovered signed-byte arithmetic/branches (LDRSB/SXTB); byte stores retain the same low eight bits."
+    ],
+    "dependencies": [
+      "_Z12GetLocalTimeP11_SYSTEMTIME",
+      "_Z12GetTickCountv",
+      "_Z15Can_GetNaviInfoR12Can_NaviInfo",
+      "_Z7GetCansh"
+    ]
+  },
+  {
+    "addr": "0x1e755c",
+    "name": "CCanBaicEleOd::TimeSet",
+    "symbols": [
+      "_ZN13CCanBaicEleOd7TimeSetEv"
+    ],
+    "source": "abi/time_senders.cpp",
+    "return": "void",
+    "types": [
+      "void*"
+    ],
+    "output": "evidence/typed-time-senders/1e755c.c",
+    "output_sha256": "8dd794ff09d109cfa5a5b17ffd44cb94245870d50dee92d56bda3a66f09b13d5",
+    "assertions": "evidence/typed-time-senders/1e755c.assertions",
+    "assertions_sha256": "6b4d77e5fa6ff23701d9d463df5c059f3e66f55c572d763770cf67c2fc31d386",
+    "json_evidence": "evidence/typed-time-senders-json/1e755c.json",
+    "json_evidence_sha256": "a7d0964d661290dc572a14fe58827dfa0fde3d65ef6897ec7ae53b536f19088d",
+    "evidence": "evidence/time-senders.asm",
+    "assembly_corrections": [
+      "Restore direct SP-relative field copies using ARM load/store widths and statement addresses; see time-senders-stack-copies.json.",
+      "Recreate contiguous scratch storage using the original stack offsets; preserve adjacent bytes during copies.",
+      "Use int8_t for recovered signed-byte arithmetic/branches (LDRSB/SXTB); byte stores retain the same low eight bits."
+    ],
+    "dependencies": [
+      "_Z12GetLocalTimeP11_SYSTEMTIME",
+      "_Z12GetTickCountv",
+      "_Z14Can_TimeFormatv"
+    ]
+  },
+  {
+    "addr": "0x1e8256",
+    "name": "CCanLincolnOd::SendTime",
+    "symbols": [
+      "_ZN13CCanLincolnOd8SendTimeEv"
+    ],
+    "source": "abi/time_senders.cpp",
+    "return": "void",
+    "types": [
+      "void*"
+    ],
+    "output": "evidence/typed-time-senders/1e8256.c",
+    "output_sha256": "16110390ef894d3fbd36edebc7d0ea4d2563174494e33fa21f7f0332293beeb3",
+    "assertions": "evidence/typed-time-senders/1e8256.assertions",
+    "assertions_sha256": "81816ae2e4cf73b9e5dfb3675cda4d06c9cbcde76e20906914aedd0bd4896c2d",
+    "json_evidence": "evidence/typed-time-senders-json/1e8256.json",
+    "json_evidence_sha256": "b8766b8274db0cdb1b4a544997cbb0af8ea586ce40809028cf55a635684553bb",
+    "evidence": "evidence/time-senders.asm",
+    "assembly_corrections": [
+      "Restore direct SP-relative field copies using ARM load/store widths and statement addresses; see time-senders-stack-copies.json.",
+      "Recreate contiguous scratch storage using the original stack offsets; preserve adjacent bytes during copies."
+    ],
+    "dependencies": [
+      "_Z12GetLocalTimeP11_SYSTEMTIME",
+      "_Z12GetTickCountv"
+    ]
+  },
+  {
+    "addr": "0x1e8b80",
+    "name": "CCanSailSky32Ts::TimeSet",
+    "symbols": [
+      "_ZN15CCanSailSky32Ts7TimeSetEv"
+    ],
+    "source": "abi/time_senders.cpp",
+    "return": "void",
+    "types": [
+      "void*"
+    ],
+    "output": "evidence/typed-time-senders/1e8b80.c",
+    "output_sha256": "da59b60a4af14bd46890d12c56799ea4b3794ca60fb041adbaf7cf0a20a592ed",
+    "assertions": "evidence/typed-time-senders/1e8b80.assertions",
+    "assertions_sha256": "d0f4a8a5cc12d34af39a043e3b6dcc6051acbc93105b57ced6a47107e6d5d7d6",
+    "json_evidence": "evidence/typed-time-senders-json/1e8b80.json",
+    "json_evidence_sha256": "77c6dc054308ac86c90a65899c305a5d564d9aeb76a25719f8169d3f0fd8ddd6",
+    "evidence": "evidence/time-senders.asm",
+    "assembly_corrections": [
+      "Restore direct SP-relative field copies using ARM load/store widths and statement addresses; see time-senders-stack-copies.json.",
+      "Recreate contiguous scratch storage using the original stack offsets; preserve adjacent bytes during copies.",
+      "Use int8_t for recovered signed-byte arithmetic/branches (LDRSB/SXTB); byte stores retain the same low eight bits."
+    ],
+    "dependencies": [
+      "_Z12GetLocalTimeP11_SYSTEMTIME",
+      "_Z12GetTickCountv"
+    ]
+  },
+  {
+    "addr": "0x1e95d2",
+    "name": "CCanPorscheMrw::TimeSet",
+    "symbols": [
+      "_ZN14CCanPorscheMrw7TimeSetEv"
+    ],
+    "source": "abi/time_senders.cpp",
+    "return": "void",
+    "types": [
+      "void*"
+    ],
+    "output": "evidence/typed-time-senders/1e95d2.c",
+    "output_sha256": "98750edfcde1ab207eb745623e85717b8315e4d30212e0c5bc93ad76c813dd45",
+    "assertions": "evidence/typed-time-senders/1e95d2.assertions",
+    "assertions_sha256": "457bf6d93bd82dd077f4b9eb17c54d2e62b7ee7364ffdea91a53e5f1da24eba2",
+    "json_evidence": "evidence/typed-time-senders-json/1e95d2.json",
+    "json_evidence_sha256": "ce7583375d43577d9e8bc248cb287b39fc23b7539aa9e0abfade2cdbe4e72016",
+    "evidence": "evidence/time-senders.asm",
+    "assembly_corrections": [
+      "Restore direct SP-relative field copies using ARM load/store widths and statement addresses; see time-senders-stack-copies.json.",
+      "Recreate contiguous scratch storage using the original stack offsets; preserve adjacent bytes during copies.",
+      "Use int8_t for recovered signed-byte arithmetic/branches (LDRSB/SXTB); byte stores retain the same low eight bits."
+    ],
+    "dependencies": [
+      "_Z12GetLocalTimeP11_SYSTEMTIME",
+      "_Z12GetTickCountv"
+    ]
+  },
+  {
+    "addr": "0x1edca6",
+    "name": "CCan_BaicQd_Fl::TimeSet",
+    "symbols": [
+      "_ZN14CCan_BaicQd_Fl7TimeSetEv"
+    ],
+    "source": "abi/time_senders.cpp",
+    "return": "void",
+    "types": [
+      "void*"
+    ],
+    "output": "evidence/typed-time-senders/1edca6.c",
+    "output_sha256": "919116ceb0d4718197683a13efbe3d8270aeac8d79267af80c4b6aa3936a69f8",
+    "assertions": "evidence/typed-time-senders/1edca6.assertions",
+    "assertions_sha256": "cffb33697d682d4b64da87e176ce1d549a83ef2b874eb5b80ee063048ed607ad",
+    "json_evidence": "evidence/typed-time-senders-json/1edca6.json",
+    "json_evidence_sha256": "d99030492c54f0254b416a1cc27bf7af3873246de518084ce0ff0b7c6b38ac5b",
+    "evidence": "evidence/time-senders.asm",
+    "assembly_corrections": [
+      "Restore direct SP-relative field copies using ARM load/store widths and statement addresses; see time-senders-stack-copies.json.",
+      "Recreate contiguous scratch storage using the original stack offsets; preserve adjacent bytes during copies.",
+      "Use int8_t for recovered signed-byte arithmetic/branches (LDRSB/SXTB); byte stores retain the same low eight bits."
+    ],
+    "dependencies": [
+      "_Z12GetLocalTimeP11_SYSTEMTIME",
+      "_Z12GetTickCountv",
+      "_Z14Can_TimeFormatv"
+    ]
+  },
+  {
+    "addr": "0x1eeb6a",
+    "name": "CCanBaicYxX5Ts::TimeSet",
+    "symbols": [
+      "_ZN14CCanBaicYxX5Ts7TimeSetEv"
+    ],
+    "source": "abi/time_senders.cpp",
+    "return": "void",
+    "types": [
+      "void*"
+    ],
+    "output": "evidence/typed-time-senders/1eeb6a.c",
+    "output_sha256": "177b479b57f47e8b92c4cd7e0338786dafee0c9a899940d4b6919f84eb09ff90",
+    "assertions": "evidence/typed-time-senders/1eeb6a.assertions",
+    "assertions_sha256": "51210cd7d2ed6b20f8ac5a6b90d0a72df4b62b187bae3532f24eb5de7a56827e",
+    "json_evidence": "evidence/typed-time-senders-json/1eeb6a.json",
+    "json_evidence_sha256": "2fc4d5bceea76452a4f74f48476f6db578f8e0510474815d210e3656f01e68ed",
+    "evidence": "evidence/time-senders.asm",
+    "assembly_corrections": [
+      "Restore direct SP-relative field copies using ARM load/store widths and statement addresses; see time-senders-stack-copies.json.",
+      "Recreate contiguous scratch storage using the original stack offsets; preserve adjacent bytes during copies.",
+      "Use int8_t for recovered signed-byte arithmetic/branches (LDRSB/SXTB); byte stores retain the same low eight bits."
+    ],
+    "dependencies": [
+      "_Z12GetLocalTimeP11_SYSTEMTIME",
+      "_Z12GetTickCountv",
+      "_Z14Can_TimeFormatv"
+    ]
+  },
+  {
+    "addr": "0x1f2e0c",
+    "name": "CCanToyotaTs::TimeSet",
+    "symbols": [
+      "_ZN12CCanToyotaTs7TimeSetEv"
+    ],
+    "source": "abi/time_senders.cpp",
+    "return": "void",
+    "types": [
+      "void*"
+    ],
+    "output": "evidence/typed-time-senders/1f2e0c.c",
+    "output_sha256": "ac0cb908a8f9b44f20e31fe4f555b9fe96e316709b4872a78d21faa94d01eb9a",
+    "assertions": "evidence/typed-time-senders/1f2e0c.assertions",
+    "assertions_sha256": "df87b9285bd15f2659c950d8d030b4e55c23fcfc582c53b8bd49549b2e77c1ba",
+    "json_evidence": "evidence/typed-time-senders-json/1f2e0c.json",
+    "json_evidence_sha256": "a4de0707ad1a07cf22e0dc06e5559eec9af4c9a376fdfebd526c4e4f0905d3f4",
+    "evidence": "evidence/time-senders.asm",
+    "assembly_corrections": [
+      "Restore direct SP-relative field copies using ARM load/store widths and statement addresses; see time-senders-stack-copies.json.",
+      "Recreate contiguous scratch storage using the original stack offsets; preserve adjacent bytes during copies.",
+      "Use int8_t for recovered signed-byte arithmetic/branches (LDRSB/SXTB); byte stores retain the same low eight bits."
+    ],
+    "dependencies": [
+      "_Z12GetLocalTimeP11_SYSTEMTIME",
+      "_Z12GetTickCountv"
+    ]
+  },
+  {
+    "addr": "0x1f3464",
+    "name": "CCanDfXnyOd::SendTime",
+    "symbols": [
+      "_ZN11CCanDfXnyOd8SendTimeEv"
+    ],
+    "source": "abi/time_senders.cpp",
+    "return": "void",
+    "types": [
+      "void*"
+    ],
+    "output": "evidence/typed-time-senders/1f3464.c",
+    "output_sha256": "2690059a90756a52e415fd45384e1cfef26e86b90af9ad100460e06d4e6a4877",
+    "assertions": "evidence/typed-time-senders/1f3464.assertions",
+    "assertions_sha256": "bc25c4eabed5b4076816133c90b4051917ea9fb0878754564073f5a4fed28c9a",
+    "json_evidence": "evidence/typed-time-senders-json/1f3464.json",
+    "json_evidence_sha256": "d41377237a3bda9f05379ef01067fe6e76108889e544f6fb305ddb7f4273b116",
+    "evidence": "evidence/time-senders.asm",
+    "assembly_corrections": [
+      "Restore direct SP-relative field copies using ARM load/store widths and statement addresses; see time-senders-stack-copies.json.",
+      "Recreate contiguous scratch storage using the original stack offsets; preserve adjacent bytes during copies.",
+      "Use int8_t for recovered signed-byte arithmetic/branches (LDRSB/SXTB); byte stores retain the same low eight bits."
+    ],
+    "dependencies": [
+      "_Z12GetLocalTimeP11_SYSTEMTIME",
+      "_Z12GetTickCountv"
+    ]
+  },
+  {
+    "addr": "0x1f3f0c",
+    "name": "CCanMahinddaRzc::TimeSet",
+    "symbols": [
+      "_ZN15CCanMahinddaRzc7TimeSetEv"
+    ],
+    "source": "abi/time_senders.cpp",
+    "return": "void",
+    "types": [
+      "void*"
+    ],
+    "output": "evidence/typed-time-senders/1f3f0c.c",
+    "output_sha256": "ee34c0cf13f59b7ec7927b6c32d1e7059250a5914fc82c5cfd11258b81d68617",
+    "assertions": "evidence/typed-time-senders/1f3f0c.assertions",
+    "assertions_sha256": "72e9750dd2d3f70a84ea236423469941984d5a31c830691b4b0582923b1b06b7",
+    "json_evidence": "evidence/typed-time-senders-json/1f3f0c.json",
+    "json_evidence_sha256": "bf81a7b1841ab7a319b186e95a62600de0aacaaa50b8580344b1170294fa597a",
+    "evidence": "evidence/time-senders.asm",
+    "assembly_corrections": [
+      "Restore direct SP-relative field copies using ARM load/store widths and statement addresses; see time-senders-stack-copies.json.",
+      "Recreate contiguous scratch storage using the original stack offsets; preserve adjacent bytes during copies.",
+      "Use int8_t for recovered signed-byte arithmetic/branches (LDRSB/SXTB); byte stores retain the same low eight bits."
+    ],
+    "dependencies": [
+      "_Z12GetLocalTimeP11_SYSTEMTIME",
+      "_Z12GetTickCountv",
+      "_Z14Can_TimeFormatv"
+    ]
+  },
+  {
+    "addr": "0x1f6880",
+    "name": "CCanHondaCivicLz::SendTime",
+    "symbols": [
+      "_ZN16CCanHondaCivicLz8SendTimeEv"
+    ],
+    "source": "abi/time_senders.cpp",
+    "return": "void",
+    "types": [
+      "void*"
+    ],
+    "output": "evidence/typed-time-senders/1f6880.c",
+    "output_sha256": "00468307ff8206aadfad54751007d48650b79eb360aeae991b76d8e19c1890ac",
+    "assertions": "evidence/typed-time-senders/1f6880.assertions",
+    "assertions_sha256": "33210054da262b2f92b9e53960add0383d1fc32142b2eb889416f56bf20417b8",
+    "json_evidence": "evidence/typed-time-senders-json/1f6880.json",
+    "json_evidence_sha256": "fa85b4ba31da5d05bb4e95f82c89bc80a594581c59c8478e4e851909600dca70",
+    "evidence": "evidence/time-senders.asm",
+    "assembly_corrections": [
+      "Restore direct SP-relative field copies using ARM load/store widths and statement addresses; see time-senders-stack-copies.json.",
+      "Recreate contiguous scratch storage using the original stack offsets; preserve adjacent bytes during copies."
+    ],
+    "dependencies": [
+      "_Z12GetLocalTimeP11_SYSTEMTIME",
+      "_Z12GetTickCountv"
+    ]
+  },
+  {
+    "addr": "0x1f731a",
+    "name": "CCan_Naveco_Ts::SendTime",
+    "symbols": [
+      "_ZN14CCan_Naveco_Ts8SendTimeEv"
+    ],
+    "source": "abi/time_senders.cpp",
+    "return": "void",
+    "types": [
+      "void*"
+    ],
+    "output": "evidence/typed-time-senders/1f731a.c",
+    "output_sha256": "55342f4e0007a6125f80723d49d503d427ed7463918b6687559c1ca8df19edcb",
+    "assertions": "evidence/typed-time-senders/1f731a.assertions",
+    "assertions_sha256": "672856a587b52d9d1af0db2a010df035377f6924e2b5ddb4ee02cc0bb2593f94",
+    "json_evidence": "evidence/typed-time-senders-json/1f731a.json",
+    "json_evidence_sha256": "e476cccb60893f506ab7f86a3966a6666661d129cddd1c875451def68c39863c",
+    "evidence": "evidence/time-senders.asm",
+    "assembly_corrections": [
+      "Restore direct SP-relative field copies using ARM load/store widths and statement addresses; see time-senders-stack-copies.json.",
+      "Recreate contiguous scratch storage using the original stack offsets; preserve adjacent bytes during copies.",
+      "Use int8_t for recovered signed-byte arithmetic/branches (LDRSB/SXTB); byte stores retain the same low eight bits."
+    ],
+    "dependencies": [
+      "_Z12GetLocalTimeP11_SYSTEMTIME",
+      "_Z12GetTickCountv"
+    ]
+  },
+  {
+    "addr": "0x1f86fc",
+    "name": "CCanToyotaTd::TimeSet",
+    "symbols": [
+      "_ZN12CCanToyotaTd7TimeSetEv"
+    ],
+    "source": "abi/time_senders.cpp",
+    "return": "void",
+    "types": [
+      "void*"
+    ],
+    "output": "evidence/typed-time-senders/1f86fc.c",
+    "output_sha256": "d3d1b867a3761ba4e94a7a07072d235192700e3173738526efb64b4969df8280",
+    "assertions": "evidence/typed-time-senders/1f86fc.assertions",
+    "assertions_sha256": "b027e31bfad8e0b7e13ddaa3b21a2f519cf819971fc649327cd9b7398578e8ea",
+    "json_evidence": "evidence/typed-time-senders-json/1f86fc.json",
+    "json_evidence_sha256": "afcbb2b03ef45b4aa0e32b49e0a159cc4aa18e1d4cf146a45e9ff662107fdf4f",
+    "evidence": "evidence/time-senders.asm",
+    "assembly_corrections": [
+      "Restore direct SP-relative field copies using ARM load/store widths and statement addresses; see time-senders-stack-copies.json.",
+      "Recreate contiguous scratch storage using the original stack offsets; preserve adjacent bytes during copies.",
+      "Use int8_t for recovered signed-byte arithmetic/branches (LDRSB/SXTB); byte stores retain the same low eight bits."
+    ],
+    "dependencies": [
+      "_Z12GetLocalTimeP11_SYSTEMTIME",
+      "_Z12GetTickCountv"
+    ]
+  },
+  {
+    "addr": "0x1fa978",
+    "name": "CCanZxAutoOD::TimeSet",
+    "symbols": [
+      "_ZN12CCanZxAutoOD7TimeSetEv"
+    ],
+    "source": "abi/time_senders.cpp",
+    "return": "void",
+    "types": [
+      "void*"
+    ],
+    "output": "evidence/typed-time-senders/1fa978.c",
+    "output_sha256": "e2dc13b672985589426c5ae7af804765081c9f92705a5203e1ca2a8e5ce25aef",
+    "assertions": "evidence/typed-time-senders/1fa978.assertions",
+    "assertions_sha256": "0adf812c8116e1f36e309479b084da9e7965bd90adffddce9c2ad7f1b46e2a3f",
+    "json_evidence": "evidence/typed-time-senders-json/1fa978.json",
+    "json_evidence_sha256": "02db07bb8f4c4edf40519c989b9e5725f9808b8e35854fb43dfd599ef551ac1f",
+    "evidence": "evidence/time-senders.asm",
+    "assembly_corrections": [
+      "Restore direct SP-relative field copies using ARM load/store widths and statement addresses; see time-senders-stack-copies.json.",
+      "Recreate contiguous scratch storage using the original stack offsets; preserve adjacent bytes during copies.",
+      "Use int8_t for recovered signed-byte arithmetic/branches (LDRSB/SXTB); byte stores retain the same low eight bits."
+    ],
+    "dependencies": [
+      "_Z12GetLocalTimeP11_SYSTEMTIME",
+      "_Z12GetTickCountv"
+    ]
+  },
+  {
+    "addr": "0x1fcf58",
+    "name": "CCanBaoTengWc::TimeSet",
+    "symbols": [
+      "_ZN13CCanBaoTengWc7TimeSetEv"
+    ],
+    "source": "abi/time_senders.cpp",
+    "return": "void",
+    "types": [
+      "void*"
+    ],
+    "output": "evidence/typed-time-senders/1fcf58.c",
+    "output_sha256": "8df9f18e6bbd87ae5032a369fc6fe6b2f5f31ad7a1a821acfeb648d1021b2ac4",
+    "assertions": "evidence/typed-time-senders/1fcf58.assertions",
+    "assertions_sha256": "b10a32751fc3fe57019f898ec2eb8c8e35dbc4c97530627b54f2a6c7d2b3fa2c",
+    "json_evidence": "evidence/typed-time-senders-json/1fcf58.json",
+    "json_evidence_sha256": "048c19508211b55fc32e5377f02c4ebe2d3b396c16fd3fcc9bed57a4ca5aafa2",
+    "evidence": "evidence/time-senders.asm",
+    "assembly_corrections": [
+      "Restore direct SP-relative field copies using ARM load/store widths and statement addresses; see time-senders-stack-copies.json.",
+      "Recreate contiguous scratch storage using the original stack offsets; preserve adjacent bytes during copies.",
+      "Use int8_t for recovered signed-byte arithmetic/branches (LDRSB/SXTB); byte stores retain the same low eight bits."
+    ],
+    "dependencies": [
+      "_Z12GetLocalTimeP11_SYSTEMTIME",
+      "_Z12GetTickCountv",
+      "_Z14Can_TimeFormatv"
+    ]
+  },
+  {
+    "addr": "0x1fd7f8",
+    "name": "CCanFotonOd::TimeSet",
+    "symbols": [
+      "_ZN11CCanFotonOd7TimeSetEv"
+    ],
+    "source": "abi/time_senders.cpp",
+    "return": "void",
+    "types": [
+      "void*"
+    ],
+    "output": "evidence/typed-time-senders/1fd7f8.c",
+    "output_sha256": "2f8bd2b43a662dea99e793e7972fc85cc66464c3dd7188b4e9b0f9ddf3bbe3d6",
+    "assertions": "evidence/typed-time-senders/1fd7f8.assertions",
+    "assertions_sha256": "b44a79aacd0b26e2cab557b89565261a219d64af4e241f462a04cd511c8c07a1",
+    "json_evidence": "evidence/typed-time-senders-json/1fd7f8.json",
+    "json_evidence_sha256": "6aa52b82862da0a8922af0226265c4735e0219a6fd0fd73c25eaac9d525071dd",
+    "evidence": "evidence/time-senders.asm",
+    "assembly_corrections": [
+      "Restore direct SP-relative field copies using ARM load/store widths and statement addresses; see time-senders-stack-copies.json.",
+      "Recreate contiguous scratch storage using the original stack offsets; preserve adjacent bytes during copies.",
+      "Use int8_t for recovered signed-byte arithmetic/branches (LDRSB/SXTB); byte stores retain the same low eight bits."
+    ],
+    "dependencies": [
+      "_Z12GetLocalTimeP11_SYSTEMTIME",
+      "_Z12GetTickCountv",
+      "_Z14Can_TimeFormatv"
+    ]
+  }
+]

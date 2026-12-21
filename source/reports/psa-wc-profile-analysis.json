@@ -1,0 +1,90 @@
+{
+  "module": "PSA Wc pages, settings, units, source display and JNI interfaces",
+  "sources": [
+    "abi/psa_wc_profile.cpp",
+    "abi/psa_wc_jni.cpp"
+  ],
+  "new_native_functions": 8,
+  "new_jni_functions": 4,
+  "class_inventory": {
+    "class": "CCanPsaWc",
+    "addresses": 60,
+    "symbols_including_aliases": 62,
+    "reconstructed_addresses": 58,
+    "pending_addresses": [
+      "0x175b28",
+      "0x175bc8"
+    ]
+  },
+  "factory": {
+    "types": [
+      148
+    ],
+    "native_allocation_bytes": 5076,
+    "cache": "0x25b02c",
+    "proof": [
+      "reports/factory.json",
+      "abi/startup.cpp"
+    ]
+  },
+  "evidence": [
+    "../reverse-engineering/evidence/typed-psa-wc-profile/batch.json",
+    "../reverse-engineering/evidence/psa-wc-profile.asm",
+    "../reverse-engineering/evidence/typed-psa-wc-jni/batch.json",
+    "../reverse-engineering/evidence/psa-wc-jni.asm"
+  ],
+  "layouts": {
+    "PsaWcMemoryTable": "88 bytes: update at0, updateOnce4, tableValid8, six slot-valid words12, six data words36, seven capabilities60. Static size and offset assertions in include/can59/abi/PsaWcData.hpp. Receiver blocks at1078/10d0.",
+    "PsaWcPage": "20 bytes: update/updateOnce and three data words; pages at1168/117c/1190.",
+    "PsaWcSet2": "30 words at1000..1074. Field Cljc at1060 is not written by DealCarSet2; JNI exposes its preserved value."
+  },
+  "native_contracts": {
+    "DealPage": "Unsigned byte index, record1168+20*index. Set two flags then three BE16 words. No value filtering. Preserve interleaved packet reads and field writes for aliases.",
+    "DealCarSet2": "Set flags1000/1004, extract packet0..5 into setting words. Subtype29 overrides Ztyssz1024 with packet3 high two bits after GetCanSubType; re-read packet after callback. Cljc1060 remains unchanged.",
+    "DealMemTab": "Set flags1078/107c and table validity from packet0 bit7. Six slot flags bits6..1, six data words from bytes1..6, seven capabilities from byte9 bits7..1. Reserved bytes7/8 not decoded.",
+    "DealCruiseLimit": "Clear entire88-byte block10d0 before setting flags, validity, six data/flags and seven capabilities. Retain the clear even when input aliases that block.",
+    "DealUnitInfo": "Flags1150/1154; temperature availability from packet0 bit5, consumption availability from bit3; temperature from packet1 bit5, consumption from bits2..1. When consumption available, set fuel-unit flags11a4/11a8 and copy value11ac; otherwise preserve old fuel-unit record.",
+    "CarType": "Retain repeated GetCanSubType calls and branch ordering. Unsigned values0..10 map to type+1; pairs11/12 map12,13/14 map13,16/17 map15,24/25 map22; other observed cases through34 use original mapping; unsupported values default1. Command24 transmits exactly two bytes {mapped,0}. Decompiler extra fifth argument and unobserved upper stack bytes removed.",
+    "CarPcSet": "Virtual slot3c invoked with command1b and four distinct zero-extended byte arguments, including both stacked inputs."
+  },
+  "SendSrc2Info": {
+    "return_and_timer": "Return0 before unsigned word13d0+450 threshold, otherwise store actual GetTickCount value, build payload, transmit and return1. Preserve wrap and final stack guard check.",
+    "radio": "UI mode1 calls actual CCan::GetRadioInfo. Seven initialized band entries at242f13 are {1,2,3,3,4,5,5}; index is Band&7. Packet[1]=ASCII0, [2]=low(MemNo+ASCII0). Band<=3 formats unsigned frequency/100.0 as float64 %.1f at byte5 below10000, otherwise byte4. Other initialized band indices use signed %d at byte4. Both format strings and omitted integer argument verified from literal addresses and instructions.",
+    "media": "UI modes2/3/4: packet[0]=13; actual buffer at7b8 passed to Can_GetMediaInfo. Nonzero fgTimeAvalid formats CurNum, CurMin, CurSec using %03d %02d%02d at byte1.",
+    "other_modes": "Mode5: leading85 and eight spaces plus NUL. Default: leading0 and twelve spaces plus NUL. Remaining packet bytes retain initial spaces.",
+    "bluetooth": "Zero204-byte CanBTInfo before getter. State>=2 overrides packet[0]=10; signed ActiveTime divided by60 and3600, each narrowed to uint8 then formatted with four spaces and two %02d conversions. Set bytes9..13 to zero. This is the observed minute/hour order, not a corrected clock convention.",
+    "wire": "Command e1, exactly13 payload bytes. Reload vtable after source/BT callbacks.",
+    "domain": "Band&7 equal7 has no initialized original table entry. Source declares that original initialized-domain precondition with __builtin_unreachable, without synthesizing or exposing incidental stack bytes. All comparisons stay within that domain. Format arguments stay within the original20-byte local storage."
+  },
+  "jni_contracts": {
+    "PsaWcGetSet2": "Capture cache once; absent returns. InitDataClass PsaWcSet2 result is ignored. Read all30 ordered words, allowing callback mutations between reads, then clear Update in captured block.",
+    "PsaWcGetMemTab_and_PsaWcGetCruiseSpeed": "Capture cache and read88-byte blocks at1078/10d0 as PeugWcMemTab. Three scalars, fgDatAvalid[6], Data[6], Adt[7]; then clear captured Update. Init result ignored.",
+    "PsaWcCarPcSet": "Signature(IIII)V. Capture cache, return if absent, narrow all four independent jints to bytes and call actual CarPcSet. Typed Kuna had conflated stacked arg2/arg3; ARM loads from separate stack positions and tail-call verify correction."
+  },
+  "validation": {
+    "native": {
+      "report": "reports/arm-psa-wc-profile-differential.json",
+      "comparisons": 1769472,
+      "scope": "Eight PSA Wc native methods. All 16-bit page values on three normal indices, byte indices with enlarged backing storage; all two-byte unit/setting patterns and memory flag-byte pairs; bounded aliases. Real GetTickCount and CCan::GetRadioInfo. Radio/media/Bluetooth/UI-mode/subtype, clock_gettime, sprintf and virtual calls are recording boundaries. Complete printf arguments including float64 bits, packet bytes, callback order and object/input memory effects; signed Bluetooth timer edges; unsigned 450-ms boundaries, subtype changes during calls, four-byte car commands. Radio initialized table domain excludes low band bits equal to 7; no incidental stack contents reconstructed. Sixteen-KiB backing storage, three repeated calls, no hardware."
+    },
+    "jni": {
+      "report": "reports/arm-psa-wc-jni-differential.json",
+      "comparisons": 786432,
+      "scope": "Three PSA Wc JNI readers (30 setting words, memory and cruise 88-byte blocks with six flags, six data and seven capabilities) and CarPcSet with all four distinct signed JNI inputs narrowed to bytes through the actual native method and virtual slot 0x3c. One cache with two 8-KiB banks, absent/present cache, field and array mutations, callback cache swaps, ignored init results 0/1/-1/2 and captured-block update clears, three repeated calls. Exact JNI/command trace and state effects. Recording JNI/transmission boundaries, no VM or hardware."
+    },
+    "integration": {
+      "report": "reports/arm-psa-wc-profile-integrated-differential.json",
+      "comparisons": 294912,
+      "scope": "Five actual PSA Wc receiver bodies followed by five actual JNI readers along six paths: page to PSAGetPage, settings to PsaWcGetSet2, memory to PsaWcGetMemTab, cruise to PsaWcGetCruiseSpeed, unit to both PsaWcGetUnit and PSAGetPage fuel units. Three page indices, BE16 fields, setting subtype 0..39, complete 30-word settings and 88-byte memory blocks. Factory type148/allocation5076 and startup cache checked statically. Present/absent Wc cache, two 8-KiB banks, alternatives absent; JNI/subtype callbacks mutate state, input and caches, varied init results and update clears. Exact ordered JNI arrays, fields and memory effects; no VM or hardware."
+    },
+    "mapping": "reports/psa-wc-pipeline-map.json"
+  },
+  "limitations": [
+    "Finite tests establish the specified domains, not universal equivalence.",
+    "Native arbitrary byte page indices use enlarged16-KiB backing storage.",
+    "Formatting is a recording boundary: argument bit patterns, format strings, generated bytes and effects are compared; this does not validate every libc implementation.",
+    "Source display excludes the original indeterminate band-table entry.",
+    "JNI/UI-mode/media/Bluetooth/subtype and virtual I/O callbacks are controlled recording boundaries; no Android VM, CAN bus or vehicle.",
+    "Two native memory transmitters and their two JNI setters remain pending and are not claimed by this batch. The full replacement library is still incomplete."
+  ]
+}

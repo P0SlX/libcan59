@@ -1,0 +1,29 @@
+{
+  "functions": 67,
+  "cases_per_function": 73728,
+  "repeats": 4,
+  "comparisons": 19759104,
+  "runtime_sleep_comparisons": 112,
+  "recording_dependencies": 32,
+  "reference_call_sites": 259,
+  "returncode": 0,
+  "stdout": "PASS: host information and compass, packet bytes, virtual dispatch, return values and object state match original ARM\n",
+  "stderr": "",
+  "scope": "Host information and compass components; all 16-bit headings and additional word edges, bounded radio/Bluetooth/media inputs, timer boundaries and four consecutive calls; packets, full object, globals and ordered dependency calls compared. Sleep source executes; acquisition, other profile methods, formatting and transmission are recording boundaries.",
+  "source_sha256": {
+    "../libcan59.so": "2b2b7f57833299ce909706a4e23549bcfe0f1d106ef3204243a0fc4098e45a84",
+    "../reverse-engineering/recovered/index.json": "7852b78f9e76af7d9d7b2dcdf6b82eb92a8d782e9da8106342f30c7caeda02ac",
+    "../reverse-engineering/scripts/inventory.py": "3e0d6f0f5af8b921d15ee902aed0e13ceb7c4ff3965ee3f6407729552b6c0240",
+    "abi/host_compass.cpp": "98f454c0b41951a51e95d8eddd3b05021f44f3ca7db748692c3b56255aabe882",
+    "abi/runtime_sleep.cpp": "5b034c77ef28f323f02df1ae42641855f780d03c197f22bffe51b647f34d682b",
+    "include/can59/abi/HostCompass.hpp": "e70045b43707216d57f2a855e3ec6aeab0d90d07aa3c09968f085984a5d1ccc3",
+    "include/can59/abi/Runtime.hpp": "719a0450b0e628272a36245d42b4b7172c44432c88837d0c9594e49dff26ac1f",
+    "reports/host-compass-dependencies.json": "5446dff40af240c0b0227ed4d8e4681859204b4a02d4da2f97975d7d4b0f1893",
+    "reports/host-compass-globals.json": "6ddf616a59749ca8418683dfbf2dd4e588437c741d2ce3ddcc52ba2980ef30c2",
+    "reports/host-compass.json": "fa95e27babca6652bcfa19b61c1735777a06ffcf5c87a0fd4b0a7a06ee84e9fa",
+    "tests/support/legacy_symbols.hpp": "122fbb4a0acb8908e20ddf59b02134c6052b84bb9962091f1faf5e5e34926f76",
+    "tools/test_host_compass_arm.py": "871a2a814886d8cc2ee224a481ca8b343efe0c6144bfd0aefd6e5714f71fa43e",
+    "tools/test_provenance.py": "a3f50e9681685ddcbec00b70afe27d0838b5a59346caf37f287c621e5e9a9ebb",
+    "tools/toolchain.py": "ea525fa4ab4b06c3fc3c2c41c3f3ca70de20e403104288cc658a43c309c50120"
+  }
+}

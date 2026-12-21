@@ -1,0 +1,32 @@
+[
+  {
+    "index": "1616",
+    "table_vma": "0x257bc4",
+    "name": "PsaSrcRzcUsbEnter",
+    "signature": "()V",
+    "pointer": "0x107d95",
+    "addr": "0x107d94",
+    "thumb": "True",
+    "symbols": "PsaSrcRzcUsbEnter"
+  },
+  {
+    "index": "1617",
+    "table_vma": "0x257bd0",
+    "name": "PsaSrcRzcUsbExit",
+    "signature": "()V",
+    "pointer": "0x107da9",
+    "addr": "0x107da8",
+    "thumb": "True",
+    "symbols": "PsaSrcRzcUsbExit"
+  },
+  {
+    "index": "1618",
+    "table_vma": "0x257bdc",
+    "name": "PsaSrcRzcArmCtrl",
+    "signature": "(IIIIII)V",
+    "pointer": "0x107dbd",
+    "addr": "0x107dbc",
+    "thumb": "True",
+    "symbols": "PsaSrcRzcArmCtrl"
+  }
+]

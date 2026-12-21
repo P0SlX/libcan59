@@ -1,0 +1,22 @@
+{
+  "function": "CCanGolfWc::DealDrivingMode2Selection",
+  "addr": "0x16df3a",
+  "source": "abi/golf_wc_driving.cpp",
+  "header": "include/can59/abi/GolfWcDriving.hpp",
+  "evidence": "../reverse-engineering/evidence/golf-wc-driving.asm",
+  "findings": [
+    "The nonpositive-bank flags are written before testing packet[0] bit 7 and optionally calling GotoWin(0xba).",
+    "All following packet reads occur after the callback. Each destination store is followed by fresh packet reads where the assembly does so, preserving aliases.",
+    "The positive bank receives its flags and 15 data fields; the nonpositive bank receives flags and fields 2..10. Its final six bytes are left unchanged."
+  ],
+  "component_report": "reports/arm-golf-wc-driving-differential.json",
+  "comparisons": 221184,
+  "scope": [
+    "All byte 2/3 and 4/5 pairs, first and final byte values, window bit off/on and callback packet mutation.",
+    "Additional packet/object alias cases; complete native and input memory and UI trace across three calls."
+  ],
+  "limitations": [
+    "GotoWin is a recording boundary in the fixture; production code calls the original exported CCan method provided by the reconstructed native core.",
+    "The original image is used only as a test reference."
+  ]
+}

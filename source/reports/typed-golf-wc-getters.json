@@ -1,0 +1,470 @@
+[
+  {
+    "index": "693",
+    "table_vma": "0x255080",
+    "name": "GolfWcGetAcData",
+    "signature": "(ILcom/lgb/canmodule/CanDataInfo$GolfWcACData;)V",
+    "pointer": "0xebddd",
+    "addr": "0xebddc",
+    "thumb": "True",
+    "symbols": [
+      "GolfWcGetAcData"
+    ],
+    "return": "void",
+    "arguments": [
+      {
+        "type": "int",
+        "jni_type": "jint",
+        "name": "arg0",
+        "signature": "I"
+      },
+      {
+        "type": "void*",
+        "jni_type": "jobject",
+        "name": "arg1",
+        "signature": "Lcom/lgb/canmodule/CanDataInfo$GolfWcACData;"
+      }
+    ],
+    "source": "abi/golf_wc_getters.cpp",
+    "returncode": 0,
+    "error": null,
+    "output": "evidence/typed-golf-wc-getters/ebddc.c",
+    "assertions": "evidence/typed-golf-wc-getters/batch.assertions",
+    "assertions_sha256": "dea03a6ed790a3a02bbba590057e7275299bb37a3e136f3826edb071f4235197",
+    "output_sha256": "80ba343a67936a378a6da0de0547289bb10eb117c96a0a7b456611d27f3c9231",
+    "json_output": "evidence/typed-golf-wc-getters/batch.json",
+    "json_sha256": "637efd01ef6a63f399cdd0b897dd7cadfa43309777adb8bd130d33d2d42188f5"
+  },
+  {
+    "index": "694",
+    "table_vma": "0x25508c",
+    "name": "GolfWcGetParkingManoeuvring",
+    "signature": "(ILcom/lgb/canmodule/CanDataInfo$GolfWcParkingManoeuvring;)V",
+    "pointer": "0xebe8d",
+    "addr": "0xebe8c",
+    "thumb": "True",
+    "symbols": [
+      "GolfWcGetParkingManoeuvring"
+    ],
+    "return": "void",
+    "arguments": [
+      {
+        "type": "int",
+        "jni_type": "jint",
+        "name": "arg0",
+        "signature": "I"
+      },
+      {
+        "type": "void*",
+        "jni_type": "jobject",
+        "name": "arg1",
+        "signature": "Lcom/lgb/canmodule/CanDataInfo$GolfWcParkingManoeuvring;"
+      }
+    ],
+    "source": "abi/golf_wc_getters.cpp",
+    "returncode": 0,
+    "error": null,
+    "output": "evidence/typed-golf-wc-getters/ebe8c.c",
+    "assertions": "evidence/typed-golf-wc-getters/batch.assertions",
+    "assertions_sha256": "dea03a6ed790a3a02bbba590057e7275299bb37a3e136f3826edb071f4235197",
+    "output_sha256": "08023c1388445e43a1d7075c64959b60a0d6e54718bc9bbd9565f9feb3ae1334",
+    "json_output": "evidence/typed-golf-wc-getters/batch.json",
+    "json_sha256": "637efd01ef6a63f399cdd0b897dd7cadfa43309777adb8bd130d33d2d42188f5"
+  },
+  {
+    "index": "695",
+    "table_vma": "0x255098",
+    "name": "GolfWcGetTyresData",
+    "signature": "(ILcom/lgb/canmodule/CanDataInfo$GolfWcTyres;)V",
+    "pointer": "0xebfa1",
+    "addr": "0xebfa0",
+    "thumb": "True",
+    "symbols": [
+      "GolfWcGetTyresData"
+    ],
+    "return": "void",
+    "arguments": [
+      {
+        "type": "int",
+        "jni_type": "jint",
+        "name": "arg0",
+        "signature": "I"
+      },
+      {
+        "type": "void*",
+        "jni_type": "jobject",
+        "name": "arg1",
+        "signature": "Lcom/lgb/canmodule/CanDataInfo$GolfWcTyres;"
+      }
+    ],
+    "source": "abi/golf_wc_getters.cpp",
+    "returncode": 0,
+    "error": null,
+    "output": "evidence/typed-golf-wc-getters/ebfa0.c",
+    "assertions": "evidence/typed-golf-wc-getters/batch.assertions",
+    "assertions_sha256": "dea03a6ed790a3a02bbba590057e7275299bb37a3e136f3826edb071f4235197",
+    "output_sha256": "774b5e34b7c7f4e471c263f2bb1d3214c4615e9316c95c7a8bd1bcf2bbdda9fd",
+    "json_output": "evidence/typed-golf-wc-getters/batch.json",
+    "json_sha256": "637efd01ef6a63f399cdd0b897dd7cadfa43309777adb8bd130d33d2d42188f5"
+  },
+  {
+    "index": "696",
+    "table_vma": "0x2550a4",
+    "name": "GolfWcGetAssistData",
+    "signature": "(ILcom/lgb/canmodule/CanDataInfo$GolfWcAssist;)V",
+    "pointer": "0xec051",
+    "addr": "0xec050",
+    "thumb": "True",
+    "symbols": [
+      "GolfWcGetAssistData"
+    ],
+    "return": "void",
+    "arguments": [
+      {
+        "type": "int",
+        "jni_type": "jint",
+        "name": "arg0",
+        "signature": "I"
+      },
+      {
+        "type": "void*",
+        "jni_type": "jobject",
+        "name": "arg1",
+        "signature": "Lcom/lgb/canmodule/CanDataInfo$GolfWcAssist;"
+      }
+    ],
+    "source": "abi/golf_wc_getters.cpp",
+    "returncode": 0,
+    "error": null,
+    "output": "evidence/typed-golf-wc-getters/ec050.c",
+    "assertions": "evidence/typed-golf-wc-getters/batch.assertions",
+    "assertions_sha256": "dea03a6ed790a3a02bbba590057e7275299bb37a3e136f3826edb071f4235197",
+    "output_sha256": "8c4c5c0f9710534e6325ca5962467a261c8c483cf2853e1bbad0791cf67f7f68",
+    "json_output": "evidence/typed-golf-wc-getters/batch.json",
+    "json_sha256": "637efd01ef6a63f399cdd0b897dd7cadfa43309777adb8bd130d33d2d42188f5"
+  },
+  {
+    "index": "698",
+    "table_vma": "0x2550bc",
+    "name": "GolfWcGetLight2Data",
+    "signature": "(ILcom/lgb/canmodule/CanDataInfo$GolfWcLight2;)V",
+    "pointer": "0xec275",
+    "addr": "0xec274",
+    "thumb": "True",
+    "symbols": [
+      "GolfWcGetLight2Data"
+    ],
+    "return": "void",
+    "arguments": [
+      {
+        "type": "int",
+        "jni_type": "jint",
+        "name": "arg0",
+        "signature": "I"
+      },
+      {
+        "type": "void*",
+        "jni_type": "jobject",
+        "name": "arg1",
+        "signature": "Lcom/lgb/canmodule/CanDataInfo$GolfWcLight2;"
+      }
+    ],
+    "source": "abi/golf_wc_getters.cpp",
+    "returncode": 0,
+    "error": null,
+    "output": "evidence/typed-golf-wc-getters/ec274.c",
+    "assertions": "evidence/typed-golf-wc-getters/batch.assertions",
+    "assertions_sha256": "dea03a6ed790a3a02bbba590057e7275299bb37a3e136f3826edb071f4235197",
+    "output_sha256": "ebf9d4e194c143de3e7b83b42cfd1fe36f8dfaca9156006d18d900647f08b102",
+    "json_output": "evidence/typed-golf-wc-getters/batch.json",
+    "json_sha256": "637efd01ef6a63f399cdd0b897dd7cadfa43309777adb8bd130d33d2d42188f5"
+  },
+  {
+    "index": "699",
+    "table_vma": "0x2550c8",
+    "name": "GolfWcGetLightData",
+    "signature": "(ILcom/lgb/canmodule/CanDataInfo$GolfWcLight;)V",
+    "pointer": "0xec349",
+    "addr": "0xec348",
+    "thumb": "True",
+    "symbols": [
+      "GolfWcGetLightData"
+    ],
+    "return": "void",
+    "arguments": [
+      {
+        "type": "int",
+        "jni_type": "jint",
+        "name": "arg0",
+        "signature": "I"
+      },
+      {
+        "type": "void*",
+        "jni_type": "jobject",
+        "name": "arg1",
+        "signature": "Lcom/lgb/canmodule/CanDataInfo$GolfWcLight;"
+      }
+    ],
+    "source": "abi/golf_wc_getters.cpp",
+    "returncode": 0,
+    "error": null,
+    "output": "evidence/typed-golf-wc-getters/ec348.c",
+    "assertions": "evidence/typed-golf-wc-getters/batch.assertions",
+    "assertions_sha256": "dea03a6ed790a3a02bbba590057e7275299bb37a3e136f3826edb071f4235197",
+    "output_sha256": "4f55dd8b58fe1c4b8b8388b9eb8ed8cd134cad4d4f3c0db24bb822b760b5d993",
+    "json_output": "evidence/typed-golf-wc-getters/batch.json",
+    "json_sha256": "637efd01ef6a63f399cdd0b897dd7cadfa43309777adb8bd130d33d2d42188f5"
+  },
+  {
+    "index": "700",
+    "table_vma": "0x2550d4",
+    "name": "GolfWcGetMirrorWipersData",
+    "signature": "(ILcom/lgb/canmodule/CanDataInfo$GolfWcMirrorWipers;)V",
+    "pointer": "0xec47d",
+    "addr": "0xec47c",
+    "thumb": "True",
+    "symbols": [
+      "GolfWcGetMirrorWipersData"
+    ],
+    "return": "void",
+    "arguments": [
+      {
+        "type": "int",
+        "jni_type": "jint",
+        "name": "arg0",
+        "signature": "I"
+      },
+      {
+        "type": "void*",
+        "jni_type": "jobject",
+        "name": "arg1",
+        "signature": "Lcom/lgb/canmodule/CanDataInfo$GolfWcMirrorWipers;"
+      }
+    ],
+    "source": "abi/golf_wc_getters.cpp",
+    "returncode": 0,
+    "error": null,
+    "output": "evidence/typed-golf-wc-getters/ec47c.c",
+    "assertions": "evidence/typed-golf-wc-getters/batch.assertions",
+    "assertions_sha256": "dea03a6ed790a3a02bbba590057e7275299bb37a3e136f3826edb071f4235197",
+    "output_sha256": "ff3e6136000ee82ff7996c93ac628318e63cd234823ee6516ff7e1e2d2bc1458",
+    "json_output": "evidence/typed-golf-wc-getters/batch.json",
+    "json_sha256": "637efd01ef6a63f399cdd0b897dd7cadfa43309777adb8bd130d33d2d42188f5"
+  },
+  {
+    "index": "701",
+    "table_vma": "0x2550e0",
+    "name": "GolfWcGetOpeningAndClosingData",
+    "signature": "(ILcom/lgb/canmodule/CanDataInfo$GolfWcOpeningAndClosing;)V",
+    "pointer": "0xec561",
+    "addr": "0xec560",
+    "thumb": "True",
+    "symbols": [
+      "GolfWcGetOpeningAndClosingData"
+    ],
+    "return": "void",
+    "arguments": [
+      {
+        "type": "int",
+        "jni_type": "jint",
+        "name": "arg0",
+        "signature": "I"
+      },
+      {
+        "type": "void*",
+        "jni_type": "jobject",
+        "name": "arg1",
+        "signature": "Lcom/lgb/canmodule/CanDataInfo$GolfWcOpeningAndClosing;"
+      }
+    ],
+    "source": "abi/golf_wc_getters.cpp",
+    "returncode": 0,
+    "error": null,
+    "output": "evidence/typed-golf-wc-getters/ec560.c",
+    "assertions": "evidence/typed-golf-wc-getters/batch.assertions",
+    "assertions_sha256": "dea03a6ed790a3a02bbba590057e7275299bb37a3e136f3826edb071f4235197",
+    "output_sha256": "d0f199b5e94bce17f72e4574fc9728eabfb340e8c29386101300c06b34646b8a",
+    "json_output": "evidence/typed-golf-wc-getters/batch.json",
+    "json_sha256": "637efd01ef6a63f399cdd0b897dd7cadfa43309777adb8bd130d33d2d42188f5"
+  },
+  {
+    "index": "702",
+    "table_vma": "0x2550ec",
+    "name": "GolfWcGetDisplayData",
+    "signature": "(ILcom/lgb/canmodule/CanDataInfo$GolfWcDisplay;)V",
+    "pointer": "0xec655",
+    "addr": "0xec654",
+    "thumb": "True",
+    "symbols": [
+      "GolfWcGetDisplayData"
+    ],
+    "return": "void",
+    "arguments": [
+      {
+        "type": "int",
+        "jni_type": "jint",
+        "name": "arg0",
+        "signature": "I"
+      },
+      {
+        "type": "void*",
+        "jni_type": "jobject",
+        "name": "arg1",
+        "signature": "Lcom/lgb/canmodule/CanDataInfo$GolfWcDisplay;"
+      }
+    ],
+    "source": "abi/golf_wc_getters.cpp",
+    "returncode": 0,
+    "error": null,
+    "output": "evidence/typed-golf-wc-getters/ec654.c",
+    "assertions": "evidence/typed-golf-wc-getters/batch.assertions",
+    "assertions_sha256": "dea03a6ed790a3a02bbba590057e7275299bb37a3e136f3826edb071f4235197",
+    "output_sha256": "0a676729c9cf6710e0dd684913e7140fa9c90113c442fde01164a7a5f568ba00",
+    "json_output": "evidence/typed-golf-wc-getters/batch.json",
+    "json_sha256": "637efd01ef6a63f399cdd0b897dd7cadfa43309777adb8bd130d33d2d42188f5"
+  },
+  {
+    "index": "703",
+    "table_vma": "0x2550f8",
+    "name": "GolfWcGetSportModeInfo",
+    "signature": "(ILcom/lgb/canmodule/CanDataInfo$GolfWcSportModeInfo;)V",
+    "pointer": "0xec769",
+    "addr": "0xec768",
+    "thumb": "True",
+    "symbols": [
+      "GolfWcGetSportModeInfo"
+    ],
+    "return": "void",
+    "arguments": [
+      {
+        "type": "int",
+        "jni_type": "jint",
+        "name": "arg0",
+        "signature": "I"
+      },
+      {
+        "type": "void*",
+        "jni_type": "jobject",
+        "name": "arg1",
+        "signature": "Lcom/lgb/canmodule/CanDataInfo$GolfWcSportModeInfo;"
+      }
+    ],
+    "source": "abi/golf_wc_getters.cpp",
+    "returncode": 0,
+    "error": null,
+    "output": "evidence/typed-golf-wc-getters/ec768.c",
+    "assertions": "evidence/typed-golf-wc-getters/batch.assertions",
+    "assertions_sha256": "dea03a6ed790a3a02bbba590057e7275299bb37a3e136f3826edb071f4235197",
+    "output_sha256": "5eaf1b9b7757138c2e7b4692d3339c43874812d19e592ee3ca70542cd24759fe",
+    "json_output": "evidence/typed-golf-wc-getters/batch.json",
+    "json_sha256": "637efd01ef6a63f399cdd0b897dd7cadfa43309777adb8bd130d33d2d42188f5"
+  },
+  {
+    "index": "704",
+    "table_vma": "0x255104",
+    "name": "GolfWcGetDrivingModeSelection",
+    "signature": "(ILcom/lgb/canmodule/CanDataInfo$GolfWcDrivingModeSelection;)V",
+    "pointer": "0xec7f9",
+    "addr": "0xec7f8",
+    "thumb": "True",
+    "symbols": [
+      "GolfWcGetDrivingModeSelection"
+    ],
+    "return": "void",
+    "arguments": [
+      {
+        "type": "int",
+        "jni_type": "jint",
+        "name": "arg0",
+        "signature": "I"
+      },
+      {
+        "type": "void*",
+        "jni_type": "jobject",
+        "name": "arg1",
+        "signature": "Lcom/lgb/canmodule/CanDataInfo$GolfWcDrivingModeSelection;"
+      }
+    ],
+    "source": "abi/golf_wc_getters.cpp",
+    "returncode": 0,
+    "error": null,
+    "output": "evidence/typed-golf-wc-getters/ec7f8.c",
+    "assertions": "evidence/typed-golf-wc-getters/batch.assertions",
+    "assertions_sha256": "dea03a6ed790a3a02bbba590057e7275299bb37a3e136f3826edb071f4235197",
+    "output_sha256": "3b9369537bbc97496340a0bc682f84b7c67e7874015b8d880c1e77fcae1ef9d4",
+    "json_output": "evidence/typed-golf-wc-getters/batch.json",
+    "json_sha256": "637efd01ef6a63f399cdd0b897dd7cadfa43309777adb8bd130d33d2d42188f5"
+  },
+  {
+    "index": "705",
+    "table_vma": "0x255110",
+    "name": "GolfWcGetDrivingMode2Selection",
+    "signature": "(ILcom/lgb/canmodule/CanDataInfo$GolfWcDrivingMode2Selection;)V",
+    "pointer": "0xec94d",
+    "addr": "0xec94c",
+    "thumb": "True",
+    "symbols": [
+      "GolfWcGetDrivingMode2Selection"
+    ],
+    "return": "void",
+    "arguments": [
+      {
+        "type": "int",
+        "jni_type": "jint",
+        "name": "arg0",
+        "signature": "I"
+      },
+      {
+        "type": "void*",
+        "jni_type": "jobject",
+        "name": "arg1",
+        "signature": "Lcom/lgb/canmodule/CanDataInfo$GolfWcDrivingMode2Selection;"
+      }
+    ],
+    "source": "abi/golf_wc_getters.cpp",
+    "returncode": 0,
+    "error": null,
+    "output": "evidence/typed-golf-wc-getters/ec94c.c",
+    "assertions": "evidence/typed-golf-wc-getters/batch.assertions",
+    "assertions_sha256": "dea03a6ed790a3a02bbba590057e7275299bb37a3e136f3826edb071f4235197",
+    "output_sha256": "df1c187551e6811d7c777c6f0ac8f6e13ea45810cf38b976e0cb4cb20ac0e932",
+    "json_output": "evidence/typed-golf-wc-getters/batch.json",
+    "json_sha256": "637efd01ef6a63f399cdd0b897dd7cadfa43309777adb8bd130d33d2d42188f5"
+  },
+  {
+    "index": "706",
+    "table_vma": "0x25511c",
+    "name": "GolfWcGetDwData",
+    "signature": "(ILcom/lgb/canmodule/CanDataInfo$GolfWcDw;)V",
+    "pointer": "0xecab1",
+    "addr": "0xecab0",
+    "thumb": "True",
+    "symbols": [
+      "GolfWcGetDwData"
+    ],
+    "return": "void",
+    "arguments": [
+      {
+        "type": "int",
+        "jni_type": "jint",
+        "name": "arg0",
+        "signature": "I"
+      },
+      {
+        "type": "void*",
+        "jni_type": "jobject",
+        "name": "arg1",
+        "signature": "Lcom/lgb/canmodule/CanDataInfo$GolfWcDw;"
+      }
+    ],
+    "source": "abi/golf_wc_getters.cpp",
+    "returncode": 0,
+    "error": null,
+    "output": "evidence/typed-golf-wc-getters/ecab0.c",
+    "assertions": "evidence/typed-golf-wc-getters/batch.assertions",
+    "assertions_sha256": "dea03a6ed790a3a02bbba590057e7275299bb37a3e136f3826edb071f4235197",
+    "output_sha256": "2269b2a08aeeee5e0aa703dfb82c5a7517b734585ae707b743848e7b1009e9b8",
+    "json_output": "evidence/typed-golf-wc-getters/batch.json",
+    "json_sha256": "637efd01ef6a63f399cdd0b897dd7cadfa43309777adb8bd130d33d2d42188f5"
+  }
+]

@@ -1,0 +1,24 @@
+{
+  "executed_test": "tools/test_singleton_profiles_chunk_t_arm.py",
+  "functions": 24,
+  "selected_functions": 6,
+  "shard_count": 4,
+  "shard_index": 1,
+  "trials_per_function": 65536,
+  "start_case": 0,
+  "debug_address": null,
+  "repeats": 3,
+  "comparisons": 1179648,
+  "returncode": 0,
+  "stdout": "PASS: 24 chunk T exports match original ARM\n",
+  "stderr": "",
+  "source_sha256": {
+    "../libcan59.so": "2b2b7f57833299ce909706a4e23549bcfe0f1d106ef3204243a0fc4098e45a84",
+    "abi/singleton_profiles_chunk_t.cpp": "f259f284241afa2deb47f9c0f9deb7a66407aa008a2285a134ad7272cd39f1e3",
+    "include/can59/abi/SingletonProfilesChunkT.hpp": "9911fac8e017d0552a628cd55cf6afe027fca68c35a5492f6ffb8647f68c846d",
+    "reports/singleton-profiles-chunk-t.json": "76ec4d4b406846ac2be337f5676eee73bc65e853fabeb57c006a8972bbaf7611",
+    "tools/test_provenance.py": "11814632b36ac473f88b420ebc68b8001ea2bad6f3deed9bd62da6f62c9495cd",
+    "tools/test_singleton_profiles_chunk_t_arm.py": "868b0aa8de6674b880102179207b1b552a9e3f5ceb9da20a4cc8cd555a6366dc"
+  },
+  "scope": "24 chunk T exports; JNI calls, arrays, payloads, singleton/can-info selection, resets, commands and byte narrowing."
+}

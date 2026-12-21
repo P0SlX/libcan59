@@ -1,0 +1,35 @@
+{
+  "executed_test": "tools/test_singleton_profiles_chunk_c_arm.py",
+  "functions": 14,
+  "selected_functions": 14,
+  "shard_count": 1,
+  "shard_index": 0,
+  "trials_per_function": 65536,
+  "start_case": 0,
+  "debug_address": null,
+  "repeats": 3,
+  "comparisons": 2752512,
+  "returncode": 0,
+  "stdout": "PASS: 14 chunk C profile exports match original ARM\n",
+  "stderr": "",
+  "source_sha256": {
+    "../libcan59.so": "2b2b7f57833299ce909706a4e23549bcfe0f1d106ef3204243a0fc4098e45a84",
+    "../reverse-engineering/recovered/index.json": "7852b78f9e76af7d9d7b2dcdf6b82eb92a8d782e9da8106342f30c7caeda02ac",
+    "../reverse-engineering/scripts/inventory.py": "3e0d6f0f5af8b921d15ee902aed0e13ceb7c4ff3965ee3f6407729552b6c0240",
+    "abi/singleton_profiles_chunk_c.cpp": "9f96cb2617c2aee9c18290af5e6dbf1060003609914ded1f413cef9be50559ab",
+    "include/can59/abi/GolfWcProfile.hpp": "7a636e0ce3a4402783b0a249a780f3474b68f1849ed56dd14691374a591cceab",
+    "include/can59/abi/SingletonProfilesChunkC.hpp": "bbc1e3b9ff40e2fc7d8cdeef9e0a716a71d557a00303d0ef28f3de15e0e799ca",
+    "reports/singleton-profiles-chunk-c.json": "9562d0677945ed20c0bbe48ed6f32d5f1d16f8b21a24d270a2e68ca883619801",
+    "tests/support/legacy_symbols.hpp": "122fbb4a0acb8908e20ddf59b02134c6052b84bb9962091f1faf5e5e34926f76",
+    "tools/test_provenance.py": "a3f50e9681685ddcbec00b70afe27d0838b5a59346caf37f287c621e5e9a9ebb",
+    "tools/test_singleton_profiles_chunk_c_arm.py": "4b952c8c3fecb8cad26f3b8c239753e20fe271f41108db45ed4625ee9a7cb10d",
+    "tools/toolchain.py": "ea525fa4ab4b06c3fc3c2c41c3f3ca70de20e403104288cc658a43c309c50120"
+  },
+  "undefined_payload_bytes": {
+    "0x1c2184": [
+      1,
+      2
+    ]
+  },
+  "scope": "14 isolated chunk C exports over all byte pairs and three repeated calls. Compares full objects and defined packet bytes, pointer aliasing, virtual calls, runtime and dispatcher call order, mutations, and persistent timer state. The two ARM stack bytes proven uninitialized at 0x1c2184 are normalized."
+}

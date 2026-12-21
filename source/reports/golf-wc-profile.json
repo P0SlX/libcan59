@@ -1,0 +1,293 @@
+[
+  {
+    "addr": "0x16ceb8",
+    "name": "CCanGolfWc::DealVehiclePage1",
+    "symbols": [
+      "_ZN10CCanGolfWc16DealVehiclePage1EPh"
+    ],
+    "dependencies": {},
+    "types": [
+      "void*",
+      "unsigned char*"
+    ],
+    "return": "void",
+    "source": "abi/golf_wc_profile.cpp",
+    "output": "evidence/typed-golf-wc-profile/16ceb8.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-golf-wc-profile/batch.assertions",
+    "assertions_sha256": "5e161de162b1df29576d3acaf5152c8e6198404f9277d2631b64c9b656383c2e",
+    "output_sha256": "7e95bd8ca0768e73e1b668a27c1c4443dd728d0d940ab923a9f1dd2b9cb1b530",
+    "json_output": "evidence/typed-golf-wc-profile/batch.json",
+    "json_sha256": "ebe3c0caf996d62def3588cf5c33e5a0994a5eaa02e5a52e444f2059bf5853f0",
+    "evidence": "evidence/golf-wc-profile.asm",
+    "assembly_corrections": [
+      "Preserve typed instruction order, byte/halfword field widths and fresh packet reads after intervening object stores."
+    ]
+  },
+  {
+    "addr": "0x16cf78",
+    "name": "CCanGolfWc::DealVehiclePage2",
+    "symbols": [
+      "_ZN10CCanGolfWc16DealVehiclePage2EPh"
+    ],
+    "dependencies": {},
+    "types": [
+      "void*",
+      "unsigned char*"
+    ],
+    "return": "void",
+    "source": "abi/golf_wc_profile.cpp",
+    "output": "evidence/typed-golf-wc-profile/16cf78.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-golf-wc-profile/batch.assertions",
+    "assertions_sha256": "5e161de162b1df29576d3acaf5152c8e6198404f9277d2631b64c9b656383c2e",
+    "output_sha256": "15883065d658ed38e1f7a1e26082a37e50d5c9523105238a1a0a40cabf0a8305",
+    "json_output": "evidence/typed-golf-wc-profile/batch.json",
+    "json_sha256": "ebe3c0caf996d62def3588cf5c33e5a0994a5eaa02e5a52e444f2059bf5853f0",
+    "evidence": "evidence/golf-wc-profile.asm",
+    "assembly_corrections": [
+      "Preserve typed instruction order, byte/halfword field widths and fresh packet reads after intervening object stores."
+    ]
+  },
+  {
+    "addr": "0x16d028",
+    "name": "CCanGolfWc::DealVehiclePage3",
+    "symbols": [
+      "_ZN10CCanGolfWc16DealVehiclePage3EPh"
+    ],
+    "dependencies": {},
+    "types": [
+      "void*",
+      "unsigned char*"
+    ],
+    "return": "void",
+    "source": "abi/golf_wc_profile.cpp",
+    "output": "evidence/typed-golf-wc-profile/16d028.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-golf-wc-profile/batch.assertions",
+    "assertions_sha256": "5e161de162b1df29576d3acaf5152c8e6198404f9277d2631b64c9b656383c2e",
+    "output_sha256": "06e15298deee594b927f7f5055480ac8c9947d3d4aec8fa7cd0799e8738d2815",
+    "json_output": "evidence/typed-golf-wc-profile/batch.json",
+    "json_sha256": "ebe3c0caf996d62def3588cf5c33e5a0994a5eaa02e5a52e444f2059bf5853f0",
+    "evidence": "evidence/golf-wc-profile.asm",
+    "assembly_corrections": [
+      "Preserve typed instruction order, byte/halfword field widths and fresh packet reads after intervening object stores."
+    ]
+  },
+  {
+    "addr": "0x16d0d2",
+    "name": "CCanGolfWc::DealVehiclePage4",
+    "symbols": [
+      "_ZN10CCanGolfWc16DealVehiclePage4EPh"
+    ],
+    "dependencies": {},
+    "types": [
+      "void*",
+      "unsigned char*"
+    ],
+    "return": "void",
+    "source": "abi/golf_wc_profile.cpp",
+    "output": "evidence/typed-golf-wc-profile/16d0d2.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-golf-wc-profile/batch.assertions",
+    "assertions_sha256": "5e161de162b1df29576d3acaf5152c8e6198404f9277d2631b64c9b656383c2e",
+    "output_sha256": "70c3c50cd6b61848c2fc0b09f96caad83aba6a96e21f02dac0232d38466211bd",
+    "json_output": "evidence/typed-golf-wc-profile/batch.json",
+    "json_sha256": "ebe3c0caf996d62def3588cf5c33e5a0994a5eaa02e5a52e444f2059bf5853f0",
+    "evidence": "evidence/golf-wc-profile.asm",
+    "assembly_corrections": [
+      "Preserve typed instruction order, byte/halfword field widths and fresh packet reads after intervening object stores.",
+      "Kuna int8 denotes a signed 64-bit intermediate; the source explicitly retains int16_t sign extension before conversion to double."
+    ]
+  },
+  {
+    "addr": "0x16d1ea",
+    "name": "CCanGolfWc::DealCarId",
+    "symbols": [
+      "_ZN10CCanGolfWc9DealCarIdEPhh"
+    ],
+    "dependencies": {},
+    "types": [
+      "void*",
+      "unsigned char*",
+      "unsigned char"
+    ],
+    "return": "void",
+    "source": "abi/golf_wc_profile.cpp",
+    "output": "evidence/typed-golf-wc-profile/16d1ea.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-golf-wc-profile/batch.assertions",
+    "assertions_sha256": "5e161de162b1df29576d3acaf5152c8e6198404f9277d2631b64c9b656383c2e",
+    "output_sha256": "9f313b5fa2f2ec88716a699455a05ec2ff9acaaa5f71392d78b23ed52055c395",
+    "json_output": "evidence/typed-golf-wc-profile/batch.json",
+    "json_sha256": "ebe3c0caf996d62def3588cf5c33e5a0994a5eaa02e5a52e444f2059bf5853f0",
+    "evidence": "evidence/golf-wc-profile.asm",
+    "assembly_corrections": [
+      "Preserve typed instruction order, byte/halfword field widths and fresh packet reads after intervening object stores."
+    ]
+  },
+  {
+    "addr": "0x16e14a",
+    "name": "CCanGolfWc::Deal_CarTime",
+    "symbols": [
+      "_ZN10CCanGolfWc12Deal_CarTimeEPh"
+    ],
+    "dependencies": {},
+    "types": [
+      "void*",
+      "unsigned char*"
+    ],
+    "return": "void",
+    "source": "abi/golf_wc_profile.cpp",
+    "output": "evidence/typed-golf-wc-profile/16e14a.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-golf-wc-profile/batch.assertions",
+    "assertions_sha256": "5e161de162b1df29576d3acaf5152c8e6198404f9277d2631b64c9b656383c2e",
+    "output_sha256": "43e9a4c8eac453e6ee93a93b404f789d4a2fab7995f71544f2a6ba514000bb9d",
+    "json_output": "evidence/typed-golf-wc-profile/batch.json",
+    "json_sha256": "ebe3c0caf996d62def3588cf5c33e5a0994a5eaa02e5a52e444f2059bf5853f0",
+    "evidence": "evidence/golf-wc-profile.asm",
+    "assembly_corrections": [
+      "Preserve typed instruction order, byte/halfword field widths and fresh packet reads after intervening object stores."
+    ]
+  },
+  {
+    "addr": "0x16e1f8",
+    "name": "CCanGolfWc::DealVehicleWarn",
+    "symbols": [
+      "_ZN10CCanGolfWc15DealVehicleWarnEPh"
+    ],
+    "dependencies": {},
+    "types": [
+      "void*",
+      "unsigned char*"
+    ],
+    "return": "void",
+    "source": "abi/golf_wc_profile.cpp",
+    "output": "evidence/typed-golf-wc-profile/16e1f8.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-golf-wc-profile/batch.assertions",
+    "assertions_sha256": "5e161de162b1df29576d3acaf5152c8e6198404f9277d2631b64c9b656383c2e",
+    "output_sha256": "90507a9b8c6a043be918ef4285c5cdab94dbee017e77d459a6d6fc695a079ef5",
+    "json_output": "evidence/typed-golf-wc-profile/batch.json",
+    "json_sha256": "ebe3c0caf996d62def3588cf5c33e5a0994a5eaa02e5a52e444f2059bf5853f0",
+    "evidence": "evidence/golf-wc-profile.asm",
+    "assembly_corrections": [
+      "Preserve typed instruction order, byte/halfword field widths and fresh packet reads after intervening object stores."
+    ]
+  },
+  {
+    "addr": "0x16e23c",
+    "name": "CCanGolfWc::DealStartStopWarn",
+    "symbols": [
+      "_ZN10CCanGolfWc17DealStartStopWarnEPh"
+    ],
+    "dependencies": {},
+    "types": [
+      "void*",
+      "unsigned char*"
+    ],
+    "return": "void",
+    "source": "abi/golf_wc_profile.cpp",
+    "output": "evidence/typed-golf-wc-profile/16e23c.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-golf-wc-profile/batch.assertions",
+    "assertions_sha256": "5e161de162b1df29576d3acaf5152c8e6198404f9277d2631b64c9b656383c2e",
+    "output_sha256": "c09529f55780ab3021fa2ba0d0b9c0d0219667a07998ed92d87f0c21af8f5859",
+    "json_output": "evidence/typed-golf-wc-profile/batch.json",
+    "json_sha256": "ebe3c0caf996d62def3588cf5c33e5a0994a5eaa02e5a52e444f2059bf5853f0",
+    "evidence": "evidence/golf-wc-profile.asm",
+    "assembly_corrections": [
+      "Preserve typed instruction order, byte/halfword field widths and fresh packet reads after intervening object stores."
+    ]
+  },
+  {
+    "addr": "0x16e28a",
+    "name": "CCanGolfWc::DealConvWarn",
+    "symbols": [
+      "_ZN10CCanGolfWc12DealConvWarnEPh"
+    ],
+    "dependencies": {},
+    "types": [
+      "void*",
+      "unsigned char*"
+    ],
+    "return": "void",
+    "source": "abi/golf_wc_profile.cpp",
+    "output": "evidence/typed-golf-wc-profile/16e28a.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-golf-wc-profile/batch.assertions",
+    "assertions_sha256": "5e161de162b1df29576d3acaf5152c8e6198404f9277d2631b64c9b656383c2e",
+    "output_sha256": "f82e52aa0602bdcb75221d3a409acf3b683936a1fe7af80e4b4f25d18cc43c46",
+    "json_output": "evidence/typed-golf-wc-profile/batch.json",
+    "json_sha256": "ebe3c0caf996d62def3588cf5c33e5a0994a5eaa02e5a52e444f2059bf5853f0",
+    "evidence": "evidence/golf-wc-profile.asm",
+    "assembly_corrections": [
+      "Preserve typed instruction order, byte/halfword field widths and fresh packet reads after intervening object stores."
+    ]
+  },
+  {
+    "addr": "0x16edba",
+    "name": "CCanGolfWc::SetDefault",
+    "symbols": [
+      "_ZN10CCanGolfWc10SetDefaultEh"
+    ],
+    "dependencies": {},
+    "types": [
+      "void*",
+      "unsigned char"
+    ],
+    "return": "void",
+    "source": "abi/golf_wc_profile.cpp",
+    "output": "evidence/typed-golf-wc-profile/16edba.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-golf-wc-profile/batch.assertions",
+    "assertions_sha256": "5e161de162b1df29576d3acaf5152c8e6198404f9277d2631b64c9b656383c2e",
+    "output_sha256": "6201656eb14eb233fe94fc30c6774b3f48c515b260d2e7b6db83b900bac11dcd",
+    "json_output": "evidence/typed-golf-wc-profile/batch.json",
+    "json_sha256": "ebe3c0caf996d62def3588cf5c33e5a0994a5eaa02e5a52e444f2059bf5853f0",
+    "evidence": "evidence/golf-wc-profile.asm",
+    "assembly_corrections": [
+      "Use byte command input and the four-register virtual transmission ABI at slot 0x2c; ignore Kuna extra stack argument."
+    ]
+  },
+  {
+    "addr": "0x16ef0c",
+    "name": "CCanGolfWc::SetCarTime",
+    "symbols": [
+      "_ZN10CCanGolfWc10SetCarTimeER8GolfTime"
+    ],
+    "dependencies": {},
+    "types": [
+      "void*",
+      "void*"
+    ],
+    "return": "unsigned long long",
+    "source": "abi/golf_wc_profile.cpp",
+    "output": "evidence/typed-golf-wc-profile/16ef0c.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-golf-wc-profile/batch.assertions",
+    "assertions_sha256": "5e161de162b1df29576d3acaf5152c8e6198404f9277d2631b64c9b656383c2e",
+    "output_sha256": "6c08aed292873f9088d9df46713996233a8774312404ef342985cb60206ee2fb",
+    "json_output": "evidence/typed-golf-wc-profile/batch.json",
+    "json_sha256": "ebe3c0caf996d62def3588cf5c33e5a0994a5eaa02e5a52e444f2059bf5853f0",
+    "evidence": "evidence/golf-wc-profile.asm",
+    "assembly_corrections": [
+      "Recover the 38-byte GolfTime layout from halfword offsets and GolfGetTime field names.",
+      "Replace split stack locals with one 11-byte initialized packet; transmit its first ten bytes.",
+      "Preserve the first eight payload bytes as the observed R0/R1 result, including transmission-callback changes.",
+      "The assembly year + 48 modulo 256 equals year - 2000 modulo 256; keep the unsigned year >= 2000 guard."
+    ]
+  }
+]

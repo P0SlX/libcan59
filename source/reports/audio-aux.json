@@ -1,0 +1,606 @@
+[
+  {
+    "addr": "0x11fe4c",
+    "name": "CCanToyota::SendVolInfo",
+    "symbols": [
+      "_ZN10CCanToyota11SendVolInfoEv"
+    ],
+    "source": "abi/audio_aux.cpp",
+    "return": "void",
+    "types": [
+      "void*"
+    ],
+    "output": "evidence/typed-audio-aux/11fe4c.c",
+    "output_sha256": "1b1edaf262f2c80fc40554db62071cc909f638f136547d21229e36d48fb9a21a",
+    "assertions": "evidence/typed-audio-aux/batch.assertions",
+    "assertions_sha256": "13b119271d27f968ab64e8c860d48c04bef55cf6a6e5f6d64c7f3eb1e1ec7df4",
+    "json_evidence": "evidence/typed-audio-aux/batch.json",
+    "json_evidence_sha256": "f9d8d3933cb1c12e704e95336d457a9cdbea65d4ed31d396107afbc87f15b405",
+    "evidence": "evidence/audio-aux.asm",
+    "assembly_corrections": [
+      "Use int8_t for recovered signed-byte arithmetic/branches (LDRSB/SXTB); byte stores retain the same low eight bits."
+    ],
+    "dependencies": [
+      "_Z10Can_GetVolv",
+      "_Z13Can_IsVolShowv",
+      "_Z13Gan_IsVolMutev",
+      "_Z5Sleepi"
+    ]
+  },
+  {
+    "addr": "0x125c86",
+    "name": "CCanAccord::SendVolInfo",
+    "symbols": [
+      "_ZN10CCanAccord11SendVolInfoEv"
+    ],
+    "source": "abi/audio_aux.cpp",
+    "return": "void",
+    "types": [
+      "void*"
+    ],
+    "output": "evidence/typed-audio-aux/125c86.c",
+    "output_sha256": "c975227a1bf572521f43934ece70f3abea9b88305dd1767bfebb7cd0a764feac",
+    "assertions": "evidence/typed-audio-aux/batch.assertions",
+    "assertions_sha256": "13b119271d27f968ab64e8c860d48c04bef55cf6a6e5f6d64c7f3eb1e1ec7df4",
+    "json_evidence": "evidence/typed-audio-aux/batch.json",
+    "json_evidence_sha256": "f9d8d3933cb1c12e704e95336d457a9cdbea65d4ed31d396107afbc87f15b405",
+    "evidence": "evidence/audio-aux.asm",
+    "assembly_corrections": [
+      "Use int8_t for recovered signed-byte arithmetic/branches (LDRSB/SXTB); byte stores retain the same low eight bits."
+    ],
+    "dependencies": [
+      "_Z10Can_GetVolv",
+      "_Z13Can_IsVolShowv",
+      "_Z13Gan_IsVolMutev",
+      "_Z5Sleepi"
+    ]
+  },
+  {
+    "addr": "0x1278dc",
+    "name": "CCanPSA::SendVol",
+    "symbols": [
+      "_ZN7CCanPSA7SendVolEv"
+    ],
+    "source": "abi/audio_aux.cpp",
+    "return": "void",
+    "types": [
+      "void*"
+    ],
+    "output": "evidence/typed-audio-aux/1278dc.c",
+    "output_sha256": "f495e7383d4fba74ad8e3d4bc2bb2c31c017579afd04aff1e4b0de6544d5a332",
+    "assertions": "evidence/typed-audio-aux/batch.assertions",
+    "assertions_sha256": "13b119271d27f968ab64e8c860d48c04bef55cf6a6e5f6d64c7f3eb1e1ec7df4",
+    "json_evidence": "evidence/typed-audio-aux/batch.json",
+    "json_evidence_sha256": "f9d8d3933cb1c12e704e95336d457a9cdbea65d4ed31d396107afbc87f15b405",
+    "evidence": "evidence/audio-aux.asm",
+    "assembly_corrections": [
+      "Initialize discarded saved-register bits; all bytes in the sent packet are explicitly written before use.",
+      "Recreate contiguous scratch storage using original offsets; initialize unused padding so partial-word updates do not read indeterminate bits. Payload bytes follow the original explicit stores."
+    ],
+    "dependencies": [
+      "_Z10Can_GetVolv",
+      "_Z13Gan_IsVolMutev"
+    ]
+  },
+  {
+    "addr": "0x136e1c",
+    "name": "CCanChrOthRZ::RZCDCtrl",
+    "symbols": [
+      "_ZN12CCanChrOthRZ8RZCDCtrlEhhh"
+    ],
+    "source": "abi/audio_aux.cpp",
+    "return": "void",
+    "types": [
+      "void*",
+      "unsigned char",
+      "unsigned char",
+      "unsigned char"
+    ],
+    "output": "evidence/typed-audio-aux/136e1c.c",
+    "output_sha256": "778888e095fae185c091dfe5b8bdd7927d28e9af1d5db542a455ad67c9c3f52f",
+    "assertions": "evidence/typed-audio-aux/batch.assertions",
+    "assertions_sha256": "13b119271d27f968ab64e8c860d48c04bef55cf6a6e5f6d64c7f3eb1e1ec7df4",
+    "json_evidence": "evidence/typed-audio-aux/batch.json",
+    "json_evidence_sha256": "f9d8d3933cb1c12e704e95336d457a9cdbea65d4ed31d396107afbc87f15b405",
+    "evidence": "evidence/audio-aux.asm",
+    "assembly_corrections": [],
+    "dependencies": []
+  },
+  {
+    "addr": "0x13e818",
+    "name": "CCanCheryTiggo::SendVolInfo",
+    "symbols": [
+      "_ZN14CCanCheryTiggo11SendVolInfoEv"
+    ],
+    "source": "abi/audio_aux.cpp",
+    "return": "void",
+    "types": [
+      "void*"
+    ],
+    "output": "evidence/typed-audio-aux/13e818.c",
+    "output_sha256": "06b743d12e25ec9d9ab78481132fd9b2f9c37d45196d8070daa6b9b85357e0cd",
+    "assertions": "evidence/typed-audio-aux/batch.assertions",
+    "assertions_sha256": "13b119271d27f968ab64e8c860d48c04bef55cf6a6e5f6d64c7f3eb1e1ec7df4",
+    "json_evidence": "evidence/typed-audio-aux/batch.json",
+    "json_evidence_sha256": "f9d8d3933cb1c12e704e95336d457a9cdbea65d4ed31d396107afbc87f15b405",
+    "evidence": "evidence/audio-aux.asm",
+    "assembly_corrections": [
+      "Use int8_t for recovered signed-byte arithmetic/branches (LDRSB/SXTB); byte stores retain the same low eight bits."
+    ],
+    "dependencies": [
+      "_Z10Can_GetVolv",
+      "_Z13Can_IsVolShowv",
+      "_Z13Gan_IsVolMutev",
+      "_Z5Sleepi"
+    ]
+  },
+  {
+    "addr": "0x14714c",
+    "name": "CCanDffg::SendVol",
+    "symbols": [
+      "_ZN8CCanDffg7SendVolEv"
+    ],
+    "source": "abi/audio_aux.cpp",
+    "return": "void",
+    "types": [
+      "void*"
+    ],
+    "output": "evidence/typed-audio-aux/14714c.c",
+    "output_sha256": "7aef896dedd44fc211eab2101116d1151d16b58cbaccca1edc4c5f65ca183495",
+    "assertions": "evidence/typed-audio-aux/batch.assertions",
+    "assertions_sha256": "13b119271d27f968ab64e8c860d48c04bef55cf6a6e5f6d64c7f3eb1e1ec7df4",
+    "json_evidence": "evidence/typed-audio-aux/batch.json",
+    "json_evidence_sha256": "f9d8d3933cb1c12e704e95336d457a9cdbea65d4ed31d396107afbc87f15b405",
+    "evidence": "evidence/audio-aux.asm",
+    "assembly_corrections": [
+      "Restore R2=0 on the mute-zero virtual Cmd1 branch at 14717a, retained from MOV R2,R0 at 14716e."
+    ],
+    "dependencies": [
+      "_Z12GetTickCountv",
+      "_Z13Gan_IsVolMutev"
+    ]
+  },
+  {
+    "addr": "0x14d904",
+    "name": "CCanCC_H6::SendVolInfo",
+    "symbols": [
+      "_ZN9CCanCC_H611SendVolInfoEv"
+    ],
+    "source": "abi/audio_aux.cpp",
+    "return": "void",
+    "types": [
+      "void*"
+    ],
+    "output": "evidence/typed-audio-aux/14d904.c",
+    "output_sha256": "64f8fba9214bf94fb8c1b9786bf029860692cc4a6c5c5cc7b160ce14306afe6c",
+    "assertions": "evidence/typed-audio-aux/batch.assertions",
+    "assertions_sha256": "13b119271d27f968ab64e8c860d48c04bef55cf6a6e5f6d64c7f3eb1e1ec7df4",
+    "json_evidence": "evidence/typed-audio-aux/batch.json",
+    "json_evidence_sha256": "f9d8d3933cb1c12e704e95336d457a9cdbea65d4ed31d396107afbc87f15b405",
+    "evidence": "evidence/audio-aux.asm",
+    "assembly_corrections": [
+      "Use int8_t for recovered signed-byte arithmetic/branches (LDRSB/SXTB); byte stores retain the same low eight bits."
+    ],
+    "dependencies": [
+      "_Z10Can_GetVolv",
+      "_Z13Can_IsVolShowv",
+      "_Z13Gan_IsVolMutev",
+      "_Z5Sleepi"
+    ]
+  },
+  {
+    "addr": "0x14fc40",
+    "name": "CCanHT_X7::SendVolInfo",
+    "symbols": [
+      "_ZN9CCanHT_X711SendVolInfoEv"
+    ],
+    "source": "abi/audio_aux.cpp",
+    "return": "void",
+    "types": [
+      "void*"
+    ],
+    "output": "evidence/typed-audio-aux/14fc40.c",
+    "output_sha256": "e92f2bafaf9aba1f59f1498c3af66e39f5db5ee5f6bfb02bdf037e76ad906659",
+    "assertions": "evidence/typed-audio-aux/batch.assertions",
+    "assertions_sha256": "13b119271d27f968ab64e8c860d48c04bef55cf6a6e5f6d64c7f3eb1e1ec7df4",
+    "json_evidence": "evidence/typed-audio-aux/batch.json",
+    "json_evidence_sha256": "f9d8d3933cb1c12e704e95336d457a9cdbea65d4ed31d396107afbc87f15b405",
+    "evidence": "evidence/audio-aux.asm",
+    "assembly_corrections": [
+      "Use int8_t for recovered signed-byte arithmetic/branches (LDRSB/SXTB); byte stores retain the same low eight bits."
+    ],
+    "dependencies": [
+      "_Z10Can_GetVolv",
+      "_Z12GetTickCountv",
+      "_Z13Gan_IsVolMutev",
+      "_Z5Sleepi"
+    ]
+  },
+  {
+    "addr": "0x150108",
+    "name": "CCanChryslerOne::SendRadioInfo",
+    "symbols": [
+      "_ZN15CCanChryslerOne13SendRadioInfoEv"
+    ],
+    "source": "abi/audio_aux.cpp",
+    "return": "void",
+    "types": [
+      "void*"
+    ],
+    "output": "evidence/typed-audio-aux/150108.c",
+    "output_sha256": "1a16ccdd778dfdc96e6f47fdbae50d2d275a6037ec76885029adcdf44e2a3426",
+    "assertions": "evidence/typed-audio-aux/batch.assertions",
+    "assertions_sha256": "13b119271d27f968ab64e8c860d48c04bef55cf6a6e5f6d64c7f3eb1e1ec7df4",
+    "json_evidence": "evidence/typed-audio-aux/batch.json",
+    "json_evidence_sha256": "f9d8d3933cb1c12e704e95336d457a9cdbea65d4ed31d396107afbc87f15b405",
+    "evidence": "evidence/audio-aux.asm",
+    "assembly_corrections": [
+      "Initialize discarded saved-register bits; all bytes in the sent packet are explicitly written before use.",
+      "Recreate contiguous scratch storage using original offsets; initialize unused padding so partial-word updates do not read indeterminate bits. Payload bytes follow the original explicit stores.",
+      "Use int8_t for recovered signed-byte arithmetic/branches (LDRSB/SXTB); byte stores retain the same low eight bits."
+    ],
+    "dependencies": [
+      "_ZN4CCan12GetRadioInfoEv"
+    ]
+  },
+  {
+    "addr": "0x1501a6",
+    "name": "CCanChryslerOne::SendDiscInfo",
+    "symbols": [
+      "_ZN15CCanChryslerOne12SendDiscInfoEv"
+    ],
+    "source": "abi/audio_aux.cpp",
+    "return": "void",
+    "types": [
+      "void*"
+    ],
+    "output": "evidence/typed-audio-aux/1501a6.c",
+    "output_sha256": "70cfb745331f4a96ef6e01cca512a283a2e9fd745c389a687d22312ca99c60f2",
+    "assertions": "evidence/typed-audio-aux/batch.assertions",
+    "assertions_sha256": "13b119271d27f968ab64e8c860d48c04bef55cf6a6e5f6d64c7f3eb1e1ec7df4",
+    "json_evidence": "evidence/typed-audio-aux/batch.json",
+    "json_evidence_sha256": "f9d8d3933cb1c12e704e95336d457a9cdbea65d4ed31d396107afbc87f15b405",
+    "evidence": "evidence/audio-aux.asm",
+    "assembly_corrections": [
+      "Recreate contiguous scratch storage using original offsets; initialize unused padding so partial-word updates do not read indeterminate bits. Payload bytes follow the original explicit stores.",
+      "Use int8_t for recovered signed-byte arithmetic/branches (LDRSB/SXTB); byte stores retain the same low eight bits."
+    ],
+    "dependencies": [
+      "_ZN4CCan12GetMediaInfoEv"
+    ]
+  },
+  {
+    "addr": "0x163778",
+    "name": "CCanPSARzc::SendVol",
+    "symbols": [
+      "_ZN10CCanPSARzc7SendVolEv"
+    ],
+    "source": "abi/audio_aux.cpp",
+    "return": "void",
+    "types": [
+      "void*"
+    ],
+    "output": "evidence/typed-audio-aux/163778.c",
+    "output_sha256": "43f8bda72d374bc0ff85afb242263d14bb41dfceb166a0f7adb59eb33005c5e4",
+    "assertions": "evidence/typed-audio-aux/batch.assertions",
+    "assertions_sha256": "13b119271d27f968ab64e8c860d48c04bef55cf6a6e5f6d64c7f3eb1e1ec7df4",
+    "json_evidence": "evidence/typed-audio-aux/batch.json",
+    "json_evidence_sha256": "f9d8d3933cb1c12e704e95336d457a9cdbea65d4ed31d396107afbc87f15b405",
+    "evidence": "evidence/audio-aux.asm",
+    "assembly_corrections": [
+      "Initialize discarded saved-register bits; all bytes in the sent packet are explicitly written before use.",
+      "Recreate contiguous scratch storage using original offsets; initialize unused padding so partial-word updates do not read indeterminate bits. Payload bytes follow the original explicit stores."
+    ],
+    "dependencies": [
+      "_Z10Can_GetVolv",
+      "_Z13Gan_IsVolMutev"
+    ]
+  },
+  {
+    "addr": "0x167c94",
+    "name": "CCanQorosBnr::SendVolInfo",
+    "symbols": [
+      "_ZN12CCanQorosBnr11SendVolInfoEv"
+    ],
+    "source": "abi/audio_aux.cpp",
+    "return": "void",
+    "types": [
+      "void*"
+    ],
+    "output": "evidence/typed-audio-aux/167c94.c",
+    "output_sha256": "4069c9e8733e2df3038a7845dc9b3209be35b521d2bbece0e2f311a114bb4137",
+    "assertions": "evidence/typed-audio-aux/batch.assertions",
+    "assertions_sha256": "13b119271d27f968ab64e8c860d48c04bef55cf6a6e5f6d64c7f3eb1e1ec7df4",
+    "json_evidence": "evidence/typed-audio-aux/batch.json",
+    "json_evidence_sha256": "f9d8d3933cb1c12e704e95336d457a9cdbea65d4ed31d396107afbc87f15b405",
+    "evidence": "evidence/audio-aux.asm",
+    "assembly_corrections": [
+      "Initialize discarded saved-register bits; all bytes in the sent packet are explicitly written before use.",
+      "Recreate contiguous scratch storage using original offsets; initialize unused padding so partial-word updates do not read indeterminate bits. Payload bytes follow the original explicit stores.",
+      "Use int8_t for recovered signed-byte arithmetic/branches (LDRSB/SXTB); byte stores retain the same low eight bits."
+    ],
+    "dependencies": [
+      "_Z10Can_GetVolv",
+      "_Z13Can_IsVolShowv",
+      "_Z13Gan_IsVolMutev",
+      "_Z5Sleepi"
+    ]
+  },
+  {
+    "addr": "0x169396",
+    "name": "CCanHanT_OD::SendVolInfo",
+    "symbols": [
+      "_ZN11CCanHanT_OD11SendVolInfoEv"
+    ],
+    "source": "abi/audio_aux.cpp",
+    "return": "void",
+    "types": [
+      "void*"
+    ],
+    "output": "evidence/typed-audio-aux/169396.c",
+    "output_sha256": "49896b6dfc9482e3a9f63a1159d40b5f3588fe1ca66f0b2c271eb0aac7cfb0f1",
+    "assertions": "evidence/typed-audio-aux/batch.assertions",
+    "assertions_sha256": "13b119271d27f968ab64e8c860d48c04bef55cf6a6e5f6d64c7f3eb1e1ec7df4",
+    "json_evidence": "evidence/typed-audio-aux/batch.json",
+    "json_evidence_sha256": "f9d8d3933cb1c12e704e95336d457a9cdbea65d4ed31d396107afbc87f15b405",
+    "evidence": "evidence/audio-aux.asm",
+    "assembly_corrections": [
+      "Use int8_t for recovered signed-byte arithmetic/branches (LDRSB/SXTB); byte stores retain the same low eight bits."
+    ],
+    "dependencies": [
+      "_Z10Can_GetVolv",
+      "_Z12GetTickCountv",
+      "_Z13Gan_IsVolMutev",
+      "_Z5Sleepi"
+    ]
+  },
+  {
+    "addr": "0x172e74",
+    "name": "CCanFordRzc::SendVol",
+    "symbols": [
+      "_ZN11CCanFordRzc7SendVolEv"
+    ],
+    "source": "abi/audio_aux.cpp",
+    "return": "void",
+    "types": [
+      "void*"
+    ],
+    "output": "evidence/typed-audio-aux/172e74.c",
+    "output_sha256": "8b41d686054a96a68674308f40c8c6ad6f5e6d50f2813fd601e38947cd71cfb7",
+    "assertions": "evidence/typed-audio-aux/batch.assertions",
+    "assertions_sha256": "13b119271d27f968ab64e8c860d48c04bef55cf6a6e5f6d64c7f3eb1e1ec7df4",
+    "json_evidence": "evidence/typed-audio-aux/batch.json",
+    "json_evidence_sha256": "f9d8d3933cb1c12e704e95336d457a9cdbea65d4ed31d396107afbc87f15b405",
+    "evidence": "evidence/audio-aux.asm",
+    "assembly_corrections": [
+      "Restore byte written by STRB at 172e9a to entry-SP-17 and sent from that exact address at 172e9e.",
+      "Use int8_t for recovered signed-byte arithmetic/branches (LDRSB/SXTB); byte stores retain the same low eight bits."
+    ],
+    "dependencies": [
+      "_Z10Can_GetVolv",
+      "_Z12GetTickCountv"
+    ]
+  },
+  {
+    "addr": "0x1a34ca",
+    "name": "CCanChryslerOneHc::SendRadioInfo",
+    "symbols": [
+      "_ZN17CCanChryslerOneHc13SendRadioInfoEv"
+    ],
+    "source": "abi/audio_aux.cpp",
+    "return": "void",
+    "types": [
+      "void*"
+    ],
+    "output": "evidence/typed-audio-aux/1a34ca.c",
+    "output_sha256": "e31adaa58029476fe03ec1e01f5aa32587305e5535eafe5825734fa1b5bd7a2a",
+    "assertions": "evidence/typed-audio-aux/batch.assertions",
+    "assertions_sha256": "13b119271d27f968ab64e8c860d48c04bef55cf6a6e5f6d64c7f3eb1e1ec7df4",
+    "json_evidence": "evidence/typed-audio-aux/batch.json",
+    "json_evidence_sha256": "f9d8d3933cb1c12e704e95336d457a9cdbea65d4ed31d396107afbc87f15b405",
+    "evidence": "evidence/audio-aux.asm",
+    "assembly_corrections": [
+      "Initialize discarded saved-register bits; all bytes in the sent packet are explicitly written before use.",
+      "Recreate contiguous scratch storage using original offsets; initialize unused padding so partial-word updates do not read indeterminate bits. Payload bytes follow the original explicit stores.",
+      "Use int8_t for recovered signed-byte arithmetic/branches (LDRSB/SXTB); byte stores retain the same low eight bits."
+    ],
+    "dependencies": [
+      "_ZN4CCan12GetRadioInfoEv"
+    ]
+  },
+  {
+    "addr": "0x1a3568",
+    "name": "CCanChryslerOneHc::SendDiscInfo",
+    "symbols": [
+      "_ZN17CCanChryslerOneHc12SendDiscInfoEv"
+    ],
+    "source": "abi/audio_aux.cpp",
+    "return": "void",
+    "types": [
+      "void*"
+    ],
+    "output": "evidence/typed-audio-aux/1a3568.c",
+    "output_sha256": "8ee025b500e15c6e1718baad28af98e086ab1a52309d3fd50637da5eb0048450",
+    "assertions": "evidence/typed-audio-aux/batch.assertions",
+    "assertions_sha256": "13b119271d27f968ab64e8c860d48c04bef55cf6a6e5f6d64c7f3eb1e1ec7df4",
+    "json_evidence": "evidence/typed-audio-aux/batch.json",
+    "json_evidence_sha256": "f9d8d3933cb1c12e704e95336d457a9cdbea65d4ed31d396107afbc87f15b405",
+    "evidence": "evidence/audio-aux.asm",
+    "assembly_corrections": [
+      "Recreate contiguous scratch storage using original offsets; initialize unused padding so partial-word updates do not read indeterminate bits. Payload bytes follow the original explicit stores.",
+      "Use int8_t for recovered signed-byte arithmetic/branches (LDRSB/SXTB); byte stores retain the same low eight bits."
+    ],
+    "dependencies": [
+      "_ZN4CCan12GetMediaInfoEv"
+    ]
+  },
+  {
+    "addr": "0x1b24ba",
+    "name": "CCanAccord_Bnr::SendVolInfo",
+    "symbols": [
+      "_ZN14CCanAccord_Bnr11SendVolInfoEv"
+    ],
+    "source": "abi/audio_aux.cpp",
+    "return": "void",
+    "types": [
+      "void*"
+    ],
+    "output": "evidence/typed-audio-aux/1b24ba.c",
+    "output_sha256": "2232c0c71043d65891be1839226349e935b15004a134b7b48de6dd13da8adc88",
+    "assertions": "evidence/typed-audio-aux/batch.assertions",
+    "assertions_sha256": "13b119271d27f968ab64e8c860d48c04bef55cf6a6e5f6d64c7f3eb1e1ec7df4",
+    "json_evidence": "evidence/typed-audio-aux/batch.json",
+    "json_evidence_sha256": "f9d8d3933cb1c12e704e95336d457a9cdbea65d4ed31d396107afbc87f15b405",
+    "evidence": "evidence/audio-aux.asm",
+    "assembly_corrections": [
+      "Use int8_t for recovered signed-byte arithmetic/branches (LDRSB/SXTB); byte stores retain the same low eight bits."
+    ],
+    "dependencies": [
+      "_Z10Can_GetVolv",
+      "_Z13Can_IsVolShowv",
+      "_Z13Gan_IsVolMutev",
+      "_Z5Sleepi"
+    ]
+  },
+  {
+    "addr": "0x1c0508",
+    "name": "CCanCheryTiggoXp::SendVolInfo",
+    "symbols": [
+      "_ZN16CCanCheryTiggoXp11SendVolInfoEv"
+    ],
+    "source": "abi/audio_aux.cpp",
+    "return": "void",
+    "types": [
+      "void*"
+    ],
+    "output": "evidence/typed-audio-aux/1c0508.c",
+    "output_sha256": "414f911c0b63d4e89965717433de3d79017863494d975440503c3180f7093fdc",
+    "assertions": "evidence/typed-audio-aux/batch.assertions",
+    "assertions_sha256": "13b119271d27f968ab64e8c860d48c04bef55cf6a6e5f6d64c7f3eb1e1ec7df4",
+    "json_evidence": "evidence/typed-audio-aux/batch.json",
+    "json_evidence_sha256": "f9d8d3933cb1c12e704e95336d457a9cdbea65d4ed31d396107afbc87f15b405",
+    "evidence": "evidence/audio-aux.asm",
+    "assembly_corrections": [
+      "Use int8_t for recovered signed-byte arithmetic/branches (LDRSB/SXTB); byte stores retain the same low eight bits."
+    ],
+    "dependencies": [
+      "_Z10Can_GetVolv",
+      "_Z13Can_IsVolShowv",
+      "_Z13Gan_IsVolMutev",
+      "_Z5Sleepi"
+    ]
+  },
+  {
+    "addr": "0x1dc0da",
+    "name": "CCanHondaSpiriorLz::SendVolInfo",
+    "symbols": [
+      "_ZN18CCanHondaSpiriorLz11SendVolInfoEv"
+    ],
+    "source": "abi/audio_aux.cpp",
+    "return": "void",
+    "types": [
+      "void*"
+    ],
+    "output": "evidence/typed-audio-aux/1dc0da.c",
+    "output_sha256": "1299bb0ac59b2ad0340c2de2dfcd0c2ecd13de2855a8e6d0a091b7675c3dab46",
+    "assertions": "evidence/typed-audio-aux/batch.assertions",
+    "assertions_sha256": "13b119271d27f968ab64e8c860d48c04bef55cf6a6e5f6d64c7f3eb1e1ec7df4",
+    "json_evidence": "evidence/typed-audio-aux/batch.json",
+    "json_evidence_sha256": "f9d8d3933cb1c12e704e95336d457a9cdbea65d4ed31d396107afbc87f15b405",
+    "evidence": "evidence/audio-aux.asm",
+    "assembly_corrections": [
+      "Use int8_t for recovered signed-byte arithmetic/branches (LDRSB/SXTB); byte stores retain the same low eight bits."
+    ],
+    "dependencies": [
+      "_Z10Can_GetVolv",
+      "_Z13Can_IsVolShowv",
+      "_Z13Gan_IsVolMutev",
+      "_Z5Sleepi"
+    ]
+  },
+  {
+    "addr": "0x1df0b0",
+    "name": "CCanAudiXp::SendVolInfo",
+    "symbols": [
+      "_ZN10CCanAudiXp11SendVolInfoEv"
+    ],
+    "source": "abi/audio_aux.cpp",
+    "return": "void",
+    "types": [
+      "void*"
+    ],
+    "output": "evidence/typed-audio-aux/1df0b0.c",
+    "output_sha256": "7dc4cf141906ee47740764191e7a0afb809f560a90a8dc56a441ddcf057efca1",
+    "assertions": "evidence/typed-audio-aux/batch.assertions",
+    "assertions_sha256": "13b119271d27f968ab64e8c860d48c04bef55cf6a6e5f6d64c7f3eb1e1ec7df4",
+    "json_evidence": "evidence/typed-audio-aux/batch.json",
+    "json_evidence_sha256": "f9d8d3933cb1c12e704e95336d457a9cdbea65d4ed31d396107afbc87f15b405",
+    "evidence": "evidence/audio-aux.asm",
+    "assembly_corrections": [
+      "Use int8_t for recovered signed-byte arithmetic/branches (LDRSB/SXTB); byte stores retain the same low eight bits."
+    ],
+    "dependencies": [
+      "_Z10Can_GetVolv",
+      "_Z13Can_IsVolShowv",
+      "_Z13Gan_IsVolMutev",
+      "_Z5Sleepi"
+    ]
+  },
+  {
+    "addr": "0x1e1714",
+    "name": "CCanSubaruForesterXbs::SendVol",
+    "symbols": [
+      "_ZN21CCanSubaruForesterXbs7SendVolEv"
+    ],
+    "source": "abi/audio_aux.cpp",
+    "return": "void",
+    "types": [
+      "void*"
+    ],
+    "output": "evidence/typed-audio-aux/1e1714.c",
+    "output_sha256": "e83c63895935b5411011725c305e399836070eb8c0b2828d8fff880447703e5b",
+    "assertions": "evidence/typed-audio-aux/batch.assertions",
+    "assertions_sha256": "13b119271d27f968ab64e8c860d48c04bef55cf6a6e5f6d64c7f3eb1e1ec7df4",
+    "json_evidence": "evidence/typed-audio-aux/batch.json",
+    "json_evidence_sha256": "f9d8d3933cb1c12e704e95336d457a9cdbea65d4ed31d396107afbc87f15b405",
+    "evidence": "evidence/audio-aux.asm",
+    "assembly_corrections": [
+      "Initialize discarded saved-register bits; all bytes in the sent packet are explicitly written before use.",
+      "Recreate contiguous scratch storage using original offsets; initialize unused padding so partial-word updates do not read indeterminate bits. Payload bytes follow the original explicit stores.",
+      "Use int8_t for recovered signed-byte arithmetic/branches (LDRSB/SXTB); byte stores retain the same low eight bits."
+    ],
+    "dependencies": [
+      "_Z10Can_GetVolv",
+      "_Z12GetTickCountv",
+      "_Z13Can_IsVolShowv"
+    ]
+  },
+  {
+    "addr": "0x1f2dd8",
+    "name": "CCanToyotaTs::SendVolInfo",
+    "symbols": [
+      "_ZN12CCanToyotaTs11SendVolInfoEv"
+    ],
+    "source": "abi/audio_aux.cpp",
+    "return": "void",
+    "types": [
+      "void*"
+    ],
+    "output": "evidence/typed-audio-aux/1f2dd8.c",
+    "output_sha256": "c2292fb70af9b81e98ede6d3091710d57bfd6348187dad523345803ce78921d2",
+    "assertions": "evidence/typed-audio-aux/batch.assertions",
+    "assertions_sha256": "13b119271d27f968ab64e8c860d48c04bef55cf6a6e5f6d64c7f3eb1e1ec7df4",
+    "json_evidence": "evidence/typed-audio-aux/batch.json",
+    "json_evidence_sha256": "f9d8d3933cb1c12e704e95336d457a9cdbea65d4ed31d396107afbc87f15b405",
+    "evidence": "evidence/audio-aux.asm",
+    "assembly_corrections": [
+      "Use int8_t for recovered signed-byte arithmetic/branches (LDRSB/SXTB); byte stores retain the same low eight bits."
+    ],
+    "dependencies": [
+      "_Z10Can_GetVolv",
+      "_Z13Can_IsVolShowv",
+      "_Z13Gan_IsVolMutev",
+      "_Z5Sleepi"
+    ]
+  }
+]

@@ -1,0 +1,98 @@
+[
+  {
+    "addr": "0xe59f4",
+    "name": "ToyotaSpyQuery",
+    "symbols": [
+      "ToyotaSpyQuery"
+    ],
+    "source": "abi/jni_query_bridge.cpp",
+    "evidence": "evidence/jni-query-bridge.asm",
+    "kuna_c_offset": 58659,
+    "kuna_c_len": 170,
+    "kuna_sha256": "3ac132c14cbcc3a188c0c0986abccea3b3fd46407c541cdf505ddba6bf5830b2",
+    "signature_evidence": "include/can59/abi/JniMethods.hpp; native JNI registry",
+    "assembly_corrections": [
+      "Registry ()V supplies only env/class. Cache 0x25afb8 is tested and used as receiver; no real user argument."
+    ]
+  },
+  {
+    "addr": "0xd92d4",
+    "name": "ChrOthQuery",
+    "symbols": [
+      "ChrOthQuery"
+    ],
+    "source": "abi/jni_query_bridge.cpp",
+    "evidence": "evidence/jni-query-bridge.asm",
+    "kuna_c_offset": 264508,
+    "kuna_c_len": 274,
+    "kuna_sha256": "a3b9924e8796183ffe7b35f116a9a13e465b2bee5c613519e36c615eb1b602ba",
+    "signature_evidence": "include/can59/abi/JniMethods.hpp; native JNI registry",
+    "assembly_corrections": [
+      "Four jint arguments follow env/class. UXTB/LDRB narrow each to an unsigned byte. Dispatch stays virtual at slot 0x58, with fourth byte at outgoing SP."
+    ]
+  },
+  {
+    "addr": "0xdd91c",
+    "name": "FlatDobloQuery",
+    "symbols": [
+      "FlatDobloQuery"
+    ],
+    "source": "abi/jni_query_bridge.cpp",
+    "evidence": "evidence/jni-query-bridge.asm",
+    "kuna_c_offset": 679057,
+    "kuna_c_len": 336,
+    "kuna_sha256": "e09dd9e657be973ef1c97748c0087d8d8145106658f091d4a054c189a461cea0",
+    "signature_evidence": "include/can59/abi/JniMethods.hpp; native JNI registry",
+    "assembly_corrections": [
+      "Original incoming SP+0/SP+4 hold third/fourth jint. The narrowed fourth byte is written back to the outgoing stack before tail-calling Query; Kuna omitted it from the printed call."
+    ]
+  },
+  {
+    "addr": "0x106174",
+    "name": "BydRswQuery",
+    "symbols": [
+      "BydRswQuery"
+    ],
+    "source": "abi/jni_query_bridge.cpp",
+    "evidence": "evidence/jni-query-bridge.asm",
+    "kuna_c_offset": 1490452,
+    "kuna_c_len": 333,
+    "kuna_sha256": "d9c9d33e4e23779d554be1c3ad6e8e58e4c6a877448e5a0c785549d8e2e3186d",
+    "signature_evidence": "include/can59/abi/JniMethods.hpp; native JNI registry",
+    "assembly_corrections": [
+      "Original incoming SP+0/SP+4 hold third/fourth jint. The narrowed fourth byte is written back to the outgoing stack before tail-calling Query; Kuna omitted it from the printed call."
+    ]
+  },
+  {
+    "addr": "0x10b184",
+    "name": "TaTaLzQueryData",
+    "symbols": [
+      "TaTaLzQueryData"
+    ],
+    "source": "abi/jni_query_bridge.cpp",
+    "evidence": "evidence/jni-query-bridge.asm",
+    "kuna_c_offset": 1710421,
+    "kuna_c_len": 236,
+    "kuna_sha256": "833a08a09e58d43ceba2f7440a903d992958f61d07393341eff67f778273b1a9",
+    "signature_evidence": "include/can59/abi/JniMethods.hpp; native JNI registry",
+    "assembly_corrections": [
+      "0x10b188/0x10b18c test cache 0x25b21c, while 0x10b190 loads receiver cache 0x25b220. These distinct accesses are intentional fidelity to the ELF; no extra receiver null guard is invented."
+    ]
+  },
+  {
+    "addr": "0xcdf38",
+    "name": "QueryVwCarInfo",
+    "symbols": [
+      "QueryVwCarInfo"
+    ],
+    "source": "abi/jni_query_bridge.cpp",
+    "evidence": "evidence/jni-query-bridge.asm",
+    "kuna_c_offset": 9208255,
+    "kuna_c_len": 386,
+    "kuna_sha256": "20c318eeab7e4273b041ecd01a13df05784a837e8c636c88eb179a171172dcf5",
+    "signature_evidence": "include/can59/abi/JniMethods.hpp; native JNI registry",
+    "assembly_corrections": [
+      "GetCanInfo returns a pointer in R0; Kuna phantom R1 does not supply a second argument to QueryCarInfo. Only handler type 1 queries, with the original priority-6 log on other types."
+    ]
+  }
+]

@@ -1,0 +1,31 @@
+{
+  "executed_test": "tools/test_singleton_profiles_chunk_c_arm.py",
+  "functions": 14,
+  "selected_functions": 4,
+  "shard_count": 4,
+  "shard_index": 1,
+  "trials_per_function": 65536,
+  "start_case": 0,
+  "debug_address": null,
+  "repeats": 3,
+  "comparisons": 786432,
+  "returncode": 0,
+  "stdout": "PASS: 14 chunk C profile exports match original ARM\n",
+  "stderr": "",
+  "source_sha256": {
+    "../libcan59.so": "2b2b7f57833299ce909706a4e23549bcfe0f1d106ef3204243a0fc4098e45a84",
+    "abi/singleton_profiles_chunk_c.cpp": "bd5b1a8c5e473cad7d4415c60efc884abeef43785725da7c1532322010f0c13f",
+    "include/can59/abi/GolfWcProfile.hpp": "dfcaba8de24153e542207ad2c262dc7eed10e41a05987784e42deef5e92e7d44",
+    "include/can59/abi/SingletonProfilesChunkC.hpp": "1d50efb6d21e9d35014cad5099260e7b5f627860d8bc6382beafc453ab59be80",
+    "reports/singleton-profiles-chunk-c.json": "9562d0677945ed20c0bbe48ed6f32d5f1d16f8b21a24d270a2e68ca883619801",
+    "tools/test_provenance.py": "11814632b36ac473f88b420ebc68b8001ea2bad6f3deed9bd62da6f62c9495cd",
+    "tools/test_singleton_profiles_chunk_c_arm.py": "18393605f6fe96ef75a32f17e71977972eed086ae3c0cfe5eb7ebbbdf6eca486"
+  },
+  "undefined_payload_bytes": {
+    "0x1c2184": [
+      1,
+      2
+    ]
+  },
+  "scope": "14 isolated chunk C exports over all byte pairs and three repeated calls. Compares full objects and defined packet bytes, pointer aliasing, virtual calls, runtime and dispatcher call order, mutations, and persistent timer state. The two ARM stack bytes proven uninitialized at 0x1c2184 are normalized."
+}

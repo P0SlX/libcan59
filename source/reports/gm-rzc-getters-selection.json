@@ -1,0 +1,32 @@
+[
+  {
+    "index": "1213",
+    "table_vma": "0x2568e0",
+    "name": "GmRzcGetOnStarWifiPoint",
+    "signature": "(Lcom/lgb/canmodule/CanDataInfo$GM_OnStar_Wifi_Point;)V",
+    "pointer": "0xfbadd",
+    "addr": "0xfbadc",
+    "thumb": "True",
+    "symbols": "GmRzcGetOnStarWifiPoint"
+  },
+  {
+    "index": "1214",
+    "table_vma": "0x2568ec",
+    "name": "GmRzcGetOnStarWifiPassWord",
+    "signature": "(Lcom/lgb/canmodule/CanDataInfo$GM_OnStar_Wifi_PassWord;)V",
+    "pointer": "0xfbb49",
+    "addr": "0xfbb48",
+    "thumb": "True",
+    "symbols": "GmRzcGetOnStarWifiPassWord"
+  },
+  {
+    "index": "1216",
+    "table_vma": "0x256904",
+    "name": "GmRzcGetCarInfo3",
+    "signature": "(Lcom/lgb/canmodule/CanDataInfo$GM_CarInfo3;I)V",
+    "pointer": "0xfbc5d",
+    "addr": "0xfbc5c",
+    "thumb": "True",
+    "symbols": "GmRzcGetCarInfo3"
+  }
+]

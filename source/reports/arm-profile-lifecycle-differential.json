@@ -1,0 +1,22 @@
+{
+  "functions": 238,
+  "trials_per_function": 576,
+  "comparisons": 137088,
+  "returncode": 0,
+  "stdout": "PASS: profile lifecycle arguments, order, subtype branches, vtable reloads, memory and returns match original ARM\n",
+  "stderr": "",
+  "scope": "Whole scalar/conditional Start/Stop routines versus original ARM. 36 subtypes, eight factory/environment combinations and two memory/vtable-mutation variants. Environment values vary independently from subtype, including byte/sign boundaries and the GetCans=1/CoreVer=3 combination. Compare full objects plus canaries, result register, typed scalar call arguments, transmission bytes and dependency order. Callees and physical effects are recording doubles; vtables and transmitted buffers can change during calls. The mute flag varies independently of volume. Preset buffers, format strings, formatted payloads and g_PowerOff are checked; one accessor mutates the NissanBnr vtable to check capture-before-call behavior. Signed formatting uses safe reference inputs 0..255 and -1, excluding original out-of-storage cases. Original compiler stack guards use an intact fixture guard; source stack protection is supplied by the production NDK build.",
+  "source_sha256": {
+    "../libcan59.so": "2b2b7f57833299ce909706a4e23549bcfe0f1d106ef3204243a0fc4098e45a84",
+    "../reverse-engineering/recovered/index.json": "7852b78f9e76af7d9d7b2dcdf6b82eb92a8d782e9da8106342f30c7caeda02ac",
+    "../reverse-engineering/scripts/inventory.py": "3e0d6f0f5af8b921d15ee902aed0e13ceb7c4ff3965ee3f6407729552b6c0240",
+    "abi/profile_lifecycle.cpp": "e9a1b33fc6112b30851f45d7291c9b661e6b0b85e656ebc54a04231899c0efa3",
+    "include/can59/abi/ProfileLifecycle.hpp": "dbeecf1d669f90c489f5de6bc4f32d238667b90376e205cf4e9d023a2bdd5e05",
+    "reports/profile-lifecycle-dependencies.json": "1a5058aee5505a3d0aca37f5d4ad690d51099e4da4591c27ce453acafa0021cc",
+    "reports/profile-lifecycle.json": "af8c3c592a3eb17c18fdd8ff1325d1ba76f3806695600a4c54eba9dfe9699020",
+    "tests/support/legacy_symbols.hpp": "122fbb4a0acb8908e20ddf59b02134c6052b84bb9962091f1faf5e5e34926f76",
+    "tools/test_profile_lifecycle_arm.py": "996b687a375b2d5e7dc4cbfe57b147ca5288514d0f22e6d007928899190719f2",
+    "tools/test_provenance.py": "a3f50e9681685ddcbec00b70afe27d0838b5a59346caf37f287c621e5e9a9ebb",
+    "tools/toolchain.py": "ea525fa4ab4b06c3fc3c2c41c3f3ca70de20e403104288cc658a43c309c50120"
+  }
+}

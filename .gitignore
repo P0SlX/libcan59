@@ -1,0 +1,44 @@
+# Build products and local reference fixtures.
+/source/build*/
+/build*/
+cmake-build-*/
+/dist/
+CMakeCache.txt
+CMakeFiles/
+cmake_install.cmake
+install_manifest.txt
+CTestTestfile.cmake
+Testing/
+build.ninja
+.ninja_*
+*.o
+*.d
+*.a
+*.so
+*.so.*
+!*.so.symbols.tsv
+*.core
+core
+*.elf
+*.log
+__pycache__/
+*.py[cod]
+.ruff_cache/
+.cache/
+CMakeUserPresets.json
+compile_commands.json
+
+# Local analysis databases and decompiler exports are not release inputs.
+*.gpr
+*.rep/
+*.lock
+*.lock~
+/reverse-engineering/evidence/
+/reverse-engineering/kuna/
+/reverse-engineering/retries/
+/reverse-engineering/dependencies/
+
+# Keep the manifests and final audits used by the differential tests.
+/source/reports/*-exploratory.json
+/source/reports/debug-0x*.json
+/source/reports/*-before-coverage-audit.json

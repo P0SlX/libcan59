@@ -1,0 +1,195 @@
+{
+  "new_functions": 14,
+  "native_functions": 11,
+  "jni_getters": 2,
+  "jni_commands": 1,
+  "coverage_after_registration": {
+    "class": "CCanToyotaRzc",
+    "native_addresses": 61,
+    "native_symbols": 63,
+    "pending_native": 0,
+    "own_named_jni_exports": 7
+  },
+  "factory": {
+    "type": 128,
+    "allocation_bytes": 5248,
+    "constructor": "0x164a5c",
+    "cache": "0x25afe4"
+  },
+  "shared_state": [
+    {
+      "address": "0x25ae0c",
+      "source": "toyotaRzcVolume",
+      "width": 4,
+      "initial": "0xffffffff"
+    },
+    {
+      "address": "0x25bd04",
+      "source": "toyotaRzcSystemMode",
+      "width": 1,
+      "initial": 0
+    },
+    {
+      "address": "0x25bd08",
+      "source": "toyotaRzcTouch",
+      "width": 4,
+      "initial": 0
+    }
+  ],
+  "native_contracts": [
+    {
+      "addr": "0x163f4c",
+      "name": "DealPan2Key",
+      "behavior": "Process only statebyte1. Preserve switch mapping to direct keys, window IDs0xb0/0xd9/199 and HandleAC for key0x23. Other states/selectors ignored."
+    },
+    {
+      "addr": "0x164050",
+      "name": "DealSW2Key",
+      "behavior": "Process only statebyte1; preserve direct-key mapping and default no-op."
+    },
+    {
+      "addr": "0x16425e",
+      "name": "DealSet",
+      "minimum_initialized_packet_bytes": 4,
+      "behavior": "Decode flags/settings as32-bit fields at0xfdc..0x102c and preserve scratch packet cursor0x918 after each byte; source tests cover bounded input/state overlap."
+    },
+    {
+      "addr": "0x1643b2",
+      "name": "DealAc2Info",
+      "minimum_initialized_packet_bytes": 4,
+      "behavior": "Sequential short-circuit subtype queries allow4,5,9,10. Update AC fields, explicitly clear bit4 in input byte0, decode remaining fields, compare/copy normalized four-byte snapshot0x1444 then HandleAC only if changed. Object/input reload order retained."
+    },
+    {
+      "addr": "0x16496c",
+      "name": "DealSysInfo",
+      "minimum_initialized_packet_bytes": 1,
+      "behavior": "Decode system bits0/1/2/3/6/7 at0x1090..0x10a4 and inversebit3 at0x1168. Subtype5 dispatches actual camera callback(1 if packetbit4 else2). Query subtype again; subtype10 plusGetCans(0x47)==1 pluscore3 tracks systemword0x109c in shared byte0x25bd04 and callsTurnToMode(0x22) on changed nonzero value. Set flags0x1088/0x108c after callbacks."
+    },
+    {
+      "addr": "0x164c48",
+      "name": "DealTouchCmd",
+      "minimum_initialized_packet_bytes": 1,
+      "behavior": "Suppress unchanged selector using shared32-bit0x25bd08. Selectors1..5 mapto0x10043/44/5a/59/29; every change updates snapshot before optional key callback."
+    },
+    {
+      "addr": "0x165230",
+      "name": "DealInfoRzcUser",
+      "behavior": "Decrement nonzero32-bit timeout0x1454; exactly when reachingzero set updateflags and clear three direction/hazard fields. Wrap behavior retained under-fwrapv."
+    },
+    {
+      "addr": "0x16524e",
+      "name": "DealInfoRzc",
+      "minimum_initialized_packet_bytes": 12,
+      "behavior": "Selectors1/3/4/6/10 decode direction timeout, scaled16-bit speed, trip/consumption data and sentinels, active-low flags and quarter-scaled16-bit data. Signedreportedlength0xefc gates validity; some byte loads precede length tests, so all tests supply initialized12-byte storage regardless of declaredlength."
+    },
+    {
+      "addr": "0x165a0c",
+      "name": "AmpDetect",
+      "behavior": "Scan words0x1068/6c/70/74/78 in order; first value!=7 emits actualAmpSet(selector1/2/4/5/6,value7); all7 returns."
+    },
+    {
+      "addr": "0x165a4c",
+      "name": "AmpSend",
+      "behavior": "Capture low32 tick before subtype query. Subtype3 reads current volume up to three distinct times: compare capturedglobal, save second value, emit lowbyte third value viaactualAmpSet(7,...). Other subtypes emitAmpSet(7,50) onlywhen lasttick+3000<now withuint32wrap and save capturedtick after callback."
+    },
+    {
+      "addr": "0x165b28",
+      "name": "SendConfigData",
+      "behavior": "Camera/AVM nonzero selects page3, elsepage0x13fc. Save currentpage0x13f8; onchangedprevious0x1400 logpage, resetretry and reloadpage afterlog. Signedretry0x142c<3 increments and fills20bytes withkeys0x21..0x2a andpage-dependent values0/5. SendConfigData receives10key/value pairs. ASM r3 supplies currentpage tolog, missing in Kuna output; reconstructed call includes it."
+    }
+  ],
+  "getters": {
+    "ToyotaRzcGetXdpData": {
+      "address": "0xfe2fc",
+      "cache_priority": [
+        "0x25afe4",
+        "0x25b2c8",
+        "0x25b394"
+      ],
+      "families": [
+        "ToyotaRzc",
+        "ToyotaBnr",
+        "ToyotaTd"
+      ],
+      "record_offsets": [
+        "0x116c",
+        "0x10fc",
+        "0x10fc"
+      ],
+      "size": 7
+    },
+    "ToyotaRzcGetSetData3": {
+      "address": "0xfe3bc",
+      "cache_priority": [
+        "0x25afe4",
+        "0x25b290"
+      ],
+      "families": [
+        "ToyotaRzc",
+        "ToyotaXc"
+      ],
+      "record_offsets": [
+        "0x1173",
+        "0x1174"
+      ],
+      "size": 14
+    },
+    "shared_contract": "Capture selected record pointer before InitDataClass, ignore its return, widen bytes unsigned, preserve field callback order, clear first updatebyte after completion."
+  },
+  "commands": {
+    "ToyotaRzcAirCmd": {
+      "address": "0xfca5c",
+      "signature": "(IIIIII)V",
+      "cache": "0x25afe4",
+      "native_address": "0x165c76",
+      "native_source": "abi/native_commands.cpp",
+      "command": "0xc7",
+      "payload_size": 6,
+      "correction": "Preserve six independent Java int lowbytes including stacked arguments; Kuna aliases arg2 with reused outgoing stackslot. Absent cache is a no-op."
+    }
+  },
+  "validation": {
+    "native_comparisons": 2433024,
+    "getter_comparisons": 98304,
+    "command_comparisons": 196608,
+    "pipeline_comparisons": 786432,
+    "total": 3514368,
+    "pipelines": [
+      "DealXdpData->ToyotaRzcGetXdpData",
+      "DealSet3Info->ToyotaRzcGetSetData3",
+      "DealSet->ToyotaGetSetup",
+      "DealSysInfo->ToyotaGetSysInfo"
+    ],
+    "scope": "Full bounded state, packet, BSS snapshots and ordered callbacks/output compared to original ARM. Actual AmpSet and camera dispatchers used, actual state decoders used for new getters, actual nativeAirCmd emitter. No physical hardware or AndroidVM."
+  },
+  "manifests": [
+    "toyota-rzc-profile.json",
+    "toyota-rzc-getters.json",
+    "toyota-rzc-commands.json"
+  ],
+  "build_dependencies": {
+    "toyota_rzc_profile": [
+      "amplifier",
+      "touch_camera",
+      "base_control",
+      "native_can (CCan::HandleKeyDirect, CCan::GotoWin, CCan::HandleAC)",
+      "media_bridge",
+      "ui_bridge",
+      "common_bridge",
+      "log",
+      "C library memcpy/memcmp and compiler division builtins"
+    ],
+    "toyota_rzc_getters": [
+      "jni_getters"
+    ],
+    "toyota_rzc_commands": [
+      "jni_getters",
+      "native_commands"
+    ]
+  },
+  "limitations": [
+    "Functional comparison is offline within initialized valid buffers and callback contracts. Declared receive lengths do not authorize undersized buffers.",
+    "No unspecified output bytes required canonicalization in this lot; all20configuration bytes and all6AirCmd payloadbytes are initialized.",
+    "No files outside the assigned Toyota Rzc prefixes or central registries modified."
+  ]
+}

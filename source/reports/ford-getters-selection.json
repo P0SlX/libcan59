@@ -1,0 +1,152 @@
+[
+  {
+    "index": "161",
+    "table_vma": "0x253790",
+    "name": "FordGetSyncCnUI",
+    "signature": "(Lcom/lgb/canmodule/CanDataInfo$SyncPhoneTime;Lcom/lgb/canmodule/CanDataInfo$SyncMediaTime;Lcom/lgb/canmodule/CanDataInfo$SyncMenuInfo;Lcom/lgb/canmodule/CanDataInfo$SyncWin;)V",
+    "pointer": "0xd544d",
+    "addr": "0xd544c",
+    "thumb": "True",
+    "symbols": "FordGetSyncCnUI"
+  },
+  {
+    "index": "162",
+    "table_vma": "0x25379c",
+    "name": "FordGetSyncUsUI",
+    "signature": "(Lcom/lgb/canmodule/CanDataInfo$SyncStr;Lcom/lgb/canmodule/CanDataInfo$SyncStr;Lcom/lgb/canmodule/CanDataInfo$SyncStr;)V",
+    "pointer": "0xd5895",
+    "addr": "0xd5894",
+    "thumb": "True",
+    "symbols": "FordGetSyncUsUI"
+  },
+  {
+    "index": "163",
+    "table_vma": "0x2537a8",
+    "name": "FordGetSyncSta",
+    "signature": "(Lcom/lgb/canmodule/CanDataInfo$SyncStatus;)V",
+    "pointer": "0xd59dd",
+    "addr": "0xd59dc",
+    "thumb": "True",
+    "symbols": "FordGetSyncSta"
+  },
+  {
+    "index": "164",
+    "table_vma": "0x2537b4",
+    "name": "FordGetSyncReq",
+    "signature": "(Lcom/lgb/canmodule/CanDataInfo$SyncACReq;)V",
+    "pointer": "0xd5add",
+    "addr": "0xd5adc",
+    "thumb": "True",
+    "symbols": "FordGetSyncReq"
+  },
+  {
+    "index": "165",
+    "table_vma": "0x2537c0",
+    "name": "FordGetSyncVer",
+    "signature": "(Lcom/lgb/canmodule/CanDataInfo$SyncVer;)V",
+    "pointer": "0xd5b59",
+    "addr": "0xd5b58",
+    "thumb": "True",
+    "symbols": "FordGetSyncVer"
+  },
+  {
+    "index": "167",
+    "table_vma": "0x2537d8",
+    "name": "FordGetParkAss",
+    "signature": "(Lcom/lgb/canmodule/CanDataInfo$FordParkAssist;)V",
+    "pointer": "0xd5bfd",
+    "addr": "0xd5bfc",
+    "thumb": "True",
+    "symbols": "FordGetParkAss"
+  },
+  {
+    "index": "168",
+    "table_vma": "0x2537e4",
+    "name": "FordGetForeRadarEx",
+    "signature": "(Lcom/lgb/canmodule/CanDataInfo$FordForeRadarEx;)V",
+    "pointer": "0xd5ca9",
+    "addr": "0xd5ca8",
+    "thumb": "True",
+    "symbols": "FordGetForeRadarEx"
+  },
+  {
+    "index": "169",
+    "table_vma": "0x2537f0",
+    "name": "FordGetRearRadarEx",
+    "signature": "(Lcom/lgb/canmodule/CanDataInfo$FordRearRadarEx;)V",
+    "pointer": "0xd5d6d",
+    "addr": "0xd5d6c",
+    "thumb": "True",
+    "symbols": "FordGetRearRadarEx"
+  },
+  {
+    "index": "170",
+    "table_vma": "0x2537fc",
+    "name": "FordGetLang",
+    "signature": "(Lcom/lgb/canmodule/CanDataInfo$FordCarLang;)V",
+    "pointer": "0xd5e15",
+    "addr": "0xd5e14",
+    "thumb": "True",
+    "symbols": "FordGetLang"
+  },
+  {
+    "index": "171",
+    "table_vma": "0x253808",
+    "name": "FordGetActivePark",
+    "signature": "(Lcom/lgb/canmodule/CanDataInfo$FordActivePark;)V",
+    "pointer": "0xd5eb5",
+    "addr": "0xd5eb4",
+    "thumb": "True",
+    "symbols": "FordGetActivePark"
+  },
+  {
+    "index": "172",
+    "table_vma": "0x253814",
+    "name": "FordGetRearAC",
+    "signature": "(Lcom/lgb/canmodule/CanDataInfo$FordReadAC;)V",
+    "pointer": "0xd5f45",
+    "addr": "0xd5f44",
+    "thumb": "True",
+    "symbols": "FordGetRearAC"
+  },
+  {
+    "index": "173",
+    "table_vma": "0x253820",
+    "name": "FordGetSetup",
+    "signature": "(Lcom/lgb/canmodule/CanDataInfo$FordSet;)V",
+    "pointer": "0xd5fdd",
+    "addr": "0xd5fdc",
+    "thumb": "True",
+    "symbols": "FordGetSetup"
+  },
+  {
+    "index": "175",
+    "table_vma": "0x253838",
+    "name": "FordGetAdt",
+    "signature": "(Lcom/lgb/canmodule/CanDataInfo$FordAdt;)V",
+    "pointer": "0xd63dd",
+    "addr": "0xd63dc",
+    "thumb": "True",
+    "symbols": "FordGetAdt"
+  },
+  {
+    "index": "1250",
+    "table_vma": "0x256a9c",
+    "name": "FordGetCarSet",
+    "signature": "(Lcom/lgb/canmodule/CanDataInfo$FordCarSet2;)V",
+    "pointer": "0xfcab5",
+    "addr": "0xfcab4",
+    "thumb": "True",
+    "symbols": "FordGetCarSet"
+  },
+  {
+    "index": "1251",
+    "table_vma": "0x256aa8",
+    "name": "FordGetCarVedioData",
+    "signature": "(Lcom/lgb/canmodule/CanDataInfo$FordVedioData;)V",
+    "pointer": "0xfcc51",
+    "addr": "0xfcc50",
+    "thumb": "True",
+    "symbols": "FordGetCarVedioData"
+  }
+]

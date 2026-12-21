@@ -1,0 +1,677 @@
+[
+  {
+    "index": "161",
+    "table_vma": "0x253790",
+    "name": "FordGetSyncCnUI",
+    "signature": "(Lcom/lgb/canmodule/CanDataInfo$SyncPhoneTime;Lcom/lgb/canmodule/CanDataInfo$SyncMediaTime;Lcom/lgb/canmodule/CanDataInfo$SyncMenuInfo;Lcom/lgb/canmodule/CanDataInfo$SyncWin;)V",
+    "pointer": "0xd544d",
+    "addr": "0xd544c",
+    "thumb": "True",
+    "symbols": [
+      "FordGetSyncCnUI"
+    ],
+    "return": "void",
+    "arguments": [
+      {
+        "type": "void*",
+        "jni_type": "jobject",
+        "name": "arg0",
+        "signature": "Lcom/lgb/canmodule/CanDataInfo$SyncPhoneTime;"
+      },
+      {
+        "type": "void*",
+        "jni_type": "jobject",
+        "name": "arg1",
+        "signature": "Lcom/lgb/canmodule/CanDataInfo$SyncMediaTime;"
+      },
+      {
+        "type": "void*",
+        "jni_type": "jobject",
+        "name": "arg2",
+        "signature": "Lcom/lgb/canmodule/CanDataInfo$SyncMenuInfo;"
+      },
+      {
+        "type": "void*",
+        "jni_type": "jobject",
+        "name": "arg3",
+        "signature": "Lcom/lgb/canmodule/CanDataInfo$SyncWin;"
+      }
+    ],
+    "source": "abi/ford_getters.cpp",
+    "returncode": 0,
+    "error": null,
+    "output": "evidence/typed-ford-getters/d544c.c",
+    "assertions": "evidence/typed-ford-getters/batch.assertions",
+    "assertions_sha256": "a31f52f0a52f038dc2eaabaf0a9cbe4bbc09440430a9bba85056073fc06bb699",
+    "output_sha256": "4eebfcd52d81ff00c374cc970e6b92386c44955bc47abc7addc5df95370053cf",
+    "json_output": "evidence/typed-ford-getters/batch.json",
+    "json_sha256": "01f0e3db20e574dd13c75951b7e7cd29390f07ca4795531d46345ab00d2d5a43",
+    "caches": [
+      "0x25aeb8",
+      "0x25b024",
+      "0x25b33c"
+    ],
+    "evidence": "evidence/ford-getters.asm",
+    "assembly_corrections": [
+      "Use the shared dataHandler and original nativeCache slot identities; preserve cached pointer selection, scalar/array field order and interleaved update clears."
+    ]
+  },
+  {
+    "index": "162",
+    "table_vma": "0x25379c",
+    "name": "FordGetSyncUsUI",
+    "signature": "(Lcom/lgb/canmodule/CanDataInfo$SyncStr;Lcom/lgb/canmodule/CanDataInfo$SyncStr;Lcom/lgb/canmodule/CanDataInfo$SyncStr;)V",
+    "pointer": "0xd5895",
+    "addr": "0xd5894",
+    "thumb": "True",
+    "symbols": [
+      "FordGetSyncUsUI"
+    ],
+    "return": "void",
+    "arguments": [
+      {
+        "type": "void*",
+        "jni_type": "jobject",
+        "name": "arg0",
+        "signature": "Lcom/lgb/canmodule/CanDataInfo$SyncStr;"
+      },
+      {
+        "type": "void*",
+        "jni_type": "jobject",
+        "name": "arg1",
+        "signature": "Lcom/lgb/canmodule/CanDataInfo$SyncStr;"
+      },
+      {
+        "type": "void*",
+        "jni_type": "jobject",
+        "name": "arg2",
+        "signature": "Lcom/lgb/canmodule/CanDataInfo$SyncStr;"
+      }
+    ],
+    "source": "abi/ford_getters.cpp",
+    "returncode": 0,
+    "error": null,
+    "output": "evidence/typed-ford-getters/d5894.c",
+    "assertions": "evidence/typed-ford-getters/batch.assertions",
+    "assertions_sha256": "a31f52f0a52f038dc2eaabaf0a9cbe4bbc09440430a9bba85056073fc06bb699",
+    "output_sha256": "05bca38d712afa24f8db631d3883505e0bfca4afa67741fc1b6d6c25402ad470",
+    "json_output": "evidence/typed-ford-getters/batch.json",
+    "json_sha256": "01f0e3db20e574dd13c75951b7e7cd29390f07ca4795531d46345ab00d2d5a43",
+    "caches": [
+      "0x25aeb8",
+      "0x25b024",
+      "0x25b33c"
+    ],
+    "evidence": "evidence/ford-getters.asm",
+    "assembly_corrections": [
+      "Use the shared dataHandler and original nativeCache slot identities; preserve cached pointer selection, scalar/array field order and interleaved update clears."
+    ]
+  },
+  {
+    "index": "163",
+    "table_vma": "0x2537a8",
+    "name": "FordGetSyncSta",
+    "signature": "(Lcom/lgb/canmodule/CanDataInfo$SyncStatus;)V",
+    "pointer": "0xd59dd",
+    "addr": "0xd59dc",
+    "thumb": "True",
+    "symbols": [
+      "FordGetSyncSta"
+    ],
+    "return": "void",
+    "arguments": [
+      {
+        "type": "void*",
+        "jni_type": "jobject",
+        "name": "arg0",
+        "signature": "Lcom/lgb/canmodule/CanDataInfo$SyncStatus;"
+      }
+    ],
+    "source": "abi/ford_getters.cpp",
+    "returncode": 0,
+    "error": null,
+    "output": "evidence/typed-ford-getters/d59dc.c",
+    "assertions": "evidence/typed-ford-getters/batch.assertions",
+    "assertions_sha256": "a31f52f0a52f038dc2eaabaf0a9cbe4bbc09440430a9bba85056073fc06bb699",
+    "output_sha256": "f4b23b2a7d302b749a0d7b8a7a549090a320abf6a27e458de5fcfe5d17ab9c01",
+    "json_output": "evidence/typed-ford-getters/batch.json",
+    "json_sha256": "01f0e3db20e574dd13c75951b7e7cd29390f07ca4795531d46345ab00d2d5a43",
+    "caches": [
+      "0x25aeb8",
+      "0x25b024",
+      "0x25b33c"
+    ],
+    "evidence": "evidence/ford-getters.asm",
+    "assembly_corrections": [
+      "Use the shared dataHandler and original nativeCache slot identities; preserve cached pointer selection, scalar/array field order and interleaved update clears."
+    ]
+  },
+  {
+    "index": "164",
+    "table_vma": "0x2537b4",
+    "name": "FordGetSyncReq",
+    "signature": "(Lcom/lgb/canmodule/CanDataInfo$SyncACReq;)V",
+    "pointer": "0xd5add",
+    "addr": "0xd5adc",
+    "thumb": "True",
+    "symbols": [
+      "FordGetSyncReq"
+    ],
+    "return": "void",
+    "arguments": [
+      {
+        "type": "void*",
+        "jni_type": "jobject",
+        "name": "arg0",
+        "signature": "Lcom/lgb/canmodule/CanDataInfo$SyncACReq;"
+      }
+    ],
+    "source": "abi/ford_getters.cpp",
+    "returncode": 0,
+    "error": null,
+    "output": "evidence/typed-ford-getters/d5adc.c",
+    "assertions": "evidence/typed-ford-getters/batch.assertions",
+    "assertions_sha256": "a31f52f0a52f038dc2eaabaf0a9cbe4bbc09440430a9bba85056073fc06bb699",
+    "output_sha256": "1a6a42fb6bd1196c3c31da8371bb66c4fd779c1ef94976e7b30bf2c5e288619a",
+    "json_output": "evidence/typed-ford-getters/batch.json",
+    "json_sha256": "01f0e3db20e574dd13c75951b7e7cd29390f07ca4795531d46345ab00d2d5a43",
+    "caches": [
+      "0x25aeb8",
+      "0x25b024",
+      "0x25b33c"
+    ],
+    "evidence": "evidence/ford-getters.asm",
+    "assembly_corrections": [
+      "Use the shared dataHandler and original nativeCache slot identities; preserve cached pointer selection, scalar/array field order and interleaved update clears."
+    ]
+  },
+  {
+    "index": "165",
+    "table_vma": "0x2537c0",
+    "name": "FordGetSyncVer",
+    "signature": "(Lcom/lgb/canmodule/CanDataInfo$SyncVer;)V",
+    "pointer": "0xd5b59",
+    "addr": "0xd5b58",
+    "thumb": "True",
+    "symbols": [
+      "FordGetSyncVer"
+    ],
+    "return": "void",
+    "arguments": [
+      {
+        "type": "void*",
+        "jni_type": "jobject",
+        "name": "arg0",
+        "signature": "Lcom/lgb/canmodule/CanDataInfo$SyncVer;"
+      }
+    ],
+    "source": "abi/ford_getters.cpp",
+    "returncode": 0,
+    "error": null,
+    "output": "evidence/typed-ford-getters/d5b58.c",
+    "assertions": "evidence/typed-ford-getters/batch.assertions",
+    "assertions_sha256": "a31f52f0a52f038dc2eaabaf0a9cbe4bbc09440430a9bba85056073fc06bb699",
+    "output_sha256": "1e605713a47a39340744d7c67fd75d06082128053123d846640112f0899bf74a",
+    "json_output": "evidence/typed-ford-getters/batch.json",
+    "json_sha256": "01f0e3db20e574dd13c75951b7e7cd29390f07ca4795531d46345ab00d2d5a43",
+    "caches": [
+      "0x25aeb8",
+      "0x25b024",
+      "0x25b33c"
+    ],
+    "evidence": "evidence/ford-getters.asm",
+    "assembly_corrections": [
+      "Use the shared dataHandler and original nativeCache slot identities; preserve cached pointer selection, scalar/array field order and interleaved update clears."
+    ]
+  },
+  {
+    "index": "167",
+    "table_vma": "0x2537d8",
+    "name": "FordGetParkAss",
+    "signature": "(Lcom/lgb/canmodule/CanDataInfo$FordParkAssist;)V",
+    "pointer": "0xd5bfd",
+    "addr": "0xd5bfc",
+    "thumb": "True",
+    "symbols": [
+      "FordGetParkAss"
+    ],
+    "return": "void",
+    "arguments": [
+      {
+        "type": "void*",
+        "jni_type": "jobject",
+        "name": "arg0",
+        "signature": "Lcom/lgb/canmodule/CanDataInfo$FordParkAssist;"
+      }
+    ],
+    "source": "abi/ford_getters.cpp",
+    "returncode": 0,
+    "error": null,
+    "output": "evidence/typed-ford-getters/d5bfc.c",
+    "assertions": "evidence/typed-ford-getters/batch.assertions",
+    "assertions_sha256": "a31f52f0a52f038dc2eaabaf0a9cbe4bbc09440430a9bba85056073fc06bb699",
+    "output_sha256": "f5d7499b93717403997832c364ebc52185cd0c2c033aff899354f3c8b5341ccd",
+    "json_output": "evidence/typed-ford-getters/batch.json",
+    "json_sha256": "01f0e3db20e574dd13c75951b7e7cd29390f07ca4795531d46345ab00d2d5a43",
+    "caches": [
+      "0x25aeb8",
+      "0x25b024",
+      "0x25b2d8",
+      "0x25b33c"
+    ],
+    "evidence": "evidence/ford-getters.asm",
+    "assembly_corrections": [
+      "Use the shared dataHandler and original nativeCache slot identities; preserve cached pointer selection, scalar/array field order and interleaved update clears."
+    ]
+  },
+  {
+    "index": "168",
+    "table_vma": "0x2537e4",
+    "name": "FordGetForeRadarEx",
+    "signature": "(Lcom/lgb/canmodule/CanDataInfo$FordForeRadarEx;)V",
+    "pointer": "0xd5ca9",
+    "addr": "0xd5ca8",
+    "thumb": "True",
+    "symbols": [
+      "FordGetForeRadarEx"
+    ],
+    "return": "void",
+    "arguments": [
+      {
+        "type": "void*",
+        "jni_type": "jobject",
+        "name": "arg0",
+        "signature": "Lcom/lgb/canmodule/CanDataInfo$FordForeRadarEx;"
+      }
+    ],
+    "source": "abi/ford_getters.cpp",
+    "returncode": 0,
+    "error": null,
+    "output": "evidence/typed-ford-getters/d5ca8.c",
+    "assertions": "evidence/typed-ford-getters/batch.assertions",
+    "assertions_sha256": "a31f52f0a52f038dc2eaabaf0a9cbe4bbc09440430a9bba85056073fc06bb699",
+    "output_sha256": "d3734d24452142986c0ca78075fef0453953c1d81ae2491be82f7aa8302c55e6",
+    "json_output": "evidence/typed-ford-getters/batch.json",
+    "json_sha256": "01f0e3db20e574dd13c75951b7e7cd29390f07ca4795531d46345ab00d2d5a43",
+    "caches": [
+      "0x25aeb8",
+      "0x25b024",
+      "0x25b2d8",
+      "0x25b33c"
+    ],
+    "evidence": "evidence/ford-getters.asm",
+    "assembly_corrections": [
+      "Use the shared dataHandler and original nativeCache slot identities; preserve cached pointer selection, scalar/array field order and interleaved update clears."
+    ]
+  },
+  {
+    "index": "169",
+    "table_vma": "0x2537f0",
+    "name": "FordGetRearRadarEx",
+    "signature": "(Lcom/lgb/canmodule/CanDataInfo$FordRearRadarEx;)V",
+    "pointer": "0xd5d6d",
+    "addr": "0xd5d6c",
+    "thumb": "True",
+    "symbols": [
+      "FordGetRearRadarEx"
+    ],
+    "return": "void",
+    "arguments": [
+      {
+        "type": "void*",
+        "jni_type": "jobject",
+        "name": "arg0",
+        "signature": "Lcom/lgb/canmodule/CanDataInfo$FordRearRadarEx;"
+      }
+    ],
+    "source": "abi/ford_getters.cpp",
+    "returncode": 0,
+    "error": null,
+    "output": "evidence/typed-ford-getters/d5d6c.c",
+    "assertions": "evidence/typed-ford-getters/batch.assertions",
+    "assertions_sha256": "a31f52f0a52f038dc2eaabaf0a9cbe4bbc09440430a9bba85056073fc06bb699",
+    "output_sha256": "7f4af73651874e55e64e99422c37fd0591964d0607a1dcd49ae68cdd6c90fdda",
+    "json_output": "evidence/typed-ford-getters/batch.json",
+    "json_sha256": "01f0e3db20e574dd13c75951b7e7cd29390f07ca4795531d46345ab00d2d5a43",
+    "caches": [
+      "0x25aeb8",
+      "0x25b024"
+    ],
+    "evidence": "evidence/ford-getters.asm",
+    "assembly_corrections": [
+      "Use the shared dataHandler and original nativeCache slot identities; preserve cached pointer selection, scalar/array field order and interleaved update clears."
+    ]
+  },
+  {
+    "index": "170",
+    "table_vma": "0x2537fc",
+    "name": "FordGetLang",
+    "signature": "(Lcom/lgb/canmodule/CanDataInfo$FordCarLang;)V",
+    "pointer": "0xd5e15",
+    "addr": "0xd5e14",
+    "thumb": "True",
+    "symbols": [
+      "FordGetLang"
+    ],
+    "return": "void",
+    "arguments": [
+      {
+        "type": "void*",
+        "jni_type": "jobject",
+        "name": "arg0",
+        "signature": "Lcom/lgb/canmodule/CanDataInfo$FordCarLang;"
+      }
+    ],
+    "source": "abi/ford_getters.cpp",
+    "returncode": 0,
+    "error": null,
+    "output": "evidence/typed-ford-getters/d5e14.c",
+    "assertions": "evidence/typed-ford-getters/batch.assertions",
+    "assertions_sha256": "a31f52f0a52f038dc2eaabaf0a9cbe4bbc09440430a9bba85056073fc06bb699",
+    "output_sha256": "f424d0b10c383af11476e2924969801dd26f39dad8c7d9151ad9433bffe31534",
+    "json_output": "evidence/typed-ford-getters/batch.json",
+    "json_sha256": "01f0e3db20e574dd13c75951b7e7cd29390f07ca4795531d46345ab00d2d5a43",
+    "caches": [
+      "0x25aeb8",
+      "0x25b024",
+      "0x25b2d8",
+      "0x25b33c"
+    ],
+    "evidence": "evidence/ford-getters.asm",
+    "assembly_corrections": [
+      "Use the shared dataHandler and original nativeCache slot identities; preserve cached pointer selection, scalar/array field order and interleaved update clears."
+    ]
+  },
+  {
+    "index": "171",
+    "table_vma": "0x253808",
+    "name": "FordGetActivePark",
+    "signature": "(Lcom/lgb/canmodule/CanDataInfo$FordActivePark;)V",
+    "pointer": "0xd5eb5",
+    "addr": "0xd5eb4",
+    "thumb": "True",
+    "symbols": [
+      "FordGetActivePark"
+    ],
+    "return": "void",
+    "arguments": [
+      {
+        "type": "void*",
+        "jni_type": "jobject",
+        "name": "arg0",
+        "signature": "Lcom/lgb/canmodule/CanDataInfo$FordActivePark;"
+      }
+    ],
+    "source": "abi/ford_getters.cpp",
+    "returncode": 0,
+    "error": null,
+    "output": "evidence/typed-ford-getters/d5eb4.c",
+    "assertions": "evidence/typed-ford-getters/batch.assertions",
+    "assertions_sha256": "a31f52f0a52f038dc2eaabaf0a9cbe4bbc09440430a9bba85056073fc06bb699",
+    "output_sha256": "3d1069272030d8d8e078622d71910bbfb8ae002b09a98c05ac7c61c5bf85dea0",
+    "json_output": "evidence/typed-ford-getters/batch.json",
+    "json_sha256": "01f0e3db20e574dd13c75951b7e7cd29390f07ca4795531d46345ab00d2d5a43",
+    "caches": [
+      "0x25aeb8",
+      "0x25b024",
+      "0x25b33c"
+    ],
+    "evidence": "evidence/ford-getters.asm",
+    "assembly_corrections": [
+      "Use the shared dataHandler and original nativeCache slot identities; preserve cached pointer selection, scalar/array field order and interleaved update clears."
+    ]
+  },
+  {
+    "index": "172",
+    "table_vma": "0x253814",
+    "name": "FordGetRearAC",
+    "signature": "(Lcom/lgb/canmodule/CanDataInfo$FordReadAC;)V",
+    "pointer": "0xd5f45",
+    "addr": "0xd5f44",
+    "thumb": "True",
+    "symbols": [
+      "FordGetRearAC"
+    ],
+    "return": "void",
+    "arguments": [
+      {
+        "type": "void*",
+        "jni_type": "jobject",
+        "name": "arg0",
+        "signature": "Lcom/lgb/canmodule/CanDataInfo$FordReadAC;"
+      }
+    ],
+    "source": "abi/ford_getters.cpp",
+    "returncode": 0,
+    "error": null,
+    "output": "evidence/typed-ford-getters/d5f44.c",
+    "assertions": "evidence/typed-ford-getters/batch.assertions",
+    "assertions_sha256": "a31f52f0a52f038dc2eaabaf0a9cbe4bbc09440430a9bba85056073fc06bb699",
+    "output_sha256": "56a14096833c02ac3ce5256ffc419420c0565d20e0954ac38ef6e986a6bcabbd",
+    "json_output": "evidence/typed-ford-getters/batch.json",
+    "json_sha256": "01f0e3db20e574dd13c75951b7e7cd29390f07ca4795531d46345ab00d2d5a43",
+    "caches": [
+      "0x25aeb8",
+      "0x25b024"
+    ],
+    "evidence": "evidence/ford-getters.asm",
+    "assembly_corrections": [
+      "Use the shared dataHandler and original nativeCache slot identities; preserve cached pointer selection, scalar/array field order and interleaved update clears."
+    ]
+  },
+  {
+    "index": "173",
+    "table_vma": "0x253820",
+    "name": "FordGetSetup",
+    "signature": "(Lcom/lgb/canmodule/CanDataInfo$FordSet;)V",
+    "pointer": "0xd5fdd",
+    "addr": "0xd5fdc",
+    "thumb": "True",
+    "symbols": [
+      "FordGetSetup"
+    ],
+    "return": "void",
+    "arguments": [
+      {
+        "type": "void*",
+        "jni_type": "jobject",
+        "name": "arg0",
+        "signature": "Lcom/lgb/canmodule/CanDataInfo$FordSet;"
+      }
+    ],
+    "source": "abi/ford_getters.cpp",
+    "returncode": 0,
+    "error": null,
+    "output": "evidence/typed-ford-getters/d5fdc.c",
+    "assertions": "evidence/typed-ford-getters/batch.assertions",
+    "assertions_sha256": "a31f52f0a52f038dc2eaabaf0a9cbe4bbc09440430a9bba85056073fc06bb699",
+    "output_sha256": "5370086f0243d053e5a373f572b412e7928c8cfe3b05e698c39a9817872a90ae",
+    "json_output": "evidence/typed-ford-getters/batch.json",
+    "json_sha256": "01f0e3db20e574dd13c75951b7e7cd29390f07ca4795531d46345ab00d2d5a43",
+    "caches": [
+      "0x25aeb8",
+      "0x25b024",
+      "0x25b2d8",
+      "0x25b33c"
+    ],
+    "evidence": "evidence/ford-getters.asm",
+    "assembly_corrections": [
+      "Use the shared dataHandler and original nativeCache slot identities; preserve cached pointer selection, scalar/array field order and interleaved update clears."
+    ]
+  },
+  {
+    "index": "175",
+    "table_vma": "0x253838",
+    "name": "FordGetAdt",
+    "signature": "(Lcom/lgb/canmodule/CanDataInfo$FordAdt;)V",
+    "pointer": "0xd63dd",
+    "addr": "0xd63dc",
+    "thumb": "True",
+    "symbols": [
+      "FordGetAdt"
+    ],
+    "return": "void",
+    "arguments": [
+      {
+        "type": "void*",
+        "jni_type": "jobject",
+        "name": "arg0",
+        "signature": "Lcom/lgb/canmodule/CanDataInfo$FordAdt;"
+      }
+    ],
+    "source": "abi/ford_getters.cpp",
+    "returncode": 0,
+    "error": null,
+    "output": "evidence/typed-ford-getters/d63dc.c",
+    "assertions": "evidence/typed-ford-getters/batch.assertions",
+    "assertions_sha256": "a31f52f0a52f038dc2eaabaf0a9cbe4bbc09440430a9bba85056073fc06bb699",
+    "output_sha256": "24cf5766b7704807aedb05d9534572a4b7c337effe256c0d989a4598b9e04035",
+    "json_output": "evidence/typed-ford-getters/batch.json",
+    "json_sha256": "01f0e3db20e574dd13c75951b7e7cd29390f07ca4795531d46345ab00d2d5a43",
+    "caches": [
+      "0x25aeb8",
+      "0x25b024"
+    ],
+    "evidence": "evidence/ford-getters.asm",
+    "assembly_corrections": [
+      "Use the shared dataHandler and original nativeCache slot identities; preserve cached pointer selection, scalar/array field order and interleaved update clears."
+    ]
+  },
+  {
+    "index": "1250",
+    "table_vma": "0x256a9c",
+    "name": "FordGetCarSet",
+    "signature": "(Lcom/lgb/canmodule/CanDataInfo$FordCarSet2;)V",
+    "pointer": "0xfcab5",
+    "addr": "0xfcab4",
+    "thumb": "True",
+    "symbols": [
+      "FordGetCarSet"
+    ],
+    "return": "void",
+    "arguments": [
+      {
+        "type": "void*",
+        "jni_type": "jobject",
+        "name": "arg0",
+        "signature": "Lcom/lgb/canmodule/CanDataInfo$FordCarSet2;"
+      }
+    ],
+    "source": "abi/ford_getters.cpp",
+    "returncode": 0,
+    "error": null,
+    "output": "evidence/typed-ford-getters/fcab4.c",
+    "assertions": "evidence/typed-ford-getters/batch.assertions",
+    "assertions_sha256": "a31f52f0a52f038dc2eaabaf0a9cbe4bbc09440430a9bba85056073fc06bb699",
+    "output_sha256": "8c6568558bc907f37c3e024c04324dfcb5f1dd767d1fd85946f8dcb177765fa5",
+    "json_output": "evidence/typed-ford-getters/batch.json",
+    "json_sha256": "01f0e3db20e574dd13c75951b7e7cd29390f07ca4795531d46345ab00d2d5a43",
+    "caches": [
+      "0x25aeb8",
+      "0x25b2d8"
+    ],
+    "evidence": "evidence/ford-getters.asm",
+    "assembly_corrections": [
+      "Use the shared dataHandler and original nativeCache slot identities; preserve cached pointer selection, scalar/array field order and interleaved update clears."
+    ]
+  },
+  {
+    "index": "1251",
+    "table_vma": "0x256aa8",
+    "name": "FordGetCarVedioData",
+    "signature": "(Lcom/lgb/canmodule/CanDataInfo$FordVedioData;)V",
+    "pointer": "0xfcc51",
+    "addr": "0xfcc50",
+    "thumb": "True",
+    "symbols": [
+      "FordGetCarVedioData"
+    ],
+    "return": "void",
+    "arguments": [
+      {
+        "type": "void*",
+        "jni_type": "jobject",
+        "name": "arg0",
+        "signature": "Lcom/lgb/canmodule/CanDataInfo$FordVedioData;"
+      }
+    ],
+    "source": "abi/ford_getters.cpp",
+    "returncode": 0,
+    "error": null,
+    "output": "evidence/typed-ford-getters/fcc50.c",
+    "assertions": "evidence/typed-ford-getters/batch.assertions",
+    "assertions_sha256": "a31f52f0a52f038dc2eaabaf0a9cbe4bbc09440430a9bba85056073fc06bb699",
+    "output_sha256": "125a4fd913b8a6b9b9c717d638d7797fe49b1f0e0a2eaf1cd3e589b7a2f06387",
+    "json_output": "evidence/typed-ford-getters/batch.json",
+    "json_sha256": "01f0e3db20e574dd13c75951b7e7cd29390f07ca4795531d46345ab00d2d5a43",
+    "caches": [
+      "0x25aeb8"
+    ],
+    "evidence": "evidence/ford-getters.asm",
+    "assembly_corrections": [
+      "Use the shared dataHandler and original nativeCache slot identities; preserve cached pointer selection, scalar/array field order and interleaved update clears."
+    ]
+  },
+  {
+    "addr": "0xcaae0",
+    "name": "fordSyncMenuItem",
+    "signature": "(Ljava/lang/Object;Ljava/lang/Object;)V",
+    "return": "void",
+    "arguments": [
+      {
+        "type": "void*",
+        "jni_type": "jobject",
+        "name": "arg0",
+        "signature": "Ljava/lang/Object;"
+      }
+    ],
+    "source": "abi/ford_getters.cpp",
+    "returncode": 0,
+    "error": null,
+    "output": "evidence/typed-ford-getters/caae0.c",
+    "assertions": "evidence/typed-ford-getters/batch.assertions",
+    "assertions_sha256": "a31f52f0a52f038dc2eaabaf0a9cbe4bbc09440430a9bba85056073fc06bb699",
+    "output_sha256": "506027d50de1ce18d7b3c65f3a4db283af926db3e9928125f3c7f3ac7e5f1230",
+    "json_output": "evidence/typed-ford-getters/batch.json",
+    "json_sha256": "01f0e3db20e574dd13c75951b7e7cd29390f07ca4795531d46345ab00d2d5a43",
+    "symbols": [
+      "fordSyncMenuItem"
+    ],
+    "caches": [],
+    "evidence": "evidence/ford-getters.asm",
+    "assembly_corrections": [
+      "Use the shared dataHandler and original nativeCache slot identities; preserve cached pointer selection, scalar/array field order and interleaved update clears."
+    ]
+  },
+  {
+    "addr": "0xcaa0c",
+    "name": "fordSyncMenuItemWrite",
+    "signature": "(Ljava/lang/Object;Ljava/lang/Object;)V",
+    "return": "void",
+    "arguments": [
+      {
+        "type": "void*",
+        "jni_type": "jobject",
+        "name": "arg0",
+        "signature": "Ljava/lang/Object;"
+      }
+    ],
+    "source": "abi/ford_getters.cpp",
+    "returncode": 0,
+    "error": null,
+    "output": "evidence/typed-ford-getters/caa0c.c",
+    "assertions": "evidence/typed-ford-getters/batch.assertions",
+    "assertions_sha256": "a31f52f0a52f038dc2eaabaf0a9cbe4bbc09440430a9bba85056073fc06bb699",
+    "output_sha256": "111d0810b485558bca0c34be96a9feb0e48b09d08ac9d35d4eee7728897c6c60",
+    "json_output": "evidence/typed-ford-getters/batch.json",
+    "json_sha256": "01f0e3db20e574dd13c75951b7e7cd29390f07ca4795531d46345ab00d2d5a43",
+    "symbols": [
+      "fordSyncMenuItemWrite"
+    ],
+    "caches": [],
+    "evidence": "evidence/ford-getters.asm",
+    "assembly_corrections": [
+      "Use the shared dataHandler and original nativeCache slot identities; preserve cached pointer selection, scalar/array field order and interleaved update clears."
+    ]
+  }
+]

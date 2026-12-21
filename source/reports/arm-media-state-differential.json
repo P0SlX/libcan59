@@ -1,0 +1,508 @@
+{
+  "functions": 21,
+  "trials_per_function": 40960,
+  "comparisons": 860160,
+  "recording_dependencies": 57,
+  "reference_call_sites": 220,
+  "returncode": 0,
+  "stdout": "PASS: multimedia global state, full objects, ordered dependencies and transmitted bytes match original ARM\n",
+  "stderr": "",
+  "scope": "All 256 UI mode values, 32 state configurations and five successive calls; the six or seven defined radio band codes for each profile, bounded FM/AM frequencies, presets zero through six, tracks one through 999 and valid time fields. Sixty global variables are initialized from the ELF or boundary states and compared byte-for-byte after each call, including the signed GM startup counter, retained phone states, volume and mute, timers and shared g_PowerOff. Volume display, mute and camera flags vary independently. Bluetooth phone strings contain zero through twelve decimal digits, extended to 39 for C200 to exercise the 15/16 encoding boundary and 30-byte clamp; power states cover zero through four. The Peugeot status provider fills all five bytes of its output, with stable values across repeats to exercise cached-status and source-packet branches. OldFiesta startup counts include signed boundaries and retry counts zero through 255, with virtual Start recorded. Compare full objects with guards, defined return values, ordered dependency calls and every transmitted byte. Typed doubles provide radio/media/Bluetooth/date data and can mutate the object and outgoing payload. Clock values advance and include uint32 wraparound. The formatter records exact strings and integer/IEEE-754 arguments, then supplies deterministic decimal text with the requested width/precision; this checks caller behavior and packet layout, not libc decimal-rounding equivalence. Honda ID3 callback absent/failure/success and three 130-byte metadata slices share one 390-byte cache. iPod numerator/denominator boundary fields and time data are initialized by typed doubles. Peugeot 3008 exercises independent EQ bytes, signed Bluetooth duration arithmetic, name/phone lengths around 18/20 byte limits and all UI modes; its mode switch and media-status flags vary independently. Original sender instructions execute unchanged; direct dependency call sites and virtual table entries are routed to the same recording doubles.",
+  "global_variables": [
+    {
+      "addr": "0x25ad98",
+      "type": "uint32_t",
+      "size": 4,
+      "initial": 4294967295,
+      "symbol": "mediaState_25ad98",
+      "external": false
+    },
+    {
+      "addr": "0x25ad9c",
+      "type": "uint32_t",
+      "size": 4,
+      "initial": 4294967295,
+      "symbol": "mediaState_25ad9c",
+      "external": false
+    },
+    {
+      "addr": "0x25adc8",
+      "type": "uint8_t",
+      "size": 1,
+      "initial": 255,
+      "symbol": "mediaState_25adc8",
+      "external": false
+    },
+    {
+      "addr": "0x25adc9",
+      "type": "uint8_t",
+      "size": 1,
+      "initial": 255,
+      "symbol": "mediaState_25adc9",
+      "external": false
+    },
+    {
+      "addr": "0x25bbb8",
+      "type": "int32_t",
+      "size": 4,
+      "initial": 0,
+      "symbol": "mediaState_25bbb8",
+      "external": false
+    },
+    {
+      "addr": "0x25add0",
+      "type": "uint32_t",
+      "size": 4,
+      "initial": 4294967295,
+      "symbol": "mediaState_25add0",
+      "external": false
+    },
+    {
+      "addr": "0x25add4",
+      "type": "uint32_t",
+      "size": 4,
+      "initial": 4294967295,
+      "symbol": "mediaState_25add4",
+      "external": false
+    },
+    {
+      "addr": "0x25bbc8",
+      "type": "uint32_t",
+      "size": 4,
+      "initial": 0,
+      "symbol": "mediaState_25bbc8",
+      "external": false
+    },
+    {
+      "addr": "0x25bbd0",
+      "type": "uint32_t",
+      "size": 4,
+      "initial": 0,
+      "symbol": "mediaState_25bbd0",
+      "external": false
+    },
+    {
+      "addr": "0x25ae08",
+      "type": "uint8_t",
+      "size": 1,
+      "initial": 255,
+      "symbol": "mediaState_25ae08",
+      "external": false
+    },
+    {
+      "addr": "0x25ae28",
+      "type": "uint8_t",
+      "size": 1,
+      "initial": 255,
+      "symbol": "mediaState_25ae28",
+      "external": false
+    },
+    {
+      "addr": "0x25c12c",
+      "type": "uint32_t",
+      "size": 4,
+      "initial": 0,
+      "symbol": "mediaState_25c12c",
+      "external": false
+    },
+    {
+      "addr": "0x25ae00",
+      "type": "uint32_t",
+      "size": 4,
+      "initial": 4294967295,
+      "symbol": "mediaState_25ae00",
+      "external": false
+    },
+    {
+      "addr": "0x25ae04",
+      "type": "uint32_t",
+      "size": 4,
+      "initial": 4294967295,
+      "symbol": "mediaState_25ae04",
+      "external": false
+    },
+    {
+      "addr": "0x25ae64",
+      "type": "uint32_t",
+      "size": 4,
+      "initial": 255,
+      "symbol": "mediaState_25ae64",
+      "external": false
+    },
+    {
+      "addr": "0x25c0ec",
+      "type": "uint32_t",
+      "size": 4,
+      "initial": 0,
+      "symbol": "mediaState_25c0ec",
+      "external": false
+    },
+    {
+      "addr": "0x25bf64",
+      "type": "uint32_t",
+      "size": 4,
+      "initial": 0,
+      "symbol": "mediaState_25bf64",
+      "external": false
+    },
+    {
+      "addr": "0x25adc0",
+      "type": "uint32_t",
+      "size": 4,
+      "initial": 4294967295,
+      "symbol": "mediaState_25adc0",
+      "external": false
+    },
+    {
+      "addr": "0x25adc4",
+      "type": "uint32_t",
+      "size": 4,
+      "initial": 4294967295,
+      "symbol": "mediaState_25adc4",
+      "external": false
+    },
+    {
+      "addr": "0x25ae2c",
+      "type": "uint32_t",
+      "size": 4,
+      "initial": 4294967295,
+      "symbol": "mediaState_25ae2c",
+      "external": false
+    },
+    {
+      "addr": "0x25ae30",
+      "type": "uint32_t",
+      "size": 4,
+      "initial": 4294967295,
+      "symbol": "mediaState_25ae30",
+      "external": false
+    },
+    {
+      "addr": "0x25ae50",
+      "type": "uint32_t",
+      "size": 4,
+      "initial": 4294967295,
+      "symbol": "mediaState_25ae50",
+      "external": false
+    },
+    {
+      "addr": "0x25ae54",
+      "type": "uint32_t",
+      "size": 4,
+      "initial": 4294967295,
+      "symbol": "mediaState_25ae54",
+      "external": false
+    },
+    {
+      "addr": "0x25ae35",
+      "type": "uint8_t",
+      "size": 1,
+      "initial": 255,
+      "symbol": "mediaState_25ae35",
+      "external": false
+    },
+    {
+      "addr": "0x25bbb4",
+      "type": "uint8_t",
+      "size": 1,
+      "initial": 0,
+      "symbol": "mediaState_25bbb4",
+      "external": false
+    },
+    {
+      "addr": "0x25bed0",
+      "type": "uint8_t",
+      "size": 1,
+      "initial": 0,
+      "symbol": "mediaState_25bed0",
+      "external": false
+    },
+    {
+      "addr": "0x25c04c",
+      "type": "uint8_t",
+      "size": 1,
+      "initial": 0,
+      "symbol": "mediaState_25c04c",
+      "external": false
+    },
+    {
+      "addr": "0x25add8",
+      "type": "uint8_t",
+      "size": 1,
+      "initial": 255,
+      "symbol": "mediaState_25add8",
+      "external": false
+    },
+    {
+      "addr": "0x25adfc",
+      "type": "uint32_t",
+      "size": 4,
+      "initial": 4294967295,
+      "symbol": "mediaState_25adfc",
+      "external": false
+    },
+    {
+      "addr": "0x25bc08",
+      "type": "int32_t",
+      "size": 4,
+      "initial": 0,
+      "symbol": "mediaState_25bc08",
+      "external": false
+    },
+    {
+      "addr": "0x25adf2",
+      "type": "uint8_t",
+      "size": 1,
+      "initial": 255,
+      "symbol": "mediaState_25adf2",
+      "external": false
+    },
+    {
+      "addr": "0x25adf3",
+      "type": "uint8_t",
+      "size": 1,
+      "initial": 255,
+      "symbol": "mediaState_25adf3",
+      "external": false
+    },
+    {
+      "addr": "0x25bc24",
+      "type": "int32_t",
+      "size": 4,
+      "initial": 0,
+      "symbol": "mediaState_25bc24",
+      "external": false
+    },
+    {
+      "addr": "0x25c084",
+      "type": "int32_t",
+      "size": 4,
+      "initial": 0,
+      "symbol": "mediaState_25c084",
+      "external": false
+    },
+    {
+      "addr": "0x25bc20",
+      "type": "uint8_t",
+      "size": 1,
+      "initial": 0,
+      "symbol": "mediaState_25bc20",
+      "external": false
+    },
+    {
+      "addr": "0x25bc28",
+      "type": "uint8_t",
+      "size": 1,
+      "initial": 0,
+      "symbol": "mediaState_25bc28",
+      "external": false
+    },
+    {
+      "addr": "0x25bc5d",
+      "type": "uint8_t",
+      "size": 1,
+      "initial": 0,
+      "symbol": "mediaState_25bc5d",
+      "external": false
+    },
+    {
+      "addr": "0x25c080",
+      "type": "uint8_t",
+      "size": 1,
+      "initial": 0,
+      "symbol": "mediaState_25c080",
+      "external": false
+    },
+    {
+      "addr": "0x25c088",
+      "type": "uint8_t",
+      "size": 1,
+      "initial": 0,
+      "symbol": "mediaState_25c088",
+      "external": false
+    },
+    {
+      "addr": "0x25c0bd",
+      "type": "uint8_t",
+      "size": 1,
+      "initial": 0,
+      "symbol": "mediaState_25c0bd",
+      "external": false
+    },
+    {
+      "addr": "0x25bc29",
+      "type": "uint8_t",
+      "size": 20,
+      "initial": 0,
+      "symbol": "mediaState_25bc29",
+      "external": false
+    },
+    {
+      "addr": "0x25bc3d",
+      "type": "uint8_t",
+      "size": 32,
+      "initial": 0,
+      "symbol": "mediaState_25bc3d",
+      "external": false
+    },
+    {
+      "addr": "0x25c089",
+      "type": "uint8_t",
+      "size": 20,
+      "initial": 0,
+      "symbol": "mediaState_25c089",
+      "external": false
+    },
+    {
+      "addr": "0x25c09d",
+      "type": "uint8_t",
+      "size": 32,
+      "initial": 0,
+      "symbol": "mediaState_25c09d",
+      "external": false
+    },
+    {
+      "addr": "0x25ada0",
+      "type": "uint32_t",
+      "size": 4,
+      "initial": 4294967295,
+      "symbol": "mediaState_25ada0",
+      "external": false
+    },
+    {
+      "addr": "0x25ada4",
+      "type": "uint32_t",
+      "size": 4,
+      "initial": 4294967295,
+      "symbol": "mediaState_25ada4",
+      "external": false
+    },
+    {
+      "addr": "0x25ada8",
+      "type": "uint32_t",
+      "size": 4,
+      "initial": 4294967295,
+      "symbol": "mediaState_25ada8",
+      "external": false
+    },
+    {
+      "addr": "0x25adac",
+      "type": "uint32_t",
+      "size": 4,
+      "initial": 4294967295,
+      "symbol": "mediaState_25adac",
+      "external": false
+    },
+    {
+      "addr": "0x25ba24",
+      "type": "uint32_t",
+      "size": 4,
+      "initial": 0,
+      "symbol": "mediaState_25ba24",
+      "external": false
+    },
+    {
+      "addr": "0x25ba28",
+      "type": "uint32_t",
+      "size": 4,
+      "initial": 0,
+      "symbol": "mediaState_25ba28",
+      "external": false
+    },
+    {
+      "addr": "0x25adb0",
+      "type": "uint8_t",
+      "size": 1,
+      "initial": 255,
+      "symbol": "mediaState_25adb0",
+      "external": false
+    },
+    {
+      "addr": "0x25adec",
+      "type": "uint8_t",
+      "size": 1,
+      "initial": 255,
+      "symbol": "mediaState_25adec",
+      "external": false
+    },
+    {
+      "addr": "0x25aded",
+      "type": "uint8_t",
+      "size": 1,
+      "initial": 255,
+      "symbol": "mediaState_25aded",
+      "external": false
+    },
+    {
+      "addr": "0x25adee",
+      "type": "uint8_t",
+      "size": 1,
+      "initial": 255,
+      "symbol": "mediaState_25adee",
+      "external": false
+    },
+    {
+      "addr": "0x25adef",
+      "type": "uint8_t",
+      "size": 1,
+      "initial": 255,
+      "symbol": "mediaState_25adef",
+      "external": false
+    },
+    {
+      "addr": "0x25adf0",
+      "type": "uint8_t",
+      "size": 1,
+      "initial": 1,
+      "symbol": "mediaState_25adf0",
+      "external": false
+    },
+    {
+      "addr": "0x25adf1",
+      "type": "uint8_t",
+      "size": 1,
+      "initial": 1,
+      "symbol": "mediaState_25adf1",
+      "external": false
+    },
+    {
+      "addr": "0x25ba2c",
+      "type": "uint8_t",
+      "size": 390,
+      "initial": 0,
+      "symbol": "mediaState_25ba2c",
+      "external": false
+    },
+    {
+      "addr": "0x25bbf8",
+      "type": "uint8_t",
+      "size": 6,
+      "initial": 0,
+      "symbol": "mediaState_25bbf8",
+      "external": false
+    },
+    {
+      "addr": "0x25bbcc",
+      "type": "uint8_t",
+      "size": 1,
+      "initial": 0,
+      "symbol": "g_PowerOff",
+      "external": true,
+      "owner": "abi/profile_lifecycle.cpp"
+    }
+  ],
+  "source_sha256": {
+    "../libcan59.so": "2b2b7f57833299ce909706a4e23549bcfe0f1d106ef3204243a0fc4098e45a84",
+    "../reverse-engineering/recovered/index.json": "7852b78f9e76af7d9d7b2dcdf6b82eb92a8d782e9da8106342f30c7caeda02ac",
+    "../reverse-engineering/scripts/inventory.py": "3e0d6f0f5af8b921d15ee902aed0e13ceb7c4ff3965ee3f6407729552b6c0240",
+    "abi/media_state.cpp": "1b27b4d02537f033be28d463b5f02710ea379bdd3ced8a71adb6ebf6fd58cfa8",
+    "include/can59/abi/MediaState.hpp": "c94d2c45c99de7d100221e33fadf8ad5c310b6db43f5882e0f73d982ed70f663",
+    "reports/media-state-dependencies.json": "eeebd2fdfccbcfc52e663b783e27bbfdc279395658b52b343428e1cf5dbee25b",
+    "reports/media-state-globals.json": "bef5abe9e1fc807a5532e76660ab7c0be814719c075da17e70322c0933cabcb8",
+    "reports/media-state.json": "82099f17dcea855bc390ab7ea6ea25c7e9525160d4ad15e8425be446666bcbe4",
+    "tests/support/legacy_symbols.hpp": "122fbb4a0acb8908e20ddf59b02134c6052b84bb9962091f1faf5e5e34926f76",
+    "tools/test_media_state_arm.py": "da88d22000c78eaa6c13cdf028570373dc803afc9d2c98dfe80c5612984b34af",
+    "tools/test_provenance.py": "a3f50e9681685ddcbec00b70afe27d0838b5a59346caf37f287c621e5e9a9ebb",
+    "tools/toolchain.py": "ea525fa4ab4b06c3fc3c2c41c3f3ca70de20e403104288cc658a43c309c50120"
+  }
+}

@@ -1,0 +1,633 @@
+[
+  {
+    "addr": "0x120128",
+    "name": "CCanToyota::SendNaviInfo",
+    "symbols": [
+      "_ZN10CCanToyota12SendNaviInfoEv"
+    ],
+    "source": "abi/navigation_senders.cpp",
+    "return": "unsigned int",
+    "types": [
+      "void*"
+    ],
+    "output": "evidence/typed-navigation-senders/120128.c",
+    "output_sha256": "78f1db5e24999f3999ab47a6f599f7b1be27f7309e86d5f871c7e361c1ca8469",
+    "assertions": "evidence/typed-navigation-senders/batch.assertions",
+    "assertions_sha256": "75f43dc3b4a9ccc6af8fa0da32017afebcc8b4dc9240f55142efff67f8e792d3",
+    "json_evidence": "evidence/typed-navigation-senders/batch.json",
+    "json_evidence_sha256": "4c460617ead9c393f67e43b9b420ee0646e184220a6f90e7491804dfc3105b76",
+    "evidence": "evidence/navigation-senders.asm",
+    "assembly_corrections": [
+      "Restore the integer formatting argument in R2, loaded from this+8c4, on the <=1000 metre branch.",
+      "Recreate contiguous scratch storage using original offsets; initialize unused padding so partial-word updates do not read indeterminate bits. Payload bytes follow the original explicit stores.",
+      "Use int8_t for recovered signed-byte arithmetic/branches (LDRSB/SXTB); byte stores retain the same low eight bits."
+    ],
+    "dependencies": [
+      "_Z12GetTickCountv",
+      "_Z15Can_GetNaviInfoR12Can_NaviInfo"
+    ]
+  },
+  {
+    "addr": "0x120310",
+    "name": "CCanToyota::SendNaviNameInfo",
+    "symbols": [
+      "_ZN10CCanToyota16SendNaviNameInfoEv"
+    ],
+    "source": "abi/navigation_senders.cpp",
+    "return": "unsigned int",
+    "types": [
+      "void*"
+    ],
+    "output": "evidence/typed-navigation-senders/120310.c",
+    "output_sha256": "0bdc6384090f8fe439f43bf8b90f0e150679e4bee18d96b441c1d7cf52ca303e",
+    "assertions": "evidence/typed-navigation-senders/batch.assertions",
+    "assertions_sha256": "75f43dc3b4a9ccc6af8fa0da32017afebcc8b4dc9240f55142efff67f8e792d3",
+    "json_evidence": "evidence/typed-navigation-senders/batch.json",
+    "json_evidence_sha256": "4c460617ead9c393f67e43b9b420ee0646e184220a6f90e7491804dfc3105b76",
+    "evidence": "evidence/navigation-senders.asm",
+    "assembly_corrections": [
+      "Recreate contiguous scratch storage using original offsets; initialize unused padding so partial-word updates do not read indeterminate bits. Payload bytes follow the original explicit stores."
+    ],
+    "dependencies": [
+      "_Z12GetTickCountv",
+      "_Z15Can_GetNaviInfoR12Can_NaviInfo"
+    ]
+  },
+  {
+    "addr": "0x136aa8",
+    "name": "CCanChrOthRZ::SendNaviInfo",
+    "symbols": [
+      "_ZN12CCanChrOthRZ12SendNaviInfoEv"
+    ],
+    "source": "abi/navigation_senders.cpp",
+    "return": "unsigned int",
+    "types": [
+      "void*"
+    ],
+    "output": "evidence/typed-navigation-senders/136aa8.c",
+    "output_sha256": "451f507f4534ba40cffdb9c795cb4d28d16e3188005f9b8e292a98ea2ceb509d",
+    "assertions": "evidence/typed-navigation-senders/batch.assertions",
+    "assertions_sha256": "75f43dc3b4a9ccc6af8fa0da32017afebcc8b4dc9240f55142efff67f8e792d3",
+    "json_evidence": "evidence/typed-navigation-senders/batch.json",
+    "json_evidence_sha256": "4c460617ead9c393f67e43b9b420ee0646e184220a6f90e7491804dfc3105b76",
+    "evidence": "evidence/navigation-senders.asm",
+    "assembly_corrections": [
+      "Restore direct SP-relative field copies using ARM load/store widths and statement addresses; see navigation-senders-stack-copies.json.",
+      "Restore the integer formatting argument in R2, loaded from this+8c4, on the <=1000 metre branch.",
+      "Restore R3=9 at virtual call 136c98, set at 136c60 and retained through packet stores.",
+      "Recreate contiguous scratch storage using original offsets; initialize unused padding so partial-word updates do not read indeterminate bits. Payload bytes follow the original explicit stores.",
+      "Use int8_t for recovered signed-byte arithmetic/branches (LDRSB/SXTB); byte stores retain the same low eight bits."
+    ],
+    "dependencies": [
+      "_Z12GetTickCountv",
+      "_Z15Can_GetNaviInfoR12Can_NaviInfo"
+    ]
+  },
+  {
+    "addr": "0x136d18",
+    "name": "CCanChrOthRZ::SendNaviNameInfo",
+    "symbols": [
+      "_ZN12CCanChrOthRZ16SendNaviNameInfoEv"
+    ],
+    "source": "abi/navigation_senders.cpp",
+    "return": "unsigned int",
+    "types": [
+      "void*"
+    ],
+    "output": "evidence/typed-navigation-senders/136d18.c",
+    "output_sha256": "6598d4803d738902ba5d0c437ccf94e59d8fb2f5298efb116b094af8fca7daa4",
+    "assertions": "evidence/typed-navigation-senders/batch.assertions",
+    "assertions_sha256": "75f43dc3b4a9ccc6af8fa0da32017afebcc8b4dc9240f55142efff67f8e792d3",
+    "json_evidence": "evidence/typed-navigation-senders/batch.json",
+    "json_evidence_sha256": "4c460617ead9c393f67e43b9b420ee0646e184220a6f90e7491804dfc3105b76",
+    "evidence": "evidence/navigation-senders.asm",
+    "assembly_corrections": [
+      "Recreate contiguous scratch storage using original offsets; initialize unused padding so partial-word updates do not read indeterminate bits. Payload bytes follow the original explicit stores."
+    ],
+    "dependencies": [
+      "_Z12GetTickCountv",
+      "_Z15Can_GetNaviInfoR12Can_NaviInfo"
+    ]
+  },
+  {
+    "addr": "0x148f00",
+    "name": "CCanGeelyEC7::SendNaviInfo",
+    "symbols": [
+      "_ZN12CCanGeelyEC712SendNaviInfoEv"
+    ],
+    "source": "abi/navigation_senders.cpp",
+    "return": "unsigned int",
+    "types": [
+      "void*"
+    ],
+    "output": "evidence/typed-navigation-senders/148f00.c",
+    "output_sha256": "d995f2ed3a42d976d8622fb461108ac14289066b6a41c3a4d6b26bf1e798d9dc",
+    "assertions": "evidence/typed-navigation-senders/batch.assertions",
+    "assertions_sha256": "75f43dc3b4a9ccc6af8fa0da32017afebcc8b4dc9240f55142efff67f8e792d3",
+    "json_evidence": "evidence/typed-navigation-senders/batch.json",
+    "json_evidence_sha256": "4c460617ead9c393f67e43b9b420ee0646e184220a6f90e7491804dfc3105b76",
+    "evidence": "evidence/navigation-senders.asm",
+    "assembly_corrections": [
+      "Restore signed AEABI R1 remainder into v6.",
+      "Recreate contiguous scratch storage using original offsets; initialize unused padding so partial-word updates do not read indeterminate bits. Payload bytes follow the original explicit stores.",
+      "Use int8_t for recovered signed-byte arithmetic/branches (LDRSB/SXTB); byte stores retain the same low eight bits."
+    ],
+    "dependencies": [
+      "_Z12GetTickCountv",
+      "_Z15Can_GetNaviInfoR12Can_NaviInfo"
+    ]
+  },
+  {
+    "addr": "0x14aa94",
+    "name": "CCanCS75::SendNaviInfo",
+    "symbols": [
+      "_ZN8CCanCS7512SendNaviInfoEv"
+    ],
+    "source": "abi/navigation_senders.cpp",
+    "return": "unsigned int",
+    "types": [
+      "void*"
+    ],
+    "output": "evidence/typed-navigation-senders/14aa94.c",
+    "output_sha256": "364c463cdd0d38e342d7674b154430567b2abb08ed6d01d37074e8273acd90e5",
+    "assertions": "evidence/typed-navigation-senders/batch.assertions",
+    "assertions_sha256": "75f43dc3b4a9ccc6af8fa0da32017afebcc8b4dc9240f55142efff67f8e792d3",
+    "json_evidence": "evidence/typed-navigation-senders/batch.json",
+    "json_evidence_sha256": "4c460617ead9c393f67e43b9b420ee0646e184220a6f90e7491804dfc3105b76",
+    "evidence": "evidence/navigation-senders.asm",
+    "assembly_corrections": [
+      "Recreate contiguous scratch storage using original offsets; initialize unused padding so partial-word updates do not read indeterminate bits. Payload bytes follow the original explicit stores.",
+      "Use int8_t for recovered signed-byte arithmetic/branches (LDRSB/SXTB); byte stores retain the same low eight bits."
+    ],
+    "dependencies": [
+      "_Z12GetTickCountv",
+      "_Z15Can_GetNaviInfoR12Can_NaviInfo",
+      "_ZNK4CCan13GetCanSubTypeEv"
+    ]
+  },
+  {
+    "addr": "0x165810",
+    "name": "CCanToyotaRzc::SendNaviInfo",
+    "symbols": [
+      "_ZN13CCanToyotaRzc12SendNaviInfoEv"
+    ],
+    "source": "abi/navigation_senders.cpp",
+    "return": "unsigned int",
+    "types": [
+      "void*"
+    ],
+    "output": "evidence/typed-navigation-senders/165810.c",
+    "output_sha256": "894abdd1f9f978d7a26bca6efc0548c858b10d7a3a4996330350b1ff7ae1a591",
+    "assertions": "evidence/typed-navigation-senders/batch.assertions",
+    "assertions_sha256": "75f43dc3b4a9ccc6af8fa0da32017afebcc8b4dc9240f55142efff67f8e792d3",
+    "json_evidence": "evidence/typed-navigation-senders/batch.json",
+    "json_evidence_sha256": "4c460617ead9c393f67e43b9b420ee0646e184220a6f90e7491804dfc3105b76",
+    "evidence": "evidence/navigation-senders.asm",
+    "assembly_corrections": [
+      "Restore signed AEABI R1 remainder into v4.",
+      "Recreate contiguous scratch storage using original offsets; initialize unused padding so partial-word updates do not read indeterminate bits. Payload bytes follow the original explicit stores.",
+      "Use int8_t for recovered signed-byte arithmetic/branches (LDRSB/SXTB); byte stores retain the same low eight bits."
+    ],
+    "dependencies": [
+      "_Z12GetTickCountv",
+      "_Z15Can_GetNaviInfoR12Can_NaviInfo"
+    ]
+  },
+  {
+    "addr": "0x16eaf4",
+    "name": "CCanGolfWc::SendNaviInfo",
+    "symbols": [
+      "_ZN10CCanGolfWc12SendNaviInfoEv"
+    ],
+    "source": "abi/navigation_senders.cpp",
+    "return": "unsigned int",
+    "types": [
+      "void*"
+    ],
+    "output": "evidence/typed-navigation-senders/16eaf4.c",
+    "output_sha256": "1056158c2ef43a22aa3869faaa0c9a2f0098ac427958ed1a6796de6839099181",
+    "assertions": "evidence/typed-navigation-senders/batch.assertions",
+    "assertions_sha256": "75f43dc3b4a9ccc6af8fa0da32017afebcc8b4dc9240f55142efff67f8e792d3",
+    "json_evidence": "evidence/typed-navigation-senders/batch.json",
+    "json_evidence_sha256": "4c460617ead9c393f67e43b9b420ee0646e184220a6f90e7491804dfc3105b76",
+    "evidence": "evidence/navigation-senders.asm",
+    "assembly_corrections": [
+      "Restore signed AEABI R1 remainder into v4.",
+      "Restore signed AEABI R1 remainder into v5.",
+      "Recreate contiguous scratch storage using original offsets; initialize unused padding so partial-word updates do not read indeterminate bits. Payload bytes follow the original explicit stores.",
+      "Use int8_t for recovered signed-byte arithmetic/branches (LDRSB/SXTB); byte stores retain the same low eight bits."
+    ],
+    "dependencies": [
+      "_Z12GetTickCountv",
+      "_Z15Can_GetNaviInfoR12Can_NaviInfo"
+    ]
+  },
+  {
+    "addr": "0x16ecf4",
+    "name": "CCanGolfWc::SendNaviNameInfo",
+    "symbols": [
+      "_ZN10CCanGolfWc16SendNaviNameInfoEv"
+    ],
+    "source": "abi/navigation_senders.cpp",
+    "return": "unsigned int",
+    "types": [
+      "void*"
+    ],
+    "output": "evidence/typed-navigation-senders/16ecf4.c",
+    "output_sha256": "0e40c3d2fb5afbd2451389e2946928010f8c28ea089a7973fbcda976a92337c8",
+    "assertions": "evidence/typed-navigation-senders/batch.assertions",
+    "assertions_sha256": "75f43dc3b4a9ccc6af8fa0da32017afebcc8b4dc9240f55142efff67f8e792d3",
+    "json_evidence": "evidence/typed-navigation-senders/batch.json",
+    "json_evidence_sha256": "4c460617ead9c393f67e43b9b420ee0646e184220a6f90e7491804dfc3105b76",
+    "evidence": "evidence/navigation-senders.asm",
+    "assembly_corrections": [
+      "Recreate contiguous scratch storage using original offsets; initialize unused padding so partial-word updates do not read indeterminate bits. Payload bytes follow the original explicit stores."
+    ],
+    "dependencies": [
+      "_Z12GetTickCountv",
+      "_Z15Can_GetNaviInfoR12Can_NaviInfo"
+    ]
+  },
+  {
+    "addr": "0x1778f8",
+    "name": "CCanNissanWc::SendNaviInfo",
+    "symbols": [
+      "_ZN12CCanNissanWc12SendNaviInfoEv"
+    ],
+    "source": "abi/navigation_senders.cpp",
+    "return": "unsigned int",
+    "types": [
+      "void*"
+    ],
+    "output": "evidence/typed-navigation-senders/1778f8.c",
+    "output_sha256": "9bc3b7d08bb6745bbce3217ac778b349a4ceb6b7df68fa459ce5c352f8e6f9b2",
+    "assertions": "evidence/typed-navigation-senders/batch.assertions",
+    "assertions_sha256": "75f43dc3b4a9ccc6af8fa0da32017afebcc8b4dc9240f55142efff67f8e792d3",
+    "json_evidence": "evidence/typed-navigation-senders/batch.json",
+    "json_evidence_sha256": "4c460617ead9c393f67e43b9b420ee0646e184220a6f90e7491804dfc3105b76",
+    "evidence": "evidence/navigation-senders.asm",
+    "assembly_corrections": [
+      "Recreate contiguous scratch storage using original offsets; initialize unused padding so partial-word updates do not read indeterminate bits. Payload bytes follow the original explicit stores.",
+      "Use int8_t for recovered signed-byte arithmetic/branches (LDRSB/SXTB); byte stores retain the same low eight bits."
+    ],
+    "dependencies": [
+      "_Z12GetTickCountv",
+      "_Z15Can_GetNaviInfoR12Can_NaviInfo",
+      "_ZNK4CCan13GetCanSubTypeEv"
+    ]
+  },
+  {
+    "addr": "0x177a9c",
+    "name": "CCanNissanWc::SendNaviNameInfo",
+    "symbols": [
+      "_ZN12CCanNissanWc16SendNaviNameInfoEv"
+    ],
+    "source": "abi/navigation_senders.cpp",
+    "return": "unsigned int",
+    "types": [
+      "void*"
+    ],
+    "output": "evidence/typed-navigation-senders/177a9c.c",
+    "output_sha256": "2e29f487cb7886749160eccde7a3c569398612a72220c2228787152aeff3dd32",
+    "assertions": "evidence/typed-navigation-senders/batch.assertions",
+    "assertions_sha256": "75f43dc3b4a9ccc6af8fa0da32017afebcc8b4dc9240f55142efff67f8e792d3",
+    "json_evidence": "evidence/typed-navigation-senders/batch.json",
+    "json_evidence_sha256": "4c460617ead9c393f67e43b9b420ee0646e184220a6f90e7491804dfc3105b76",
+    "evidence": "evidence/navigation-senders.asm",
+    "assembly_corrections": [],
+    "dependencies": [
+      "_Z12GetTickCountv",
+      "_Z15Can_GetNaviInfoR12Can_NaviInfo",
+      "_ZNK4CCan13GetCanSubTypeEv"
+    ]
+  },
+  {
+    "addr": "0x177b04",
+    "name": "CCanNissanWc::SendNaviNextNameInfo",
+    "symbols": [
+      "_ZN12CCanNissanWc20SendNaviNextNameInfoEv"
+    ],
+    "source": "abi/navigation_senders.cpp",
+    "return": "unsigned int",
+    "types": [
+      "void*"
+    ],
+    "output": "evidence/typed-navigation-senders/177b04.c",
+    "output_sha256": "51cd440e36c878c3c178cf58719f00026f9bd4834547f18be6592a025be1dae0",
+    "assertions": "evidence/typed-navigation-senders/batch.assertions",
+    "assertions_sha256": "75f43dc3b4a9ccc6af8fa0da32017afebcc8b4dc9240f55142efff67f8e792d3",
+    "json_evidence": "evidence/typed-navigation-senders/batch.json",
+    "json_evidence_sha256": "4c460617ead9c393f67e43b9b420ee0646e184220a6f90e7491804dfc3105b76",
+    "evidence": "evidence/navigation-senders.asm",
+    "assembly_corrections": [],
+    "dependencies": [
+      "_Z12GetTickCountv",
+      "_Z15Can_GetNaviInfoR12Can_NaviInfo",
+      "_ZNK4CCan13GetCanSubTypeEv"
+    ]
+  },
+  {
+    "addr": "0x17af8c",
+    "name": "CCanHyundaiWc::SendNaviInfo",
+    "symbols": [
+      "_ZN13CCanHyundaiWc12SendNaviInfoEv"
+    ],
+    "source": "abi/navigation_senders.cpp",
+    "return": "unsigned int",
+    "types": [
+      "void*"
+    ],
+    "output": "evidence/typed-navigation-senders/17af8c.c",
+    "output_sha256": "3a7b81608968113ea3af601c36921a5000fa5bc53de7346e3deccc6ce920c946",
+    "assertions": "evidence/typed-navigation-senders/batch.assertions",
+    "assertions_sha256": "75f43dc3b4a9ccc6af8fa0da32017afebcc8b4dc9240f55142efff67f8e792d3",
+    "json_evidence": "evidence/typed-navigation-senders/batch.json",
+    "json_evidence_sha256": "4c460617ead9c393f67e43b9b420ee0646e184220a6f90e7491804dfc3105b76",
+    "evidence": "evidence/navigation-senders.asm",
+    "assembly_corrections": [
+      "Restore signed AEABI R1 remainder into v4.",
+      "Restore signed AEABI R1 remainder into v5.",
+      "Recreate contiguous scratch storage using original offsets; initialize unused padding so partial-word updates do not read indeterminate bits. Payload bytes follow the original explicit stores.",
+      "Use int8_t for recovered signed-byte arithmetic/branches (LDRSB/SXTB); byte stores retain the same low eight bits."
+    ],
+    "dependencies": [
+      "_Z12GetTickCountv",
+      "_Z15Can_GetNaviInfoR12Can_NaviInfo"
+    ]
+  },
+  {
+    "addr": "0x17ed0c",
+    "name": "CCanFordWc::SendNaviInfo",
+    "symbols": [
+      "_ZN10CCanFordWc12SendNaviInfoEv"
+    ],
+    "source": "abi/navigation_senders.cpp",
+    "return": "unsigned int",
+    "types": [
+      "void*"
+    ],
+    "output": "evidence/typed-navigation-senders/17ed0c.c",
+    "output_sha256": "c146044ac864e7414bb0de54ba7e652c36449a69e403b5753bc653abc5761b18",
+    "assertions": "evidence/typed-navigation-senders/batch.assertions",
+    "assertions_sha256": "75f43dc3b4a9ccc6af8fa0da32017afebcc8b4dc9240f55142efff67f8e792d3",
+    "json_evidence": "evidence/typed-navigation-senders/batch.json",
+    "json_evidence_sha256": "4c460617ead9c393f67e43b9b420ee0646e184220a6f90e7491804dfc3105b76",
+    "evidence": "evidence/navigation-senders.asm",
+    "assembly_corrections": [
+      "Restore signed AEABI R1 remainder into v5.",
+      "Restore signed AEABI R1 remainder into v6.",
+      "Recreate contiguous scratch storage using original offsets; initialize unused padding so partial-word updates do not read indeterminate bits. Payload bytes follow the original explicit stores.",
+      "Use int8_t for recovered signed-byte arithmetic/branches (LDRSB/SXTB); byte stores retain the same low eight bits."
+    ],
+    "dependencies": [
+      "_Z12GetTickCountv",
+      "_Z15Can_GetNaviInfoR12Can_NaviInfo"
+    ]
+  },
+  {
+    "addr": "0x1880a0",
+    "name": "CCanCcH6Wc::SendNaviInfo",
+    "symbols": [
+      "_ZN10CCanCcH6Wc12SendNaviInfoEv"
+    ],
+    "source": "abi/navigation_senders.cpp",
+    "return": "unsigned int",
+    "types": [
+      "void*"
+    ],
+    "output": "evidence/typed-navigation-senders/1880a0.c",
+    "output_sha256": "ba5faa1021cf76d8409ae8f5d6ddcbb9ad4012eded8c2953749ddb4f76cf72ac",
+    "assertions": "evidence/typed-navigation-senders/batch.assertions",
+    "assertions_sha256": "75f43dc3b4a9ccc6af8fa0da32017afebcc8b4dc9240f55142efff67f8e792d3",
+    "json_evidence": "evidence/typed-navigation-senders/batch.json",
+    "json_evidence_sha256": "4c460617ead9c393f67e43b9b420ee0646e184220a6f90e7491804dfc3105b76",
+    "evidence": "evidence/navigation-senders.asm",
+    "assembly_corrections": [
+      "Restore signed AEABI R1 remainder into v4.",
+      "Restore signed AEABI R1 remainder into v5.",
+      "Recreate contiguous scratch storage using original offsets; initialize unused padding so partial-word updates do not read indeterminate bits. Payload bytes follow the original explicit stores.",
+      "Use int8_t for recovered signed-byte arithmetic/branches (LDRSB/SXTB); byte stores retain the same low eight bits."
+    ],
+    "dependencies": [
+      "_Z12GetTickCountv",
+      "_Z15Can_GetNaviInfoR12Can_NaviInfo"
+    ]
+  },
+  {
+    "addr": "0x1882a0",
+    "name": "CCanCcH6Wc::SendNaviNameInfo",
+    "symbols": [
+      "_ZN10CCanCcH6Wc16SendNaviNameInfoEv"
+    ],
+    "source": "abi/navigation_senders.cpp",
+    "return": "unsigned int",
+    "types": [
+      "void*"
+    ],
+    "output": "evidence/typed-navigation-senders/1882a0.c",
+    "output_sha256": "6f0b8d82e0683b85def79a7ada2d6fd1ae7d8506822b5eb3ffd4d85fbd9c853e",
+    "assertions": "evidence/typed-navigation-senders/batch.assertions",
+    "assertions_sha256": "75f43dc3b4a9ccc6af8fa0da32017afebcc8b4dc9240f55142efff67f8e792d3",
+    "json_evidence": "evidence/typed-navigation-senders/batch.json",
+    "json_evidence_sha256": "4c460617ead9c393f67e43b9b420ee0646e184220a6f90e7491804dfc3105b76",
+    "evidence": "evidence/navigation-senders.asm",
+    "assembly_corrections": [
+      "Recreate contiguous scratch storage using original offsets; initialize unused padding so partial-word updates do not read indeterminate bits. Payload bytes follow the original explicit stores."
+    ],
+    "dependencies": [
+      "_Z12GetTickCountv",
+      "_Z15Can_GetNaviInfoR12Can_NaviInfo"
+    ]
+  },
+  {
+    "addr": "0x1a423c",
+    "name": "CCanSeDx7Rzc::SendNaviInfo",
+    "symbols": [
+      "_ZN12CCanSeDx7Rzc12SendNaviInfoEv"
+    ],
+    "source": "abi/navigation_senders.cpp",
+    "return": "unsigned int",
+    "types": [
+      "void*"
+    ],
+    "output": "evidence/typed-navigation-senders/1a423c.c",
+    "output_sha256": "f10c5318712bff34d1895d3d066bcf4bfb5f2bb1e9637da9dd6e656e386b6f52",
+    "assertions": "evidence/typed-navigation-senders/batch.assertions",
+    "assertions_sha256": "75f43dc3b4a9ccc6af8fa0da32017afebcc8b4dc9240f55142efff67f8e792d3",
+    "json_evidence": "evidence/typed-navigation-senders/batch.json",
+    "json_evidence_sha256": "4c460617ead9c393f67e43b9b420ee0646e184220a6f90e7491804dfc3105b76",
+    "evidence": "evidence/navigation-senders.asm",
+    "assembly_corrections": [
+      "Recreate contiguous scratch storage using original offsets; initialize unused padding so partial-word updates do not read indeterminate bits. Payload bytes follow the original explicit stores.",
+      "Use int8_t for recovered signed-byte arithmetic/branches (LDRSB/SXTB); byte stores retain the same low eight bits."
+    ],
+    "dependencies": [
+      "_Z12GetTickCountv",
+      "_Z15Can_GetNaviInfoR12Can_NaviInfo"
+    ]
+  },
+  {
+    "addr": "0x1a9b74",
+    "name": "CCanChanACos1Wc::SendNaviInfo",
+    "symbols": [
+      "_ZN15CCanChanACos1Wc12SendNaviInfoEv"
+    ],
+    "source": "abi/navigation_senders.cpp",
+    "return": "unsigned int",
+    "types": [
+      "void*"
+    ],
+    "output": "evidence/typed-navigation-senders/1a9b74.c",
+    "output_sha256": "32f4b48f12a21e8f76c6331dabc185f457834bec4fb5d72474edeae7a1dbecf4",
+    "assertions": "evidence/typed-navigation-senders/batch.assertions",
+    "assertions_sha256": "75f43dc3b4a9ccc6af8fa0da32017afebcc8b4dc9240f55142efff67f8e792d3",
+    "json_evidence": "evidence/typed-navigation-senders/batch.json",
+    "json_evidence_sha256": "4c460617ead9c393f67e43b9b420ee0646e184220a6f90e7491804dfc3105b76",
+    "evidence": "evidence/navigation-senders.asm",
+    "assembly_corrections": [
+      "Recreate contiguous scratch storage using original offsets; initialize unused padding so partial-word updates do not read indeterminate bits. Payload bytes follow the original explicit stores.",
+      "Use int8_t for recovered signed-byte arithmetic/branches (LDRSB/SXTB); byte stores retain the same low eight bits."
+    ],
+    "dependencies": [
+      "_Z12GetTickCountv",
+      "_Z15Can_GetNaviInfoR12Can_NaviInfo",
+      "_Z5Sleepi"
+    ]
+  },
+  {
+    "addr": "0x1b754c",
+    "name": "CCanSwmRzc::SendNaviInfo",
+    "symbols": [
+      "_ZN10CCanSwmRzc12SendNaviInfoEv"
+    ],
+    "source": "abi/navigation_senders.cpp",
+    "return": "unsigned int",
+    "types": [
+      "void*"
+    ],
+    "output": "evidence/typed-navigation-senders/1b754c.c",
+    "output_sha256": "785dc886106662b64589d0fa5a8f4b3fc2d58e3032fac2900b874315562c738b",
+    "assertions": "evidence/typed-navigation-senders/batch.assertions",
+    "assertions_sha256": "75f43dc3b4a9ccc6af8fa0da32017afebcc8b4dc9240f55142efff67f8e792d3",
+    "json_evidence": "evidence/typed-navigation-senders/batch.json",
+    "json_evidence_sha256": "4c460617ead9c393f67e43b9b420ee0646e184220a6f90e7491804dfc3105b76",
+    "evidence": "evidence/navigation-senders.asm",
+    "assembly_corrections": [
+      "Recreate contiguous scratch storage using original offsets; initialize unused padding so partial-word updates do not read indeterminate bits. Payload bytes follow the original explicit stores.",
+      "Use int8_t for recovered signed-byte arithmetic/branches (LDRSB/SXTB); byte stores retain the same low eight bits."
+    ],
+    "dependencies": [
+      "_Z12GetTickCountv",
+      "_Z15Can_GetNaviInfoR12Can_NaviInfo"
+    ]
+  },
+  {
+    "addr": "0x1ba60c",
+    "name": "CCanHondaDARzc::SendNaviInfo",
+    "symbols": [
+      "_ZN14CCanHondaDARzc12SendNaviInfoEv"
+    ],
+    "source": "abi/navigation_senders.cpp",
+    "return": "unsigned int",
+    "types": [
+      "void*"
+    ],
+    "output": "evidence/typed-navigation-senders/1ba60c.c",
+    "output_sha256": "ba657f6bd17cb2d6e3cf4cff52ad29aaf11ea680cc30c2a7d8221d2db12ef603",
+    "assertions": "evidence/typed-navigation-senders/batch.assertions",
+    "assertions_sha256": "75f43dc3b4a9ccc6af8fa0da32017afebcc8b4dc9240f55142efff67f8e792d3",
+    "json_evidence": "evidence/typed-navigation-senders/batch.json",
+    "json_evidence_sha256": "4c460617ead9c393f67e43b9b420ee0646e184220a6f90e7491804dfc3105b76",
+    "evidence": "evidence/navigation-senders.asm",
+    "assembly_corrections": [
+      "Recreate contiguous scratch storage using original offsets; initialize unused padding so partial-word updates do not read indeterminate bits. Payload bytes follow the original explicit stores.",
+      "Use int8_t for recovered signed-byte arithmetic/branches (LDRSB/SXTB); byte stores retain the same low eight bits."
+    ],
+    "dependencies": [
+      "_Z12GetTickCountv",
+      "_Z15Can_GetNaviInfoR12Can_NaviInfo",
+      "_ZNK4CCan13GetCanSubTypeEv"
+    ]
+  },
+  {
+    "addr": "0x1c70e8",
+    "name": "CCanSaicAllWc::SendNaviInfo",
+    "symbols": [
+      "_ZN13CCanSaicAllWc12SendNaviInfoEv"
+    ],
+    "source": "abi/navigation_senders.cpp",
+    "return": "unsigned int",
+    "types": [
+      "void*"
+    ],
+    "output": "evidence/typed-navigation-senders/1c70e8.c",
+    "output_sha256": "4d542e747258736260700906ec003b4594ff81972d122c0692ab9337bc42a4a3",
+    "assertions": "evidence/typed-navigation-senders/batch.assertions",
+    "assertions_sha256": "75f43dc3b4a9ccc6af8fa0da32017afebcc8b4dc9240f55142efff67f8e792d3",
+    "json_evidence": "evidence/typed-navigation-senders/batch.json",
+    "json_evidence_sha256": "4c460617ead9c393f67e43b9b420ee0646e184220a6f90e7491804dfc3105b76",
+    "evidence": "evidence/navigation-senders.asm",
+    "assembly_corrections": [
+      "Recreate contiguous scratch storage using original offsets; initialize unused padding so partial-word updates do not read indeterminate bits. Payload bytes follow the original explicit stores.",
+      "Use int8_t for recovered signed-byte arithmetic/branches (LDRSB/SXTB); byte stores retain the same low eight bits."
+    ],
+    "dependencies": [
+      "_Z12GetTickCountv",
+      "_Z15Can_GetNaviInfoR12Can_NaviInfo"
+    ]
+  },
+  {
+    "addr": "0x1c84f8",
+    "name": "CCanChryslerCnbt::SendNaviInfo",
+    "symbols": [
+      "_ZN16CCanChryslerCnbt12SendNaviInfoEv"
+    ],
+    "source": "abi/navigation_senders.cpp",
+    "return": "unsigned int",
+    "types": [
+      "void*"
+    ],
+    "output": "evidence/typed-navigation-senders/1c84f8.c",
+    "output_sha256": "a5f7d630b264174af6348dc7359c0539590a3a181e472cad7e14bc7ed06fd4f2",
+    "assertions": "evidence/typed-navigation-senders/batch.assertions",
+    "assertions_sha256": "75f43dc3b4a9ccc6af8fa0da32017afebcc8b4dc9240f55142efff67f8e792d3",
+    "json_evidence": "evidence/typed-navigation-senders/batch.json",
+    "json_evidence_sha256": "4c460617ead9c393f67e43b9b420ee0646e184220a6f90e7491804dfc3105b76",
+    "evidence": "evidence/navigation-senders.asm",
+    "assembly_corrections": [
+      "Restore the integer formatting argument in R2, loaded from this+8c4, on the <=1000 metre branch.",
+      "Recreate contiguous scratch storage using original offsets; initialize unused padding so partial-word updates do not read indeterminate bits. Payload bytes follow the original explicit stores.",
+      "Use int8_t for recovered signed-byte arithmetic/branches (LDRSB/SXTB); byte stores retain the same low eight bits."
+    ],
+    "dependencies": [
+      "_Z12GetTickCountv",
+      "_Z15Can_GetNaviInfoR12Can_NaviInfo"
+    ]
+  },
+  {
+    "addr": "0x1c86e0",
+    "name": "CCanChryslerCnbt::SendNaviNameInfo",
+    "symbols": [
+      "_ZN16CCanChryslerCnbt16SendNaviNameInfoEv"
+    ],
+    "source": "abi/navigation_senders.cpp",
+    "return": "unsigned int",
+    "types": [
+      "void*"
+    ],
+    "output": "evidence/typed-navigation-senders/1c86e0.c",
+    "output_sha256": "51d7484ce39c0db2f3d93fa9d91d4bdd6b59493a014a86906388a8ef76e1b9c3",
+    "assertions": "evidence/typed-navigation-senders/batch.assertions",
+    "assertions_sha256": "75f43dc3b4a9ccc6af8fa0da32017afebcc8b4dc9240f55142efff67f8e792d3",
+    "json_evidence": "evidence/typed-navigation-senders/batch.json",
+    "json_evidence_sha256": "4c460617ead9c393f67e43b9b420ee0646e184220a6f90e7491804dfc3105b76",
+    "evidence": "evidence/navigation-senders.asm",
+    "assembly_corrections": [
+      "Recreate contiguous scratch storage using original offsets; initialize unused padding so partial-word updates do not read indeterminate bits. Payload bytes follow the original explicit stores."
+    ],
+    "dependencies": [
+      "_Z12GetTickCountv",
+      "_Z15Can_GetNaviInfoR12Can_NaviInfo"
+    ]
+  }
+]

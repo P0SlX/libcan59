@@ -1,0 +1,64 @@
+{
+  "functions": 44,
+  "shared_cache_slots": [
+    "0x25ae8c",
+    "0x25ae90",
+    "0x25b014"
+  ],
+  "argument_shapes": {
+    "jobject,jobject": 6,
+    "jobject": 28,
+    "jobject,jobject,jobject,jobject": 3,
+    "jobject,jobject,jobject,jobject,jobject": 1,
+    "jobject,jobject,jobject": 4,
+    "jobject,jint": 2
+  },
+  "jni_helper_call_sites": {
+    "InitDataClass": 71,
+    "SetIntField": 426,
+    "SetIntArrayField": 5,
+    "SetByteArrayField": 1
+  },
+  "jni_registration_verified": 44,
+  "float_conversion_sites": 15,
+  "reconstruction_notes": [
+    "The remaining 44 registered JNI names beginning GolfGet are supplied, complementing eight earlier implementations. This module includes five-object GolfGetService and two integer-selector methods. Signatures match the original registration table and retain stacked ARM32 arguments.",
+    "Three shared caches 0x25ae8c/0x25ae90/0x25b014 retain original priority. The third profile uses different offsets for time, distance, consumption, service and climate records.",
+    "GolfGetDrivingMode3Selection and GolfGetMixDrivingSet use integer selector zero versus any nonzero value, including negative values; the selector is not an array index.",
+    "Fifteen original VCVT.S32.F64 instructions convert doubles directly to signed 32-bit integers. Kuna reported a misleading int64 intermediate. golfTruncate preserves truncation toward zero, saturation at signed limits and NaN-to-zero in C++; tests include finite edges, infinities, signaling/quiet NaNs, subnormals and arbitrary bank patterns.",
+    "GolfGetTime uses separate halfword availability flags and emits -1 for unavailable components; byte/halfword/word loads and byte update clears are retained.",
+    "GolfGetService copies a NUL-terminated identifier via strlen into a Java byte-array field with capacity 64, then fills four separate service records. Exact copied length, bytes and source offset are compared.",
+    "Original Java field spellings and call order are retained, including optional fields and differences in InitDataClass return gating.",
+    "Full native banks, scalar values, full arrays, JNI environments/destinations and shared cache pointers are compared over three calls. Callback mutation distinguishes saved pointers from subsequent reloads.",
+    "JNI helpers are recording boundaries; no Android VM or vehicle hardware is involved. The tests do not claim universal equivalence or complete replacement-library linkage."
+  ],
+  "domain_preconditions": [
+    {
+      "function": "GolfGetService",
+      "domain": "Identifier is NUL-terminated within the original 64-byte field; lengths 0..63 are exercised. Arbitrary native callback mutation skips this string record to preserve its terminator, while byte-array callbacks may mutate copied characters. Source strlen behavior is unchanged."
+    }
+  ],
+  "validation_design": {
+    "trials_per_function": 16384,
+    "repeats": 3,
+    "cache_presence_combinations": 8,
+    "bank_bytes": 8192,
+    "banks_per_cache": 2,
+    "init_results": [
+      0,
+      1,
+      -1,
+      2
+    ],
+    "word_edges": 32,
+    "double_bit_edges": 32
+  },
+  "evidence": [
+    "reports/typed-golf-getters.json",
+    "reports/golf-getters.json",
+    "../reverse-engineering/evidence/golf-getters.asm",
+    "../reverse-engineering/inventory/jni-methods.tsv"
+  ],
+  "differential_report": "reports/arm-golf-getters-differential.json",
+  "registered_family_functions": 52
+}

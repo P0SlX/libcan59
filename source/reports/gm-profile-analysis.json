@@ -1,0 +1,78 @@
+{
+  "module": "GM native profile and shared OnStar JNI routing",
+  "sources": [
+    "abi/gm_profile.cpp",
+    "abi/gm_onstar_jni.cpp"
+  ],
+  "new_native_functions": 12,
+  "new_jni_functions": 1,
+  "class_inventory": {
+    "class": "CCanGM",
+    "addresses": 57,
+    "symbols_including_aliases": 59,
+    "GM_prefix_JNI_exports": 27
+  },
+  "factory": {
+    "type": 8,
+    "allocation": 4964,
+    "cache": "0x25aea8",
+    "proof": [
+      "reports/factory.json",
+      "abi/startup.cpp"
+    ]
+  },
+  "evidence": [
+    "../reverse-engineering/evidence/gm-profile.asm",
+    "../reverse-engineering/evidence/typed-gm-profile/batch.json",
+    "../reverse-engineering/evidence/gm-onstar-jni.asm",
+    "../reverse-engineering/evidence/typed-gm-onstar-jni/batch.json"
+  ],
+  "native_contracts": {
+    "DealACSet": "Flags at0xff0/0xff4. Byte0 contains five fields at0xff8..0x1008. Byte1 bit6 saved at0x1010 selects width2 field bits4/5 or single bit3 for0x100c; low2 bits saved at0x1014. Preserve each input reload after state writes.",
+    "DealHyBridInfo": "Subtype11 required, otherwise return0 with no field changes. Set flags0x1310/0x1314, high bit and remaining7-bit level from packet0, six bits from packet1 and four high bits from packet2. Return1 on decoded path.",
+    "DealAirInfo2": "Subtype11 required, otherwise return0. High/low nibbles update0x26c/0x270. Previous byte0x1360 changes before actual HandleAC call. Return the callback value on change, return11 if unchanged. Return words verified against original ARM.",
+    "DealCarSet2": "Flags0xf18/0xf1c and first-byte fields always written. Two short-circuit subtype reads select subtype11/9 special layout; re-read input after calls. Ordinary layout uses signed receive length0xefc: <=0 stops after first byte, ==1 stops after second; otherwise third-byte fields, with another short-circuit pair of subtype reads selecting7/8 field override. Never cache all subtype reads into one value.",
+    "DealOnStarPhone": "Same44-byte record at0x1084 and high-then-low ten-byte phone codec as GM Rzc. F ends, A star, B hash, C/D/E space. Low nibble reloaded after high-character store, incoming flag written last.",
+    "DealOnStarSta": "Status0x1078/0x107c update flags; compare captured next byte with word0x1080. Conditional phone clear follows original incoming flag. GM callback pointer at0x135c, distinct from GM Rzc0x146c. Callback observes old state OR next<<8; captured next stored after callback.",
+    "DealGpsRoad": "Length word0xefc, >=34 early return. Nonnegative length inserts NUL at input[length]; selector0 maps record0x1100, selector1 maps0x10d0. Set two flags and copy input+1 string. Each GPS record has40-byte text capacity, as confirmed by GMGetGps.",
+    "DealSelfAdapter": "Six selectors use the same capability subrecords and summary flags as GM Rzc. Preserve original selector4 destination order and raw masks; unsupported selectors still set common update flags.",
+    "RearRadarCtrl": "Virtual slot0x30, command0x84, low argument bit only.",
+    "OnStarDial": "Native GM and GM Rzc share the observed phone record and ten-byte packed command0x86. Null input returns; strlen capped20. Signed state<=1 updates displayed phone; otherwise transmit without replacing it. Preserve digit/star/hash and noncanonical byte conversion, full padding and payload callback mutations.",
+    "SetOnStarCallBack": "Store32-bit callback word at0x135c without invoking it.",
+    "DealTelMuteKey": "Actual CCan::GetBtInfo updates Bluetooth state at0xbd0. State>=2 chooses key0x10003, otherwise0x10000; call HandleKeyDirect."
+  },
+  "jni_contract": {
+    "export": "GMOnStarDial",
+    "address": "0xd3964",
+    "signature": "(Ljava/lang/String;)V",
+    "acquire": "Before conversion, require at least one cache and nonnull Java string. Invoke JNI slot0x2a4 GetStringUTFChars with null isCopy. Null returned text terminates without release.",
+    "route": "After acquisition reload cache0x25aea8 and prefer GM. If absent, reload0x25b0ec for GM Rzc. Caches may change during GetStringUTFChars; both may disappear. Actual reconstructed native bodies are used.",
+    "release": "Release every successfully acquired text pointer once using original Java string. Reload JNI function table and slot0x2a8 after native call; tested with table swaps during acquisition/transmission. No release if acquisition was not attempted or returned null.",
+    "fixture": "Real ARM JNI table layouts are statically asserted. Four state banks cover both caches and replacements. Traces include acquisition, native transmit bytes/object and release; full object, input and cache effects compared."
+  },
+  "validation": {
+    "native": {
+      "report": "reports/arm-gm-profile-differential.json",
+      "comparisons": 2654208,
+      "scope": "Twelve remaining GM native methods: all65536 byte-pair patterns over three calls, subtype11/9 and other branches, callback-induced changes to subsequent subtype reads, signed received lengths and previous phone states, BCD-like phone nibbles and termination positions, bounded GPS and dialing text, null dialing input. Climate previous byte values and update callbacks, hybrid fields, CarSet2 length/subtype branches and capability selectors. Actual CCan::GetBtInfo body; subtype/UI/Bluetooth and virtual output callbacks recorded. Full16-KiB object and packet comparison with bounded aliases, exact ordered traces and defined return words. GPS nonnegative lengths0..35 and text within original capacity, dial strings<=33 bytes with no overlapping copies. No VM or hardware."
+    },
+    "onstar_jni": {
+      "report": "reports/arm-gm-onstar-jni-differential.json",
+      "comparisons": 196608,
+      "scope": "Shared GMOnStarDial JNI with actual GM and GM Rzc OnStarDial methods. Both cache priorities and absent states; null Java string, failed UTF acquisition, post-acquisition cache changes including removal of both profiles, cache and vtable mutation during transmission. JNI table replacement during acquisition/native callback verifies release table reload. Exact one-time release of acquired pointer, null isCopy, original Java string identity, command0x86/ten-byte packed payload, full four8-KiB state banks and64-byte input string comparison over three calls. Signed state edges, digits/star/hash/noncanonical byte values and bounded NUL-terminated input length0..33. Factory types8/210/263 with original allocations and cache identities. JNI and transmission recorded; no VM or hardware."
+    },
+    "decoder_to_jni": {
+      "report": "reports/arm-gm-profile-integrated-differential.json",
+      "comparisons": 442368,
+      "scope": "Nine actual GM decoder-to-JNI paths: climate settings, CarSet2, hybrid information and six capability readers. Typed fields, summary masks, six decoder selectors plus unsupported6/7, subtype11/9/other branches and signed length values. Existing shared reader implementations, full ordered fields/arrays and update clears. Present/absent GM cache0x25aea8, two8-KiB banks, JNI callback mutations/cache swaps and init results0/1/-1/2; alternative profile caches absent. Actual factory type8/allocation4964 and startup cache checked statically. Entire object and packet state comparison over three calls. Subtype/JNI recorded, no VM or hardware."
+    }
+  },
+  "limitations": [
+    "Finite tests do not prove universal equivalence.",
+    "GPS receive length must be nonnegative and input storage valid; text must fit original40-byte destination. Dial strings are terminated and bounded in tests, without overlapping libc string-copy buffers.",
+    "Native tests use16-KiB backing storage for bounded aliases; original factory allocation remains4964 bytes.",
+    "Native fixtures exercise actual GetBtInfo with recorded Bluetooth provider, subtype/UI/output boundaries. OnStar JNI fixture exercises actual native dialers with recorded JNI and virtual transmission.",
+    "Nine packet-to-JNI paths exercise actual climate/settings/hybrid/capability decoders and shared readers. Other native methods have independent differential tests; complete hardware/VM interaction is not claimed.",
+    "No vehicle, CAN bus or Android VM is used. Complete GM class and JNI symbols do not mean the whole replacement shared library is finished."
+  ]
+}

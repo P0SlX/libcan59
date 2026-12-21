@@ -1,0 +1,1626 @@
+{
+  "ok": true,
+  "complete": true,
+  "checks": [
+    {
+      "check": "build-arm",
+      "returncode": 0,
+      "execution": "fresh",
+      "seconds": 0.03,
+      "log": "build-validation/build-arm.log"
+    },
+    {
+      "check": "build-host",
+      "returncode": 0,
+      "execution": "fresh",
+      "seconds": 0.97,
+      "log": "build-validation/build-host.log"
+    },
+    {
+      "check": "host-tests",
+      "returncode": 0,
+      "execution": "fresh",
+      "seconds": 0.12,
+      "log": "build-validation/host-tests.log"
+    },
+    {
+      "check": "check_native_abi.py",
+      "returncode": 0,
+      "execution": "fresh",
+      "seconds": 0.23,
+      "log": "build-validation/check_native_abi.py.log"
+    },
+    {
+      "check": "check_vtables.py",
+      "returncode": 0,
+      "execution": "fresh",
+      "seconds": 0.28,
+      "log": "build-validation/check_vtables.py.log"
+    },
+    {
+      "check": "test_arm_sender_arm.py",
+      "returncode": 0,
+      "execution": "fresh",
+      "seconds": 0.71,
+      "log": "build-validation/test_arm_sender_arm.py.log"
+    },
+    {
+      "check": "test_base_control_arm.py",
+      "returncode": 0,
+      "execution": "fresh",
+      "seconds": 1.77,
+      "log": "build-validation/test_base_control_arm.py.log"
+    },
+    {
+      "check": "check_link_coverage.py",
+      "returncode": 0,
+      "execution": "fresh",
+      "seconds": 2.13,
+      "log": "build-validation/check_link_coverage.py.log"
+    },
+    {
+      "check": "test_bcd_converters_arm.py",
+      "returncode": 0,
+      "execution": "fresh",
+      "seconds": 0.31,
+      "log": "build-validation/test_bcd_converters_arm.py.log"
+    },
+    {
+      "check": "test_bmw_mini_getters_arm.py",
+      "returncode": 0,
+      "execution": "fresh",
+      "seconds": 9.23,
+      "log": "build-validation/test_bmw_mini_getters_arm.py.log"
+    },
+    {
+      "check": "test_singleton_profiles_arm.py-shard-3-of-8",
+      "returncode": 0,
+      "execution": "fresh",
+      "seconds": 170.08,
+      "log": "build-validation/test_singleton_profiles_arm.py-shard-3-of-8.log"
+    },
+    {
+      "check": "test_singleton_profiles_arm.py-shard-4-of-8",
+      "returncode": 0,
+      "execution": "fresh",
+      "seconds": 218.06,
+      "log": "build-validation/test_singleton_profiles_arm.py-shard-4-of-8.log"
+    },
+    {
+      "check": "test_singleton_profiles_arm.py-shard-7-of-8",
+      "returncode": 0,
+      "execution": "fresh",
+      "seconds": 227.22,
+      "log": "build-validation/test_singleton_profiles_arm.py-shard-7-of-8.log"
+    },
+    {
+      "check": "test_singleton_profiles_arm.py-shard-1-of-8",
+      "returncode": 0,
+      "execution": "fresh",
+      "seconds": 250.45,
+      "log": "build-validation/test_singleton_profiles_arm.py-shard-1-of-8.log"
+    },
+    {
+      "check": "test_singleton_profiles_arm.py-shard-0-of-8",
+      "returncode": 0,
+      "execution": "fresh",
+      "seconds": 258.88,
+      "log": "build-validation/test_singleton_profiles_arm.py-shard-0-of-8.log"
+    },
+    {
+      "check": "test_bz_memory_jni_arm.py",
+      "returncode": 0,
+      "execution": "fresh",
+      "seconds": 13.09,
+      "log": "build-validation/test_bz_memory_jni_arm.py.log"
+    },
+    {
+      "check": "test_singleton_profiles_arm.py-shard-5-of-8",
+      "returncode": 0,
+      "execution": "fresh",
+      "seconds": 264.63,
+      "log": "build-validation/test_singleton_profiles_arm.py-shard-5-of-8.log"
+    },
+    {
+      "check": "test_callbacks_arm.py",
+      "returncode": 0,
+      "execution": "fresh",
+      "seconds": 0.56,
+      "log": "build-validation/test_callbacks_arm.py.log"
+    },
+    {
+      "check": "test_bz_log_decoders_arm.py",
+      "returncode": 0,
+      "execution": "fresh",
+      "seconds": 54.65,
+      "log": "build-validation/test_bz_log_decoders_arm.py.log"
+    },
+    {
+      "check": "test_singleton_profiles_arm.py-shard-6-of-8",
+      "returncode": 0,
+      "execution": "fresh",
+      "seconds": 274.09,
+      "log": "build-validation/test_singleton_profiles_arm.py-shard-6-of-8.log"
+    },
+    {
+      "check": "test_amplifier_arm.py",
+      "returncode": 0,
+      "execution": "fresh",
+      "seconds": 277.94,
+      "log": "build-validation/test_amplifier_arm.py.log"
+    },
+    {
+      "check": "test_singleton_profiles_arm.py-shard-2-of-8",
+      "returncode": 0,
+      "execution": "fresh",
+      "seconds": 279.09,
+      "log": "build-validation/test_singleton_profiles_arm.py-shard-2-of-8.log"
+    },
+    {
+      "check": "test_car_info_getters_arm.py",
+      "returncode": 0,
+      "execution": "fresh",
+      "seconds": 12.84,
+      "log": "build-validation/test_car_info_getters_arm.py.log"
+    },
+    {
+      "check": "test_common_bridge_arm.py",
+      "returncode": 0,
+      "execution": "fresh",
+      "seconds": 11.83,
+      "log": "build-validation/test_common_bridge_arm.py.log"
+    },
+    {
+      "check": "test_car_info_ford_integrated_arm.py",
+      "returncode": 0,
+      "execution": "fresh",
+      "seconds": 39.34,
+      "log": "build-validation/test_car_info_ford_integrated_arm.py.log"
+    },
+    {
+      "check": "test_common_car_commands_arm.py",
+      "returncode": 0,
+      "execution": "fresh",
+      "seconds": 15.84,
+      "log": "build-validation/test_common_car_commands_arm.py.log"
+    },
+    {
+      "check": "test_bz_profile_integrated_arm.py",
+      "returncode": 0,
+      "execution": "fresh",
+      "seconds": 68.33,
+      "log": "build-validation/test_bz_profile_integrated_arm.py.log"
+    },
+    {
+      "check": "test_common_car_aux_integrated_arm.py",
+      "returncode": 0,
+      "execution": "fresh",
+      "seconds": 44.78,
+      "log": "build-validation/test_common_car_aux_integrated_arm.py.log"
+    },
+    {
+      "check": "test_bz_logs_integrated_arm.py",
+      "returncode": 0,
+      "execution": "fresh",
+      "seconds": 116.6,
+      "log": "build-validation/test_bz_logs_integrated_arm.py.log"
+    },
+    {
+      "check": "test_common_car_toyota_ts_integrated_arm.py",
+      "returncode": 0,
+      "execution": "fresh",
+      "seconds": 24.9,
+      "log": "build-validation/test_common_car_toyota_ts_integrated_arm.py.log"
+    },
+    {
+      "check": "test_common_command_getters_arm.py",
+      "returncode": 0,
+      "execution": "fresh",
+      "seconds": 14.03,
+      "log": "build-validation/test_common_command_getters_arm.py.log"
+    },
+    {
+      "check": "test_constructors_arm.py",
+      "returncode": 0,
+      "execution": "fresh",
+      "seconds": 4.32,
+      "log": "build-validation/test_constructors_arm.py.log"
+    },
+    {
+      "check": "test_destructors_arm.py",
+      "returncode": 0,
+      "execution": "fresh",
+      "seconds": 4.87,
+      "log": "build-validation/test_destructors_arm.py.log"
+    },
+    {
+      "check": "test_equalizer_arm.py",
+      "returncode": 0,
+      "execution": "fresh",
+      "seconds": 0.66,
+      "log": "build-validation/test_equalizer_arm.py.log"
+    },
+    {
+      "check": "test_core_jni_getters_arm.py",
+      "returncode": 0,
+      "execution": "fresh",
+      "seconds": 33.66,
+      "log": "build-validation/test_core_jni_getters_arm.py.log"
+    },
+    {
+      "check": "test_extended_car_commands_arm.py",
+      "returncode": 0,
+      "execution": "fresh",
+      "seconds": 7.63,
+      "log": "build-validation/test_extended_car_commands_arm.py.log"
+    },
+    {
+      "check": "test_factory_arm.py",
+      "returncode": 0,
+      "execution": "fresh",
+      "seconds": 1.52,
+      "log": "build-validation/test_factory_arm.py.log"
+    },
+    {
+      "check": "test_bz_profile_arm.py",
+      "returncode": 0,
+      "execution": "fresh",
+      "seconds": 127.81,
+      "log": "build-validation/test_bz_profile_arm.py.log"
+    },
+    {
+      "check": "test_fiesta_persistence_arm.py",
+      "returncode": 0,
+      "execution": "fresh",
+      "seconds": 0.97,
+      "log": "build-validation/test_fiesta_persistence_arm.py.log"
+    },
+    {
+      "check": "test_bmw_mini_profile_integrated_arm.py",
+      "returncode": 0,
+      "execution": "fresh",
+      "seconds": 227.82,
+      "log": "build-validation/test_bmw_mini_profile_integrated_arm.py.log"
+    },
+    {
+      "check": "test_ford_aux_profile_integrated_arm.py",
+      "returncode": 0,
+      "execution": "fresh",
+      "seconds": 24.6,
+      "log": "build-validation/test_ford_aux_profile_integrated_arm.py.log"
+    },
+    {
+      "check": "test_extended_car_aux_integrated_arm.py",
+      "returncode": 0,
+      "execution": "fresh",
+      "seconds": 61.35,
+      "log": "build-validation/test_extended_car_aux_integrated_arm.py.log"
+    },
+    {
+      "check": "test_climate_arm.py",
+      "returncode": 0,
+      "execution": "fresh",
+      "seconds": 166.02,
+      "log": "build-validation/test_climate_arm.py.log"
+    },
+    {
+      "check": "test_base_info_integrated_arm.py",
+      "returncode": 0,
+      "execution": "fresh",
+      "seconds": 446.4,
+      "log": "build-validation/test_base_info_integrated_arm.py.log"
+    },
+    {
+      "check": "test_climate_integrated_arm.py",
+      "returncode": 0,
+      "execution": "fresh",
+      "seconds": 172.43,
+      "log": "build-validation/test_climate_integrated_arm.py.log"
+    },
+    {
+      "check": "test_door_state_arm.py",
+      "returncode": 0,
+      "execution": "fresh",
+      "seconds": 123.74,
+      "log": "build-validation/test_door_state_arm.py.log"
+    },
+    {
+      "check": "test_ford_rzc_getters_arm.py",
+      "returncode": 0,
+      "execution": "fresh",
+      "seconds": 23.45,
+      "log": "build-validation/test_ford_rzc_getters_arm.py.log"
+    },
+    {
+      "check": "test_ford_mustang_profile_arm.py",
+      "returncode": 0,
+      "execution": "fresh",
+      "seconds": 102.36,
+      "log": "build-validation/test_ford_mustang_profile_arm.py.log"
+    },
+    {
+      "check": "test_ford_rp3_xp_profile_arm.py",
+      "returncode": 0,
+      "execution": "fresh",
+      "seconds": 69.01,
+      "log": "build-validation/test_ford_rp3_xp_profile_arm.py.log"
+    },
+    {
+      "check": "test_ford_transit_profile_arm.py",
+      "returncode": 0,
+      "execution": "fresh",
+      "seconds": 17.69,
+      "log": "build-validation/test_ford_transit_profile_arm.py.log"
+    },
+    {
+      "check": "test_car_settings_arm.py",
+      "returncode": 0,
+      "execution": "fresh",
+      "seconds": 244.98,
+      "log": "build-validation/test_car_settings_arm.py.log"
+    },
+    {
+      "check": "test_ford_wc_getters_arm.py",
+      "returncode": 0,
+      "execution": "fresh",
+      "seconds": 17.24,
+      "log": "build-validation/test_ford_wc_getters_arm.py.log"
+    },
+    {
+      "check": "test_ford_wc_commands_integrated_arm.py",
+      "returncode": 0,
+      "execution": "fresh",
+      "seconds": 20.55,
+      "log": "build-validation/test_ford_wc_commands_integrated_arm.py.log"
+    },
+    {
+      "check": "test_ford_profile_arm.py",
+      "returncode": 0,
+      "execution": "fresh",
+      "seconds": 148.02,
+      "log": "build-validation/test_ford_profile_arm.py.log"
+    },
+    {
+      "check": "test_ford_xc_getters_arm.py",
+      "returncode": 0,
+      "execution": "fresh",
+      "seconds": 10.08,
+      "log": "build-validation/test_ford_xc_getters_arm.py.log"
+    },
+    {
+      "check": "test_ford_getters_arm.py",
+      "returncode": 0,
+      "execution": "fresh",
+      "seconds": 184.69,
+      "log": "build-validation/test_ford_getters_arm.py.log"
+    },
+    {
+      "check": "test_ford_xc_commands_integrated_arm.py",
+      "returncode": 0,
+      "execution": "fresh",
+      "seconds": 36.67,
+      "log": "build-validation/test_ford_xc_commands_integrated_arm.py.log"
+    },
+    {
+      "check": "test_ford_xc_profile_arm.py",
+      "returncode": 0,
+      "execution": "fresh",
+      "seconds": 12.79,
+      "log": "build-validation/test_ford_xc_profile_arm.py.log"
+    },
+    {
+      "check": "test_ecd_keys_arm.py",
+      "returncode": 0,
+      "execution": "fresh",
+      "seconds": 247.69,
+      "log": "build-validation/test_ecd_keys_arm.py.log"
+    },
+    {
+      "check": "test_ford_xfy_profile_jni_arm.py",
+      "returncode": 0,
+      "execution": "fresh",
+      "seconds": 18.84,
+      "log": "build-validation/test_ford_xfy_profile_jni_arm.py.log"
+    },
+    {
+      "check": "test_bmw_mini_profile_arm.py",
+      "returncode": 0,
+      "execution": "fresh",
+      "seconds": 597.4,
+      "log": "build-validation/test_bmw_mini_profile_arm.py.log"
+    },
+    {
+      "check": "test_formatted_sources_arm.py",
+      "returncode": 0,
+      "execution": "fresh",
+      "seconds": 11.08,
+      "log": "build-validation/test_formatted_sources_arm.py.log"
+    },
+    {
+      "check": "test_ford_wc_profile_arm.py",
+      "returncode": 0,
+      "execution": "fresh",
+      "seconds": 98.21,
+      "log": "build-validation/test_ford_wc_profile_arm.py.log"
+    },
+    {
+      "check": "test_gm_onstar_jni_arm.py",
+      "returncode": 0,
+      "execution": "fresh",
+      "seconds": 15.59,
+      "log": "build-validation/test_gm_onstar_jni_arm.py.log"
+    },
+    {
+      "check": "test_gm_rzc_getters_arm.py",
+      "returncode": 0,
+      "execution": "fresh",
+      "seconds": 7.62,
+      "log": "build-validation/test_gm_rzc_getters_arm.py.log"
+    },
+    {
+      "check": "test_ford_xc_profile_integrated_arm.py",
+      "returncode": 0,
+      "execution": "fresh",
+      "seconds": 70.58,
+      "log": "build-validation/test_ford_xc_profile_integrated_arm.py.log"
+    },
+    {
+      "check": "test_gm_rzc_jni_arm.py",
+      "returncode": 0,
+      "execution": "fresh",
+      "seconds": 12.48,
+      "log": "build-validation/test_gm_rzc_jni_arm.py.log"
+    },
+    {
+      "check": "test_ford_xfy_profile_arm.py",
+      "returncode": 0,
+      "execution": "fresh",
+      "seconds": 73.12,
+      "log": "build-validation/test_ford_xfy_profile_arm.py.log"
+    },
+    {
+      "check": "test_gm_profile_integrated_arm.py",
+      "returncode": 0,
+      "execution": "fresh",
+      "seconds": 30.91,
+      "log": "build-validation/test_gm_profile_integrated_arm.py.log"
+    },
+    {
+      "check": "test_ford_wc_profile_integrated_arm.py",
+      "returncode": 0,
+      "execution": "fresh",
+      "seconds": 113.69,
+      "log": "build-validation/test_ford_wc_profile_integrated_arm.py.log"
+    },
+    {
+      "check": "test_ford_profile_integrated_arm.py",
+      "returncode": 0,
+      "execution": "fresh",
+      "seconds": 217.94,
+      "log": "build-validation/test_ford_profile_integrated_arm.py.log"
+    },
+    {
+      "check": "test_ford_mustang_profile_integrated_arm.py",
+      "returncode": 0,
+      "execution": "fresh",
+      "seconds": 256.85,
+      "log": "build-validation/test_ford_mustang_profile_integrated_arm.py.log"
+    },
+    {
+      "check": "test_gm_wc_jni_arm.py",
+      "returncode": 0,
+      "execution": "fresh",
+      "seconds": 12.68,
+      "log": "build-validation/test_gm_wc_jni_arm.py.log"
+    },
+    {
+      "check": "test_gm_rzc_profile_integrated_arm.py",
+      "returncode": 0,
+      "execution": "fresh",
+      "seconds": 32.57,
+      "log": "build-validation/test_gm_rzc_profile_integrated_arm.py.log"
+    },
+    {
+      "check": "test_gm_wc_getters_arm.py",
+      "returncode": 0,
+      "execution": "fresh",
+      "seconds": 32.36,
+      "log": "build-validation/test_gm_wc_getters_arm.py.log"
+    },
+    {
+      "check": "test_golf_aux_getters_arm.py",
+      "returncode": 0,
+      "execution": "fresh",
+      "seconds": 10.18,
+      "log": "build-validation/test_golf_aux_getters_arm.py.log"
+    },
+    {
+      "check": "test_gm_sb_commands_integrated_arm.py",
+      "returncode": 0,
+      "execution": "fresh",
+      "seconds": 45.23,
+      "log": "build-validation/test_gm_sb_commands_integrated_arm.py.log"
+    },
+    {
+      "check": "test_formatted_integrated_arm.py",
+      "returncode": 0,
+      "execution": "fresh",
+      "seconds": 112.43,
+      "log": "build-validation/test_formatted_integrated_arm.py.log"
+    },
+    {
+      "check": "test_gm_wc_profile_arm.py",
+      "returncode": 0,
+      "execution": "fresh",
+      "seconds": 47.89,
+      "log": "build-validation/test_gm_wc_profile_arm.py.log"
+    },
+    {
+      "check": "test_gm_profile_arm.py",
+      "returncode": 0,
+      "execution": "fresh",
+      "seconds": 105.92,
+      "log": "build-validation/test_gm_profile_arm.py.log"
+    },
+    {
+      "check": "test_golf_wc_driving_arm.py",
+      "returncode": 0,
+      "execution": "fresh",
+      "seconds": 15.03,
+      "log": "build-validation/test_golf_wc_driving_arm.py.log"
+    },
+    {
+      "check": "test_golf_base_xp_profile_integrated_arm.py",
+      "returncode": 0,
+      "execution": "fresh",
+      "seconds": 36.12,
+      "log": "build-validation/test_golf_base_xp_profile_integrated_arm.py.log"
+    },
+    {
+      "check": "test_golf_base_profile_integrated_arm.py",
+      "returncode": 0,
+      "execution": "fresh",
+      "seconds": 62.5,
+      "log": "build-validation/test_golf_base_profile_integrated_arm.py.log"
+    },
+    {
+      "check": "test_golf_base_xp_profile_arm.py",
+      "returncode": 0,
+      "execution": "fresh",
+      "seconds": 62.96,
+      "log": "build-validation/test_golf_base_xp_profile_arm.py.log"
+    },
+    {
+      "check": "test_gm_sb_profile_arm.py",
+      "returncode": 0,
+      "execution": "fresh",
+      "seconds": 114.32,
+      "log": "build-validation/test_gm_sb_profile_arm.py.log"
+    },
+    {
+      "check": "test_handler_arm.py",
+      "returncode": 0,
+      "execution": "fresh",
+      "seconds": 0.76,
+      "log": "build-validation/test_handler_arm.py.log"
+    },
+    {
+      "check": "test_golf_wc_integrated_arm.py",
+      "returncode": 0,
+      "execution": "fresh",
+      "seconds": 27.16,
+      "log": "build-validation/test_golf_wc_integrated_arm.py.log"
+    },
+    {
+      "check": "test_golf_wc_getters_arm.py",
+      "returncode": 0,
+      "execution": "fresh",
+      "seconds": 41.23,
+      "log": "build-validation/test_golf_wc_getters_arm.py.log"
+    },
+    {
+      "check": "test_jni_commands_arm.py",
+      "returncode": 0,
+      "execution": "fresh",
+      "seconds": 2.12,
+      "log": "build-validation/test_jni_commands_arm.py.log"
+    },
+    {
+      "check": "test_golf_base_profile_arm.py",
+      "returncode": 0,
+      "execution": "fresh",
+      "seconds": 104.61,
+      "log": "build-validation/test_golf_base_profile_arm.py.log"
+    },
+    {
+      "check": "test_jni_onload_arm.py",
+      "returncode": 0,
+      "execution": "fresh",
+      "seconds": 0.96,
+      "log": "build-validation/test_jni_onload_arm.py.log"
+    },
+    {
+      "check": "test_gm_wc_settings_integrated_arm.py",
+      "returncode": 0,
+      "execution": "fresh",
+      "seconds": 113.89,
+      "log": "build-validation/test_gm_wc_settings_integrated_arm.py.log"
+    },
+    {
+      "check": "test_ford_rzc_profile_arm.py",
+      "returncode": 0,
+      "execution": "fresh",
+      "seconds": 319.71,
+      "log": "build-validation/test_ford_rzc_profile_arm.py.log"
+    },
+    {
+      "check": "test_jni_getters_arm.py",
+      "returncode": 0,
+      "execution": "fresh",
+      "seconds": 14.58,
+      "log": "build-validation/test_jni_getters_arm.py.log"
+    },
+    {
+      "check": "test_jni_query_bridge_arm.py",
+      "returncode": 0,
+      "execution": "fresh",
+      "seconds": 7.42,
+      "log": "build-validation/test_jni_query_bridge_arm.py.log"
+    },
+    {
+      "check": "test_leaf_arm.py",
+      "returncode": 0,
+      "execution": "fresh",
+      "seconds": 1.17,
+      "log": "build-validation/test_leaf_arm.py.log"
+    },
+    {
+      "check": "test_lifecycle_arm.py",
+      "returncode": 0,
+      "execution": "fresh",
+      "seconds": 0.52,
+      "log": "build-validation/test_lifecycle_arm.py.log"
+    },
+    {
+      "check": "test_jni_unload_arm.py",
+      "returncode": 0,
+      "execution": "fresh",
+      "seconds": 7.73,
+      "log": "build-validation/test_jni_unload_arm.py.log"
+    },
+    {
+      "check": "test_media_bridge_arm.py",
+      "returncode": 0,
+      "execution": "fresh",
+      "seconds": 1.12,
+      "log": "build-validation/test_media_bridge_arm.py.log"
+    },
+    {
+      "check": "test_gm_rzc_profile_arm.py",
+      "returncode": 0,
+      "execution": "fresh",
+      "seconds": 168.5,
+      "log": "build-validation/test_gm_rzc_profile_arm.py.log"
+    },
+    {
+      "check": "test_magoten_getters_arm.py",
+      "returncode": 0,
+      "execution": "fresh",
+      "seconds": 19.54,
+      "log": "build-validation/test_magoten_getters_arm.py.log"
+    },
+    {
+      "check": "test_media_details_arm.py",
+      "returncode": 0,
+      "execution": "fresh",
+      "seconds": 14.74,
+      "log": "build-validation/test_media_details_arm.py.log"
+    },
+    {
+      "check": "test_golf_getters_arm.py",
+      "returncode": 0,
+      "execution": "fresh",
+      "seconds": 156.01,
+      "log": "build-validation/test_golf_getters_arm.py.log"
+    },
+    {
+      "check": "test_ford_rzc_profile_integrated_arm.py",
+      "returncode": 0,
+      "execution": "fresh",
+      "seconds": 408.74,
+      "log": "build-validation/test_ford_rzc_profile_integrated_arm.py.log"
+    },
+    {
+      "check": "test_media_state_arm.py",
+      "returncode": 0,
+      "execution": "fresh",
+      "seconds": 28.46,
+      "log": "build-validation/test_media_state_arm.py.log"
+    },
+    {
+      "check": "test_base_info_arm.py",
+      "returncode": 0,
+      "execution": "fresh",
+      "seconds": 911.7,
+      "log": "build-validation/test_base_info_arm.py.log"
+    },
+    {
+      "check": "test_golf_wc_profile_integrated_arm.py",
+      "returncode": 0,
+      "execution": "fresh",
+      "seconds": 170.36,
+      "log": "build-validation/test_golf_wc_profile_integrated_arm.py.log"
+    },
+    {
+      "check": "test_native_can_arm.py",
+      "returncode": 0,
+      "execution": "fresh",
+      "seconds": 1.37,
+      "log": "build-validation/test_native_can_arm.py.log"
+    },
+    {
+      "check": "test_native_commands_arm.py",
+      "returncode": 0,
+      "execution": "fresh",
+      "seconds": 2.02,
+      "log": "build-validation/test_native_commands_arm.py.log"
+    },
+    {
+      "check": "test_native_completion_a_arm.py",
+      "returncode": 0,
+      "execution": "fresh",
+      "seconds": 1.32,
+      "log": "build-validation/test_native_completion_a_arm.py.log"
+    },
+    {
+      "check": "test_native_completion_b_arm.py",
+      "returncode": 0,
+      "execution": "fresh",
+      "seconds": 1.72,
+      "log": "build-validation/test_native_completion_b_arm.py.log"
+    },
+    {
+      "check": "test_golf_wc_profile_arm.py",
+      "returncode": 0,
+      "execution": "fresh",
+      "seconds": 193.76,
+      "log": "build-validation/test_golf_wc_profile_arm.py.log"
+    },
+    {
+      "check": "test_native_completion_c_arm.py",
+      "returncode": 0,
+      "execution": "fresh",
+      "seconds": 28.21,
+      "log": "build-validation/test_native_completion_c_arm.py.log"
+    },
+    {
+      "check": "test_nissan_getters_arm.py",
+      "returncode": 0,
+      "execution": "fresh",
+      "seconds": 10.53,
+      "log": "build-validation/test_nissan_getters_arm.py.log"
+    },
+    {
+      "check": "test_media_getters_integrated_arm.py",
+      "returncode": 0,
+      "execution": "fresh",
+      "seconds": 117.21,
+      "log": "build-validation/test_media_getters_integrated_arm.py.log"
+    },
+    {
+      "check": "test_meter_decoders_arm.py",
+      "returncode": 0,
+      "execution": "fresh",
+      "seconds": 78.76,
+      "log": "build-validation/test_meter_decoders_arm.py.log"
+    },
+    {
+      "check": "test_nissan_profile_arm.py",
+      "returncode": 0,
+      "execution": "fresh",
+      "seconds": 33.67,
+      "log": "build-validation/test_nissan_profile_arm.py.log"
+    },
+    {
+      "check": "test_nissan_rzc_jni_integrated_arm.py",
+      "returncode": 0,
+      "execution": "fresh",
+      "seconds": 22.56,
+      "log": "build-validation/test_nissan_rzc_jni_integrated_arm.py.log"
+    },
+    {
+      "check": "test_media_details_integrated_arm.py",
+      "returncode": 0,
+      "execution": "fresh",
+      "seconds": 205.29,
+      "log": "build-validation/test_media_details_integrated_arm.py.log"
+    },
+    {
+      "check": "test_keys_integrated_arm.py",
+      "returncode": 0,
+      "execution": "fresh",
+      "seconds": 252.63,
+      "log": "build-validation/test_keys_integrated_arm.py.log"
+    },
+    {
+      "check": "test_old_fiesta_remaining_arm.py",
+      "returncode": 0,
+      "execution": "fresh",
+      "seconds": 25.71,
+      "log": "build-validation/test_old_fiesta_remaining_arm.py.log"
+    },
+    {
+      "check": "test_host_compass_arm.py",
+      "returncode": 0,
+      "execution": "fresh",
+      "seconds": 292.72,
+      "log": "build-validation/test_host_compass_arm.py.log"
+    },
+    {
+      "check": "test_nissan_rzc_profile_integrated_arm.py",
+      "returncode": 0,
+      "execution": "fresh",
+      "seconds": 52.15,
+      "log": "build-validation/test_nissan_rzc_profile_integrated_arm.py.log"
+    },
+    {
+      "check": "test_nissan_rzc_profile_arm.py",
+      "returncode": 0,
+      "execution": "fresh",
+      "seconds": 62.02,
+      "log": "build-validation/test_nissan_rzc_profile_arm.py.log"
+    },
+    {
+      "check": "test_nissan_profile_integrated_arm.py",
+      "returncode": 0,
+      "execution": "fresh",
+      "seconds": 83.29,
+      "log": "build-validation/test_nissan_profile_integrated_arm.py.log"
+    },
+    {
+      "check": "test_message_dispatchers_arm.py",
+      "returncode": 0,
+      "execution": "fresh",
+      "seconds": 170.25,
+      "log": "build-validation/test_message_dispatchers_arm.py.log"
+    },
+    {
+      "check": "test_profile_initializers_arm.py",
+      "returncode": 0,
+      "execution": "fresh",
+      "seconds": 11.78,
+      "log": "build-validation/test_profile_initializers_arm.py.log"
+    },
+    {
+      "check": "test_media_decoders_arm.py",
+      "returncode": 0,
+      "execution": "fresh",
+      "seconds": 293.19,
+      "log": "build-validation/test_media_decoders_arm.py.log"
+    },
+    {
+      "check": "test_profile_lifecycle_arm.py",
+      "returncode": 0,
+      "execution": "fresh",
+      "seconds": 24.45,
+      "log": "build-validation/test_profile_lifecycle_arm.py.log"
+    },
+    {
+      "check": "test_psa_memory_jni_arm.py",
+      "returncode": 0,
+      "execution": "fresh",
+      "seconds": 17.95,
+      "log": "build-validation/test_psa_memory_jni_arm.py.log"
+    },
+    {
+      "check": "test_packet_decoders_arm.py",
+      "returncode": 0,
+      "execution": "fresh",
+      "seconds": 70.46,
+      "log": "build-validation/test_packet_decoders_arm.py.log"
+    },
+    {
+      "check": "test_media_getters_arm.py",
+      "returncode": 0,
+      "execution": "fresh",
+      "seconds": 317.21,
+      "log": "build-validation/test_media_getters_arm.py.log"
+    },
+    {
+      "check": "test_psa_profile_integrated_arm.py",
+      "returncode": 0,
+      "execution": "fresh",
+      "seconds": 23.35,
+      "log": "build-validation/test_psa_profile_integrated_arm.py.log"
+    },
+    {
+      "check": "test_psa_rzc_profile_integrated_arm.py",
+      "returncode": 0,
+      "execution": "fresh",
+      "seconds": 29.81,
+      "log": "build-validation/test_psa_rzc_profile_integrated_arm.py.log"
+    },
+    {
+      "check": "test_psa_source_jni_arm.py",
+      "returncode": 0,
+      "execution": "fresh",
+      "seconds": 83.62,
+      "log": "build-validation/test_psa_source_jni_arm.py.log"
+    },
+    {
+      "check": "test_psa_profile_arm.py",
+      "returncode": 0,
+      "execution": "fresh",
+      "seconds": 140.51,
+      "log": "build-validation/test_psa_profile_arm.py.log"
+    },
+    {
+      "check": "test_id3_senders_arm.py",
+      "returncode": 0,
+      "execution": "fresh",
+      "seconds": 495.88,
+      "log": "build-validation/test_id3_senders_arm.py.log"
+    },
+    {
+      "check": "test_psa_source_profile_integrated_arm.py",
+      "returncode": 0,
+      "execution": "fresh",
+      "seconds": 6.67,
+      "log": "build-validation/test_psa_source_profile_integrated_arm.py.log"
+    },
+    {
+      "check": "test_psa_bz_getters_arm.py",
+      "returncode": 0,
+      "execution": "fresh",
+      "seconds": 216.59,
+      "log": "build-validation/test_psa_bz_getters_arm.py.log"
+    },
+    {
+      "check": "test_psa_keys_integrated_arm.py",
+      "returncode": 0,
+      "execution": "fresh",
+      "seconds": 214.61,
+      "log": "build-validation/test_psa_keys_integrated_arm.py.log"
+    },
+    {
+      "check": "test_psa_wc_jni_arm.py",
+      "returncode": 0,
+      "execution": "fresh",
+      "seconds": 44.48,
+      "log": "build-validation/test_psa_wc_jni_arm.py.log"
+    },
+    {
+      "check": "test_psa_rzc_profile_arm.py",
+      "returncode": 0,
+      "execution": "fresh",
+      "seconds": 175.7,
+      "log": "build-validation/test_psa_rzc_profile_arm.py.log"
+    },
+    {
+      "check": "test_radar_arm.py",
+      "returncode": 0,
+      "execution": "fresh",
+      "seconds": 1.47,
+      "log": "build-validation/test_radar_arm.py.log"
+    },
+    {
+      "check": "test_out_temperatures_arm.py",
+      "returncode": 0,
+      "execution": "fresh",
+      "seconds": 282.99,
+      "log": "build-validation/test_out_temperatures_arm.py.log"
+    },
+    {
+      "check": "test_psa_wc_profile_integrated_arm.py",
+      "returncode": 0,
+      "execution": "fresh",
+      "seconds": 50.53,
+      "log": "build-validation/test_psa_wc_profile_integrated_arm.py.log"
+    },
+    {
+      "check": "test_keys_arm.py",
+      "returncode": 0,
+      "execution": "fresh",
+      "seconds": 579.12,
+      "log": "build-validation/test_keys_arm.py.log"
+    },
+    {
+      "check": "test_psa_wc_profile_arm.py",
+      "returncode": 0,
+      "execution": "fresh",
+      "seconds": 106.06,
+      "log": "build-validation/test_psa_wc_profile_arm.py.log"
+    },
+    {
+      "check": "test_psa_source_profile_arm.py",
+      "returncode": 0,
+      "execution": "fresh",
+      "seconds": 131.06,
+      "log": "build-validation/test_psa_source_profile_arm.py.log"
+    },
+    {
+      "check": "test_phone_senders_arm.py",
+      "returncode": 0,
+      "execution": "fresh",
+      "seconds": 327.92,
+      "log": "build-validation/test_phone_senders_arm.py.log"
+    },
+    {
+      "check": "test_singleton_profiles_chunk_c_arm.py",
+      "returncode": 0,
+      "execution": "fresh",
+      "seconds": 60.95,
+      "log": "build-validation/test_singleton_profiles_chunk_c_arm.py.log"
+    },
+    {
+      "check": "test_singleton_profiles_chunk_d_arm.py",
+      "returncode": 0,
+      "execution": "fresh",
+      "seconds": 73.31,
+      "log": "build-validation/test_singleton_profiles_chunk_d_arm.py.log"
+    },
+    {
+      "check": "test_query_aux_arm.py",
+      "returncode": 0,
+      "execution": "fresh",
+      "seconds": 165.24,
+      "log": "build-validation/test_query_aux_arm.py.log"
+    },
+    {
+      "check": "test_singleton_profiles_chunk_b_arm.py",
+      "returncode": 0,
+      "execution": "fresh",
+      "seconds": 105.01,
+      "log": "build-validation/test_singleton_profiles_chunk_b_arm.py.log"
+    },
+    {
+      "check": "test_query_senders_arm.py",
+      "returncode": 0,
+      "execution": "fresh",
+      "seconds": 178.92,
+      "log": "build-validation/test_query_senders_arm.py.log"
+    },
+    {
+      "check": "test_navigation_senders_arm.py",
+      "returncode": 0,
+      "execution": "fresh",
+      "seconds": 552.11,
+      "log": "build-validation/test_navigation_senders_arm.py.log"
+    },
+    {
+      "check": "test_radar_aux_arm.py",
+      "returncode": 0,
+      "execution": "fresh",
+      "seconds": 186.68,
+      "log": "build-validation/test_radar_aux_arm.py.log"
+    },
+    {
+      "check": "test_singleton_profiles_chunk_g_arm.py",
+      "returncode": 0,
+      "execution": "fresh",
+      "seconds": 59.8,
+      "log": "build-validation/test_singleton_profiles_chunk_g_arm.py.log"
+    },
+    {
+      "check": "test_singleton_profiles_chunk_f_arm.py",
+      "returncode": 0,
+      "execution": "fresh",
+      "seconds": 73.22,
+      "log": "build-validation/test_singleton_profiles_chunk_f_arm.py.log"
+    },
+    {
+      "check": "test_singleton_profiles_chunk_e_arm.py",
+      "returncode": 0,
+      "execution": "fresh",
+      "seconds": 96.79,
+      "log": "build-validation/test_singleton_profiles_chunk_e_arm.py.log"
+    },
+    {
+      "check": "test_radar_integrated_arm.py",
+      "returncode": 0,
+      "execution": "fresh",
+      "seconds": 204.09,
+      "log": "build-validation/test_radar_integrated_arm.py.log"
+    },
+    {
+      "check": "test_p_keys_arm.py",
+      "returncode": 0,
+      "execution": "fresh",
+      "seconds": 515.74,
+      "log": "build-validation/test_p_keys_arm.py.log"
+    },
+    {
+      "check": "test_singleton_profiles_chunk_k_arm.py",
+      "returncode": 0,
+      "execution": "fresh",
+      "seconds": 70.61,
+      "log": "build-validation/test_singleton_profiles_chunk_k_arm.py.log"
+    },
+    {
+      "check": "test_singleton_profiles_chunk_n_arm.py",
+      "returncode": 0,
+      "execution": "fresh",
+      "seconds": 31.3,
+      "log": "build-validation/test_singleton_profiles_chunk_n_arm.py.log"
+    },
+    {
+      "check": "test_singleton_profiles_chunk_j_arm.py",
+      "returncode": 0,
+      "execution": "fresh",
+      "seconds": 101.85,
+      "log": "build-validation/test_singleton_profiles_chunk_j_arm.py.log"
+    },
+    {
+      "check": "test_singleton_profiles_chunk_i_arm.py",
+      "returncode": 0,
+      "execution": "fresh",
+      "seconds": 111.32,
+      "log": "build-validation/test_singleton_profiles_chunk_i_arm.py.log"
+    },
+    {
+      "check": "test_singleton_profiles_chunk_h_arm.py",
+      "returncode": 0,
+      "execution": "fresh",
+      "seconds": 226.11,
+      "log": "build-validation/test_singleton_profiles_chunk_h_arm.py.log"
+    },
+    {
+      "check": "test_singleton_profiles_chunk_q_arm.py",
+      "returncode": 0,
+      "execution": "fresh",
+      "seconds": 199.17,
+      "log": "build-validation/test_singleton_profiles_chunk_q_arm.py.log"
+    },
+    {
+      "check": "test_pan_keys_arm.py",
+      "returncode": 0,
+      "execution": "fresh",
+      "seconds": 728.99,
+      "log": "build-validation/test_pan_keys_arm.py.log"
+    },
+    {
+      "check": "test_source_control_arm.py",
+      "returncode": 0,
+      "execution": "fresh",
+      "seconds": 69.81,
+      "log": "build-validation/test_source_control_arm.py.log"
+    },
+    {
+      "check": "test_singleton_profiles_chunk_p_arm.py",
+      "returncode": 0,
+      "execution": "fresh",
+      "seconds": 307.42,
+      "log": "build-validation/test_singleton_profiles_chunk_p_arm.py.log"
+    },
+    {
+      "check": "test_singleton_profiles_chunk_l_arm.py",
+      "returncode": 0,
+      "execution": "fresh",
+      "seconds": 344.72,
+      "log": "build-validation/test_singleton_profiles_chunk_l_arm.py.log"
+    },
+    {
+      "check": "test_source_packets_arm.py",
+      "returncode": 0,
+      "execution": "fresh",
+      "seconds": 16.69,
+      "log": "build-validation/test_source_packets_arm.py.log"
+    },
+    {
+      "check": "test_settings_decoders_arm.py",
+      "returncode": 0,
+      "execution": "fresh",
+      "seconds": 518.59,
+      "log": "build-validation/test_settings_decoders_arm.py.log"
+    },
+    {
+      "check": "test_startup_arm.py",
+      "returncode": 0,
+      "execution": "fresh",
+      "seconds": 0.87,
+      "log": "build-validation/test_startup_arm.py.log"
+    },
+    {
+      "check": "test_state_functions_arm.py",
+      "returncode": 0,
+      "execution": "fresh",
+      "seconds": 18.44,
+      "log": "build-validation/test_state_functions_arm.py.log"
+    },
+    {
+      "check": "test_singleton_profiles_chunk_s_arm.py",
+      "returncode": 0,
+      "execution": "fresh",
+      "seconds": 310.98,
+      "log": "build-validation/test_singleton_profiles_chunk_s_arm.py.log"
+    },
+    {
+      "check": "test_singleton_profiles_chunk_t_arm.py",
+      "returncode": 0,
+      "execution": "fresh",
+      "seconds": 320.19,
+      "log": "build-validation/test_singleton_profiles_chunk_t_arm.py.log"
+    },
+    {
+      "check": "test_temperature_aux_arm.py",
+      "returncode": 0,
+      "execution": "fresh",
+      "seconds": 20.24,
+      "log": "build-validation/test_temperature_aux_arm.py.log"
+    },
+    {
+      "check": "test_radar_decoders_arm.py",
+      "returncode": 0,
+      "execution": "fresh",
+      "seconds": 614.39,
+      "log": "build-validation/test_radar_decoders_arm.py.log"
+    },
+    {
+      "check": "test_source_senders_arm.py",
+      "returncode": 0,
+      "execution": "fresh",
+      "seconds": 106.76,
+      "log": "build-validation/test_source_senders_arm.py.log"
+    },
+    {
+      "check": "test_source_integrated_arm.py",
+      "returncode": 0,
+      "execution": "fresh",
+      "seconds": 132.79,
+      "log": "build-validation/test_source_integrated_arm.py.log"
+    },
+    {
+      "check": "test_singleton_profiles_chunk_o_arm.py",
+      "returncode": 0,
+      "execution": "fresh",
+      "seconds": 445.57,
+      "log": "build-validation/test_singleton_profiles_chunk_o_arm.py.log"
+    },
+    {
+      "check": "test_toyota_bnr_profile_integrated_arm.py",
+      "returncode": 0,
+      "execution": "fresh",
+      "seconds": 14.84,
+      "log": "build-validation/test_toyota_bnr_profile_integrated_arm.py.log"
+    },
+    {
+      "check": "test_toyota_bnr_profile_arm.py",
+      "returncode": 0,
+      "execution": "fresh",
+      "seconds": 28.91,
+      "log": "build-validation/test_toyota_bnr_profile_arm.py.log"
+    },
+    {
+      "check": "test_toyota_dj_getters_arm.py",
+      "returncode": 0,
+      "execution": "fresh",
+      "seconds": 20.19,
+      "log": "build-validation/test_toyota_dj_getters_arm.py.log"
+    },
+    {
+      "check": "test_singleton_profiles_chunk_u_arm.py",
+      "returncode": 0,
+      "execution": "fresh",
+      "seconds": 327.41,
+      "log": "build-validation/test_singleton_profiles_chunk_u_arm.py.log"
+    },
+    {
+      "check": "test_toyota_dj_profile_arm.py",
+      "returncode": 0,
+      "execution": "fresh",
+      "seconds": 27.0,
+      "log": "build-validation/test_toyota_dj_profile_arm.py.log"
+    },
+    {
+      "check": "test_temperatures_arm.py",
+      "returncode": 0,
+      "execution": "fresh",
+      "seconds": 125.9,
+      "log": "build-validation/test_temperatures_arm.py.log"
+    },
+    {
+      "check": "test_toyota_dj_profile_integrated_arm.py",
+      "returncode": 0,
+      "execution": "fresh",
+      "seconds": 37.86,
+      "log": "build-validation/test_toyota_dj_profile_integrated_arm.py.log"
+    },
+    {
+      "check": "test_toyota_rzc_commands_integrated_arm.py",
+      "returncode": 0,
+      "execution": "fresh",
+      "seconds": 13.48,
+      "log": "build-validation/test_toyota_rzc_commands_integrated_arm.py.log"
+    },
+    {
+      "check": "test_time_senders_arm.py",
+      "returncode": 0,
+      "execution": "fresh",
+      "seconds": 148.49,
+      "log": "build-validation/test_time_senders_arm.py.log"
+    },
+    {
+      "check": "test_singleton_profiles_chunk_v_arm.py",
+      "returncode": 0,
+      "execution": "fresh",
+      "seconds": 330.13,
+      "log": "build-validation/test_singleton_profiles_chunk_v_arm.py.log"
+    },
+    {
+      "check": "test_toyota_profile_integrated_arm.py",
+      "returncode": 0,
+      "execution": "fresh",
+      "seconds": 40.62,
+      "log": "build-validation/test_toyota_profile_integrated_arm.py.log"
+    },
+    {
+      "check": "test_toyota_rzc_getters_arm.py",
+      "returncode": 0,
+      "execution": "fresh",
+      "seconds": 23.24,
+      "log": "build-validation/test_toyota_rzc_getters_arm.py.log"
+    },
+    {
+      "check": "test_toyota_spy_getters_arm.py",
+      "returncode": 0,
+      "execution": "fresh",
+      "seconds": 7.32,
+      "log": "build-validation/test_toyota_spy_getters_arm.py.log"
+    },
+    {
+      "check": "test_toyota_spy_profile_arm.py",
+      "returncode": 0,
+      "execution": "fresh",
+      "seconds": 6.67,
+      "log": "build-validation/test_toyota_spy_profile_arm.py.log"
+    },
+    {
+      "check": "test_toyota_spy_profile_integrated_arm.py",
+      "returncode": 0,
+      "execution": "fresh",
+      "seconds": 11.88,
+      "log": "build-validation/test_toyota_spy_profile_integrated_arm.py.log"
+    },
+    {
+      "check": "test_toyota_rzc_profile_arm.py",
+      "returncode": 0,
+      "execution": "fresh",
+      "seconds": 44.23,
+      "log": "build-validation/test_toyota_rzc_profile_arm.py.log"
+    },
+    {
+      "check": "test_toyota_td_profile_integrated_arm.py",
+      "returncode": 0,
+      "execution": "fresh",
+      "seconds": 15.14,
+      "log": "build-validation/test_toyota_td_profile_integrated_arm.py.log"
+    },
+    {
+      "check": "test_toyota_td_profile_arm.py",
+      "returncode": 0,
+      "execution": "fresh",
+      "seconds": 25.55,
+      "log": "build-validation/test_toyota_td_profile_arm.py.log"
+    },
+    {
+      "check": "test_toyota_ts_getters_arm.py",
+      "returncode": 0,
+      "execution": "fresh",
+      "seconds": 28.2,
+      "log": "build-validation/test_toyota_ts_getters_arm.py.log"
+    },
+    {
+      "check": "test_toyota_wc_getters_arm.py",
+      "returncode": 0,
+      "execution": "fresh",
+      "seconds": 8.08,
+      "log": "build-validation/test_toyota_wc_getters_arm.py.log"
+    },
+    {
+      "check": "test_toyota_profile_arm.py",
+      "returncode": 0,
+      "execution": "fresh",
+      "seconds": 119.78,
+      "log": "build-validation/test_toyota_profile_arm.py.log"
+    },
+    {
+      "check": "test_toyota_rzc_profile_integrated_arm.py",
+      "returncode": 0,
+      "execution": "fresh",
+      "seconds": 78.58,
+      "log": "build-validation/test_toyota_rzc_profile_integrated_arm.py.log"
+    },
+    {
+      "check": "test_toyota_ts_profile_arm.py",
+      "returncode": 0,
+      "execution": "fresh",
+      "seconds": 47.13,
+      "log": "build-validation/test_toyota_ts_profile_arm.py.log"
+    },
+    {
+      "check": "test_toyota_wc_profile_arm.py",
+      "returncode": 0,
+      "execution": "fresh",
+      "seconds": 35.66,
+      "log": "build-validation/test_toyota_wc_profile_arm.py.log"
+    },
+    {
+      "check": "test_toyota_xfy_rdw_commands_arm.py",
+      "returncode": 0,
+      "execution": "fresh",
+      "seconds": 2.27,
+      "log": "build-validation/test_toyota_xfy_rdw_commands_arm.py.log"
+    },
+    {
+      "check": "test_toyota_wc_profile_integrated_arm.py",
+      "returncode": 0,
+      "execution": "fresh",
+      "seconds": 43.52,
+      "log": "build-validation/test_toyota_wc_profile_integrated_arm.py.log"
+    },
+    {
+      "check": "test_toyota_xc_profile_integrated_arm.py",
+      "returncode": 0,
+      "execution": "fresh",
+      "seconds": 29.01,
+      "log": "build-validation/test_toyota_xc_profile_integrated_arm.py.log"
+    },
+    {
+      "check": "test_toyota_xc_profile_arm.py",
+      "returncode": 0,
+      "execution": "fresh",
+      "seconds": 33.71,
+      "log": "build-validation/test_toyota_xc_profile_arm.py.log"
+    },
+    {
+      "check": "test_toyota_xfy_rdw_profile_arm.py",
+      "returncode": 0,
+      "execution": "fresh",
+      "seconds": 20.14,
+      "log": "build-validation/test_toyota_xfy_rdw_profile_arm.py.log"
+    },
+    {
+      "check": "test_source_selectors_arm.py",
+      "returncode": 0,
+      "execution": "fresh",
+      "seconds": 374.24,
+      "log": "build-validation/test_source_selectors_arm.py.log"
+    },
+    {
+      "check": "test_toyota_ts_profile_integrated_arm.py",
+      "returncode": 0,
+      "execution": "fresh",
+      "seconds": 109.11,
+      "log": "build-validation/test_toyota_ts_profile_integrated_arm.py.log"
+    },
+    {
+      "check": "test_toyota_xfy_rdw_profile_integrated_arm.py",
+      "returncode": 0,
+      "execution": "fresh",
+      "seconds": 35.21,
+      "log": "build-validation/test_toyota_xfy_rdw_profile_integrated_arm.py.log"
+    },
+    {
+      "check": "test_tpms_getters_arm.py",
+      "returncode": 0,
+      "execution": "fresh",
+      "seconds": 33.56,
+      "log": "build-validation/test_tpms_getters_arm.py.log"
+    },
+    {
+      "check": "test_sw_keys_integrated_arm.py",
+      "returncode": 0,
+      "execution": "fresh",
+      "seconds": 348.95,
+      "log": "build-validation/test_sw_keys_integrated_arm.py.log"
+    },
+    {
+      "check": "test_ui_bridge_arm.py",
+      "returncode": 0,
+      "execution": "fresh",
+      "seconds": 5.82,
+      "log": "build-validation/test_ui_bridge_arm.py.log"
+    },
+    {
+      "check": "test_versions_arm.py",
+      "returncode": 0,
+      "execution": "fresh",
+      "seconds": 2.22,
+      "log": "build-validation/test_versions_arm.py.log"
+    },
+    {
+      "check": "test_touch_camera_arm.py",
+      "returncode": 0,
+      "execution": "fresh",
+      "seconds": 296.56,
+      "log": "build-validation/test_touch_camera_arm.py.log"
+    },
+    {
+      "check": "test_singleton_profiles_chunk_m_arm.py",
+      "returncode": 0,
+      "execution": "fresh",
+      "seconds": 773.0,
+      "log": "build-validation/test_singleton_profiles_chunk_m_arm.py.log"
+    },
+    {
+      "check": "test_version_decoders_arm.py",
+      "returncode": 0,
+      "execution": "fresh",
+      "seconds": 76.96,
+      "log": "build-validation/test_version_decoders_arm.py.log"
+    },
+    {
+      "check": "test_trip_data_arm.py",
+      "returncode": 0,
+      "execution": "fresh",
+      "seconds": 116.77,
+      "log": "build-validation/test_trip_data_arm.py.log"
+    },
+    {
+      "check": "test_toyota_honda_gm_getters_arm.py",
+      "returncode": 0,
+      "execution": "fresh",
+      "seconds": 322.04,
+      "log": "build-validation/test_toyota_honda_gm_getters_arm.py.log"
+    },
+    {
+      "check": "test_warning_lights_arm.py",
+      "returncode": 0,
+      "execution": "fresh",
+      "seconds": 117.05,
+      "log": "build-validation/test_warning_lights_arm.py.log"
+    },
+    {
+      "check": "test_singleton_profiles_chunk_r_arm.py",
+      "returncode": 0,
+      "execution": "fresh",
+      "seconds": 831.28,
+      "log": "build-validation/test_singleton_profiles_chunk_r_arm.py.log"
+    },
+    {
+      "check": "test_vehicle_info_arm.py",
+      "returncode": 0,
+      "execution": "fresh",
+      "seconds": 163.91,
+      "log": "build-validation/test_vehicle_info_arm.py.log"
+    },
+    {
+      "check": "test_tpms_decoders_arm.py",
+      "returncode": 0,
+      "execution": "fresh",
+      "seconds": 278.96,
+      "log": "build-validation/test_tpms_decoders_arm.py.log"
+    },
+    {
+      "check": "test_sw_keys_arm.py",
+      "returncode": 0,
+      "execution": "fresh",
+      "seconds": 690.87,
+      "log": "build-validation/test_sw_keys_arm.py.log"
+    },
+    {
+      "check": "test_trip_warning_getters_arm.py",
+      "returncode": 0,
+      "execution": "fresh",
+      "seconds": 375.23,
+      "log": "build-validation/test_trip_warning_getters_arm.py.log"
+    },
+    {
+      "check": "test_singleton_profiles_arm.py",
+      "returncode": 0,
+      "execution": "aggregate-current-shards",
+      "shards": 8
+    },
+    {
+      "check": "source-status",
+      "returncode": 0,
+      "execution": "fresh",
+      "seconds": 3.17,
+      "log": "build-validation/source-status.log"
+    }
+  ],
+  "jobs": 12,
+  "singleton_shards": 8,
+  "evidence_reuse_requested": true,
+  "scope": "Checks available in this checkout. Differential agreement is limited to each harness's tested domain; target-device integration requires separate testing."
+}

@@ -1,0 +1,1551 @@
+[
+  {
+    "addr": "0x122204",
+    "name": "CCanHondaDA::SendSRC",
+    "symbols": [
+      "_ZN11CCanHondaDA7SendSRCEv"
+    ],
+    "source": "abi/source_selectors.cpp",
+    "return": "unsigned int",
+    "types": [
+      "void*"
+    ],
+    "output": "evidence/typed-source-selectors/122204.c",
+    "output_sha256": "2e0f4c03d9b030dd6ffcdb1c23f3709073311f25e1b8f71a7bac51fded46e319",
+    "assertions": "evidence/typed-source-selectors/batch.assertions",
+    "assertions_sha256": "44a9303f19e52295154f93ed257f7e8caa0b27b352bf665453b17db0059d1138",
+    "json_evidence": "evidence/typed-source-selectors/batch.json",
+    "json_evidence_sha256": "9707b472dd09213a55ef8aa0ddc673b62e996b34a69e9a07f0d568360f4dddb7",
+    "evidence": "evidence/source-selectors.asm",
+    "assembly_corrections": [
+      "Original PUSH saves R0/R1/R2 in the iPod scratch buffer; a Thumb entry shim preserves incoming R1/R2 for the C++ implementation. Restore R1 division denominators from this+7d4 and scratch word 2.",
+      "Recreate contiguous scratch storage using original offsets; initialize unused padding so partial-word updates do not read indeterminate bits. Payload bytes follow the original explicit stores.",
+      "Use int8_t for recovered signed-byte arithmetic/branches (LDRSB/SXTB); byte stores retain the same low eight bits."
+    ],
+    "dependencies": [
+      "_Z10Can_GetVolv",
+      "_Z13Can_GetUIModev",
+      "_Z13Gan_IsVolMutev",
+      "_Z15Can_GetIpodInfoR11CanIpodInfo",
+      "_Z5Sleepi",
+      "_ZN11CCanHondaDA13OdysseyCarSetEh",
+      "_ZN4CCan12GetMediaInfoEv",
+      "_ZN4CCan12GetRadioInfoEv",
+      "_ZN4CCan9GetBtInfoEv",
+      "_ZNK4CCan13GetCanSubTypeEv"
+    ]
+  },
+  {
+    "addr": "0x127a78",
+    "name": "CCanPSA::SendSrc",
+    "symbols": [
+      "_ZN7CCanPSA7SendSrcEv"
+    ],
+    "source": "abi/source_selectors.cpp",
+    "return": "void",
+    "types": [
+      "void*"
+    ],
+    "output": "evidence/typed-source-selectors/127a78.c",
+    "output_sha256": "f5b52fd6315422085a3ea0358b23b6b59623aa072c7c1da10a8e7a3ba417ddb0",
+    "assertions": "evidence/typed-source-selectors/batch.assertions",
+    "assertions_sha256": "44a9303f19e52295154f93ed257f7e8caa0b27b352bf665453b17db0059d1138",
+    "json_evidence": "evidence/typed-source-selectors/batch.json",
+    "json_evidence_sha256": "9707b472dd09213a55ef8aa0ddc673b62e996b34a69e9a07f0d568360f4dddb7",
+    "evidence": "evidence/source-selectors.asm",
+    "assembly_corrections": [
+      "Recreate contiguous scratch storage using original offsets; initialize unused padding so partial-word updates do not read indeterminate bits. Payload bytes follow the original explicit stores.",
+      "Use int8_t for recovered signed-byte arithmetic/branches (LDRSB/SXTB); byte stores retain the same low eight bits."
+    ],
+    "dependencies": [
+      "_Z13Can_GetUIModev",
+      "_ZN4CCan12GetMediaInfoEv",
+      "_ZN4CCan12GetRadioInfoEv"
+    ]
+  },
+  {
+    "addr": "0x12bb9c",
+    "name": "CCanChrysler::SendSrc",
+    "symbols": [
+      "_ZN12CCanChrysler7SendSrcEv"
+    ],
+    "source": "abi/source_selectors.cpp",
+    "return": "unsigned int",
+    "types": [
+      "void*"
+    ],
+    "output": "evidence/typed-source-selectors/12bb9c.c",
+    "output_sha256": "adf30020d988b0cfb8b1090f967c3eef3d94034a9f74241dd5cc0f6c88e06a0e",
+    "assertions": "evidence/typed-source-selectors/batch.assertions",
+    "assertions_sha256": "44a9303f19e52295154f93ed257f7e8caa0b27b352bf665453b17db0059d1138",
+    "json_evidence": "evidence/typed-source-selectors/batch.json",
+    "json_evidence_sha256": "9707b472dd09213a55ef8aa0ddc673b62e996b34a69e9a07f0d568360f4dddb7",
+    "evidence": "evidence/source-selectors.asm",
+    "assembly_corrections": [
+      "Recreate contiguous scratch storage using original offsets; initialize unused padding so partial-word updates do not read indeterminate bits. Payload bytes follow the original explicit stores.",
+      "Use int8_t for recovered signed-byte arithmetic/branches (LDRSB/SXTB); byte stores retain the same low eight bits."
+    ],
+    "dependencies": [
+      "_Z13Can_GetUIModev",
+      "_ZN4CCan12GetMediaInfoEv",
+      "_ZN4CCan12GetRadioInfoEv"
+    ]
+  },
+  {
+    "addr": "0x12d288",
+    "name": "CCanTrumpchi::SendSrc",
+    "symbols": [
+      "_ZN12CCanTrumpchi7SendSrcEv"
+    ],
+    "source": "abi/source_selectors.cpp",
+    "return": "void",
+    "types": [
+      "void*"
+    ],
+    "output": "evidence/typed-source-selectors/12d288.c",
+    "output_sha256": "21def180a22980c01a7277aa7c4b5feccd1a76a0cb15a01e946df3eaf726b7d8",
+    "assertions": "evidence/typed-source-selectors/batch.assertions",
+    "assertions_sha256": "44a9303f19e52295154f93ed257f7e8caa0b27b352bf665453b17db0059d1138",
+    "json_evidence": "evidence/typed-source-selectors/batch.json",
+    "json_evidence_sha256": "9707b472dd09213a55ef8aa0ddc673b62e996b34a69e9a07f0d568360f4dddb7",
+    "evidence": "evidence/source-selectors.asm",
+    "assembly_corrections": [
+      "Restore direct SP-relative field copies using ARM load/store widths and statement addresses; see source-selectors-stack-copies.json.",
+      "Recreate contiguous scratch storage using original offsets; initialize unused padding so partial-word updates do not read indeterminate bits. Payload bytes follow the original explicit stores.",
+      "Use int8_t for recovered signed-byte arithmetic/branches (LDRSB/SXTB); byte stores retain the same low eight bits."
+    ],
+    "dependencies": [
+      "_Z12GetTickCountv",
+      "_Z13Can_GetBtInfoR9CanBTInfo",
+      "_Z13Can_GetUIModev",
+      "_ZN4CCan12GetMediaInfoEv",
+      "_ZN4CCan12GetRadioInfoEv"
+    ]
+  },
+  {
+    "addr": "0x12e578",
+    "name": "CCanCrosstour14::SendSrc",
+    "symbols": [
+      "_ZN15CCanCrosstour147SendSrcEi"
+    ],
+    "source": "abi/source_selectors.cpp",
+    "return": "void",
+    "types": [
+      "void*",
+      "int"
+    ],
+    "output": "evidence/typed-source-selectors/12e578.c",
+    "output_sha256": "312c3c7d69d4d9d1dd4b5c5ffe35c650749dbe1e1eba4c15f9fe3b7d90190bf7",
+    "assertions": "evidence/typed-source-selectors/batch.assertions",
+    "assertions_sha256": "44a9303f19e52295154f93ed257f7e8caa0b27b352bf665453b17db0059d1138",
+    "json_evidence": "evidence/typed-source-selectors/batch.json",
+    "json_evidence_sha256": "9707b472dd09213a55ef8aa0ddc673b62e996b34a69e9a07f0d568360f4dddb7",
+    "evidence": "evidence/source-selectors.asm",
+    "assembly_corrections": [
+      "Recreate contiguous scratch storage using original offsets; initialize unused padding so partial-word updates do not read indeterminate bits. Payload bytes follow the original explicit stores."
+    ],
+    "dependencies": [
+      "_Z12GetTickCountv",
+      "_Z13Can_GetUIModev",
+      "_Z5Sleepi"
+    ]
+  },
+  {
+    "addr": "0x131fbc",
+    "name": "CCanChryslerOther::SendSrc",
+    "symbols": [
+      "_ZN17CCanChryslerOther7SendSrcEv"
+    ],
+    "source": "abi/source_selectors.cpp",
+    "return": "unsigned int",
+    "types": [
+      "void*"
+    ],
+    "output": "evidence/typed-source-selectors/131fbc.c",
+    "output_sha256": "d0fcd044e5bb93ff3b196e925813fd4a371f1d25861f64bbbe98db3656c506b1",
+    "assertions": "evidence/typed-source-selectors/batch.assertions",
+    "assertions_sha256": "44a9303f19e52295154f93ed257f7e8caa0b27b352bf665453b17db0059d1138",
+    "json_evidence": "evidence/typed-source-selectors/batch.json",
+    "json_evidence_sha256": "9707b472dd09213a55ef8aa0ddc673b62e996b34a69e9a07f0d568360f4dddb7",
+    "evidence": "evidence/source-selectors.asm",
+    "assembly_corrections": [
+      "Recreate contiguous scratch storage using original offsets; initialize unused padding so partial-word updates do not read indeterminate bits. Payload bytes follow the original explicit stores.",
+      "Use int8_t for recovered signed-byte arithmetic/branches (LDRSB/SXTB); byte stores retain the same low eight bits."
+    ],
+    "dependencies": [
+      "_Z13Can_GetUIModev",
+      "_Z5Sleepi",
+      "_ZN4CCan12GetMediaInfoEv",
+      "_ZN4CCan12GetRadioInfoEv"
+    ]
+  },
+  {
+    "addr": "0x136ea4",
+    "name": "CCanChrOthRZ::SendSrc",
+    "symbols": [
+      "_ZN12CCanChrOthRZ7SendSrcEv"
+    ],
+    "source": "abi/source_selectors.cpp",
+    "return": "void",
+    "types": [
+      "void*"
+    ],
+    "output": "evidence/typed-source-selectors/136ea4.c",
+    "output_sha256": "37002dbeb99794a6c5f43f71b607f66d303129c1872b89da8ecd7ee065340b86",
+    "assertions": "evidence/typed-source-selectors/batch.assertions",
+    "assertions_sha256": "44a9303f19e52295154f93ed257f7e8caa0b27b352bf665453b17db0059d1138",
+    "json_evidence": "evidence/typed-source-selectors/batch.json",
+    "json_evidence_sha256": "9707b472dd09213a55ef8aa0ddc673b62e996b34a69e9a07f0d568360f4dddb7",
+    "evidence": "evidence/source-selectors.asm",
+    "assembly_corrections": [
+      "Restore the fourth formatting argument (remainder) stored at SP+4 on preset/FM branches before sprintf.",
+      "Restore signed/unsigned R1 remainder at each AEABI divmod call before its consumer.",
+      "Use int8_t for recovered signed-byte arithmetic/branches (LDRSB/SXTB); byte stores retain the same low eight bits."
+    ],
+    "dependencies": [
+      "_Z13Can_GetUIModev",
+      "_Z17Can_IsCarplayModev",
+      "_ZN12CCanChrOthRZ8RZCDCtrlEhhh",
+      "_ZN4CCan12GetMediaInfoEv",
+      "_ZN4CCan12GetRadioInfoEv",
+      "_ZN4CCan9GetBtInfoEv"
+    ]
+  },
+  {
+    "addr": "0x138150",
+    "name": "CCanCayenne::SendSRC",
+    "symbols": [
+      "_ZN11CCanCayenne7SendSRCEv"
+    ],
+    "source": "abi/source_selectors.cpp",
+    "return": "void",
+    "types": [
+      "void*"
+    ],
+    "output": "evidence/typed-source-selectors/138150.c",
+    "output_sha256": "f5d0f92c875812c5eb0ec56039770a707f917653b7b1623f407c0cdcc9305d55",
+    "assertions": "evidence/typed-source-selectors/batch.assertions",
+    "assertions_sha256": "44a9303f19e52295154f93ed257f7e8caa0b27b352bf665453b17db0059d1138",
+    "json_evidence": "evidence/typed-source-selectors/batch.json",
+    "json_evidence_sha256": "9707b472dd09213a55ef8aa0ddc673b62e996b34a69e9a07f0d568360f4dddb7",
+    "evidence": "evidence/source-selectors.asm",
+    "assembly_corrections": [
+      "Recreate contiguous scratch storage using original offsets; initialize unused padding so partial-word updates do not read indeterminate bits. Payload bytes follow the original explicit stores.",
+      "Use int8_t for recovered signed-byte arithmetic/branches (LDRSB/SXTB); byte stores retain the same low eight bits."
+    ],
+    "dependencies": [
+      "_Z13Can_GetUIModev",
+      "_Z15Can_GetIpodInfoR11CanIpodInfo",
+      "_ZN4CCan12GetMediaInfoEv",
+      "_ZN4CCan12GetRadioInfoEv"
+    ]
+  },
+  {
+    "addr": "0x13b004",
+    "name": "CCanSenova::SendSRC",
+    "symbols": [
+      "_ZN10CCanSenova7SendSRCEv"
+    ],
+    "source": "abi/source_selectors.cpp",
+    "return": "void",
+    "types": [
+      "void*"
+    ],
+    "output": "evidence/typed-source-selectors/13b004.c",
+    "output_sha256": "99508d4e776c4287375e3a8e07f017b8eec7100dc36a5f1a27f0d0b6ab14b6f4",
+    "assertions": "evidence/typed-source-selectors/batch.assertions",
+    "assertions_sha256": "44a9303f19e52295154f93ed257f7e8caa0b27b352bf665453b17db0059d1138",
+    "json_evidence": "evidence/typed-source-selectors/batch.json",
+    "json_evidence_sha256": "9707b472dd09213a55ef8aa0ddc673b62e996b34a69e9a07f0d568360f4dddb7",
+    "evidence": "evidence/source-selectors.asm",
+    "assembly_corrections": [
+      "Recreate contiguous scratch storage using original offsets; initialize unused padding so partial-word updates do not read indeterminate bits. Payload bytes follow the original explicit stores.",
+      "Use int8_t for recovered signed-byte arithmetic/branches (LDRSB/SXTB); byte stores retain the same low eight bits."
+    ],
+    "dependencies": [
+      "_Z12GetTickCountv",
+      "_Z13Can_GetUIModev",
+      "_ZN4CCan12GetRadioInfoEv"
+    ]
+  },
+  {
+    "addr": "0x13e734",
+    "name": "CCanCheryTiggo::SendSRC",
+    "symbols": [
+      "_ZN14CCanCheryTiggo7SendSRCEv"
+    ],
+    "source": "abi/source_selectors.cpp",
+    "return": "unsigned int",
+    "types": [
+      "void*"
+    ],
+    "output": "evidence/typed-source-selectors/13e734.c",
+    "output_sha256": "dba3dff9d72124cb9819ebdccaf601f0356923116e97f64d81e6baa714cc4620",
+    "assertions": "evidence/typed-source-selectors/batch.assertions",
+    "assertions_sha256": "44a9303f19e52295154f93ed257f7e8caa0b27b352bf665453b17db0059d1138",
+    "json_evidence": "evidence/typed-source-selectors/batch.json",
+    "json_evidence_sha256": "9707b472dd09213a55ef8aa0ddc673b62e996b34a69e9a07f0d568360f4dddb7",
+    "evidence": "evidence/source-selectors.asm",
+    "assembly_corrections": [
+      "Recreate contiguous scratch storage using original offsets; initialize unused padding so partial-word updates do not read indeterminate bits. Payload bytes follow the original explicit stores.",
+      "Use int8_t for recovered signed-byte arithmetic/branches (LDRSB/SXTB); byte stores retain the same low eight bits."
+    ],
+    "dependencies": [
+      "_Z13Can_GetUIModev",
+      "_Z5Sleepi",
+      "_ZN4CCan12GetRadioInfoEv"
+    ]
+  },
+  {
+    "addr": "0x14120c",
+    "name": "CCanCheryAiRuize::SendSRC",
+    "symbols": [
+      "_ZN16CCanCheryAiRuize7SendSRCEv"
+    ],
+    "source": "abi/source_selectors.cpp",
+    "return": "void",
+    "types": [
+      "void*"
+    ],
+    "output": "evidence/typed-source-selectors/14120c.c",
+    "output_sha256": "bebe4f68aeb2fd1c86aad177ce23c2652058b3bcfd2ffc7030c86ffbefa64b08",
+    "assertions": "evidence/typed-source-selectors/batch.assertions",
+    "assertions_sha256": "44a9303f19e52295154f93ed257f7e8caa0b27b352bf665453b17db0059d1138",
+    "json_evidence": "evidence/typed-source-selectors/batch.json",
+    "json_evidence_sha256": "9707b472dd09213a55ef8aa0ddc673b62e996b34a69e9a07f0d568360f4dddb7",
+    "evidence": "evidence/source-selectors.asm",
+    "assembly_corrections": [
+      "Restore signed/unsigned R1 remainder at each AEABI divmod call before its consumer.",
+      "Recreate contiguous scratch storage using original offsets; initialize unused padding so partial-word updates do not read indeterminate bits. Payload bytes follow the original explicit stores.",
+      "Use int8_t for recovered signed-byte arithmetic/branches (LDRSB/SXTB); byte stores retain the same low eight bits."
+    ],
+    "dependencies": [
+      "_Z10Can_GetVolv",
+      "_Z12GetTickCountv",
+      "_Z13Can_GetBtInfoR9CanBTInfo",
+      "_Z13Can_GetUIModev",
+      "_Z13Gan_IsVolMutev",
+      "_Z5Sleepi",
+      "_ZN4CCan12GetRadioInfoEv",
+      "_ZNK4CCan13GetCanSubTypeEv"
+    ]
+  },
+  {
+    "addr": "0x141e50",
+    "name": "CCanZHV3::SendSrc",
+    "symbols": [
+      "_ZN8CCanZHV37SendSrcEv"
+    ],
+    "source": "abi/source_selectors.cpp",
+    "return": "void",
+    "types": [
+      "void*"
+    ],
+    "output": "evidence/typed-source-selectors/141e50.c",
+    "output_sha256": "f2f5561bbb3d957093f2ba786adfa074b231da991b26019759864c63bc62beec",
+    "assertions": "evidence/typed-source-selectors/batch.assertions",
+    "assertions_sha256": "44a9303f19e52295154f93ed257f7e8caa0b27b352bf665453b17db0059d1138",
+    "json_evidence": "evidence/typed-source-selectors/batch.json",
+    "json_evidence_sha256": "9707b472dd09213a55ef8aa0ddc673b62e996b34a69e9a07f0d568360f4dddb7",
+    "evidence": "evidence/source-selectors.asm",
+    "assembly_corrections": [
+      "Recreate contiguous scratch storage using original offsets; initialize unused padding so partial-word updates do not read indeterminate bits. Payload bytes follow the original explicit stores.",
+      "Use int8_t for recovered signed-byte arithmetic/branches (LDRSB/SXTB); byte stores retain the same low eight bits."
+    ],
+    "dependencies": [
+      "_Z12GetTickCountv",
+      "_Z13Can_GetUIModev",
+      "_ZN4CCan12GetMediaInfoEv",
+      "_ZN4CCan12GetRadioInfoEv"
+    ]
+  },
+  {
+    "addr": "0x148dcc",
+    "name": "CCanGeelyEC7::SendSRC",
+    "symbols": [
+      "_ZN12CCanGeelyEC77SendSRCEv"
+    ],
+    "source": "abi/source_selectors.cpp",
+    "return": "void",
+    "types": [
+      "void*"
+    ],
+    "output": "evidence/typed-source-selectors/148dcc.c",
+    "output_sha256": "6f289f00466f352b3028147d25849bb8ac812114eceb62da8472b54344fafbf7",
+    "assertions": "evidence/typed-source-selectors/batch.assertions",
+    "assertions_sha256": "44a9303f19e52295154f93ed257f7e8caa0b27b352bf665453b17db0059d1138",
+    "json_evidence": "evidence/typed-source-selectors/batch.json",
+    "json_evidence_sha256": "9707b472dd09213a55ef8aa0ddc673b62e996b34a69e9a07f0d568360f4dddb7",
+    "evidence": "evidence/source-selectors.asm",
+    "assembly_corrections": [
+      "Recreate contiguous scratch storage using original offsets; initialize unused padding so partial-word updates do not read indeterminate bits. Payload bytes follow the original explicit stores.",
+      "Use int8_t for recovered signed-byte arithmetic/branches (LDRSB/SXTB); byte stores retain the same low eight bits."
+    ],
+    "dependencies": [
+      "_Z12GetTickCountv",
+      "_Z13Can_GetBtInfoR9CanBTInfo",
+      "_Z13Can_GetUIModev",
+      "_Z5Sleepi",
+      "_ZN4CCan12GetRadioInfoEv"
+    ]
+  },
+  {
+    "addr": "0x1497dc",
+    "name": "CCanCS75::SendSrc",
+    "symbols": [
+      "_ZN8CCanCS757SendSrcEv"
+    ],
+    "source": "abi/source_selectors.cpp",
+    "return": "unsigned int",
+    "types": [
+      "void*"
+    ],
+    "output": "evidence/typed-source-selectors/1497dc.c",
+    "output_sha256": "f179d0ff140f22b5d79c98f0b98648ff158e976c8707449764f2522752d10a25",
+    "assertions": "evidence/typed-source-selectors/batch.assertions",
+    "assertions_sha256": "44a9303f19e52295154f93ed257f7e8caa0b27b352bf665453b17db0059d1138",
+    "json_evidence": "evidence/typed-source-selectors/batch.json",
+    "json_evidence_sha256": "9707b472dd09213a55ef8aa0ddc673b62e996b34a69e9a07f0d568360f4dddb7",
+    "evidence": "evidence/source-selectors.asm",
+    "assembly_corrections": [
+      "Recreate contiguous scratch storage using original offsets; initialize unused padding so partial-word updates do not read indeterminate bits. Payload bytes follow the original explicit stores.",
+      "Use int8_t for recovered signed-byte arithmetic/branches (LDRSB/SXTB); byte stores retain the same low eight bits."
+    ],
+    "dependencies": [
+      "_Z12GetTickCountv",
+      "_Z13Can_GetUIModev",
+      "_ZN4CCan12GetMediaInfoEv",
+      "_ZN4CCan12GetRadioInfoEv",
+      "_ZN4CCan9GetBtInfoEv"
+    ]
+  },
+  {
+    "addr": "0x14cdd4",
+    "name": "CCanCcH2::SendSrc",
+    "symbols": [
+      "_ZN8CCanCcH27SendSrcEv"
+    ],
+    "source": "abi/source_selectors.cpp",
+    "return": "void",
+    "types": [
+      "void*"
+    ],
+    "output": "evidence/typed-source-selectors/14cdd4.c",
+    "output_sha256": "02d877a6b5485b79c346427c249e72c83f195932d249516f59d1b8b3e6eb007a",
+    "assertions": "evidence/typed-source-selectors/batch.assertions",
+    "assertions_sha256": "44a9303f19e52295154f93ed257f7e8caa0b27b352bf665453b17db0059d1138",
+    "json_evidence": "evidence/typed-source-selectors/batch.json",
+    "json_evidence_sha256": "9707b472dd09213a55ef8aa0ddc673b62e996b34a69e9a07f0d568360f4dddb7",
+    "evidence": "evidence/source-selectors.asm",
+    "assembly_corrections": [
+      "Recreate contiguous scratch storage using original offsets; initialize unused padding so partial-word updates do not read indeterminate bits. Payload bytes follow the original explicit stores.",
+      "Use int8_t for recovered signed-byte arithmetic/branches (LDRSB/SXTB); byte stores retain the same low eight bits."
+    ],
+    "dependencies": [
+      "_Z12GetTickCountv",
+      "_Z13Can_GetBtInfoR9CanBTInfo",
+      "_Z13Can_GetUIModev",
+      "_Z16Can_GetMediaInfoR13Can_MediaInfo",
+      "_ZN4CCan12GetRadioInfoEv"
+    ]
+  },
+  {
+    "addr": "0x14fd08",
+    "name": "CCanHT_X7::SendSRC",
+    "symbols": [
+      "_ZN9CCanHT_X77SendSRCEv"
+    ],
+    "source": "abi/source_selectors.cpp",
+    "return": "void",
+    "types": [
+      "void*"
+    ],
+    "output": "evidence/typed-source-selectors/14fd08.c",
+    "output_sha256": "107b39cacd22b5a536f38e1243710095cb86f296f87fe88b494a22e80a0d173f",
+    "assertions": "evidence/typed-source-selectors/batch.assertions",
+    "assertions_sha256": "44a9303f19e52295154f93ed257f7e8caa0b27b352bf665453b17db0059d1138",
+    "json_evidence": "evidence/typed-source-selectors/batch.json",
+    "json_evidence_sha256": "9707b472dd09213a55ef8aa0ddc673b62e996b34a69e9a07f0d568360f4dddb7",
+    "evidence": "evidence/source-selectors.asm",
+    "assembly_corrections": [
+      "Recreate contiguous scratch storage using original offsets; initialize unused padding so partial-word updates do not read indeterminate bits. Payload bytes follow the original explicit stores.",
+      "Use int8_t for recovered signed-byte arithmetic/branches (LDRSB/SXTB); byte stores retain the same low eight bits."
+    ],
+    "dependencies": [
+      "_Z13Can_GetUIModev",
+      "_Z5Sleepi",
+      "_ZN4CCan12GetMediaInfoEv",
+      "_ZN4CCan12GetRadioInfoEv"
+    ]
+  },
+  {
+    "addr": "0x150216",
+    "name": "CCanChryslerOne::SendSRC",
+    "symbols": [
+      "_ZN15CCanChryslerOne7SendSRCEv"
+    ],
+    "source": "abi/source_selectors.cpp",
+    "return": "void",
+    "types": [
+      "void*"
+    ],
+    "output": "evidence/typed-source-selectors/150216.c",
+    "output_sha256": "022f5f222219a40bdbdb2954589e4f8f380210e9ce270526708c99e126eebe21",
+    "assertions": "evidence/typed-source-selectors/batch.assertions",
+    "assertions_sha256": "44a9303f19e52295154f93ed257f7e8caa0b27b352bf665453b17db0059d1138",
+    "json_evidence": "evidence/typed-source-selectors/batch.json",
+    "json_evidence_sha256": "9707b472dd09213a55ef8aa0ddc673b62e996b34a69e9a07f0d568360f4dddb7",
+    "evidence": "evidence/source-selectors.asm",
+    "assembly_corrections": [
+      "Recreate contiguous scratch storage using original offsets; initialize unused padding so partial-word updates do not read indeterminate bits. Payload bytes follow the original explicit stores."
+    ],
+    "dependencies": [
+      "_Z13Can_GetUIModev",
+      "_ZN15CCanChryslerOne12SendDiscInfoEv",
+      "_ZN15CCanChryslerOne13SendRadioInfoEv"
+    ]
+  },
+  {
+    "addr": "0x152410",
+    "name": "CCanGeelyBoy::SendSRC",
+    "symbols": [
+      "_ZN12CCanGeelyBoy7SendSRCEv"
+    ],
+    "source": "abi/source_selectors.cpp",
+    "return": "void",
+    "types": [
+      "void*"
+    ],
+    "output": "evidence/typed-source-selectors/152410.c",
+    "output_sha256": "7c210942488690555c7574dd24e43b4b90fcfd8dd2ed3fbc5bc56495e26ed20a",
+    "assertions": "evidence/typed-source-selectors/batch.assertions",
+    "assertions_sha256": "44a9303f19e52295154f93ed257f7e8caa0b27b352bf665453b17db0059d1138",
+    "json_evidence": "evidence/typed-source-selectors/batch.json",
+    "json_evidence_sha256": "9707b472dd09213a55ef8aa0ddc673b62e996b34a69e9a07f0d568360f4dddb7",
+    "evidence": "evidence/source-selectors.asm",
+    "assembly_corrections": [
+      "Recreate contiguous scratch storage using original offsets; initialize unused padding so partial-word updates do not read indeterminate bits. Payload bytes follow the original explicit stores.",
+      "Use int8_t for recovered signed-byte arithmetic/branches (LDRSB/SXTB); byte stores retain the same low eight bits."
+    ],
+    "dependencies": [
+      "_Z12GetTickCountv",
+      "_Z13Can_GetBtInfoR9CanBTInfo",
+      "_Z13Can_GetUIModev",
+      "_Z5Sleepi",
+      "_ZN4CCan12GetRadioInfoEv"
+    ]
+  },
+  {
+    "addr": "0x152e78",
+    "name": "CCanDfJyX5::SendSrc",
+    "symbols": [
+      "_ZN10CCanDfJyX57SendSrcEv"
+    ],
+    "source": "abi/source_selectors.cpp",
+    "return": "unsigned int",
+    "types": [
+      "void*"
+    ],
+    "output": "evidence/typed-source-selectors/152e78.c",
+    "output_sha256": "601fa3c9d91d17c48b027fdf8824d2c83433592d531d84f82a7391556764dd23",
+    "assertions": "evidence/typed-source-selectors/batch.assertions",
+    "assertions_sha256": "44a9303f19e52295154f93ed257f7e8caa0b27b352bf665453b17db0059d1138",
+    "json_evidence": "evidence/typed-source-selectors/batch.json",
+    "json_evidence_sha256": "9707b472dd09213a55ef8aa0ddc673b62e996b34a69e9a07f0d568360f4dddb7",
+    "evidence": "evidence/source-selectors.asm",
+    "assembly_corrections": [
+      "Incoming saved scratch bits outside the transmitted extent are discarded; explicit packet stores remain unchanged.",
+      "Incoming saved scratch bits outside the transmitted extent are discarded; explicit packet stores remain unchanged.",
+      "Recreate contiguous scratch storage using original offsets; initialize unused padding so partial-word updates do not read indeterminate bits. Payload bytes follow the original explicit stores.",
+      "Use int8_t for recovered signed-byte arithmetic/branches (LDRSB/SXTB); byte stores retain the same low eight bits."
+    ],
+    "dependencies": [
+      "_Z12GetTickCountv",
+      "_Z13Can_GetUIModev",
+      "_Z13Gan_IsVolMutev",
+      "_ZN4CCan12GetRadioInfoEv"
+    ]
+  },
+  {
+    "addr": "0x156bf4",
+    "name": "CCanKrSeries::SendSrc",
+    "symbols": [
+      "_ZN12CCanKrSeries7SendSrcEv"
+    ],
+    "source": "abi/source_selectors.cpp",
+    "return": "unsigned int",
+    "types": [
+      "void*"
+    ],
+    "output": "evidence/typed-source-selectors/156bf4.c",
+    "output_sha256": "bea33b4369a2c69296749b2c6c74450d4fe01a0e04be4df22e548d75dfb0f81f",
+    "assertions": "evidence/typed-source-selectors/batch.assertions",
+    "assertions_sha256": "44a9303f19e52295154f93ed257f7e8caa0b27b352bf665453b17db0059d1138",
+    "json_evidence": "evidence/typed-source-selectors/batch.json",
+    "json_evidence_sha256": "9707b472dd09213a55ef8aa0ddc673b62e996b34a69e9a07f0d568360f4dddb7",
+    "evidence": "evidence/source-selectors.asm",
+    "assembly_corrections": [
+      "Restore signed/unsigned R1 remainder at each AEABI divmod call before its consumer.",
+      "Recreate contiguous scratch storage using original offsets; initialize unused padding so partial-word updates do not read indeterminate bits. Payload bytes follow the original explicit stores.",
+      "Use int8_t for recovered signed-byte arithmetic/branches (LDRSB/SXTB); byte stores retain the same low eight bits."
+    ],
+    "dependencies": [
+      "_Z13Can_GetUIModev",
+      "_ZN4CCan12GetMediaInfoEv",
+      "_ZN4CCan12GetRadioInfoEv",
+      "_ZN4CCan9GetBtInfoEv"
+    ]
+  },
+  {
+    "addr": "0x15b26a",
+    "name": "CCanChrOthXbs::SendSrc",
+    "symbols": [
+      "_ZN13CCanChrOthXbs7SendSrcEv"
+    ],
+    "source": "abi/source_selectors.cpp",
+    "return": "void",
+    "types": [
+      "void*"
+    ],
+    "output": "evidence/typed-source-selectors/15b26a.c",
+    "output_sha256": "032fa72df306cbbc7c0477e30321e1200ec5d3c454b954bc688a89e92203c307",
+    "assertions": "evidence/typed-source-selectors/batch.assertions",
+    "assertions_sha256": "44a9303f19e52295154f93ed257f7e8caa0b27b352bf665453b17db0059d1138",
+    "json_evidence": "evidence/typed-source-selectors/batch.json",
+    "json_evidence_sha256": "9707b472dd09213a55ef8aa0ddc673b62e996b34a69e9a07f0d568360f4dddb7",
+    "evidence": "evidence/source-selectors.asm",
+    "assembly_corrections": [
+      "Recreate contiguous scratch storage using original offsets; initialize unused padding so partial-word updates do not read indeterminate bits. Payload bytes follow the original explicit stores.",
+      "Use int8_t for recovered signed-byte arithmetic/branches (LDRSB/SXTB); byte stores retain the same low eight bits."
+    ],
+    "dependencies": [
+      "_Z13Can_GetUIModev",
+      "_ZN4CCan12GetMediaInfoEv",
+      "_ZN4CCan12GetRadioInfoEv"
+    ]
+  },
+  {
+    "addr": "0x169438",
+    "name": "CCanHanT_OD::SendSRC",
+    "symbols": [
+      "_ZN11CCanHanT_OD7SendSRCEv"
+    ],
+    "source": "abi/source_selectors.cpp",
+    "return": "void",
+    "types": [
+      "void*"
+    ],
+    "output": "evidence/typed-source-selectors/169438.c",
+    "output_sha256": "ee3a7694f0d5d67c2ec9580b625908215a21a8cf9ba321bcb2189f56c979595f",
+    "assertions": "evidence/typed-source-selectors/batch.assertions",
+    "assertions_sha256": "44a9303f19e52295154f93ed257f7e8caa0b27b352bf665453b17db0059d1138",
+    "json_evidence": "evidence/typed-source-selectors/batch.json",
+    "json_evidence_sha256": "9707b472dd09213a55ef8aa0ddc673b62e996b34a69e9a07f0d568360f4dddb7",
+    "evidence": "evidence/source-selectors.asm",
+    "assembly_corrections": [
+      "Recreate contiguous scratch storage using original offsets; initialize unused padding so partial-word updates do not read indeterminate bits. Payload bytes follow the original explicit stores.",
+      "Use int8_t for recovered signed-byte arithmetic/branches (LDRSB/SXTB); byte stores retain the same low eight bits."
+    ],
+    "dependencies": [
+      "_Z13Can_GetUIModev",
+      "_Z5Sleepi",
+      "_ZN4CCan12GetMediaInfoEv",
+      "_ZN4CCan12GetRadioInfoEv"
+    ]
+  },
+  {
+    "addr": "0x1726b0",
+    "name": "CCanFordRzc::SendSrc",
+    "symbols": [
+      "_ZN11CCanFordRzc7SendSrcEv"
+    ],
+    "source": "abi/source_selectors.cpp",
+    "return": "void",
+    "types": [
+      "void*"
+    ],
+    "output": "evidence/typed-source-selectors/1726b0.c",
+    "output_sha256": "39e51855cb1398988c9133391cc1615ae2989b1906431ac1429afdcd6d84b448",
+    "assertions": "evidence/typed-source-selectors/batch.assertions",
+    "assertions_sha256": "44a9303f19e52295154f93ed257f7e8caa0b27b352bf665453b17db0059d1138",
+    "json_evidence": "evidence/typed-source-selectors/batch.json",
+    "json_evidence_sha256": "9707b472dd09213a55ef8aa0ddc673b62e996b34a69e9a07f0d568360f4dddb7",
+    "evidence": "evidence/source-selectors.asm",
+    "assembly_corrections": [
+      "Recreate contiguous scratch storage using original offsets; initialize unused padding so partial-word updates do not read indeterminate bits. Payload bytes follow the original explicit stores.",
+      "Use int8_t for recovered signed-byte arithmetic/branches (LDRSB/SXTB); byte stores retain the same low eight bits."
+    ],
+    "dependencies": [
+      "_Z12GetTickCountv",
+      "_Z13Can_GetUIModev",
+      "_ZN4CCan12GetMediaInfoEv",
+      "_ZN4CCan12GetRadioInfoEv"
+    ]
+  },
+  {
+    "addr": "0x1825f8",
+    "name": "CCanChryslerWc::SendSrc",
+    "symbols": [
+      "_ZN14CCanChryslerWc7SendSrcEv"
+    ],
+    "source": "abi/source_selectors.cpp",
+    "return": "void",
+    "types": [
+      "void*"
+    ],
+    "output": "evidence/typed-source-selectors/1825f8.c",
+    "output_sha256": "592840d87a542dd5b20d154d207a7523b593b1f59ac5a6740ae12d7e98932ea1",
+    "assertions": "evidence/typed-source-selectors/batch.assertions",
+    "assertions_sha256": "44a9303f19e52295154f93ed257f7e8caa0b27b352bf665453b17db0059d1138",
+    "json_evidence": "evidence/typed-source-selectors/batch.json",
+    "json_evidence_sha256": "9707b472dd09213a55ef8aa0ddc673b62e996b34a69e9a07f0d568360f4dddb7",
+    "evidence": "evidence/source-selectors.asm",
+    "assembly_corrections": [
+      "Restore signed/unsigned R1 remainder at each AEABI divmod call before its consumer.",
+      "Recreate contiguous scratch storage using original offsets; initialize unused padding so partial-word updates do not read indeterminate bits. Payload bytes follow the original explicit stores."
+    ],
+    "dependencies": [
+      "_Z13Can_GetUIModev",
+      "_ZN4CCan12GetMediaInfoEv",
+      "_ZN4CCan12GetRadioInfoEv"
+    ]
+  },
+  {
+    "addr": "0x188d30",
+    "name": "CCanChryslerCompassWc::SendSrc",
+    "symbols": [
+      "_ZN21CCanChryslerCompassWc7SendSrcEv"
+    ],
+    "source": "abi/source_selectors.cpp",
+    "return": "void",
+    "types": [
+      "void*"
+    ],
+    "output": "evidence/typed-source-selectors/188d30.c",
+    "output_sha256": "ea475ca57de65df7edce18c9917db32c71e88ca4083fecae36535cfcbc2a9ef6",
+    "assertions": "evidence/typed-source-selectors/batch.assertions",
+    "assertions_sha256": "44a9303f19e52295154f93ed257f7e8caa0b27b352bf665453b17db0059d1138",
+    "json_evidence": "evidence/typed-source-selectors/batch.json",
+    "json_evidence_sha256": "9707b472dd09213a55ef8aa0ddc673b62e996b34a69e9a07f0d568360f4dddb7",
+    "evidence": "evidence/source-selectors.asm",
+    "assembly_corrections": [
+      "Recreate contiguous scratch storage using original offsets; initialize unused padding so partial-word updates do not read indeterminate bits. Payload bytes follow the original explicit stores."
+    ],
+    "dependencies": [
+      "_Z13Can_GetUIModev",
+      "_ZN4CCan12GetMediaInfoEv",
+      "_ZN4CCan12GetRadioInfoEv"
+    ]
+  },
+  {
+    "addr": "0x19f30c",
+    "name": "CCanSenovaOd::SendSRC",
+    "symbols": [
+      "_ZN12CCanSenovaOd7SendSRCEv"
+    ],
+    "source": "abi/source_selectors.cpp",
+    "return": "void",
+    "types": [
+      "void*"
+    ],
+    "output": "evidence/typed-source-selectors/19f30c.c",
+    "output_sha256": "e2081b2dd69bb1813e953a25651111b383403984de5d97171b1b0764e918678f",
+    "assertions": "evidence/typed-source-selectors/batch.assertions",
+    "assertions_sha256": "44a9303f19e52295154f93ed257f7e8caa0b27b352bf665453b17db0059d1138",
+    "json_evidence": "evidence/typed-source-selectors/batch.json",
+    "json_evidence_sha256": "9707b472dd09213a55ef8aa0ddc673b62e996b34a69e9a07f0d568360f4dddb7",
+    "evidence": "evidence/source-selectors.asm",
+    "assembly_corrections": [
+      "Recreate contiguous scratch storage using original offsets; initialize unused padding so partial-word updates do not read indeterminate bits. Payload bytes follow the original explicit stores.",
+      "Use int8_t for recovered signed-byte arithmetic/branches (LDRSB/SXTB); byte stores retain the same low eight bits."
+    ],
+    "dependencies": [
+      "_Z13Can_GetUIModev",
+      "_ZN4CCan12GetRadioInfoEv"
+    ]
+  },
+  {
+    "addr": "0x1a35d8",
+    "name": "CCanChryslerOneHc::SendSRC",
+    "symbols": [
+      "_ZN17CCanChryslerOneHc7SendSRCEv"
+    ],
+    "source": "abi/source_selectors.cpp",
+    "return": "void",
+    "types": [
+      "void*"
+    ],
+    "output": "evidence/typed-source-selectors/1a35d8.c",
+    "output_sha256": "6682ffe87fe6bab5b9e6c91a317e48d2c923c7bba7bd63bb7c47d03926dab12b",
+    "assertions": "evidence/typed-source-selectors/batch.assertions",
+    "assertions_sha256": "44a9303f19e52295154f93ed257f7e8caa0b27b352bf665453b17db0059d1138",
+    "json_evidence": "evidence/typed-source-selectors/batch.json",
+    "json_evidence_sha256": "9707b472dd09213a55ef8aa0ddc673b62e996b34a69e9a07f0d568360f4dddb7",
+    "evidence": "evidence/source-selectors.asm",
+    "assembly_corrections": [
+      "Recreate contiguous scratch storage using original offsets; initialize unused padding so partial-word updates do not read indeterminate bits. Payload bytes follow the original explicit stores."
+    ],
+    "dependencies": [
+      "_Z13Can_GetUIModev",
+      "_ZN17CCanChryslerOneHc12SendDiscInfoEv",
+      "_ZN17CCanChryslerOneHc13SendRadioInfoEv"
+    ]
+  },
+  {
+    "addr": "0x1a6278",
+    "name": "CCanChryslerTxb::SendSrc",
+    "symbols": [
+      "_ZN15CCanChryslerTxb7SendSrcEv"
+    ],
+    "source": "abi/source_selectors.cpp",
+    "return": "unsigned int",
+    "types": [
+      "void*"
+    ],
+    "output": "evidence/typed-source-selectors/1a6278.c",
+    "output_sha256": "9bf36cffe80c02b446bb0e6abe8b3c33314c0f8f7dc0ddc4a26de950e277989a",
+    "assertions": "evidence/typed-source-selectors/batch.assertions",
+    "assertions_sha256": "44a9303f19e52295154f93ed257f7e8caa0b27b352bf665453b17db0059d1138",
+    "json_evidence": "evidence/typed-source-selectors/batch.json",
+    "json_evidence_sha256": "9707b472dd09213a55ef8aa0ddc673b62e996b34a69e9a07f0d568360f4dddb7",
+    "evidence": "evidence/source-selectors.asm",
+    "assembly_corrections": [
+      "Recreate contiguous scratch storage using original offsets; initialize unused padding so partial-word updates do not read indeterminate bits. Payload bytes follow the original explicit stores.",
+      "Use int8_t for recovered signed-byte arithmetic/branches (LDRSB/SXTB); byte stores retain the same low eight bits."
+    ],
+    "dependencies": [
+      "_Z13Can_GetUIModev",
+      "_ZN4CCan12GetMediaInfoEv",
+      "_ZN4CCan12GetRadioInfoEv"
+    ]
+  },
+  {
+    "addr": "0x1a6e88",
+    "name": "CCanRenaulKoleosXfy::SendSrc",
+    "symbols": [
+      "_ZN19CCanRenaulKoleosXfy7SendSrcEv"
+    ],
+    "source": "abi/source_selectors.cpp",
+    "return": "unsigned int",
+    "types": [
+      "void*"
+    ],
+    "output": "evidence/typed-source-selectors/1a6e88.c",
+    "output_sha256": "7b4dcf030d5d08a6aee5eae21b055d977848efe1182454fda81faeef4c2e6b5e",
+    "assertions": "evidence/typed-source-selectors/batch.assertions",
+    "assertions_sha256": "44a9303f19e52295154f93ed257f7e8caa0b27b352bf665453b17db0059d1138",
+    "json_evidence": "evidence/typed-source-selectors/batch.json",
+    "json_evidence_sha256": "9707b472dd09213a55ef8aa0ddc673b62e996b34a69e9a07f0d568360f4dddb7",
+    "evidence": "evidence/source-selectors.asm",
+    "assembly_corrections": [
+      "Recreate contiguous scratch storage using original offsets; initialize unused padding so partial-word updates do not read indeterminate bits. Payload bytes follow the original explicit stores.",
+      "Use int8_t for recovered signed-byte arithmetic/branches (LDRSB/SXTB); byte stores retain the same low eight bits."
+    ],
+    "dependencies": [
+      "_Z12GetTickCountv",
+      "_Z13Can_GetBtInfoR9CanBTInfo",
+      "_Z13Can_GetUIModev",
+      "_ZN4CCan12GetMediaInfoEv",
+      "_ZN4CCan12GetRadioInfoEv"
+    ]
+  },
+  {
+    "addr": "0x1a7bf0",
+    "name": "CCanNissanXfy::SendSrc",
+    "symbols": [
+      "_ZN13CCanNissanXfy7SendSrcEv"
+    ],
+    "source": "abi/source_selectors.cpp",
+    "return": "unsigned int",
+    "types": [
+      "void*"
+    ],
+    "output": "evidence/typed-source-selectors/1a7bf0.c",
+    "output_sha256": "1c5ea806630d1571862789cb9152e860b5f50cef4e2507a84f21a2367908f522",
+    "assertions": "evidence/typed-source-selectors/batch.assertions",
+    "assertions_sha256": "44a9303f19e52295154f93ed257f7e8caa0b27b352bf665453b17db0059d1138",
+    "json_evidence": "evidence/typed-source-selectors/batch.json",
+    "json_evidence_sha256": "9707b472dd09213a55ef8aa0ddc673b62e996b34a69e9a07f0d568360f4dddb7",
+    "evidence": "evidence/source-selectors.asm",
+    "assembly_corrections": [
+      "Recreate contiguous scratch storage using original offsets; initialize unused padding so partial-word updates do not read indeterminate bits. Payload bytes follow the original explicit stores.",
+      "Use int8_t for recovered signed-byte arithmetic/branches (LDRSB/SXTB); byte stores retain the same low eight bits."
+    ],
+    "dependencies": [
+      "_Z12GetTickCountv",
+      "_Z13Can_GetUIModev",
+      "_ZN4CCan12GetMediaInfoEv",
+      "_ZN4CCan12GetRadioInfoEv"
+    ]
+  },
+  {
+    "addr": "0x1b2f28",
+    "name": "CCanAlfaRomeo::SendSRC",
+    "symbols": [
+      "_ZN13CCanAlfaRomeo7SendSRCEv"
+    ],
+    "source": "abi/source_selectors.cpp",
+    "return": "unsigned int",
+    "types": [
+      "void*"
+    ],
+    "output": "evidence/typed-source-selectors/1b2f28.c",
+    "output_sha256": "193b7cba9ad5574a703262ced16265b99dd2f1cd0059de82e0df7e320d3f51fb",
+    "assertions": "evidence/typed-source-selectors/batch.assertions",
+    "assertions_sha256": "44a9303f19e52295154f93ed257f7e8caa0b27b352bf665453b17db0059d1138",
+    "json_evidence": "evidence/typed-source-selectors/batch.json",
+    "json_evidence_sha256": "9707b472dd09213a55ef8aa0ddc673b62e996b34a69e9a07f0d568360f4dddb7",
+    "evidence": "evidence/source-selectors.asm",
+    "assembly_corrections": [
+      "Recreate contiguous scratch storage using original offsets; initialize unused padding so partial-word updates do not read indeterminate bits. Payload bytes follow the original explicit stores.",
+      "Use int8_t for recovered signed-byte arithmetic/branches (LDRSB/SXTB); byte stores retain the same low eight bits."
+    ],
+    "dependencies": [
+      "_Z13Can_GetUIModev",
+      "_ZN4CCan12GetMediaInfoEv",
+      "_ZN4CCan12GetRadioInfoEv"
+    ]
+  },
+  {
+    "addr": "0x1b385a",
+    "name": "CCanBMW_LZ::SendSrc",
+    "symbols": [
+      "_ZN10CCanBMW_LZ7SendSrcEv"
+    ],
+    "source": "abi/source_selectors.cpp",
+    "return": "void",
+    "types": [
+      "void*"
+    ],
+    "output": "evidence/typed-source-selectors/1b385a.c",
+    "output_sha256": "1d935aed1d85ae2c8fde09b0c66b7c58df0377ee48e20e9e66b104f7d7b75483",
+    "assertions": "evidence/typed-source-selectors/batch.assertions",
+    "assertions_sha256": "44a9303f19e52295154f93ed257f7e8caa0b27b352bf665453b17db0059d1138",
+    "json_evidence": "evidence/typed-source-selectors/batch.json",
+    "json_evidence_sha256": "9707b472dd09213a55ef8aa0ddc673b62e996b34a69e9a07f0d568360f4dddb7",
+    "evidence": "evidence/source-selectors.asm",
+    "assembly_corrections": [
+      "Incoming saved scratch bits outside the transmitted extent are discarded; explicit packet stores remain unchanged.",
+      "Recreate contiguous scratch storage using original offsets; initialize unused padding so partial-word updates do not read indeterminate bits. Payload bytes follow the original explicit stores.",
+      "Use int8_t for recovered signed-byte arithmetic/branches (LDRSB/SXTB); byte stores retain the same low eight bits."
+    ],
+    "dependencies": [
+      "_Z12GetTickCountv",
+      "_Z13Can_GetUIModev",
+      "_ZN4CCan12GetMediaInfoEv",
+      "_ZN4CCan12GetRadioInfoEv"
+    ]
+  },
+  {
+    "addr": "0x1b6ac4",
+    "name": "CCan_Iveco_Rzc::SendSRC",
+    "symbols": [
+      "_ZN14CCan_Iveco_Rzc7SendSRCEv"
+    ],
+    "source": "abi/source_selectors.cpp",
+    "return": "void",
+    "types": [
+      "void*"
+    ],
+    "output": "evidence/typed-source-selectors/1b6ac4.c",
+    "output_sha256": "bd34cc3d2c8100e21b79a6e770716203a218b1a9daf3cdd728ef5c18083190c5",
+    "assertions": "evidence/typed-source-selectors/batch.assertions",
+    "assertions_sha256": "44a9303f19e52295154f93ed257f7e8caa0b27b352bf665453b17db0059d1138",
+    "json_evidence": "evidence/typed-source-selectors/batch.json",
+    "json_evidence_sha256": "9707b472dd09213a55ef8aa0ddc673b62e996b34a69e9a07f0d568360f4dddb7",
+    "evidence": "evidence/source-selectors.asm",
+    "assembly_corrections": [
+      "Recreate contiguous scratch storage using original offsets; initialize unused padding so partial-word updates do not read indeterminate bits. Payload bytes follow the original explicit stores.",
+      "Use int8_t for recovered signed-byte arithmetic/branches (LDRSB/SXTB); byte stores retain the same low eight bits."
+    ],
+    "dependencies": [
+      "_Z10Can_GetVolv",
+      "_Z12GetTickCountv",
+      "_Z13Can_GetUIModev",
+      "_Z13Gan_IsVolMutev",
+      "_ZN4CCan12GetMediaInfoEv",
+      "_ZN4CCan12GetRadioInfoEv",
+      "_ZN4CCan9GetBtInfoEv",
+      "_ZNK4CCan13GetCanSubTypeEv"
+    ]
+  },
+  {
+    "addr": "0x1b7440",
+    "name": "CCanSwmRzc::SendSRC",
+    "symbols": [
+      "_ZN10CCanSwmRzc7SendSRCEv"
+    ],
+    "source": "abi/source_selectors.cpp",
+    "return": "void",
+    "types": [
+      "void*"
+    ],
+    "output": "evidence/typed-source-selectors/1b7440.c",
+    "output_sha256": "9c37807bc256059ca750c045880427cb3a623565031eaf1a0c845a1b1295385a",
+    "assertions": "evidence/typed-source-selectors/batch.assertions",
+    "assertions_sha256": "44a9303f19e52295154f93ed257f7e8caa0b27b352bf665453b17db0059d1138",
+    "json_evidence": "evidence/typed-source-selectors/batch.json",
+    "json_evidence_sha256": "9707b472dd09213a55ef8aa0ddc673b62e996b34a69e9a07f0d568360f4dddb7",
+    "evidence": "evidence/source-selectors.asm",
+    "assembly_corrections": [
+      "Recreate contiguous scratch storage using original offsets; initialize unused padding so partial-word updates do not read indeterminate bits. Payload bytes follow the original explicit stores.",
+      "Use int8_t for recovered signed-byte arithmetic/branches (LDRSB/SXTB); byte stores retain the same low eight bits."
+    ],
+    "dependencies": [
+      "_Z12GetTickCountv",
+      "_Z13Can_GetBtInfoR9CanBTInfo",
+      "_Z13Can_GetUIModev",
+      "_Z5Sleepi",
+      "_ZN4CCan12GetRadioInfoEv"
+    ]
+  },
+  {
+    "addr": "0x1b7bec",
+    "name": "CCanPsaScrRzc::SendSrc",
+    "symbols": [
+      "_ZN13CCanPsaScrRzc7SendSrcEv"
+    ],
+    "source": "abi/source_selectors.cpp",
+    "return": "unsigned int",
+    "types": [
+      "void*"
+    ],
+    "output": "evidence/typed-source-selectors/1b7bec.c",
+    "output_sha256": "01b9ea2cc9c4c829f9b286e7300fc8fdfb4350f875375140922a547cf6100cc5",
+    "assertions": "evidence/typed-source-selectors/batch.assertions",
+    "assertions_sha256": "44a9303f19e52295154f93ed257f7e8caa0b27b352bf665453b17db0059d1138",
+    "json_evidence": "evidence/typed-source-selectors/batch.json",
+    "json_evidence_sha256": "9707b472dd09213a55ef8aa0ddc673b62e996b34a69e9a07f0d568360f4dddb7",
+    "evidence": "evidence/source-selectors.asm",
+    "assembly_corrections": [
+      "Restore SendCanData length retained in R3 by LDRB this+f96 at 1b7d3e through call 1b7d4e.",
+      "Restore signed/unsigned R1 remainder at each AEABI divmod call before its consumer.",
+      "Use int8_t for recovered signed-byte arithmetic/branches (LDRSB/SXTB); byte stores retain the same low eight bits."
+    ],
+    "dependencies": [
+      "_Z10Can_GetVolv",
+      "_Z13Can_GetUIModev",
+      "_ZN4CCan12GetMediaInfoEv",
+      "_ZN4CCan12GetRadioInfoEv"
+    ]
+  },
+  {
+    "addr": "0x1b8532",
+    "name": "CCanSubuarXp::SendSrc",
+    "symbols": [
+      "_ZN12CCanSubuarXp7SendSrcEv"
+    ],
+    "source": "abi/source_selectors.cpp",
+    "return": "unsigned int",
+    "types": [
+      "void*"
+    ],
+    "output": "evidence/typed-source-selectors/1b8532.c",
+    "output_sha256": "044c8d0c301f01acd9d04830250fdba4d86a6a699b72627f64ea5515f430a7a8",
+    "assertions": "evidence/typed-source-selectors/batch.assertions",
+    "assertions_sha256": "44a9303f19e52295154f93ed257f7e8caa0b27b352bf665453b17db0059d1138",
+    "json_evidence": "evidence/typed-source-selectors/batch.json",
+    "json_evidence_sha256": "9707b472dd09213a55ef8aa0ddc673b62e996b34a69e9a07f0d568360f4dddb7",
+    "evidence": "evidence/source-selectors.asm",
+    "assembly_corrections": [
+      "Recreate contiguous scratch storage using original offsets; initialize unused padding so partial-word updates do not read indeterminate bits. Payload bytes follow the original explicit stores.",
+      "Use int8_t for recovered signed-byte arithmetic/branches (LDRSB/SXTB); byte stores retain the same low eight bits."
+    ],
+    "dependencies": [
+      "_Z12GetTickCountv",
+      "_Z13Can_GetUIModev",
+      "_ZN4CCan12GetMediaInfoEv",
+      "_ZN4CCan12GetRadioInfoEv",
+      "_ZN4CCan9GetBtInfoEv"
+    ]
+  },
+  {
+    "addr": "0x1ba164",
+    "name": "CCanHondaDARzc::SendSRC",
+    "symbols": [
+      "_ZN14CCanHondaDARzc7SendSRCEv"
+    ],
+    "source": "abi/source_selectors.cpp",
+    "return": "unsigned int",
+    "types": [
+      "void*"
+    ],
+    "output": "evidence/typed-source-selectors/1ba164.c",
+    "output_sha256": "6123b7f6228af4e25579790783e74591358f38404ea7af72423bfeec0d699475",
+    "assertions": "evidence/typed-source-selectors/batch.assertions",
+    "assertions_sha256": "44a9303f19e52295154f93ed257f7e8caa0b27b352bf665453b17db0059d1138",
+    "json_evidence": "evidence/typed-source-selectors/batch.json",
+    "json_evidence_sha256": "9707b472dd09213a55ef8aa0ddc673b62e996b34a69e9a07f0d568360f4dddb7",
+    "evidence": "evidence/source-selectors.asm",
+    "assembly_corrections": [
+      "Original PUSH saves R0/R1/R2 in the iPod scratch buffer; a Thumb entry shim preserves incoming R1/R2 for the C++ implementation. Restore R1 division denominators from this+7d4 and scratch word 2.",
+      "Recreate contiguous scratch storage using original offsets; initialize unused padding so partial-word updates do not read indeterminate bits. Payload bytes follow the original explicit stores.",
+      "Use int8_t for recovered signed-byte arithmetic/branches (LDRSB/SXTB); byte stores retain the same low eight bits."
+    ],
+    "dependencies": [
+      "_Z10Can_GetVolv",
+      "_Z13Can_GetUIModev",
+      "_Z13Gan_IsVolMutev",
+      "_Z15Can_GetIpodInfoR11CanIpodInfo",
+      "_ZN4CCan12GetMediaInfoEv",
+      "_ZN4CCan12GetRadioInfoEv",
+      "_ZN4CCan9GetBtInfoEv",
+      "_ZNK4CCan13GetCanSubTypeEv"
+    ]
+  },
+  {
+    "addr": "0x1bdd54",
+    "name": "CCan_Iveco2_Rzc::SendSRC",
+    "symbols": [
+      "_ZN15CCan_Iveco2_Rzc7SendSRCEv"
+    ],
+    "source": "abi/source_selectors.cpp",
+    "return": "void",
+    "types": [
+      "void*"
+    ],
+    "output": "evidence/typed-source-selectors/1bdd54.c",
+    "output_sha256": "73a8cae00fd6c4fc5b47a80ad0e078c1c576927710a0d8fbc48e6a2240bf5f4d",
+    "assertions": "evidence/typed-source-selectors/batch.assertions",
+    "assertions_sha256": "44a9303f19e52295154f93ed257f7e8caa0b27b352bf665453b17db0059d1138",
+    "json_evidence": "evidence/typed-source-selectors/batch.json",
+    "json_evidence_sha256": "9707b472dd09213a55ef8aa0ddc673b62e996b34a69e9a07f0d568360f4dddb7",
+    "evidence": "evidence/source-selectors.asm",
+    "assembly_corrections": [
+      "Recreate contiguous scratch storage using original offsets; initialize unused padding so partial-word updates do not read indeterminate bits. Payload bytes follow the original explicit stores.",
+      "Use int8_t for recovered signed-byte arithmetic/branches (LDRSB/SXTB); byte stores retain the same low eight bits."
+    ],
+    "dependencies": [
+      "_Z10Can_GetVolv",
+      "_Z12GetTickCountv",
+      "_Z13Can_GetUIModev",
+      "_Z13Gan_IsVolMutev",
+      "_ZN4CCan12GetMediaInfoEv",
+      "_ZN4CCan12GetRadioInfoEv",
+      "_ZNK4CCan13GetCanSubTypeEv"
+    ]
+  },
+  {
+    "addr": "0x1c0434",
+    "name": "CCanCheryTiggoXp::SendSRC",
+    "symbols": [
+      "_ZN16CCanCheryTiggoXp7SendSRCEv"
+    ],
+    "source": "abi/source_selectors.cpp",
+    "return": "unsigned int",
+    "types": [
+      "void*"
+    ],
+    "output": "evidence/typed-source-selectors/1c0434.c",
+    "output_sha256": "9c0078798eda51ee61f66e249a02576ec436ea1fc6c563073b73a4b19965e39b",
+    "assertions": "evidence/typed-source-selectors/batch.assertions",
+    "assertions_sha256": "44a9303f19e52295154f93ed257f7e8caa0b27b352bf665453b17db0059d1138",
+    "json_evidence": "evidence/typed-source-selectors/batch.json",
+    "json_evidence_sha256": "9707b472dd09213a55ef8aa0ddc673b62e996b34a69e9a07f0d568360f4dddb7",
+    "evidence": "evidence/source-selectors.asm",
+    "assembly_corrections": [
+      "Recreate contiguous scratch storage using original offsets; initialize unused padding so partial-word updates do not read indeterminate bits. Payload bytes follow the original explicit stores.",
+      "Use int8_t for recovered signed-byte arithmetic/branches (LDRSB/SXTB); byte stores retain the same low eight bits."
+    ],
+    "dependencies": [
+      "_Z13Can_GetUIModev",
+      "_Z5Sleepi",
+      "_ZN4CCan12GetRadioInfoEv"
+    ]
+  },
+  {
+    "addr": "0x1c2ebc",
+    "name": "CCanRenaulKoleosBaogu::SendSrc",
+    "symbols": [
+      "_ZN21CCanRenaulKoleosBaogu7SendSrcEv"
+    ],
+    "source": "abi/source_selectors.cpp",
+    "return": "unsigned int",
+    "types": [
+      "void*"
+    ],
+    "output": "evidence/typed-source-selectors/1c2ebc.c",
+    "output_sha256": "9b26001d36b16141821b98c200b394c94d557e37033e623415c0d67e74ccfa2d",
+    "assertions": "evidence/typed-source-selectors/batch.assertions",
+    "assertions_sha256": "44a9303f19e52295154f93ed257f7e8caa0b27b352bf665453b17db0059d1138",
+    "json_evidence": "evidence/typed-source-selectors/batch.json",
+    "json_evidence_sha256": "9707b472dd09213a55ef8aa0ddc673b62e996b34a69e9a07f0d568360f4dddb7",
+    "evidence": "evidence/source-selectors.asm",
+    "assembly_corrections": [
+      "Recreate contiguous scratch storage using original offsets; initialize unused padding so partial-word updates do not read indeterminate bits. Payload bytes follow the original explicit stores.",
+      "Use int8_t for recovered signed-byte arithmetic/branches (LDRSB/SXTB); byte stores retain the same low eight bits."
+    ],
+    "dependencies": [
+      "_Z12GetTickCountv",
+      "_Z13Can_GetBtInfoR9CanBTInfo",
+      "_Z13Can_GetUIModev",
+      "_ZN4CCan12GetMediaInfoEv",
+      "_ZN4CCan12GetRadioInfoEv"
+    ]
+  },
+  {
+    "addr": "0x1c883c",
+    "name": "CCanChryslerCnbt::SendSrc",
+    "symbols": [
+      "_ZN16CCanChryslerCnbt7SendSrcEv"
+    ],
+    "source": "abi/source_selectors.cpp",
+    "return": "unsigned int",
+    "types": [
+      "void*"
+    ],
+    "output": "evidence/typed-source-selectors/1c883c.c",
+    "output_sha256": "5ef4209f5600217e8fdcd59c9528044ef0d51c06b421abfbdad1166ad3989de2",
+    "assertions": "evidence/typed-source-selectors/batch.assertions",
+    "assertions_sha256": "44a9303f19e52295154f93ed257f7e8caa0b27b352bf665453b17db0059d1138",
+    "json_evidence": "evidence/typed-source-selectors/batch.json",
+    "json_evidence_sha256": "9707b472dd09213a55ef8aa0ddc673b62e996b34a69e9a07f0d568360f4dddb7",
+    "evidence": "evidence/source-selectors.asm",
+    "assembly_corrections": [
+      "Incoming saved scratch bits outside the transmitted extent are discarded; explicit packet stores remain unchanged.",
+      "Incoming saved scratch bits outside the transmitted extent are discarded; explicit packet stores remain unchanged.",
+      "Recreate contiguous scratch storage using original offsets; initialize unused padding so partial-word updates do not read indeterminate bits. Payload bytes follow the original explicit stores.",
+      "Use int8_t for recovered signed-byte arithmetic/branches (LDRSB/SXTB); byte stores retain the same low eight bits."
+    ],
+    "dependencies": [
+      "_Z12GetTickCountv",
+      "_Z13Can_GetUIModev",
+      "_ZN4CCan12GetMediaInfoEv",
+      "_ZN4CCan12GetRadioInfoEv"
+    ]
+  },
+  {
+    "addr": "0x1d0fa0",
+    "name": "CCanLandRover_Lz::SendSrc",
+    "symbols": [
+      "_ZN16CCanLandRover_Lz7SendSrcEv"
+    ],
+    "source": "abi/source_selectors.cpp",
+    "return": "void",
+    "types": [
+      "void*"
+    ],
+    "output": "evidence/typed-source-selectors/1d0fa0.c",
+    "output_sha256": "880af00825a4162bd3cdfa57a2bedc22c0caec9f959f0b1af5bda47690b845a8",
+    "assertions": "evidence/typed-source-selectors/batch.assertions",
+    "assertions_sha256": "44a9303f19e52295154f93ed257f7e8caa0b27b352bf665453b17db0059d1138",
+    "json_evidence": "evidence/typed-source-selectors/batch.json",
+    "json_evidence_sha256": "9707b472dd09213a55ef8aa0ddc673b62e996b34a69e9a07f0d568360f4dddb7",
+    "evidence": "evidence/source-selectors.asm",
+    "assembly_corrections": [
+      "Restore signed/unsigned R1 remainder at each AEABI divmod call before its consumer.",
+      "Recreate contiguous scratch storage using original offsets; initialize unused padding so partial-word updates do not read indeterminate bits. Payload bytes follow the original explicit stores."
+    ],
+    "dependencies": [
+      "_Z10Can_GetVolv",
+      "_Z12GetTickCountv",
+      "_Z13Can_GetUIModev",
+      "_Z13Can_IsVolShowv",
+      "_Z13Gan_IsVolMutev",
+      "_Z16Can_GetMediaInfoR13Can_MediaInfo",
+      "_Z22Can_GetRadioCurFreqStrPc",
+      "_ZN4CCan12GetRadioInfoEv"
+    ]
+  },
+  {
+    "addr": "0x1d2584",
+    "name": "CCanFreemontXc::SendSrc",
+    "symbols": [
+      "_ZN14CCanFreemontXc7SendSrcEv"
+    ],
+    "source": "abi/source_selectors.cpp",
+    "return": "void",
+    "types": [
+      "void*"
+    ],
+    "output": "evidence/typed-source-selectors/1d2584.c",
+    "output_sha256": "bf92ec2448760bb8c1ab766396e728648ff72b971d34bc789b2ee158a5bb6140",
+    "assertions": "evidence/typed-source-selectors/batch.assertions",
+    "assertions_sha256": "44a9303f19e52295154f93ed257f7e8caa0b27b352bf665453b17db0059d1138",
+    "json_evidence": "evidence/typed-source-selectors/batch.json",
+    "json_evidence_sha256": "9707b472dd09213a55ef8aa0ddc673b62e996b34a69e9a07f0d568360f4dddb7",
+    "evidence": "evidence/source-selectors.asm",
+    "assembly_corrections": [
+      "Initialize an extra formatting word ignored by AM formats; FM branches still overwrite it with the recovered remainder.",
+      "Restore the fourth formatting argument (remainder) stored at SP+4 on preset/FM branches before sprintf.",
+      "Restore signed/unsigned R1 remainder at each AEABI divmod call before its consumer.",
+      "Recreate contiguous scratch storage using original offsets; initialize unused padding so partial-word updates do not read indeterminate bits. Payload bytes follow the original explicit stores."
+    ],
+    "dependencies": [
+      "_Z13Can_GetUIModev",
+      "_ZN4CCan12GetMediaInfoEv",
+      "_ZN4CCan12GetRadioInfoEv"
+    ]
+  },
+  {
+    "addr": "0x1d7b58",
+    "name": "CCanBusESSE::SendSrc",
+    "symbols": [
+      "_ZN11CCanBusESSE7SendSrcEv"
+    ],
+    "source": "abi/source_selectors.cpp",
+    "return": "void",
+    "types": [
+      "void*"
+    ],
+    "output": "evidence/typed-source-selectors/1d7b58.c",
+    "output_sha256": "2d6b224039e22af910ac87f1bdc4e82ad64095bdebb1fa58c673bb5b7699ae80",
+    "assertions": "evidence/typed-source-selectors/batch.assertions",
+    "assertions_sha256": "44a9303f19e52295154f93ed257f7e8caa0b27b352bf665453b17db0059d1138",
+    "json_evidence": "evidence/typed-source-selectors/batch.json",
+    "json_evidence_sha256": "9707b472dd09213a55ef8aa0ddc673b62e996b34a69e9a07f0d568360f4dddb7",
+    "evidence": "evidence/source-selectors.asm",
+    "assembly_corrections": [
+      "Recreate contiguous scratch storage using original offsets; initialize unused padding so partial-word updates do not read indeterminate bits. Payload bytes follow the original explicit stores.",
+      "Use int8_t for recovered signed-byte arithmetic/branches (LDRSB/SXTB); byte stores retain the same low eight bits."
+    ],
+    "dependencies": [
+      "_Z10Can_GetVolv",
+      "_Z13Can_GetUIModev",
+      "_Z13Can_IsVolShowv",
+      "_Z13Gan_IsVolMutev",
+      "_Z5Sleepi",
+      "_ZN4CCan12GetMediaInfoEv",
+      "_ZN4CCan12GetRadioInfoEv",
+      "_ZN4CCan9GetBtInfoEv"
+    ]
+  },
+  {
+    "addr": "0x1d891c",
+    "name": "CCanJaguar2Lz::SendSrc",
+    "symbols": [
+      "_ZN13CCanJaguar2Lz7SendSrcEv"
+    ],
+    "source": "abi/source_selectors.cpp",
+    "return": "void",
+    "types": [
+      "void*"
+    ],
+    "output": "evidence/typed-source-selectors/1d891c.c",
+    "output_sha256": "6b1eb8e9803dcf7e5bff6ff92f39bb658593ec680535399bed8aeeaf9dc4fd0a",
+    "assertions": "evidence/typed-source-selectors/batch.assertions",
+    "assertions_sha256": "44a9303f19e52295154f93ed257f7e8caa0b27b352bf665453b17db0059d1138",
+    "json_evidence": "evidence/typed-source-selectors/batch.json",
+    "json_evidence_sha256": "9707b472dd09213a55ef8aa0ddc673b62e996b34a69e9a07f0d568360f4dddb7",
+    "evidence": "evidence/source-selectors.asm",
+    "assembly_corrections": [
+      "Recreate contiguous scratch storage using original offsets; initialize unused padding so partial-word updates do not read indeterminate bits. Payload bytes follow the original explicit stores.",
+      "Use int8_t for recovered signed-byte arithmetic/branches (LDRSB/SXTB); byte stores retain the same low eight bits."
+    ],
+    "dependencies": [
+      "_Z13Can_GetUIModev",
+      "_Z16Can_GetMediaInfoR13Can_MediaInfo",
+      "_ZN4CCan12GetRadioInfoEv"
+    ]
+  },
+  {
+    "addr": "0x1e2c98",
+    "name": "CCanAudi2Lz::SendSrc",
+    "symbols": [
+      "_ZN11CCanAudi2Lz7SendSrcEv"
+    ],
+    "source": "abi/source_selectors.cpp",
+    "return": "void",
+    "types": [
+      "void*"
+    ],
+    "output": "evidence/typed-source-selectors/1e2c98.c",
+    "output_sha256": "d2d5332f762932d5dba5ce09b4305b4b69b086bdee9046c65804f4d5953b1898",
+    "assertions": "evidence/typed-source-selectors/batch.assertions",
+    "assertions_sha256": "44a9303f19e52295154f93ed257f7e8caa0b27b352bf665453b17db0059d1138",
+    "json_evidence": "evidence/typed-source-selectors/batch.json",
+    "json_evidence_sha256": "9707b472dd09213a55ef8aa0ddc673b62e996b34a69e9a07f0d568360f4dddb7",
+    "evidence": "evidence/source-selectors.asm",
+    "assembly_corrections": [
+      "Incoming saved scratch bits outside the transmitted extent are discarded; explicit packet stores remain unchanged.",
+      "Recreate contiguous scratch storage using original offsets; initialize unused padding so partial-word updates do not read indeterminate bits. Payload bytes follow the original explicit stores.",
+      "Use int8_t for recovered signed-byte arithmetic/branches (LDRSB/SXTB); byte stores retain the same low eight bits."
+    ],
+    "dependencies": [
+      "_Z12GetTickCountv",
+      "_Z13Can_GetUIModev",
+      "_ZN4CCan12GetMediaInfoEv",
+      "_ZN4CCan12GetRadioInfoEv"
+    ]
+  },
+  {
+    "addr": "0x1e3690",
+    "name": "CCanMaserati13_19Lz::SendSrc",
+    "symbols": [
+      "_ZN19CCanMaserati13_19Lz7SendSrcEv"
+    ],
+    "source": "abi/source_selectors.cpp",
+    "return": "void",
+    "types": [
+      "void*"
+    ],
+    "output": "evidence/typed-source-selectors/1e3690.c",
+    "output_sha256": "b9769aebd30260497c90c9ddc56e09f18b064b633429652d67f62fca76b36b17",
+    "assertions": "evidence/typed-source-selectors/batch.assertions",
+    "assertions_sha256": "44a9303f19e52295154f93ed257f7e8caa0b27b352bf665453b17db0059d1138",
+    "json_evidence": "evidence/typed-source-selectors/batch.json",
+    "json_evidence_sha256": "9707b472dd09213a55ef8aa0ddc673b62e996b34a69e9a07f0d568360f4dddb7",
+    "evidence": "evidence/source-selectors.asm",
+    "assembly_corrections": [
+      "Incoming saved scratch bits outside the transmitted extent are discarded; explicit packet stores remain unchanged.",
+      "Recreate contiguous scratch storage using original offsets; initialize unused padding so partial-word updates do not read indeterminate bits. Payload bytes follow the original explicit stores.",
+      "Use int8_t for recovered signed-byte arithmetic/branches (LDRSB/SXTB); byte stores retain the same low eight bits."
+    ],
+    "dependencies": [
+      "_Z12GetTickCountv",
+      "_Z13Can_GetUIModev",
+      "_ZN4CCan12GetMediaInfoEv",
+      "_ZN4CCan12GetRadioInfoEv"
+    ]
+  },
+  {
+    "addr": "0x1e3fd6",
+    "name": "CCanMaserati04_12Lz::SendSrc",
+    "symbols": [
+      "_ZN19CCanMaserati04_12Lz7SendSrcEv"
+    ],
+    "source": "abi/source_selectors.cpp",
+    "return": "void",
+    "types": [
+      "void*"
+    ],
+    "output": "evidence/typed-source-selectors/1e3fd6.c",
+    "output_sha256": "befcc91b491d5bcf1321629eda1baeb431c4b8f60d171a49d27572c544fbb0a6",
+    "assertions": "evidence/typed-source-selectors/batch.assertions",
+    "assertions_sha256": "44a9303f19e52295154f93ed257f7e8caa0b27b352bf665453b17db0059d1138",
+    "json_evidence": "evidence/typed-source-selectors/batch.json",
+    "json_evidence_sha256": "9707b472dd09213a55ef8aa0ddc673b62e996b34a69e9a07f0d568360f4dddb7",
+    "evidence": "evidence/source-selectors.asm",
+    "assembly_corrections": [
+      "Incoming saved scratch bits outside the transmitted extent are discarded; explicit packet stores remain unchanged.",
+      "Recreate contiguous scratch storage using original offsets; initialize unused padding so partial-word updates do not read indeterminate bits. Payload bytes follow the original explicit stores.",
+      "Use int8_t for recovered signed-byte arithmetic/branches (LDRSB/SXTB); byte stores retain the same low eight bits."
+    ],
+    "dependencies": [
+      "_Z12GetTickCountv",
+      "_Z13Can_GetUIModev",
+      "_ZN4CCan12GetMediaInfoEv",
+      "_ZN4CCan12GetRadioInfoEv"
+    ]
+  },
+  {
+    "addr": "0x1ee604",
+    "name": "CCanAlfaRomeoLz::SendSrc",
+    "symbols": [
+      "_ZN15CCanAlfaRomeoLz7SendSrcEv"
+    ],
+    "source": "abi/source_selectors.cpp",
+    "return": "void",
+    "types": [
+      "void*"
+    ],
+    "output": "evidence/typed-source-selectors/1ee604.c",
+    "output_sha256": "590ea746dbb0eb78e71e20f5d70c3240d74bdde0def0eff269683170fbdd9607",
+    "assertions": "evidence/typed-source-selectors/batch.assertions",
+    "assertions_sha256": "44a9303f19e52295154f93ed257f7e8caa0b27b352bf665453b17db0059d1138",
+    "json_evidence": "evidence/typed-source-selectors/batch.json",
+    "json_evidence_sha256": "9707b472dd09213a55ef8aa0ddc673b62e996b34a69e9a07f0d568360f4dddb7",
+    "evidence": "evidence/source-selectors.asm",
+    "assembly_corrections": [
+      "Recreate contiguous scratch storage using original offsets; initialize unused padding so partial-word updates do not read indeterminate bits. Payload bytes follow the original explicit stores.",
+      "Use int8_t for recovered signed-byte arithmetic/branches (LDRSB/SXTB); byte stores retain the same low eight bits."
+    ],
+    "dependencies": [
+      "_Z12GetTickCountv",
+      "_Z13Can_GetUIModev",
+      "_Z16Can_GetMediaInfoR13Can_MediaInfo",
+      "_ZN4CCan12GetRadioInfoEv"
+    ]
+  },
+  {
+    "addr": "0x1f5c64",
+    "name": "CCanCayenneTd::SendSRC",
+    "symbols": [
+      "_ZN13CCanCayenneTd7SendSRCEv"
+    ],
+    "source": "abi/source_selectors.cpp",
+    "return": "void",
+    "types": [
+      "void*"
+    ],
+    "output": "evidence/typed-source-selectors/1f5c64.c",
+    "output_sha256": "f1dd1be2411e622c1814aa78b61773fa3994d7f3b9619c63dcaec58efbf8b3b2",
+    "assertions": "evidence/typed-source-selectors/batch.assertions",
+    "assertions_sha256": "44a9303f19e52295154f93ed257f7e8caa0b27b352bf665453b17db0059d1138",
+    "json_evidence": "evidence/typed-source-selectors/batch.json",
+    "json_evidence_sha256": "9707b472dd09213a55ef8aa0ddc673b62e996b34a69e9a07f0d568360f4dddb7",
+    "evidence": "evidence/source-selectors.asm",
+    "assembly_corrections": [
+      "Recreate contiguous scratch storage using original offsets; initialize unused padding so partial-word updates do not read indeterminate bits. Payload bytes follow the original explicit stores.",
+      "Use int8_t for recovered signed-byte arithmetic/branches (LDRSB/SXTB); byte stores retain the same low eight bits."
+    ],
+    "dependencies": [
+      "_Z13Can_GetUIModev",
+      "_Z15Can_GetIpodInfoR11CanIpodInfo",
+      "_ZN4CCan12GetMediaInfoEv",
+      "_ZN4CCan12GetRadioInfoEv"
+    ]
+  },
+  {
+    "addr": "0x1f6700",
+    "name": "CCanHondaCivicLz::SendSrc",
+    "symbols": [
+      "_ZN16CCanHondaCivicLz7SendSrcEv"
+    ],
+    "source": "abi/source_selectors.cpp",
+    "return": "void",
+    "types": [
+      "void*"
+    ],
+    "output": "evidence/typed-source-selectors/1f6700.c",
+    "output_sha256": "3a2de2be9622588599e82cf2e50ec82da2323293070719a7ca94f7cb5c317991",
+    "assertions": "evidence/typed-source-selectors/batch.assertions",
+    "assertions_sha256": "44a9303f19e52295154f93ed257f7e8caa0b27b352bf665453b17db0059d1138",
+    "json_evidence": "evidence/typed-source-selectors/batch.json",
+    "json_evidence_sha256": "9707b472dd09213a55ef8aa0ddc673b62e996b34a69e9a07f0d568360f4dddb7",
+    "evidence": "evidence/source-selectors.asm",
+    "assembly_corrections": [
+      "Recreate contiguous scratch storage using original offsets; initialize unused padding so partial-word updates do not read indeterminate bits. Payload bytes follow the original explicit stores.",
+      "Use int8_t for recovered signed-byte arithmetic/branches (LDRSB/SXTB); byte stores retain the same low eight bits."
+    ],
+    "dependencies": [
+      "_Z12GetTickCountv",
+      "_Z13Can_GetUIModev",
+      "_ZN4CCan12GetMediaInfoEv",
+      "_ZN4CCan12GetRadioInfoEv"
+    ]
+  },
+  {
+    "addr": "0x1f70d4",
+    "name": "CCan_Naveco_Ts::SendSRC",
+    "symbols": [
+      "_ZN14CCan_Naveco_Ts7SendSRCEv"
+    ],
+    "source": "abi/source_selectors.cpp",
+    "return": "void",
+    "types": [
+      "void*"
+    ],
+    "output": "evidence/typed-source-selectors/1f70d4.c",
+    "output_sha256": "ddd66da81ee36caa5a8892a8132af5037fc02e7955f5ec926fb29afe718c2015",
+    "assertions": "evidence/typed-source-selectors/batch.assertions",
+    "assertions_sha256": "44a9303f19e52295154f93ed257f7e8caa0b27b352bf665453b17db0059d1138",
+    "json_evidence": "evidence/typed-source-selectors/batch.json",
+    "json_evidence_sha256": "9707b472dd09213a55ef8aa0ddc673b62e996b34a69e9a07f0d568360f4dddb7",
+    "evidence": "evidence/source-selectors.asm",
+    "assembly_corrections": [
+      "Recreate contiguous scratch storage using original offsets; initialize unused padding so partial-word updates do not read indeterminate bits. Payload bytes follow the original explicit stores.",
+      "Use int8_t for recovered signed-byte arithmetic/branches (LDRSB/SXTB); byte stores retain the same low eight bits."
+    ],
+    "dependencies": [
+      "_Z10Can_GetVolv",
+      "_Z12GetTickCountv",
+      "_Z13Can_GetUIModev",
+      "_Z13Gan_IsVolMutev",
+      "_ZN4CCan12GetMediaInfoEv",
+      "_ZN4CCan12GetRadioInfoEv",
+      "_ZN4CCan9GetBtInfoEv",
+      "_ZNK4CCan13GetCanSubTypeEv"
+    ]
+  }
+]

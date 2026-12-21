@@ -1,0 +1,406 @@
+[
+  {
+    "addr": "0x125d82",
+    "name": "CCanAccord::SendSrcInfo",
+    "symbols": [
+      "_ZN10CCanAccord11SendSrcInfoEv"
+    ],
+    "source": "abi/media_details.cpp",
+    "return": "void",
+    "types": [
+      "void*"
+    ],
+    "output": "evidence/typed-formatted-sources/125d82.c",
+    "output_sha256": "02149b83d7b94e1a468a6d1873908e6ca47d59f1fbb02a9b749c1e0273a124ce",
+    "assertions": "evidence/typed-formatted-sources/125d82.assertions",
+    "assertions_sha256": "a3cb8e67e6215325241b86942012ed2ab34f299d14ecb5c6a8222f9157ac50f5",
+    "evidence": "evidence/media-details-125d82.asm",
+    "assembly_corrections": [
+      "Recreate contiguous scratch storage using the original stack offsets; preserve adjacent bytes during copies.",
+      "ARM __aeabi_idivmod returns the signed remainder in R1, consumed by the next packet store or sprintf R3 argument. Restore it explicitly with signed modulo 60; see the per-function assembly.",
+      "The three-byte scalar is the upper 24 bits of a word; concatenation masks its width.",
+      "Use int8_t for recovered signed-byte arithmetic/branches (LDRSB/SXTB); byte stores retain the same low eight bits."
+    ],
+    "dependencies": [
+      "_Z13Can_GetUIModev",
+      "_ZN4CCan12GetMediaInfoEv"
+    ]
+  },
+  {
+    "addr": "0x14e47c",
+    "name": "CCanHM_FML::SendSrcInfo",
+    "symbols": [
+      "_ZN10CCanHM_FML11SendSrcInfoEv"
+    ],
+    "source": "abi/media_details.cpp",
+    "return": "void",
+    "types": [
+      "void*"
+    ],
+    "output": "evidence/typed-formatted-sources/14e47c.c",
+    "output_sha256": "b8924cefbb3042788f9406958c423b5e6f6e2968f5197f012085bdcedf01d661",
+    "assertions": "evidence/typed-formatted-sources/14e47c.assertions",
+    "assertions_sha256": "5f83e86fe04b1b40753666f1d46b33ec8f0d38c41c610e80af8b44f2c75d25ac",
+    "evidence": "evidence/media-details-14e47c.asm",
+    "assembly_corrections": [
+      "Reconstruct the complete twenty-byte scratch packet from ARM stores omitted by Kuna: phone header 5/0, radio header and frequency bytes, media header 9/0, auxiliary 11/0 and default 12/0. Preserve the ten-byte transmission and bounded phone branch."
+    ],
+    "dependencies": [
+      "_Z13Can_GetBtInfoR9CanBTInfo",
+      "_Z13Can_GetUIModev",
+      "_ZN4CCan12GetMediaInfoEv",
+      "_ZN4CCan12GetRadioInfoEv"
+    ]
+  },
+  {
+    "addr": "0x165520",
+    "name": "CCanToyotaRzc::SendSrcInfo",
+    "symbols": [
+      "_ZN13CCanToyotaRzc11SendSrcInfoEv"
+    ],
+    "source": "abi/media_details.cpp",
+    "return": "void",
+    "types": [
+      "void*"
+    ],
+    "output": "evidence/typed-formatted-sources/165520.c",
+    "output_sha256": "7181b6ba1cb51b95b1e6b08195ea5718d455d8ba407b6ae10717f2c7ac642f14",
+    "assertions": "evidence/typed-formatted-sources/165520.assertions",
+    "assertions_sha256": "6ec28e803794de7ecc2bdd9479ecf7b2964c687a83fa3133878506281ef18117",
+    "evidence": "evidence/media-details-165520.asm",
+    "assembly_corrections": [
+      "Recreate contiguous scratch storage using the original stack offsets; preserve adjacent bytes during copies.",
+      "Restore packet header stores at 0x165584, 0x1655a4, 0x1655b6 and 0x1655e4: FM 1, AM 2, media 3, default 7. The thirty-three-byte packet is separate from its text buffer; preserve sixteen interleaved text bytes and the object cache."
+    ],
+    "dependencies": [
+      "_Z12GetTickCountv",
+      "_Z13Can_GetUIModev",
+      "_ZN4CCan12GetMediaInfoEv",
+      "_ZN4CCan12GetRadioInfoEv"
+    ]
+  },
+  {
+    "addr": "0x16ac98",
+    "name": "CCanMondeoChiaxWc::SendSrcInfo",
+    "symbols": [
+      "_ZN17CCanMondeoChiaxWc11SendSrcInfoEv"
+    ],
+    "source": "abi/media_details.cpp",
+    "return": "void",
+    "types": [
+      "void*"
+    ],
+    "output": "evidence/typed-formatted-sources/16ac98.c",
+    "output_sha256": "6292b2c72eb30ae1b6cd2df5d414a27c84441dcd0d9c8b3f65d8fae2f8e45b02",
+    "assertions": "evidence/typed-formatted-sources/16ac98.assertions",
+    "assertions_sha256": "fff4fb9043755f5afadb017bed67f8a33db903b2e1dab7bf30c810b0e17e56e6",
+    "evidence": "evidence/media-details-16ac98.asm",
+    "assembly_corrections": [
+      "Recreate contiguous scratch storage using the original stack offsets; preserve adjacent bytes during copies.",
+      "On the one-integer formatting paths, the unspecified extra R3 word is not consumed by sprintf; model only that unused word as zero.",
+      "The phone string is at SP+0x20, its predecessor at SP+0x1f, and the seven-byte radio table at SP: restore the missing aliases and index the table directly."
+    ],
+    "dependencies": [
+      "_Z10Can_GetVolv",
+      "_Z13Can_GetBtInfoR9CanBTInfo",
+      "_Z13Can_GetUIModev",
+      "_Z13Can_IsVolShowv",
+      "_Z13Gan_IsVolMutev",
+      "_Z16Can_GetMediaInfoR13Can_MediaInfo",
+      "_ZN4CCan12GetRadioInfoEv"
+    ]
+  },
+  {
+    "addr": "0x1716c8",
+    "name": "CCanSciRzc::SendSrcInfo",
+    "symbols": [
+      "_ZN10CCanSciRzc11SendSrcInfoEv"
+    ],
+    "source": "abi/media_details.cpp",
+    "return": "void",
+    "types": [
+      "void*"
+    ],
+    "output": "evidence/typed-formatted-sources/1716c8.c",
+    "output_sha256": "b74aa2b42556e1e430128b2b648663ee9059d3032f219bece220bed479dfb65e",
+    "assertions": "evidence/typed-formatted-sources/1716c8.assertions",
+    "assertions_sha256": "78c46b5e3fdea01ea1fff8f90bc9a4423659e7198b4c3f0a166810c0b5435ef0",
+    "evidence": "evidence/media-details-1716c8.asm",
+    "assembly_corrections": [
+      "Recreate contiguous scratch storage using the original stack offsets; preserve adjacent bytes during copies.",
+      "Reconstruct the six relocated radio-label pointers at 0x248504 as native constant string pointers; preserve the ARM variadic alignment for the following double."
+    ],
+    "dependencies": [
+      "_Z10Can_GetVolv",
+      "_Z13Can_GetUIModev",
+      "_Z13Can_IsVolShowv",
+      "_Z13Gan_IsVolMutev",
+      "_Z16Can_GetMediaInfoR13Can_MediaInfo",
+      "_ZN4CCan12GetRadioInfoEv"
+    ]
+  },
+  {
+    "addr": "0x17ce48",
+    "name": "CCanHondaWc::SendSrcInfo",
+    "symbols": [
+      "_ZN11CCanHondaWc11SendSrcInfoEv"
+    ],
+    "source": "abi/media_details.cpp",
+    "return": "unsigned int",
+    "types": [
+      "void*"
+    ],
+    "output": "evidence/typed-formatted-sources/17ce48.c",
+    "output_sha256": "70ae7a003b5a7ab78cb2a50c50c721838f458b1ccd3c55127963b83c0f2a977a",
+    "assertions": "evidence/typed-formatted-sources/17ce48.assertions",
+    "assertions_sha256": "ca1d58666b0519f4f07c9fd2e6998608e89062159aa2eafabaf87982144930c8",
+    "evidence": "evidence/media-details-17ce48.asm",
+    "assembly_corrections": [
+      "Recreate contiguous scratch storage using the original stack offsets; preserve adjacent bytes during copies.",
+      "ARM __aeabi_idivmod returns the signed remainder in R1, consumed by the next packet store or sprintf R3 argument. Restore it explicitly with signed modulo 60; see the per-function assembly.",
+      "On the one-integer formatting paths, the unspecified extra R3 word is not consumed by sprintf; model only that unused word as zero.",
+      "Use int8_t for recovered signed-byte arithmetic/branches (LDRSB/SXTB); byte stores retain the same low eight bits."
+    ],
+    "dependencies": [
+      "_Z10Can_GetVolv",
+      "_Z12GetTickCountv",
+      "_Z13Can_GetBtInfoR9CanBTInfo",
+      "_Z13Can_GetUIModev",
+      "_Z13Can_IsVolShowv",
+      "_Z13Gan_IsVolMutev",
+      "_ZN4CCan12GetRadioInfoEv"
+    ]
+  },
+  {
+    "addr": "0x17e808",
+    "name": "CCanFordWc::SendSrcInfo",
+    "symbols": [
+      "_ZN10CCanFordWc11SendSrcInfoEv"
+    ],
+    "source": "abi/media_details.cpp",
+    "return": "unsigned int",
+    "types": [
+      "void*"
+    ],
+    "output": "evidence/typed-formatted-sources/17e808.c",
+    "output_sha256": "a427331ea882ddefc8aefc590b9cfb50b6c131dc6768d6dfd163120c52963428",
+    "assertions": "evidence/typed-formatted-sources/17e808.assertions",
+    "assertions_sha256": "92572d1710ac344425b4b296088e98065fed64f2557f56c2e1a2f07ef8f5ab1e",
+    "evidence": "evidence/media-details-17e808.asm",
+    "assembly_corrections": [
+      "Recreate contiguous scratch storage using the original stack offsets; preserve adjacent bytes during copies.",
+      "ARM __aeabi_idivmod returns the signed remainder in R1, consumed by the next packet store or sprintf R3 argument. Restore it explicitly with signed modulo 60; see the per-function assembly."
+    ],
+    "dependencies": [
+      "_Z12GetTickCountv",
+      "_Z13Can_GetBtInfoR9CanBTInfo",
+      "_Z13Can_GetUIModev",
+      "_Z7GetCansh",
+      "_ZN4CCan12GetMediaInfoEv",
+      "_ZN4CCan12GetRadioInfoEv",
+      "_ZNK4CCan13GetCanSubTypeEv"
+    ]
+  },
+  {
+    "addr": "0x183c20",
+    "name": "CCanMzdWc::SendSrcInfo",
+    "symbols": [
+      "_ZN9CCanMzdWc11SendSrcInfoEv"
+    ],
+    "source": "abi/media_details.cpp",
+    "return": "unsigned int",
+    "types": [
+      "void*"
+    ],
+    "output": "evidence/typed-formatted-sources/183c20.c",
+    "output_sha256": "3f455b47ddf143302b6733f4771b57375302d2e03bd5f5f23effaa013010c299",
+    "assertions": "evidence/typed-formatted-sources/183c20.assertions",
+    "assertions_sha256": "64270a98c3341021c8755fec4d7c75f08700d7489b010fc487335e0c50013b02",
+    "evidence": "evidence/media-details-183c20.asm",
+    "assembly_corrections": [
+      "Recreate contiguous scratch storage using the original stack offsets; preserve adjacent bytes during copies.",
+      "ARM __aeabi_idivmod returns the signed remainder in R1, consumed by the next packet store or sprintf R3 argument. Restore it explicitly with signed modulo 60; see the per-function assembly."
+    ],
+    "dependencies": [
+      "_Z10Can_GetVolv",
+      "_Z12GetTickCountv",
+      "_Z13Can_GetUIModev",
+      "_Z13Can_IsVolShowv",
+      "_Z13Gan_IsVolMutev",
+      "_ZN4CCan12GetMediaInfoEv",
+      "_ZN4CCan12GetRadioInfoEv"
+    ]
+  },
+  {
+    "addr": "0x1904f0",
+    "name": "CCanFordMondeo2013Wc::SendSrcInfo",
+    "symbols": [
+      "_ZN20CCanFordMondeo2013Wc11SendSrcInfoEv"
+    ],
+    "source": "abi/media_details.cpp",
+    "return": "unsigned int",
+    "types": [
+      "void*"
+    ],
+    "output": "evidence/typed-media-five-fields/1904f0.c",
+    "output_sha256": "f060bced6c3c90d72a2fbbe6e2f9749e8c496866706fa80dd2ec2ad7e390fefc",
+    "assertions": "evidence/typed-media-five-fields/1904f0.assertions",
+    "assertions_sha256": "791cd2f7c40289c58c8c750d467eb720eecef908fbffa6bd2bc985e60ffd99c5",
+    "evidence": "evidence/media-details-1904f0.asm",
+    "assembly_corrections": [
+      "Recreate contiguous scratch storage using the original stack offsets; preserve adjacent bytes during copies.",
+      "ARM __aeabi_idivmod returns the signed remainder in R1, consumed by the next packet store or sprintf R3 argument. Restore it explicitly with signed modulo 60; see the per-function assembly.",
+      "Recover all five formatted fields with the seven-word sprintf assertion. FM text starts at packet+5 below 100 MHz, otherwise packet+4 (0x1905e4/0x1905ec); preserve percentage truncation and its >=100 reset."
+    ],
+    "dependencies": [
+      "_Z12GetTickCountv",
+      "_Z13Can_GetBtInfoR9CanBTInfo",
+      "_Z13Can_GetUIModev",
+      "_ZN4CCan12GetMediaInfoEv",
+      "_ZN4CCan12GetRadioInfoEv"
+    ]
+  },
+  {
+    "addr": "0x195f70",
+    "name": "CCanSciLz::SendSrcInfo",
+    "symbols": [
+      "_ZN9CCanSciLz11SendSrcInfoEv"
+    ],
+    "source": "abi/media_details.cpp",
+    "return": "void",
+    "types": [
+      "void*"
+    ],
+    "output": "evidence/typed-formatted-sources/195f70.c",
+    "output_sha256": "9db7482cffeda23224bcc0851306330aa52592e4081db3b7a8e24131c7685c55",
+    "assertions": "evidence/typed-formatted-sources/195f70.assertions",
+    "assertions_sha256": "40d474b3349cd8109d22c45126612debc23e5cf99fb61bc66f4260f5f8ca6ca7",
+    "evidence": "evidence/media-details-195f70.asm",
+    "assembly_corrections": [
+      "Recreate contiguous scratch storage using the original stack offsets; preserve adjacent bytes during copies.",
+      "Reconstruct the six relocated radio-label pointers at 0x24851c as native constant string pointers; preserve the ARM variadic alignment for the following double."
+    ],
+    "dependencies": [
+      "_Z10Can_GetVolv",
+      "_Z13Can_GetUIModev",
+      "_Z13Can_IsVolShowv",
+      "_Z13Gan_IsVolMutev",
+      "_Z16Can_GetMediaInfoR13Can_MediaInfo",
+      "_ZN4CCan12GetRadioInfoEv"
+    ]
+  },
+  {
+    "addr": "0x19c808",
+    "name": "CCanRenaultWc::SendSrcInfo",
+    "symbols": [
+      "_ZN13CCanRenaultWc11SendSrcInfoEv"
+    ],
+    "source": "abi/media_details.cpp",
+    "return": "unsigned int",
+    "types": [
+      "void*"
+    ],
+    "output": "evidence/typed-formatted-sources/19c808.c",
+    "output_sha256": "1322f61f1f7a43649a93adc7bda42d5eddec464ff141ab6683e58d11378e82b2",
+    "assertions": "evidence/typed-formatted-sources/19c808.assertions",
+    "assertions_sha256": "f36a62f4ee0f2a03f73b23378d6c1091c5614a0ba8e0e51d529e022b58e6fd89",
+    "evidence": "evidence/media-details-19c808.asm",
+    "assembly_corrections": [
+      "Recreate contiguous scratch storage using the original stack offsets; preserve adjacent bytes during copies.",
+      "ARM __aeabi_idivmod returns the signed remainder in R1, consumed by the next packet store or sprintf R3 argument. Restore it explicitly with signed modulo 60; see the per-function assembly.",
+      "On the one-integer formatting paths, the unspecified extra R3 word is not consumed by sprintf; model only that unused word as zero."
+    ],
+    "dependencies": [
+      "_Z10Can_GetVolv",
+      "_Z12GetTickCountv",
+      "_Z13Can_GetBtInfoR9CanBTInfo",
+      "_Z13Can_GetUIModev",
+      "_Z13Can_IsVolShowv",
+      "_ZN4CCan12GetMediaInfoEv",
+      "_ZN4CCan12GetRadioInfoEv"
+    ]
+  },
+  {
+    "addr": "0x1a9ca0",
+    "name": "CCanChanACos1Wc::SendSrcInfo",
+    "symbols": [
+      "_ZN15CCanChanACos1Wc11SendSrcInfoEv"
+    ],
+    "source": "abi/media_details.cpp",
+    "return": "unsigned int",
+    "types": [
+      "void*"
+    ],
+    "output": "evidence/typed-formatted-sources/1a9ca0.c",
+    "output_sha256": "9ece73f34173564d995547b26961b597e4f57dd960b1a0f982b7b847ac786793",
+    "assertions": "evidence/typed-formatted-sources/1a9ca0.assertions",
+    "assertions_sha256": "c78f8283092ff7abf3cd786ee72e1079c85b9e2ccd10015bc5c5dd4824989aa1",
+    "evidence": "evidence/media-details-1a9ca0.asm",
+    "assembly_corrections": [
+      "Recreate contiguous scratch storage using the original stack offsets; preserve adjacent bytes during copies.",
+      "ARM __aeabi_idivmod returns the signed remainder in R1, consumed by the next packet store or sprintf R3 argument. Restore it explicitly with signed modulo 60; see the per-function assembly."
+    ],
+    "dependencies": [
+      "_Z12GetTickCountv",
+      "_Z13Can_GetBtInfoR9CanBTInfo",
+      "_Z13Can_GetUIModev",
+      "_ZN4CCan12GetMediaInfoEv",
+      "_ZN4CCan12GetRadioInfoEv"
+    ]
+  },
+  {
+    "addr": "0x1aef10",
+    "name": "CCanFiatAllWc::SendSrcInfo",
+    "symbols": [
+      "_ZN13CCanFiatAllWc11SendSrcInfoEv"
+    ],
+    "source": "abi/media_details.cpp",
+    "return": "unsigned int",
+    "types": [
+      "void*"
+    ],
+    "output": "evidence/typed-formatted-sources/1aef10.c",
+    "output_sha256": "69037a142d9ccdcacdd9ca0f0a59afb616a18dae08fe31e2520715245a34d402",
+    "assertions": "evidence/typed-formatted-sources/1aef10.assertions",
+    "assertions_sha256": "f6329080f43e6e74a2b7e1bb000bd14da7418df18dee02865203cb6af42519c5",
+    "evidence": "evidence/media-details-1aef10.asm",
+    "assembly_corrections": [
+      "Recreate contiguous scratch storage using the original stack offsets; preserve adjacent bytes during copies.",
+      "ARM __aeabi_idivmod returns the signed remainder in R1, consumed by the next packet store or sprintf R3 argument. Restore it explicitly with signed modulo 60; see the per-function assembly."
+    ],
+    "dependencies": [
+      "_Z12GetTickCountv",
+      "_Z13Can_GetBtInfoR9CanBTInfo",
+      "_Z13Can_GetUIModev",
+      "_ZN4CCan12GetMediaInfoEv",
+      "_ZN4CCan12GetRadioInfoEv"
+    ]
+  },
+  {
+    "addr": "0x1b25b6",
+    "name": "CCanAccord_Bnr::SendSrcInfo",
+    "symbols": [
+      "_ZN14CCanAccord_Bnr11SendSrcInfoEv"
+    ],
+    "source": "abi/media_details.cpp",
+    "return": "void",
+    "types": [
+      "void*"
+    ],
+    "output": "evidence/typed-formatted-sources/1b25b6.c",
+    "output_sha256": "9e6791151e4b1baf0df0a9f03a3ca45302e71b5c0f152caafcc48460ca430c17",
+    "assertions": "evidence/typed-formatted-sources/1b25b6.assertions",
+    "assertions_sha256": "6ec67bbdf31aba5b3ecc5951b1893a990430731f21e00dce67d17d13f7387048",
+    "evidence": "evidence/media-details-1b25b6.asm",
+    "assembly_corrections": [
+      "Recreate contiguous scratch storage using the original stack offsets; preserve adjacent bytes during copies.",
+      "ARM __aeabi_idivmod returns the signed remainder in R1, consumed by the next packet store or sprintf R3 argument. Restore it explicitly with signed modulo 60; see the per-function assembly.",
+      "The three-byte scalar is the upper 24 bits of a word; concatenation masks its width.",
+      "Use int8_t for recovered signed-byte arithmetic/branches (LDRSB/SXTB); byte stores retain the same low eight bits."
+    ],
+    "dependencies": [
+      "_Z13Can_GetUIModev",
+      "_ZN4CCan12GetMediaInfoEv"
+    ]
+  }
+]

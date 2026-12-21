@@ -1,0 +1,1427 @@
+{
+  "globals": 87,
+  "bytes": 330,
+  "resolved_accesses": {
+    "0x25bbc0": [
+      {
+        "function": "0x12afec",
+        "instruction": "0x12affc",
+        "operation": "ldrb",
+        "width": 1,
+        "text": "12affc: 7818         \tldrb\tr0, [r3]"
+      },
+      {
+        "function": "0x12afec",
+        "instruction": "0x12b004",
+        "operation": "strb",
+        "width": 1,
+        "text": "12b004: 7019         \tstrb\tr1, [r3]"
+      }
+    ],
+    "0x25bc1c": [
+      {
+        "function": "0x142428",
+        "instruction": "0x142456",
+        "operation": "ldrb",
+        "width": 1,
+        "text": "142456: 7819         \tldrb\tr1, [r3]"
+      },
+      {
+        "function": "0x142428",
+        "instruction": "0x14245e",
+        "operation": "strb",
+        "width": 1,
+        "text": "14245e: 701a         \tstrb\tr2, [r3]"
+      }
+    ],
+    "0x25bc60": [
+      {
+        "function": "0x145b18",
+        "instruction": "0x145b38",
+        "operation": "ldr",
+        "width": 4,
+        "text": "145b38: 6818         \tldr\tr0, [r3]"
+      },
+      {
+        "function": "0x145b18",
+        "instruction": "0x145b3e",
+        "operation": "str",
+        "width": 4,
+        "text": "145b3e: 601a         \tstr\tr2, [r3]"
+      }
+    ],
+    "0x25bccc": [
+      {
+        "function": "0x159854",
+        "instruction": "0x159888",
+        "operation": "ldr",
+        "width": 4,
+        "text": "159888: 6818         \tldr\tr0, [r3]"
+      },
+      {
+        "function": "0x159854",
+        "instruction": "0x15988e",
+        "operation": "str",
+        "width": 4,
+        "text": "15988e: 601a         \tstr\tr2, [r3]"
+      }
+    ],
+    "0x25bd18": [
+      {
+        "function": "0x166000",
+        "instruction": "0x166020",
+        "operation": "ldr",
+        "width": 4,
+        "text": "166020: 681a         \tldr\tr2, [r3]"
+      },
+      {
+        "function": "0x166000",
+        "instruction": "0x166026",
+        "operation": "str",
+        "width": 4,
+        "text": "166026: 6019         \tstr\tr1, [r3]"
+      }
+    ],
+    "0x25bd1c": [
+      {
+        "function": "0x166eb4",
+        "instruction": "0x166f14",
+        "operation": "ldr",
+        "width": 4,
+        "text": "166f14: 6818         \tldr\tr0, [r3]"
+      },
+      {
+        "function": "0x166eb4",
+        "instruction": "0x166f1a",
+        "operation": "str",
+        "width": 4,
+        "text": "166f1a: 601a         \tstr\tr2, [r3]"
+      }
+    ],
+    "0x25bd30": [
+      {
+        "function": "0x16aadc",
+        "instruction": "0x16ab4a",
+        "operation": "ldr",
+        "width": 4,
+        "text": "16ab4a: 681a         \tldr\tr2, [r3]"
+      },
+      {
+        "function": "0x16aadc",
+        "instruction": "0x16ab50",
+        "operation": "str",
+        "width": 4,
+        "text": "16ab50: 6019         \tstr\tr1, [r3]"
+      }
+    ],
+    "0x25bd34": [
+      {
+        "function": "0x16cd00",
+        "instruction": "0x16cd20",
+        "operation": "ldr",
+        "width": 4,
+        "text": "16cd20: 6816         \tldr\tr6, [r2]"
+      },
+      {
+        "function": "0x16cd00",
+        "instruction": "0x16cd26",
+        "operation": "str",
+        "width": 4,
+        "text": "16cd26: 6013         \tstr\tr3, [r2]"
+      }
+    ],
+    "0x25bd44": [
+      {
+        "function": "0x16f094",
+        "instruction": "0x16f0b6",
+        "operation": "ldrb",
+        "width": 1,
+        "text": "16f0b6: 7819         \tldrb\tr1, [r3]"
+      },
+      {
+        "function": "0x16f094",
+        "instruction": "0x16f0ba",
+        "operation": "strb",
+        "width": 1,
+        "text": "16f0ba: 701a         \tstrb\tr2, [r3]"
+      },
+      {
+        "function": "0x16f094",
+        "instruction": "0x16f0ca",
+        "operation": "strb",
+        "width": 1,
+        "text": "16f0ca: 701a         \tstrb\tr2, [r3]"
+      }
+    ],
+    "0x25bd54": [
+      {
+        "function": "0x16fafc",
+        "instruction": "0x16fb80",
+        "operation": "ldr",
+        "width": 4,
+        "text": "16fb80: 6859         \tldr\tr1, [r3, #0x4]"
+      },
+      {
+        "function": "0x16fafc",
+        "instruction": "0x16fb86",
+        "operation": "str",
+        "width": 4,
+        "text": "16fb86: 605a         \tstr\tr2, [r3, #0x4]"
+      }
+    ],
+    "0x25bd50": [
+      {
+        "function": "0x16fafc",
+        "instruction": "0x16fb06",
+        "operation": "ldr",
+        "width": 4,
+        "text": "16fb06: 681a         \tldr\tr2, [r3]"
+      },
+      {
+        "function": "0x16fafc",
+        "instruction": "0x16fb10",
+        "operation": "str",
+        "width": 4,
+        "text": "16fb10: 6018         \tstr\tr0, [r3]"
+      }
+    ],
+    "0x25bd68": [
+      {
+        "function": "0x174610",
+        "instruction": "0x174632",
+        "operation": "ldr",
+        "width": 4,
+        "text": "174632: 6816         \tldr\tr6, [r2]"
+      },
+      {
+        "function": "0x174610",
+        "instruction": "0x17463a",
+        "operation": "str",
+        "width": 4,
+        "text": "17463a: 6010         \tstr\tr0, [r2]"
+      }
+    ],
+    "0x25bd70": [
+      {
+        "function": "0x176de0",
+        "instruction": "0x177008",
+        "operation": "ldr",
+        "width": 4,
+        "text": "177008: 681a         \tldr\tr2, [r3]"
+      },
+      {
+        "function": "0x176de0",
+        "instruction": "0x17700e",
+        "operation": "str",
+        "width": 4,
+        "text": "17700e: 6019         \tstr\tr1, [r3]"
+      }
+    ],
+    "0x25bd84": [
+      {
+        "function": "0x178704",
+        "instruction": "0x17877a",
+        "operation": "ldr",
+        "width": 4,
+        "text": "17877a: 6811         \tldr\tr1, [r2]"
+      },
+      {
+        "function": "0x178704",
+        "instruction": "0x178780",
+        "operation": "str",
+        "width": 4,
+        "text": "178780: 6013         \tstr\tr3, [r2]"
+      }
+    ],
+    "0x25bd8c": [
+      {
+        "function": "0x179b84",
+        "instruction": "0x179ba0",
+        "operation": "ldrb",
+        "width": 1,
+        "text": "179ba0: 7818         \tldrb\tr0, [r3]"
+      },
+      {
+        "function": "0x179b84",
+        "instruction": "0x179bb0",
+        "operation": "strb",
+        "width": 1,
+        "text": "179bb0: 7019         \tstrb\tr1, [r3]"
+      }
+    ],
+    "0x25bd90": [
+      {
+        "function": "0x17a620",
+        "instruction": "0x17a654",
+        "operation": "ldr",
+        "width": 4,
+        "text": "17a654: 6818         \tldr\tr0, [r3]"
+      },
+      {
+        "function": "0x17a620",
+        "instruction": "0x17a65a",
+        "operation": "str",
+        "width": 4,
+        "text": "17a65a: 601a         \tstr\tr2, [r3]"
+      }
+    ],
+    "0x25bd9c": [
+      {
+        "function": "0x17b39c",
+        "instruction": "0x17b3f6",
+        "operation": "ldr",
+        "width": 4,
+        "text": "17b3f6: 6818         \tldr\tr0, [r3]"
+      },
+      {
+        "function": "0x17b39c",
+        "instruction": "0x17b3fc",
+        "operation": "str",
+        "width": 4,
+        "text": "17b3fc: 601a         \tstr\tr2, [r3]"
+      }
+    ],
+    "0x25bda4": [
+      {
+        "function": "0x17c184",
+        "instruction": "0x17c250",
+        "operation": "ldr",
+        "width": 4,
+        "text": "17c250: 6819         \tldr\tr1, [r3]"
+      },
+      {
+        "function": "0x17c184",
+        "instruction": "0x17c256",
+        "operation": "str",
+        "width": 4,
+        "text": "17c256: 601a         \tstr\tr2, [r3]"
+      }
+    ],
+    "0x25bdac": [
+      {
+        "function": "0x17da74",
+        "instruction": "0x17db82",
+        "operation": "ldr",
+        "width": 4,
+        "text": "17db82: 6818         \tldr\tr0, [r3]"
+      },
+      {
+        "function": "0x17da74",
+        "instruction": "0x17db88",
+        "operation": "str",
+        "width": 4,
+        "text": "17db88: 601a         \tstr\tr2, [r3]"
+      }
+    ],
+    "0x25bdb8": [
+      {
+        "function": "0x17f694",
+        "instruction": "0x17f6b4",
+        "operation": "ldr",
+        "width": 4,
+        "text": "17f6b4: 6818         \tldr\tr0, [r3]"
+      },
+      {
+        "function": "0x17f694",
+        "instruction": "0x17f6ba",
+        "operation": "str",
+        "width": 4,
+        "text": "17f6ba: 601a         \tstr\tr2, [r3]"
+      }
+    ],
+    "0x25bdc0": [
+      {
+        "function": "0x17fbc4",
+        "instruction": "0x17fc30",
+        "operation": "ldr",
+        "width": 4,
+        "text": "17fc30: 6819         \tldr\tr1, [r3]"
+      },
+      {
+        "function": "0x17fbc4",
+        "instruction": "0x17fc36",
+        "operation": "str",
+        "width": 4,
+        "text": "17fc36: 601a         \tstr\tr2, [r3]"
+      }
+    ],
+    "0x25bdcc": [
+      {
+        "function": "0x1803bc",
+        "instruction": "0x1803dc",
+        "operation": "ldr",
+        "width": 4,
+        "text": "1803dc: 6818         \tldr\tr0, [r3]"
+      },
+      {
+        "function": "0x1803bc",
+        "instruction": "0x1803e2",
+        "operation": "str",
+        "width": 4,
+        "text": "1803e2: 601a         \tstr\tr2, [r3]"
+      }
+    ],
+    "0x25bdd4": [
+      {
+        "function": "0x180b54",
+        "instruction": "0x180bc4",
+        "operation": "ldr",
+        "width": 4,
+        "text": "180bc4: 6818         \tldr\tr0, [r3]"
+      },
+      {
+        "function": "0x180b54",
+        "instruction": "0x180bca",
+        "operation": "str",
+        "width": 4,
+        "text": "180bca: 601a         \tstr\tr2, [r3]"
+      }
+    ],
+    "0x25bddc": [
+      {
+        "function": "0x18167c",
+        "instruction": "0x1816e4",
+        "operation": "ldr",
+        "width": 4,
+        "text": "1816e4: 6818         \tldr\tr0, [r3]"
+      },
+      {
+        "function": "0x18167c",
+        "instruction": "0x1816ea",
+        "operation": "str",
+        "width": 4,
+        "text": "1816ea: 601a         \tstr\tr2, [r3]"
+      }
+    ],
+    "0x25bde8": [
+      {
+        "function": "0x183218",
+        "instruction": "0x183238",
+        "operation": "ldr",
+        "width": 4,
+        "text": "183238: 6818         \tldr\tr0, [r3]"
+      },
+      {
+        "function": "0x183218",
+        "instruction": "0x18323e",
+        "operation": "str",
+        "width": 4,
+        "text": "18323e: 601a         \tstr\tr2, [r3]"
+      }
+    ],
+    "0x25bdf0": [
+      {
+        "function": "0x1840d0",
+        "instruction": "0x1840f0",
+        "operation": "ldr",
+        "width": 4,
+        "text": "1840f0: 6818         \tldr\tr0, [r3]"
+      },
+      {
+        "function": "0x1840d0",
+        "instruction": "0x1840f6",
+        "operation": "str",
+        "width": 4,
+        "text": "1840f6: 601a         \tstr\tr2, [r3]"
+      }
+    ],
+    "0x25bdfc": [
+      {
+        "function": "0x184d34",
+        "instruction": "0x184db4",
+        "operation": "ldr",
+        "width": 4,
+        "text": "184db4: 6818         \tldr\tr0, [r3]"
+      },
+      {
+        "function": "0x184d34",
+        "instruction": "0x184dba",
+        "operation": "str",
+        "width": 4,
+        "text": "184dba: 601a         \tstr\tr2, [r3]"
+      }
+    ],
+    "0x25be0c": [
+      {
+        "function": "0x186558",
+        "instruction": "0x186574",
+        "operation": "ldr",
+        "width": 4,
+        "text": "186574: 6814         \tldr\tr4, [r2]"
+      },
+      {
+        "function": "0x186558",
+        "instruction": "0x18657a",
+        "operation": "str",
+        "width": 4,
+        "text": "18657a: 6011         \tstr\tr1, [r2]"
+      }
+    ],
+    "0x25be18": [
+      {
+        "function": "0x1872c0",
+        "instruction": "0x187354",
+        "operation": "ldr",
+        "width": 4,
+        "text": "187354: 6818         \tldr\tr0, [r3]"
+      },
+      {
+        "function": "0x1872c0",
+        "instruction": "0x18735a",
+        "operation": "str",
+        "width": 4,
+        "text": "18735a: 601a         \tstr\tr2, [r3]"
+      }
+    ],
+    "0x25be28": [
+      {
+        "function": "0x1884d4",
+        "instruction": "0x1884f4",
+        "operation": "ldr",
+        "width": 4,
+        "text": "1884f4: 6818         \tldr\tr0, [r3]"
+      },
+      {
+        "function": "0x1884d4",
+        "instruction": "0x1884fa",
+        "operation": "str",
+        "width": 4,
+        "text": "1884fa: 601a         \tstr\tr2, [r3]"
+      }
+    ],
+    "0x25be30": [
+      {
+        "function": "0x188fc8",
+        "instruction": "0x18901c",
+        "operation": "ldr",
+        "width": 4,
+        "text": "18901c: 6818         \tldr\tr0, [r3]"
+      },
+      {
+        "function": "0x188fc8",
+        "instruction": "0x189022",
+        "operation": "str",
+        "width": 4,
+        "text": "189022: 601a         \tstr\tr2, [r3]"
+      }
+    ],
+    "0x25be3c": [
+      {
+        "function": "0x18a368",
+        "instruction": "0x18a424",
+        "operation": "ldr",
+        "width": 4,
+        "text": "18a424: 6811         \tldr\tr1, [r2]"
+      },
+      {
+        "function": "0x18a368",
+        "instruction": "0x18a42a",
+        "operation": "str",
+        "width": 4,
+        "text": "18a42a: 6013         \tstr\tr3, [r2]"
+      },
+      {
+        "function": "0x18a368",
+        "instruction": "0x18a472",
+        "operation": "ldr",
+        "width": 4,
+        "text": "18a472: 6811         \tldr\tr1, [r2]"
+      },
+      {
+        "function": "0x18a368",
+        "instruction": "0x18a478",
+        "operation": "str",
+        "width": 4,
+        "text": "18a478: 6013         \tstr\tr3, [r2]"
+      }
+    ],
+    "0x25be44": [
+      {
+        "function": "0x18b2bc",
+        "instruction": "0x18b2dc",
+        "operation": "ldr",
+        "width": 4,
+        "text": "18b2dc: 6816         \tldr\tr6, [r2]"
+      },
+      {
+        "function": "0x18b2bc",
+        "instruction": "0x18b2e2",
+        "operation": "str",
+        "width": 4,
+        "text": "18b2e2: 6013         \tstr\tr3, [r2]"
+      }
+    ],
+    "0x25be48": [
+      {
+        "function": "0x18b510",
+        "instruction": "0x18b530",
+        "operation": "ldr",
+        "width": 4,
+        "text": "18b530: 6818         \tldr\tr0, [r3]"
+      },
+      {
+        "function": "0x18b510",
+        "instruction": "0x18b536",
+        "operation": "str",
+        "width": 4,
+        "text": "18b536: 601a         \tstr\tr2, [r3]"
+      }
+    ],
+    "0x25be50": [
+      {
+        "function": "0x18c668",
+        "instruction": "0x18c6fa",
+        "operation": "ldr",
+        "width": 4,
+        "text": "18c6fa: 6818         \tldr\tr0, [r3]"
+      },
+      {
+        "function": "0x18c668",
+        "instruction": "0x18c700",
+        "operation": "str",
+        "width": 4,
+        "text": "18c700: 601a         \tstr\tr2, [r3]"
+      }
+    ],
+    "0x25be58": [
+      {
+        "function": "0x18d124",
+        "instruction": "0x18d140",
+        "operation": "ldr",
+        "width": 4,
+        "text": "18d140: 6814         \tldr\tr4, [r2]"
+      },
+      {
+        "function": "0x18d124",
+        "instruction": "0x18d146",
+        "operation": "str",
+        "width": 4,
+        "text": "18d146: 6011         \tstr\tr1, [r2]"
+      }
+    ],
+    "0x25be5c": [
+      {
+        "function": "0x18d788",
+        "instruction": "0x18d7a4",
+        "operation": "ldr",
+        "width": 4,
+        "text": "18d7a4: 6815         \tldr\tr5, [r2]"
+      },
+      {
+        "function": "0x18d788",
+        "instruction": "0x18d7ac",
+        "operation": "str",
+        "width": 4,
+        "text": "18d7ac: 6011         \tstr\tr1, [r2]"
+      }
+    ],
+    "0x25be60": [
+      {
+        "function": "0x18d8ac",
+        "instruction": "0x18d902",
+        "operation": "ldr",
+        "width": 4,
+        "text": "18d902: 6818         \tldr\tr0, [r3]"
+      },
+      {
+        "function": "0x18d8ac",
+        "instruction": "0x18d908",
+        "operation": "str",
+        "width": 4,
+        "text": "18d908: 601a         \tstr\tr2, [r3]"
+      }
+    ],
+    "0x25be68": [
+      {
+        "function": "0x18e380",
+        "instruction": "0x18e39c",
+        "operation": "ldr",
+        "width": 4,
+        "text": "18e39c: 6814         \tldr\tr4, [r2]"
+      },
+      {
+        "function": "0x18e380",
+        "instruction": "0x18e3a2",
+        "operation": "str",
+        "width": 4,
+        "text": "18e3a2: 6011         \tstr\tr1, [r2]"
+      }
+    ],
+    "0x25be70": [
+      {
+        "function": "0x18e58c",
+        "instruction": "0x18e5ac",
+        "operation": "ldr",
+        "width": 4,
+        "text": "18e5ac: 6818         \tldr\tr0, [r3]"
+      },
+      {
+        "function": "0x18e58c",
+        "instruction": "0x18e5b2",
+        "operation": "str",
+        "width": 4,
+        "text": "18e5b2: 601a         \tstr\tr2, [r3]"
+      }
+    ],
+    "0x25be78": [
+      {
+        "function": "0x18eaf8",
+        "instruction": "0x18eb18",
+        "operation": "ldr",
+        "width": 4,
+        "text": "18eb18: 6818         \tldr\tr0, [r3]"
+      },
+      {
+        "function": "0x18eaf8",
+        "instruction": "0x18eb1e",
+        "operation": "str",
+        "width": 4,
+        "text": "18eb1e: 601a         \tstr\tr2, [r3]"
+      }
+    ],
+    "0x25be80": [
+      {
+        "function": "0x18f0ec",
+        "instruction": "0x18f12c",
+        "operation": "ldr",
+        "width": 4,
+        "text": "18f12c: 6818         \tldr\tr0, [r3]"
+      },
+      {
+        "function": "0x18f0ec",
+        "instruction": "0x18f132",
+        "operation": "str",
+        "width": 4,
+        "text": "18f132: 601a         \tstr\tr2, [r3]"
+      },
+      {
+        "function": "0x18f0ec",
+        "instruction": "0x18f15a",
+        "operation": "str",
+        "width": 4,
+        "text": "18f15a: 601a         \tstr\tr2, [r3]"
+      }
+    ],
+    "0x25be8c": [
+      {
+        "function": "0x18f618",
+        "instruction": "0x18f648",
+        "operation": "ldr",
+        "width": 4,
+        "text": "18f648: 6818         \tldr\tr0, [r3]"
+      },
+      {
+        "function": "0x18f618",
+        "instruction": "0x18f64e",
+        "operation": "str",
+        "width": 4,
+        "text": "18f64e: 601a         \tstr\tr2, [r3]"
+      }
+    ],
+    "0x25be94": [
+      {
+        "function": "0x18fa1c",
+        "instruction": "0x18fa38",
+        "operation": "ldr",
+        "width": 4,
+        "text": "18fa38: 6814         \tldr\tr4, [r2]"
+      },
+      {
+        "function": "0x18fa1c",
+        "instruction": "0x18fa3e",
+        "operation": "str",
+        "width": 4,
+        "text": "18fa3e: 6011         \tstr\tr1, [r2]"
+      }
+    ],
+    "0x25be98": [
+      {
+        "function": "0x18fda8",
+        "instruction": "0x18fe60",
+        "operation": "ldr",
+        "width": 4,
+        "text": "18fe60: 6818         \tldr\tr0, [r3]"
+      },
+      {
+        "function": "0x18fda8",
+        "instruction": "0x18fe66",
+        "operation": "str",
+        "width": 4,
+        "text": "18fe66: 601a         \tstr\tr2, [r3]"
+      }
+    ],
+    "0x25bea0": [
+      {
+        "function": "0x190dc0",
+        "instruction": "0x190dea",
+        "operation": "ldr",
+        "width": 4,
+        "text": "190dea: 6818         \tldr\tr0, [r3]"
+      },
+      {
+        "function": "0x190dc0",
+        "instruction": "0x190df0",
+        "operation": "str",
+        "width": 4,
+        "text": "190df0: 601a         \tstr\tr2, [r3]"
+      }
+    ],
+    "0x25bea4": [
+      {
+        "function": "0x1915ac",
+        "instruction": "0x1915cc",
+        "operation": "ldr",
+        "width": 4,
+        "text": "1915cc: 6818         \tldr\tr0, [r3]"
+      },
+      {
+        "function": "0x1915ac",
+        "instruction": "0x1915d2",
+        "operation": "str",
+        "width": 4,
+        "text": "1915d2: 601a         \tstr\tr2, [r3]"
+      }
+    ],
+    "0x25bed8": [
+      {
+        "function": "0x196bc0",
+        "instruction": "0x196bdc",
+        "operation": "ldr",
+        "width": 4,
+        "text": "196bdc: 681c         \tldr\tr4, [r3]"
+      },
+      {
+        "function": "0x196bc0",
+        "instruction": "0x196be2",
+        "operation": "str",
+        "width": 4,
+        "text": "196be2: 601a         \tstr\tr2, [r3]"
+      }
+    ],
+    "0x25bedc": [
+      {
+        "function": "0x197304",
+        "instruction": "0x19731a",
+        "operation": "ldrb",
+        "width": 1,
+        "text": "19731a: 7811         \tldrb\tr1, [r2]"
+      },
+      {
+        "function": "0x197304",
+        "instruction": "0x19732a",
+        "operation": "strb",
+        "width": 1,
+        "text": "19732a: 7013         \tstrb\tr3, [r2]"
+      }
+    ],
+    "0x25bee4": [
+      {
+        "function": "0x19b948",
+        "instruction": "0x19b968",
+        "operation": "ldr",
+        "width": 4,
+        "text": "19b968: 6818         \tldr\tr0, [r3]"
+      },
+      {
+        "function": "0x19b948",
+        "instruction": "0x19b96e",
+        "operation": "str",
+        "width": 4,
+        "text": "19b96e: 601a         \tstr\tr2, [r3]"
+      }
+    ],
+    "0x25beec": [
+      {
+        "function": "0x19c9f0",
+        "instruction": "0x19ca04",
+        "operation": "ldr",
+        "width": 4,
+        "text": "19ca04: 681a         \tldr\tr2, [r3]"
+      },
+      {
+        "function": "0x19c9f0",
+        "instruction": "0x19ca0c",
+        "operation": "str",
+        "width": 4,
+        "text": "19ca0c: 6018         \tstr\tr0, [r3]"
+      }
+    ],
+    "0x25bef0": [
+      {
+        "function": "0x19c9f0",
+        "instruction": "0x19ca9c",
+        "operation": "ldr",
+        "width": 4,
+        "text": "19ca9c: 6858         \tldr\tr0, [r3, #0x4]"
+      },
+      {
+        "function": "0x19c9f0",
+        "instruction": "0x19caa2",
+        "operation": "str",
+        "width": 4,
+        "text": "19caa2: 605a         \tstr\tr2, [r3, #0x4]"
+      }
+    ],
+    "0x25bef8": [
+      {
+        "function": "0x19dbd4",
+        "instruction": "0x19dc2c",
+        "operation": "ldr",
+        "width": 4,
+        "text": "19dc2c: 6818         \tldr\tr0, [r3]"
+      },
+      {
+        "function": "0x19dbd4",
+        "instruction": "0x19dc32",
+        "operation": "str",
+        "width": 4,
+        "text": "19dc32: 601a         \tstr\tr2, [r3]"
+      }
+    ],
+    "0x25befc": [
+      {
+        "function": "0x19ddfc",
+        "instruction": "0x19de82",
+        "operation": "ldr",
+        "width": 4,
+        "text": "19de82: 6818         \tldr\tr0, [r3]"
+      },
+      {
+        "function": "0x19ddfc",
+        "instruction": "0x19de88",
+        "operation": "str",
+        "width": 4,
+        "text": "19de88: 601a         \tstr\tr2, [r3]"
+      }
+    ],
+    "0x25bf08": [
+      {
+        "function": "0x19e5d8",
+        "instruction": "0x19e5f8",
+        "operation": "ldr",
+        "width": 4,
+        "text": "19e5f8: 6818         \tldr\tr0, [r3]"
+      },
+      {
+        "function": "0x19e5d8",
+        "instruction": "0x19e5fe",
+        "operation": "str",
+        "width": 4,
+        "text": "19e5fe: 601a         \tstr\tr2, [r3]"
+      }
+    ],
+    "0x25bf10": [
+      {
+        "function": "0x1a2774",
+        "instruction": "0x1a2790",
+        "operation": "ldr",
+        "width": 4,
+        "text": "1a2790: 6814         \tldr\tr4, [r2]"
+      },
+      {
+        "function": "0x1a2774",
+        "instruction": "0x1a2796",
+        "operation": "str",
+        "width": 4,
+        "text": "1a2796: 6011         \tstr\tr1, [r2]"
+      }
+    ],
+    "0x25bf18": [
+      {
+        "function": "0x1a2d00",
+        "instruction": "0x1a2d5e",
+        "operation": "ldr",
+        "width": 4,
+        "text": "1a2d5e: 6818         \tldr\tr0, [r3]"
+      },
+      {
+        "function": "0x1a2d00",
+        "instruction": "0x1a2d64",
+        "operation": "str",
+        "width": 4,
+        "text": "1a2d64: 601a         \tstr\tr2, [r3]"
+      }
+    ],
+    "0x25bf24": [
+      {
+        "function": "0x1a3820",
+        "instruction": "0x1a3840",
+        "operation": "ldr",
+        "width": 4,
+        "text": "1a3840: 6854         \tldr\tr4, [r2, #0x4]"
+      },
+      {
+        "function": "0x1a3820",
+        "instruction": "0x1a3846",
+        "operation": "str",
+        "width": 4,
+        "text": "1a3846: 6051         \tstr\tr1, [r2, #0x4]"
+      }
+    ],
+    "0x25bf2c": [
+      {
+        "function": "0x1a72f0",
+        "instruction": "0x1a730c",
+        "operation": "ldr",
+        "width": 4,
+        "text": "1a730c: 6814         \tldr\tr4, [r2]"
+      },
+      {
+        "function": "0x1a72f0",
+        "instruction": "0x1a7312",
+        "operation": "str",
+        "width": 4,
+        "text": "1a7312: 6011         \tstr\tr1, [r2]"
+      }
+    ],
+    "0x25bf34": [
+      {
+        "function": "0x1a7e0c",
+        "instruction": "0x1a7e2c",
+        "operation": "ldr",
+        "width": 4,
+        "text": "1a7e2c: 6818         \tldr\tr0, [r3]"
+      },
+      {
+        "function": "0x1a7e0c",
+        "instruction": "0x1a7e32",
+        "operation": "str",
+        "width": 4,
+        "text": "1a7e32: 601a         \tstr\tr2, [r3]"
+      }
+    ],
+    "0x25bf40": [
+      {
+        "function": "0x1a92c0",
+        "instruction": "0x1a93ac",
+        "operation": "ldr",
+        "width": 4,
+        "text": "1a93ac: 6818         \tldr\tr0, [r3]"
+      },
+      {
+        "function": "0x1a92c0",
+        "instruction": "0x1a93b2",
+        "operation": "str",
+        "width": 4,
+        "text": "1a93b2: 601a         \tstr\tr2, [r3]"
+      }
+    ],
+    "0x25bf50": [
+      {
+        "function": "0x1ab524",
+        "instruction": "0x1ab544",
+        "operation": "ldr",
+        "width": 4,
+        "text": "1ab544: 6818         \tldr\tr0, [r3]"
+      },
+      {
+        "function": "0x1ab524",
+        "instruction": "0x1ab54a",
+        "operation": "str",
+        "width": 4,
+        "text": "1ab54a: 601a         \tstr\tr2, [r3]"
+      }
+    ],
+    "0x25bf58": [
+      {
+        "function": "0x1adf88",
+        "instruction": "0x1ae034",
+        "operation": "ldr",
+        "width": 4,
+        "text": "1ae034: 681a         \tldr\tr2, [r3]"
+      },
+      {
+        "function": "0x1adf88",
+        "instruction": "0x1ae03a",
+        "operation": "str",
+        "width": 4,
+        "text": "1ae03a: 6019         \tstr\tr1, [r3]"
+      }
+    ],
+    "0x25bf5c": [
+      {
+        "function": "0x1ae43c",
+        "instruction": "0x1ae45c",
+        "operation": "ldr",
+        "width": 4,
+        "text": "1ae45c: 6818         \tldr\tr0, [r3]"
+      },
+      {
+        "function": "0x1ae43c",
+        "instruction": "0x1ae464",
+        "operation": "str",
+        "width": 4,
+        "text": "1ae464: 601a         \tstr\tr2, [r3]"
+      }
+    ],
+    "0x25bf7c": [
+      {
+        "function": "0x1b56b0",
+        "instruction": "0x1b5712",
+        "operation": "ldr",
+        "width": 4,
+        "text": "1b5712: 6818         \tldr\tr0, [r3]"
+      },
+      {
+        "function": "0x1b56b0",
+        "instruction": "0x1b5718",
+        "operation": "str",
+        "width": 4,
+        "text": "1b5718: 601a         \tstr\tr2, [r3]"
+      }
+    ],
+    "0x25bf84": [
+      {
+        "function": "0x1b60a4",
+        "instruction": "0x1b6106",
+        "operation": "ldr",
+        "width": 4,
+        "text": "1b6106: 6818         \tldr\tr0, [r3]"
+      },
+      {
+        "function": "0x1b60a4",
+        "instruction": "0x1b610c",
+        "operation": "str",
+        "width": 4,
+        "text": "1b610c: 601a         \tstr\tr2, [r3]"
+      }
+    ],
+    "0x25bf98": [
+      {
+        "function": "0x1b8e7c",
+        "instruction": "0x1b8e98",
+        "operation": "ldr",
+        "width": 4,
+        "text": "1b8e98: 6814         \tldr\tr4, [r2]"
+      },
+      {
+        "function": "0x1b8e7c",
+        "instruction": "0x1b8e9e",
+        "operation": "str",
+        "width": 4,
+        "text": "1b8e9e: 6011         \tstr\tr1, [r2]"
+      }
+    ],
+    "0x25bfa8": [
+      {
+        "function": "0x1bbbe0",
+        "instruction": "0x1bbbfc",
+        "operation": "ldr",
+        "width": 4,
+        "text": "1bbbfc: 6814         \tldr\tr4, [r2]"
+      },
+      {
+        "function": "0x1bbbe0",
+        "instruction": "0x1bbc02",
+        "operation": "str",
+        "width": 4,
+        "text": "1bbc02: 6011         \tstr\tr1, [r2]"
+      }
+    ],
+    "0x25bfb0": [
+      {
+        "function": "0x1be018",
+        "instruction": "0x1be066",
+        "operation": "ldr",
+        "width": 4,
+        "text": "1be066: 6811         \tldr\tr1, [r2]"
+      },
+      {
+        "function": "0x1be018",
+        "instruction": "0x1be06c",
+        "operation": "str",
+        "width": 4,
+        "text": "1be06c: 6013         \tstr\tr3, [r2]"
+      }
+    ],
+    "0x25bfb8": [
+      {
+        "function": "0x1bf6e0",
+        "instruction": "0x1bf764",
+        "operation": "ldr",
+        "width": 4,
+        "text": "1bf764: 6811         \tldr\tr1, [r2]"
+      },
+      {
+        "function": "0x1bf6e0",
+        "instruction": "0x1bf76a",
+        "operation": "str",
+        "width": 4,
+        "text": "1bf76a: 6013         \tstr\tr3, [r2]"
+      }
+    ],
+    "0x25bfc0": [
+      {
+        "function": "0x1c1034",
+        "instruction": "0x1c1054",
+        "operation": "ldrb",
+        "width": 1,
+        "text": "1c1054: 7818         \tldrb\tr0, [r3]"
+      },
+      {
+        "function": "0x1c1034",
+        "instruction": "0x1c105a",
+        "operation": "strb",
+        "width": 1,
+        "text": "1c105a: 7019         \tstrb\tr1, [r3]"
+      }
+    ],
+    "0x25bfc4": [
+      {
+        "function": "0x1c19bc",
+        "instruction": "0x1c19dc",
+        "operation": "ldr",
+        "width": 4,
+        "text": "1c19dc: 6818         \tldr\tr0, [r3]"
+      },
+      {
+        "function": "0x1c19bc",
+        "instruction": "0x1c19e2",
+        "operation": "str",
+        "width": 4,
+        "text": "1c19e2: 601a         \tstr\tr2, [r3]"
+      }
+    ],
+    "0x25bfd0": [
+      {
+        "function": "0x1c479c",
+        "instruction": "0x1c4800",
+        "operation": "ldr",
+        "width": 4,
+        "text": "1c4800: 6851         \tldr\tr1, [r2, #0x4]"
+      },
+      {
+        "function": "0x1c479c",
+        "instruction": "0x1c4806",
+        "operation": "str",
+        "width": 4,
+        "text": "1c4806: 6053         \tstr\tr3, [r2, #0x4]"
+      }
+    ],
+    "0x25bfe4": [
+      {
+        "function": "0x1c6708",
+        "instruction": "0x1c6728",
+        "operation": "ldr",
+        "width": 4,
+        "text": "1c6728: 6818         \tldr\tr0, [r3]"
+      },
+      {
+        "function": "0x1c6708",
+        "instruction": "0x1c672e",
+        "operation": "str",
+        "width": 4,
+        "text": "1c672e: 601a         \tstr\tr2, [r3]"
+      }
+    ],
+    "0x25c024": [
+      {
+        "function": "0x1cbf90",
+        "instruction": "0x1cbfb2",
+        "operation": "ldr",
+        "width": 4,
+        "text": "1cbfb2: 6806         \tldr\tr6, [r0]"
+      },
+      {
+        "function": "0x1cbf90",
+        "instruction": "0x1cbfb8",
+        "operation": "str",
+        "width": 4,
+        "text": "1cbfb8: 6003         \tstr\tr3, [r0]"
+      }
+    ],
+    "0x25c02c": [
+      {
+        "function": "0x1cc658",
+        "instruction": "0x1cc678",
+        "operation": "ldr",
+        "width": 4,
+        "text": "1cc678: 6818         \tldr\tr0, [r3]"
+      },
+      {
+        "function": "0x1cc658",
+        "instruction": "0x1cc67e",
+        "operation": "str",
+        "width": 4,
+        "text": "1cc67e: 601a         \tstr\tr2, [r3]"
+      }
+    ],
+    "0x25c048": [
+      {
+        "function": "0x1ce774",
+        "instruction": "0x1ce7ce",
+        "operation": "ldr",
+        "width": 4,
+        "text": "1ce7ce: 6818         \tldr\tr0, [r3]"
+      },
+      {
+        "function": "0x1ce774",
+        "instruction": "0x1ce7d4",
+        "operation": "str",
+        "width": 4,
+        "text": "1ce7d4: 601a         \tstr\tr2, [r3]"
+      }
+    ],
+    "0x25c054": [
+      {
+        "function": "0x1d2884",
+        "instruction": "0x1d2890",
+        "operation": "ldr",
+        "width": 4,
+        "text": "1d2890: 681a         \tldr\tr2, [r3]"
+      },
+      {
+        "function": "0x1d2884",
+        "instruction": "0x1d2898",
+        "operation": "str",
+        "width": 4,
+        "text": "1d2898: 6018         \tstr\tr0, [r3]"
+      }
+    ],
+    "0x25c058": [
+      {
+        "function": "0x1d2884",
+        "instruction": "0x1d28bc",
+        "operation": "ldr",
+        "width": 4,
+        "text": "1d28bc: 6858         \tldr\tr0, [r3, #0x4]"
+      },
+      {
+        "function": "0x1d2884",
+        "instruction": "0x1d28c2",
+        "operation": "str",
+        "width": 4,
+        "text": "1d28c2: 605a         \tstr\tr2, [r3, #0x4]"
+      }
+    ],
+    "0x25c068": [
+      {
+        "function": "0x1d4f18",
+        "instruction": "0x1d4f24",
+        "operation": "ldr",
+        "width": 4,
+        "text": "1d4f24: 681a         \tldr\tr2, [r3]"
+      },
+      {
+        "function": "0x1d4f18",
+        "instruction": "0x1d4f2c",
+        "operation": "str",
+        "width": 4,
+        "text": "1d4f2c: 6018         \tstr\tr0, [r3]"
+      }
+    ],
+    "0x25c06c": [
+      {
+        "function": "0x1d4f18",
+        "instruction": "0x1d4f9c",
+        "operation": "ldr",
+        "width": 4,
+        "text": "1d4f9c: 6858         \tldr\tr0, [r3, #0x4]"
+      },
+      {
+        "function": "0x1d4f18",
+        "instruction": "0x1d4fa2",
+        "operation": "str",
+        "width": 4,
+        "text": "1d4fa2: 605a         \tstr\tr2, [r3, #0x4]"
+      }
+    ],
+    "0x25c0e4": [
+      {
+        "function": "0x1eb284",
+        "instruction": "0x1eb2d4",
+        "operation": "ldr",
+        "width": 4,
+        "text": "1eb2d4: 6818         \tldr\tr0, [r3]"
+      },
+      {
+        "function": "0x1eb284",
+        "instruction": "0x1eb2da",
+        "operation": "str",
+        "width": 4,
+        "text": "1eb2da: 601a         \tstr\tr2, [r3]"
+      }
+    ],
+    "0x25c0f4": [
+      {
+        "function": "0x1f407c",
+        "instruction": "0x1f409c",
+        "operation": "ldr",
+        "width": 4,
+        "text": "1f409c: 6818         \tldr\tr0, [r3]"
+      },
+      {
+        "function": "0x1f407c",
+        "instruction": "0x1f40a2",
+        "operation": "str",
+        "width": 4,
+        "text": "1f40a2: 601a         \tstr\tr2, [r3]"
+      }
+    ],
+    "0x25c10c": [
+      {
+        "function": "0x1f5ed8",
+        "instruction": "0x1f5f3c",
+        "operation": "ldr",
+        "width": 4,
+        "text": "1f5f3c: 6818         \tldr\tr0, [r3]"
+      },
+      {
+        "function": "0x1f5ed8",
+        "instruction": "0x1f5f42",
+        "operation": "str",
+        "width": 4,
+        "text": "1f5f42: 601a         \tstr\tr2, [r3]"
+      }
+    ],
+    "0x25c134": [
+      {
+        "function": "0x1fb24c",
+        "instruction": "0x1fb280",
+        "operation": "ldr",
+        "width": 4,
+        "text": "1fb280: 6819         \tldr\tr1, [r3]"
+      },
+      {
+        "function": "0x1fb24c",
+        "instruction": "0x1fb28a",
+        "operation": "str",
+        "width": 4,
+        "text": "1fb28a: 601a         \tstr\tr2, [r3]"
+      }
+    ],
+    "0x25ae68": [
+      {
+        "function": "0x1fb24c",
+        "instruction": "0x1fb262",
+        "operation": "ldr",
+        "width": 4,
+        "text": "1fb262: 6819         \tldr\tr1, [r3]"
+      },
+      {
+        "function": "0x1fb24c",
+        "instruction": "0x1fb26c",
+        "operation": "str",
+        "width": 4,
+        "text": "1fb26c: 601a         \tstr\tr2, [r3]"
+      }
+    ],
+    "0x25c138": [
+      {
+        "function": "0x1fc494",
+        "instruction": "0x1fc52c",
+        "operation": "ldr",
+        "width": 4,
+        "text": "1fc52c: 6818         \tldr\tr0, [r3]"
+      },
+      {
+        "function": "0x1fc494",
+        "instruction": "0x1fc532",
+        "operation": "str",
+        "width": 4,
+        "text": "1fc532: 601a         \tstr\tr2, [r3]"
+      }
+    ]
+  },
+  "scope": "Original PC-relative load/store width evidence in selected function bodies; concrete references, not a whole-program alias analysis."
+}

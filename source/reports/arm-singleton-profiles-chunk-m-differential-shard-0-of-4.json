@@ -1,0 +1,26 @@
+{
+  "executed_test": "tools/test_singleton_profiles_chunk_m_arm.py",
+  "functions": 24,
+  "selected_functions": 6,
+  "shard_count": 4,
+  "shard_index": 0,
+  "trials_per_function": 65536,
+  "start_case": 0,
+  "debug_address": null,
+  "repeats": 3,
+  "comparisons": 1179648,
+  "returncode": 0,
+  "stdout": "PASS: 24 chunk M exports match original ARM\n",
+  "stderr": "",
+  "source_sha256": {
+    "../libcan59.so": "2b2b7f57833299ce909706a4e23549bcfe0f1d106ef3204243a0fc4098e45a84",
+    "abi/singleton_profiles_chunk_m.cpp": "d30a0f3adf8d57f3accd889312dbf1906b32378b4d84e873f45bfa2a51e3ae3e",
+    "include/can59/abi/CJNIHandler.hpp": "ff306fc63aa61f339cd6929e961f25a1e3d68e97bc55f8073ecf98d52e98e53e",
+    "include/can59/abi/JniGetters.hpp": "8823178876a6168db6931b7c33895e31ad22f5334da09c2aba3335f5cdd8a1df",
+    "include/can59/abi/SingletonProfilesChunkM.hpp": "5ded250f5febb027f3070ffde528bf66e843616d1757a21ae5acf43796879744",
+    "reports/singleton-profiles-chunk-m.json": "e0a2ef46fd43562bc8c33f87849122af9826f3d2eede9f0525dce171a2e089b2",
+    "tools/test_provenance.py": "11814632b36ac473f88b420ebc68b8001ea2bad6f3deed9bd62da6f62c9495cd",
+    "tools/test_singleton_profiles_chunk_m_arm.py": "591363608b48b1e433b332faa43120c98c4ba01266b17f2e853fe21e7e00c592"
+  },
+  "scope": "24 global chunk M exports; returns, car objects, JNI calls, field names and values, arrays, virtual calls, global selection and resets."
+}

@@ -1,0 +1,97 @@
+{
+  "0x12a5a0": {
+    "addr": "0x12a5a0",
+    "name": "CCanHyundai::GetEQ(HyundaiEQ&)",
+    "symbol": "_ZN11CCanHyundai5GetEQER9HyundaiEQ",
+    "types": [
+      "void*",
+      "void*"
+    ],
+    "return": "unsigned int",
+    "member": true,
+    "inferred_kuna_return": "unsigned int"
+  },
+  "0x12a5b0": {
+    "addr": "0x12a5b0",
+    "name": "CCanHyundai::SendEQ(int, unsigned char)",
+    "symbol": "_ZN11CCanHyundai6SendEQEih",
+    "types": [
+      "void*",
+      "int",
+      "unsigned char"
+    ],
+    "return": "unsigned int",
+    "member": true,
+    "inferred_kuna_return": "unsigned long long"
+  },
+  "0x12bc3c": {
+    "addr": "0x12bc3c",
+    "name": "CCanChrysler::AmpScrSet(unsigned char, unsigned char)",
+    "symbol": "_ZN12CCanChrysler9AmpScrSetEhh",
+    "types": [
+      "void*",
+      "unsigned char",
+      "unsigned char"
+    ],
+    "return": "void",
+    "member": true,
+    "inferred_kuna_return": "void"
+  },
+  "0x16c458": {
+    "addr": "0x16c458",
+    "name": "CCanHyundaiXbs::GetEQ(HyundaiEQ&)",
+    "symbol": "_ZN14CCanHyundaiXbs5GetEQER9HyundaiEQ",
+    "types": [
+      "void*",
+      "void*"
+    ],
+    "return": "unsigned int",
+    "member": true,
+    "inferred_kuna_return": "unsigned int"
+  },
+  "0xc8034": {
+    "addr": "0xc8034",
+    "name": "GetTickCount()",
+    "symbol": "_Z12GetTickCountv",
+    "types": [],
+    "return": "unsigned int",
+    "member": false,
+    "inferred_kuna_return": "int4"
+  },
+  "0x194bf2": {
+    "addr": "0x194bf2",
+    "name": "CCanBydS6Sr::AmpSet(unsigned char, unsigned char)",
+    "symbol": "_ZN11CCanBydS6Sr6AmpSetEhh",
+    "types": [
+      "void*",
+      "unsigned char",
+      "unsigned char"
+    ],
+    "return": "void",
+    "member": true,
+    "inferred_kuna_return": "void"
+  },
+  "0xc48d0": {
+    "addr": "0xc48d0",
+    "name": "CCan::GotoWin(int)",
+    "symbol": "_ZN4CCan7GotoWinEi",
+    "types": [
+      "void*",
+      "int"
+    ],
+    "return": "unsigned int",
+    "member": true,
+    "inferred_kuna_return": "unsigned int"
+  },
+  "0xc8ca8": {
+    "addr": "0xc8ca8",
+    "name": "Sleep(int)",
+    "symbol": "_Z5Sleepi",
+    "types": [
+      "int"
+    ],
+    "return": "unsigned int",
+    "member": false,
+    "inferred_kuna_return": "cxa_finalize(void)"
+  }
+}

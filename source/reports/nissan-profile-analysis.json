@@ -1,0 +1,93 @@
+{
+  "scope": "Six CCanNissan native methods and two Nissan JNI getters; no NissanRzc production file modified.",
+  "inventory": {
+    "native_addresses": 31,
+    "native_symbols_with_aliases": 33,
+    "new_native": 6,
+    "new_jni": 2,
+    "new_unique_addresses": 8,
+    "factory_type": 6,
+    "factory_size_bytes": 4104,
+    "cache": "0x25aea4",
+    "fallback_cache": "0x25b0cc",
+    "fallback_factory": 199,
+    "fallback_size_bytes": 4680,
+    "pending_native_after_manifest_union": 0
+  },
+  "sources": [
+    "abi/nissan_profile.cpp",
+    "include/can59/abi/NissanProfile.hpp",
+    "abi/nissan_getters.cpp",
+    "include/can59/abi/NissanGetters.hpp"
+  ],
+  "manifests": [
+    "reports/nissan-profile.json",
+    "reports/nissan-getters.json"
+  ],
+  "evidence": [
+    "reports/typed-nissan-profile.json",
+    "reports/typed-nissan-getters.json",
+    "../reverse-engineering/evidence/nissan-profile.asm",
+    "../reverse-engineering/evidence/nissan-getters.asm"
+  ],
+  "production_dependencies": {
+    "abi/nissan_profile.cpp": [
+      "abi/native_can.cpp: HandleKeyDirect/GetCanSubType",
+      "abi/base_control.cpp: CurrenPower",
+      "abi/media_bridge.cpp: Can_TurnToMode",
+      "abi/ui_bridge.cpp: Can_MuteSet",
+      "abi/runtime.cpp: GetTickCount",
+      "abi/runtime_sleep.cpp: Sleep",
+      "EuropaCmd within this module",
+      "Virtual sender slots 0x2c and 0x34"
+    ],
+    "abi/nissan_getters.cpp": [
+      "abi/jni_getters.cpp: nativeCache/dataHandler"
+    ]
+  },
+  "contracts": [
+    "DealMode0x1227fc: byte0x11/0x12 maps to keys0x10003/0x10004; every other byte forwarded to Can_TurnToMode.",
+    "DealEraGlonass0x122b5e: compare/save byte0xfec then reload input for Can_MuteSet(input==1).",
+    "SendCameraKey0x122d24: subtype1,7,8 invokes slot0x34(self,0xc6,2,key); subtype2,6 invokes slot0x2c(self,0xc7,[1],1); subtype5,9 invokes both in that order with vtable reload. Other subtypes return. Thumb resolves spurious Kuna fifth argument.",
+    "EuropaCmd0x123346 and AirCmd0x1235fc: exactly two initialized bytes, command0x20/0x82 through slot0x2c, then Sleep50.",
+    "SendPowMode0x123364: first subtype7 accepted, else query subtype again and accept11. Compare unsigned tick strictly greater than last_tick+800 with uint32 wrap; load last_tick after tick callback, save tick before real CurrenPower. Real EuropaCmd sends[e3,0] for power3, else[e2,0].",
+    "NissanGetCarSet0xe5ec4: prefer base+0xf18, else Rzc+0xf74; captured19-word record. InitDataClass CanTeanaJukeData return ignored; publish ordered scalar fields then clear captured Update.",
+    "NissanGetRvsAssis0xe6040: prefer base+0xf64, else Rzc+0xf48; captured11-word record. Publish flags, AutoParkSta, six-int DirValid array, AutoParkTsy, Camera; clear captured Update after callbacks."
+  ],
+  "validation": {
+    "strict_arm32_syntax": "PASS for both production sources with -Wall -Wextra -Wpedantic -Werror -fno-strict-aliasing -fwrapv",
+    "tests": [
+      {
+        "report": "reports/arm-nissan-profile-differential.json",
+        "executed_test": "tools/test_nissan_profile_arm.py",
+        "comparisons": 1327104,
+        "returncode": 0,
+        "strict_provenance_matches": true
+      },
+      {
+        "report": "reports/arm-nissan-getters-differential.json",
+        "executed_test": "tools/test_nissan_getters_arm.py",
+        "comparisons": 98304,
+        "returncode": 0,
+        "strict_provenance_matches": true
+      },
+      {
+        "report": "reports/arm-nissan-profile-integrated-differential.json",
+        "executed_test": "tools/test_nissan_profile_integrated_arm.py",
+        "comparisons": 786432,
+        "returncode": 0,
+        "strict_provenance_matches": true
+      }
+    ],
+    "total_comparisons": 2211840,
+    "all_three_reports_present": true
+  },
+  "domains_and_limits": [
+    "Native test uses fully initialized8192-byte backing,73728 cases x3 x6 methods; byte pairs and8192 bounded aliases, subtype edges, unsigned tick boundary/wrap, callback state/packet/vtable mutation and payloads. Actual CurrenPower and new EuropaCmd execute on both sides; external UI/timing methods are inert recording boundaries.",
+    "Getter test uses four initialized8192-byte banks,16384 cases x3 x2; all null/present cache combinations, priority/fallback, callback swaps and field/array mutations, ignored initialization return and captured Update clear.",
+    "Integrated test uses65536 cases x3 x4 paths: actual NissanAirCmd JNI→AirCmd, NissanCamera360Key JNI→SendCameraKey, state_functions DealDrivingAids→NissanGetCarSet, DealAvm→NissanGetRvsAssis. Complete state/packet/JNI traces compared.",
+    "Command pipelines hold alternate Rzc/Bnr caches null. Pending Bnr AirCmd is represented only by an abort guard and is never executed; this is not a claim about Bnr implementation. Getter fallback Rzc is exercised without modifying Rzc source.",
+    "All input memory is initialized/readable, including aliases within backing buffers. Backing size exceeds original factory allocations; tests do not establish behavior for undersized caller buffers. No JVM, hardware or full-system equivalence claim."
+  ],
+  "central_files_modified": false
+}

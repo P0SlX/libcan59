@@ -1,0 +1,28 @@
+{
+  "functions": 48,
+  "cases_per_function": 172032,
+  "repeats": 3,
+  "comparisons": 24772608,
+  "start_case": 0,
+  "debug_address": null,
+  "returncode": 0,
+  "stdout": "PASS: radio/CD/media decoders, real BCD helpers, caches, selectors, text copies and full memory effects match original ARM\n",
+  "stderr": "",
+  "source_sha256": {
+    "../libcan59.so": "2b2b7f57833299ce909706a4e23549bcfe0f1d106ef3204243a0fc4098e45a84",
+    "../reverse-engineering/recovered/index.json": "7852b78f9e76af7d9d7b2dcdf6b82eb92a8d782e9da8106342f30c7caeda02ac",
+    "../reverse-engineering/scripts/inventory.py": "3e0d6f0f5af8b921d15ee902aed0e13ceb7c4ff3965ee3f6407729552b6c0240",
+    "abi/bcd_converters.cpp": "903fce894d84247a35f5cc0e1ce45ba8afc465e2ebe398f6b0b3f21b54890b79",
+    "abi/media_decoders.cpp": "1a56e3aff3abfd7a3ded773f4f1efae3a66527217fab649ad8f253ca5fa20da4",
+    "include/can59/abi/BcdConverters.hpp": "aa6863aee31268239817a9e78ba2492649e485bb5528341dacb93d7347b9c602",
+    "include/can59/abi/MediaDecoders.hpp": "3f7218da9404193fdd1efed022fb7bc272895096fd47684d6529660815ce2955",
+    "reports/media-decoders-dependencies.json": "b282ddbfbb87b891064d2505e3d89ad0751014416efecb1c6cf20d54eb9b4693",
+    "reports/media-decoders-globals.json": "bf9d1855cc570f4bab23100076341f9788aa200c7fedcc0a70987a11d8c2ca3f",
+    "reports/media-decoders.json": "66c7442fae823d28477dbea188584d0580fe16b9cab2d279dd720de40fdbb045",
+    "tests/support/legacy_symbols.hpp": "122fbb4a0acb8908e20ddf59b02134c6052b84bb9962091f1faf5e5e34926f76",
+    "tools/test_media_decoders_arm.py": "8aeec67d0b9682bda35ec4d8469001ac420b625d3fffb1ce8aba9a652b0813c4",
+    "tools/test_provenance.py": "a3f50e9681685ddcbec00b70afe27d0838b5a59346caf37f287c621e5e9a9ebb",
+    "tools/toolchain.py": "ea525fa4ab4b06c3fc3c2c41c3f3ca70de20e403104288cc658a43c309c50120"
+  },
+  "scope": "48 radio/CD/media decoders with six real BCD callees. Compare full guarded factory allocations, input buffers, all 25 bytes of seven global caches, R0 on the pointer-returning method, and ordered memory/runtime boundary calls over three invocations. First-byte pairs, 32 byte sweeps, word edges, aliasing inputs and targeted 16-bit fields/selector combinations are exercised. Mazda type 0xf3, all text lengths and both active/inactive radio setting flags are explicit. GotoWin/GetFsCanTp/SetCans use recording doubles with deterministic mutations; memcpy and memset are common recording memory implementations. No hardware access."
+}

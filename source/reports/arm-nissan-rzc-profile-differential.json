@@ -1,0 +1,29 @@
+{
+  "executed_test": "tools/test_nissan_rzc_profile_arm.py",
+  "functions": 12,
+  "cases_per_function": 73728,
+  "repeats": 3,
+  "start_case": 0,
+  "debug_address": null,
+  "comparisons": 2654208,
+  "returncode": 0,
+  "stdout": "PASS: Nissan Rzc native methods, actual BCD and amplifier helpers, return values, traces and bounded memory match original ARM\n",
+  "stderr": "",
+  "source_sha256": {
+    "../libcan59.so": "2b2b7f57833299ce909706a4e23549bcfe0f1d106ef3204243a0fc4098e45a84",
+    "../reverse-engineering/recovered/index.json": "7852b78f9e76af7d9d7b2dcdf6b82eb92a8d782e9da8106342f30c7caeda02ac",
+    "../reverse-engineering/scripts/inventory.py": "3e0d6f0f5af8b921d15ee902aed0e13ceb7c4ff3965ee3f6407729552b6c0240",
+    "abi/bcd_converters.cpp": "903fce894d84247a35f5cc0e1ce45ba8afc465e2ebe398f6b0b3f21b54890b79",
+    "abi/native_commands.cpp": "c52d7479a460abd1330a9f73d64aedb9e425c69064dbf5899ae081fb1e7cd468",
+    "abi/nissan_rzc_profile.cpp": "49d399d65f3f76c61f11c81d4cb5b7477d2462f16b4599c394f271939bc1cf14",
+    "include/can59/abi/BcdConverters.hpp": "aa6863aee31268239817a9e78ba2492649e485bb5528341dacb93d7347b9c602",
+    "include/can59/abi/NissanRzcProfile.hpp": "a4bbbdbb89de839d5f6971e570046b49f1074f6269333f5acefe7e3b827d1430",
+    "reports/factory.json": "b763fe0802d2842bb6da0242eb9a3c5c74592360bed5a9edebcffdd6c749f7f0",
+    "reports/nissan-rzc-profile.json": "b7d7c533a5a4bd91c7dfa8e9649c9a5f6c94364521239a6b47678ec0904de3a1",
+    "tests/support/legacy_symbols.hpp": "122fbb4a0acb8908e20ddf59b02134c6052b84bb9962091f1faf5e5e34926f76",
+    "tools/test_nissan_rzc_profile_arm.py": "fabb0e8260cce3071a8b94d8f336ba8e8cab78633924c497e57d86626db273be",
+    "tools/test_provenance.py": "a3f50e9681685ddcbec00b70afe27d0838b5a59346caf37f287c621e5e9a9ebb",
+    "tools/toolchain.py": "ea525fa4ab4b06c3fc3c2c41c3f3ca70de20e403104288cc658a43c309c50120"
+  },
+  "scope": "Twelve Nissan Rzc native methods; all byte pairs plus8192 bounded input/state aliases;3repeats with full backing-state, packet, return and ordered callback/virtual-output traces. Actual BcdToDec and AmpConfig on both sides. Signed length thresholds and unavailable trip sentinels, door/steering gates, full steering16-bit input range, indicator timeout, mode suppression, BCD data, fixed16-byte radio text, mute state, camera command, amplifier wrap/count/subtype order and six-byte air output followed by Sleep50. All packets readable beyond nominal lengths, every accessed byte bounded. No JVM or hardware."
+}

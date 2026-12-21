@@ -1,0 +1,20 @@
+[
+ {"addr":"0x12e400","name":"CCanCrosstour14::DealFuel","symbols":["_ZN15CCanCrosstour148DealFuelEPh"],"types":["void*","unsigned char*"],"return":"void","source":"abi/singleton_profiles_chunk_j.cpp"},
+ {"addr":"0x1f6e7c","name":"CCan_Naveco_Ts::DealDmsInfo","symbols":["_ZN14CCan_Naveco_Ts11DealDmsInfoEPh"],"types":["void*","unsigned char*"],"return":"void","source":"abi/singleton_profiles_chunk_j.cpp"},
+ {"addr":"0x14898e","name":"CCanGeelyEC7::DealSet2","symbols":["_ZN12CCanGeelyEC78DealSet2EPh"],"types":["void*","unsigned char*"],"return":"void","source":"abi/singleton_profiles_chunk_j.cpp"},
+ {"addr":"0x1f5668","name":"CCanNissanTeanaLz::DealMediaInfo2","symbols":["_ZN17CCanNissanTeanaLz14DealMediaInfo2EPh"],"types":["void*","unsigned char*"],"return":"void","source":"abi/singleton_profiles_chunk_j.cpp"},
+ {"addr":"0x191a10","name":"CCanBaicHsS6Wc::DealSet","symbols":["_ZN14CCanBaicHsS6Wc7DealSetEPh"],"types":["void*","unsigned char*"],"return":"void","source":"abi/singleton_profiles_chunk_j.cpp"},
+ {"addr":"0x1852e0","name":"CCanDtV80::DealBmsMsg3","symbols":["_ZN9CCanDtV8011DealBmsMsg3EPh"],"types":["void*","unsigned char*"],"return":"void","source":"abi/singleton_profiles_chunk_j.cpp"},
+ {"addr":"0x1d6980","name":"CCanBmwMiniOd::Deal_SWKey","symbols":["_ZN13CCanBmwMiniOd10Deal_SWKeyEhh"],"types":["void*","unsigned char","unsigned char"],"return":"void","source":"abi/singleton_profiles_chunk_j.cpp"},
+ {"addr":"0x12b308","name":"CCanHyundai::SendListInfo","symbols":["_ZN11CCanHyundai12SendListInfoEv"],"types":["void*"],"return":"bool","source":"abi/singleton_profiles_chunk_j.cpp"},
+ {"addr":"0x133928","name":"CCanZTClound100::DealBmsSta","symbols":["_ZN15CCanZTClound10010DealBmsStaEPh"],"types":["void*","unsigned char*"],"return":"void","source":"abi/singleton_profiles_chunk_j.cpp"},
+ {"addr":"0x14f158","name":"CCanBMW_X1::DealACInfo","symbols":["_ZN10CCanBMW_X110DealACInfoEPh"],"types":["void*","unsigned char*"],"return":"void","source":"abi/singleton_profiles_chunk_j.cpp"},
+ {"addr":"0x16ba08","name":"CCanBC_ZMYT::DealMeterMsg","symbols":["_ZN11CCanBC_ZMYT12DealMeterMsgEPh"],"types":["void*","unsigned char*"],"return":"void","source":"abi/singleton_profiles_chunk_j.cpp"},
+ {"addr":"0x12faac","name":"CCanRoewe950::dealPanelKey","symbols":["_ZN12CCanRoewe95012dealPanelKeyEhh"],"types":["void*","unsigned char","unsigned char"],"return":"void","source":"abi/singleton_profiles_chunk_j.cpp"},
+ {"addr":"0x168f5c","name":"CCanHanT_OD::_DealPanKey","symbols":["_ZN11CCanHanT_OD11_DealPanKeyEhh"],"types":["void*","unsigned char","unsigned char"],"return":"unsigned int","source":"abi/singleton_profiles_chunk_j.cpp"},
+ {"addr":"0x1b47b8","name":"CCanLexusH_ZMYT::DealCKey","symbols":["_ZN15CCanLexusH_ZMYT8DealCKeyEhh"],"types":["void*","unsigned char","unsigned char"],"return":"void","source":"abi/singleton_profiles_chunk_j.cpp"},
+ {"addr":"0x1a8bfe","name":"CCanFlatRzc::DealSet","symbols":["_ZN11CCanFlatRzc7DealSetEPh"],"types":["void*","unsigned char*"],"return":"void","source":"abi/singleton_profiles_chunk_j.cpp"},
+ {"addr":"0x14cf38","name":"CCanCcH2::SendMlHostInfo","symbols":["_ZN8CCanCcH214SendMlHostInfoEv"],"types":["void*"],"return":"void","source":"abi/singleton_profiles_chunk_j.cpp"},
+ {"addr":"0x19ae4e","name":"CCanBencRzc::DealSetData","symbols":["_ZN11CCanBencRzc11DealSetDataEPh"],"types":["void*","unsigned char*"],"return":"void","source":"abi/singleton_profiles_chunk_j.cpp"},
+ {"addr":"0x134d8a","name":"CCanChrOthRZ::DealInfoRzc","symbols":["_ZN12CCanChrOthRZ11DealInfoRzcEPh"],"types":["void*","unsigned char*"],"return":"void","source":"abi/singleton_profiles_chunk_j.cpp"}
+]

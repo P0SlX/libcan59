@@ -1,0 +1,1616 @@
+#pragma once
+#include <cstdint>
+extern "C" void packet_CCanToyota_DealBaseInfo(
+    uintptr_t self, uint8_t* payload,
+    [[maybe_unused]] unsigned length) __asm__("_ZN10CCanToyota12DealBaseInfoEPh");
+extern "C" void
+packet_CCanToyota_DealEPS(uintptr_t self, uint8_t* payload,
+                          [[maybe_unused]] unsigned length) __asm__("_ZN10CCanToyota7DealEPSEPh");
+extern "C" void packet_CCanHondaOldSys_DealBaseInfo(
+    uintptr_t self, uint8_t* payload,
+    [[maybe_unused]] unsigned length) __asm__("_ZN15CCanHondaOldSys12DealBaseInfoEPh");
+extern "C" void packet_CCanHondaOldSys_DealEPS(
+    uintptr_t self, uint8_t* payload,
+    [[maybe_unused]] unsigned length) __asm__("_ZN15CCanHondaOldSys7DealEPSEPh");
+extern "C" void
+packet_CCanGM_DealBaseInfo(uintptr_t self, uint8_t* payload,
+                           [[maybe_unused]] unsigned length) __asm__("_ZN6CCanGM12DealBaseInfoEPh");
+extern "C" void
+packet_CCanGM_DealEPS(uintptr_t self, uint8_t* payload,
+                      [[maybe_unused]] unsigned length) __asm__("_ZN6CCanGM7DealEPSEPh");
+extern "C" void packet_CCanAccord_DealBaseInfo(
+    uintptr_t self, uint8_t* payload,
+    [[maybe_unused]] unsigned length) __asm__("_ZN10CCanAccord12DealBaseInfoEPh");
+extern "C" void
+packet_CCanHyundai_DealEPS(uintptr_t self, uint8_t* payload,
+                           [[maybe_unused]] unsigned length) __asm__("_ZN11CCanHyundai7DealEPSEPh");
+extern "C" void packet_CCanChrysler_DealBaseInfo(
+    uintptr_t self, uint8_t* payload,
+    [[maybe_unused]] unsigned length) __asm__("_ZN12CCanChrysler12DealBaseInfoEPh");
+extern "C" void packet_CCanChrysler_DealEPS(
+    uintptr_t self, uint8_t* payload,
+    [[maybe_unused]] unsigned length) __asm__("_ZN12CCanChrysler7DealEPSEPh");
+extern "C" void
+packet_CCanBaojun_DealEPS(uintptr_t self, uint8_t* payload,
+                          [[maybe_unused]] unsigned length) __asm__("_ZN10CCanBaojun7DealEPSEPh");
+extern "C" void
+packet_CCanAccord_DealEPS(uintptr_t self, uint8_t* payload,
+                          [[maybe_unused]] unsigned length) __asm__("_ZN10CCanAccord7DealEPSEPh");
+extern "C" void packet_CCanSailWc_DealBaseInfo(
+    uintptr_t self, uint8_t* payload,
+    [[maybe_unused]] unsigned length) __asm__("_ZN10CCanSailWc12DealBaseInfoEPh");
+extern "C" void
+packet_CCanPSA_DealEPS(uintptr_t self, uint8_t* payload,
+                       [[maybe_unused]] unsigned length) __asm__("_ZN7CCanPSA7DealEPSEPh");
+extern "C" void packet_CCanHondaDA_DealCarInfo(
+    uintptr_t self, uint8_t* payload,
+    [[maybe_unused]] unsigned length) __asm__("_ZN11CCanHondaDA11DealCarInfoEPhh");
+extern "C" void packet_CCanHondaDA_DealBaseInfo(
+    uintptr_t self, uint8_t* payload,
+    [[maybe_unused]] unsigned length) __asm__("_ZN11CCanHondaDA12DealBaseInfoEPh");
+extern "C" void packet_CCanNissan_DealBaseInfo(
+    uintptr_t self, uint8_t* payload,
+    [[maybe_unused]] unsigned length) __asm__("_ZN10CCanNissan12DealBaseInfoEPh");
+extern "C" void
+packet_CCanNissan_DealEPS(uintptr_t self, uint8_t* payload,
+                          [[maybe_unused]] unsigned length) __asm__("_ZN10CCanNissan7DealEPSEPh");
+extern "C" void packet_CCanB70_14_DealBaseInfo(
+    uintptr_t self, uint8_t* payload,
+    [[maybe_unused]] unsigned length) __asm__("_ZN10CCanB70_1412DealBaseInfoEPh");
+extern "C" void
+packet_CCanB70_14_DealEPS(uintptr_t self, uint8_t* payload,
+                          [[maybe_unused]] unsigned length) __asm__("_ZN10CCanB70_147DealEPSEPh");
+extern "C" void
+packet_CCanBX80_DealEPS(uintptr_t self, uint8_t* payload,
+                        [[maybe_unused]] unsigned length) __asm__("_ZN8CCanBX807DealEPSEPh");
+extern "C" void packet_CCanChryslerOther_DealBaseInfo(
+    uintptr_t self, uint8_t* payload,
+    [[maybe_unused]] unsigned length) __asm__("_ZN17CCanChryslerOther12DealBaseInfoEPh");
+extern "C" void packet_CCanChryslerOther_DealOutTemp(
+    uintptr_t self, uint8_t* payload,
+    [[maybe_unused]] unsigned length) __asm__("_ZN17CCanChryslerOther11DealOutTempEPh");
+extern "C" void packet_CCanChryslerOther_DealEPS(
+    uintptr_t self, uint8_t* payload,
+    [[maybe_unused]] unsigned length) __asm__("_ZN17CCanChryslerOther7DealEPSEPh");
+extern "C" void
+packet_CCanB30_16_DealEPS(uintptr_t self, uint8_t* payload,
+                          [[maybe_unused]] unsigned length) __asm__("_ZN10CCanB30_167DealEPSEPh");
+extern "C" void packet_CCanBaojun_DealCarInfo(
+    uintptr_t self, uint8_t* payload,
+    [[maybe_unused]] unsigned length) __asm__("_ZN10CCanBaojun11DealCarInfoEPh");
+extern "C" void packet_CCanTrumpchi_DealBaseInfo(
+    uintptr_t self, uint8_t* payload,
+    [[maybe_unused]] unsigned length) __asm__("_ZN12CCanTrumpchi12DealBaseInfoEPh");
+extern "C" void packet_CCanTrumpchi_DealEPS(
+    uintptr_t self, uint8_t* payload,
+    [[maybe_unused]] unsigned length) __asm__("_ZN12CCanTrumpchi7DealEPSEPh");
+extern "C" void packet_CCanRoewe_DealBaseInfo(
+    uintptr_t self, uint8_t* payload,
+    [[maybe_unused]] unsigned length) __asm__("_ZN9CCanRoewe12DealBaseInfoEPh");
+extern "C" void
+packet_CCanRoewe_DealEPS(uintptr_t self, uint8_t* payload,
+                         [[maybe_unused]] unsigned length) __asm__("_ZN9CCanRoewe7DealEPSEPh");
+extern "C" void packet_CCanRW550_DealOutTemp(
+    uintptr_t self, uint8_t* payload,
+    [[maybe_unused]] unsigned length) __asm__("_ZN9CCanRW55011DealOutTempEPh");
+extern "C" void packet_CCanRoewe950_DealBaseInfo(
+    uintptr_t self, uint8_t* payload,
+    [[maybe_unused]] unsigned length) __asm__("_ZN12CCanRoewe95012DealBaseInfoEPh");
+extern "C" void packet_CCanRoewe950_DealEPS(
+    uintptr_t self, uint8_t* payload,
+    [[maybe_unused]] unsigned length) __asm__("_ZN12CCanRoewe9507DealEPSEPh");
+extern "C" void packet_CCanMG_GS_DealBaseInfo(
+    uintptr_t self, uint8_t* payload,
+    [[maybe_unused]] unsigned length) __asm__("_ZN9CCanMG_GS12DealBaseInfoEPh");
+extern "C" void packet_CCanMG_GS_DealOutTemp(
+    uintptr_t self, uint8_t* payload,
+    [[maybe_unused]] unsigned length) __asm__("_ZN9CCanMG_GS11DealOutTempEPh");
+extern "C" void
+packet_CCanMG_GS_DealEPS(uintptr_t self, uint8_t* payload,
+                         [[maybe_unused]] unsigned length) __asm__("_ZN9CCanMG_GS7DealEPSEPh");
+extern "C" void packet_CCanJACRefine_DealBaseInfo(
+    uintptr_t self, uint8_t* payload,
+    [[maybe_unused]] unsigned length) __asm__("_ZN13CCanJACRefine12DealBaseInfoEPh");
+extern "C" void packet_CCanJACRefine_DealEPS(
+    uintptr_t self, uint8_t* payload,
+    [[maybe_unused]] unsigned length) __asm__("_ZN13CCanJACRefine7DealEPSEPh");
+extern "C" void packet_CCanBenzSmart_DealBaseInfo(
+    uintptr_t self, uint8_t* payload,
+    [[maybe_unused]] unsigned length) __asm__("_ZN13CCanBenzSmart12DealBaseInfoEPh");
+extern "C" void packet_CCanBenzSmart_DealEPS(
+    uintptr_t self, uint8_t* payload,
+    [[maybe_unused]] unsigned length) __asm__("_ZN13CCanBenzSmart7DealEPSEPh");
+extern "C" void packet_CCanCayenne_DealBaseInfo(
+    uintptr_t self, uint8_t* payload,
+    [[maybe_unused]] unsigned length) __asm__("_ZN11CCanCayenne12DealBaseInfoEPh");
+extern "C" void
+packet_CCanBMWHc_DealEPS(uintptr_t self, uint8_t* payload,
+                         [[maybe_unused]] unsigned length) __asm__("_ZN9CCanBMWHc7DealEPSEPh");
+extern "C" void
+packet_CCanBZC200_DealEPS(uintptr_t self, uint8_t* payload,
+                          [[maybe_unused]] unsigned length) __asm__("_ZN10CCanBZC2007DealEPSEPh");
+extern "C" void packet_CCanBenzVito_DealBaseInfo(
+    uintptr_t self, uint8_t* payload,
+    [[maybe_unused]] unsigned length) __asm__("_ZN12CCanBenzVito12DealBaseInfoEPh");
+extern "C" void packet_CCanDoblo_DealBaseInfo(
+    uintptr_t self, uint8_t* payload,
+    [[maybe_unused]] unsigned length) __asm__("_ZN9CCanDoblo12DealBaseInfoEPh");
+extern "C" void packet_CCanBMW_Mini_DealBaseInfo(
+    uintptr_t self, uint8_t* payload,
+    [[maybe_unused]] unsigned length) __asm__("_ZN12CCanBMW_Mini12DealBaseInfoEPh");
+extern "C" void packet_CCanBMW_Mini_DealEPS(
+    uintptr_t self, uint8_t* payload,
+    [[maybe_unused]] unsigned length) __asm__("_ZN12CCanBMW_Mini7DealEPSEPh");
+extern "C" void packet_CCanZHV3_DealBaseInfo(
+    uintptr_t self, uint8_t* payload,
+    [[maybe_unused]] unsigned length) __asm__("_ZN8CCanZHV312DealBaseInfoEPh");
+extern "C" void
+packet_CCanZHV3_DealEPS(uintptr_t self, uint8_t* payload,
+                        [[maybe_unused]] unsigned length) __asm__("_ZN8CCanZHV37DealEPSEPh");
+extern "C" void packet_CCanZtDMx5_DealOutTemp(
+    uintptr_t self, uint8_t* payload,
+    [[maybe_unused]] unsigned length) __asm__("_ZN10CCanZtDMx511DealOutTempEPh");
+extern "C" void
+packet_CCanZtDMx5_DealEPS(uintptr_t self, uint8_t* payload,
+                          [[maybe_unused]] unsigned length) __asm__("_ZN10CCanZtDMx57DealEPSEPh");
+extern "C" void
+packet_CCanHmM3_DealEPS(uintptr_t self, uint8_t* payload,
+                        [[maybe_unused]] unsigned length) __asm__("_ZN8CCanHmM37DealEPSEPh");
+extern "C" void packet_CCanVenucia_DealBaseInfo(
+    uintptr_t self, uint8_t* payload,
+    [[maybe_unused]] unsigned length) __asm__("_ZN11CCanVenucia12DealBaseInfoEPh");
+extern "C" void
+packet_CCanVenucia_DealEPS(uintptr_t self, uint8_t* payload,
+                           [[maybe_unused]] unsigned length) __asm__("_ZN11CCanVenucia7DealEPSEPh");
+extern "C" void packet_CCanSenova_DealBaseInfo(
+    uintptr_t self, uint8_t* payload,
+    [[maybe_unused]] unsigned length) __asm__("_ZN10CCanSenova12DealBaseInfoEPh");
+extern "C" void
+packet_CCanSenova_DealEPS(uintptr_t self, uint8_t* payload,
+                          [[maybe_unused]] unsigned length) __asm__("_ZN10CCanSenova7DealEPSEPh");
+extern "C" void packet_CCan_Jiangling_DealCarInfo(
+    uintptr_t self, uint8_t* payload,
+    [[maybe_unused]] unsigned length) __asm__("_ZN14CCan_Jiangling11DealCarInfoEPh");
+extern "C" void packet_CCanHM_M5_DealBaseInfo(
+    uintptr_t self, uint8_t* payload,
+    [[maybe_unused]] unsigned length) __asm__("_ZN9CCanHM_M512DealBaseInfoEPh");
+extern "C" void
+packet_CCanHM_M5_DealEPS(uintptr_t self, uint8_t* payload,
+                         [[maybe_unused]] unsigned length) __asm__("_ZN9CCanHM_M57DealEPSEPh");
+extern "C" void packet_CCanChrOthRZ_DealOutTemp(
+    uintptr_t self, uint8_t* payload,
+    [[maybe_unused]] unsigned length) __asm__("_ZN12CCanChrOthRZ11DealOutTempEPh");
+extern "C" void packet_CCanChrOthRZ_DealEPS(
+    uintptr_t self, uint8_t* payload,
+    [[maybe_unused]] unsigned length) __asm__("_ZN12CCanChrOthRZ7DealEPSEPh");
+extern "C" void packet_CCanChrOthRZ_DealBaseInfo(
+    uintptr_t self, uint8_t* payload,
+    [[maybe_unused]] unsigned length) __asm__("_ZN12CCanChrOthRZ12DealBaseInfoEPh");
+extern "C" void packet_CCanMZD3_Axela_DealBaseInfo(
+    uintptr_t self, uint8_t* payload,
+    [[maybe_unused]] unsigned length) __asm__("_ZN14CCanMZD3_Axela12DealBaseInfoEPh");
+extern "C" void packet_CCanMZD3_Axela_DealEPS(
+    uintptr_t self, uint8_t* payload,
+    [[maybe_unused]] unsigned length) __asm__("_ZN14CCanMZD3_Axela7DealEPSEPh");
+extern "C" void packet_CCanDfFg580_DealCarInfo(
+    uintptr_t self, uint8_t* payload,
+    [[maybe_unused]] unsigned length) __asm__("_ZN11CCanDfFg58011DealCarInfoEPh");
+extern "C" void packet_CCanSLOutLander_DealEPS(
+    uintptr_t self, uint8_t* payload,
+    [[maybe_unused]] unsigned length) __asm__("_ZN15CCanSLOutLander7DealEPSEPh");
+extern "C" void packet_CCanSLOutLander_DealBaseInfo(
+    uintptr_t self, uint8_t* payload,
+    [[maybe_unused]] unsigned length) __asm__("_ZN15CCanSLOutLander12DealBaseInfoEPh");
+extern "C" void packet_CCanCheryAiRuize_DealCarInfo(
+    uintptr_t self, uint8_t* payload,
+    [[maybe_unused]] unsigned length) __asm__("_ZN16CCanCheryAiRuize11DealCarInfoEPh");
+extern "C" void packet_CCanCheryAiRuize_DealBaseInfo(
+    uintptr_t self, uint8_t* payload,
+    [[maybe_unused]] unsigned length) __asm__("_ZN16CCanCheryAiRuize12DealBaseInfoEPh");
+extern "C" void packet_CCanCheryAiRuize_DealEPS(
+    uintptr_t self, uint8_t* payload,
+    [[maybe_unused]] unsigned length) __asm__("_ZN16CCanCheryAiRuize7DealEPSEPh");
+extern "C" void packet_CCanLifanAll_DealBaseInfo(
+    uintptr_t self, uint8_t* payload,
+    [[maybe_unused]] unsigned length) __asm__("_ZN12CCanLifanAll12DealBaseInfoEPh");
+extern "C" void packet_CCanLifanAll_DealEPS(
+    uintptr_t self, uint8_t* payload,
+    [[maybe_unused]] unsigned length) __asm__("_ZN12CCanLifanAll7DealEPSEPh");
+extern "C" void packet_CCanAccord7_DealBaseInfo(
+    uintptr_t self, uint8_t* payload,
+    [[maybe_unused]] unsigned length) __asm__("_ZN11CCanAccord712DealBaseInfoEPh");
+extern "C" void packet_CCanBydAs_DealBaseInfo(
+    uintptr_t self, uint8_t* payload,
+    [[maybe_unused]] unsigned length) __asm__("_ZN9CCanBydAs12DealBaseInfoEPh");
+extern "C" void
+packet_CCanBydAs_DealEPS(uintptr_t self, uint8_t* payload,
+                         [[maybe_unused]] unsigned length) __asm__("_ZN9CCanBydAs7DealEPSEPh");
+extern "C" void packet_CCanBydAs_DealOutTemp(
+    uintptr_t self, uint8_t* payload,
+    [[maybe_unused]] unsigned length) __asm__("_ZN9CCanBydAs11DealOutTempEPh");
+extern "C" void
+packet_CCanCcH2_DealEPS(uintptr_t self, uint8_t* payload,
+                        [[maybe_unused]] unsigned length) __asm__("_ZN8CCanCcH27DealEPSEPh");
+extern "C" void packet_CCanCC_H6_DealBaseInfo(
+    uintptr_t self, uint8_t* payload,
+    [[maybe_unused]] unsigned length) __asm__("_ZN9CCanCC_H612DealBaseInfoEPh");
+extern "C" void
+packet_CCanCC_H6_DealEPS(uintptr_t self, uint8_t* payload,
+                         [[maybe_unused]] unsigned length) __asm__("_ZN9CCanCC_H67DealEPSEPh");
+extern "C" void packet_CCanBC_VITO_DealOutTemp(
+    uintptr_t self, uint8_t* payload,
+    [[maybe_unused]] unsigned length) __asm__("_ZN11CCanBC_VITO11DealOutTempEPh");
+extern "C" void packet_CCanBC_VITO_DealBaseInfo(
+    uintptr_t self, uint8_t* payload,
+    [[maybe_unused]] unsigned length) __asm__("_ZN11CCanBC_VITO12DealBaseInfoEPh");
+extern "C" void
+packet_CCanBC_VITO_DealEPS(uintptr_t self, uint8_t* payload,
+                           [[maybe_unused]] unsigned length) __asm__("_ZN11CCanBC_VITO7DealEPSEPh");
+extern "C" void packet_CCanHM_FML_DealBaseInfo(
+    uintptr_t self, uint8_t* payload,
+    [[maybe_unused]] unsigned length) __asm__("_ZN10CCanHM_FML12DealBaseInfoEPh");
+extern "C" void
+packet_CCanHM_FML_DealEPS(uintptr_t self, uint8_t* payload,
+                          [[maybe_unused]] unsigned length) __asm__("_ZN10CCanHM_FML7DealEPSEPh");
+extern "C" void packet_CCanRwRx5_DealCarInfo(
+    uintptr_t self, uint8_t* payload,
+    [[maybe_unused]] unsigned length) __asm__("_ZN9CCanRwRx511DealCarInfoEPh");
+extern "C" void packet_CCanBMW_X1_DealCarInfo(
+    uintptr_t self, uint8_t* payload,
+    [[maybe_unused]] unsigned length) __asm__("_ZN10CCanBMW_X111DealCarInfoEPh");
+extern "C" void packet_CCanBlsu_DealBaseInfo(
+    uintptr_t self, uint8_t* payload,
+    [[maybe_unused]] unsigned length) __asm__("_ZN8CCanBlsu12DealBaseInfoEPh");
+extern "C" void
+packet_CCanBlsu_DealEPS(uintptr_t self, uint8_t* payload,
+                        [[maybe_unused]] unsigned length) __asm__("_ZN8CCanBlsu7DealEPSEPh");
+extern "C" void packet_CCanAccordXbs_DealBaseInfo(
+    uintptr_t self, uint8_t* payload,
+    [[maybe_unused]] unsigned length) __asm__("_ZN13CCanAccordXbs12DealBaseInfoEPh");
+extern "C" void packet_CCanAccordXbs_DealEPS(
+    uintptr_t self, uint8_t* payload,
+    [[maybe_unused]] unsigned length) __asm__("_ZN13CCanAccordXbs7DealEPSEPh");
+extern "C" void
+packet_CCanBlsuM3_DealEPS(uintptr_t self, uint8_t* payload,
+                          [[maybe_unused]] unsigned length) __asm__("_ZN10CCanBlsuM37DealEPSEPh");
+extern "C" void packet_CCanBlsuM3_DealBaseInfo(
+    uintptr_t self, uint8_t* payload,
+    [[maybe_unused]] unsigned length) __asm__("_ZN10CCanBlsuM312DealBaseInfoEPh");
+extern "C" void packet_CCanHT_X7_DealBaseInfo(
+    uintptr_t self, uint8_t* payload,
+    [[maybe_unused]] unsigned length) __asm__("_ZN9CCanHT_X712DealBaseInfoEPh");
+extern "C" void
+packet_CCanHT_X7_DealEPS(uintptr_t self, uint8_t* payload,
+                         [[maybe_unused]] unsigned length) __asm__("_ZN9CCanHT_X77DealEPSEPh");
+extern "C" void packet_CCanChryslerOne_DealEPS(
+    uintptr_t self, uint8_t* payload,
+    [[maybe_unused]] unsigned length) __asm__("_ZN15CCanChryslerOne7DealEPSEPh");
+extern "C" void packet_CCanChryslerOne_DealBaseInfo(
+    uintptr_t self, uint8_t* payload,
+    [[maybe_unused]] unsigned length) __asm__("_ZN15CCanChryslerOne12DealBaseInfoEPh");
+extern "C" void
+packet_CCanGmSb_DealEPS(uintptr_t self, uint8_t* payload,
+                        [[maybe_unused]] unsigned length) __asm__("_ZN8CCanGmSb7DealEPSEPh");
+extern "C" void packet_CCanGmSb_DealBaseInfo(
+    uintptr_t self, uint8_t* payload,
+    [[maybe_unused]] unsigned length) __asm__("_ZN8CCanGmSb12DealBaseInfoEPh");
+extern "C" void packet_CCanGeelyEC7_DealBaseInfo(
+    uintptr_t self, uint8_t* payload,
+    [[maybe_unused]] unsigned length) __asm__("_ZN12CCanGeelyEC712DealBaseInfoEPh");
+extern "C" void packet_CCanGeelyEC7_DealEPS(
+    uintptr_t self, uint8_t* payload,
+    [[maybe_unused]] unsigned length) __asm__("_ZN12CCanGeelyEC77DealEPSEPh");
+extern "C" void packet_CCanGeelyEC7_DealOutTemp(
+    uintptr_t self, uint8_t* payload,
+    [[maybe_unused]] unsigned length) __asm__("_ZN12CCanGeelyEC711DealOutTempEPh");
+extern "C" void
+packet_CCanCS75_DealEPS(uintptr_t self, uint8_t* payload,
+                        [[maybe_unused]] unsigned length) __asm__("_ZN8CCanCS757DealEPSEPh");
+extern "C" void packet_CCanKaiYi3X_DealOutTemp(
+    uintptr_t self, uint8_t* payload,
+    [[maybe_unused]] unsigned length) __asm__("_ZN11CCanKaiYi3X11DealOutTempEPh");
+extern "C" void packet_CCanKaiYi3X_DealBaseInfo(
+    uintptr_t self, uint8_t* payload,
+    [[maybe_unused]] unsigned length) __asm__("_ZN11CCanKaiYi3X12DealBaseInfoEPh");
+extern "C" void
+packet_CCanKaiYi3X_DealEPS(uintptr_t self, uint8_t* payload,
+                           [[maybe_unused]] unsigned length) __asm__("_ZN11CCanKaiYi3X7DealEPSEPh");
+extern "C" void packet_CCanGeelyBoy_DealBaseInfo(
+    uintptr_t self, uint8_t* payload,
+    [[maybe_unused]] unsigned length) __asm__("_ZN12CCanGeelyBoy12DealBaseInfoEPh");
+extern "C" void packet_CCanGeelyBoy_DealOutTemp(
+    uintptr_t self, uint8_t* payload,
+    [[maybe_unused]] unsigned length) __asm__("_ZN12CCanGeelyBoy11DealOutTempEPh");
+extern "C" void packet_CCanGeelyBoy_DealEPS(
+    uintptr_t self, uint8_t* payload,
+    [[maybe_unused]] unsigned length) __asm__("_ZN12CCanGeelyBoy7DealEPSEPh");
+extern "C" void packet_CCanDfJyX5_DealBaseInfo(
+    uintptr_t self, uint8_t* payload,
+    [[maybe_unused]] unsigned length) __asm__("_ZN10CCanDfJyX512DealBaseInfoEPh");
+extern "C" void
+packet_CCanDfJyX5_DealEPS(uintptr_t self, uint8_t* payload,
+                          [[maybe_unused]] unsigned length) __asm__("_ZN10CCanDfJyX57DealEPSEPh");
+extern "C" void packet_CCanDfJyX5_DealOutTemp(
+    uintptr_t self, uint8_t* payload,
+    [[maybe_unused]] unsigned length) __asm__("_ZN10CCanDfJyX511DealOutTempEPh");
+extern "C" void packet_CCanSailDtT60_DealBaseInfo(
+    uintptr_t self, uint8_t* payload,
+    [[maybe_unused]] unsigned length) __asm__("_ZN13CCanSailDtT6012DealBaseInfoEPh");
+extern "C" void packet_CCanSailDtT60_DealEPS(
+    uintptr_t self, uint8_t* payload,
+    [[maybe_unused]] unsigned length) __asm__("_ZN13CCanSailDtT607DealEPSEPh");
+extern "C" void packet_CCanJACRefineWc_DealCarInfo(
+    uintptr_t self, uint8_t* payload,
+    [[maybe_unused]] unsigned length) __asm__("_ZN15CCanJACRefineWc11DealCarInfoEPh");
+extern "C" void packet_CCanAlsvinV7_DealBaseInfo(
+    uintptr_t self, uint8_t* payload,
+    [[maybe_unused]] unsigned length) __asm__("_ZN12CCanAlsvinV712DealBaseInfoEPh");
+extern "C" void packet_CCanAlsvinV7_DealEPS(
+    uintptr_t self, uint8_t* payload,
+    [[maybe_unused]] unsigned length) __asm__("_ZN12CCanAlsvinV77DealEPSEPh");
+extern "C" void packet_CCanAccordLowXbs_DealBaseInfo(
+    uintptr_t self, uint8_t* payload,
+    [[maybe_unused]] unsigned length) __asm__("_ZN16CCanAccordLowXbs12DealBaseInfoEPh");
+extern "C" void packet_CCanAccordLowXbs_DealEPS(
+    uintptr_t self, uint8_t* payload,
+    [[maybe_unused]] unsigned length) __asm__("_ZN16CCanAccordLowXbs7DealEPSEPh");
+extern "C" void packet_CCanKrSeries_DealBaseInfo(
+    uintptr_t self, uint8_t* payload,
+    [[maybe_unused]] unsigned length) __asm__("_ZN12CCanKrSeries12DealBaseInfoEPh");
+extern "C" void packet_CCanKrSeries_DealCarInfo(
+    uintptr_t self, uint8_t* payload,
+    [[maybe_unused]] unsigned length) __asm__("_ZN12CCanKrSeries11DealCarInfoEPh");
+extern "C" void packet_CCanObd_DealBaseInfo(
+    uintptr_t self, uint8_t* payload,
+    [[maybe_unused]] unsigned length) __asm__("_ZN7CCanObd12DealBaseInfoEPh");
+extern "C" void
+packet_CCanObd_DealEPS(uintptr_t self, uint8_t* payload,
+                       [[maybe_unused]] unsigned length) __asm__("_ZN7CCanObd7DealEPSEPh");
+extern "C" void packet_CCanVenuciaD60_DealBaseInfo(
+    uintptr_t self, uint8_t* payload,
+    [[maybe_unused]] unsigned length) __asm__("_ZN14CCanVenuciaD6012DealBaseInfoEPh");
+extern "C" void packet_CCanVenuciaD60_DealEPS(
+    uintptr_t self, uint8_t* payload,
+    [[maybe_unused]] unsigned length) __asm__("_ZN14CCanVenuciaD607DealEPSEPh");
+extern "C" void packet_CCanAccord8_DealBaseInfo(
+    uintptr_t self, uint8_t* payload,
+    [[maybe_unused]] unsigned length) __asm__("_ZN11CCanAccord812DealBaseInfoEPh");
+extern "C" void
+packet_CCanAccord8_DealEPS(uintptr_t self, uint8_t* payload,
+                           [[maybe_unused]] unsigned length) __asm__("_ZN11CCanAccord87DealEPSEPh");
+extern "C" void packet_CCanRenaul_DealBaseInfo(
+    uintptr_t self, uint8_t* payload,
+    [[maybe_unused]] unsigned length) __asm__("_ZN10CCanRenaul12DealBaseInfoEPh");
+extern "C" void
+packet_CCanRenaul_DealEPS(uintptr_t self, uint8_t* payload,
+                          [[maybe_unused]] unsigned length) __asm__("_ZN10CCanRenaul7DealEPSEPh");
+extern "C" void packet_CCanCadillacWithCD_DealBaseInfo(
+    uintptr_t self, uint8_t* payload,
+    [[maybe_unused]] unsigned length) __asm__("_ZN18CCanCadillacWithCD12DealBaseInfoEPh");
+extern "C" void packet_CCanCadillacWithCD_DealEPS(
+    uintptr_t self, uint8_t* payload,
+    [[maybe_unused]] unsigned length) __asm__("_ZN18CCanCadillacWithCD7DealEPSEPh");
+extern "C" void packet_CCanToyotaSpy_DealCarInfo(
+    uintptr_t self, uint8_t* payload,
+    [[maybe_unused]] unsigned length) __asm__("_ZN13CCanToyotaSpy11DealCarInfoEPhh");
+extern "C" void packet_CCanChrOthXbs_DealBaseInfo(
+    uintptr_t self, uint8_t* payload,
+    [[maybe_unused]] unsigned length) __asm__("_ZN13CCanChrOthXbs12DealBaseInfoEPh");
+extern "C" void packet_CCanChrOthXbs_DealOutTemp(
+    uintptr_t self, uint8_t* payload,
+    [[maybe_unused]] unsigned length) __asm__("_ZN13CCanChrOthXbs11DealOutTempEPh");
+extern "C" void packet_CCanChrOthXbs_DealEPS(
+    uintptr_t self, uint8_t* payload,
+    [[maybe_unused]] unsigned length) __asm__("_ZN13CCanChrOthXbs7DealEPSEPh");
+extern "C" void packet_CCanGMC_DealBaseInfo(
+    uintptr_t self, uint8_t* payload,
+    [[maybe_unused]] unsigned length) __asm__("_ZN7CCanGMC12DealBaseInfoEPh");
+extern "C" void
+packet_CCanGMC_DealOutTemp(uintptr_t self, uint8_t* payload,
+                           [[maybe_unused]] unsigned length) __asm__("_ZN7CCanGMC11DealOutTempEPh");
+extern "C" void
+packet_CCanGMC_DealEPS(uintptr_t self, uint8_t* payload,
+                       [[maybe_unused]] unsigned length) __asm__("_ZN7CCanGMC7DealEPSEPh");
+extern "C" void packet_CCanSailDtT60Rzc_DealOutTemp(
+    uintptr_t self, uint8_t* payload,
+    [[maybe_unused]] unsigned length) __asm__("_ZN16CCanSailDtT60Rzc11DealOutTempEPh");
+extern "C" void packet_CCanSailDtT60Rzc_DealBaseInfo(
+    uintptr_t self, uint8_t* payload,
+    [[maybe_unused]] unsigned length) __asm__("_ZN16CCanSailDtT60Rzc12DealBaseInfoEPh");
+extern "C" void packet_CCanSailDtT60Rzc_DealEPS(
+    uintptr_t self, uint8_t* payload,
+    [[maybe_unused]] unsigned length) __asm__("_ZN16CCanSailDtT60Rzc7DealEPSEPh");
+extern "C" void
+packet_CCanPSARzc_DealEPS(uintptr_t self, uint8_t* payload,
+                          [[maybe_unused]] unsigned length) __asm__("_ZN10CCanPSARzc7DealEPSEPh");
+extern "C" void packet_CCanToyotaRzc_DealBaseInfo(
+    uintptr_t self, uint8_t* payload,
+    [[maybe_unused]] unsigned length) __asm__("_ZN13CCanToyotaRzc12DealBaseInfoEPh");
+extern "C" void packet_CCanHanT_OD_DealBaseInfo(
+    uintptr_t self, uint8_t* payload,
+    [[maybe_unused]] unsigned length) __asm__("_ZN11CCanHanT_OD12DealBaseInfoEPh");
+extern "C" void
+packet_CCanHanT_OD_DealEPS(uintptr_t self, uint8_t* payload,
+                           [[maybe_unused]] unsigned length) __asm__("_ZN11CCanHanT_OD7DealEPSEPh");
+extern "C" void packet_CCanBenzHz_DealBaseInfo(
+    uintptr_t self, uint8_t* payload,
+    [[maybe_unused]] unsigned length) __asm__("_ZN10CCanBenzHz12DealBaseInfoEPh");
+extern "C" void
+packet_CCanBenzHz_DealEPS(uintptr_t self, uint8_t* payload,
+                          [[maybe_unused]] unsigned length) __asm__("_ZN10CCanBenzHz7DealEPSEPh");
+extern "C" void packet_CCanQorosDj_DealCarInfo(
+    uintptr_t self, uint8_t* payload,
+    [[maybe_unused]] unsigned length) __asm__("_ZN11CCanQorosDj11DealCarInfoEPh");
+extern "C" void
+packet_CCanQorosDj_DealEPS(uintptr_t self, uint8_t* payload,
+                           [[maybe_unused]] unsigned length) __asm__("_ZN11CCanQorosDj7DealEPSEPh");
+extern "C" void packet_CCanAlsvinV7Wc_DealCarInfo(
+    uintptr_t self, uint8_t* payload,
+    [[maybe_unused]] unsigned length) __asm__("_ZN14CCanAlsvinV7Wc11DealCarInfoEPh");
+extern "C" void packet_CCanQorosBnr_DealBaseInfo(
+    uintptr_t self, uint8_t* payload,
+    [[maybe_unused]] unsigned length) __asm__("_ZN12CCanQorosBnr12DealBaseInfoEPh");
+extern "C" void packet_CCanQorosBnr_DealEPS(
+    uintptr_t self, uint8_t* payload,
+    [[maybe_unused]] unsigned length) __asm__("_ZN12CCanQorosBnr7DealEPSEPh");
+extern "C" void packet_CCanRenaulKoleos_DealBaseInfo(
+    uintptr_t self, uint8_t* payload,
+    [[maybe_unused]] unsigned length) __asm__("_ZN16CCanRenaulKoleos12DealBaseInfoEPh");
+extern "C" void packet_CCanRenaulKoleos_DealEPS(
+    uintptr_t self, uint8_t* payload,
+    [[maybe_unused]] unsigned length) __asm__("_ZN16CCanRenaulKoleos7DealEPSEPh");
+extern "C" void
+packet_CCanBC_ZMYT_DealEPS(uintptr_t self, uint8_t* payload,
+                           [[maybe_unused]] unsigned length) __asm__("_ZN11CCanBC_ZMYT7DealEPSEPh");
+extern "C" void packet_CCanToyotaRzc_DealEPS(
+    uintptr_t self, uint8_t* payload,
+    [[maybe_unused]] unsigned length) __asm__("_ZN13CCanToyotaRzc7DealEPSEPh");
+extern "C" void packet_CCanQorosDj_DealBaseInfo(
+    uintptr_t self, uint8_t* payload,
+    [[maybe_unused]] unsigned length) __asm__("_ZN11CCanQorosDj12DealBaseInfoEPh");
+extern "C" void packet_CCanHyundaiXbs_DealBaseInfo(
+    uintptr_t self, uint8_t* payload,
+    [[maybe_unused]] unsigned length) __asm__("_ZN14CCanHyundaiXbs12DealBaseInfoEPh");
+extern "C" void
+packet_CCanSciRzc_DealEPS(uintptr_t self, uint8_t* payload,
+                          [[maybe_unused]] unsigned length) __asm__("_ZN10CCanSciRzc7DealEPSEPh");
+extern "C" void packet_CCanFordRzc_DealBaseInfo(
+    uintptr_t self, uint8_t* payload,
+    [[maybe_unused]] unsigned length) __asm__("_ZN11CCanFordRzc12DealBaseInfoEPh");
+extern "C" void packet_CCanGmWc_DealCarInfo(
+    uintptr_t self, uint8_t* payload,
+    [[maybe_unused]] unsigned length) __asm__("_ZN8CCanGmWc11DealCarInfoEPh");
+extern "C" void packet_CCanAudi_ZMYT_DealEPS(
+    uintptr_t self, uint8_t* payload,
+    [[maybe_unused]] unsigned length) __asm__("_ZN13CCanAudi_ZMYT7DealEPSEPh");
+extern "C" void packet_CCanNissanWc_DealDoorInfo(
+    uintptr_t self, uint8_t* payload,
+    [[maybe_unused]] unsigned length) __asm__("_ZN12CCanNissanWc12DealDoorInfoEPh");
+extern "C" void packet_CCanNissanWc_DealCarInfo(
+    uintptr_t self, uint8_t* payload,
+    [[maybe_unused]] unsigned length) __asm__("_ZN12CCanNissanWc11DealCarInfoEPh");
+extern "C" void packet_CCanJACRefineOd_DealBaseInfo(
+    uintptr_t self, uint8_t* payload,
+    [[maybe_unused]] unsigned length) __asm__("_ZN15CCanJACRefineOd12DealBaseInfoEPh");
+extern "C" void packet_CCanJACRefineOd_DealEPS(
+    uintptr_t self, uint8_t* payload,
+    [[maybe_unused]] unsigned length) __asm__("_ZN15CCanJACRefineOd7DealEPSEPh");
+extern "C" void packet_CCanHyundaiWc_DealDoorInfo(
+    uintptr_t self, uint8_t* payload,
+    [[maybe_unused]] unsigned length) __asm__("_ZN13CCanHyundaiWc12DealDoorInfoEPh");
+extern "C" void packet_CCanCCWc_DealDoorInfo(
+    uintptr_t self, uint8_t* payload,
+    [[maybe_unused]] unsigned length) __asm__("_ZN8CCanCCWc12DealDoorInfoEPh");
+extern "C" void packet_CCanDffgS560_DealBaseInfo(
+    uintptr_t self, uint8_t* payload,
+    [[maybe_unused]] unsigned length) __asm__("_ZN12CCanDffgS56012DealBaseInfoEPh");
+extern "C" void packet_CCanFordWc_DealCarInfo(
+    uintptr_t self, uint8_t* payload,
+    [[maybe_unused]] unsigned length) __asm__("_ZN10CCanFordWc11DealCarInfoEPh");
+extern "C" void packet_CCanBJ20Wc_DealDoorInfo(
+    uintptr_t self, uint8_t* payload,
+    [[maybe_unused]] unsigned length) __asm__("_ZN10CCanBJ20Wc12DealDoorInfoEPh");
+extern "C" void packet_CCanDFWc_DealDoorInfo(
+    uintptr_t self, uint8_t* payload,
+    [[maybe_unused]] unsigned length) __asm__("_ZN8CCanDFWc12DealDoorInfoEPh");
+extern "C" void packet_CCanChanACs75Wc_DealDoorInfo(
+    uintptr_t self, uint8_t* payload,
+    [[maybe_unused]] unsigned length) __asm__("_ZN15CCanChanACs75Wc12DealDoorInfoEPh");
+extern "C" void packet_CCanTrumpchiWc_DealDoorInfo(
+    uintptr_t self, uint8_t* payload,
+    [[maybe_unused]] unsigned length) __asm__("_ZN14CCanTrumpchiWc12DealDoorInfoEPh");
+extern "C" void packet_CCanChryslerWc_DealDoorInfo(
+    uintptr_t self, uint8_t* payload,
+    [[maybe_unused]] unsigned length) __asm__("_ZN14CCanChryslerWc12DealDoorInfoEPh");
+extern "C" void
+packet_CCanFordRzc_DealEPS(uintptr_t self, uint8_t* payload,
+                           [[maybe_unused]] unsigned length) __asm__("_ZN11CCanFordRzc7DealEPSEPh");
+extern "C" void packet_CCanLandWindRzc_DealBaseInfo(
+    uintptr_t self, uint8_t* payload,
+    [[maybe_unused]] unsigned length) __asm__("_ZN15CCanLandWindRzc12DealBaseInfoEPh");
+extern "C" void packet_CCanPsaWc_DealDoorInfo(
+    uintptr_t self, uint8_t* payload,
+    [[maybe_unused]] unsigned length) __asm__("_ZN9CCanPsaWc12DealDoorInfoEPh");
+extern "C" void packet_CCanMzdWc_DealDoorInfo(
+    uintptr_t self, uint8_t* payload,
+    [[maybe_unused]] unsigned length) __asm__("_ZN9CCanMzdWc12DealDoorInfoEPh");
+extern "C" void packet_CCanBenzWc_DealDoorInfo(
+    uintptr_t self, uint8_t* payload,
+    [[maybe_unused]] unsigned length) __asm__("_ZN10CCanBenzWc12DealDoorInfoEPh");
+extern "C" void packet_CCanB502016Wc_DealDoorInfo(
+    uintptr_t self, uint8_t* payload,
+    [[maybe_unused]] unsigned length) __asm__("_ZN13CCanB502016Wc12DealDoorInfoEPh");
+extern "C" void packet_CCanX802017Wc_DealDoorInfo(
+    uintptr_t self, uint8_t* payload,
+    [[maybe_unused]] unsigned length) __asm__("_ZN13CCanX802017Wc12DealDoorInfoEPh");
+extern "C" void packet_CCanZtDmX5Wc_DealDoorInfo(
+    uintptr_t self, uint8_t* payload,
+    [[maybe_unused]] unsigned length) __asm__("_ZN12CCanZtDmX5Wc12DealDoorInfoEPh");
+extern "C" void packet_CCanJeepWc_DealDoorInfo(
+    uintptr_t self, uint8_t* payload,
+    [[maybe_unused]] unsigned length) __asm__("_ZN10CCanJeepWc12DealDoorInfoEPh");
+extern "C" void packet_CCanElysionWc_DealDoorInfo(
+    uintptr_t self, uint8_t* payload,
+    [[maybe_unused]] unsigned length) __asm__("_ZN13CCanElysionWc12DealDoorInfoEPh");
+extern "C" void packet_CCanHondaOldSysWc_DealDoorInfo(
+    uintptr_t self, uint8_t* payload,
+    [[maybe_unused]] unsigned length) __asm__("_ZN17CCanHondaOldSysWc12DealDoorInfoEPh");
+extern "C" void packet_CCanCcH6Wc_DealDoorInfo(
+    uintptr_t self, uint8_t* payload,
+    [[maybe_unused]] unsigned length) __asm__("_ZN10CCanCcH6Wc12DealDoorInfoEPh");
+extern "C" void packet_CCanChryslerCompassWc_DealDoorInfo(
+    uintptr_t self, uint8_t* payload,
+    [[maybe_unused]] unsigned length) __asm__("_ZN21CCanChryslerCompassWc12DealDoorInfoEPh");
+extern "C" void packet_CCanCcH2Wc_DealDoorInfo(
+    uintptr_t self, uint8_t* payload,
+    [[maybe_unused]] unsigned length) __asm__("_ZN10CCanCcH2Wc12DealDoorInfoEPh");
+extern "C" void
+packet_CCanVolvoLz_DealEPS(uintptr_t self, uint8_t* payload,
+                           [[maybe_unused]] unsigned length) __asm__("_ZN11CCanVolvoLz7DealEPSEPh");
+extern "C" void packet_CCanHmV70Wc_DealDoorInfo(
+    uintptr_t self, uint8_t* payload,
+    [[maybe_unused]] unsigned length) __asm__("_ZN11CCanHmV70Wc12DealDoorInfoEPh");
+extern "C" void packet_CCanHmFmlWc_DealDoorInfo(
+    uintptr_t self, uint8_t* payload,
+    [[maybe_unused]] unsigned length) __asm__("_ZN11CCanHmFmlWc12DealDoorInfoEPh");
+extern "C" void packet_CCanSailRwMgWc_DealDoorInfo(
+    uintptr_t self, uint8_t* payload,
+    [[maybe_unused]] unsigned length) __asm__("_ZN14CCanSailRwMgWc12DealDoorInfoEPh");
+extern "C" void packet_CCanBydWc_DealDoorInfo(
+    uintptr_t self, uint8_t* payload,
+    [[maybe_unused]] unsigned length) __asm__("_ZN9CCanBydWc12DealDoorInfoEPh");
+extern "C" void packet_CCanCheryWc_DealDoorInfo(
+    uintptr_t self, uint8_t* payload,
+    [[maybe_unused]] unsigned length) __asm__("_ZN11CCanCheryWc12DealDoorInfoEPh");
+extern "C" void packet_CCanBaoJunWc_DealDoorInfo(
+    uintptr_t self, uint8_t* payload,
+    [[maybe_unused]] unsigned length) __asm__("_ZN12CCanBaoJunWc12DealDoorInfoEPh");
+extern "C" void packet_CCanHondaAccord7Cyt_DealBaseInfo(
+    uintptr_t self, uint8_t* payload,
+    [[maybe_unused]] unsigned length) __asm__("_ZN19CCanHondaAccord7Cyt12DealBaseInfoEPh");
+extern "C" void packet_CCanHondaAccord7Cyt_DealEPS(
+    uintptr_t self, uint8_t* payload,
+    [[maybe_unused]] unsigned length) __asm__("_ZN19CCanHondaAccord7Cyt7DealEPSEPh");
+extern "C" void packet_CCanSciDst_DealBaseInfo(
+    uintptr_t self, uint8_t* payload,
+    [[maybe_unused]] unsigned length) __asm__("_ZN10CCanSciDst12DealBaseInfoEPh");
+extern "C" void
+packet_CCanSciDst_DealEPS(uintptr_t self, uint8_t* payload,
+                          [[maybe_unused]] unsigned length) __asm__("_ZN10CCanSciDst7DealEPSEPh");
+extern "C" void
+packet_CCanSciLz_DealEPS(uintptr_t self, uint8_t* payload,
+                         [[maybe_unused]] unsigned length) __asm__("_ZN9CCanSciLz7DealEPSEPh");
+extern "C" void packet_CCanLexusLz_DealBaseInfo(
+    uintptr_t self, uint8_t* payload,
+    [[maybe_unused]] unsigned length) __asm__("_ZN11CCanLexusLz12DealBaseInfoEPh");
+extern "C" void
+packet_CCanLexusLz_DealEPS(uintptr_t self, uint8_t* payload,
+                           [[maybe_unused]] unsigned length) __asm__("_ZN11CCanLexusLz7DealEPSEPh");
+extern "C" void packet_CCanLexus_ZMYT_DealEPS(
+    uintptr_t self, uint8_t* payload,
+    [[maybe_unused]] unsigned length) __asm__("_ZN14CCanLexus_ZMYT7DealEPSEPh");
+extern "C" void packet_CCanObdBnr_DealBaseInfo(
+    uintptr_t self, uint8_t* payload,
+    [[maybe_unused]] unsigned length) __asm__("_ZN10CCanObdBnr12DealBaseInfoEPh");
+extern "C" void packet_CCanObdBnr_DealCarInfo(
+    uintptr_t self, uint8_t* payload,
+    [[maybe_unused]] unsigned length) __asm__("_ZN10CCanObdBnr11DealCarInfoEPh");
+extern "C" void
+packet_CCanObdBnr_DealEPS(uintptr_t self, uint8_t* payload,
+                          [[maybe_unused]] unsigned length) __asm__("_ZN10CCanObdBnr7DealEPSEPh");
+extern "C" void packet_CCanNissanRzc_DealBaseInfo(
+    uintptr_t self, uint8_t* payload,
+    [[maybe_unused]] unsigned length) __asm__("_ZN13CCanNissanRzc12DealBaseInfoEPh");
+extern "C" void packet_CCanNissanRzc_DealEPS(
+    uintptr_t self, uint8_t* payload,
+    [[maybe_unused]] unsigned length) __asm__("_ZN13CCanNissanRzc7DealEPSEPh");
+extern "C" void packet_CCanBydS6Sr_DealBaseInfo(
+    uintptr_t self, uint8_t* payload,
+    [[maybe_unused]] unsigned length) __asm__("_ZN11CCanBydS6Sr12DealBaseInfoEPh");
+extern "C" void
+packet_CCanBydS6Sr_DealEPS(uintptr_t self, uint8_t* payload,
+                           [[maybe_unused]] unsigned length) __asm__("_ZN11CCanBydS6Sr7DealEPSEPh");
+extern "C" void packet_CCanSenovaOd_DealBaseInfo(
+    uintptr_t self, uint8_t* payload,
+    [[maybe_unused]] unsigned length) __asm__("_ZN12CCanSenovaOd12DealBaseInfoEPh");
+extern "C" void packet_CCanSenovaOd_DealEPS(
+    uintptr_t self, uint8_t* payload,
+    [[maybe_unused]] unsigned length) __asm__("_ZN12CCanSenovaOd7DealEPSEPh");
+extern "C" void
+packet_CCanX80Rzc_DealEPS(uintptr_t self, uint8_t* payload,
+                          [[maybe_unused]] unsigned length) __asm__("_ZN10CCanX80Rzc7DealEPSEPh");
+extern "C" void packet_CCanBenzSmartOd_DealBaseInfo(
+    uintptr_t self, uint8_t* payload,
+    [[maybe_unused]] unsigned length) __asm__("_ZN15CCanBenzSmartOd12DealBaseInfoEPh");
+extern "C" void packet_CCanBenzSmartOd_DealEPS(
+    uintptr_t self, uint8_t* payload,
+    [[maybe_unused]] unsigned length) __asm__("_ZN15CCanBenzSmartOd7DealEPSEPh");
+extern "C" void packet_CCanJiangling_Myx_DealBaseInfo(
+    uintptr_t self, uint8_t* payload,
+    [[maybe_unused]] unsigned length) __asm__("_ZN17CCanJiangling_Myx12DealBaseInfoEPh");
+extern "C" void packet_CCanJiangling_Myx_DealEPS(
+    uintptr_t self, uint8_t* payload,
+    [[maybe_unused]] unsigned length) __asm__("_ZN17CCanJiangling_Myx7DealEPSEPh");
+extern "C" void packet_CCanTeanaOldDj_DealBaseInfo(
+    uintptr_t self, uint8_t* payload,
+    [[maybe_unused]] unsigned length) __asm__("_ZN14CCanTeanaOldDj12DealBaseInfoEPh");
+extern "C" void packet_CCanHanTang_ElectCar_DealBaseInfo(
+    uintptr_t self, uint8_t* payload,
+    [[maybe_unused]] unsigned length) __asm__("_ZN20CCanHanTang_ElectCar12DealBaseInfoEPh");
+extern "C" void
+packet_CCanBencRzc_DealEPS(uintptr_t self, uint8_t* payload,
+                           [[maybe_unused]] unsigned length) __asm__("_ZN11CCanBencRzc7DealEPSEPh");
+extern "C" void packet_CCanChanAWc_DealDoorInfo(
+    uintptr_t self, uint8_t* payload,
+    [[maybe_unused]] unsigned length) __asm__("_ZN11CCanChanAWc12DealDoorInfoEPh");
+extern "C" void packet_CCanDffg_Od_DealBaseInfo(
+    uintptr_t self, uint8_t* payload,
+    [[maybe_unused]] unsigned length) __asm__("_ZN11CCanDffg_Od12DealBaseInfoEPh");
+extern "C" void
+packet_CCanDffg_Od_DealEPS(uintptr_t self, uint8_t* payload,
+                           [[maybe_unused]] unsigned length) __asm__("_ZN11CCanDffg_Od7DealEPSEPh");
+extern "C" void packet_CCanRenaultWc_DealDoorInfo(
+    uintptr_t self, uint8_t* payload,
+    [[maybe_unused]] unsigned length) __asm__("_ZN13CCanRenaultWc12DealDoorInfoEPh");
+extern "C" void packet_CCanLuxgen_Od_DealBaseInfo(
+    uintptr_t self, uint8_t* payload,
+    [[maybe_unused]] unsigned length) __asm__("_ZN13CCanLuxgen_Od12DealBaseInfoEPh");
+extern "C" void packet_CCanLuxgen_Od_DealEPS(
+    uintptr_t self, uint8_t* payload,
+    [[maybe_unused]] unsigned length) __asm__("_ZN13CCanLuxgen_Od7DealEPSEPh");
+extern "C" void packet_CCanVenuciaM50fWc_DealDoorInfo(
+    uintptr_t self, uint8_t* payload,
+    [[maybe_unused]] unsigned length) __asm__("_ZN17CCanVenuciaM50fWc12DealDoorInfoEPh");
+extern "C" void packet_CCanChanACx70Wc_DealDoorInfo(
+    uintptr_t self, uint8_t* payload,
+    [[maybe_unused]] unsigned length) __asm__("_ZN15CCanChanACx70Wc12DealDoorInfoEPh");
+extern "C" void packet_CCanPorsCheLz_DealEPS(
+    uintptr_t self, uint8_t* payload,
+    [[maybe_unused]] unsigned length) __asm__("_ZN13CCanPorsCheLz7DealEPSEPh");
+extern "C" void packet_CCan_SGMW_Wc_DealDoorInfo(
+    uintptr_t self, uint8_t* payload,
+    [[maybe_unused]] unsigned length) __asm__("_ZN12CCan_SGMW_Wc12DealDoorInfoEPh");
+extern "C" void packet_CCanZHWc_DealDoorInfo(
+    uintptr_t self, uint8_t* payload,
+    [[maybe_unused]] unsigned length) __asm__("_ZN8CCanZHWc12DealDoorInfoEPh");
+extern "C" void packet_CCanChryslerOneHc_DealEPS(
+    uintptr_t self, uint8_t* payload,
+    [[maybe_unused]] unsigned length) __asm__("_ZN17CCanChryslerOneHc7DealEPSEPh");
+extern "C" void packet_CCanChryslerOneHc_DealBaseInfo(
+    uintptr_t self, uint8_t* payload,
+    [[maybe_unused]] unsigned length) __asm__("_ZN17CCanChryslerOneHc12DealBaseInfoEPh");
+extern "C" void packet_CCanNissanRich6Wc_DealCarInfo(
+    uintptr_t self, uint8_t* payload,
+    [[maybe_unused]] unsigned length) __asm__("_ZN17CCanNissanRich6Wc11DealCarInfoEPh");
+extern "C" void packet_CCanNissanRich6Wc_DealDoorInfo(
+    uintptr_t self, uint8_t* payload,
+    [[maybe_unused]] unsigned length) __asm__("_ZN17CCanNissanRich6Wc12DealDoorInfoEPh");
+extern "C" void packet_CCanSeDx7Rzc_DealBaseInfo(
+    uintptr_t self, uint8_t* payload,
+    [[maybe_unused]] unsigned length) __asm__("_ZN12CCanSeDx7Rzc12DealBaseInfoEPh");
+extern "C" void packet_CCanSeDx7Rzc_DealEPS(
+    uintptr_t self, uint8_t* payload,
+    [[maybe_unused]] unsigned length) __asm__("_ZN12CCanSeDx7Rzc7DealEPSEPh");
+extern "C" void packet_CCanGmCaptivaOd_DealBaseInfo(
+    uintptr_t self, uint8_t* payload,
+    [[maybe_unused]] unsigned length) __asm__("_ZN15CCanGmCaptivaOd12DealBaseInfoEPh");
+extern "C" void packet_CCanVolvoXfy_DealBaseInfo(
+    uintptr_t self, uint8_t* payload,
+    [[maybe_unused]] unsigned length) __asm__("_ZN12CCanVolvoXfy12DealBaseInfoEPh");
+extern "C" void packet_CCanVolvoXfy_DealEPS(
+    uintptr_t self, uint8_t* payload,
+    [[maybe_unused]] unsigned length) __asm__("_ZN12CCanVolvoXfy7DealEPSEPh");
+extern "C" void packet_CCanCcHfDj_DealBaseInfo(
+    uintptr_t self, uint8_t* payload,
+    [[maybe_unused]] unsigned length) __asm__("_ZN10CCanCcHfDj12DealBaseInfoEPh");
+extern "C" void
+packet_CCanCcHfDj_DealEPS(uintptr_t self, uint8_t* payload,
+                          [[maybe_unused]] unsigned length) __asm__("_ZN10CCanCcHfDj7DealEPSEPh");
+extern "C" void packet_CCanBYDS6S7_DealBaseInfo(
+    uintptr_t self, uint8_t* payload,
+    [[maybe_unused]] unsigned length) __asm__("_ZN11CCanBYDS6S712DealBaseInfoEPh");
+extern "C" void
+packet_CCanBYDS6S7_DealEPS(uintptr_t self, uint8_t* payload,
+                           [[maybe_unused]] unsigned length) __asm__("_ZN11CCanBYDS6S77DealEPSEPh");
+extern "C" void packet_CCanFordEdgeXfy_DealBaseInfo(
+    uintptr_t self, uint8_t* payload,
+    [[maybe_unused]] unsigned length) __asm__("_ZN15CCanFordEdgeXfy12DealBaseInfoEPh");
+extern "C" void packet_CCanFordEdgeXfy_DealEPS(
+    uintptr_t self, uint8_t* payload,
+    [[maybe_unused]] unsigned length) __asm__("_ZN15CCanFordEdgeXfy7DealEPSEPh");
+extern "C" void packet_CCanRenaulKoleosXfy_DealBaseInfo(
+    uintptr_t self, uint8_t* payload,
+    [[maybe_unused]] unsigned length) __asm__("_ZN19CCanRenaulKoleosXfy12DealBaseInfoEPh");
+extern "C" void packet_CCanRenaulKoleosXfy_DealEPS(
+    uintptr_t self, uint8_t* payload,
+    [[maybe_unused]] unsigned length) __asm__("_ZN19CCanRenaulKoleosXfy7DealEPSEPh");
+extern "C" void packet_CCanNissanXfy_DealBaseInfo(
+    uintptr_t self, uint8_t* payload,
+    [[maybe_unused]] unsigned length) __asm__("_ZN13CCanNissanXfy12DealBaseInfoEPh");
+extern "C" void packet_CCanNissanXfy_DealEPS(
+    uintptr_t self, uint8_t* payload,
+    [[maybe_unused]] unsigned length) __asm__("_ZN13CCanNissanXfy7DealEPSEPh");
+extern "C" void packet_CCanSitechDevCw_DealDoorInfo(
+    uintptr_t self, uint8_t* payload,
+    [[maybe_unused]] unsigned length) __asm__("_ZN15CCanSitechDevCw12DealDoorInfoEPh");
+extern "C" void packet_CCanSitechDevCw_DealEPS(
+    uintptr_t self, uint8_t* payload,
+    [[maybe_unused]] unsigned length) __asm__("_ZN15CCanSitechDevCw7DealEPSEPh");
+extern "C" void packet_CCanBydM6Dj_DealBaseInfo(
+    uintptr_t self, uint8_t* payload,
+    [[maybe_unused]] unsigned length) __asm__("_ZN11CCanBydM6Dj12DealBaseInfoEPh");
+extern "C" void
+packet_CCanBydM6Dj_DealEPS(uintptr_t self, uint8_t* payload,
+                           [[maybe_unused]] unsigned length) __asm__("_ZN11CCanBydM6Dj7DealEPSEPh");
+extern "C" void packet_CCanFordMondeoXfy_DealBaseInfo(
+    uintptr_t self, uint8_t* payload,
+    [[maybe_unused]] unsigned length) __asm__("_ZN17CCanFordMondeoXfy12DealBaseInfoEPh");
+extern "C" void packet_CCanChryslerTxb_DealBaseInfo(
+    uintptr_t self, uint8_t* payload,
+    [[maybe_unused]] unsigned length) __asm__("_ZN15CCanChryslerTxb12DealBaseInfoEPh");
+extern "C" void packet_CCanChryslerTxb_DealEPS(
+    uintptr_t self, uint8_t* payload,
+    [[maybe_unused]] unsigned length) __asm__("_ZN15CCanChryslerTxb7DealEPSEPh");
+extern "C" void packet_CCanGM_Rzc_DealBaseInfo(
+    uintptr_t self, uint8_t* payload,
+    [[maybe_unused]] unsigned length) __asm__("_ZN10CCanGM_Rzc12DealBaseInfoEPh");
+extern "C" void
+packet_CCanGM_Rzc_DealEPS(uintptr_t self, uint8_t* payload,
+                          [[maybe_unused]] unsigned length) __asm__("_ZN10CCanGM_Rzc7DealEPSEPh");
+extern "C" void
+packet_CCanBydS_Od_DealEPS(uintptr_t self, uint8_t* payload,
+                           [[maybe_unused]] unsigned length) __asm__("_ZN11CCanBydS_Od7DealEPSEPh");
+extern "C" void packet_CCanMgZsWc_DealDoorInfo(
+    uintptr_t self, uint8_t* payload,
+    [[maybe_unused]] unsigned length) __asm__("_ZN10CCanMgZsWc12DealDoorInfoEPh");
+extern "C" void packet_CCanFordEscortLy_DealBaseInfo(
+    uintptr_t self, uint8_t* payload,
+    [[maybe_unused]] unsigned length) __asm__("_ZN16CCanFordEscortLy12DealBaseInfoEPh");
+extern "C" void packet_CCanFordEscortLy_DealEPS(
+    uintptr_t self, uint8_t* payload,
+    [[maybe_unused]] unsigned length) __asm__("_ZN16CCanFordEscortLy7DealEPSEPh");
+extern "C" void packet_CCanFlatRzc_DealBaseInfo(
+    uintptr_t self, uint8_t* payload,
+    [[maybe_unused]] unsigned length) __asm__("_ZN11CCanFlatRzc12DealBaseInfoEPh");
+extern "C" void packet_CCanFlatRzc_DealOutTemp(
+    uintptr_t self, uint8_t* payload,
+    [[maybe_unused]] unsigned length) __asm__("_ZN11CCanFlatRzc11DealOutTempEPh");
+extern "C" void
+packet_CCanFlatRzc_DealEPS(uintptr_t self, uint8_t* payload,
+                           [[maybe_unused]] unsigned length) __asm__("_ZN11CCanFlatRzc7DealEPSEPh");
+extern "C" void packet_CCanChanACos1Wc_DealDoorInfo(
+    uintptr_t self, uint8_t* payload,
+    [[maybe_unused]] unsigned length) __asm__("_ZN15CCanChanACos1Wc12DealDoorInfoEPh");
+extern "C" void packet_CCanMZD3_Cx4_Bnr_DealBaseInfo(
+    uintptr_t self, uint8_t* payload,
+    [[maybe_unused]] unsigned length) __asm__("_ZN16CCanMZD3_Cx4_Bnr12DealBaseInfoEPh");
+extern "C" void packet_CCanMZD3_Cx4_Bnr_DealEPS(
+    uintptr_t self, uint8_t* payload,
+    [[maybe_unused]] unsigned length) __asm__("_ZN16CCanMZD3_Cx4_Bnr7DealEPSEPh");
+extern "C" void packet_CCanVolvoXc60Lz_DealBaseInfo(
+    uintptr_t self, uint8_t* payload,
+    [[maybe_unused]] unsigned length) __asm__("_ZN15CCanVolvoXc60Lz12DealBaseInfoEPh");
+extern "C" void packet_CCanVolvoXc60Lz_DealEPS(
+    uintptr_t self, uint8_t* payload,
+    [[maybe_unused]] unsigned length) __asm__("_ZN15CCanVolvoXc60Lz7DealEPSEPh");
+extern "C" void packet_CCanDfJyX5Wc_DealDoorInfo(
+    uintptr_t self, uint8_t* payload,
+    [[maybe_unused]] unsigned length) __asm__("_ZN12CCanDfJyX5Wc12DealDoorInfoEPh");
+extern "C" void
+packet_CCanBlsuOd_DealEPS(uintptr_t self, uint8_t* payload,
+                          [[maybe_unused]] unsigned length) __asm__("_ZN10CCanBlsuOd7DealEPSEPh");
+extern "C" void packet_CCanBlsuOd_DealBaseInfo(
+    uintptr_t self, uint8_t* payload,
+    [[maybe_unused]] unsigned length) __asm__("_ZN10CCanBlsuOd12DealBaseInfoEPh");
+extern "C" void packet_CCanMZD_Rzc_DealBaseInfo(
+    uintptr_t self, uint8_t* payload,
+    [[maybe_unused]] unsigned length) __asm__("_ZN11CCanMZD_Rzc12DealBaseInfoEPh");
+extern "C" void
+packet_CCanMZD_Rzc_DealEPS(uintptr_t self, uint8_t* payload,
+                           [[maybe_unused]] unsigned length) __asm__("_ZN11CCanMZD_Rzc7DealEPSEPh");
+extern "C" void packet_CCanFengshenAX7_Od_DealOutTemp(
+    uintptr_t self, uint8_t* payload,
+    [[maybe_unused]] unsigned length) __asm__("_ZN18CCanFengshenAX7_Od11DealOutTempEPh");
+extern "C" void packet_CCanFengshenAX7_Od_DealEPS(
+    uintptr_t self, uint8_t* payload,
+    [[maybe_unused]] unsigned length) __asm__("_ZN18CCanFengshenAX7_Od7DealEPSEPh");
+extern "C" void packet_CCanFengshenAX7_Od_DealBaseInfo(
+    uintptr_t self, uint8_t* payload,
+    [[maybe_unused]] unsigned length) __asm__("_ZN18CCanFengshenAX7_Od12DealBaseInfoEPh");
+extern "C" void packet_CCanBydRsw_DealBaseInfo(
+    uintptr_t self, uint8_t* payload,
+    [[maybe_unused]] unsigned length) __asm__("_ZN10CCanBydRsw12DealBaseInfoEPh");
+extern "C" void
+packet_CCanBydRsw_DealEPS(uintptr_t self, uint8_t* payload,
+                          [[maybe_unused]] unsigned length) __asm__("_ZN10CCanBydRsw7DealEPSEPh");
+extern "C" void packet_CCanBydRsw_DealOutTemp(
+    uintptr_t self, uint8_t* payload,
+    [[maybe_unused]] unsigned length) __asm__("_ZN10CCanBydRsw11DealOutTempEPh");
+extern "C" void
+packet_CCanChanAOd_DealEPS(uintptr_t self, uint8_t* payload,
+                           [[maybe_unused]] unsigned length) __asm__("_ZN11CCanChanAOd7DealEPSEPh");
+extern "C" void packet_CCanAccord8_Xbs_DealBaseInfo(
+    uintptr_t self, uint8_t* payload,
+    [[maybe_unused]] unsigned length) __asm__("_ZN15CCanAccord8_Xbs12DealBaseInfoEPh");
+extern "C" void packet_CCanAccord8_Xbs_DealEPS(
+    uintptr_t self, uint8_t* payload,
+    [[maybe_unused]] unsigned length) __asm__("_ZN15CCanAccord8_Xbs7DealEPSEPh");
+extern "C" void packet_CCanOldFiestaWc_DealDoorInfo(
+    uintptr_t self, uint8_t* payload,
+    [[maybe_unused]] unsigned length) __asm__("_ZN15CCanOldFiestaWc12DealDoorInfoEPh");
+extern "C" void packet_CCanFiatAllWc_DealDoorInfo(
+    uintptr_t self, uint8_t* payload,
+    [[maybe_unused]] unsigned length) __asm__("_ZN13CCanFiatAllWc12DealDoorInfoEPh");
+extern "C" void packet_CCanToyotaDj_DealBaseInfo(
+    uintptr_t self, uint8_t* payload,
+    [[maybe_unused]] unsigned length) __asm__("_ZN12CCanToyotaDj12DealBaseInfoEPh");
+extern "C" void packet_CCanToyotaDj_DealEPS(
+    uintptr_t self, uint8_t* payload,
+    [[maybe_unused]] unsigned length) __asm__("_ZN12CCanToyotaDj7DealEPSEPh");
+extern "C" void packet_CCanTaTaWc_DealDoorInfo(
+    uintptr_t self, uint8_t* payload,
+    [[maybe_unused]] unsigned length) __asm__("_ZN10CCanTaTaWc12DealDoorInfoEPh");
+extern "C" void packet_CCanMahindraWc_DealDoorInfo(
+    uintptr_t self, uint8_t* payload,
+    [[maybe_unused]] unsigned length) __asm__("_ZN14CCanMahindraWc12DealDoorInfoEPh");
+extern "C" void packet_CCanBMW_LZ_DealBaseInfo(
+    uintptr_t self, uint8_t* payload,
+    [[maybe_unused]] unsigned length) __asm__("_ZN10CCanBMW_LZ12DealBaseInfoEPh");
+extern "C" void packet_CCanLandWind_OD_DealBaseInfo(
+    uintptr_t self, uint8_t* payload,
+    [[maybe_unused]] unsigned length) __asm__("_ZN15CCanLandWind_OD12DealBaseInfoEPh");
+extern "C" void packet_CCanLandWind_OD_DealEPS(
+    uintptr_t self, uint8_t* payload,
+    [[maybe_unused]] unsigned length) __asm__("_ZN15CCanLandWind_OD7DealEPSEPh");
+extern "C" void packet_CCanLexusH_ZMYT_DealBaseInfo(
+    uintptr_t self, uint8_t* payload,
+    [[maybe_unused]] unsigned length) __asm__("_ZN15CCanLexusH_ZMYT12DealBaseInfoEPh");
+extern "C" void packet_CCanLexusH_ZMYT_DealEPS(
+    uintptr_t self, uint8_t* payload,
+    [[maybe_unused]] unsigned length) __asm__("_ZN15CCanLexusH_ZMYT7DealEPSEPh");
+extern "C" void packet_CCanAccord_Bnr_DealBaseInfo(
+    uintptr_t self, uint8_t* payload,
+    [[maybe_unused]] unsigned length) __asm__("_ZN14CCanAccord_Bnr12DealBaseInfoEPh");
+extern "C" void packet_CCanAccord_Bnr_DealEPS(
+    uintptr_t self, uint8_t* payload,
+    [[maybe_unused]] unsigned length) __asm__("_ZN14CCanAccord_Bnr7DealEPSEPh");
+extern "C" void packet_CCanAlfaRomeo_DealBaseInfo(
+    uintptr_t self, uint8_t* payload,
+    [[maybe_unused]] unsigned length) __asm__("_ZN13CCanAlfaRomeo12DealBaseInfoEPh");
+extern "C" void
+packet_CCanB30T3_DealEPS(uintptr_t self, uint8_t* payload,
+                         [[maybe_unused]] unsigned length) __asm__("_ZN9CCanB30T37DealEPSEPh");
+extern "C" void packet_CCanHondaDARzc_DealCarInfo(
+    uintptr_t self, uint8_t* payload,
+    [[maybe_unused]] unsigned length) __asm__("_ZN14CCanHondaDARzc11DealCarInfoEPhh");
+extern "C" void packet_CCanHondaDARzc_DealBaseInfo(
+    uintptr_t self, uint8_t* payload,
+    [[maybe_unused]] unsigned length) __asm__("_ZN14CCanHondaDARzc12DealBaseInfoEPh");
+extern "C" void packet_CCanFordDj_DealBaseInfo(
+    uintptr_t self, uint8_t* payload,
+    [[maybe_unused]] unsigned length) __asm__("_ZN10CCanFordDj12DealBaseInfoEPh");
+extern "C" void
+packet_CCanFordDj_DealEPS(uintptr_t self, uint8_t* payload,
+                          [[maybe_unused]] unsigned length) __asm__("_ZN10CCanFordDj7DealEPSEPh");
+extern "C" void
+packet_CCanB70_DJ_DealEPS(uintptr_t self, uint8_t* payload,
+                          [[maybe_unused]] unsigned length) __asm__("_ZN10CCanB70_DJ7DealEPSEPh");
+extern "C" void packet_CCanB70_DJ_DealBaseInfo(
+    uintptr_t self, uint8_t* payload,
+    [[maybe_unused]] unsigned length) __asm__("_ZN10CCanB70_DJ12DealBaseInfoEPh");
+extern "C" void packet_CCanTeanaOldXc_DealBaseInfo(
+    uintptr_t self, uint8_t* payload,
+    [[maybe_unused]] unsigned length) __asm__("_ZN14CCanTeanaOldXc12DealBaseInfoEPh");
+extern "C" void packet_CCanTeanaOldXc_DealEPS(
+    uintptr_t self, uint8_t* payload,
+    [[maybe_unused]] unsigned length) __asm__("_ZN14CCanTeanaOldXc7DealEPSEPh");
+extern "C" void packet_CCan_Iveco_Rzc_DealBaseInfo(
+    uintptr_t self, uint8_t* payload,
+    [[maybe_unused]] unsigned length) __asm__("_ZN14CCan_Iveco_Rzc12DealBaseInfoEPh");
+extern "C" void
+packet_CCanSwmRzc_DealEPS(uintptr_t self, uint8_t* payload,
+                          [[maybe_unused]] unsigned length) __asm__("_ZN10CCanSwmRzc7DealEPSEPh");
+extern "C" void packet_CCanSwmRzc_DealBaseInfo(
+    uintptr_t self, uint8_t* payload,
+    [[maybe_unused]] unsigned length) __asm__("_ZN10CCanSwmRzc12DealBaseInfoEPh");
+extern "C" void packet_CCanPsaScrRzc_DealEPS(
+    uintptr_t self, uint8_t* payload,
+    [[maybe_unused]] unsigned length) __asm__("_ZN13CCanPsaScrRzc7DealEPSEPh");
+extern "C" void packet_CCanSubuarXp_DealBaseInfo(
+    uintptr_t self, uint8_t* payload,
+    [[maybe_unused]] unsigned length) __asm__("_ZN12CCanSubuarXp12DealBaseInfoEPh");
+extern "C" void packet_CCanSubuarXp_DealEPS(
+    uintptr_t self, uint8_t* payload,
+    [[maybe_unused]] unsigned length) __asm__("_ZN12CCanSubuarXp7DealEPSEPh");
+extern "C" void packet_CCanLandRoverZmyt_DealBaseInfo(
+    uintptr_t self, uint8_t* payload,
+    [[maybe_unused]] unsigned length) __asm__("_ZN17CCanLandRoverZmyt12DealBaseInfoEPh");
+extern "C" void packet_CCanLandRoverZmyt_DealEPS(
+    uintptr_t self, uint8_t* payload,
+    [[maybe_unused]] unsigned length) __asm__("_ZN17CCanLandRoverZmyt7DealEPSEPh");
+extern "C" void
+packet_CCanIsuzuXp_DealEPS(uintptr_t self, uint8_t* payload,
+                           [[maybe_unused]] unsigned length) __asm__("_ZN11CCanIsuzuXp7DealEPSEPh");
+extern "C" void packet_CCanIsuzuXp_DealBaseInfo(
+    uintptr_t self, uint8_t* payload,
+    [[maybe_unused]] unsigned length) __asm__("_ZN11CCanIsuzuXp12DealBaseInfoEPh");
+extern "C" void
+packet_CCanTS_DealOutTemp(uintptr_t self, uint8_t* payload,
+                          [[maybe_unused]] unsigned length) __asm__("_ZN6CCanTS11DealOutTempEPh");
+extern "C" void
+packet_CCanTS_DealBaseInfo(uintptr_t self, uint8_t* payload,
+                           [[maybe_unused]] unsigned length) __asm__("_ZN6CCanTS12DealBaseInfoEPh");
+extern "C" void
+packet_CCanTS_DealEPS(uintptr_t self, uint8_t* payload,
+                      [[maybe_unused]] unsigned length) __asm__("_ZN6CCanTS7DealEPSEPh");
+extern "C" void packet_CCanFord_DealBaseInfo(
+    uintptr_t self, uint8_t* payload,
+    [[maybe_unused]] unsigned length) __asm__("_ZN8CCanFord12DealBaseInfoEPh");
+extern "C" void
+packet_CCanFord_DealEPS(uintptr_t self, uint8_t* payload,
+                        [[maybe_unused]] unsigned length) __asm__("_ZN8CCanFord7DealEPSEPh");
+extern "C" void packet_CCanMZD3_Cx4_DealBaseInfo(
+    uintptr_t self, uint8_t* payload,
+    [[maybe_unused]] unsigned length) __asm__("_ZN12CCanMZD3_Cx412DealBaseInfoEPh");
+extern "C" void packet_CCanMZD3_Cx4_DealEPS(
+    uintptr_t self, uint8_t* payload,
+    [[maybe_unused]] unsigned length) __asm__("_ZN12CCanMZD3_Cx47DealEPSEPh");
+extern "C" void packet_CCanDffg_DealBaseInfo(
+    uintptr_t self, uint8_t* payload,
+    [[maybe_unused]] unsigned length) __asm__("_ZN8CCanDffg12DealBaseInfoEPh");
+extern "C" void packet_CCanDffg_DealCarInfo(
+    uintptr_t self, uint8_t* payload,
+    [[maybe_unused]] unsigned length) __asm__("_ZN8CCanDffg11DealCarInfoEPh");
+extern "C" void
+packet_CCanDffg_DealEPS(uintptr_t self, uint8_t* payload,
+                        [[maybe_unused]] unsigned length) __asm__("_ZN8CCanDffg7DealEPSEPh");
+extern "C" void packet_CCanB50_2016_DealEPS(
+    uintptr_t self, uint8_t* payload,
+    [[maybe_unused]] unsigned length) __asm__("_ZN12CCanB50_20167DealEPSEPh");
+extern "C" void
+packet_CCanAudiRzc_DealEPS(uintptr_t self, uint8_t* payload,
+                           [[maybe_unused]] unsigned length) __asm__("_ZN11CCanAudiRzc7DealEPSEPh");
+extern "C" void packet_CCanGmExcelleWc_DealCarInfo(
+    uintptr_t self, uint8_t* payload,
+    [[maybe_unused]] unsigned length) __asm__("_ZN15CCanGmExcelleWc11DealCarInfoEPh");
+extern "C" void packet_CCanAudiWithCd_Lz_DealEPS(
+    uintptr_t self, uint8_t* payload,
+    [[maybe_unused]] unsigned length) __asm__("_ZN17CCanAudiWithCd_Lz7DealEPSEPh");
+extern "C" void packet_CCanT3Fl_DealOutTemp(
+    uintptr_t self, uint8_t* payload,
+    [[maybe_unused]] unsigned length) __asm__("_ZN8CCanT3Fl11DealOutTempEPh");
+extern "C" void packet_CCanGmEnclaveWc_DealCarInfo(
+    uintptr_t self, uint8_t* payload,
+    [[maybe_unused]] unsigned length) __asm__("_ZN15CCanGmEnclaveWc11DealCarInfoEPh");
+extern "C" void packet_CCanCheryTiggoXp_DealBaseInfo(
+    uintptr_t self, uint8_t* payload,
+    [[maybe_unused]] unsigned length) __asm__("_ZN16CCanCheryTiggoXp12DealBaseInfoEPh");
+extern "C" void packet_CCanCheryTiggoXp_DealEPS(
+    uintptr_t self, uint8_t* payload,
+    [[maybe_unused]] unsigned length) __asm__("_ZN16CCanCheryTiggoXp7DealEPSEPh");
+extern "C" void packet_CCanAudiWithCdXbs_DealEPS(
+    uintptr_t self, uint8_t* payload,
+    [[maybe_unused]] unsigned length) __asm__("_ZN17CCanAudiWithCdXbs7DealEPSEPh");
+extern "C" void packet_CCanMitSubishiOutLanderWc_DealDoorInfo(
+    uintptr_t self, uint8_t* payload,
+    [[maybe_unused]] unsigned length) __asm__("_ZN25CCanMitSubishiOutLanderWc12DealDoorInfoEPh");
+extern "C" void packet_CCanMitSubishiOutLanderWc_DealCarInfo(
+    uintptr_t self, uint8_t* payload,
+    [[maybe_unused]] unsigned length) __asm__("_ZN25CCanMitSubishiOutLanderWc11DealCarInfoEPh");
+extern "C" void packet_CCanVolvoRzc_DealBaseInfo(
+    uintptr_t self, uint8_t* payload,
+    [[maybe_unused]] unsigned length) __asm__("_ZN12CCanVolvoRzc12DealBaseInfoEPh");
+extern "C" void packet_CCanOpelAntaraOd_DealBaseInfo(
+    uintptr_t self, uint8_t* payload,
+    [[maybe_unused]] unsigned length) __asm__("_ZN16CCanOpelAntaraOd12DealBaseInfoEPh");
+extern "C" void packet_CCanOpelAntaraOd_DealEPS(
+    uintptr_t self, uint8_t* payload,
+    [[maybe_unused]] unsigned length) __asm__("_ZN16CCanOpelAntaraOd7DealEPSEPh");
+extern "C" void packet_CCanAcuraOd_DealBaseInfo(
+    uintptr_t self, uint8_t* payload,
+    [[maybe_unused]] unsigned length) __asm__("_ZN11CCanAcuraOd12DealBaseInfoEPh");
+extern "C" void
+packet_CCanAcuraOd_DealEPS(uintptr_t self, uint8_t* payload,
+                           [[maybe_unused]] unsigned length) __asm__("_ZN11CCanAcuraOd7DealEPSEPh");
+extern "C" void packet_CCanSaicAllWc_DealDoorInfo(
+    uintptr_t self, uint8_t* payload,
+    [[maybe_unused]] unsigned length) __asm__("_ZN13CCanSaicAllWc12DealDoorInfoEPh");
+extern "C" void packet_CCanRenaulKoleosBaogu_DealBaseInfo(
+    uintptr_t self, uint8_t* payload,
+    [[maybe_unused]] unsigned length) __asm__("_ZN21CCanRenaulKoleosBaogu12DealBaseInfoEPh");
+extern "C" void packet_CCanRenaulKoleosBaogu_DealEPS(
+    uintptr_t self, uint8_t* payload,
+    [[maybe_unused]] unsigned length) __asm__("_ZN21CCanRenaulKoleosBaogu7DealEPSEPh");
+extern "C" void packet_CCanTaTaLz_DealBaseInfo(
+    uintptr_t self, uint8_t* payload,
+    [[maybe_unused]] unsigned length) __asm__("_ZN10CCanTaTaLz12DealBaseInfoEPh");
+extern "C" void
+packet_CCanTaTaLz_DealEPS(uintptr_t self, uint8_t* payload,
+                          [[maybe_unused]] unsigned length) __asm__("_ZN10CCanTaTaLz7DealEPSEPh");
+extern "C" void packet_CCanInfinitiWc_DealCarInfo(
+    uintptr_t self, uint8_t* payload,
+    [[maybe_unused]] unsigned length) __asm__("_ZN14CCanInfinitiWc11DealCarInfoEPh");
+extern "C" void packet_CCanSubuarRzc_DealEPS(
+    uintptr_t self, uint8_t* payload,
+    [[maybe_unused]] unsigned length) __asm__("_ZN13CCanSubuarRzc7DealEPSEPh");
+extern "C" void packet_CCanSubuarRzc_DealBaseInfo(
+    uintptr_t self, uint8_t* payload,
+    [[maybe_unused]] unsigned length) __asm__("_ZN13CCanSubuarRzc12DealBaseInfoEPh");
+extern "C" void packet_CCanMzdTs_DealBaseInfo(
+    uintptr_t self, uint8_t* payload,
+    [[maybe_unused]] unsigned length) __asm__("_ZN9CCanMzdTs12DealBaseInfoEPh");
+extern "C" void
+packet_CCanMzdTs_DealEPS(uintptr_t self, uint8_t* payload,
+                         [[maybe_unused]] unsigned length) __asm__("_ZN9CCanMzdTs7DealEPSEPh");
+extern "C" void packet_CCanSuzukiOd_DealCarInfo(
+    uintptr_t self, uint8_t* payload,
+    [[maybe_unused]] unsigned length) __asm__("_ZN12CCanSuzukiOd11DealCarInfoEPh");
+extern "C" void packet_CCanSuzukiOd_DealEPS(
+    uintptr_t self, uint8_t* payload,
+    [[maybe_unused]] unsigned length) __asm__("_ZN12CCanSuzukiOd7DealEPSEPh");
+extern "C" void packet_CCanTeanaOld5Xc_DealBaseInfo(
+    uintptr_t self, uint8_t* payload,
+    [[maybe_unused]] unsigned length) __asm__("_ZN15CCanTeanaOld5Xc12DealBaseInfoEPh");
+extern "C" void packet_CCanTeanaOld5Xc_DealEPS(
+    uintptr_t self, uint8_t* payload,
+    [[maybe_unused]] unsigned length) __asm__("_ZN15CCanTeanaOld5Xc7DealEPSEPh");
+extern "C" void packet_CCanChryslerCnbt_DealBaseInfo(
+    uintptr_t self, uint8_t* payload,
+    [[maybe_unused]] unsigned length) __asm__("_ZN16CCanChryslerCnbt12DealBaseInfoEPh");
+extern "C" void packet_CCanChryslerCnbt_DealEPS(
+    uintptr_t self, uint8_t* payload,
+    [[maybe_unused]] unsigned length) __asm__("_ZN16CCanChryslerCnbt7DealEPSEPh");
+extern "C" void packet_CCanToyotaXfy_DealBaseInfo(
+    uintptr_t self, uint8_t* payload,
+    [[maybe_unused]] unsigned length) __asm__("_ZN13CCanToyotaXfy12DealBaseInfoEPh");
+extern "C" void packet_CCanToyotaXfy_DealEPS(
+    uintptr_t self, uint8_t* payload,
+    [[maybe_unused]] unsigned length) __asm__("_ZN13CCanToyotaXfy7DealEPSEPh");
+extern "C" void packet_CCanFordXc_DealBaseInfo(
+    uintptr_t self, uint8_t* payload,
+    [[maybe_unused]] unsigned length) __asm__("_ZN10CCanFordXc12DealBaseInfoEPh");
+extern "C" void
+packet_CCanFordXc_DealEPS(uintptr_t self, uint8_t* payload,
+                          [[maybe_unused]] unsigned length) __asm__("_ZN10CCanFordXc7DealEPSEPh");
+extern "C" void packet_CCan_SGMW_Rzc_DealCarInfo(
+    uintptr_t self, uint8_t* payload,
+    [[maybe_unused]] unsigned length) __asm__("_ZN13CCan_SGMW_Rzc11DealCarInfoEPh");
+extern "C" void packet_CCanVolvoOd_DealBaseInfo(
+    uintptr_t self, uint8_t* payload,
+    [[maybe_unused]] unsigned length) __asm__("_ZN11CCanVolvoOd12DealBaseInfoEPh");
+extern "C" void
+packet_CCanVolvoOd_DealEPS(uintptr_t self, uint8_t* payload,
+                           [[maybe_unused]] unsigned length) __asm__("_ZN11CCanVolvoOd7DealEPSEPh");
+extern "C" void packet_CCanBenzVitoKx_DealBaseInfo(
+    uintptr_t self, uint8_t* payload,
+    [[maybe_unused]] unsigned length) __asm__("_ZN14CCanBenzVitoKx12DealBaseInfoEPh");
+extern "C" void packet_CCanBenzVitoKx_DealEPS(
+    uintptr_t self, uint8_t* payload,
+    [[maybe_unused]] unsigned length) __asm__("_ZN14CCanBenzVitoKx7DealEPSEPh");
+extern "C" void packet_CCanBenzVitoKx_DealCarInfo(
+    uintptr_t self, uint8_t* payload,
+    [[maybe_unused]] unsigned length) __asm__("_ZN14CCanBenzVitoKx11DealCarInfoEPh");
+extern "C" void packet_CCanPorsCheDj_DealBaseInfo(
+    uintptr_t self, uint8_t* payload,
+    [[maybe_unused]] unsigned length) __asm__("_ZN13CCanPorsCheDj12DealBaseInfoEPh");
+extern "C" void packet_CCanPorsCheDj_DealEPS(
+    uintptr_t self, uint8_t* payload,
+    [[maybe_unused]] unsigned length) __asm__("_ZN13CCanPorsCheDj7DealEPSEPh");
+extern "C" void packet_CCanVolvoWc_DealDoorInfo(
+    uintptr_t self, uint8_t* payload,
+    [[maybe_unused]] unsigned length) __asm__("_ZN11CCanVolvoWc12DealDoorInfoEPh");
+extern "C" void packet_CCanNissanBnr_DealBaseInfo(
+    uintptr_t self, uint8_t* payload,
+    [[maybe_unused]] unsigned length) __asm__("_ZN13CCanNissanBnr12DealBaseInfoEPh");
+extern "C" void packet_CCanNissanBnr_DealEPS(
+    uintptr_t self, uint8_t* payload,
+    [[maybe_unused]] unsigned length) __asm__("_ZN13CCanNissanBnr7DealEPSEPh");
+extern "C" void packet_CCanNissanQuestOd_DealBaseInfo(
+    uintptr_t self, uint8_t* payload,
+    [[maybe_unused]] unsigned length) __asm__("_ZN17CCanNissanQuestOd12DealBaseInfoEPh");
+extern "C" void packet_CCanNissanQuestOd_DealEPS(
+    uintptr_t self, uint8_t* payload,
+    [[maybe_unused]] unsigned length) __asm__("_ZN17CCanNissanQuestOd7DealEPSEPh");
+extern "C" void packet_CCanLexushLz_DealBaseInfo(
+    uintptr_t self, uint8_t* payload,
+    [[maybe_unused]] unsigned length) __asm__("_ZN12CCanLexushLz12DealBaseInfoEPh");
+extern "C" void packet_CCanLexushLz_DealEPS(
+    uintptr_t self, uint8_t* payload,
+    [[maybe_unused]] unsigned length) __asm__("_ZN12CCanLexushLz7DealEPSEPh");
+extern "C" void packet_CCanOpelWc_DealDoorInfo(
+    uintptr_t self, uint8_t* payload,
+    [[maybe_unused]] unsigned length) __asm__("_ZN10CCanOpelWc12DealDoorInfoEPh");
+extern "C" void packet_CCanNissanInfinitiLz_DealBaseInfo(
+    uintptr_t self, uint8_t* payload,
+    [[maybe_unused]] unsigned length) __asm__("_ZN20CCanNissanInfinitiLz12DealBaseInfoEPh");
+extern "C" void packet_CCanNissanInfinitiLz_DealEPS(
+    uintptr_t self, uint8_t* payload,
+    [[maybe_unused]] unsigned length) __asm__("_ZN20CCanNissanInfinitiLz7DealEPSEPh");
+extern "C" void packet_CCanWingle6_Od_DealBaseInfo(
+    uintptr_t self, uint8_t* payload,
+    [[maybe_unused]] unsigned length) __asm__("_ZN14CCanWingle6_Od12DealBaseInfoEPh");
+extern "C" void packet_CCanWingle6_Od_DealEPS(
+    uintptr_t self, uint8_t* payload,
+    [[maybe_unused]] unsigned length) __asm__("_ZN14CCanWingle6_Od7DealEPSEPh");
+extern "C" void packet_CCanFreemontXc_DealBaseInfo(
+    uintptr_t self, uint8_t* payload,
+    [[maybe_unused]] unsigned length) __asm__("_ZN14CCanFreemontXc12DealBaseInfoEPh");
+extern "C" void packet_CCanFreemontXc_DealEPS(
+    uintptr_t self, uint8_t* payload,
+    [[maybe_unused]] unsigned length) __asm__("_ZN14CCanFreemontXc7DealEPSEPh");
+extern "C" void packet_CCanSAABWc_DealDoorInfo(
+    uintptr_t self, uint8_t* payload,
+    [[maybe_unused]] unsigned length) __asm__("_ZN10CCanSAABWc12DealDoorInfoEPh");
+extern "C" void packet_CCanBenzLht_DealBaseInfo(
+    uintptr_t self, uint8_t* payload,
+    [[maybe_unused]] unsigned length) __asm__("_ZN11CCanBenzLht12DealBaseInfoEPh");
+extern "C" void
+packet_CCanBenzLht_DealEPS(uintptr_t self, uint8_t* payload,
+                           [[maybe_unused]] unsigned length) __asm__("_ZN11CCanBenzLht7DealEPSEPh");
+extern "C" void packet_CCanBenzLht_DealDoorInfo(
+    uintptr_t self, uint8_t* payload,
+    [[maybe_unused]] unsigned length) __asm__("_ZN11CCanBenzLht12DealDoorInfoEPh");
+extern "C" void packet_CCanOpelAntaraLz_DealBaseInfo(
+    uintptr_t self, uint8_t* payload,
+    [[maybe_unused]] unsigned length) __asm__("_ZN16CCanOpelAntaraLz12DealBaseInfoEPh");
+extern "C" void packet_CCanOpelAntaraLz_DealEPS(
+    uintptr_t self, uint8_t* payload,
+    [[maybe_unused]] unsigned length) __asm__("_ZN16CCanOpelAntaraLz7DealEPSEPh");
+extern "C" void packet_CCanLexusBnr_DealBaseInfo(
+    uintptr_t self, uint8_t* payload,
+    [[maybe_unused]] unsigned length) __asm__("_ZN12CCanLexusBnr12DealBaseInfoEPh");
+extern "C" void packet_CCanLexusBnr_DealEPS(
+    uintptr_t self, uint8_t* payload,
+    [[maybe_unused]] unsigned length) __asm__("_ZN12CCanLexusBnr7DealEPSEPh");
+extern "C" void packet_CCanLandRover_Lz_DealDoorInfo(
+    uintptr_t self, uint8_t* payload,
+    [[maybe_unused]] unsigned length) __asm__("_ZN16CCanLandRover_Lz12DealDoorInfoEPh");
+extern "C" void packet_CCanLandRover_Lz_DealEPS(
+    uintptr_t self, uint8_t* payload,
+    [[maybe_unused]] unsigned length) __asm__("_ZN16CCanLandRover_Lz7DealEPSEPh");
+extern "C" void packet_CCanSubuarLz_DealBaseInfo(
+    uintptr_t self, uint8_t* payload,
+    [[maybe_unused]] unsigned length) __asm__("_ZN12CCanSubuarLz12DealBaseInfoEPh");
+extern "C" void packet_CCanSubuarLz_DealEPS(
+    uintptr_t self, uint8_t* payload,
+    [[maybe_unused]] unsigned length) __asm__("_ZN12CCanSubuarLz7DealEPSEPh");
+extern "C" void packet_CCanUazWc_DealDoorInfo(
+    uintptr_t self, uint8_t* payload,
+    [[maybe_unused]] unsigned length) __asm__("_ZN9CCanUazWc12DealDoorInfoEPh");
+extern "C" void packet_CCanCadillacEscaladeOd_DealEPS(
+    uintptr_t self, uint8_t* payload,
+    [[maybe_unused]] unsigned length) __asm__("_ZN22CCanCadillacEscaladeOd7DealEPSEPh");
+extern "C" void packet_CCanCadillacEscaladeOd_DealBaseInfo(
+    uintptr_t self, uint8_t* payload,
+    [[maybe_unused]] unsigned length) __asm__("_ZN22CCanCadillacEscaladeOd12DealBaseInfoEPh");
+extern "C" void packet_CCan_CCPoer_Lz_DealDoorInfo(
+    uintptr_t self, uint8_t* payload,
+    [[maybe_unused]] unsigned length) __asm__("_ZN14CCan_CCPoer_Lz12DealDoorInfoEPh");
+extern "C" void packet_CCan_CCPoer_Lz_DealEPS(
+    uintptr_t self, uint8_t* payload,
+    [[maybe_unused]] unsigned length) __asm__("_ZN14CCan_CCPoer_Lz7DealEPSEPh");
+extern "C" void packet_CCanSkyWorthRzc_DealEPS(
+    uintptr_t self, uint8_t* payload,
+    [[maybe_unused]] unsigned length) __asm__("_ZN15CCanSkyWorthRzc7DealEPSEPh");
+extern "C" void packet_CCanSkyWorthRzc_DealBaseInfo(
+    uintptr_t self, uint8_t* payload,
+    [[maybe_unused]] unsigned length) __asm__("_ZN15CCanSkyWorthRzc12DealBaseInfoEPh");
+extern "C" void packet_CCanSsangYongRzc_DealEPS(
+    uintptr_t self, uint8_t* payload,
+    [[maybe_unused]] unsigned length) __asm__("_ZN16CCanSsangYongRzc7DealEPSEPh");
+extern "C" void packet_CCanBwmMiniLz_DealEPS(
+    uintptr_t self, uint8_t* payload,
+    [[maybe_unused]] unsigned length) __asm__("_ZN13CCanBwmMiniLz7DealEPSEPh");
+extern "C" void packet_CCanBwmMiniLz_DealBaseInfo(
+    uintptr_t self, uint8_t* payload,
+    [[maybe_unused]] unsigned length) __asm__("_ZN13CCanBwmMiniLz12DealBaseInfoEPh");
+extern "C" void packet_CCanToyotaXc_DealBaseInfo(
+    uintptr_t self, uint8_t* payload,
+    [[maybe_unused]] unsigned length) __asm__("_ZN12CCanToyotaXc12DealBaseInfoEPh");
+extern "C" void packet_CCanToyotaXc_DealEPS(
+    uintptr_t self, uint8_t* payload,
+    [[maybe_unused]] unsigned length) __asm__("_ZN12CCanToyotaXc7DealEPSEPh");
+extern "C" void packet_CCanJaguarLz_DealDoorInfo(
+    uintptr_t self, uint8_t* payload,
+    [[maybe_unused]] unsigned length) __asm__("_ZN12CCanJaguarLz12DealDoorInfoEPh");
+extern "C" void packet_CCanJaguarLz_DealEPS(
+    uintptr_t self, uint8_t* payload,
+    [[maybe_unused]] unsigned length) __asm__("_ZN12CCanJaguarLz7DealEPSEPh");
+extern "C" void packet_CCanJiMaiFl_DealBaseInfo(
+    uintptr_t self, uint8_t* payload,
+    [[maybe_unused]] unsigned length) __asm__("_ZN11CCanJiMaiFl12DealBaseInfoEPh");
+extern "C" void
+packet_CCanJiMaiFl_DealEPS(uintptr_t self, uint8_t* payload,
+                           [[maybe_unused]] unsigned length) __asm__("_ZN11CCanJiMaiFl7DealEPSEPh");
+extern "C" void packet_CCanJaguar2Lz_DealDoorInfo(
+    uintptr_t self, uint8_t* payload,
+    [[maybe_unused]] unsigned length) __asm__("_ZN13CCanJaguar2Lz12DealDoorInfoEPh");
+extern "C" void packet_CCanJaguar2Lz_DealEPS(
+    uintptr_t self, uint8_t* payload,
+    [[maybe_unused]] unsigned length) __asm__("_ZN13CCanJaguar2Lz7DealEPSEPh");
+extern "C" void packet_CCanToyotaRdw_DealBaseInfo(
+    uintptr_t self, uint8_t* payload,
+    [[maybe_unused]] unsigned length) __asm__("_ZN13CCanToyotaRdw12DealBaseInfoEPh");
+extern "C" void packet_CCanToyotaRdw_DealEPS(
+    uintptr_t self, uint8_t* payload,
+    [[maybe_unused]] unsigned length) __asm__("_ZN13CCanToyotaRdw7DealEPSEPh");
+extern "C" void packet_CCanToyotaRdw_DealCarInfo(
+    uintptr_t self, uint8_t* payload,
+    [[maybe_unused]] unsigned length) __asm__("_ZN13CCanToyotaRdw11DealCarInfoEPh");
+extern "C" void packet_CCan_SGMW_Fl_DealBaseInfo(
+    uintptr_t self, uint8_t* payload,
+    [[maybe_unused]] unsigned length) __asm__("_ZN12CCan_SGMW_Fl12DealBaseInfoEPh");
+extern "C" void packet_CCan_SGMW_Fl_DealCarInfo(
+    uintptr_t self, uint8_t* payload,
+    [[maybe_unused]] unsigned length) __asm__("_ZN12CCan_SGMW_Fl11DealCarInfoEPh");
+extern "C" void packet_CCan_SGMW_Fl_DealEPS(
+    uintptr_t self, uint8_t* payload,
+    [[maybe_unused]] unsigned length) __asm__("_ZN12CCan_SGMW_Fl7DealEPSEPh");
+extern "C" void packet_CCanFiatDj_DealBaseInfo(
+    uintptr_t self, uint8_t* payload,
+    [[maybe_unused]] unsigned length) __asm__("_ZN10CCanFiatDj12DealBaseInfoEPh");
+extern "C" void
+packet_CCanFiatDj_DealEPS(uintptr_t self, uint8_t* payload,
+                          [[maybe_unused]] unsigned length) __asm__("_ZN10CCanFiatDj7DealEPSEPh");
+extern "C" void packet_CCanToyotaPriusLz_DealBaseInfo(
+    uintptr_t self, uint8_t* payload,
+    [[maybe_unused]] unsigned length) __asm__("_ZN17CCanToyotaPriusLz12DealBaseInfoEPh");
+extern "C" void packet_CCanToyotaPriusLz_DealEPS(
+    uintptr_t self, uint8_t* payload,
+    [[maybe_unused]] unsigned length) __asm__("_ZN17CCanToyotaPriusLz7DealEPSEPh");
+extern "C" void packet_CCanHondaSpiriorLz_DealBaseInfo(
+    uintptr_t self, uint8_t* payload,
+    [[maybe_unused]] unsigned length) __asm__("_ZN18CCanHondaSpiriorLz12DealBaseInfoEPh");
+extern "C" void packet_CCanHondaSpiriorLz_DealEPS(
+    uintptr_t self, uint8_t* payload,
+    [[maybe_unused]] unsigned length) __asm__("_ZN18CCanHondaSpiriorLz7DealEPSEPh");
+extern "C" void packet_CCanToyotaBnr_DealBaseInfo(
+    uintptr_t self, uint8_t* payload,
+    [[maybe_unused]] unsigned length) __asm__("_ZN13CCanToyotaBnr12DealBaseInfoEPh");
+extern "C" void packet_CCanToyotaBnr_DealEPS(
+    uintptr_t self, uint8_t* payload,
+    [[maybe_unused]] unsigned length) __asm__("_ZN13CCanToyotaBnr7DealEPSEPh");
+extern "C" void packet_CCanLandRover_Rzc_DealOutTemp(
+    uintptr_t self, uint8_t* payload,
+    [[maybe_unused]] unsigned length) __asm__("_ZN17CCanLandRover_Rzc11DealOutTempEPh");
+extern "C" void packet_CCanLandRover_Rzc_DealDoorInfo(
+    uintptr_t self, uint8_t* payload,
+    [[maybe_unused]] unsigned length) __asm__("_ZN17CCanLandRover_Rzc12DealDoorInfoEPh");
+extern "C" void packet_CCanLandRover_Rzc_DealEPS(
+    uintptr_t self, uint8_t* payload,
+    [[maybe_unused]] unsigned length) __asm__("_ZN17CCanLandRover_Rzc7DealEPSEPh");
+extern "C" void packet_CCanBzC200Lz_DealEPS(
+    uintptr_t self, uint8_t* payload,
+    [[maybe_unused]] unsigned length) __asm__("_ZN12CCanBzC200Lz7DealEPSEPh");
+extern "C" void packet_CCanFordTransitOd_DealBaseInfo(
+    uintptr_t self, uint8_t* payload,
+    [[maybe_unused]] unsigned length) __asm__("_ZN17CCanFordTransitOd12DealBaseInfoEPh");
+extern "C" void packet_CCanFordTransitOd_DealEPS(
+    uintptr_t self, uint8_t* payload,
+    [[maybe_unused]] unsigned length) __asm__("_ZN17CCanFordTransitOd7DealEPSEPh");
+extern "C" void packet_CCanAudiXp_DealBaseInfo(
+    uintptr_t self, uint8_t* payload,
+    [[maybe_unused]] unsigned length) __asm__("_ZN10CCanAudiXp12DealBaseInfoEPh");
+extern "C" void
+packet_CCanAudiXp_DealEPS(uintptr_t self, uint8_t* payload,
+                          [[maybe_unused]] unsigned length) __asm__("_ZN10CCanAudiXp7DealEPSEPh");
+extern "C" void packet_CCanBenzSpinterMrw_DealEPS(
+    uintptr_t self, uint8_t* payload,
+    [[maybe_unused]] unsigned length) __asm__("_ZN18CCanBenzSpinterMrw7DealEPSEPh");
+extern "C" void packet_CCanGeelyBoyOd_DealBaseInfo(
+    uintptr_t self, uint8_t* payload,
+    [[maybe_unused]] unsigned length) __asm__("_ZN14CCanGeelyBoyOd12DealBaseInfoEPh");
+extern "C" void packet_CCanGeelyBoyOd_DealEPS(
+    uintptr_t self, uint8_t* payload,
+    [[maybe_unused]] unsigned length) __asm__("_ZN14CCanGeelyBoyOd7DealEPSEPh");
+extern "C" void packet_CCanLincolnOd_DealBaseInfo(
+    uintptr_t self, uint8_t* payload,
+    [[maybe_unused]] unsigned length) __asm__("_ZN13CCanLincolnOd12DealBaseInfoEPh");
+extern "C" void packet_CCanLincolnOd_DealEPS(
+    uintptr_t self, uint8_t* payload,
+    [[maybe_unused]] unsigned length) __asm__("_ZN13CCanLincolnOd7DealEPSEPh");
+extern "C" void packet_CCanLandRoverFreelander_Lz_DealDoorInfo(
+    uintptr_t self, uint8_t* payload,
+    [[maybe_unused]] unsigned length) __asm__("_ZN26CCanLandRoverFreelander_Lz12DealDoorInfoEPh");
+extern "C" void packet_CCanLandRoverFreelander_Lz_DealEPS(
+    uintptr_t self, uint8_t* payload,
+    [[maybe_unused]] unsigned length) __asm__("_ZN26CCanLandRoverFreelander_Lz7DealEPSEPh");
+extern "C" void packet_CCanToyotaAlphaTy_DealEPS(
+    uintptr_t self, uint8_t* payload,
+    [[maybe_unused]] unsigned length) __asm__("_ZN17CCanToyotaAlphaTy7DealEPSEPh");
+extern "C" void
+packet_CCanAudi2Lz_DealEPS(uintptr_t self, uint8_t* payload,
+                           [[maybe_unused]] unsigned length) __asm__("_ZN11CCanAudi2Lz7DealEPSEPh");
+extern "C" void packet_CCanOpelOldXp_DealBaseInfo(
+    uintptr_t self, uint8_t* payload,
+    [[maybe_unused]] unsigned length) __asm__("_ZN13CCanOpelOldXp12DealBaseInfoEPh");
+extern "C" void packet_CCanSailSky32Ts_DealBaseInfo(
+    uintptr_t self, uint8_t* payload,
+    [[maybe_unused]] unsigned length) __asm__("_ZN15CCanSailSky32Ts12DealBaseInfoEPh");
+extern "C" void packet_CCanPorscheMrw_DealEPS(
+    uintptr_t self, uint8_t* payload,
+    [[maybe_unused]] unsigned length) __asm__("_ZN14CCanPorscheMrw7DealEPSEPh");
+extern "C" void packet_CCanNissanBy_DealBaseInfo(
+    uintptr_t self, uint8_t* payload,
+    [[maybe_unused]] unsigned length) __asm__("_ZN12CCanNissanBy12DealBaseInfoEPh");
+extern "C" void packet_CCanNissanBy_DealEPS(
+    uintptr_t self, uint8_t* payload,
+    [[maybe_unused]] unsigned length) __asm__("_ZN12CCanNissanBy7DealEPSEPh");
+extern "C" void packet_CCanToyotaLandCruiserLz_DealBaseInfo(
+    uintptr_t self, uint8_t* payload,
+    [[maybe_unused]] unsigned length) __asm__("_ZN23CCanToyotaLandCruiserLz12DealBaseInfoEPh");
+extern "C" void packet_CCanToyotaLandCruiserLz_DealEPS(
+    uintptr_t self, uint8_t* payload,
+    [[maybe_unused]] unsigned length) __asm__("_ZN23CCanToyotaLandCruiserLz7DealEPSEPh");
+extern "C" void packet_CCanFordRp3Xp_DealBaseInfo(
+    uintptr_t self, uint8_t* payload,
+    [[maybe_unused]] unsigned length) __asm__("_ZN13CCanFordRp3Xp12DealBaseInfoEPh");
+extern "C" void packet_CCanFordRp3Xp_DealCarInfo(
+    uintptr_t self, uint8_t* payload,
+    [[maybe_unused]] unsigned length) __asm__("_ZN13CCanFordRp3Xp11DealCarInfoEPh");
+extern "C" void packet_CCanFordRp3Xp_DealEPS(
+    uintptr_t self, uint8_t* payload,
+    [[maybe_unused]] unsigned length) __asm__("_ZN13CCanFordRp3Xp7DealEPSEPh");
+extern "C" void packet_CCanBaicYuanbaoFl_DealCarInfo(
+    uintptr_t self, uint8_t* payload,
+    [[maybe_unused]] unsigned length) __asm__("_ZN17CCanBaicYuanbaoFl11DealCarInfoEPh");
+extern "C" void packet_CCanBaicYuanbaoFl_DealEPS(
+    uintptr_t self, uint8_t* payload,
+    [[maybe_unused]] unsigned length) __asm__("_ZN17CCanBaicYuanbaoFl7DealEPSEPh");
+extern "C" void packet_CCanHondaAccord9Dj_DealBaseInfo(
+    uintptr_t self, uint8_t* payload,
+    [[maybe_unused]] unsigned length) __asm__("_ZN18CCanHondaAccord9Dj12DealBaseInfoEPh");
+extern "C" void packet_CCanHondaAccord9Dj_DealEPS(
+    uintptr_t self, uint8_t* payload,
+    [[maybe_unused]] unsigned length) __asm__("_ZN18CCanHondaAccord9Dj7DealEPSEPh");
+extern "C" void packet_CCanHondaAccord7Wc_DealBaseInfo(
+    uintptr_t self, uint8_t* payload,
+    [[maybe_unused]] unsigned length) __asm__("_ZN18CCanHondaAccord7Wc12DealBaseInfoEPh");
+extern "C" void packet_CCanHondaAccord7Wc_DealEPS(
+    uintptr_t self, uint8_t* payload,
+    [[maybe_unused]] unsigned length) __asm__("_ZN18CCanHondaAccord7Wc7DealEPSEPh");
+extern "C" void packet_CCanBenzVitoMrw_DealDoorInfo(
+    uintptr_t self, uint8_t* payload,
+    [[maybe_unused]] unsigned length) __asm__("_ZN15CCanBenzVitoMrw12DealDoorInfoEPh");
+extern "C" void packet_CCanBenzVitoMrw_DealBaseInfo(
+    uintptr_t self, uint8_t* payload,
+    [[maybe_unused]] unsigned length) __asm__("_ZN15CCanBenzVitoMrw12DealBaseInfoEPh");
+extern "C" void packet_CCanBenzVitoMrw_DealEPS(
+    uintptr_t self, uint8_t* payload,
+    [[maybe_unused]] unsigned length) __asm__("_ZN15CCanBenzVitoMrw7DealEPSEPh");
+extern "C" void packet_CCanToyotaMrw_DealDoorInfo(
+    uintptr_t self, uint8_t* payload,
+    [[maybe_unused]] unsigned length) __asm__("_ZN13CCanToyotaMrw12DealDoorInfoEPh");
+extern "C" void packet_CCanToyotaMrw_DealBaseInfo(
+    uintptr_t self, uint8_t* payload,
+    [[maybe_unused]] unsigned length) __asm__("_ZN13CCanToyotaMrw12DealBaseInfoEPh");
+extern "C" void packet_CCanToyotaMrw_DealEPS(
+    uintptr_t self, uint8_t* payload,
+    [[maybe_unused]] unsigned length) __asm__("_ZN13CCanToyotaMrw7DealEPSEPh");
+extern "C" void packet_CCanBenzSpinterMrw_DealDoorInfo(
+    uintptr_t self, uint8_t* payload,
+    [[maybe_unused]] unsigned length) __asm__("_ZN18CCanBenzSpinterMrw12DealDoorInfoEPh");
+extern "C" void packet_CCanBenzSpinterMrw_DealBaseInfo(
+    uintptr_t self, uint8_t* payload,
+    [[maybe_unused]] unsigned length) __asm__("_ZN18CCanBenzSpinterMrw12DealBaseInfoEPh");
+extern "C" void packet_CCanMaserati13_19Lz_DealDoorInfo(
+    uintptr_t self, uint8_t* payload,
+    [[maybe_unused]] unsigned length) __asm__("_ZN19CCanMaserati13_19Lz12DealDoorInfoEPh");
+extern "C" void packet_CCanMaserati13_19Lz_DealEPS(
+    uintptr_t self, uint8_t* payload,
+    [[maybe_unused]] unsigned length) __asm__("_ZN19CCanMaserati13_19Lz7DealEPSEPh");
+extern "C" void packet_CCanMaserati04_12Lz_DealDoorInfo(
+    uintptr_t self, uint8_t* payload,
+    [[maybe_unused]] unsigned length) __asm__("_ZN19CCanMaserati04_12Lz12DealDoorInfoEPh");
+extern "C" void packet_CCanMaserati04_12Lz_DealEPS(
+    uintptr_t self, uint8_t* payload,
+    [[maybe_unused]] unsigned length) __asm__("_ZN19CCanMaserati04_12Lz7DealEPSEPh");
+extern "C" void packet_CCanBenzVitoLz_DealBaseInfo(
+    uintptr_t self, uint8_t* payload,
+    [[maybe_unused]] unsigned length) __asm__("_ZN14CCanBenzVitoLz12DealBaseInfoEPh");
+extern "C" void packet_CCanBenzVitoLz_DealEPS(
+    uintptr_t self, uint8_t* payload,
+    [[maybe_unused]] unsigned length) __asm__("_ZN14CCanBenzVitoLz7DealEPSEPh");
+extern "C" void packet_CCanNissanPatrolMrw_DealDoorInfo(
+    uintptr_t self, uint8_t* payload,
+    [[maybe_unused]] unsigned length) __asm__("_ZN19CCanNissanPatrolMrw12DealDoorInfoEPh");
+extern "C" void packet_CCanNissanPatrolMrw_DealBaseInfo(
+    uintptr_t self, uint8_t* payload,
+    [[maybe_unused]] unsigned length) __asm__("_ZN19CCanNissanPatrolMrw12DealBaseInfoEPh");
+extern "C" void packet_CCanNissanPatrolMrw_DealEPS(
+    uintptr_t self, uint8_t* payload,
+    [[maybe_unused]] unsigned length) __asm__("_ZN19CCanNissanPatrolMrw7DealEPSEPh");
+extern "C" void packet_CCanFordMustangLz_DealBaseInfo(
+    uintptr_t self, uint8_t* payload,
+    [[maybe_unused]] unsigned length) __asm__("_ZN17CCanFordMustangLz12DealBaseInfoEPh");
+extern "C" void packet_CCanFordMustangLz_DealCarInfo(
+    uintptr_t self, uint8_t* payload,
+    [[maybe_unused]] unsigned length) __asm__("_ZN17CCanFordMustangLz11DealCarInfoEPh");
+extern "C" void packet_CCanFordMustangLz_DealEPS(
+    uintptr_t self, uint8_t* payload,
+    [[maybe_unused]] unsigned length) __asm__("_ZN17CCanFordMustangLz7DealEPSEPh");
+extern "C" void packet_CCan_BaicQd_Fl_DealEPS(
+    uintptr_t self, uint8_t* payload,
+    [[maybe_unused]] unsigned length) __asm__("_ZN14CCan_BaicQd_Fl7DealEPSEPh");
+extern "C" void packet_CCanAlfaRomeoLz_DealDoorInfo(
+    uintptr_t self, uint8_t* payload,
+    [[maybe_unused]] unsigned length) __asm__("_ZN15CCanAlfaRomeoLz12DealDoorInfoEPh");
+extern "C" void packet_CCanAlfaRomeoLz_DealEPS(
+    uintptr_t self, uint8_t* payload,
+    [[maybe_unused]] unsigned length) __asm__("_ZN15CCanAlfaRomeoLz7DealEPSEPh");
+extern "C" void packet_CCanBaicYxX5Ts_DealBaseInfo(
+    uintptr_t self, uint8_t* payload,
+    [[maybe_unused]] unsigned length) __asm__("_ZN14CCanBaicYxX5Ts12DealBaseInfoEPh");
+extern "C" void packet_CCanBaicYxX5Ts_DealEPS(
+    uintptr_t self, uint8_t* payload,
+    [[maybe_unused]] unsigned length) __asm__("_ZN14CCanBaicYxX5Ts7DealEPSEPh");
+extern "C" void packet_CCan_WanXiang_Fl_DealBaseInfo(
+    uintptr_t self, uint8_t* payload,
+    [[maybe_unused]] unsigned length) __asm__("_ZN16CCan_WanXiang_Fl12DealBaseInfoEPh");
+extern "C" void packet_CCan_WanXiang_Fl_DealCarInfo(
+    uintptr_t self, uint8_t* payload,
+    [[maybe_unused]] unsigned length) __asm__("_ZN16CCan_WanXiang_Fl11DealCarInfoEPh");
+extern "C" void packet_CCan_WanXiang_Fl_DealEPS(
+    uintptr_t self, uint8_t* payload,
+    [[maybe_unused]] unsigned length) __asm__("_ZN16CCan_WanXiang_Fl7DealEPSEPh");
+extern "C" void packet_CCanNissanInfiniti2Lz_DealBaseInfo(
+    uintptr_t self, uint8_t* payload,
+    [[maybe_unused]] unsigned length) __asm__("_ZN21CCanNissanInfiniti2Lz12DealBaseInfoEPh");
+extern "C" void packet_CCanNissanInfiniti2Lz_DealEPS(
+    uintptr_t self, uint8_t* payload,
+    [[maybe_unused]] unsigned length) __asm__("_ZN21CCanNissanInfiniti2Lz7DealEPSEPh");
+extern "C" void packet_CCanSLOutLanderYs_DealEPS(
+    uintptr_t self, uint8_t* payload,
+    [[maybe_unused]] unsigned length) __asm__("_ZN17CCanSLOutLanderYs7DealEPSEPh");
+extern "C" void packet_CCanSLOutLanderYs_DealBaseInfo(
+    uintptr_t self, uint8_t* payload,
+    [[maybe_unused]] unsigned length) __asm__("_ZN17CCanSLOutLanderYs12DealBaseInfoEPh");
+extern "C" void packet_CCanShacManRzc_DealBaseInfo(
+    uintptr_t self, uint8_t* payload,
+    [[maybe_unused]] unsigned length) __asm__("_ZN14CCanShacManRzc12DealBaseInfoEPh");
+extern "C" void packet_CCanInfinitiRzc_DealBaseInfo(
+    uintptr_t self, uint8_t* payload,
+    [[maybe_unused]] unsigned length) __asm__("_ZN15CCanInfinitiRzc12DealBaseInfoEPh");
+extern "C" void packet_CCanInfinitiRzc_DealEPS(
+    uintptr_t self, uint8_t* payload,
+    [[maybe_unused]] unsigned length) __asm__("_ZN15CCanInfinitiRzc7DealEPSEPh");
+extern "C" void packet_CCan_Zlzk_Yjy01_Ts_DealBaseInfo(
+    uintptr_t self, uint8_t* payload,
+    [[maybe_unused]] unsigned length) __asm__("_ZN18CCan_Zlzk_Yjy01_Ts12DealBaseInfoEPh");
+extern "C" void packet_CCanDfXnyOd_DealBaseInfo(
+    uintptr_t self, uint8_t* payload,
+    [[maybe_unused]] unsigned length) __asm__("_ZN11CCanDfXnyOd12DealBaseInfoEPh");
+extern "C" void
+packet_CCanDfXnyOd_DealEPS(uintptr_t self, uint8_t* payload,
+                           [[maybe_unused]] unsigned length) __asm__("_ZN11CCanDfXnyOd7DealEPSEPh");
+extern "C" void packet_CCanPeroduaRzc_DealBaseInfo(
+    uintptr_t self, uint8_t* payload,
+    [[maybe_unused]] unsigned length) __asm__("_ZN14CCanPeroduaRzc12DealBaseInfoEPh");
+extern "C" void packet_CCanPeroduaRzc_DealEPS(
+    uintptr_t self, uint8_t* payload,
+    [[maybe_unused]] unsigned length) __asm__("_ZN14CCanPeroduaRzc7DealEPSEPh");
+extern "C" void packet_CCanMahinddaRzc_DealOutTemp(
+    uintptr_t self, uint8_t* payload,
+    [[maybe_unused]] unsigned length) __asm__("_ZN15CCanMahinddaRzc11DealOutTempEPh");
+extern "C" void packet_CCanMahinddaRzc_DealBaseInfo(
+    uintptr_t self, uint8_t* payload,
+    [[maybe_unused]] unsigned length) __asm__("_ZN15CCanMahinddaRzc12DealBaseInfoEPh");
+extern "C" void packet_CCanMahinddaRzc_DealEPS(
+    uintptr_t self, uint8_t* payload,
+    [[maybe_unused]] unsigned length) __asm__("_ZN15CCanMahinddaRzc7DealEPSEPh");
+extern "C" void packet_CCanZxAutoOD_DealBaseInfo(
+    uintptr_t self, uint8_t* payload,
+    [[maybe_unused]] unsigned length) __asm__("_ZN12CCanZxAutoOD12DealBaseInfoEPh");
+extern "C" void packet_CCanZxAutoOD_DealEPS(
+    uintptr_t self, uint8_t* payload,
+    [[maybe_unused]] unsigned length) __asm__("_ZN12CCanZxAutoOD7DealEPSEPh");
+extern "C" void packet_CCanDffgSx5Xzc_DealBaseInfo(
+    uintptr_t self, uint8_t* payload,
+    [[maybe_unused]] unsigned length) __asm__("_ZN14CCanDffgSx5Xzc12DealBaseInfoEPh");
+extern "C" void packet_CCanDffgSx5Xzc_DealEPS(
+    uintptr_t self, uint8_t* payload,
+    [[maybe_unused]] unsigned length) __asm__("_ZN14CCanDffgSx5Xzc7DealEPSEPh");
+extern "C" void packet_CCan_NewGoNow_Fl_DealEPS(
+    uintptr_t self, uint8_t* payload,
+    [[maybe_unused]] unsigned length) __asm__("_ZN16CCan_NewGoNow_Fl7DealEPSEPh");
+extern "C" void packet_CCanNissanTeanaLz_DealBaseInfo(
+    uintptr_t self, uint8_t* payload,
+    [[maybe_unused]] unsigned length) __asm__("_ZN17CCanNissanTeanaLz12DealBaseInfoEPh");
+extern "C" void packet_CCanNissanTeanaLz_DealEPS(
+    uintptr_t self, uint8_t* payload,
+    [[maybe_unused]] unsigned length) __asm__("_ZN17CCanNissanTeanaLz7DealEPSEPh");
+extern "C" void packet_CCanCayenneTd_DealBaseInfo(
+    uintptr_t self, uint8_t* payload,
+    [[maybe_unused]] unsigned length) __asm__("_ZN13CCanCayenneTd12DealBaseInfoEPh");
+extern "C" void packet_CCanLandRover2Lz_DealDoorInfo(
+    uintptr_t self, uint8_t* payload,
+    [[maybe_unused]] unsigned length) __asm__("_ZN16CCanLandRover2Lz12DealDoorInfoEPh");
+extern "C" void packet_CCanLandRover2Lz_DealEPS(
+    uintptr_t self, uint8_t* payload,
+    [[maybe_unused]] unsigned length) __asm__("_ZN16CCanLandRover2Lz7DealEPSEPh");
+extern "C" void packet_CCanToyotaTs_DealBaseInfo(
+    uintptr_t self, uint8_t* payload,
+    [[maybe_unused]] unsigned length) __asm__("_ZN12CCanToyotaTs12DealBaseInfoEPh");
+extern "C" void packet_CCanToyotaTs_DealEPS(
+    uintptr_t self, uint8_t* payload,
+    [[maybe_unused]] unsigned length) __asm__("_ZN12CCanToyotaTs7DealEPSEPh");
+extern "C" void packet_CCanHondaCivicLz_DealBaseInfo(
+    uintptr_t self, uint8_t* payload,
+    [[maybe_unused]] unsigned length) __asm__("_ZN16CCanHondaCivicLz12DealBaseInfoEPh");
+extern "C" void packet_CCanHondaCivicLz_DealEPS(
+    uintptr_t self, uint8_t* payload,
+    [[maybe_unused]] unsigned length) __asm__("_ZN16CCanHondaCivicLz7DealEPSEPh");
+extern "C" void packet_CCan_Naveco_Ts_DealBaseInfo(
+    uintptr_t self, uint8_t* payload,
+    [[maybe_unused]] unsigned length) __asm__("_ZN14CCan_Naveco_Ts12DealBaseInfoEPh");
+extern "C" void packet_CCan_Naveco_Ts_DealEPS(
+    uintptr_t self, uint8_t* payload,
+    [[maybe_unused]] unsigned length) __asm__("_ZN14CCan_Naveco_Ts7DealEPSEPh");
+extern "C" void packet_CCanToyotaTd_DealBaseInfo(
+    uintptr_t self, uint8_t* payload,
+    [[maybe_unused]] unsigned length) __asm__("_ZN12CCanToyotaTd12DealBaseInfoEPh");
+extern "C" void packet_CCanToyotaTd_DealEPS(
+    uintptr_t self, uint8_t* payload,
+    [[maybe_unused]] unsigned length) __asm__("_ZN12CCanToyotaTd7DealEPSEPh");
+extern "C" void packet_CCanNissanCimaLz_DealBaseInfo(
+    uintptr_t self, uint8_t* payload,
+    [[maybe_unused]] unsigned length) __asm__("_ZN16CCanNissanCimaLz12DealBaseInfoEPh");
+extern "C" void packet_CCanNissanCimaLz_DealEPS(
+    uintptr_t self, uint8_t* payload,
+    [[maybe_unused]] unsigned length) __asm__("_ZN16CCanNissanCimaLz7DealEPSEPh");
+extern "C" void packet_CCanDaFaWc_DealBaseInfo(
+    uintptr_t self, uint8_t* payload,
+    [[maybe_unused]] unsigned length) __asm__("_ZN10CCanDaFaWc12DealBaseInfoEPh");
+extern "C" void packet_CCanBaoTengWc_DealDoorInfo(
+    uintptr_t self, uint8_t* payload,
+    [[maybe_unused]] unsigned length) __asm__("_ZN13CCanBaoTengWc12DealDoorInfoEPh");
+extern "C" void packet_CCan_Beiben_BB94_Ts_DealBaseInfo(
+    uintptr_t self, uint8_t* payload,
+    [[maybe_unused]] unsigned length) __asm__("_ZN19CCan_Beiben_BB94_Ts12DealBaseInfoEPh");
+extern "C" void packet_CCanFotonOd_DealBaseInfo(
+    uintptr_t self, uint8_t* payload,
+    [[maybe_unused]] unsigned length) __asm__("_ZN11CCanFotonOd12DealBaseInfoEPh");
+extern "C" void
+packet_CCanFotonOd_DealEPS(uintptr_t self, uint8_t* payload,
+                           [[maybe_unused]] unsigned length) __asm__("_ZN11CCanFotonOd7DealEPSEPh");
+extern "C" void packet_CCanFengshenAX7_DealOutTemp(
+    uintptr_t self, uint8_t* payload,
+    [[maybe_unused]] unsigned length) __asm__("_ZN15CCanFengshenAX711DealOutTempEPh");
+extern "C" void packet_CCanFengshenAX7_DealEPS(
+    uintptr_t self, uint8_t* payload,
+    [[maybe_unused]] unsigned length) __asm__("_ZN15CCanFengshenAX77DealEPSEPh");
+extern "C" void packet_CCanFengshenAX7_DealBaseInfo(
+    uintptr_t self, uint8_t* payload,
+    [[maybe_unused]] unsigned length) __asm__("_ZN15CCanFengshenAX712DealBaseInfoEPh");
+extern "C" void packet_CCanCheryTiggo_DealBaseInfo(
+    uintptr_t self, uint8_t* payload,
+    [[maybe_unused]] unsigned length) __asm__("_ZN14CCanCheryTiggo12DealBaseInfoEPh");
+extern "C" void packet_CCanCheryTiggo_DealOutTemp(
+    uintptr_t self, uint8_t* payload,
+    [[maybe_unused]] unsigned length) __asm__("_ZN14CCanCheryTiggo11DealOutTempEPh");
+extern "C" void packet_CCanCheryTiggo_DealEPS(
+    uintptr_t self, uint8_t* payload,
+    [[maybe_unused]] unsigned length) __asm__("_ZN14CCanCheryTiggo7DealEPSEPh");
+extern "C" void
+packet_CCanKadjar_DealEPS(uintptr_t self, uint8_t* payload,
+                          [[maybe_unused]] unsigned length) __asm__("_ZN10CCanKadjar7DealEPSEPh");

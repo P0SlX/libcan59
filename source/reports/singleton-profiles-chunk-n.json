@@ -1,0 +1,22 @@
+[
+ {"addr":"0xc8324","name":"GetLgb1","symbols":["_Z7GetLgb1v"],"source":"abi/singleton_profiles_chunk_n.cpp"},
+ {"addr":"0xc8334","name":"GetLgb2","symbols":["_Z7GetLgb2v"],"source":"abi/singleton_profiles_chunk_n.cpp"},
+ {"addr":"0xc8344","name":"GetLgb3","symbols":["_Z7GetLgb3v"],"source":"abi/singleton_profiles_chunk_n.cpp"},
+ {"addr":"0xc8354","name":"GetLgb4","symbols":["_Z7GetLgb4v"],"source":"abi/singleton_profiles_chunk_n.cpp"},
+ {"addr":"0xc8364","name":"GetLgb5","symbols":["_Z7GetLgb5v"],"source":"abi/singleton_profiles_chunk_n.cpp"},
+ {"addr":"0xc8374","name":"GetYw2","symbols":["_Z6GetYw2v"],"source":"abi/singleton_profiles_chunk_n.cpp"},
+ {"addr":"0xc8384","name":"GetYw3","symbols":["_Z6GetYw3v"],"source":"abi/singleton_profiles_chunk_n.cpp"},
+ {"addr":"0xc8394","name":"GetYw5","symbols":["_Z6GetYw5v"],"source":"abi/singleton_profiles_chunk_n.cpp"},
+ {"addr":"0xc83a4","name":"GetYw6","symbols":["_Z6GetYw6v"],"source":"abi/singleton_profiles_chunk_n.cpp"},
+ {"addr":"0xc83b4","name":"GetYw7","symbols":["_Z6GetYw7v"],"source":"abi/singleton_profiles_chunk_n.cpp"},
+ {"addr":"0xc83c4","name":"GetYw10","symbols":["_Z7GetYw10v"],"source":"abi/singleton_profiles_chunk_n.cpp"},
+ {"addr":"0xc88fc","name":"CanSetTimeInfo","symbols":["_Z14CanSetTimeInfoR13Can_MediaInfo"],"source":"abi/singleton_profiles_chunk_n.cpp"},
+ {"addr":"0xc88fe","name":"CanSetIpodTimeInfo","symbols":["_Z18CanSetIpodTimeInfoR13Can_MediaInfo"],"source":"abi/singleton_profiles_chunk_n.cpp"},
+ {"addr":"0xcceec","name":"GetCanType","symbols":["GetCanType"],"source":"abi/singleton_profiles_chunk_n.cpp"},
+ {"addr":"0xccefc","name":"GetSubType","symbols":["GetSubType"],"source":"abi/singleton_profiles_chunk_n.cpp"},
+ {"addr":"0xccf0c","name":"GetCanFsTp","symbols":["GetCanFsTp"],"source":"abi/singleton_profiles_chunk_n.cpp"},
+ {"addr":"0xccfa0","name":"GetUpdateType","symbols":["GetUpdateType"],"source":"abi/singleton_profiles_chunk_n.cpp"},
+ {"addr":"0xccf10","name":"SetDebugPrint","symbols":["SetDebugPrint"],"source":"abi/singleton_profiles_chunk_n.cpp"},
+ {"addr":"0xcdb80","name":"GetTickCount","symbols":["GetTickCount"],"source":"abi/singleton_profiles_chunk_n.cpp"},
+ {"addr":"0xdd0cc","name":"IsHaveAc","symbols":["IsHaveAc"],"source":"abi/singleton_profiles_chunk_n.cpp"}
+]

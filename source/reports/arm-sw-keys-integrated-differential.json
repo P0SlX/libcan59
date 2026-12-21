@@ -1,0 +1,32 @@
+{
+  "functions": 182,
+  "cases_per_function": 8192,
+  "repeats": 10,
+  "linked_base_methods": 4,
+  "comparisons": 14909440,
+  "recording_dependencies": 28,
+  "reference_call_sites": 435,
+  "globals": 8,
+  "returncode": 0,
+  "stdout": "PASS: steering key handlers, objects, shared state and ordered calls match original ARM\n",
+  "stderr": "",
+  "source_sha256": {
+    "../libcan59.so": "2b2b7f57833299ce909706a4e23549bcfe0f1d106ef3204243a0fc4098e45a84",
+    "../reverse-engineering/recovered/index.json": "7852b78f9e76af7d9d7b2dcdf6b82eb92a8d782e9da8106342f30c7caeda02ac",
+    "../reverse-engineering/scripts/inventory.py": "3e0d6f0f5af8b921d15ee902aed0e13ceb7c4ff3965ee3f6407729552b6c0240",
+    "abi/base_control.cpp": "12eba14c10fefe68e4cb23826737e86d6a5e526e4f84f7a9a89a2d0cc087bfb1",
+    "abi/sw_keys.cpp": "8d702af517827c62b15e469ec88f99713f50a85d2c67ada0626016d617d1d458",
+    "include/can59/NativeState.hpp": "b4e66ce0b3147261f7190efa1cd2327bd5590fe60158a540da6153f0664d8ad2",
+    "include/can59/abi/CCan.hpp": "fd6fc65fc413e86b11ca92f407d78328ef0d83a46e555df35c8cfcd0e1fa79b3",
+    "include/can59/abi/Runtime.hpp": "719a0450b0e628272a36245d42b4b7172c44432c88837d0c9594e49dff26ac1f",
+    "include/can59/abi/SWKeys.hpp": "a93736b194e7faee80be47e632144cb8a69f16da114238d9cc8ca61ccb84fec0",
+    "reports/sw-keys-dependencies.json": "9fcec7489e7ab98bb9960e5399a2d6f5441d3954b6748f72432d2296564f8952",
+    "reports/sw-keys-globals.json": "0c0e7d83c8bf2587d6e3df628a3b8e88cb273dfc8a0ff67ac0d572b7d68ec703",
+    "reports/sw-keys.json": "d6cabef5130b82ec463d08daaca3451527fce65eb117b1e940628bc67fbb80d3",
+    "tests/support/legacy_symbols.hpp": "122fbb4a0acb8908e20ddf59b02134c6052b84bb9962091f1faf5e5e34926f76",
+    "tools/test_provenance.py": "a3f50e9681685ddcbec00b70afe27d0838b5a59346caf37f287c621e5e9a9ebb",
+    "tools/test_sw_keys_integrated_arm.py": "5db9eaf7a93b6dd7a5ab46709c873873659a08e75e56cd1c675a0480ccaab8fb",
+    "tools/toolchain.py": "ea525fa4ab4b06c3fc3c2c41c3f3ca70de20e403104288cc658a43c309c50120"
+  },
+  "scope": "All 256 keys across 32 profile-state configurations, each with press event 1, eight repeats of event 2 and release 0 with retained state. The four actual base methods DealLongPressKey, DealVolKey, GetBtInfo and CurrenPower execute reconstructed code. Long/short presses and volume repetition feed the recording HandleKeyDirect boundary; the free Bluetooth bridge supplies a status byte to the actual base getter. The separate isolated test covers every byte-valued key/event pair. Subtypes include 0..24,31,63,79,127,255,256 and UINT_MAX; BT, power, UI, camera and callback states vary. Compare full allocated objects plus guards, all eight shared globals, defined returns and ordered dependency calls with exact integer arguments including stack arguments. Constants tables execute as reconstructed arrays and original ELF data. Recording dependencies supply observable values and can mutate objects. Original handler instructions run unchanged except calls to recording dependencies; no Java, input device or vehicle effects are executed."
+}

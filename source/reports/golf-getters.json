@@ -1,0 +1,2034 @@
+[
+  {
+    "index": "30",
+    "table_vma": "0x25316c",
+    "name": "GolfGetRadarColor",
+    "signature": "(Lcom/lgb/canmodule/CanDataInfo$GolfRadarColor;Lcom/lgb/canmodule/CanDataInfo$GolfRadarColor;)V",
+    "pointer": "0xce101",
+    "addr": "0xce100",
+    "thumb": "True",
+    "symbols": [
+      "GolfGetRadarColor"
+    ],
+    "dependencies": [
+      "_ZN11CJNIHandler11SetIntFieldEPKci",
+      "_ZN11CJNIHandler13InitDataClassEP7_JNIEnvP8_jobjectPKc"
+    ],
+    "return": "void",
+    "arguments": [
+      {
+        "type": "void*",
+        "jni_type": "jobject",
+        "name": "arg0",
+        "signature": "Lcom/lgb/canmodule/CanDataInfo$GolfRadarColor;"
+      },
+      {
+        "type": "void*",
+        "jni_type": "jobject",
+        "name": "arg1",
+        "signature": "Lcom/lgb/canmodule/CanDataInfo$GolfRadarColor;"
+      }
+    ],
+    "source": "abi/golf_getters.cpp",
+    "returncode": 0,
+    "error": null,
+    "output": "evidence/typed-golf-getters/ce100.c",
+    "assertions": "evidence/typed-golf-getters/batch.assertions",
+    "assertions_sha256": "065d22bdd667fb92d8c3e34965a9f5c336c717ff862e1ecafb00f9c07b68435b",
+    "output_sha256": "5eb16e629d04107188bc0b51aa1a3eae3cca1ec4bf38d6cbf949d95ec470122c",
+    "json_output": "evidence/typed-golf-getters/batch.json",
+    "json_sha256": "ab5e2904ce9772ef99c61f0c58b2d3b17b9516db9e52e83d2b357156be940e77",
+    "caches": [
+      "0x25ae8c",
+      "0x25ae90"
+    ],
+    "evidence": "evidence/golf-getters.asm",
+    "assembly_corrections": [
+      "Use the shared dataHandler and original nativeCache slot identities; preserve cached pointer selection, scalar/array field order and interleaved update clears."
+    ]
+  },
+  {
+    "index": "31",
+    "table_vma": "0x253178",
+    "name": "GolfGetRadarVol",
+    "signature": "(Lcom/lgb/canmodule/CanDataInfo$GolfRadarVol;)V",
+    "pointer": "0xce241",
+    "addr": "0xce240",
+    "thumb": "True",
+    "symbols": [
+      "GolfGetRadarVol"
+    ],
+    "dependencies": [
+      "_ZN11CJNIHandler11SetIntFieldEPKci",
+      "_ZN11CJNIHandler13InitDataClassEP7_JNIEnvP8_jobjectPKc"
+    ],
+    "return": "void",
+    "arguments": [
+      {
+        "type": "void*",
+        "jni_type": "jobject",
+        "name": "arg0",
+        "signature": "Lcom/lgb/canmodule/CanDataInfo$GolfRadarVol;"
+      }
+    ],
+    "source": "abi/golf_getters.cpp",
+    "returncode": 0,
+    "error": null,
+    "output": "evidence/typed-golf-getters/ce240.c",
+    "assertions": "evidence/typed-golf-getters/batch.assertions",
+    "assertions_sha256": "065d22bdd667fb92d8c3e34965a9f5c336c717ff862e1ecafb00f9c07b68435b",
+    "output_sha256": "572590ca294c7e27111507b808e0db323cd2f6706b94e88b8fc6e8675274a376",
+    "json_output": "evidence/typed-golf-getters/batch.json",
+    "json_sha256": "ab5e2904ce9772ef99c61f0c58b2d3b17b9516db9e52e83d2b357156be940e77",
+    "caches": [
+      "0x25ae8c",
+      "0x25ae90"
+    ],
+    "evidence": "evidence/golf-getters.asm",
+    "assembly_corrections": [
+      "Use the shared dataHandler and original nativeCache slot identities; preserve cached pointer selection, scalar/array field order and interleaved update clears."
+    ]
+  },
+  {
+    "index": "32",
+    "table_vma": "0x253184",
+    "name": "GolfGetTime",
+    "signature": "(Lcom/lgb/canmodule/CanDataInfo$GolfTime;)V",
+    "pointer": "0xce2b5",
+    "addr": "0xce2b4",
+    "thumb": "True",
+    "symbols": [
+      "GolfGetTime"
+    ],
+    "dependencies": [
+      "_ZN11CJNIHandler11SetIntFieldEPKci",
+      "_ZN11CJNIHandler13InitDataClassEP7_JNIEnvP8_jobjectPKc"
+    ],
+    "return": "void",
+    "arguments": [
+      {
+        "type": "void*",
+        "jni_type": "jobject",
+        "name": "arg0",
+        "signature": "Lcom/lgb/canmodule/CanDataInfo$GolfTime;"
+      }
+    ],
+    "source": "abi/golf_getters.cpp",
+    "returncode": 0,
+    "error": null,
+    "output": "evidence/typed-golf-getters/ce2b4.c",
+    "assertions": "evidence/typed-golf-getters/batch.assertions",
+    "assertions_sha256": "065d22bdd667fb92d8c3e34965a9f5c336c717ff862e1ecafb00f9c07b68435b",
+    "output_sha256": "cdb9fd8a98b5a8b8c13bb0591f671cae317c13b17e8cbfba294501d29f92830f",
+    "json_output": "evidence/typed-golf-getters/batch.json",
+    "json_sha256": "ab5e2904ce9772ef99c61f0c58b2d3b17b9516db9e52e83d2b357156be940e77",
+    "caches": [
+      "0x25ae8c",
+      "0x25ae90",
+      "0x25b014"
+    ],
+    "evidence": "evidence/golf-getters.asm",
+    "assembly_corrections": [
+      "Use the shared dataHandler and original nativeCache slot identities; preserve cached pointer selection, scalar/array field order and interleaved update clears."
+    ]
+  },
+  {
+    "index": "33",
+    "table_vma": "0x253190",
+    "name": "GolfGetLang",
+    "signature": "(Lcom/lgb/canmodule/CanDataInfo$GolfData;)V",
+    "pointer": "0xce475",
+    "addr": "0xce474",
+    "thumb": "True",
+    "symbols": [
+      "GolfGetLang"
+    ],
+    "dependencies": [
+      "_ZN11CJNIHandler11SetIntFieldEPKci",
+      "_ZN11CJNIHandler13InitDataClassEP7_JNIEnvP8_jobjectPKc"
+    ],
+    "return": "void",
+    "arguments": [
+      {
+        "type": "void*",
+        "jni_type": "jobject",
+        "name": "arg0",
+        "signature": "Lcom/lgb/canmodule/CanDataInfo$GolfData;"
+      }
+    ],
+    "source": "abi/golf_getters.cpp",
+    "returncode": 0,
+    "error": null,
+    "output": "evidence/typed-golf-getters/ce474.c",
+    "assertions": "evidence/typed-golf-getters/batch.assertions",
+    "assertions_sha256": "065d22bdd667fb92d8c3e34965a9f5c336c717ff862e1ecafb00f9c07b68435b",
+    "output_sha256": "d2ff712a09cbb227f0f53c3a4a51e79e7a3ada8e75580f1d5c91551045924a9a",
+    "json_output": "evidence/typed-golf-getters/batch.json",
+    "json_sha256": "ab5e2904ce9772ef99c61f0c58b2d3b17b9516db9e52e83d2b357156be940e77",
+    "caches": [
+      "0x25ae8c",
+      "0x25ae90"
+    ],
+    "evidence": "evidence/golf-getters.asm",
+    "assembly_corrections": [
+      "Use the shared dataHandler and original nativeCache slot identities; preserve cached pointer selection, scalar/array field order and interleaved update clears."
+    ]
+  },
+  {
+    "index": "34",
+    "table_vma": "0x25319c",
+    "name": "GolfGetEscSys",
+    "signature": "(Lcom/lgb/canmodule/CanDataInfo$GolfData;)V",
+    "pointer": "0xce4f9",
+    "addr": "0xce4f8",
+    "thumb": "True",
+    "symbols": [
+      "GolfGetEscSys"
+    ],
+    "dependencies": [
+      "_ZN11CJNIHandler11SetIntFieldEPKci",
+      "_ZN11CJNIHandler13InitDataClassEP7_JNIEnvP8_jobjectPKc"
+    ],
+    "return": "void",
+    "arguments": [
+      {
+        "type": "void*",
+        "jni_type": "jobject",
+        "name": "arg0",
+        "signature": "Lcom/lgb/canmodule/CanDataInfo$GolfData;"
+      }
+    ],
+    "source": "abi/golf_getters.cpp",
+    "returncode": 0,
+    "error": null,
+    "output": "evidence/typed-golf-getters/ce4f8.c",
+    "assertions": "evidence/typed-golf-getters/batch.assertions",
+    "assertions_sha256": "065d22bdd667fb92d8c3e34965a9f5c336c717ff862e1ecafb00f9c07b68435b",
+    "output_sha256": "618af7d08f45ae7c5a49321484f220623f3c8b18d326797905cbbde645b2bd77",
+    "json_output": "evidence/typed-golf-getters/batch.json",
+    "json_sha256": "ab5e2904ce9772ef99c61f0c58b2d3b17b9516db9e52e83d2b357156be940e77",
+    "caches": [
+      "0x25ae8c",
+      "0x25ae90"
+    ],
+    "evidence": "evidence/golf-getters.asm",
+    "assembly_corrections": [
+      "Use the shared dataHandler and original nativeCache slot identities; preserve cached pointer selection, scalar/array field order and interleaved update clears."
+    ]
+  },
+  {
+    "index": "35",
+    "table_vma": "0x2531a8",
+    "name": "GolfGetTyres",
+    "signature": "(Lcom/lgb/canmodule/CanDataInfo$GolfTyres;)V",
+    "pointer": "0xce57d",
+    "addr": "0xce57c",
+    "thumb": "True",
+    "symbols": [
+      "GolfGetTyres"
+    ],
+    "dependencies": [
+      "_ZN11CJNIHandler11SetIntFieldEPKci",
+      "_ZN11CJNIHandler13InitDataClassEP7_JNIEnvP8_jobjectPKc"
+    ],
+    "return": "void",
+    "arguments": [
+      {
+        "type": "void*",
+        "jni_type": "jobject",
+        "name": "arg0",
+        "signature": "Lcom/lgb/canmodule/CanDataInfo$GolfTyres;"
+      }
+    ],
+    "source": "abi/golf_getters.cpp",
+    "returncode": 0,
+    "error": null,
+    "output": "evidence/typed-golf-getters/ce57c.c",
+    "assertions": "evidence/typed-golf-getters/batch.assertions",
+    "assertions_sha256": "065d22bdd667fb92d8c3e34965a9f5c336c717ff862e1ecafb00f9c07b68435b",
+    "output_sha256": "ab307ea9a5b98c397e0181a4694f055192dd1bd45801a94e3ba9d270f1e94edd",
+    "json_output": "evidence/typed-golf-getters/batch.json",
+    "json_sha256": "ab5e2904ce9772ef99c61f0c58b2d3b17b9516db9e52e83d2b357156be940e77",
+    "caches": [
+      "0x25ae8c",
+      "0x25ae90"
+    ],
+    "evidence": "evidence/golf-getters.asm",
+    "assembly_corrections": [
+      "Use the shared dataHandler and original nativeCache slot identities; preserve cached pointer selection, scalar/array field order and interleaved update clears."
+    ]
+  },
+  {
+    "index": "36",
+    "table_vma": "0x2531b4",
+    "name": "GolfGetDriverAss",
+    "signature": "(Lcom/lgb/canmodule/CanDataInfo$GolfDriverAss;Lcom/lgb/canmodule/CanDataInfo$GolfDriverAss2;)V",
+    "pointer": "0xce635",
+    "addr": "0xce634",
+    "thumb": "True",
+    "symbols": [
+      "GolfGetDriverAss"
+    ],
+    "dependencies": [
+      "_ZN11CJNIHandler11SetIntFieldEPKci",
+      "_ZN11CJNIHandler13InitDataClassEP7_JNIEnvP8_jobjectPKc"
+    ],
+    "return": "void",
+    "arguments": [
+      {
+        "type": "void*",
+        "jni_type": "jobject",
+        "name": "arg0",
+        "signature": "Lcom/lgb/canmodule/CanDataInfo$GolfDriverAss;"
+      },
+      {
+        "type": "void*",
+        "jni_type": "jobject",
+        "name": "arg1",
+        "signature": "Lcom/lgb/canmodule/CanDataInfo$GolfDriverAss2;"
+      }
+    ],
+    "source": "abi/golf_getters.cpp",
+    "returncode": 0,
+    "error": null,
+    "output": "evidence/typed-golf-getters/ce634.c",
+    "assertions": "evidence/typed-golf-getters/batch.assertions",
+    "assertions_sha256": "065d22bdd667fb92d8c3e34965a9f5c336c717ff862e1ecafb00f9c07b68435b",
+    "output_sha256": "80fbc7330d1cd8b7bea2a3bac729cfe62c6af7f0e57c5147b46acfec544d5ce8",
+    "json_output": "evidence/typed-golf-getters/batch.json",
+    "json_sha256": "ab5e2904ce9772ef99c61f0c58b2d3b17b9516db9e52e83d2b357156be940e77",
+    "caches": [
+      "0x25ae8c",
+      "0x25ae90"
+    ],
+    "evidence": "evidence/golf-getters.asm",
+    "assembly_corrections": [
+      "Use the shared dataHandler and original nativeCache slot identities; preserve cached pointer selection, scalar/array field order and interleaved update clears."
+    ]
+  },
+  {
+    "index": "37",
+    "table_vma": "0x2531c0",
+    "name": "GolfGetParkMan",
+    "signature": "(Lcom/lgb/canmodule/CanDataInfo$GolfParkAndManoeur;)V",
+    "pointer": "0xce7f9",
+    "addr": "0xce7f8",
+    "thumb": "True",
+    "symbols": [
+      "GolfGetParkMan"
+    ],
+    "dependencies": [
+      "_ZN11CJNIHandler11SetIntFieldEPKci",
+      "_ZN11CJNIHandler13InitDataClassEP7_JNIEnvP8_jobjectPKc"
+    ],
+    "return": "void",
+    "arguments": [
+      {
+        "type": "void*",
+        "jni_type": "jobject",
+        "name": "arg0",
+        "signature": "Lcom/lgb/canmodule/CanDataInfo$GolfParkAndManoeur;"
+      }
+    ],
+    "source": "abi/golf_getters.cpp",
+    "returncode": 0,
+    "error": null,
+    "output": "evidence/typed-golf-getters/ce7f8.c",
+    "assertions": "evidence/typed-golf-getters/batch.assertions",
+    "assertions_sha256": "065d22bdd667fb92d8c3e34965a9f5c336c717ff862e1ecafb00f9c07b68435b",
+    "output_sha256": "0f7146d1865e57867adec91b7ad178ac9b4c99a84e94917db35f43890a916e29",
+    "json_output": "evidence/typed-golf-getters/batch.json",
+    "json_sha256": "ab5e2904ce9772ef99c61f0c58b2d3b17b9516db9e52e83d2b357156be940e77",
+    "caches": [
+      "0x25ae8c",
+      "0x25ae90"
+    ],
+    "evidence": "evidence/golf-getters.asm",
+    "assembly_corrections": [
+      "Use the shared dataHandler and original nativeCache slot identities; preserve cached pointer selection, scalar/array field order and interleaved update clears."
+    ]
+  },
+  {
+    "index": "38",
+    "table_vma": "0x2531cc",
+    "name": "GolfGetLight",
+    "signature": "(Lcom/lgb/canmodule/CanDataInfo$GolfLight;Lcom/lgb/canmodule/CanDataInfo$GolfLight2;)V",
+    "pointer": "0xce8f1",
+    "addr": "0xce8f0",
+    "thumb": "True",
+    "symbols": [
+      "GolfGetLight"
+    ],
+    "dependencies": [
+      "_ZN11CJNIHandler11SetIntFieldEPKci",
+      "_ZN11CJNIHandler13InitDataClassEP7_JNIEnvP8_jobjectPKc"
+    ],
+    "return": "void",
+    "arguments": [
+      {
+        "type": "void*",
+        "jni_type": "jobject",
+        "name": "arg0",
+        "signature": "Lcom/lgb/canmodule/CanDataInfo$GolfLight;"
+      },
+      {
+        "type": "void*",
+        "jni_type": "jobject",
+        "name": "arg1",
+        "signature": "Lcom/lgb/canmodule/CanDataInfo$GolfLight2;"
+      }
+    ],
+    "source": "abi/golf_getters.cpp",
+    "returncode": 0,
+    "error": null,
+    "output": "evidence/typed-golf-getters/ce8f0.c",
+    "assertions": "evidence/typed-golf-getters/batch.assertions",
+    "assertions_sha256": "065d22bdd667fb92d8c3e34965a9f5c336c717ff862e1ecafb00f9c07b68435b",
+    "output_sha256": "18df5f14ad320e605ca406389ed4f578c80153b692103972cc4fdbb94d828b6d",
+    "json_output": "evidence/typed-golf-getters/batch.json",
+    "json_sha256": "ab5e2904ce9772ef99c61f0c58b2d3b17b9516db9e52e83d2b357156be940e77",
+    "caches": [
+      "0x25ae8c",
+      "0x25ae90"
+    ],
+    "evidence": "evidence/golf-getters.asm",
+    "assembly_corrections": [
+      "Use the shared dataHandler and original nativeCache slot identities; preserve cached pointer selection, scalar/array field order and interleaved update clears."
+    ]
+  },
+  {
+    "index": "39",
+    "table_vma": "0x2531d8",
+    "name": "GolfGetMirrorWiper",
+    "signature": "(Lcom/lgb/canmodule/CanDataInfo$GolfMirrorsAndWipers;)V",
+    "pointer": "0xcea99",
+    "addr": "0xcea98",
+    "thumb": "True",
+    "symbols": [
+      "GolfGetMirrorWiper"
+    ],
+    "dependencies": [
+      "_ZN11CJNIHandler11SetIntFieldEPKci",
+      "_ZN11CJNIHandler13InitDataClassEP7_JNIEnvP8_jobjectPKc"
+    ],
+    "return": "void",
+    "arguments": [
+      {
+        "type": "void*",
+        "jni_type": "jobject",
+        "name": "arg0",
+        "signature": "Lcom/lgb/canmodule/CanDataInfo$GolfMirrorsAndWipers;"
+      }
+    ],
+    "source": "abi/golf_getters.cpp",
+    "returncode": 0,
+    "error": null,
+    "output": "evidence/typed-golf-getters/cea98.c",
+    "assertions": "evidence/typed-golf-getters/batch.assertions",
+    "assertions_sha256": "065d22bdd667fb92d8c3e34965a9f5c336c717ff862e1ecafb00f9c07b68435b",
+    "output_sha256": "4e04b6796751febd95e2f1d2a58ba18c52211977b96a79299f378dd4c11765af",
+    "json_output": "evidence/typed-golf-getters/batch.json",
+    "json_sha256": "ab5e2904ce9772ef99c61f0c58b2d3b17b9516db9e52e83d2b357156be940e77",
+    "caches": [
+      "0x25ae8c",
+      "0x25ae90"
+    ],
+    "evidence": "evidence/golf-getters.asm",
+    "assembly_corrections": [
+      "Use the shared dataHandler and original nativeCache slot identities; preserve cached pointer selection, scalar/array field order and interleaved update clears."
+    ]
+  },
+  {
+    "index": "40",
+    "table_vma": "0x2531e4",
+    "name": "GolfGetOpenClose",
+    "signature": "(Lcom/lgb/canmodule/CanDataInfo$GolfOpeningAndClosing;)V",
+    "pointer": "0xceb51",
+    "addr": "0xceb50",
+    "thumb": "True",
+    "symbols": [
+      "GolfGetOpenClose"
+    ],
+    "dependencies": [
+      "_ZN11CJNIHandler11SetIntFieldEPKci",
+      "_ZN11CJNIHandler13InitDataClassEP7_JNIEnvP8_jobjectPKc"
+    ],
+    "return": "void",
+    "arguments": [
+      {
+        "type": "void*",
+        "jni_type": "jobject",
+        "name": "arg0",
+        "signature": "Lcom/lgb/canmodule/CanDataInfo$GolfOpeningAndClosing;"
+      }
+    ],
+    "source": "abi/golf_getters.cpp",
+    "returncode": 0,
+    "error": null,
+    "output": "evidence/typed-golf-getters/ceb50.c",
+    "assertions": "evidence/typed-golf-getters/batch.assertions",
+    "assertions_sha256": "065d22bdd667fb92d8c3e34965a9f5c336c717ff862e1ecafb00f9c07b68435b",
+    "output_sha256": "42b55b62e0e16288e7a94e741f37feb72f11960d4995e8260fb544d50e166f52",
+    "json_output": "evidence/typed-golf-getters/batch.json",
+    "json_sha256": "ab5e2904ce9772ef99c61f0c58b2d3b17b9516db9e52e83d2b357156be940e77",
+    "caches": [
+      "0x25ae8c",
+      "0x25ae90"
+    ],
+    "evidence": "evidence/golf-getters.asm",
+    "assembly_corrections": [
+      "Use the shared dataHandler and original nativeCache slot identities; preserve cached pointer selection, scalar/array field order and interleaved update clears."
+    ]
+  },
+  {
+    "index": "41",
+    "table_vma": "0x2531f0",
+    "name": "GolfGetMFD",
+    "signature": "(Lcom/lgb/canmodule/CanDataInfo$GolfMFD;)V",
+    "pointer": "0xcec99",
+    "addr": "0xcec98",
+    "thumb": "True",
+    "symbols": [
+      "GolfGetMFD"
+    ],
+    "dependencies": [
+      "_ZN11CJNIHandler11SetIntFieldEPKci",
+      "_ZN11CJNIHandler13InitDataClassEP7_JNIEnvP8_jobjectPKc"
+    ],
+    "return": "void",
+    "arguments": [
+      {
+        "type": "void*",
+        "jni_type": "jobject",
+        "name": "arg0",
+        "signature": "Lcom/lgb/canmodule/CanDataInfo$GolfMFD;"
+      }
+    ],
+    "source": "abi/golf_getters.cpp",
+    "returncode": 0,
+    "error": null,
+    "output": "evidence/typed-golf-getters/cec98.c",
+    "assertions": "evidence/typed-golf-getters/batch.assertions",
+    "assertions_sha256": "065d22bdd667fb92d8c3e34965a9f5c336c717ff862e1ecafb00f9c07b68435b",
+    "output_sha256": "4ebfc7bdc8aacc7594b997a6c475b46eaf7b3b5f39c8c457021c2dd0912ebb9a",
+    "json_output": "evidence/typed-golf-getters/batch.json",
+    "json_sha256": "ab5e2904ce9772ef99c61f0c58b2d3b17b9516db9e52e83d2b357156be940e77",
+    "caches": [
+      "0x25ae8c",
+      "0x25ae90"
+    ],
+    "evidence": "evidence/golf-getters.asm",
+    "assembly_corrections": [
+      "Use the shared dataHandler and original nativeCache slot identities; preserve cached pointer selection, scalar/array field order and interleaved update clears."
+    ]
+  },
+  {
+    "index": "42",
+    "table_vma": "0x2531fc",
+    "name": "GolfGetUnits",
+    "signature": "(Lcom/lgb/canmodule/CanDataInfo$GolfUnits;)V",
+    "pointer": "0xceda1",
+    "addr": "0xceda0",
+    "thumb": "True",
+    "symbols": [
+      "GolfGetUnits"
+    ],
+    "dependencies": [
+      "_ZN11CJNIHandler11SetIntFieldEPKci",
+      "_ZN11CJNIHandler13InitDataClassEP7_JNIEnvP8_jobjectPKc"
+    ],
+    "return": "void",
+    "arguments": [
+      {
+        "type": "void*",
+        "jni_type": "jobject",
+        "name": "arg0",
+        "signature": "Lcom/lgb/canmodule/CanDataInfo$GolfUnits;"
+      }
+    ],
+    "source": "abi/golf_getters.cpp",
+    "returncode": 0,
+    "error": null,
+    "output": "evidence/typed-golf-getters/ceda0.c",
+    "assertions": "evidence/typed-golf-getters/batch.assertions",
+    "assertions_sha256": "065d22bdd667fb92d8c3e34965a9f5c336c717ff862e1ecafb00f9c07b68435b",
+    "output_sha256": "91c345fd07a6a681ba9de2159adc26c6907acd3d8beedc3aff8dbb6874435633",
+    "json_output": "evidence/typed-golf-getters/batch.json",
+    "json_sha256": "ab5e2904ce9772ef99c61f0c58b2d3b17b9516db9e52e83d2b357156be940e77",
+    "caches": [
+      "0x25ae8c",
+      "0x25ae90"
+    ],
+    "evidence": "evidence/golf-getters.asm",
+    "assembly_corrections": [
+      "Use the shared dataHandler and original nativeCache slot identities; preserve cached pointer selection, scalar/array field order and interleaved update clears."
+    ]
+  },
+  {
+    "index": "43",
+    "table_vma": "0x253208",
+    "name": "GolfGetNlhs",
+    "signature": "(Lcom/lgb/canmodule/CanDataInfo$GolfNlhsData;)V",
+    "pointer": "0xcee79",
+    "addr": "0xcee78",
+    "thumb": "True",
+    "symbols": [
+      "GolfGetNlhs"
+    ],
+    "dependencies": [
+      "_ZN11CJNIHandler11SetIntFieldEPKci",
+      "_ZN11CJNIHandler13InitDataClassEP7_JNIEnvP8_jobjectPKc",
+      "_ZN11CJNIHandler16SetIntArrayFieldEPKcPii"
+    ],
+    "return": "void",
+    "arguments": [
+      {
+        "type": "void*",
+        "jni_type": "jobject",
+        "name": "arg0",
+        "signature": "Lcom/lgb/canmodule/CanDataInfo$GolfNlhsData;"
+      }
+    ],
+    "source": "abi/golf_getters.cpp",
+    "returncode": 0,
+    "error": null,
+    "output": "evidence/typed-golf-getters/cee78.c",
+    "assertions": "evidence/typed-golf-getters/batch.assertions",
+    "assertions_sha256": "065d22bdd667fb92d8c3e34965a9f5c336c717ff862e1ecafb00f9c07b68435b",
+    "output_sha256": "560fea4c1956f1f56571e8f73a47a36b54d17362df929a990500422ca8c435a9",
+    "json_output": "evidence/typed-golf-getters/batch.json",
+    "json_sha256": "ab5e2904ce9772ef99c61f0c58b2d3b17b9516db9e52e83d2b357156be940e77",
+    "caches": [
+      "0x25ae8c"
+    ],
+    "evidence": "evidence/golf-getters.asm",
+    "assembly_corrections": [
+      "Use the shared dataHandler and original nativeCache slot identities; preserve cached pointer selection, scalar/array field order and interleaved update clears."
+    ]
+  },
+  {
+    "index": "44",
+    "table_vma": "0x253214",
+    "name": "GolfGetSeatDriveProfile",
+    "signature": "(Lcom/lgb/canmodule/CanDataInfo$GolfSeatDriveProfile;)V",
+    "pointer": "0xcef05",
+    "addr": "0xcef04",
+    "thumb": "True",
+    "symbols": [
+      "GolfGetSeatDriveProfile"
+    ],
+    "dependencies": [
+      "_ZN11CJNIHandler11SetIntFieldEPKci",
+      "_ZN11CJNIHandler13InitDataClassEP7_JNIEnvP8_jobjectPKc"
+    ],
+    "return": "void",
+    "arguments": [
+      {
+        "type": "void*",
+        "jni_type": "jobject",
+        "name": "arg0",
+        "signature": "Lcom/lgb/canmodule/CanDataInfo$GolfSeatDriveProfile;"
+      }
+    ],
+    "source": "abi/golf_getters.cpp",
+    "returncode": 0,
+    "error": null,
+    "output": "evidence/typed-golf-getters/cef04.c",
+    "assertions": "evidence/typed-golf-getters/batch.assertions",
+    "assertions_sha256": "065d22bdd667fb92d8c3e34965a9f5c336c717ff862e1ecafb00f9c07b68435b",
+    "output_sha256": "4e5ac11d3a7d0a55d5d6d68c791e301ed9a1d5ab0ab4d86ddf4d7f6300565586",
+    "json_output": "evidence/typed-golf-getters/batch.json",
+    "json_sha256": "ab5e2904ce9772ef99c61f0c58b2d3b17b9516db9e52e83d2b357156be940e77",
+    "caches": [
+      "0x25ae8c",
+      "0x25ae90"
+    ],
+    "evidence": "evidence/golf-getters.asm",
+    "assembly_corrections": [
+      "Use the shared dataHandler and original nativeCache slot identities; preserve cached pointer selection, scalar/array field order and interleaved update clears."
+    ]
+  },
+  {
+    "index": "45",
+    "table_vma": "0x253220",
+    "name": "GolfGetCarTip",
+    "signature": "(Lcom/lgb/canmodule/CanDataInfo$GolfCarTip;)V",
+    "pointer": "0xcefed",
+    "addr": "0xcefec",
+    "thumb": "True",
+    "symbols": [
+      "GolfGetCarTip"
+    ],
+    "dependencies": [
+      "_ZN11CJNIHandler11SetIntFieldEPKci",
+      "_ZN11CJNIHandler13InitDataClassEP7_JNIEnvP8_jobjectPKc",
+      "_ZN11CJNIHandler16SetIntArrayFieldEPKcPii"
+    ],
+    "return": "void",
+    "arguments": [
+      {
+        "type": "void*",
+        "jni_type": "jobject",
+        "name": "arg0",
+        "signature": "Lcom/lgb/canmodule/CanDataInfo$GolfCarTip;"
+      }
+    ],
+    "source": "abi/golf_getters.cpp",
+    "returncode": 0,
+    "error": null,
+    "output": "evidence/typed-golf-getters/cefec.c",
+    "assertions": "evidence/typed-golf-getters/batch.assertions",
+    "assertions_sha256": "065d22bdd667fb92d8c3e34965a9f5c336c717ff862e1ecafb00f9c07b68435b",
+    "output_sha256": "2ba6fa69236a7f1eeffff23e9721c4589b5ad1a97938414c09999bf6d4d590ff",
+    "json_output": "evidence/typed-golf-getters/batch.json",
+    "json_sha256": "ab5e2904ce9772ef99c61f0c58b2d3b17b9516db9e52e83d2b357156be940e77",
+    "caches": [
+      "0x25ae8c",
+      "0x25ae90"
+    ],
+    "evidence": "evidence/golf-getters.asm",
+    "assembly_corrections": [
+      "Use the shared dataHandler and original nativeCache slot identities; preserve cached pointer selection, scalar/array field order and interleaved update clears."
+    ]
+  },
+  {
+    "index": "46",
+    "table_vma": "0x25322c",
+    "name": "GolfGetReports",
+    "signature": "(Lcom/lgb/canmodule/CanDataInfo$GolfCarReports;)V",
+    "pointer": "0xcf085",
+    "addr": "0xcf084",
+    "thumb": "True",
+    "symbols": [
+      "GolfGetReports"
+    ],
+    "dependencies": [
+      "_ZN11CJNIHandler11SetIntFieldEPKci",
+      "_ZN11CJNIHandler13InitDataClassEP7_JNIEnvP8_jobjectPKc",
+      "_ZN11CJNIHandler16SetIntArrayFieldEPKcPii"
+    ],
+    "return": "void",
+    "arguments": [
+      {
+        "type": "void*",
+        "jni_type": "jobject",
+        "name": "arg0",
+        "signature": "Lcom/lgb/canmodule/CanDataInfo$GolfCarReports;"
+      }
+    ],
+    "source": "abi/golf_getters.cpp",
+    "returncode": 0,
+    "error": null,
+    "output": "evidence/typed-golf-getters/cf084.c",
+    "assertions": "evidence/typed-golf-getters/batch.assertions",
+    "assertions_sha256": "065d22bdd667fb92d8c3e34965a9f5c336c717ff862e1ecafb00f9c07b68435b",
+    "output_sha256": "07dc9940d76713dcc9263bd899691eca8aeeae08294e0751da2de6bbf56a6243",
+    "json_output": "evidence/typed-golf-getters/batch.json",
+    "json_sha256": "ab5e2904ce9772ef99c61f0c58b2d3b17b9516db9e52e83d2b357156be940e77",
+    "caches": [
+      "0x25ae8c",
+      "0x25ae90"
+    ],
+    "evidence": "evidence/golf-getters.asm",
+    "assembly_corrections": [
+      "Use the shared dataHandler and original nativeCache slot identities; preserve cached pointer selection, scalar/array field order and interleaved update clears."
+    ]
+  },
+  {
+    "index": "47",
+    "table_vma": "0x253238",
+    "name": "GolfGetDrivingRange",
+    "signature": "(Lcom/lgb/canmodule/CanDataInfo$GolfRange;)V",
+    "pointer": "0xcf109",
+    "addr": "0xcf108",
+    "thumb": "True",
+    "symbols": [
+      "GolfGetDrivingRange"
+    ],
+    "dependencies": [
+      "_ZN11CJNIHandler11SetIntFieldEPKci",
+      "_ZN11CJNIHandler13InitDataClassEP7_JNIEnvP8_jobjectPKc"
+    ],
+    "return": "void",
+    "arguments": [
+      {
+        "type": "void*",
+        "jni_type": "jobject",
+        "name": "arg0",
+        "signature": "Lcom/lgb/canmodule/CanDataInfo$GolfRange;"
+      }
+    ],
+    "source": "abi/golf_getters.cpp",
+    "returncode": 0,
+    "error": null,
+    "output": "evidence/typed-golf-getters/cf108.c",
+    "assertions": "evidence/typed-golf-getters/batch.assertions",
+    "assertions_sha256": "065d22bdd667fb92d8c3e34965a9f5c336c717ff862e1ecafb00f9c07b68435b",
+    "output_sha256": "d5484fc3461c0cac5c134e5684539ecb1788fc4b5db4eba6c672884652fdcaa0",
+    "json_output": "evidence/typed-golf-getters/batch.json",
+    "json_sha256": "ab5e2904ce9772ef99c61f0c58b2d3b17b9516db9e52e83d2b357156be940e77",
+    "caches": [
+      "0x25ae8c",
+      "0x25ae90",
+      "0x25b014"
+    ],
+    "evidence": "evidence/golf-getters.asm",
+    "assembly_corrections": [
+      "Use the shared dataHandler and original nativeCache slot identities; preserve cached pointer selection, scalar/array field order and interleaved update clears."
+    ]
+  },
+  {
+    "index": "48",
+    "table_vma": "0x253244",
+    "name": "GolfGetDrivingSinSatrt",
+    "signature": "(Lcom/lgb/canmodule/CanDataInfo$GolfDistance;Lcom/lgb/canmodule/CanDataInfo$GolfDrivingComm;Lcom/lgb/canmodule/CanDataInfo$GolfDrivingComm;Lcom/lgb/canmodule/CanDataInfo$GolfTravellingTime;)V",
+    "pointer": "0xcf199",
+    "addr": "0xcf198",
+    "thumb": "True",
+    "symbols": [
+      "GolfGetDrivingSinSatrt"
+    ],
+    "dependencies": [
+      "_ZN11CJNIHandler11SetIntFieldEPKci",
+      "_ZN11CJNIHandler13InitDataClassEP7_JNIEnvP8_jobjectPKc"
+    ],
+    "return": "void",
+    "arguments": [
+      {
+        "type": "void*",
+        "jni_type": "jobject",
+        "name": "arg0",
+        "signature": "Lcom/lgb/canmodule/CanDataInfo$GolfDistance;"
+      },
+      {
+        "type": "void*",
+        "jni_type": "jobject",
+        "name": "arg1",
+        "signature": "Lcom/lgb/canmodule/CanDataInfo$GolfDrivingComm;"
+      },
+      {
+        "type": "void*",
+        "jni_type": "jobject",
+        "name": "arg2",
+        "signature": "Lcom/lgb/canmodule/CanDataInfo$GolfDrivingComm;"
+      },
+      {
+        "type": "void*",
+        "jni_type": "jobject",
+        "name": "arg3",
+        "signature": "Lcom/lgb/canmodule/CanDataInfo$GolfTravellingTime;"
+      }
+    ],
+    "source": "abi/golf_getters.cpp",
+    "returncode": 0,
+    "error": null,
+    "output": "evidence/typed-golf-getters/cf198.c",
+    "assertions": "evidence/typed-golf-getters/batch.assertions",
+    "assertions_sha256": "065d22bdd667fb92d8c3e34965a9f5c336c717ff862e1ecafb00f9c07b68435b",
+    "output_sha256": "3f6346ff97982cb60b5dd28bcfa5cb8f088a2c6b364a2c606933a4bbdf87eba7",
+    "json_output": "evidence/typed-golf-getters/batch.json",
+    "json_sha256": "ab5e2904ce9772ef99c61f0c58b2d3b17b9516db9e52e83d2b357156be940e77",
+    "caches": [
+      "0x25ae8c",
+      "0x25ae90",
+      "0x25b014"
+    ],
+    "evidence": "evidence/golf-getters.asm",
+    "assembly_corrections": [
+      "Original VCVT.S32.F64 converts directly to signed 32-bit with truncation, saturation and NaN-to-zero; replace the misleading Kuna int64 intermediate.",
+      "Use the shared dataHandler and original nativeCache slot identities; preserve cached pointer selection, scalar/array field order and interleaved update clears."
+    ]
+  },
+  {
+    "index": "49",
+    "table_vma": "0x253250",
+    "name": "GolfGetDrivingSinRefu",
+    "signature": "(Lcom/lgb/canmodule/CanDataInfo$GolfDistance;Lcom/lgb/canmodule/CanDataInfo$GolfDrivingComm;Lcom/lgb/canmodule/CanDataInfo$GolfDrivingComm;Lcom/lgb/canmodule/CanDataInfo$GolfTravellingTime;)V",
+    "pointer": "0xcf3c9",
+    "addr": "0xcf3c8",
+    "thumb": "True",
+    "symbols": [
+      "GolfGetDrivingSinRefu"
+    ],
+    "dependencies": [
+      "_ZN11CJNIHandler11SetIntFieldEPKci",
+      "_ZN11CJNIHandler13InitDataClassEP7_JNIEnvP8_jobjectPKc"
+    ],
+    "return": "void",
+    "arguments": [
+      {
+        "type": "void*",
+        "jni_type": "jobject",
+        "name": "arg0",
+        "signature": "Lcom/lgb/canmodule/CanDataInfo$GolfDistance;"
+      },
+      {
+        "type": "void*",
+        "jni_type": "jobject",
+        "name": "arg1",
+        "signature": "Lcom/lgb/canmodule/CanDataInfo$GolfDrivingComm;"
+      },
+      {
+        "type": "void*",
+        "jni_type": "jobject",
+        "name": "arg2",
+        "signature": "Lcom/lgb/canmodule/CanDataInfo$GolfDrivingComm;"
+      },
+      {
+        "type": "void*",
+        "jni_type": "jobject",
+        "name": "arg3",
+        "signature": "Lcom/lgb/canmodule/CanDataInfo$GolfTravellingTime;"
+      }
+    ],
+    "source": "abi/golf_getters.cpp",
+    "returncode": 0,
+    "error": null,
+    "output": "evidence/typed-golf-getters/cf3c8.c",
+    "assertions": "evidence/typed-golf-getters/batch.assertions",
+    "assertions_sha256": "065d22bdd667fb92d8c3e34965a9f5c336c717ff862e1ecafb00f9c07b68435b",
+    "output_sha256": "66dd8c5226558f4ffe724fa4636bf689217c4e6d3bb90a4f4250f2262609fa90",
+    "json_output": "evidence/typed-golf-getters/batch.json",
+    "json_sha256": "ab5e2904ce9772ef99c61f0c58b2d3b17b9516db9e52e83d2b357156be940e77",
+    "caches": [
+      "0x25ae8c",
+      "0x25ae90",
+      "0x25b014"
+    ],
+    "evidence": "evidence/golf-getters.asm",
+    "assembly_corrections": [
+      "Original VCVT.S32.F64 converts directly to signed 32-bit with truncation, saturation and NaN-to-zero; replace the misleading Kuna int64 intermediate.",
+      "Use the shared dataHandler and original nativeCache slot identities; preserve cached pointer selection, scalar/array field order and interleaved update clears."
+    ]
+  },
+  {
+    "index": "50",
+    "table_vma": "0x25325c",
+    "name": "GolfGetDrivingLongTerm",
+    "signature": "(Lcom/lgb/canmodule/CanDataInfo$GolfDistance;Lcom/lgb/canmodule/CanDataInfo$GolfDrivingComm;Lcom/lgb/canmodule/CanDataInfo$GolfDrivingComm;Lcom/lgb/canmodule/CanDataInfo$GolfTravellingTime;)V",
+    "pointer": "0xcf5fd",
+    "addr": "0xcf5fc",
+    "thumb": "True",
+    "symbols": [
+      "GolfGetDrivingLongTerm"
+    ],
+    "dependencies": [
+      "_ZN11CJNIHandler11SetIntFieldEPKci",
+      "_ZN11CJNIHandler13InitDataClassEP7_JNIEnvP8_jobjectPKc"
+    ],
+    "return": "void",
+    "arguments": [
+      {
+        "type": "void*",
+        "jni_type": "jobject",
+        "name": "arg0",
+        "signature": "Lcom/lgb/canmodule/CanDataInfo$GolfDistance;"
+      },
+      {
+        "type": "void*",
+        "jni_type": "jobject",
+        "name": "arg1",
+        "signature": "Lcom/lgb/canmodule/CanDataInfo$GolfDrivingComm;"
+      },
+      {
+        "type": "void*",
+        "jni_type": "jobject",
+        "name": "arg2",
+        "signature": "Lcom/lgb/canmodule/CanDataInfo$GolfDrivingComm;"
+      },
+      {
+        "type": "void*",
+        "jni_type": "jobject",
+        "name": "arg3",
+        "signature": "Lcom/lgb/canmodule/CanDataInfo$GolfTravellingTime;"
+      }
+    ],
+    "source": "abi/golf_getters.cpp",
+    "returncode": 0,
+    "error": null,
+    "output": "evidence/typed-golf-getters/cf5fc.c",
+    "assertions": "evidence/typed-golf-getters/batch.assertions",
+    "assertions_sha256": "065d22bdd667fb92d8c3e34965a9f5c336c717ff862e1ecafb00f9c07b68435b",
+    "output_sha256": "a27cc85e66b96ed14b41e2f98da7a063556452bffc1d1f103716db9067820aff",
+    "json_output": "evidence/typed-golf-getters/batch.json",
+    "json_sha256": "ab5e2904ce9772ef99c61f0c58b2d3b17b9516db9e52e83d2b357156be940e77",
+    "caches": [
+      "0x25ae8c",
+      "0x25ae90",
+      "0x25b014"
+    ],
+    "evidence": "evidence/golf-getters.asm",
+    "assembly_corrections": [
+      "Original VCVT.S32.F64 converts directly to signed 32-bit with truncation, saturation and NaN-to-zero; replace the misleading Kuna int64 intermediate.",
+      "Use the shared dataHandler and original nativeCache slot identities; preserve cached pointer selection, scalar/array field order and interleaved update clears."
+    ]
+  },
+  {
+    "index": "51",
+    "table_vma": "0x253268",
+    "name": "GolfGetDrivingConvConsumers",
+    "signature": "(Lcom/lgb/canmodule/CanDataInfo$GolfConvConsumers;)V",
+    "pointer": "0xcf831",
+    "addr": "0xcf830",
+    "thumb": "True",
+    "symbols": [
+      "GolfGetDrivingConvConsumers"
+    ],
+    "dependencies": [
+      "_ZN11CJNIHandler11SetIntFieldEPKci",
+      "_ZN11CJNIHandler13InitDataClassEP7_JNIEnvP8_jobjectPKc"
+    ],
+    "return": "void",
+    "arguments": [
+      {
+        "type": "void*",
+        "jni_type": "jobject",
+        "name": "arg0",
+        "signature": "Lcom/lgb/canmodule/CanDataInfo$GolfConvConsumers;"
+      }
+    ],
+    "source": "abi/golf_getters.cpp",
+    "returncode": 0,
+    "error": null,
+    "output": "evidence/typed-golf-getters/cf830.c",
+    "assertions": "evidence/typed-golf-getters/batch.assertions",
+    "assertions_sha256": "065d22bdd667fb92d8c3e34965a9f5c336c717ff862e1ecafb00f9c07b68435b",
+    "output_sha256": "d732987055f2a800ad858a8f499da18998d0fce22fff2de085801b9d9709f26b",
+    "json_output": "evidence/typed-golf-getters/batch.json",
+    "json_sha256": "ab5e2904ce9772ef99c61f0c58b2d3b17b9516db9e52e83d2b357156be940e77",
+    "caches": [
+      "0x25ae8c",
+      "0x25ae90",
+      "0x25b014"
+    ],
+    "evidence": "evidence/golf-getters.asm",
+    "assembly_corrections": [
+      "Use the shared dataHandler and original nativeCache slot identities; preserve cached pointer selection, scalar/array field order and interleaved update clears."
+    ]
+  },
+  {
+    "index": "52",
+    "table_vma": "0x253274",
+    "name": "GolfGetConvConsumersInfo",
+    "signature": "(Lcom/lgb/canmodule/CanDataInfo$GolfConvConsumersInfo;)V",
+    "pointer": "0xcf8f5",
+    "addr": "0xcf8f4",
+    "thumb": "True",
+    "symbols": [
+      "GolfGetConvConsumersInfo"
+    ],
+    "dependencies": [
+      "_ZN11CJNIHandler11SetIntFieldEPKci",
+      "_ZN11CJNIHandler13InitDataClassEP7_JNIEnvP8_jobjectPKc",
+      "_ZN11CJNIHandler16SetIntArrayFieldEPKcPii"
+    ],
+    "return": "void",
+    "arguments": [
+      {
+        "type": "void*",
+        "jni_type": "jobject",
+        "name": "arg0",
+        "signature": "Lcom/lgb/canmodule/CanDataInfo$GolfConvConsumersInfo;"
+      }
+    ],
+    "source": "abi/golf_getters.cpp",
+    "returncode": 0,
+    "error": null,
+    "output": "evidence/typed-golf-getters/cf8f4.c",
+    "assertions": "evidence/typed-golf-getters/batch.assertions",
+    "assertions_sha256": "065d22bdd667fb92d8c3e34965a9f5c336c717ff862e1ecafb00f9c07b68435b",
+    "output_sha256": "bba0d825b0e2bd1706854943638ad2a50fb6219d854936808649eb5c2e427d58",
+    "json_output": "evidence/typed-golf-getters/batch.json",
+    "json_sha256": "ab5e2904ce9772ef99c61f0c58b2d3b17b9516db9e52e83d2b357156be940e77",
+    "caches": [
+      "0x25ae8c",
+      "0x25ae90"
+    ],
+    "evidence": "evidence/golf-getters.asm",
+    "assembly_corrections": [
+      "Use the shared dataHandler and original nativeCache slot identities; preserve cached pointer selection, scalar/array field order and interleaved update clears."
+    ]
+  },
+  {
+    "index": "53",
+    "table_vma": "0x253280",
+    "name": "GolfGetService",
+    "signature": "(Lcom/lgb/canmodule/CanDataInfo$GolfVehicleNo;Lcom/lgb/canmodule/CanDataInfo$GolfDaysComm;Lcom/lgb/canmodule/CanDataInfo$GolfDaysComm;Lcom/lgb/canmodule/CanDataInfo$GolfDistanceCommon;Lcom/lgb/canmodule/CanDataInfo$GolfDistanceCommon;)V",
+    "pointer": "0xcf98d",
+    "addr": "0xcf98c",
+    "thumb": "True",
+    "symbols": [
+      "GolfGetService"
+    ],
+    "dependencies": [
+      "_ZN11CJNIHandler11SetIntFieldEPKci",
+      "_ZN11CJNIHandler13InitDataClassEP7_JNIEnvP8_jobjectPKc",
+      "_ZN11CJNIHandler17SetByteArrayFieldEPKciS1_i"
+    ],
+    "return": "void",
+    "arguments": [
+      {
+        "type": "void*",
+        "jni_type": "jobject",
+        "name": "arg0",
+        "signature": "Lcom/lgb/canmodule/CanDataInfo$GolfVehicleNo;"
+      },
+      {
+        "type": "void*",
+        "jni_type": "jobject",
+        "name": "arg1",
+        "signature": "Lcom/lgb/canmodule/CanDataInfo$GolfDaysComm;"
+      },
+      {
+        "type": "void*",
+        "jni_type": "jobject",
+        "name": "arg2",
+        "signature": "Lcom/lgb/canmodule/CanDataInfo$GolfDaysComm;"
+      },
+      {
+        "type": "void*",
+        "jni_type": "jobject",
+        "name": "arg3",
+        "signature": "Lcom/lgb/canmodule/CanDataInfo$GolfDistanceCommon;"
+      },
+      {
+        "type": "void*",
+        "jni_type": "jobject",
+        "name": "arg4",
+        "signature": "Lcom/lgb/canmodule/CanDataInfo$GolfDistanceCommon;"
+      }
+    ],
+    "source": "abi/golf_getters.cpp",
+    "returncode": 0,
+    "error": null,
+    "output": "evidence/typed-golf-getters/cf98c.c",
+    "assertions": "evidence/typed-golf-getters/batch.assertions",
+    "assertions_sha256": "065d22bdd667fb92d8c3e34965a9f5c336c717ff862e1ecafb00f9c07b68435b",
+    "output_sha256": "bcf2a85e89529d295361125fd363bd524dcad96dfb4e9b3f22fcf228e4645a2a",
+    "json_output": "evidence/typed-golf-getters/batch.json",
+    "json_sha256": "ab5e2904ce9772ef99c61f0c58b2d3b17b9516db9e52e83d2b357156be940e77",
+    "caches": [
+      "0x25ae8c",
+      "0x25ae90",
+      "0x25b014"
+    ],
+    "evidence": "evidence/golf-getters.asm",
+    "assembly_corrections": [
+      "Use the shared dataHandler and original nativeCache slot identities; preserve cached pointer selection, scalar/array field order and interleaved update clears."
+    ]
+  },
+  {
+    "index": "54",
+    "table_vma": "0x25328c",
+    "name": "GolfGetACData",
+    "signature": "(Lcom/lgb/canmodule/CanDataInfo$GolfACData;)V",
+    "pointer": "0xcfc31",
+    "addr": "0xcfc30",
+    "thumb": "True",
+    "symbols": [
+      "GolfGetACData"
+    ],
+    "dependencies": [
+      "_ZN11CJNIHandler11SetIntFieldEPKci",
+      "_ZN11CJNIHandler13InitDataClassEP7_JNIEnvP8_jobjectPKc"
+    ],
+    "return": "void",
+    "arguments": [
+      {
+        "type": "void*",
+        "jni_type": "jobject",
+        "name": "arg0",
+        "signature": "Lcom/lgb/canmodule/CanDataInfo$GolfACData;"
+      }
+    ],
+    "source": "abi/golf_getters.cpp",
+    "returncode": 0,
+    "error": null,
+    "output": "evidence/typed-golf-getters/cfc30.c",
+    "assertions": "evidence/typed-golf-getters/batch.assertions",
+    "assertions_sha256": "065d22bdd667fb92d8c3e34965a9f5c336c717ff862e1ecafb00f9c07b68435b",
+    "output_sha256": "7dd8bae2ac87db3ad6f8878beeb7c53307c2770ea60cde144884cceed59d476b",
+    "json_output": "evidence/typed-golf-getters/batch.json",
+    "json_sha256": "ab5e2904ce9772ef99c61f0c58b2d3b17b9516db9e52e83d2b357156be940e77",
+    "caches": [
+      "0x25ae8c",
+      "0x25ae90",
+      "0x25b014"
+    ],
+    "evidence": "evidence/golf-getters.asm",
+    "assembly_corrections": [
+      "Use the shared dataHandler and original nativeCache slot identities; preserve cached pointer selection, scalar/array field order and interleaved update clears."
+    ]
+  },
+  {
+    "index": "55",
+    "table_vma": "0x253298",
+    "name": "GolfGetAdtEsc",
+    "signature": "(Lcom/lgb/canmodule/CanDataInfo$GolfAdtEscSystem;)V",
+    "pointer": "0xcfd39",
+    "addr": "0xcfd38",
+    "thumb": "True",
+    "symbols": [
+      "GolfGetAdtEsc"
+    ],
+    "dependencies": [
+      "_ZN11CJNIHandler11SetIntFieldEPKci",
+      "_ZN11CJNIHandler13InitDataClassEP7_JNIEnvP8_jobjectPKc"
+    ],
+    "return": "void",
+    "arguments": [
+      {
+        "type": "void*",
+        "jni_type": "jobject",
+        "name": "arg0",
+        "signature": "Lcom/lgb/canmodule/CanDataInfo$GolfAdtEscSystem;"
+      }
+    ],
+    "source": "abi/golf_getters.cpp",
+    "returncode": 0,
+    "error": null,
+    "output": "evidence/typed-golf-getters/cfd38.c",
+    "assertions": "evidence/typed-golf-getters/batch.assertions",
+    "assertions_sha256": "065d22bdd667fb92d8c3e34965a9f5c336c717ff862e1ecafb00f9c07b68435b",
+    "output_sha256": "881b83c19e1d3e567b5b9a99cc4723a752fbb2b404947020c037695fc48ef08e",
+    "json_output": "evidence/typed-golf-getters/batch.json",
+    "json_sha256": "ab5e2904ce9772ef99c61f0c58b2d3b17b9516db9e52e83d2b357156be940e77",
+    "caches": [
+      "0x25ae8c",
+      "0x25ae90"
+    ],
+    "evidence": "evidence/golf-getters.asm",
+    "assembly_corrections": [
+      "Use the shared dataHandler and original nativeCache slot identities; preserve cached pointer selection, scalar/array field order and interleaved update clears."
+    ]
+  },
+  {
+    "index": "56",
+    "table_vma": "0x2532a4",
+    "name": "GolfGetAdtTyres",
+    "signature": "(Lcom/lgb/canmodule/CanDataInfo$GolfAdtTyres;)V",
+    "pointer": "0xcfdad",
+    "addr": "0xcfdac",
+    "thumb": "True",
+    "symbols": [
+      "GolfGetAdtTyres"
+    ],
+    "dependencies": [
+      "_ZN11CJNIHandler11SetIntFieldEPKci",
+      "_ZN11CJNIHandler13InitDataClassEP7_JNIEnvP8_jobjectPKc"
+    ],
+    "return": "void",
+    "arguments": [
+      {
+        "type": "void*",
+        "jni_type": "jobject",
+        "name": "arg0",
+        "signature": "Lcom/lgb/canmodule/CanDataInfo$GolfAdtTyres;"
+      }
+    ],
+    "source": "abi/golf_getters.cpp",
+    "returncode": 0,
+    "error": null,
+    "output": "evidence/typed-golf-getters/cfdac.c",
+    "assertions": "evidence/typed-golf-getters/batch.assertions",
+    "assertions_sha256": "065d22bdd667fb92d8c3e34965a9f5c336c717ff862e1ecafb00f9c07b68435b",
+    "output_sha256": "8d007ba44b03fdc8e1ea6b5fb554937c3a3b9e699cee2a382f2501beea2c1c39",
+    "json_output": "evidence/typed-golf-getters/batch.json",
+    "json_sha256": "ab5e2904ce9772ef99c61f0c58b2d3b17b9516db9e52e83d2b357156be940e77",
+    "caches": [
+      "0x25ae8c",
+      "0x25ae90"
+    ],
+    "evidence": "evidence/golf-getters.asm",
+    "assembly_corrections": [
+      "Use the shared dataHandler and original nativeCache slot identities; preserve cached pointer selection, scalar/array field order and interleaved update clears."
+    ]
+  },
+  {
+    "index": "57",
+    "table_vma": "0x2532b0",
+    "name": "GolfGetAdtDriverAssist",
+    "signature": "(Lcom/lgb/canmodule/CanDataInfo$GolfAdtDriverAssist;Lcom/lgb/canmodule/CanDataInfo$GolfAdtDriverAssist2;)V",
+    "pointer": "0xcfe55",
+    "addr": "0xcfe54",
+    "thumb": "True",
+    "symbols": [
+      "GolfGetAdtDriverAssist"
+    ],
+    "dependencies": [
+      "_ZN11CJNIHandler11SetIntFieldEPKci",
+      "_ZN11CJNIHandler13InitDataClassEP7_JNIEnvP8_jobjectPKc"
+    ],
+    "return": "void",
+    "arguments": [
+      {
+        "type": "void*",
+        "jni_type": "jobject",
+        "name": "arg0",
+        "signature": "Lcom/lgb/canmodule/CanDataInfo$GolfAdtDriverAssist;"
+      },
+      {
+        "type": "void*",
+        "jni_type": "jobject",
+        "name": "arg1",
+        "signature": "Lcom/lgb/canmodule/CanDataInfo$GolfAdtDriverAssist2;"
+      }
+    ],
+    "source": "abi/golf_getters.cpp",
+    "returncode": 0,
+    "error": null,
+    "output": "evidence/typed-golf-getters/cfe54.c",
+    "assertions": "evidence/typed-golf-getters/batch.assertions",
+    "assertions_sha256": "065d22bdd667fb92d8c3e34965a9f5c336c717ff862e1ecafb00f9c07b68435b",
+    "output_sha256": "50bb253a3ce3612034615a36e6b487965385a3f298e587113d97e150a196c0a8",
+    "json_output": "evidence/typed-golf-getters/batch.json",
+    "json_sha256": "ab5e2904ce9772ef99c61f0c58b2d3b17b9516db9e52e83d2b357156be940e77",
+    "caches": [
+      "0x25ae8c",
+      "0x25ae90"
+    ],
+    "evidence": "evidence/golf-getters.asm",
+    "assembly_corrections": [
+      "Use the shared dataHandler and original nativeCache slot identities; preserve cached pointer selection, scalar/array field order and interleaved update clears."
+    ]
+  },
+  {
+    "index": "58",
+    "table_vma": "0x2532bc",
+    "name": "GolfGetAdtPM",
+    "signature": "(Lcom/lgb/canmodule/CanDataInfo$GolfAdtParkAndM;)V",
+    "pointer": "0xcffb1",
+    "addr": "0xcffb0",
+    "thumb": "True",
+    "symbols": [
+      "GolfGetAdtPM"
+    ],
+    "dependencies": [
+      "_ZN11CJNIHandler11SetIntFieldEPKci",
+      "_ZN11CJNIHandler13InitDataClassEP7_JNIEnvP8_jobjectPKc"
+    ],
+    "return": "void",
+    "arguments": [
+      {
+        "type": "void*",
+        "jni_type": "jobject",
+        "name": "arg0",
+        "signature": "Lcom/lgb/canmodule/CanDataInfo$GolfAdtParkAndM;"
+      }
+    ],
+    "source": "abi/golf_getters.cpp",
+    "returncode": 0,
+    "error": null,
+    "output": "evidence/typed-golf-getters/cffb0.c",
+    "assertions": "evidence/typed-golf-getters/batch.assertions",
+    "assertions_sha256": "065d22bdd667fb92d8c3e34965a9f5c336c717ff862e1ecafb00f9c07b68435b",
+    "output_sha256": "a2b22c17533c6f3def3b881746293ac11ce96c1146de7265ecfabdc0d91316ad",
+    "json_output": "evidence/typed-golf-getters/batch.json",
+    "json_sha256": "ab5e2904ce9772ef99c61f0c58b2d3b17b9516db9e52e83d2b357156be940e77",
+    "caches": [
+      "0x25ae8c",
+      "0x25ae90"
+    ],
+    "evidence": "evidence/golf-getters.asm",
+    "assembly_corrections": [
+      "Use the shared dataHandler and original nativeCache slot identities; preserve cached pointer selection, scalar/array field order and interleaved update clears."
+    ]
+  },
+  {
+    "index": "59",
+    "table_vma": "0x2532c8",
+    "name": "GolfGetAdtLight",
+    "signature": "(Lcom/lgb/canmodule/CanDataInfo$GolfAdtLight;Lcom/lgb/canmodule/CanDataInfo$GolfAdtLight2;)V",
+    "pointer": "0xd0089",
+    "addr": "0xd0088",
+    "thumb": "True",
+    "symbols": [
+      "GolfGetAdtLight"
+    ],
+    "dependencies": [
+      "_ZN11CJNIHandler11SetIntFieldEPKci",
+      "_ZN11CJNIHandler13InitDataClassEP7_JNIEnvP8_jobjectPKc"
+    ],
+    "return": "void",
+    "arguments": [
+      {
+        "type": "void*",
+        "jni_type": "jobject",
+        "name": "arg0",
+        "signature": "Lcom/lgb/canmodule/CanDataInfo$GolfAdtLight;"
+      },
+      {
+        "type": "void*",
+        "jni_type": "jobject",
+        "name": "arg1",
+        "signature": "Lcom/lgb/canmodule/CanDataInfo$GolfAdtLight2;"
+      }
+    ],
+    "source": "abi/golf_getters.cpp",
+    "returncode": 0,
+    "error": null,
+    "output": "evidence/typed-golf-getters/d0088.c",
+    "assertions": "evidence/typed-golf-getters/batch.assertions",
+    "assertions_sha256": "065d22bdd667fb92d8c3e34965a9f5c336c717ff862e1ecafb00f9c07b68435b",
+    "output_sha256": "e7ab37c4f4502bb58fb4d7c4ed95b53200c815830896d9ac5d269d7d801673bd",
+    "json_output": "evidence/typed-golf-getters/batch.json",
+    "json_sha256": "ab5e2904ce9772ef99c61f0c58b2d3b17b9516db9e52e83d2b357156be940e77",
+    "caches": [
+      "0x25ae8c",
+      "0x25ae90"
+    ],
+    "evidence": "evidence/golf-getters.asm",
+    "assembly_corrections": [
+      "Use the shared dataHandler and original nativeCache slot identities; preserve cached pointer selection, scalar/array field order and interleaved update clears."
+    ]
+  },
+  {
+    "index": "60",
+    "table_vma": "0x2532d4",
+    "name": "GolfGetAdtMW",
+    "signature": "(Lcom/lgb/canmodule/CanDataInfo$GolfAdtMirrorsAndW;)V",
+    "pointer": "0xd0241",
+    "addr": "0xd0240",
+    "thumb": "True",
+    "symbols": [
+      "GolfGetAdtMW"
+    ],
+    "dependencies": [
+      "_ZN11CJNIHandler11SetIntFieldEPKci",
+      "_ZN11CJNIHandler13InitDataClassEP7_JNIEnvP8_jobjectPKc"
+    ],
+    "return": "void",
+    "arguments": [
+      {
+        "type": "void*",
+        "jni_type": "jobject",
+        "name": "arg0",
+        "signature": "Lcom/lgb/canmodule/CanDataInfo$GolfAdtMirrorsAndW;"
+      }
+    ],
+    "source": "abi/golf_getters.cpp",
+    "returncode": 0,
+    "error": null,
+    "output": "evidence/typed-golf-getters/d0240.c",
+    "assertions": "evidence/typed-golf-getters/batch.assertions",
+    "assertions_sha256": "065d22bdd667fb92d8c3e34965a9f5c336c717ff862e1ecafb00f9c07b68435b",
+    "output_sha256": "2d6270c25a0ba373d3c37948d68a532186af668362cabf0b55d4f8589edc1028",
+    "json_output": "evidence/typed-golf-getters/batch.json",
+    "json_sha256": "ab5e2904ce9772ef99c61f0c58b2d3b17b9516db9e52e83d2b357156be940e77",
+    "caches": [
+      "0x25ae8c",
+      "0x25ae90"
+    ],
+    "evidence": "evidence/golf-getters.asm",
+    "assembly_corrections": [
+      "Use the shared dataHandler and original nativeCache slot identities; preserve cached pointer selection, scalar/array field order and interleaved update clears."
+    ]
+  },
+  {
+    "index": "61",
+    "table_vma": "0x2532e0",
+    "name": "GolfGetAdtOC",
+    "signature": "(Lcom/lgb/canmodule/CanDataInfo$GolfAdtOpenAndC;)V",
+    "pointer": "0xd02f9",
+    "addr": "0xd02f8",
+    "thumb": "True",
+    "symbols": [
+      "GolfGetAdtOC"
+    ],
+    "dependencies": [
+      "_ZN11CJNIHandler11SetIntFieldEPKci",
+      "_ZN11CJNIHandler13InitDataClassEP7_JNIEnvP8_jobjectPKc"
+    ],
+    "return": "void",
+    "arguments": [
+      {
+        "type": "void*",
+        "jni_type": "jobject",
+        "name": "arg0",
+        "signature": "Lcom/lgb/canmodule/CanDataInfo$GolfAdtOpenAndC;"
+      }
+    ],
+    "source": "abi/golf_getters.cpp",
+    "returncode": 0,
+    "error": null,
+    "output": "evidence/typed-golf-getters/d02f8.c",
+    "assertions": "evidence/typed-golf-getters/batch.assertions",
+    "assertions_sha256": "065d22bdd667fb92d8c3e34965a9f5c336c717ff862e1ecafb00f9c07b68435b",
+    "output_sha256": "3fdcd2c1ab81ac688b4ac0dcb266d0374af0d7350c1ec62ada3e24b3fd37c504",
+    "json_output": "evidence/typed-golf-getters/batch.json",
+    "json_sha256": "ab5e2904ce9772ef99c61f0c58b2d3b17b9516db9e52e83d2b357156be940e77",
+    "caches": [
+      "0x25ae8c",
+      "0x25ae90"
+    ],
+    "evidence": "evidence/golf-getters.asm",
+    "assembly_corrections": [
+      "Use the shared dataHandler and original nativeCache slot identities; preserve cached pointer selection, scalar/array field order and interleaved update clears."
+    ]
+  },
+  {
+    "index": "62",
+    "table_vma": "0x2532ec",
+    "name": "GolfGetAdtMFD",
+    "signature": "(Lcom/lgb/canmodule/CanDataInfo$GolfAdtMFD;)V",
+    "pointer": "0xd03a1",
+    "addr": "0xd03a0",
+    "thumb": "True",
+    "symbols": [
+      "GolfGetAdtMFD"
+    ],
+    "dependencies": [
+      "_ZN11CJNIHandler11SetIntFieldEPKci",
+      "_ZN11CJNIHandler13InitDataClassEP7_JNIEnvP8_jobjectPKc"
+    ],
+    "return": "void",
+    "arguments": [
+      {
+        "type": "void*",
+        "jni_type": "jobject",
+        "name": "arg0",
+        "signature": "Lcom/lgb/canmodule/CanDataInfo$GolfAdtMFD;"
+      }
+    ],
+    "source": "abi/golf_getters.cpp",
+    "returncode": 0,
+    "error": null,
+    "output": "evidence/typed-golf-getters/d03a0.c",
+    "assertions": "evidence/typed-golf-getters/batch.assertions",
+    "assertions_sha256": "065d22bdd667fb92d8c3e34965a9f5c336c717ff862e1ecafb00f9c07b68435b",
+    "output_sha256": "dfcfeb78631c86301322daf0c1d19752e092ab2d6d54525a5c163271d67c1924",
+    "json_output": "evidence/typed-golf-getters/batch.json",
+    "json_sha256": "ab5e2904ce9772ef99c61f0c58b2d3b17b9516db9e52e83d2b357156be940e77",
+    "caches": [
+      "0x25ae8c",
+      "0x25ae90"
+    ],
+    "evidence": "evidence/golf-getters.asm",
+    "assembly_corrections": [
+      "Use the shared dataHandler and original nativeCache slot identities; preserve cached pointer selection, scalar/array field order and interleaved update clears."
+    ]
+  },
+  {
+    "index": "63",
+    "table_vma": "0x2532f8",
+    "name": "GolfGetAdtUntis",
+    "signature": "(Lcom/lgb/canmodule/CanDataInfo$GolfAdtUnits;)V",
+    "pointer": "0xd04a9",
+    "addr": "0xd04a8",
+    "thumb": "True",
+    "symbols": [
+      "GolfGetAdtUntis"
+    ],
+    "dependencies": [
+      "_ZN11CJNIHandler11SetIntFieldEPKci",
+      "_ZN11CJNIHandler13InitDataClassEP7_JNIEnvP8_jobjectPKc"
+    ],
+    "return": "void",
+    "arguments": [
+      {
+        "type": "void*",
+        "jni_type": "jobject",
+        "name": "arg0",
+        "signature": "Lcom/lgb/canmodule/CanDataInfo$GolfAdtUnits;"
+      }
+    ],
+    "source": "abi/golf_getters.cpp",
+    "returncode": 0,
+    "error": null,
+    "output": "evidence/typed-golf-getters/d04a8.c",
+    "assertions": "evidence/typed-golf-getters/batch.assertions",
+    "assertions_sha256": "065d22bdd667fb92d8c3e34965a9f5c336c717ff862e1ecafb00f9c07b68435b",
+    "output_sha256": "2206102fb674fd347bfe435e91a1f485820ec33533cf65372391459bc8ecc310",
+    "json_output": "evidence/typed-golf-getters/batch.json",
+    "json_sha256": "ab5e2904ce9772ef99c61f0c58b2d3b17b9516db9e52e83d2b357156be940e77",
+    "caches": [
+      "0x25ae8c",
+      "0x25ae90"
+    ],
+    "evidence": "evidence/golf-getters.asm",
+    "assembly_corrections": [
+      "Use the shared dataHandler and original nativeCache slot identities; preserve cached pointer selection, scalar/array field order and interleaved update clears."
+    ]
+  },
+  {
+    "index": "64",
+    "table_vma": "0x253304",
+    "name": "GolfGetAdtChair",
+    "signature": "(Lcom/lgb/canmodule/CanDataInfo$GolfAdtChair;)V",
+    "pointer": "0xd0571",
+    "addr": "0xd0570",
+    "thumb": "True",
+    "symbols": [
+      "GolfGetAdtChair"
+    ],
+    "dependencies": [
+      "_ZN11CJNIHandler11SetIntFieldEPKci",
+      "_ZN11CJNIHandler13InitDataClassEP7_JNIEnvP8_jobjectPKc"
+    ],
+    "return": "void",
+    "arguments": [
+      {
+        "type": "void*",
+        "jni_type": "jobject",
+        "name": "arg0",
+        "signature": "Lcom/lgb/canmodule/CanDataInfo$GolfAdtChair;"
+      }
+    ],
+    "source": "abi/golf_getters.cpp",
+    "returncode": 0,
+    "error": null,
+    "output": "evidence/typed-golf-getters/d0570.c",
+    "assertions": "evidence/typed-golf-getters/batch.assertions",
+    "assertions_sha256": "065d22bdd667fb92d8c3e34965a9f5c336c717ff862e1ecafb00f9c07b68435b",
+    "output_sha256": "d6532dd8b48b60715bb6bb1c79d671449c466507dd1752c020806fb687e87176",
+    "json_output": "evidence/typed-golf-getters/batch.json",
+    "json_sha256": "ab5e2904ce9772ef99c61f0c58b2d3b17b9516db9e52e83d2b357156be940e77",
+    "caches": [
+      "0x25ae8c",
+      "0x25ae90"
+    ],
+    "evidence": "evidence/golf-getters.asm",
+    "assembly_corrections": [
+      "Use the shared dataHandler and original nativeCache slot identities; preserve cached pointer selection, scalar/array field order and interleaved update clears."
+    ]
+  },
+  {
+    "index": "65",
+    "table_vma": "0x253310",
+    "name": "GolfGetOilInfo",
+    "signature": "(Lcom/lgb/canmodule/CanDataInfo$GolfDrivingOil;)V",
+    "pointer": "0xd05e5",
+    "addr": "0xd05e4",
+    "thumb": "True",
+    "symbols": [
+      "GolfGetOilInfo"
+    ],
+    "dependencies": [
+      "_ZN11CJNIHandler11SetIntFieldEPKci",
+      "_ZN11CJNIHandler13InitDataClassEP7_JNIEnvP8_jobjectPKc"
+    ],
+    "return": "void",
+    "arguments": [
+      {
+        "type": "void*",
+        "jni_type": "jobject",
+        "name": "arg0",
+        "signature": "Lcom/lgb/canmodule/CanDataInfo$GolfDrivingOil;"
+      }
+    ],
+    "source": "abi/golf_getters.cpp",
+    "returncode": 0,
+    "error": null,
+    "output": "evidence/typed-golf-getters/d05e4.c",
+    "assertions": "evidence/typed-golf-getters/batch.assertions",
+    "assertions_sha256": "065d22bdd667fb92d8c3e34965a9f5c336c717ff862e1ecafb00f9c07b68435b",
+    "output_sha256": "84254583f794ca1e132daba2254ce1f3f885dd48d193e569e269ed9e5faeae76",
+    "json_output": "evidence/typed-golf-getters/batch.json",
+    "json_sha256": "ab5e2904ce9772ef99c61f0c58b2d3b17b9516db9e52e83d2b357156be940e77",
+    "caches": [
+      "0x25ae8c"
+    ],
+    "evidence": "evidence/golf-getters.asm",
+    "assembly_corrections": [
+      "Use the shared dataHandler and original nativeCache slot identities; preserve cached pointer selection, scalar/array field order and interleaved update clears."
+    ]
+  },
+  {
+    "index": "1383",
+    "table_vma": "0x2570d8",
+    "name": "GolfGetDrivingDataSinSatrt",
+    "signature": "(Lcom/lgb/canmodule/CanDataInfo$GolfRange;Lcom/lgb/canmodule/CanDataInfo$GolfRange;Lcom/lgb/canmodule/CanDataInfo$GolfDrivingComm;)V",
+    "pointer": "0x100531",
+    "addr": "0x100530",
+    "thumb": "True",
+    "symbols": [
+      "GolfGetDrivingDataSinSatrt"
+    ],
+    "dependencies": [
+      "_ZN11CJNIHandler11SetIntFieldEPKci",
+      "_ZN11CJNIHandler13InitDataClassEP7_JNIEnvP8_jobjectPKc"
+    ],
+    "return": "void",
+    "arguments": [
+      {
+        "type": "void*",
+        "jni_type": "jobject",
+        "name": "arg0",
+        "signature": "Lcom/lgb/canmodule/CanDataInfo$GolfRange;"
+      },
+      {
+        "type": "void*",
+        "jni_type": "jobject",
+        "name": "arg1",
+        "signature": "Lcom/lgb/canmodule/CanDataInfo$GolfRange;"
+      },
+      {
+        "type": "void*",
+        "jni_type": "jobject",
+        "name": "arg2",
+        "signature": "Lcom/lgb/canmodule/CanDataInfo$GolfDrivingComm;"
+      }
+    ],
+    "source": "abi/golf_getters.cpp",
+    "returncode": 0,
+    "error": null,
+    "output": "evidence/typed-golf-getters/100530.c",
+    "assertions": "evidence/typed-golf-getters/batch.assertions",
+    "assertions_sha256": "065d22bdd667fb92d8c3e34965a9f5c336c717ff862e1ecafb00f9c07b68435b",
+    "output_sha256": "cbe1908815ddd854e05f2d6e606b9cc8c7541fcfc4e2bdf07fe9725801da0e9d",
+    "json_output": "evidence/typed-golf-getters/batch.json",
+    "json_sha256": "ab5e2904ce9772ef99c61f0c58b2d3b17b9516db9e52e83d2b357156be940e77",
+    "caches": [
+      "0x25b014"
+    ],
+    "evidence": "evidence/golf-getters.asm",
+    "assembly_corrections": [
+      "Original VCVT.S32.F64 converts directly to signed 32-bit with truncation, saturation and NaN-to-zero; replace the misleading Kuna int64 intermediate.",
+      "Use the shared dataHandler and original nativeCache slot identities; preserve cached pointer selection, scalar/array field order and interleaved update clears."
+    ]
+  },
+  {
+    "index": "1384",
+    "table_vma": "0x2570e4",
+    "name": "GolfGetDrivingDataSinRefu",
+    "signature": "(Lcom/lgb/canmodule/CanDataInfo$GolfRange;Lcom/lgb/canmodule/CanDataInfo$GolfRange;Lcom/lgb/canmodule/CanDataInfo$GolfDrivingComm;)V",
+    "pointer": "0x1006a5",
+    "addr": "0x1006a4",
+    "thumb": "True",
+    "symbols": [
+      "GolfGetDrivingDataSinRefu"
+    ],
+    "dependencies": [
+      "_ZN11CJNIHandler11SetIntFieldEPKci",
+      "_ZN11CJNIHandler13InitDataClassEP7_JNIEnvP8_jobjectPKc"
+    ],
+    "return": "void",
+    "arguments": [
+      {
+        "type": "void*",
+        "jni_type": "jobject",
+        "name": "arg0",
+        "signature": "Lcom/lgb/canmodule/CanDataInfo$GolfRange;"
+      },
+      {
+        "type": "void*",
+        "jni_type": "jobject",
+        "name": "arg1",
+        "signature": "Lcom/lgb/canmodule/CanDataInfo$GolfRange;"
+      },
+      {
+        "type": "void*",
+        "jni_type": "jobject",
+        "name": "arg2",
+        "signature": "Lcom/lgb/canmodule/CanDataInfo$GolfDrivingComm;"
+      }
+    ],
+    "source": "abi/golf_getters.cpp",
+    "returncode": 0,
+    "error": null,
+    "output": "evidence/typed-golf-getters/1006a4.c",
+    "assertions": "evidence/typed-golf-getters/batch.assertions",
+    "assertions_sha256": "065d22bdd667fb92d8c3e34965a9f5c336c717ff862e1ecafb00f9c07b68435b",
+    "output_sha256": "cceecddfa743411a7af0aa66acf6ca06763b8cd90b1e8e974a2d45d0f39e59d0",
+    "json_output": "evidence/typed-golf-getters/batch.json",
+    "json_sha256": "ab5e2904ce9772ef99c61f0c58b2d3b17b9516db9e52e83d2b357156be940e77",
+    "caches": [
+      "0x25b014"
+    ],
+    "evidence": "evidence/golf-getters.asm",
+    "assembly_corrections": [
+      "Original VCVT.S32.F64 converts directly to signed 32-bit with truncation, saturation and NaN-to-zero; replace the misleading Kuna int64 intermediate.",
+      "Use the shared dataHandler and original nativeCache slot identities; preserve cached pointer selection, scalar/array field order and interleaved update clears."
+    ]
+  },
+  {
+    "index": "1385",
+    "table_vma": "0x2570f0",
+    "name": "GolfGetDrivingDataLongTerm",
+    "signature": "(Lcom/lgb/canmodule/CanDataInfo$GolfRange;Lcom/lgb/canmodule/CanDataInfo$GolfRange;Lcom/lgb/canmodule/CanDataInfo$GolfDrivingComm;)V",
+    "pointer": "0x100829",
+    "addr": "0x100828",
+    "thumb": "True",
+    "symbols": [
+      "GolfGetDrivingDataLongTerm"
+    ],
+    "dependencies": [
+      "_ZN11CJNIHandler11SetIntFieldEPKci",
+      "_ZN11CJNIHandler13InitDataClassEP7_JNIEnvP8_jobjectPKc"
+    ],
+    "return": "void",
+    "arguments": [
+      {
+        "type": "void*",
+        "jni_type": "jobject",
+        "name": "arg0",
+        "signature": "Lcom/lgb/canmodule/CanDataInfo$GolfRange;"
+      },
+      {
+        "type": "void*",
+        "jni_type": "jobject",
+        "name": "arg1",
+        "signature": "Lcom/lgb/canmodule/CanDataInfo$GolfRange;"
+      },
+      {
+        "type": "void*",
+        "jni_type": "jobject",
+        "name": "arg2",
+        "signature": "Lcom/lgb/canmodule/CanDataInfo$GolfDrivingComm;"
+      }
+    ],
+    "source": "abi/golf_getters.cpp",
+    "returncode": 0,
+    "error": null,
+    "output": "evidence/typed-golf-getters/100828.c",
+    "assertions": "evidence/typed-golf-getters/batch.assertions",
+    "assertions_sha256": "065d22bdd667fb92d8c3e34965a9f5c336c717ff862e1ecafb00f9c07b68435b",
+    "output_sha256": "61f0fa44b480b2bb3659e39c108144b3f1c663b8723fab5a4f1afea256076f99",
+    "json_output": "evidence/typed-golf-getters/batch.json",
+    "json_sha256": "ab5e2904ce9772ef99c61f0c58b2d3b17b9516db9e52e83d2b357156be940e77",
+    "caches": [
+      "0x25b014"
+    ],
+    "evidence": "evidence/golf-getters.asm",
+    "assembly_corrections": [
+      "Original VCVT.S32.F64 converts directly to signed 32-bit with truncation, saturation and NaN-to-zero; replace the misleading Kuna int64 intermediate.",
+      "Use the shared dataHandler and original nativeCache slot identities; preserve cached pointer selection, scalar/array field order and interleaved update clears."
+    ]
+  },
+  {
+    "index": "1386",
+    "table_vma": "0x2570fc",
+    "name": "GolfGetDrivingMode3Selection",
+    "signature": "(Lcom/lgb/canmodule/CanDataInfo$GolfWcDrivingMode3Selection;I)V",
+    "pointer": "0x10099d",
+    "addr": "0x10099c",
+    "thumb": "True",
+    "symbols": [
+      "GolfGetDrivingMode3Selection"
+    ],
+    "dependencies": [
+      "_ZN11CJNIHandler11SetIntFieldEPKci",
+      "_ZN11CJNIHandler13InitDataClassEP7_JNIEnvP8_jobjectPKc"
+    ],
+    "return": "void",
+    "arguments": [
+      {
+        "type": "void*",
+        "jni_type": "jobject",
+        "name": "arg0",
+        "signature": "Lcom/lgb/canmodule/CanDataInfo$GolfWcDrivingMode3Selection;"
+      },
+      {
+        "type": "int",
+        "jni_type": "jint",
+        "name": "arg1",
+        "signature": "I"
+      }
+    ],
+    "source": "abi/golf_getters.cpp",
+    "returncode": 0,
+    "error": null,
+    "output": "evidence/typed-golf-getters/10099c.c",
+    "assertions": "evidence/typed-golf-getters/batch.assertions",
+    "assertions_sha256": "065d22bdd667fb92d8c3e34965a9f5c336c717ff862e1ecafb00f9c07b68435b",
+    "output_sha256": "0da78edff4ab77788f1834b1a2e940c86c661028135b27f153b573b0756d48cb",
+    "json_output": "evidence/typed-golf-getters/batch.json",
+    "json_sha256": "ab5e2904ce9772ef99c61f0c58b2d3b17b9516db9e52e83d2b357156be940e77",
+    "caches": [
+      "0x25b014"
+    ],
+    "evidence": "evidence/golf-getters.asm",
+    "assembly_corrections": [
+      "Use the shared dataHandler and original nativeCache slot identities; preserve cached pointer selection, scalar/array field order and interleaved update clears."
+    ]
+  },
+  {
+    "index": "1388",
+    "table_vma": "0x257114",
+    "name": "GolfGetMixDrivingSet",
+    "signature": "(Lcom/lgb/canmodule/CanDataInfo$GolfWcMixDrivingSet;I)V",
+    "pointer": "0x100b09",
+    "addr": "0x100b08",
+    "thumb": "True",
+    "symbols": [
+      "GolfGetMixDrivingSet"
+    ],
+    "dependencies": [
+      "_ZN11CJNIHandler11SetIntFieldEPKci",
+      "_ZN11CJNIHandler13InitDataClassEP7_JNIEnvP8_jobjectPKc"
+    ],
+    "return": "void",
+    "arguments": [
+      {
+        "type": "void*",
+        "jni_type": "jobject",
+        "name": "arg0",
+        "signature": "Lcom/lgb/canmodule/CanDataInfo$GolfWcMixDrivingSet;"
+      },
+      {
+        "type": "int",
+        "jni_type": "jint",
+        "name": "arg1",
+        "signature": "I"
+      }
+    ],
+    "source": "abi/golf_getters.cpp",
+    "returncode": 0,
+    "error": null,
+    "output": "evidence/typed-golf-getters/100b08.c",
+    "assertions": "evidence/typed-golf-getters/batch.assertions",
+    "assertions_sha256": "065d22bdd667fb92d8c3e34965a9f5c336c717ff862e1ecafb00f9c07b68435b",
+    "output_sha256": "9833a18d7b155a8c82fa5f6765eba85afc10a553ffeaba5f5516aa869c74254f",
+    "json_output": "evidence/typed-golf-getters/batch.json",
+    "json_sha256": "ab5e2904ce9772ef99c61f0c58b2d3b17b9516db9e52e83d2b357156be940e77",
+    "caches": [
+      "0x25b014"
+    ],
+    "evidence": "evidence/golf-getters.asm",
+    "assembly_corrections": [
+      "Use the shared dataHandler and original nativeCache slot identities; preserve cached pointer selection, scalar/array field order and interleaved update clears."
+    ]
+  },
+  {
+    "index": "1515",
+    "table_vma": "0x257708",
+    "name": "GolfGetEleSet",
+    "signature": "(Lcom/lgb/canmodule/CanDataInfo$GolfEleSet;)V",
+    "pointer": "0x104e69",
+    "addr": "0x104e68",
+    "thumb": "True",
+    "symbols": [
+      "GolfGetEleSet"
+    ],
+    "dependencies": [
+      "_ZN11CJNIHandler11SetIntFieldEPKci",
+      "_ZN11CJNIHandler13InitDataClassEP7_JNIEnvP8_jobjectPKc"
+    ],
+    "return": "void",
+    "arguments": [
+      {
+        "type": "void*",
+        "jni_type": "jobject",
+        "name": "arg0",
+        "signature": "Lcom/lgb/canmodule/CanDataInfo$GolfEleSet;"
+      }
+    ],
+    "source": "abi/golf_getters.cpp",
+    "returncode": 0,
+    "error": null,
+    "output": "evidence/typed-golf-getters/104e68.c",
+    "assertions": "evidence/typed-golf-getters/batch.assertions",
+    "assertions_sha256": "065d22bdd667fb92d8c3e34965a9f5c336c717ff862e1ecafb00f9c07b68435b",
+    "output_sha256": "5d2f5b1dca3c40543cf87f292f18ac44a33413cba99d96e1ac5f0166409bdfae",
+    "json_output": "evidence/typed-golf-getters/batch.json",
+    "json_sha256": "ab5e2904ce9772ef99c61f0c58b2d3b17b9516db9e52e83d2b357156be940e77",
+    "caches": [
+      "0x25ae8c"
+    ],
+    "evidence": "evidence/golf-getters.asm",
+    "assembly_corrections": [
+      "Use the shared dataHandler and original nativeCache slot identities; preserve cached pointer selection, scalar/array field order and interleaved update clears."
+    ]
+  },
+  {
+    "index": "1516",
+    "table_vma": "0x257714",
+    "name": "GolfGetElefRangeData",
+    "signature": "(Lcom/lgb/canmodule/CanDataInfo$GolfRange;Lcom/lgb/canmodule/CanDataInfo$GolfRange;)V",
+    "pointer": "0x104ef9",
+    "addr": "0x104ef8",
+    "thumb": "True",
+    "symbols": [
+      "GolfGetElefRangeData"
+    ],
+    "dependencies": [
+      "_ZN11CJNIHandler11SetIntFieldEPKci",
+      "_ZN11CJNIHandler13InitDataClassEP7_JNIEnvP8_jobjectPKc"
+    ],
+    "return": "void",
+    "arguments": [
+      {
+        "type": "void*",
+        "jni_type": "jobject",
+        "name": "arg0",
+        "signature": "Lcom/lgb/canmodule/CanDataInfo$GolfRange;"
+      },
+      {
+        "type": "void*",
+        "jni_type": "jobject",
+        "name": "arg1",
+        "signature": "Lcom/lgb/canmodule/CanDataInfo$GolfRange;"
+      }
+    ],
+    "source": "abi/golf_getters.cpp",
+    "returncode": 0,
+    "error": null,
+    "output": "evidence/typed-golf-getters/104ef8.c",
+    "assertions": "evidence/typed-golf-getters/batch.assertions",
+    "assertions_sha256": "065d22bdd667fb92d8c3e34965a9f5c336c717ff862e1ecafb00f9c07b68435b",
+    "output_sha256": "81a448b1c2452d807d725a93a48b9fd07916bd355a0c60aa40ed9b4d797a4b26",
+    "json_output": "evidence/typed-golf-getters/batch.json",
+    "json_sha256": "ab5e2904ce9772ef99c61f0c58b2d3b17b9516db9e52e83d2b357156be940e77",
+    "caches": [
+      "0x25ae8c"
+    ],
+    "evidence": "evidence/golf-getters.asm",
+    "assembly_corrections": [
+      "Use the shared dataHandler and original nativeCache slot identities; preserve cached pointer selection, scalar/array field order and interleaved update clears."
+    ]
+  },
+  {
+    "index": "1517",
+    "table_vma": "0x257720",
+    "name": "GolfGetAveEleConData",
+    "signature": "(Lcom/lgb/canmodule/CanDataInfo$GolfDrivingComm;Lcom/lgb/canmodule/CanDataInfo$GolfDrivingComm;Lcom/lgb/canmodule/CanDataInfo$GolfDrivingComm;)V",
+    "pointer": "0x104ff1",
+    "addr": "0x104ff0",
+    "thumb": "True",
+    "symbols": [
+      "GolfGetAveEleConData"
+    ],
+    "dependencies": [
+      "_ZN11CJNIHandler11SetIntFieldEPKci",
+      "_ZN11CJNIHandler13InitDataClassEP7_JNIEnvP8_jobjectPKc"
+    ],
+    "return": "void",
+    "arguments": [
+      {
+        "type": "void*",
+        "jni_type": "jobject",
+        "name": "arg0",
+        "signature": "Lcom/lgb/canmodule/CanDataInfo$GolfDrivingComm;"
+      },
+      {
+        "type": "void*",
+        "jni_type": "jobject",
+        "name": "arg1",
+        "signature": "Lcom/lgb/canmodule/CanDataInfo$GolfDrivingComm;"
+      },
+      {
+        "type": "void*",
+        "jni_type": "jobject",
+        "name": "arg2",
+        "signature": "Lcom/lgb/canmodule/CanDataInfo$GolfDrivingComm;"
+      }
+    ],
+    "source": "abi/golf_getters.cpp",
+    "returncode": 0,
+    "error": null,
+    "output": "evidence/typed-golf-getters/104ff0.c",
+    "assertions": "evidence/typed-golf-getters/batch.assertions",
+    "assertions_sha256": "065d22bdd667fb92d8c3e34965a9f5c336c717ff862e1ecafb00f9c07b68435b",
+    "output_sha256": "8740f94a6dafd5f1b083b061c8cc5065b4754a6b7c4dba4f03f1f6bf51fbf013",
+    "json_output": "evidence/typed-golf-getters/batch.json",
+    "json_sha256": "ab5e2904ce9772ef99c61f0c58b2d3b17b9516db9e52e83d2b357156be940e77",
+    "caches": [
+      "0x25ae8c"
+    ],
+    "evidence": "evidence/golf-getters.asm",
+    "assembly_corrections": [
+      "Original VCVT.S32.F64 converts directly to signed 32-bit with truncation, saturation and NaN-to-zero; replace the misleading Kuna int64 intermediate.",
+      "Use the shared dataHandler and original nativeCache slot identities; preserve cached pointer selection, scalar/array field order and interleaved update clears."
+    ]
+  }
+]

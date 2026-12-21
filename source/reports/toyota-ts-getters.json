@@ -1,0 +1,174 @@
+[
+  {
+    "index": "2016",
+    "table_vma": "0x258e84",
+    "name": "ToyotaTsGetAcInfo",
+    "signature": "(Lcom/lgb/canmodule/CanDataInfo$ToyotaTsAcInfo;I)V",
+    "pointer": "0x1174e9",
+    "addr": "0x1174e8",
+    "thumb": "True",
+    "symbols": [
+      "ToyotaTsGetAcInfo"
+    ],
+    "return": "void",
+    "arguments": [
+      {
+        "type": "void*",
+        "jni_type": "jobject",
+        "name": "arg0",
+        "signature": "Lcom/lgb/canmodule/CanDataInfo$ToyotaTsAcInfo;"
+      },
+      {
+        "type": "int",
+        "jni_type": "jint",
+        "name": "arg1",
+        "signature": "I"
+      }
+    ],
+    "source": "abi/toyota_ts_getters.cpp",
+    "returncode": 0,
+    "error": null,
+    "output": "evidence/typed-toyota-ts-getters/1174e8.c",
+    "assertions": "evidence/typed-toyota-ts-getters/batch.assertions",
+    "assertions_sha256": "892513f280f5b16b1877610fe3b0a4b01dbcbb68041ff6c6d1bb468af028b4e6",
+    "output_sha256": "14d5803853b9bef1d5ccd768b060bf446ade0c5257d34b3d675f4be69daf8f2c",
+    "json_output": "evidence/typed-toyota-ts-getters/batch.json",
+    "json_sha256": "dd3d8b4955167c047bc67693c0408e4fb9037624a5608df443c488e585efb489",
+    "caches": [
+      "0x25b364"
+    ],
+    "evidence": "evidence/toyota-ts-getters.asm",
+    "assembly_corrections": [
+      "Use the shared dataHandler and original nativeCache slot identities; preserve cached pointer selection, scalar/array field order and interleaved update clears."
+    ]
+  },
+  {
+    "index": "2019",
+    "table_vma": "0x258ea8",
+    "name": "ToyotaTsGetExtSet",
+    "signature": "(Lcom/lgb/canmodule/CanDataInfo$ToyotaTsExtSet;I)V",
+    "pointer": "0x117a11",
+    "addr": "0x117a10",
+    "thumb": "True",
+    "symbols": [
+      "ToyotaTsGetExtSet"
+    ],
+    "return": "void",
+    "arguments": [
+      {
+        "type": "void*",
+        "jni_type": "jobject",
+        "name": "arg0",
+        "signature": "Lcom/lgb/canmodule/CanDataInfo$ToyotaTsExtSet;"
+      },
+      {
+        "type": "int",
+        "jni_type": "jint",
+        "name": "arg1",
+        "signature": "I"
+      }
+    ],
+    "source": "abi/toyota_ts_getters.cpp",
+    "returncode": 0,
+    "error": null,
+    "output": "evidence/typed-toyota-ts-getters/117a10.c",
+    "assertions": "evidence/typed-toyota-ts-getters/batch.assertions",
+    "assertions_sha256": "892513f280f5b16b1877610fe3b0a4b01dbcbb68041ff6c6d1bb468af028b4e6",
+    "output_sha256": "14c149678a6add9ebe05d21620098603f46761bcedcd873bbb8c0714d141fb14",
+    "json_output": "evidence/typed-toyota-ts-getters/batch.json",
+    "json_sha256": "dd3d8b4955167c047bc67693c0408e4fb9037624a5608df443c488e585efb489",
+    "caches": [
+      "0x25b364"
+    ],
+    "evidence": "evidence/toyota-ts-getters.asm",
+    "assembly_corrections": [
+      "Use the shared dataHandler and original nativeCache slot identities; preserve cached pointer selection, scalar/array field order and interleaved update clears."
+    ]
+  },
+  {
+    "index": "2020",
+    "table_vma": "0x258eb4",
+    "name": "ToyotaTsGetInSet",
+    "signature": "(Lcom/lgb/canmodule/CanDataInfo$ToyotaTsInSet;I)V",
+    "pointer": "0x117c29",
+    "addr": "0x117c28",
+    "thumb": "True",
+    "symbols": [
+      "ToyotaTsGetInSet"
+    ],
+    "return": "void",
+    "arguments": [
+      {
+        "type": "void*",
+        "jni_type": "jobject",
+        "name": "arg0",
+        "signature": "Lcom/lgb/canmodule/CanDataInfo$ToyotaTsInSet;"
+      },
+      {
+        "type": "int",
+        "jni_type": "jint",
+        "name": "arg1",
+        "signature": "I"
+      }
+    ],
+    "source": "abi/toyota_ts_getters.cpp",
+    "returncode": 0,
+    "error": null,
+    "output": "evidence/typed-toyota-ts-getters/117c28.c",
+    "assertions": "evidence/typed-toyota-ts-getters/batch.assertions",
+    "assertions_sha256": "892513f280f5b16b1877610fe3b0a4b01dbcbb68041ff6c6d1bb468af028b4e6",
+    "output_sha256": "b49f229e60a78fc6b66fa2dca3c5d62dd5ac9a4e5badfbd121034d1696a279ae",
+    "json_output": "evidence/typed-toyota-ts-getters/batch.json",
+    "json_sha256": "dd3d8b4955167c047bc67693c0408e4fb9037624a5608df443c488e585efb489",
+    "caches": [
+      "0x25b364"
+    ],
+    "evidence": "evidence/toyota-ts-getters.asm",
+    "assembly_corrections": [
+      "Use the shared dataHandler and original nativeCache slot identities; preserve cached pointer selection, scalar/array field order and interleaved update clears."
+    ]
+  },
+  {
+    "index": "2021",
+    "table_vma": "0x258ec0",
+    "name": "ToyotaTsGetOtherSet",
+    "signature": "(Lcom/lgb/canmodule/CanDataInfo$ToyotaTsOtherSet;I)V",
+    "pointer": "0x117e51",
+    "addr": "0x117e50",
+    "thumb": "True",
+    "symbols": [
+      "ToyotaTsGetOtherSet"
+    ],
+    "return": "void",
+    "arguments": [
+      {
+        "type": "void*",
+        "jni_type": "jobject",
+        "name": "arg0",
+        "signature": "Lcom/lgb/canmodule/CanDataInfo$ToyotaTsOtherSet;"
+      },
+      {
+        "type": "int",
+        "jni_type": "jint",
+        "name": "arg1",
+        "signature": "I"
+      }
+    ],
+    "source": "abi/toyota_ts_getters.cpp",
+    "returncode": 0,
+    "error": null,
+    "output": "evidence/typed-toyota-ts-getters/117e50.c",
+    "assertions": "evidence/typed-toyota-ts-getters/batch.assertions",
+    "assertions_sha256": "892513f280f5b16b1877610fe3b0a4b01dbcbb68041ff6c6d1bb468af028b4e6",
+    "output_sha256": "c4d85ca0942fb62ac96cb77619154a1596b57a7a7a96638c8117cc301741b664",
+    "json_output": "evidence/typed-toyota-ts-getters/batch.json",
+    "json_sha256": "dd3d8b4955167c047bc67693c0408e4fb9037624a5608df443c488e585efb489",
+    "caches": [
+      "0x25b364"
+    ],
+    "evidence": "evidence/toyota-ts-getters.asm",
+    "assembly_corrections": [
+      "Use the shared dataHandler and original nativeCache slot identities; preserve cached pointer selection, scalar/array field order and interleaved update clears."
+    ]
+  }
+]

@@ -1,0 +1,1712 @@
+[
+  {
+    "addr": "0x11bc10",
+    "name": "CCanGolfBase::Deal_Tpms",
+    "symbols": [
+      "_ZN12CCanGolfBase9Deal_TpmsEPh"
+    ],
+    "dependencies": {},
+    "types": [
+      "void*",
+      "unsigned char*"
+    ],
+    "return": "void",
+    "source": "abi/tpms_decoders.cpp",
+    "output": "evidence/typed-tpms-decoders/11bc10.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-tpms-decoders/batch.assertions",
+    "assertions_sha256": "71a958d5d158a615ca04fc2365cb458fd8817e52adf93b99df1bd75f0cb45edc",
+    "output_sha256": "8c6073d6e982f9835a31b8f7e6e4ccf536d5be483e2a117e3f73cf7890f94a13",
+    "json_output": "evidence/typed-tpms-decoders/batch.json",
+    "json_sha256": "bfb004087e7304567b5cbe73b27e0ebd4c18c2b8f6aa545717d17a4139dce91d"
+  },
+  {
+    "addr": "0x11bc4e",
+    "name": "CCanGolfBase::Deal_TpmsWarn",
+    "symbols": [
+      "_ZN12CCanGolfBase13Deal_TpmsWarnEPh"
+    ],
+    "dependencies": {
+      "_ZN4CCan7GotoWinEi": {
+        "addr": "0xc48d0",
+        "name": "CCan::GotoWin(int)",
+        "symbol": "_ZN4CCan7GotoWinEi",
+        "types": [
+          "void*",
+          "int"
+        ],
+        "return": "unsigned int",
+        "member": true,
+        "inferred_kuna_return": "unsigned int"
+      }
+    },
+    "types": [
+      "void*",
+      "unsigned char*"
+    ],
+    "return": "void",
+    "source": "abi/tpms_decoders.cpp",
+    "output": "evidence/typed-tpms-decoders/11bc4e.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-tpms-decoders/batch.assertions",
+    "assertions_sha256": "71a958d5d158a615ca04fc2365cb458fd8817e52adf93b99df1bd75f0cb45edc",
+    "output_sha256": "af1a386ae93b52ce02639155b13ec1ce35cd2039f97142943cc60fc960f18d63",
+    "json_output": "evidence/typed-tpms-decoders/batch.json",
+    "json_sha256": "bfb004087e7304567b5cbe73b27e0ebd4c18c2b8f6aa545717d17a4139dce91d"
+  },
+  {
+    "addr": "0x11eed6",
+    "name": "CCanToyota::DealTPMS",
+    "symbols": [
+      "_ZN10CCanToyota8DealTPMSEPh"
+    ],
+    "dependencies": {},
+    "types": [
+      "void*",
+      "unsigned char*"
+    ],
+    "return": "void",
+    "source": "abi/tpms_decoders.cpp",
+    "output": "evidence/typed-tpms-decoders/11eed6.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-tpms-decoders/batch.assertions",
+    "assertions_sha256": "71a958d5d158a615ca04fc2365cb458fd8817e52adf93b99df1bd75f0cb45edc",
+    "output_sha256": "8d4210b428ed0194a822495e1df65ac72a4aff68c370e70b3f70d6c4b8e64773",
+    "json_output": "evidence/typed-tpms-decoders/batch.json",
+    "json_sha256": "bfb004087e7304567b5cbe73b27e0ebd4c18c2b8f6aa545717d17a4139dce91d"
+  },
+  {
+    "addr": "0x12444a",
+    "name": "CCanGM::DealTPMS",
+    "symbols": [
+      "_ZN6CCanGM8DealTPMSEPh"
+    ],
+    "dependencies": {},
+    "types": [
+      "void*",
+      "unsigned char*"
+    ],
+    "return": "void",
+    "source": "abi/tpms_decoders.cpp",
+    "output": "evidence/typed-tpms-decoders/12444a.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-tpms-decoders/batch.assertions",
+    "assertions_sha256": "71a958d5d158a615ca04fc2365cb458fd8817e52adf93b99df1bd75f0cb45edc",
+    "output_sha256": "eb1c090b5b71edb65e1b48b68e495135cbdd075166456b50ae7cd933f2f78c8d",
+    "json_output": "evidence/typed-tpms-decoders/batch.json",
+    "json_sha256": "bfb004087e7304567b5cbe73b27e0ebd4c18c2b8f6aa545717d17a4139dce91d"
+  },
+  {
+    "addr": "0x130608",
+    "name": "CCanMG_GS::DealTpms",
+    "symbols": [
+      "_ZN9CCanMG_GS8DealTpmsEPh"
+    ],
+    "dependencies": {},
+    "types": [
+      "void*",
+      "unsigned char*"
+    ],
+    "return": "void",
+    "source": "abi/tpms_decoders.cpp",
+    "output": "evidence/typed-tpms-decoders/130608.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-tpms-decoders/batch.assertions",
+    "assertions_sha256": "71a958d5d158a615ca04fc2365cb458fd8817e52adf93b99df1bd75f0cb45edc",
+    "output_sha256": "4b8b4418e656ca8d327762d83a05d6fb24e4437c8cfe491692b037965b6cac3b",
+    "json_output": "evidence/typed-tpms-decoders/batch.json",
+    "json_sha256": "bfb004087e7304567b5cbe73b27e0ebd4c18c2b8f6aa545717d17a4139dce91d"
+  },
+  {
+    "addr": "0x131840",
+    "name": "CCanJACRefine::DealTpmsWarn",
+    "symbols": [
+      "_ZN13CCanJACRefine12DealTpmsWarnEPh"
+    ],
+    "dependencies": {
+      "_ZN4CCan7GotoWinEi": {
+        "addr": "0xc48d0",
+        "name": "CCan::GotoWin(int)",
+        "symbol": "_ZN4CCan7GotoWinEi",
+        "types": [
+          "void*",
+          "int"
+        ],
+        "return": "unsigned int",
+        "member": true,
+        "inferred_kuna_return": "unsigned int"
+      }
+    },
+    "types": [
+      "void*",
+      "unsigned char*"
+    ],
+    "return": "void",
+    "source": "abi/tpms_decoders.cpp",
+    "output": "evidence/typed-tpms-decoders/131840.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-tpms-decoders/batch.assertions",
+    "assertions_sha256": "71a958d5d158a615ca04fc2365cb458fd8817e52adf93b99df1bd75f0cb45edc",
+    "output_sha256": "1f509f8d906aa56e98cb4b88b424a0cc57fcd94581c42cc1c642e61307d9b655",
+    "json_output": "evidence/typed-tpms-decoders/batch.json",
+    "json_sha256": "bfb004087e7304567b5cbe73b27e0ebd4c18c2b8f6aa545717d17a4139dce91d"
+  },
+  {
+    "addr": "0x13ec38",
+    "name": "CCanKadjar::DealTpmsInfo",
+    "symbols": [
+      "_ZN10CCanKadjar12DealTpmsInfoEPh"
+    ],
+    "dependencies": {
+      "_ZN4CCan7GotoWinEi": {
+        "addr": "0xc48d0",
+        "name": "CCan::GotoWin(int)",
+        "symbol": "_ZN4CCan7GotoWinEi",
+        "types": [
+          "void*",
+          "int"
+        ],
+        "return": "unsigned int",
+        "member": true,
+        "inferred_kuna_return": "unsigned int"
+      }
+    },
+    "types": [
+      "void*",
+      "unsigned char*"
+    ],
+    "return": "void",
+    "source": "abi/tpms_decoders.cpp",
+    "output": "evidence/typed-tpms-decoders/13ec38.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-tpms-decoders/batch.assertions",
+    "assertions_sha256": "71a958d5d158a615ca04fc2365cb458fd8817e52adf93b99df1bd75f0cb45edc",
+    "output_sha256": "37db82ed565f43ae3a7125b2943709d3cc73ff115ff080f5b311f9c1cf495de1",
+    "json_output": "evidence/typed-tpms-decoders/batch.json",
+    "json_sha256": "bfb004087e7304567b5cbe73b27e0ebd4c18c2b8f6aa545717d17a4139dce91d"
+  },
+  {
+    "addr": "0x1424ec",
+    "name": "CCanZtDMx5::DealTPMSData",
+    "symbols": [
+      "_ZN10CCanZtDMx512DealTPMSDataEPh"
+    ],
+    "dependencies": {},
+    "types": [
+      "void*",
+      "unsigned char*"
+    ],
+    "return": "void",
+    "source": "abi/tpms_decoders.cpp",
+    "output": "evidence/typed-tpms-decoders/1424ec.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-tpms-decoders/batch.assertions",
+    "assertions_sha256": "71a958d5d158a615ca04fc2365cb458fd8817e52adf93b99df1bd75f0cb45edc",
+    "output_sha256": "f802127c621e6958c54926c853714c9ea2b9bb6f80560c22257a26b4d099990d",
+    "json_output": "evidence/typed-tpms-decoders/batch.json",
+    "json_sha256": "bfb004087e7304567b5cbe73b27e0ebd4c18c2b8f6aa545717d17a4139dce91d"
+  },
+  {
+    "addr": "0x142526",
+    "name": "CCanZtDMx5::DealTPMSData1",
+    "symbols": [
+      "_ZN10CCanZtDMx513DealTPMSData1EPh"
+    ],
+    "dependencies": {
+      "_ZN4CCan7GotoWinEi": {
+        "addr": "0xc48d0",
+        "name": "CCan::GotoWin(int)",
+        "symbol": "_ZN4CCan7GotoWinEi",
+        "types": [
+          "void*",
+          "int"
+        ],
+        "return": "unsigned int",
+        "member": true,
+        "inferred_kuna_return": "unsigned int"
+      }
+    },
+    "types": [
+      "void*",
+      "unsigned char*"
+    ],
+    "return": "void",
+    "source": "abi/tpms_decoders.cpp",
+    "output": "evidence/typed-tpms-decoders/142526.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-tpms-decoders/batch.assertions",
+    "assertions_sha256": "71a958d5d158a615ca04fc2365cb458fd8817e52adf93b99df1bd75f0cb45edc",
+    "output_sha256": "d83e8b5728877d742c8d09ab274ba1257b81757fa3fdb237a15a6e8783331c95",
+    "json_output": "evidence/typed-tpms-decoders/batch.json",
+    "json_sha256": "bfb004087e7304567b5cbe73b27e0ebd4c18c2b8f6aa545717d17a4139dce91d"
+  },
+  {
+    "addr": "0x142882",
+    "name": "CCanZtDMx5::CalcWarn",
+    "symbols": [
+      "_ZN10CCanZtDMx58CalcWarnEh"
+    ],
+    "dependencies": {},
+    "types": [
+      "void*",
+      "unsigned char"
+    ],
+    "return": "unsigned int",
+    "source": "abi/tpms_decoders.cpp",
+    "output": "evidence/typed-tpms-decoders/142882.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-tpms-decoders/batch.assertions",
+    "assertions_sha256": "71a958d5d158a615ca04fc2365cb458fd8817e52adf93b99df1bd75f0cb45edc",
+    "output_sha256": "8554e391647450f40fbde77c0965c6f9453c3bbe5b6ad8df3c6b02f42bbcbe3d",
+    "json_output": "evidence/typed-tpms-decoders/batch.json",
+    "json_sha256": "bfb004087e7304567b5cbe73b27e0ebd4c18c2b8f6aa545717d17a4139dce91d"
+  },
+  {
+    "addr": "0x1428a6",
+    "name": "CCanZtDMx5::DealTPMSWarn",
+    "symbols": [
+      "_ZN10CCanZtDMx512DealTPMSWarnEPh"
+    ],
+    "dependencies": {
+      "_ZN10CCanZtDMx58CalcWarnEh": {
+        "addr": "0x142882",
+        "name": "CCanZtDMx5::CalcWarn(unsigned char)",
+        "symbol": "_ZN10CCanZtDMx58CalcWarnEh",
+        "types": [
+          "void*",
+          "unsigned char"
+        ],
+        "return": "unsigned int",
+        "member": true,
+        "inferred_kuna_return": "unsigned int"
+      },
+      "_ZN4CCan7GotoWinEi": {
+        "addr": "0xc48d0",
+        "name": "CCan::GotoWin(int)",
+        "symbol": "_ZN4CCan7GotoWinEi",
+        "types": [
+          "void*",
+          "int"
+        ],
+        "return": "unsigned int",
+        "member": true,
+        "inferred_kuna_return": "unsigned int"
+      }
+    },
+    "types": [
+      "void*",
+      "unsigned char*"
+    ],
+    "return": "void",
+    "source": "abi/tpms_decoders.cpp",
+    "output": "evidence/typed-tpms-decoders/1428a6.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-tpms-decoders/batch.assertions",
+    "assertions_sha256": "71a958d5d158a615ca04fc2365cb458fd8817e52adf93b99df1bd75f0cb45edc",
+    "output_sha256": "c24ec5472eb3347527b07f01fdefdfd2c8f823504b44ef758a33efebcbd949a2",
+    "json_output": "evidence/typed-tpms-decoders/batch.json",
+    "json_sha256": "bfb004087e7304567b5cbe73b27e0ebd4c18c2b8f6aa545717d17a4139dce91d"
+  },
+  {
+    "addr": "0x14884c",
+    "name": "CCanGeelyEC7::DealTpms",
+    "symbols": [
+      "_ZN12CCanGeelyEC78DealTpmsEPh"
+    ],
+    "dependencies": {
+      "_ZN4CCan7GotoWinEi": {
+        "addr": "0xc48d0",
+        "name": "CCan::GotoWin(int)",
+        "symbol": "_ZN4CCan7GotoWinEi",
+        "types": [
+          "void*",
+          "int"
+        ],
+        "return": "unsigned int",
+        "member": true,
+        "inferred_kuna_return": "unsigned int"
+      }
+    },
+    "types": [
+      "void*",
+      "unsigned char*"
+    ],
+    "return": "void",
+    "source": "abi/tpms_decoders.cpp",
+    "output": "evidence/typed-tpms-decoders/14884c.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-tpms-decoders/batch.assertions",
+    "assertions_sha256": "71a958d5d158a615ca04fc2365cb458fd8817e52adf93b99df1bd75f0cb45edc",
+    "output_sha256": "31dc8a9544d743880a73aa4a9fb1b00ca6c77f7ff0308ba2db56e6a23c471629",
+    "json_output": "evidence/typed-tpms-decoders/batch.json",
+    "json_sha256": "bfb004087e7304567b5cbe73b27e0ebd4c18c2b8f6aa545717d17a4139dce91d"
+  },
+  {
+    "addr": "0x14a7dc",
+    "name": "CCanCS75::DealTpmsWarn",
+    "symbols": [
+      "_ZN8CCanCS7512DealTpmsWarnEPh"
+    ],
+    "dependencies": {
+      "_ZN4CCan7GotoWinEi": {
+        "addr": "0xc48d0",
+        "name": "CCan::GotoWin(int)",
+        "symbol": "_ZN4CCan7GotoWinEi",
+        "types": [
+          "void*",
+          "int"
+        ],
+        "return": "unsigned int",
+        "member": true,
+        "inferred_kuna_return": "unsigned int"
+      }
+    },
+    "types": [
+      "void*",
+      "unsigned char*"
+    ],
+    "return": "void",
+    "source": "abi/tpms_decoders.cpp",
+    "output": "evidence/typed-tpms-decoders/14a7dc.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-tpms-decoders/batch.assertions",
+    "assertions_sha256": "71a958d5d158a615ca04fc2365cb458fd8817e52adf93b99df1bd75f0cb45edc",
+    "output_sha256": "2a68549f4b6a37b1485963d8a393c08a942ab1b7b8cb1ba1d3abcb77f4653648",
+    "json_output": "evidence/typed-tpms-decoders/batch.json",
+    "json_sha256": "bfb004087e7304567b5cbe73b27e0ebd4c18c2b8f6aa545717d17a4139dce91d"
+  },
+  {
+    "addr": "0x14facc",
+    "name": "CCanHT_X7::DealTpmsData",
+    "symbols": [
+      "_ZN9CCanHT_X712DealTpmsDataEPh"
+    ],
+    "dependencies": {
+      "_ZN4CCan7GotoWinEi": {
+        "addr": "0xc48d0",
+        "name": "CCan::GotoWin(int)",
+        "symbol": "_ZN4CCan7GotoWinEi",
+        "types": [
+          "void*",
+          "int"
+        ],
+        "return": "unsigned int",
+        "member": true,
+        "inferred_kuna_return": "unsigned int"
+      }
+    },
+    "types": [
+      "void*",
+      "unsigned char*"
+    ],
+    "return": "void",
+    "source": "abi/tpms_decoders.cpp",
+    "output": "evidence/typed-tpms-decoders/14facc.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-tpms-decoders/batch.assertions",
+    "assertions_sha256": "71a958d5d158a615ca04fc2365cb458fd8817e52adf93b99df1bd75f0cb45edc",
+    "output_sha256": "b5dc7f269391bce26e58d40d589918e95a3f211985c41ebf395b26be87105dcb",
+    "json_output": "evidence/typed-tpms-decoders/batch.json",
+    "json_sha256": "bfb004087e7304567b5cbe73b27e0ebd4c18c2b8f6aa545717d17a4139dce91d"
+  },
+  {
+    "addr": "0x159ce6",
+    "name": "CCanJACRefineWc::DealTpms",
+    "symbols": [
+      "_ZN15CCanJACRefineWc8DealTpmsEPh"
+    ],
+    "dependencies": {},
+    "types": [
+      "void*",
+      "unsigned char*"
+    ],
+    "return": "void",
+    "source": "abi/tpms_decoders.cpp",
+    "output": "evidence/typed-tpms-decoders/159ce6.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-tpms-decoders/batch.assertions",
+    "assertions_sha256": "71a958d5d158a615ca04fc2365cb458fd8817e52adf93b99df1bd75f0cb45edc",
+    "output_sha256": "799bee21f5795732aea75dc643464ce22e694fcb183c3f166f6e0efdce21db9c",
+    "json_output": "evidence/typed-tpms-decoders/batch.json",
+    "json_sha256": "bfb004087e7304567b5cbe73b27e0ebd4c18c2b8f6aa545717d17a4139dce91d"
+  },
+  {
+    "addr": "0x159d6c",
+    "name": "CCanJACRefineWc::DealTpmsWarn",
+    "symbols": [
+      "_ZN15CCanJACRefineWc12DealTpmsWarnEPh"
+    ],
+    "dependencies": {
+      "_ZN4CCan7GotoWinEi": {
+        "addr": "0xc48d0",
+        "name": "CCan::GotoWin(int)",
+        "symbol": "_ZN4CCan7GotoWinEi",
+        "types": [
+          "void*",
+          "int"
+        ],
+        "return": "unsigned int",
+        "member": true,
+        "inferred_kuna_return": "unsigned int"
+      }
+    },
+    "types": [
+      "void*",
+      "unsigned char*"
+    ],
+    "return": "void",
+    "source": "abi/tpms_decoders.cpp",
+    "output": "evidence/typed-tpms-decoders/159d6c.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-tpms-decoders/batch.assertions",
+    "assertions_sha256": "71a958d5d158a615ca04fc2365cb458fd8817e52adf93b99df1bd75f0cb45edc",
+    "output_sha256": "f5fd7ad068894db9d075cd3bbbc9e15d22c0e98514ded487ced14010e9e75d82",
+    "json_output": "evidence/typed-tpms-decoders/batch.json",
+    "json_sha256": "bfb004087e7304567b5cbe73b27e0ebd4c18c2b8f6aa545717d17a4139dce91d"
+  },
+  {
+    "addr": "0x15dd0e",
+    "name": "CCanCadillacWithCD::DealTpms",
+    "symbols": [
+      "_ZN18CCanCadillacWithCD8DealTpmsEPh"
+    ],
+    "dependencies": {
+      "_ZN4CCan7GotoWinEi": {
+        "addr": "0xc48d0",
+        "name": "CCan::GotoWin(int)",
+        "symbol": "_ZN4CCan7GotoWinEi",
+        "types": [
+          "void*",
+          "int"
+        ],
+        "return": "unsigned int",
+        "member": true,
+        "inferred_kuna_return": "unsigned int"
+      }
+    },
+    "types": [
+      "void*",
+      "unsigned char*"
+    ],
+    "return": "void",
+    "source": "abi/tpms_decoders.cpp",
+    "output": "evidence/typed-tpms-decoders/15dd0e.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-tpms-decoders/batch.assertions",
+    "assertions_sha256": "71a958d5d158a615ca04fc2365cb458fd8817e52adf93b99df1bd75f0cb45edc",
+    "output_sha256": "25b29616f9bde8b4f8e5c8fe2e6cc25bf8d3e41582b3d069ba416138b6510fd3",
+    "json_output": "evidence/typed-tpms-decoders/batch.json",
+    "json_sha256": "bfb004087e7304567b5cbe73b27e0ebd4c18c2b8f6aa545717d17a4139dce91d"
+  },
+  {
+    "addr": "0x15f0bc",
+    "name": "CCanGolfBaseXp::Deal_Tpms",
+    "symbols": [
+      "_ZN14CCanGolfBaseXp9Deal_TpmsEPh"
+    ],
+    "dependencies": {},
+    "types": [
+      "void*",
+      "unsigned char*"
+    ],
+    "return": "void",
+    "source": "abi/tpms_decoders.cpp",
+    "output": "evidence/typed-tpms-decoders/15f0bc.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-tpms-decoders/batch.assertions",
+    "assertions_sha256": "71a958d5d158a615ca04fc2365cb458fd8817e52adf93b99df1bd75f0cb45edc",
+    "output_sha256": "315ade09f936a8052aee5751f020b3d15f32b275d3cfb33fcb67558a8e27cca2",
+    "json_output": "evidence/typed-tpms-decoders/batch.json",
+    "json_sha256": "bfb004087e7304567b5cbe73b27e0ebd4c18c2b8f6aa545717d17a4139dce91d"
+  },
+  {
+    "addr": "0x15f0fc",
+    "name": "CCanGolfBaseXp::Deal_TpmsWarn",
+    "symbols": [
+      "_ZN14CCanGolfBaseXp13Deal_TpmsWarnEPh"
+    ],
+    "dependencies": {
+      "_ZN4CCan7GotoWinEi": {
+        "addr": "0xc48d0",
+        "name": "CCan::GotoWin(int)",
+        "symbol": "_ZN4CCan7GotoWinEi",
+        "types": [
+          "void*",
+          "int"
+        ],
+        "return": "unsigned int",
+        "member": true,
+        "inferred_kuna_return": "unsigned int"
+      }
+    },
+    "types": [
+      "void*",
+      "unsigned char*"
+    ],
+    "return": "void",
+    "source": "abi/tpms_decoders.cpp",
+    "output": "evidence/typed-tpms-decoders/15f0fc.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-tpms-decoders/batch.assertions",
+    "assertions_sha256": "71a958d5d158a615ca04fc2365cb458fd8817e52adf93b99df1bd75f0cb45edc",
+    "output_sha256": "e47736b873b0dc57559c170938173fdba909ef980d2539e1f5f31ff020a32d1b",
+    "json_output": "evidence/typed-tpms-decoders/batch.json",
+    "json_sha256": "bfb004087e7304567b5cbe73b27e0ebd4c18c2b8f6aa545717d17a4139dce91d"
+  },
+  {
+    "addr": "0x1641e6",
+    "name": "CCanToyotaRzc::DealTPMS",
+    "symbols": [
+      "_ZN13CCanToyotaRzc8DealTPMSEPh"
+    ],
+    "dependencies": {},
+    "types": [
+      "void*",
+      "unsigned char*"
+    ],
+    "return": "void",
+    "source": "abi/tpms_decoders.cpp",
+    "output": "evidence/typed-tpms-decoders/1641e6.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-tpms-decoders/batch.assertions",
+    "assertions_sha256": "71a958d5d158a615ca04fc2365cb458fd8817e52adf93b99df1bd75f0cb45edc",
+    "output_sha256": "912a136d003ab49bbbc3f7159615ac49ae5a88cb8b939365a1be9cd87b18c32a",
+    "json_output": "evidence/typed-tpms-decoders/batch.json",
+    "json_sha256": "bfb004087e7304567b5cbe73b27e0ebd4c18c2b8f6aa545717d17a4139dce91d"
+  },
+  {
+    "addr": "0x167792",
+    "name": "CCanQorosBnr::DealTpmsInfo",
+    "symbols": [
+      "_ZN12CCanQorosBnr12DealTpmsInfoEPh"
+    ],
+    "dependencies": {
+      "_ZN4CCan7GotoWinEi": {
+        "addr": "0xc48d0",
+        "name": "CCan::GotoWin(int)",
+        "symbol": "_ZN4CCan7GotoWinEi",
+        "types": [
+          "void*",
+          "int"
+        ],
+        "return": "unsigned int",
+        "member": true,
+        "inferred_kuna_return": "unsigned int"
+      }
+    },
+    "types": [
+      "void*",
+      "unsigned char*"
+    ],
+    "return": "void",
+    "source": "abi/tpms_decoders.cpp",
+    "output": "evidence/typed-tpms-decoders/167792.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-tpms-decoders/batch.assertions",
+    "assertions_sha256": "71a958d5d158a615ca04fc2365cb458fd8817e52adf93b99df1bd75f0cb45edc",
+    "output_sha256": "6b8fccdaf423c3750336f456a2dcf726e83785e875e2edee695e81badab7173e",
+    "json_output": "evidence/typed-tpms-decoders/batch.json",
+    "json_sha256": "bfb004087e7304567b5cbe73b27e0ebd4c18c2b8f6aa545717d17a4139dce91d"
+  },
+  {
+    "addr": "0x169214",
+    "name": "CCanHanT_OD::DealTpmsWarn",
+    "symbols": [
+      "_ZN11CCanHanT_OD12DealTpmsWarnEPh"
+    ],
+    "dependencies": {
+      "_ZN4CCan7GotoWinEi": {
+        "addr": "0xc48d0",
+        "name": "CCan::GotoWin(int)",
+        "symbol": "_ZN4CCan7GotoWinEi",
+        "types": [
+          "void*",
+          "int"
+        ],
+        "return": "unsigned int",
+        "member": true,
+        "inferred_kuna_return": "unsigned int"
+      }
+    },
+    "types": [
+      "void*",
+      "unsigned char*"
+    ],
+    "return": "void",
+    "source": "abi/tpms_decoders.cpp",
+    "output": "evidence/typed-tpms-decoders/169214.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-tpms-decoders/batch.assertions",
+    "assertions_sha256": "71a958d5d158a615ca04fc2365cb458fd8817e52adf93b99df1bd75f0cb45edc",
+    "output_sha256": "79d2f721622b31e07a9bf94b9a1f2e3adfd50dca1bad69a71562d1bceffa2d9b",
+    "json_output": "evidence/typed-tpms-decoders/batch.json",
+    "json_sha256": "bfb004087e7304567b5cbe73b27e0ebd4c18c2b8f6aa545717d17a4139dce91d"
+  },
+  {
+    "addr": "0x16da30",
+    "name": "CCanGolfWc::DealDirectTpms",
+    "symbols": [
+      "_ZN10CCanGolfWc14DealDirectTpmsEPh"
+    ],
+    "dependencies": {},
+    "types": [
+      "void*",
+      "unsigned char*"
+    ],
+    "return": "void",
+    "source": "abi/tpms_decoders.cpp",
+    "output": "evidence/typed-tpms-decoders/16da30.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-tpms-decoders/batch.assertions",
+    "assertions_sha256": "71a958d5d158a615ca04fc2365cb458fd8817e52adf93b99df1bd75f0cb45edc",
+    "output_sha256": "06cd14f843e39c96c1bd0fe876f82d73aa0372212cc6dcd44f074e0e940c67f4",
+    "json_output": "evidence/typed-tpms-decoders/batch.json",
+    "json_sha256": "bfb004087e7304567b5cbe73b27e0ebd4c18c2b8f6aa545717d17a4139dce91d"
+  },
+  {
+    "addr": "0x17074c",
+    "name": "CCanToyotaWc::DealTPMS",
+    "symbols": [
+      "_ZN12CCanToyotaWc8DealTPMSEPh"
+    ],
+    "dependencies": {},
+    "types": [
+      "void*",
+      "unsigned char*"
+    ],
+    "return": "void",
+    "source": "abi/tpms_decoders.cpp",
+    "output": "evidence/typed-tpms-decoders/17074c.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-tpms-decoders/batch.assertions",
+    "assertions_sha256": "71a958d5d158a615ca04fc2365cb458fd8817e52adf93b99df1bd75f0cb45edc",
+    "output_sha256": "7c4fe2bd16cd6e28a150b49035f6cb31b58f7a7efa592d375c21e4ebc6149faa",
+    "json_output": "evidence/typed-tpms-decoders/batch.json",
+    "json_sha256": "bfb004087e7304567b5cbe73b27e0ebd4c18c2b8f6aa545717d17a4139dce91d"
+  },
+  {
+    "addr": "0x17428c",
+    "name": "CCanLandWindRzc::DealTpmsData",
+    "symbols": [
+      "_ZN15CCanLandWindRzc12DealTpmsDataEPh"
+    ],
+    "dependencies": {},
+    "types": [
+      "void*",
+      "unsigned char*"
+    ],
+    "return": "void",
+    "source": "abi/tpms_decoders.cpp",
+    "output": "evidence/typed-tpms-decoders/17428c.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-tpms-decoders/batch.assertions",
+    "assertions_sha256": "71a958d5d158a615ca04fc2365cb458fd8817e52adf93b99df1bd75f0cb45edc",
+    "output_sha256": "9f767687fad55b908a0158c27bbd40b42cc6c5e4490876dae46dc50c0e307879",
+    "json_output": "evidence/typed-tpms-decoders/batch.json",
+    "json_sha256": "bfb004087e7304567b5cbe73b27e0ebd4c18c2b8f6aa545717d17a4139dce91d"
+  },
+  {
+    "addr": "0x1782f8",
+    "name": "CCanJACRefineOd::DealTpmsWarn",
+    "symbols": [
+      "_ZN15CCanJACRefineOd12DealTpmsWarnEPh"
+    ],
+    "dependencies": {
+      "_ZN4CCan7GotoWinEi": {
+        "addr": "0xc48d0",
+        "name": "CCan::GotoWin(int)",
+        "symbol": "_ZN4CCan7GotoWinEi",
+        "types": [
+          "void*",
+          "int"
+        ],
+        "return": "unsigned int",
+        "member": true,
+        "inferred_kuna_return": "unsigned int"
+      }
+    },
+    "types": [
+      "void*",
+      "unsigned char*"
+    ],
+    "return": "void",
+    "source": "abi/tpms_decoders.cpp",
+    "output": "evidence/typed-tpms-decoders/1782f8.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-tpms-decoders/batch.assertions",
+    "assertions_sha256": "71a958d5d158a615ca04fc2365cb458fd8817e52adf93b99df1bd75f0cb45edc",
+    "output_sha256": "2c7366c981b5b74332c44b863a1eade8dc7e8e2d99d5882e6e23dacffb188997",
+    "json_output": "evidence/typed-tpms-decoders/batch.json",
+    "json_sha256": "bfb004087e7304567b5cbe73b27e0ebd4c18c2b8f6aa545717d17a4139dce91d"
+  },
+  {
+    "addr": "0x1792be",
+    "name": "CCanGmWc::DealTPMS",
+    "symbols": [
+      "_ZN8CCanGmWc8DealTPMSEPh"
+    ],
+    "dependencies": {},
+    "types": [
+      "void*",
+      "unsigned char*"
+    ],
+    "return": "void",
+    "source": "abi/tpms_decoders.cpp",
+    "output": "evidence/typed-tpms-decoders/1792be.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-tpms-decoders/batch.assertions",
+    "assertions_sha256": "71a958d5d158a615ca04fc2365cb458fd8817e52adf93b99df1bd75f0cb45edc",
+    "output_sha256": "b955dbef4abb47ac0b619c62efd6d492f4cb3b5c46ed95ad2187f24208cca16b",
+    "json_output": "evidence/typed-tpms-decoders/batch.json",
+    "json_sha256": "bfb004087e7304567b5cbe73b27e0ebd4c18c2b8f6aa545717d17a4139dce91d"
+  },
+  {
+    "addr": "0x18f1fc",
+    "name": "CCanZtDmX5Wc::DealTpmsInfo",
+    "symbols": [
+      "_ZN12CCanZtDmX5Wc12DealTpmsInfoEPh"
+    ],
+    "dependencies": {
+      "_ZN4CCan7GotoWinEi": {
+        "addr": "0xc48d0",
+        "name": "CCan::GotoWin(int)",
+        "symbol": "_ZN4CCan7GotoWinEi",
+        "types": [
+          "void*",
+          "int"
+        ],
+        "return": "unsigned int",
+        "member": true,
+        "inferred_kuna_return": "unsigned int"
+      }
+    },
+    "types": [
+      "void*",
+      "unsigned char*"
+    ],
+    "return": "void",
+    "source": "abi/tpms_decoders.cpp",
+    "output": "evidence/typed-tpms-decoders/18f1fc.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-tpms-decoders/batch.assertions",
+    "assertions_sha256": "71a958d5d158a615ca04fc2365cb458fd8817e52adf93b99df1bd75f0cb45edc",
+    "output_sha256": "0bd4080d41e97b6195e440e61914108dc386e9c1337e1991e1d8bf1e07a9d682",
+    "json_output": "evidence/typed-tpms-decoders/batch.json",
+    "json_sha256": "bfb004087e7304567b5cbe73b27e0ebd4c18c2b8f6aa545717d17a4139dce91d"
+  },
+  {
+    "addr": "0x1900e8",
+    "name": "CCanFordMondeo2013Wc::DealTpmsInfo",
+    "symbols": [
+      "_ZN20CCanFordMondeo2013Wc12DealTpmsInfoEPh"
+    ],
+    "dependencies": {},
+    "types": [
+      "void*",
+      "unsigned char*"
+    ],
+    "return": "void",
+    "source": "abi/tpms_decoders.cpp",
+    "output": "evidence/typed-tpms-decoders/1900e8.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-tpms-decoders/batch.assertions",
+    "assertions_sha256": "71a958d5d158a615ca04fc2365cb458fd8817e52adf93b99df1bd75f0cb45edc",
+    "output_sha256": "e8057ecbe2fc8ef7965b486c189d9837fd65c5d4c98f0feced5da53d02c84d32",
+    "json_output": "evidence/typed-tpms-decoders/batch.json",
+    "json_sha256": "bfb004087e7304567b5cbe73b27e0ebd4c18c2b8f6aa545717d17a4139dce91d"
+  },
+  {
+    "addr": "0x192200",
+    "name": "CCanProscheOd::Deal_Tpms",
+    "symbols": [
+      "_ZN13CCanProscheOd9Deal_TpmsEPh"
+    ],
+    "dependencies": {},
+    "types": [
+      "void*",
+      "unsigned char*"
+    ],
+    "return": "void",
+    "source": "abi/tpms_decoders.cpp",
+    "output": "evidence/typed-tpms-decoders/192200.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-tpms-decoders/batch.assertions",
+    "assertions_sha256": "71a958d5d158a615ca04fc2365cb458fd8817e52adf93b99df1bd75f0cb45edc",
+    "output_sha256": "767cc64017dbdd5fd707ec8d3e747ae83befab0f26f25e33b3c3e145c8ca7708",
+    "json_output": "evidence/typed-tpms-decoders/batch.json",
+    "json_sha256": "bfb004087e7304567b5cbe73b27e0ebd4c18c2b8f6aa545717d17a4139dce91d"
+  },
+  {
+    "addr": "0x192242",
+    "name": "CCanProscheOd::Deal_TpmsWarn",
+    "symbols": [
+      "_ZN13CCanProscheOd13Deal_TpmsWarnEPh"
+    ],
+    "dependencies": {
+      "_ZN4CCan7GotoWinEi": {
+        "addr": "0xc48d0",
+        "name": "CCan::GotoWin(int)",
+        "symbol": "_ZN4CCan7GotoWinEi",
+        "types": [
+          "void*",
+          "int"
+        ],
+        "return": "unsigned int",
+        "member": true,
+        "inferred_kuna_return": "unsigned int"
+      }
+    },
+    "types": [
+      "void*",
+      "unsigned char*"
+    ],
+    "return": "void",
+    "source": "abi/tpms_decoders.cpp",
+    "output": "evidence/typed-tpms-decoders/192242.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-tpms-decoders/batch.assertions",
+    "assertions_sha256": "71a958d5d158a615ca04fc2365cb458fd8817e52adf93b99df1bd75f0cb45edc",
+    "output_sha256": "f0a792bf8d9ec2a80e82d9806ffed863953c8c03c59a3777ea2a2630eba9a3e2",
+    "json_output": "evidence/typed-tpms-decoders/batch.json",
+    "json_sha256": "bfb004087e7304567b5cbe73b27e0ebd4c18c2b8f6aa545717d17a4139dce91d"
+  },
+  {
+    "addr": "0x19362a",
+    "name": "CCanNissanRzc::DealTpms",
+    "symbols": [
+      "_ZN13CCanNissanRzc8DealTpmsEPh"
+    ],
+    "dependencies": {},
+    "types": [
+      "void*",
+      "unsigned char*"
+    ],
+    "return": "void",
+    "source": "abi/tpms_decoders.cpp",
+    "output": "evidence/typed-tpms-decoders/19362a.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-tpms-decoders/batch.assertions",
+    "assertions_sha256": "71a958d5d158a615ca04fc2365cb458fd8817e52adf93b99df1bd75f0cb45edc",
+    "output_sha256": "4a5050655d12af8432a1a04e9354a8dfbdac5d6338225282fac6bb57ad141468",
+    "json_output": "evidence/typed-tpms-decoders/batch.json",
+    "json_sha256": "bfb004087e7304567b5cbe73b27e0ebd4c18c2b8f6aa545717d17a4139dce91d"
+  },
+  {
+    "addr": "0x199290",
+    "name": "CCanGM_Rzc::DealTPMS",
+    "symbols": [
+      "_ZN10CCanGM_Rzc8DealTPMSEPh"
+    ],
+    "dependencies": {},
+    "types": [
+      "void*",
+      "unsigned char*"
+    ],
+    "return": "void",
+    "source": "abi/tpms_decoders.cpp",
+    "output": "evidence/typed-tpms-decoders/199290.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-tpms-decoders/batch.assertions",
+    "assertions_sha256": "71a958d5d158a615ca04fc2365cb458fd8817e52adf93b99df1bd75f0cb45edc",
+    "output_sha256": "a9eaf07538939caebb4ecfe0cc8b721de3e9db459821935fe9a4ad4cfb09ccf3",
+    "json_output": "evidence/typed-tpms-decoders/batch.json",
+    "json_sha256": "bfb004087e7304567b5cbe73b27e0ebd4c18c2b8f6aa545717d17a4139dce91d"
+  },
+  {
+    "addr": "0x19ccf2",
+    "name": "CCanRenaultWc::DealTpmsInfo",
+    "symbols": [
+      "_ZN13CCanRenaultWc12DealTpmsInfoEPh"
+    ],
+    "dependencies": {},
+    "types": [
+      "void*",
+      "unsigned char*"
+    ],
+    "return": "void",
+    "source": "abi/tpms_decoders.cpp",
+    "output": "evidence/typed-tpms-decoders/19ccf2.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-tpms-decoders/batch.assertions",
+    "assertions_sha256": "71a958d5d158a615ca04fc2365cb458fd8817e52adf93b99df1bd75f0cb45edc",
+    "output_sha256": "32361d9236930a8d9ea1b52ca425fee0998abcc961ccdbceb279e9dd0e279c83",
+    "json_output": "evidence/typed-tpms-decoders/batch.json",
+    "json_sha256": "bfb004087e7304567b5cbe73b27e0ebd4c18c2b8f6aa545717d17a4139dce91d"
+  },
+  {
+    "addr": "0x1a38e4",
+    "name": "CCanNissanRich6Wc::DealTpmsInfo",
+    "symbols": [
+      "_ZN17CCanNissanRich6Wc12DealTpmsInfoEPh"
+    ],
+    "dependencies": {},
+    "types": [
+      "void*",
+      "unsigned char*"
+    ],
+    "return": "void",
+    "source": "abi/tpms_decoders.cpp",
+    "output": "evidence/typed-tpms-decoders/1a38e4.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-tpms-decoders/batch.assertions",
+    "assertions_sha256": "71a958d5d158a615ca04fc2365cb458fd8817e52adf93b99df1bd75f0cb45edc",
+    "output_sha256": "6702fd23b6f8971d6977cd97db27eb079e01b3730c34e7de224bf22190c1a420",
+    "json_output": "evidence/typed-tpms-decoders/batch.json",
+    "json_sha256": "bfb004087e7304567b5cbe73b27e0ebd4c18c2b8f6aa545717d17a4139dce91d"
+  },
+  {
+    "addr": "0x1a3f76",
+    "name": "CCanSeDx7Rzc::DealTpmsInfo",
+    "symbols": [
+      "_ZN12CCanSeDx7Rzc12DealTpmsInfoEPh"
+    ],
+    "dependencies": {},
+    "types": [
+      "void*",
+      "unsigned char*"
+    ],
+    "return": "void",
+    "source": "abi/tpms_decoders.cpp",
+    "output": "evidence/typed-tpms-decoders/1a3f76.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-tpms-decoders/batch.assertions",
+    "assertions_sha256": "71a958d5d158a615ca04fc2365cb458fd8817e52adf93b99df1bd75f0cb45edc",
+    "output_sha256": "f755c7834eb35f8281dc44e3455413d2a9e82d8d7de832b1cb45ce7a7da14700",
+    "json_output": "evidence/typed-tpms-decoders/batch.json",
+    "json_sha256": "bfb004087e7304567b5cbe73b27e0ebd4c18c2b8f6aa545717d17a4139dce91d"
+  },
+  {
+    "addr": "0x1a4a60",
+    "name": "CCanSitechDevCw::DealTpmsInfo",
+    "symbols": [
+      "_ZN15CCanSitechDevCw12DealTpmsInfoEPh"
+    ],
+    "dependencies": {},
+    "types": [
+      "void*",
+      "unsigned char*"
+    ],
+    "return": "void",
+    "source": "abi/tpms_decoders.cpp",
+    "output": "evidence/typed-tpms-decoders/1a4a60.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-tpms-decoders/batch.assertions",
+    "assertions_sha256": "71a958d5d158a615ca04fc2365cb458fd8817e52adf93b99df1bd75f0cb45edc",
+    "output_sha256": "fe9028e21aeb6648ef99d705eaea7f2e6fa1ff033ee09a84ea933264ec79b4fb",
+    "json_output": "evidence/typed-tpms-decoders/batch.json",
+    "json_sha256": "bfb004087e7304567b5cbe73b27e0ebd4c18c2b8f6aa545717d17a4139dce91d"
+  },
+  {
+    "addr": "0x1a95a6",
+    "name": "CCanChanACos1Wc::DealTpmsInfo",
+    "symbols": [
+      "_ZN15CCanChanACos1Wc12DealTpmsInfoEPh"
+    ],
+    "dependencies": {},
+    "types": [
+      "void*",
+      "unsigned char*"
+    ],
+    "return": "void",
+    "source": "abi/tpms_decoders.cpp",
+    "output": "evidence/typed-tpms-decoders/1a95a6.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-tpms-decoders/batch.assertions",
+    "assertions_sha256": "71a958d5d158a615ca04fc2365cb458fd8817e52adf93b99df1bd75f0cb45edc",
+    "output_sha256": "0475b878324b85dea834f39f43d9ac390c3da5b6a3682a5bbef16c94e65c1898",
+    "json_output": "evidence/typed-tpms-decoders/batch.json",
+    "json_sha256": "bfb004087e7304567b5cbe73b27e0ebd4c18c2b8f6aa545717d17a4139dce91d"
+  },
+  {
+    "addr": "0x1b422c",
+    "name": "CCanLandWind_OD::DealTpmsWarn",
+    "symbols": [
+      "_ZN15CCanLandWind_OD12DealTpmsWarnEPh"
+    ],
+    "dependencies": {
+      "_ZN4CCan7GotoWinEi": {
+        "addr": "0xc48d0",
+        "name": "CCan::GotoWin(int)",
+        "symbol": "_ZN4CCan7GotoWinEi",
+        "types": [
+          "void*",
+          "int"
+        ],
+        "return": "unsigned int",
+        "member": true,
+        "inferred_kuna_return": "unsigned int"
+      }
+    },
+    "types": [
+      "void*",
+      "unsigned char*"
+    ],
+    "return": "void",
+    "source": "abi/tpms_decoders.cpp",
+    "output": "evidence/typed-tpms-decoders/1b422c.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-tpms-decoders/batch.assertions",
+    "assertions_sha256": "71a958d5d158a615ca04fc2365cb458fd8817e52adf93b99df1bd75f0cb45edc",
+    "output_sha256": "7cc7ad41edfc9a3530f42ef5daf30e63ca9107fef1ee0085c2a481b3902ca3b1",
+    "json_output": "evidence/typed-tpms-decoders/batch.json",
+    "json_sha256": "bfb004087e7304567b5cbe73b27e0ebd4c18c2b8f6aa545717d17a4139dce91d"
+  },
+  {
+    "addr": "0x1b6464",
+    "name": "CCanMahindraWc::DealTpmsInfo",
+    "symbols": [
+      "_ZN14CCanMahindraWc12DealTpmsInfoEPh"
+    ],
+    "dependencies": {
+      "_ZN4CCan7GotoWinEi": {
+        "addr": "0xc48d0",
+        "name": "CCan::GotoWin(int)",
+        "symbol": "_ZN4CCan7GotoWinEi",
+        "types": [
+          "void*",
+          "int"
+        ],
+        "return": "unsigned int",
+        "member": true,
+        "inferred_kuna_return": "unsigned int"
+      }
+    },
+    "types": [
+      "void*",
+      "unsigned char*"
+    ],
+    "return": "void",
+    "source": "abi/tpms_decoders.cpp",
+    "output": "evidence/typed-tpms-decoders/1b6464.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-tpms-decoders/batch.assertions",
+    "assertions_sha256": "71a958d5d158a615ca04fc2365cb458fd8817e52adf93b99df1bd75f0cb45edc",
+    "output_sha256": "cbf77afabd5f4dbe943e34776bd1b2a4b0ce8329e74054d24bfd89f2c2093048",
+    "json_output": "evidence/typed-tpms-decoders/batch.json",
+    "json_sha256": "bfb004087e7304567b5cbe73b27e0ebd4c18c2b8f6aa545717d17a4139dce91d"
+  },
+  {
+    "addr": "0x1b6938",
+    "name": "CCan_Iveco_Rzc::DealTpmsInfo",
+    "symbols": [
+      "_ZN14CCan_Iveco_Rzc12DealTpmsInfoEPh"
+    ],
+    "dependencies": {
+      "_ZN4CCan7GotoWinEi": {
+        "addr": "0xc48d0",
+        "name": "CCan::GotoWin(int)",
+        "symbol": "_ZN4CCan7GotoWinEi",
+        "types": [
+          "void*",
+          "int"
+        ],
+        "return": "unsigned int",
+        "member": true,
+        "inferred_kuna_return": "unsigned int"
+      }
+    },
+    "types": [
+      "void*",
+      "unsigned char*"
+    ],
+    "return": "void",
+    "source": "abi/tpms_decoders.cpp",
+    "output": "evidence/typed-tpms-decoders/1b6938.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-tpms-decoders/batch.assertions",
+    "assertions_sha256": "71a958d5d158a615ca04fc2365cb458fd8817e52adf93b99df1bd75f0cb45edc",
+    "output_sha256": "be9486fb3548c32c826a53d7add7727238ef37c93bf76fd3fdbdec7d000d8b4a",
+    "json_output": "evidence/typed-tpms-decoders/batch.json",
+    "json_sha256": "bfb004087e7304567b5cbe73b27e0ebd4c18c2b8f6aa545717d17a4139dce91d"
+  },
+  {
+    "addr": "0x1b907c",
+    "name": "CCanKaWeiWc::DealTpmsInfo",
+    "symbols": [
+      "_ZN11CCanKaWeiWc12DealTpmsInfoEPh"
+    ],
+    "dependencies": {},
+    "types": [
+      "void*",
+      "unsigned char*"
+    ],
+    "return": "void",
+    "source": "abi/tpms_decoders.cpp",
+    "output": "evidence/typed-tpms-decoders/1b907c.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-tpms-decoders/batch.assertions",
+    "assertions_sha256": "71a958d5d158a615ca04fc2365cb458fd8817e52adf93b99df1bd75f0cb45edc",
+    "output_sha256": "522d5d8678035d280d916680663508c99eaa33afa6b36b414596879e714e7cc5",
+    "json_output": "evidence/typed-tpms-decoders/batch.json",
+    "json_sha256": "bfb004087e7304567b5cbe73b27e0ebd4c18c2b8f6aa545717d17a4139dce91d"
+  },
+  {
+    "addr": "0x1c6136",
+    "name": "CCanOpelAntaraOd::DealTpmsInfo",
+    "symbols": [
+      "_ZN16CCanOpelAntaraOd12DealTpmsInfoEPh"
+    ],
+    "dependencies": {},
+    "types": [
+      "void*",
+      "unsigned char*"
+    ],
+    "return": "void",
+    "source": "abi/tpms_decoders.cpp",
+    "output": "evidence/typed-tpms-decoders/1c6136.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-tpms-decoders/batch.assertions",
+    "assertions_sha256": "71a958d5d158a615ca04fc2365cb458fd8817e52adf93b99df1bd75f0cb45edc",
+    "output_sha256": "14f1aab778d578734efc19bca733a2f24a26023ed34fde20486239ae6cbaa444",
+    "json_output": "evidence/typed-tpms-decoders/batch.json",
+    "json_sha256": "bfb004087e7304567b5cbe73b27e0ebd4c18c2b8f6aa545717d17a4139dce91d"
+  },
+  {
+    "addr": "0x1c6170",
+    "name": "CCanOpelAntaraOd::DealTpmsWarn",
+    "symbols": [
+      "_ZN16CCanOpelAntaraOd12DealTpmsWarnEPh"
+    ],
+    "dependencies": {
+      "_ZN4CCan7GotoWinEi": {
+        "addr": "0xc48d0",
+        "name": "CCan::GotoWin(int)",
+        "symbol": "_ZN4CCan7GotoWinEi",
+        "types": [
+          "void*",
+          "int"
+        ],
+        "return": "unsigned int",
+        "member": true,
+        "inferred_kuna_return": "unsigned int"
+      }
+    },
+    "types": [
+      "void*",
+      "unsigned char*"
+    ],
+    "return": "void",
+    "source": "abi/tpms_decoders.cpp",
+    "output": "evidence/typed-tpms-decoders/1c6170.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-tpms-decoders/batch.assertions",
+    "assertions_sha256": "71a958d5d158a615ca04fc2365cb458fd8817e52adf93b99df1bd75f0cb45edc",
+    "output_sha256": "b0bc49bee78e92174290b6ae568d738694834b1a422c92eae857738d72fd5c67",
+    "json_output": "evidence/typed-tpms-decoders/batch.json",
+    "json_sha256": "bfb004087e7304567b5cbe73b27e0ebd4c18c2b8f6aa545717d17a4139dce91d"
+  },
+  {
+    "addr": "0x1ccdde",
+    "name": "CCanToyotaXfy::DealTPMS",
+    "symbols": [
+      "_ZN13CCanToyotaXfy8DealTPMSEPh"
+    ],
+    "dependencies": {},
+    "types": [
+      "void*",
+      "unsigned char*"
+    ],
+    "return": "void",
+    "source": "abi/tpms_decoders.cpp",
+    "output": "evidence/typed-tpms-decoders/1ccdde.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-tpms-decoders/batch.assertions",
+    "assertions_sha256": "71a958d5d158a615ca04fc2365cb458fd8817e52adf93b99df1bd75f0cb45edc",
+    "output_sha256": "d49e768d71422e2e3d359d271d3a89e58db80353d5c78aaeaf1437cdc80fd568",
+    "json_output": "evidence/typed-tpms-decoders/batch.json",
+    "json_sha256": "bfb004087e7304567b5cbe73b27e0ebd4c18c2b8f6aa545717d17a4139dce91d"
+  },
+  {
+    "addr": "0x1ced24",
+    "name": "CCanNissanBnr::DealTpmsInfo",
+    "symbols": [
+      "_ZN13CCanNissanBnr12DealTpmsInfoEPh"
+    ],
+    "dependencies": {},
+    "types": [
+      "void*",
+      "unsigned char*"
+    ],
+    "return": "void",
+    "source": "abi/tpms_decoders.cpp",
+    "output": "evidence/typed-tpms-decoders/1ced24.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-tpms-decoders/batch.assertions",
+    "assertions_sha256": "71a958d5d158a615ca04fc2365cb458fd8817e52adf93b99df1bd75f0cb45edc",
+    "output_sha256": "24c7af94f6ab6ef797ecb093f8eb9ea8fea19c18b0426fa3434253cdcbbcc90a",
+    "json_output": "evidence/typed-tpms-decoders/batch.json",
+    "json_sha256": "bfb004087e7304567b5cbe73b27e0ebd4c18c2b8f6aa545717d17a4139dce91d"
+  },
+  {
+    "addr": "0x1d177c",
+    "name": "CCanNissanInfinitiLz::DealTpmsInfo",
+    "symbols": [
+      "_ZN20CCanNissanInfinitiLz12DealTpmsInfoEPh"
+    ],
+    "dependencies": {},
+    "types": [
+      "void*",
+      "unsigned char*"
+    ],
+    "return": "void",
+    "source": "abi/tpms_decoders.cpp",
+    "output": "evidence/typed-tpms-decoders/1d177c.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-tpms-decoders/batch.assertions",
+    "assertions_sha256": "71a958d5d158a615ca04fc2365cb458fd8817e52adf93b99df1bd75f0cb45edc",
+    "output_sha256": "4ce1f3931a185a9f721cdde3a87dffcd2a563b90e4be3c53259d02d5e20c18e9",
+    "json_output": "evidence/typed-tpms-decoders/batch.json",
+    "json_sha256": "bfb004087e7304567b5cbe73b27e0ebd4c18c2b8f6aa545717d17a4139dce91d"
+  },
+  {
+    "addr": "0x1d2dce",
+    "name": "CCanBwmMiniLz::DealTpmsInfo",
+    "symbols": [
+      "_ZN13CCanBwmMiniLz12DealTpmsInfoEPh"
+    ],
+    "dependencies": {
+      "_ZN4CCan7GotoWinEi": {
+        "addr": "0xc48d0",
+        "name": "CCan::GotoWin(int)",
+        "symbol": "_ZN4CCan7GotoWinEi",
+        "types": [
+          "void*",
+          "int"
+        ],
+        "return": "unsigned int",
+        "member": true,
+        "inferred_kuna_return": "unsigned int"
+      }
+    },
+    "types": [
+      "void*",
+      "unsigned char*"
+    ],
+    "return": "void",
+    "source": "abi/tpms_decoders.cpp",
+    "output": "evidence/typed-tpms-decoders/1d2dce.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-tpms-decoders/batch.assertions",
+    "assertions_sha256": "71a958d5d158a615ca04fc2365cb458fd8817e52adf93b99df1bd75f0cb45edc",
+    "output_sha256": "20e1f10bb8e7f7e254dd05ba6dc87735e04787904b27e25362ec7c398348d4cb",
+    "json_output": "evidence/typed-tpms-decoders/batch.json",
+    "json_sha256": "bfb004087e7304567b5cbe73b27e0ebd4c18c2b8f6aa545717d17a4139dce91d"
+  },
+  {
+    "addr": "0x1d753c",
+    "name": "CCanJiMaiFl::DealTpmsInfo",
+    "symbols": [
+      "_ZN11CCanJiMaiFl12DealTpmsInfoEPh"
+    ],
+    "dependencies": {},
+    "types": [
+      "void*",
+      "unsigned char*"
+    ],
+    "return": "void",
+    "source": "abi/tpms_decoders.cpp",
+    "output": "evidence/typed-tpms-decoders/1d753c.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-tpms-decoders/batch.assertions",
+    "assertions_sha256": "71a958d5d158a615ca04fc2365cb458fd8817e52adf93b99df1bd75f0cb45edc",
+    "output_sha256": "cf5ed862179fac79ce45795573fdeaf1a0cb1d9915f2f2375ece8b171cc2b03c",
+    "json_output": "evidence/typed-tpms-decoders/batch.json",
+    "json_sha256": "bfb004087e7304567b5cbe73b27e0ebd4c18c2b8f6aa545717d17a4139dce91d"
+  },
+  {
+    "addr": "0x1d915c",
+    "name": "CCanToyotaRdw::DealTPMS",
+    "symbols": [
+      "_ZN13CCanToyotaRdw8DealTPMSEPh"
+    ],
+    "dependencies": {},
+    "types": [
+      "void*",
+      "unsigned char*"
+    ],
+    "return": "void",
+    "source": "abi/tpms_decoders.cpp",
+    "output": "evidence/typed-tpms-decoders/1d915c.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-tpms-decoders/batch.assertions",
+    "assertions_sha256": "71a958d5d158a615ca04fc2365cb458fd8817e52adf93b99df1bd75f0cb45edc",
+    "output_sha256": "fc407919a40b96218b1cd69a815f5017f5b0efda83a70374f0c5b38682e0b2fd",
+    "json_output": "evidence/typed-tpms-decoders/batch.json",
+    "json_sha256": "bfb004087e7304567b5cbe73b27e0ebd4c18c2b8f6aa545717d17a4139dce91d"
+  },
+  {
+    "addr": "0x1dc6fa",
+    "name": "CCanToyotaBnr::DealTPMS",
+    "symbols": [
+      "_ZN13CCanToyotaBnr8DealTPMSEPh"
+    ],
+    "dependencies": {},
+    "types": [
+      "void*",
+      "unsigned char*"
+    ],
+    "return": "void",
+    "source": "abi/tpms_decoders.cpp",
+    "output": "evidence/typed-tpms-decoders/1dc6fa.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-tpms-decoders/batch.assertions",
+    "assertions_sha256": "71a958d5d158a615ca04fc2365cb458fd8817e52adf93b99df1bd75f0cb45edc",
+    "output_sha256": "1ec2274c88b2dcb6f843e57de494aabc98406a8523dbae66d343af26ef029bb1",
+    "json_output": "evidence/typed-tpms-decoders/batch.json",
+    "json_sha256": "bfb004087e7304567b5cbe73b27e0ebd4c18c2b8f6aa545717d17a4139dce91d"
+  },
+  {
+    "addr": "0x1deb90",
+    "name": "CCanFordTransitOd::DealTpmsWarn",
+    "symbols": [
+      "_ZN17CCanFordTransitOd12DealTpmsWarnEPh"
+    ],
+    "dependencies": {
+      "_ZN4CCan7GotoWinEi": {
+        "addr": "0xc48d0",
+        "name": "CCan::GotoWin(int)",
+        "symbol": "_ZN4CCan7GotoWinEi",
+        "types": [
+          "void*",
+          "int"
+        ],
+        "return": "unsigned int",
+        "member": true,
+        "inferred_kuna_return": "unsigned int"
+      }
+    },
+    "types": [
+      "void*",
+      "unsigned char*"
+    ],
+    "return": "void",
+    "source": "abi/tpms_decoders.cpp",
+    "output": "evidence/typed-tpms-decoders/1deb90.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-tpms-decoders/batch.assertions",
+    "assertions_sha256": "71a958d5d158a615ca04fc2365cb458fd8817e52adf93b99df1bd75f0cb45edc",
+    "output_sha256": "ce7f69c357525867b2756cdce65a98b7d1f6f2bb6feffb8abfe232d5b7328100",
+    "json_output": "evidence/typed-tpms-decoders/batch.json",
+    "json_sha256": "bfb004087e7304567b5cbe73b27e0ebd4c18c2b8f6aa545717d17a4139dce91d"
+  },
+  {
+    "addr": "0x1ee4f2",
+    "name": "CCanAlfaRomeoLz::DealTpmsInfo",
+    "symbols": [
+      "_ZN15CCanAlfaRomeoLz12DealTpmsInfoEPh"
+    ],
+    "dependencies": {},
+    "types": [
+      "void*",
+      "unsigned char*"
+    ],
+    "return": "void",
+    "source": "abi/tpms_decoders.cpp",
+    "output": "evidence/typed-tpms-decoders/1ee4f2.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-tpms-decoders/batch.assertions",
+    "assertions_sha256": "71a958d5d158a615ca04fc2365cb458fd8817e52adf93b99df1bd75f0cb45edc",
+    "output_sha256": "223c9a6bf33db99d92800a8e341a270288e062aee6d55358e1ccfa9b330267ea",
+    "json_output": "evidence/typed-tpms-decoders/batch.json",
+    "json_sha256": "bfb004087e7304567b5cbe73b27e0ebd4c18c2b8f6aa545717d17a4139dce91d"
+  },
+  {
+    "addr": "0x1efbca",
+    "name": "CCanNissanInfiniti2Lz::DealTpmsInfo",
+    "symbols": [
+      "_ZN21CCanNissanInfiniti2Lz12DealTpmsInfoEPh"
+    ],
+    "dependencies": {},
+    "types": [
+      "void*",
+      "unsigned char*"
+    ],
+    "return": "void",
+    "source": "abi/tpms_decoders.cpp",
+    "output": "evidence/typed-tpms-decoders/1efbca.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-tpms-decoders/batch.assertions",
+    "assertions_sha256": "71a958d5d158a615ca04fc2365cb458fd8817e52adf93b99df1bd75f0cb45edc",
+    "output_sha256": "1e84c6d88eaf6acd94320392b8cd036c66aa9ce2f30d52b24656a90312f12d81",
+    "json_output": "evidence/typed-tpms-decoders/batch.json",
+    "json_sha256": "bfb004087e7304567b5cbe73b27e0ebd4c18c2b8f6aa545717d17a4139dce91d"
+  },
+  {
+    "addr": "0x1f18e8",
+    "name": "CCanToyotaTs::DealTPMS",
+    "symbols": [
+      "_ZN12CCanToyotaTs8DealTPMSEPh"
+    ],
+    "dependencies": {},
+    "types": [
+      "void*",
+      "unsigned char*"
+    ],
+    "return": "void",
+    "source": "abi/tpms_decoders.cpp",
+    "output": "evidence/typed-tpms-decoders/1f18e8.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-tpms-decoders/batch.assertions",
+    "assertions_sha256": "71a958d5d158a615ca04fc2365cb458fd8817e52adf93b99df1bd75f0cb45edc",
+    "output_sha256": "76e297c29a592b647206d670081b9ed8e8deb1fc5afa9ce466e0054fedca2d6d",
+    "json_output": "evidence/typed-tpms-decoders/batch.json",
+    "json_sha256": "bfb004087e7304567b5cbe73b27e0ebd4c18c2b8f6aa545717d17a4139dce91d"
+  },
+  {
+    "addr": "0x1f19d0",
+    "name": "CCanToyotaTs::DealTpmsZsqy",
+    "symbols": [
+      "_ZN12CCanToyotaTs12DealTpmsZsqyEPh"
+    ],
+    "dependencies": {},
+    "types": [
+      "void*",
+      "unsigned char*"
+    ],
+    "return": "void",
+    "source": "abi/tpms_decoders.cpp",
+    "output": "evidence/typed-tpms-decoders/1f19d0.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-tpms-decoders/batch.assertions",
+    "assertions_sha256": "71a958d5d158a615ca04fc2365cb458fd8817e52adf93b99df1bd75f0cb45edc",
+    "output_sha256": "7da2263eea50dc2f52c2ec10cb0e257ed65da841805c21ed4f4482af37b3464f",
+    "json_output": "evidence/typed-tpms-decoders/batch.json",
+    "json_sha256": "bfb004087e7304567b5cbe73b27e0ebd4c18c2b8f6aa545717d17a4139dce91d"
+  },
+  {
+    "addr": "0x1f3c6c",
+    "name": "CCanMahinddaRzc::DealTpmsInfo",
+    "symbols": [
+      "_ZN15CCanMahinddaRzc12DealTpmsInfoEPh"
+    ],
+    "dependencies": {},
+    "types": [
+      "void*",
+      "unsigned char*"
+    ],
+    "return": "void",
+    "source": "abi/tpms_decoders.cpp",
+    "output": "evidence/typed-tpms-decoders/1f3c6c.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-tpms-decoders/batch.assertions",
+    "assertions_sha256": "71a958d5d158a615ca04fc2365cb458fd8817e52adf93b99df1bd75f0cb45edc",
+    "output_sha256": "eb435078b58ffacc26440a7bc80e7df439f16d428bf65cc3399f2981e54034e3",
+    "json_output": "evidence/typed-tpms-decoders/batch.json",
+    "json_sha256": "bfb004087e7304567b5cbe73b27e0ebd4c18c2b8f6aa545717d17a4139dce91d"
+  },
+  {
+    "addr": "0x1f546a",
+    "name": "CCanNissanTeanaLz::DealTpmsInfo",
+    "symbols": [
+      "_ZN17CCanNissanTeanaLz12DealTpmsInfoEPh"
+    ],
+    "dependencies": {},
+    "types": [
+      "void*",
+      "unsigned char*"
+    ],
+    "return": "void",
+    "source": "abi/tpms_decoders.cpp",
+    "output": "evidence/typed-tpms-decoders/1f546a.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-tpms-decoders/batch.assertions",
+    "assertions_sha256": "71a958d5d158a615ca04fc2365cb458fd8817e52adf93b99df1bd75f0cb45edc",
+    "output_sha256": "9dc21a75554de87550fa322c935f23de24c540c109fce047e17b371ba42fc2b4",
+    "json_output": "evidence/typed-tpms-decoders/batch.json",
+    "json_sha256": "bfb004087e7304567b5cbe73b27e0ebd4c18c2b8f6aa545717d17a4139dce91d"
+  },
+  {
+    "addr": "0x1f6d94",
+    "name": "CCan_Naveco_Ts::DealTpmsInfo",
+    "symbols": [
+      "_ZN14CCan_Naveco_Ts12DealTpmsInfoEPh"
+    ],
+    "dependencies": {
+      "_ZN4CCan7GotoWinEi": {
+        "addr": "0xc48d0",
+        "name": "CCan::GotoWin(int)",
+        "symbol": "_ZN4CCan7GotoWinEi",
+        "types": [
+          "void*",
+          "int"
+        ],
+        "return": "unsigned int",
+        "member": true,
+        "inferred_kuna_return": "unsigned int"
+      }
+    },
+    "types": [
+      "void*",
+      "unsigned char*"
+    ],
+    "return": "void",
+    "source": "abi/tpms_decoders.cpp",
+    "output": "evidence/typed-tpms-decoders/1f6d94.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-tpms-decoders/batch.assertions",
+    "assertions_sha256": "71a958d5d158a615ca04fc2365cb458fd8817e52adf93b99df1bd75f0cb45edc",
+    "output_sha256": "8f0cb9183421596ed67a9aab97b488d919f16faf23244af9278400c8baee4104",
+    "json_output": "evidence/typed-tpms-decoders/batch.json",
+    "json_sha256": "bfb004087e7304567b5cbe73b27e0ebd4c18c2b8f6aa545717d17a4139dce91d"
+  },
+  {
+    "addr": "0x1f77ae",
+    "name": "CCanToyotaTd::DealTPMS",
+    "symbols": [
+      "_ZN12CCanToyotaTd8DealTPMSEPh"
+    ],
+    "dependencies": {},
+    "types": [
+      "void*",
+      "unsigned char*"
+    ],
+    "return": "void",
+    "source": "abi/tpms_decoders.cpp",
+    "output": "evidence/typed-tpms-decoders/1f77ae.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-tpms-decoders/batch.assertions",
+    "assertions_sha256": "71a958d5d158a615ca04fc2365cb458fd8817e52adf93b99df1bd75f0cb45edc",
+    "output_sha256": "a663a17503be03874a1682294fde9c97171aeed0dac5e47db587ea5bc9ffcb18",
+    "json_output": "evidence/typed-tpms-decoders/batch.json",
+    "json_sha256": "bfb004087e7304567b5cbe73b27e0ebd4c18c2b8f6aa545717d17a4139dce91d"
+  },
+  {
+    "addr": "0x1f96e8",
+    "name": "CCanInfinitiRzc::DealTpmsInfo",
+    "symbols": [
+      "_ZN15CCanInfinitiRzc12DealTpmsInfoEPh"
+    ],
+    "dependencies": {},
+    "types": [
+      "void*",
+      "unsigned char*"
+    ],
+    "return": "void",
+    "source": "abi/tpms_decoders.cpp",
+    "output": "evidence/typed-tpms-decoders/1f96e8.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-tpms-decoders/batch.assertions",
+    "assertions_sha256": "71a958d5d158a615ca04fc2365cb458fd8817e52adf93b99df1bd75f0cb45edc",
+    "output_sha256": "ccb886e6155f262d33ad951e4a9d69ad6290a3a9a2405769e1e98575ec3942ff",
+    "json_output": "evidence/typed-tpms-decoders/batch.json",
+    "json_sha256": "bfb004087e7304567b5cbe73b27e0ebd4c18c2b8f6aa545717d17a4139dce91d"
+  },
+  {
+    "addr": "0x1fa868",
+    "name": "CCanZxAutoOD::DealTpmsWarn",
+    "symbols": [
+      "_ZN12CCanZxAutoOD12DealTpmsWarnEPh"
+    ],
+    "dependencies": {
+      "_ZN4CCan7GotoWinEi": {
+        "addr": "0xc48d0",
+        "name": "CCan::GotoWin(int)",
+        "symbol": "_ZN4CCan7GotoWinEi",
+        "types": [
+          "void*",
+          "int"
+        ],
+        "return": "unsigned int",
+        "member": true,
+        "inferred_kuna_return": "unsigned int"
+      }
+    },
+    "types": [
+      "void*",
+      "unsigned char*"
+    ],
+    "return": "void",
+    "source": "abi/tpms_decoders.cpp",
+    "output": "evidence/typed-tpms-decoders/1fa868.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-tpms-decoders/batch.assertions",
+    "assertions_sha256": "71a958d5d158a615ca04fc2365cb458fd8817e52adf93b99df1bd75f0cb45edc",
+    "output_sha256": "5fe6e62383527f8d3c36a2472a9a59d5078aae353ad2c73330208bf34e8cea93",
+    "json_output": "evidence/typed-tpms-decoders/batch.json",
+    "json_sha256": "bfb004087e7304567b5cbe73b27e0ebd4c18c2b8f6aa545717d17a4139dce91d"
+  },
+  {
+    "addr": "0x1fbdd8",
+    "name": "CCanNissanCimaLz::DealTpmsInfo",
+    "symbols": [
+      "_ZN16CCanNissanCimaLz12DealTpmsInfoEPh"
+    ],
+    "dependencies": {},
+    "types": [
+      "void*",
+      "unsigned char*"
+    ],
+    "return": "void",
+    "source": "abi/tpms_decoders.cpp",
+    "output": "evidence/typed-tpms-decoders/1fbdd8.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-tpms-decoders/batch.assertions",
+    "assertions_sha256": "71a958d5d158a615ca04fc2365cb458fd8817e52adf93b99df1bd75f0cb45edc",
+    "output_sha256": "26339def0cdbe691817a28c309e86a249dd8251797c72893c47930f375f05765",
+    "json_output": "evidence/typed-tpms-decoders/batch.json",
+    "json_sha256": "bfb004087e7304567b5cbe73b27e0ebd4c18c2b8f6aa545717d17a4139dce91d"
+  }
+]

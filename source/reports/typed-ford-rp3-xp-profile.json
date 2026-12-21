@@ -1,0 +1,106 @@
+[
+  {
+    "addr": "0x1df560",
+    "name": "CCanFordRp3Xp::DealMeterCmd",
+    "symbols": [
+      "_ZN13CCanFordRp3Xp12DealMeterCmdEhh"
+    ],
+    "dependencies": {
+      "_Z13Can_GetUIModev": {
+        "addr": "0xc8b08",
+        "name": "Can_GetUIMode()",
+        "symbol": "_Z13Can_GetUIModev",
+        "types": [],
+        "return": "unsigned int",
+        "member": false,
+        "inferred_kuna_return": "unsigned int"
+      },
+      "_Z14Can_SoToArmCmdiii": {
+        "addr": "0xc8d88",
+        "name": "Can_SoToArmCmd(int, int, int)",
+        "symbol": "_Z14Can_SoToArmCmdiii",
+        "types": [
+          "int",
+          "int",
+          "int"
+        ],
+        "return": "unsigned int",
+        "member": false,
+        "inferred_kuna_return": "unsigned int"
+      },
+      "_Z14Can_TurnToModei": {
+        "addr": "0xc8d38",
+        "name": "Can_TurnToMode(int)",
+        "symbol": "_Z14Can_TurnToModei",
+        "types": [
+          "int"
+        ],
+        "return": "unsigned int",
+        "member": false,
+        "inferred_kuna_return": "unsigned int"
+      },
+      "_ZN4CCan15HandleKeyDirectEi": {
+        "addr": "0xc500c",
+        "name": "CCan::HandleKeyDirect(int)",
+        "symbol": "_ZN4CCan15HandleKeyDirectEi",
+        "types": [
+          "void*",
+          "int"
+        ],
+        "return": "unsigned int",
+        "member": true,
+        "inferred_kuna_return": "unsigned int"
+      }
+    },
+    "types": [
+      "void*",
+      "unsigned char",
+      "unsigned char"
+    ],
+    "return": "void",
+    "source": "abi/ford_rp3_xp_profile.cpp",
+    "output": "evidence/typed-ford-rp3-xp-profile/1df560.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-ford-rp3-xp-profile/batch.assertions",
+    "assertions_sha256": "74a83ae56fdadcfba08c55d20579ef9b5bea68ee4cac44198ba2a6157ece389b",
+    "output_sha256": "ce6fadf17323fede2e0afb0dad769d52be789db9c44d833b98ac9edd5b6ccdfd",
+    "json_output": "evidence/typed-ford-rp3-xp-profile/batch.json",
+    "json_sha256": "3b517e7de92395e038990b73ebaddddcbe5e734c02bcc6d56cbd3da9fc472cda"
+  },
+  {
+    "addr": "0x1e0248",
+    "name": "CCanFordRp3Xp::DealFrontCameraInfo",
+    "symbols": [
+      "_ZN13CCanFordRp3Xp19DealFrontCameraInfoEPh"
+    ],
+    "dependencies": {
+      "_ZN13CCanFordRp3Xp10CallRCamerEi": {
+        "addr": "0x1e0238",
+        "name": "CCanFordRp3Xp::CallRCamer(int)",
+        "symbol": "_ZN13CCanFordRp3Xp10CallRCamerEi",
+        "types": [
+          "void*",
+          "int"
+        ],
+        "return": "void",
+        "member": true,
+        "inferred_kuna_return": "void"
+      }
+    },
+    "types": [
+      "void*",
+      "unsigned char*"
+    ],
+    "return": "void",
+    "source": "abi/ford_rp3_xp_profile.cpp",
+    "output": "evidence/typed-ford-rp3-xp-profile/1e0248.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-ford-rp3-xp-profile/batch.assertions",
+    "assertions_sha256": "74a83ae56fdadcfba08c55d20579ef9b5bea68ee4cac44198ba2a6157ece389b",
+    "output_sha256": "b91711ee158a8e9c21d04c53b9dac023c08ca742f350973d70df54f2a97b9f16",
+    "json_output": "evidence/typed-ford-rp3-xp-profile/batch.json",
+    "json_sha256": "3b517e7de92395e038990b73ebaddddcbe5e734c02bcc6d56cbd3da9fc472cda"
+  }
+]

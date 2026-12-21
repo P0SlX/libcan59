@@ -1,0 +1,32 @@
+function(can59_target_defaults target)
+  target_compile_features(${target} PUBLIC cxx_std_17)
+  set_target_properties(${target} PROPERTIES
+    CXX_EXTENSIONS OFF
+    POSITION_INDEPENDENT_CODE ON)
+  if(MSVC)
+    target_compile_options(${target} PRIVATE /W4
+      $<$<BOOL:${CAN59_WARNINGS_AS_ERRORS}>:/WX>)
+  else()
+    target_compile_options(${target} PRIVATE -Wall -Wextra -Wpedantic
+      $<$<BOOL:${CAN59_WARNINGS_AS_ERRORS}>:-Werror>)
+  endif()
+endfunction()
+
+function(can59_add_abi_library target)
+  cmake_parse_arguments(ARG "" "TYPE" "SOURCES;DEPENDENCIES;OPTIONS" ${ARGN})
+  if(NOT ARG_TYPE)
+    set(ARG_TYPE STATIC)
+  endif()
+  if(ARG_UNPARSED_ARGUMENTS OR NOT ARG_SOURCES)
+    message(FATAL_ERROR "Invalid ABI target declaration: ${target}")
+  endif()
+  add_library(${target} ${ARG_TYPE} ${ARG_SOURCES})
+  can59_target_defaults(${target})
+  target_include_directories(${target} PUBLIC ${CMAKE_CURRENT_SOURCE_DIR}/include)
+  if(ARG_DEPENDENCIES)
+    target_link_libraries(${target} PUBLIC ${ARG_DEPENDENCIES})
+  endif()
+  if(ARG_OPTIONS)
+    target_compile_options(${target} PRIVATE ${ARG_OPTIONS})
+  endif()
+endfunction()

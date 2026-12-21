@@ -1,0 +1,291 @@
+[
+  {
+    "addr": "0xc7f76",
+    "name": "CSimpleFile::Open(char const*, unsigned int, unsigned int)",
+    "symbols": [
+      "_ZN11CSimpleFile4OpenEPKcjj"
+    ],
+    "types": [
+      "void*",
+      "char const*",
+      "unsigned int",
+      "unsigned int"
+    ],
+    "return": "bool",
+    "source": "abi/singleton_profiles_chunk_k.cpp"
+  },
+  {
+    "addr": "0xc7fb6",
+    "name": "CCom::IsOpened()",
+    "symbols": [
+      "_ZN4CCom8IsOpenedEv"
+    ],
+    "types": [
+      "void*"
+    ],
+    "return": "bool",
+    "source": "abi/singleton_profiles_chunk_k.cpp"
+  },
+  {
+    "addr": "0x1ba776",
+    "name": "CCanHondaDARzc::DealInfoRzc(unsigned char*)",
+    "symbols": [
+      "_ZN14CCanHondaDARzc11DealInfoRzcEPh"
+    ],
+    "types": [
+      "void*",
+      "unsigned char*"
+    ],
+    "return": "void",
+    "source": "abi/singleton_profiles_chunk_k.cpp"
+  },
+  {
+    "addr": "0x19b530",
+    "name": "CCanBencRzc::DealInfoRzc(unsigned char*)",
+    "symbols": [
+      "_ZN11CCanBencRzc11DealInfoRzcEPh"
+    ],
+    "types": [
+      "void*",
+      "unsigned char*"
+    ],
+    "return": "void",
+    "source": "abi/singleton_profiles_chunk_k.cpp"
+  },
+  {
+    "addr": "0x13251e",
+    "name": "CCanChryslerOther::DealConsump(unsigned char*)",
+    "symbols": [
+      "_ZN17CCanChryslerOther11DealConsumpEPh"
+    ],
+    "types": [
+      "void*",
+      "unsigned char*"
+    ],
+    "return": "void",
+    "source": "abi/singleton_profiles_chunk_k.cpp"
+  },
+  {
+    "addr": "0x148bae",
+    "name": "CCanGeelyEC7::DealInfoRzc(unsigned char*)",
+    "symbols": [
+      "_ZN12CCanGeelyEC711DealInfoRzcEPh"
+    ],
+    "types": [
+      "void*",
+      "unsigned char*"
+    ],
+    "return": "void",
+    "source": "abi/singleton_profiles_chunk_k.cpp"
+  },
+  {
+    "addr": "0x1c3f98",
+    "name": "CCanBmwRzc::Deal_CarStatus(unsigned char*)",
+    "symbols": [
+      "_ZN10CCanBmwRzc14Deal_CarStatusEPh"
+    ],
+    "types": [
+      "void*",
+      "unsigned char*"
+    ],
+    "return": "void",
+    "source": "abi/singleton_profiles_chunk_k.cpp"
+  },
+  {
+    "addr": "0x14f818",
+    "name": "CCanHT_X7::_DealPanKey(unsigned char,unsigned char)",
+    "symbols": [
+      "_ZN9CCanHT_X711_DealPanKeyEhh"
+    ],
+    "types": [
+      "void*",
+      "unsigned char",
+      "unsigned char"
+    ],
+    "return": "void*",
+    "source": "abi/singleton_profiles_chunk_k.cpp"
+  },
+  {
+    "addr": "0x19b2e8",
+    "name": "CCanBencRzc::SendMlHostInfo()",
+    "symbols": [
+      "_ZN11CCanBencRzc14SendMlHostInfoEv"
+    ],
+    "types": [
+      "void*"
+    ],
+    "return": "void",
+    "source": "abi/singleton_profiles_chunk_k.cpp"
+  },
+  {
+    "addr": "0x13079a",
+    "name": "CCanMG_GS::DealCarSet1(unsigned char*)",
+    "symbols": [
+      "_ZN9CCanMG_GS11DealCarSet1EPh"
+    ],
+    "types": [
+      "void*",
+      "unsigned char*"
+    ],
+    "return": "void",
+    "source": "abi/singleton_profiles_chunk_k.cpp"
+  },
+  {
+    "addr": "0x13f4ac",
+    "name": "CCanKadjar::SendHost()",
+    "symbols": [
+      "_ZN10CCanKadjar8SendHostEv"
+    ],
+    "types": [
+      "void*"
+    ],
+    "return": "void",
+    "source": "abi/singleton_profiles_chunk_k.cpp"
+  },
+  {
+    "addr": "0x1cdb74",
+    "name": "CCanBenzVitoKx::DealIdriverKey(unsigned char,unsigned char)",
+    "symbols": [
+      "_ZN14CCanBenzVitoKx14DealIdriverKeyEhh"
+    ],
+    "types": [
+      "void*",
+      "unsigned char",
+      "unsigned char"
+    ],
+    "return": "void",
+    "source": "abi/singleton_profiles_chunk_k.cpp"
+  },
+  {
+    "addr": "0x15e89c",
+    "name": "CCanObd::DealAdtInfo(unsigned char*)",
+    "symbols": [
+      "_ZN7CCanObd11DealAdtInfoEPh"
+    ],
+    "types": [
+      "void*",
+      "unsigned char*"
+    ],
+    "return": "void",
+    "source": "abi/singleton_profiles_chunk_k.cpp"
+  },
+  {
+    "addr": "0x133756",
+    "name": "CCanZTClound100::DealBmsDrvSta(unsigned char*)",
+    "symbols": [
+      "_ZN15CCanZTClound10013DealBmsDrvStaEPh"
+    ],
+    "types": [
+      "void*",
+      "unsigned char*"
+    ],
+    "return": "void",
+    "source": "abi/singleton_profiles_chunk_k.cpp"
+  },
+  {
+    "addr": "0x19244e",
+    "name": "CCanProscheOd::Deal_CarStatus(unsigned char*)",
+    "symbols": [
+      "_ZN13CCanProscheOd14Deal_CarStatusEPh"
+    ],
+    "types": [
+      "void*",
+      "unsigned char*"
+    ],
+    "return": "void",
+    "source": "abi/singleton_profiles_chunk_k.cpp"
+  },
+  {
+    "addr": "0x1f9370",
+    "name": "CCanInfinitiRzc::DealPanelKey(unsigned char,unsigned char)",
+    "symbols": [
+      "_ZN15CCanInfinitiRzc12DealPanelKeyEhh"
+    ],
+    "types": [
+      "void*",
+      "unsigned char",
+      "unsigned char"
+    ],
+    "return": "void",
+    "source": "abi/singleton_profiles_chunk_k.cpp"
+  },
+  {
+    "addr": "0x1ca558",
+    "name": "CCanNeZaFl::DealUdsInfo(unsigned char*)",
+    "symbols": [
+      "_ZN10CCanNeZaFl11DealUdsInfoEPh"
+    ],
+    "types": [
+      "void*",
+      "unsigned char*"
+    ],
+    "return": "void",
+    "source": "abi/singleton_profiles_chunk_k.cpp"
+  },
+  {
+    "addr": "0x13c128",
+    "name": "CCan_Jiangling::DealCarFaultInfo(unsigned char*)",
+    "symbols": [
+      "_ZN14CCan_Jiangling16DealCarFaultInfoEPh"
+    ],
+    "types": [
+      "void*",
+      "unsigned char*"
+    ],
+    "return": "void",
+    "source": "abi/singleton_profiles_chunk_k.cpp"
+  },
+  {
+    "addr": "0x1309a4",
+    "name": "CCanMG_GS::DealCarSet4(unsigned char*)",
+    "symbols": [
+      "_ZN9CCanMG_GS11DealCarSet4EPh"
+    ],
+    "types": [
+      "void*",
+      "unsigned char*"
+    ],
+    "return": "void",
+    "source": "abi/singleton_profiles_chunk_k.cpp"
+  },
+  {
+    "addr": "0x1ca07c",
+    "name": "CCanNeZaFl::DealInfo(unsigned char*)",
+    "symbols": [
+      "_ZN10CCanNeZaFl8DealInfoEPh"
+    ],
+    "types": [
+      "void*",
+      "unsigned char*"
+    ],
+    "return": "void",
+    "source": "abi/singleton_profiles_chunk_k.cpp"
+  },
+  {
+    "addr": "0x15b3c8",
+    "name": "CCanChrOthXbs::DealAdt(unsigned char*)",
+    "symbols": [
+      "_ZN13CCanChrOthXbs7DealAdtEPh"
+    ],
+    "types": [
+      "void*",
+      "unsigned char*"
+    ],
+    "return": "void",
+    "source": "abi/singleton_profiles_chunk_k.cpp"
+  },
+  {
+    "addr": "0x149b5c",
+    "name": "CCanCS75::dealSWKey(unsigned char,unsigned char)",
+    "symbols": [
+      "_ZN8CCanCS759dealSWKeyEhh"
+    ],
+    "types": [
+      "void*",
+      "unsigned char",
+      "unsigned char"
+    ],
+    "return": "void",
+    "source": "abi/singleton_profiles_chunk_k.cpp"
+  }
+]

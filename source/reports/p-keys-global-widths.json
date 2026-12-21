@@ -1,0 +1,273 @@
+{
+  "globals": 4,
+  "bytes": 13,
+  "initial_values": {
+    "0x25bd20": 0,
+    "0x25bd64": 0,
+    "0x25bd6c": 0,
+    "0x25be04": 0
+  },
+  "resolved_accesses": {
+    "0x25bd20": [
+      {
+        "function": "0x16702c",
+        "instruction": "0x167046",
+        "operation": "ldr",
+        "width": 4,
+        "text": "167046: 685c         \tldr\tr4, [r3, #0x4]"
+      },
+      {
+        "function": "0x16702c",
+        "instruction": "0x16704c",
+        "operation": "str",
+        "width": 4,
+        "text": "16704c: 605a         \tstr\tr2, [r3, #0x4]"
+      }
+    ],
+    "0x25bd64": [
+      {
+        "function": "0x17303c",
+        "instruction": "0x1732f4",
+        "operation": "ldrb",
+        "width": 1,
+        "text": "1732f4: 7a1a         \tldrb\tr2, [r3, #0x8]"
+      },
+      {
+        "function": "0x17303c",
+        "instruction": "0x1732fa",
+        "operation": "strb",
+        "width": 1,
+        "text": "1732fa: 721a         \tstrb\tr2, [r3, #0x8]"
+      },
+      {
+        "function": "0x17303c",
+        "instruction": "0x173302",
+        "operation": "strb",
+        "width": 1,
+        "text": "173302: 721a         \tstrb\tr2, [r3, #0x8]"
+      },
+      {
+        "function": "0x17303c",
+        "instruction": "0x17330a",
+        "operation": "ldrb",
+        "width": 1,
+        "text": "17330a: 7a1a         \tldrb\tr2, [r3, #0x8]"
+      }
+    ],
+    "0x25bd6c": [
+      {
+        "function": "0x175cc0",
+        "instruction": "0x175cc6",
+        "operation": "ldr",
+        "width": 4,
+        "text": "175cc6: 681c         \tldr\tr4, [r3]"
+      },
+      {
+        "function": "0x175cc0",
+        "instruction": "0x175cce",
+        "operation": "str",
+        "width": 4,
+        "text": "175cce: 601a         \tstr\tr2, [r3]"
+      },
+      {
+        "function": "0x175dd0",
+        "instruction": "0x175dd6",
+        "operation": "ldr",
+        "width": 4,
+        "text": "175dd6: 681c         \tldr\tr4, [r3]"
+      },
+      {
+        "function": "0x175dd0",
+        "instruction": "0x175dde",
+        "operation": "str",
+        "width": 4,
+        "text": "175dde: 601a         \tstr\tr2, [r3]"
+      },
+      {
+        "function": "0x175ee0",
+        "instruction": "0x175ee6",
+        "operation": "ldr",
+        "width": 4,
+        "text": "175ee6: 681c         \tldr\tr4, [r3]"
+      },
+      {
+        "function": "0x175ee0",
+        "instruction": "0x175eee",
+        "operation": "str",
+        "width": 4,
+        "text": "175eee: 601a         \tstr\tr2, [r3]"
+      },
+      {
+        "function": "0x175ff0",
+        "instruction": "0x175ff6",
+        "operation": "ldr",
+        "width": 4,
+        "text": "175ff6: 681c         \tldr\tr4, [r3]"
+      },
+      {
+        "function": "0x175ff0",
+        "instruction": "0x175ffe",
+        "operation": "str",
+        "width": 4,
+        "text": "175ffe: 601a         \tstr\tr2, [r3]"
+      },
+      {
+        "function": "0x176100",
+        "instruction": "0x176106",
+        "operation": "ldr",
+        "width": 4,
+        "text": "176106: 681c         \tldr\tr4, [r3]"
+      },
+      {
+        "function": "0x176100",
+        "instruction": "0x17610e",
+        "operation": "str",
+        "width": 4,
+        "text": "17610e: 601a         \tstr\tr2, [r3]"
+      },
+      {
+        "function": "0x176214",
+        "instruction": "0x17621a",
+        "operation": "ldr",
+        "width": 4,
+        "text": "17621a: 681c         \tldr\tr4, [r3]"
+      },
+      {
+        "function": "0x176214",
+        "instruction": "0x176222",
+        "operation": "str",
+        "width": 4,
+        "text": "176222: 601a         \tstr\tr2, [r3]"
+      },
+      {
+        "function": "0x176328",
+        "instruction": "0x17632e",
+        "operation": "ldr",
+        "width": 4,
+        "text": "17632e: 681c         \tldr\tr4, [r3]"
+      },
+      {
+        "function": "0x176328",
+        "instruction": "0x176336",
+        "operation": "str",
+        "width": 4,
+        "text": "176336: 601a         \tstr\tr2, [r3]"
+      },
+      {
+        "function": "0x176360",
+        "instruction": "0x176366",
+        "operation": "ldr",
+        "width": 4,
+        "text": "176366: 681c         \tldr\tr4, [r3]"
+      },
+      {
+        "function": "0x176360",
+        "instruction": "0x17636e",
+        "operation": "str",
+        "width": 4,
+        "text": "17636e: 601a         \tstr\tr2, [r3]"
+      },
+      {
+        "function": "0x176498",
+        "instruction": "0x17649e",
+        "operation": "ldr",
+        "width": 4,
+        "text": "17649e: 681c         \tldr\tr4, [r3]"
+      },
+      {
+        "function": "0x176498",
+        "instruction": "0x1764a6",
+        "operation": "str",
+        "width": 4,
+        "text": "1764a6: 601a         \tstr\tr2, [r3]"
+      },
+      {
+        "function": "0x176594",
+        "instruction": "0x17659a",
+        "operation": "ldr",
+        "width": 4,
+        "text": "17659a: 681c         \tldr\tr4, [r3]"
+      },
+      {
+        "function": "0x176594",
+        "instruction": "0x1765a2",
+        "operation": "str",
+        "width": 4,
+        "text": "1765a2: 601a         \tstr\tr2, [r3]"
+      },
+      {
+        "function": "0x17669c",
+        "instruction": "0x1766a2",
+        "operation": "ldr",
+        "width": 4,
+        "text": "1766a2: 681c         \tldr\tr4, [r3]"
+      },
+      {
+        "function": "0x17669c",
+        "instruction": "0x1766aa",
+        "operation": "str",
+        "width": 4,
+        "text": "1766aa: 601a         \tstr\tr2, [r3]"
+      },
+      {
+        "function": "0x176720",
+        "instruction": "0x176726",
+        "operation": "ldr",
+        "width": 4,
+        "text": "176726: 681c         \tldr\tr4, [r3]"
+      },
+      {
+        "function": "0x176720",
+        "instruction": "0x17672e",
+        "operation": "str",
+        "width": 4,
+        "text": "17672e: 601a         \tstr\tr2, [r3]"
+      },
+      {
+        "function": "0x176810",
+        "instruction": "0x176816",
+        "operation": "ldr",
+        "width": 4,
+        "text": "176816: 681c         \tldr\tr4, [r3]"
+      },
+      {
+        "function": "0x176810",
+        "instruction": "0x17681e",
+        "operation": "str",
+        "width": 4,
+        "text": "17681e: 601a         \tstr\tr2, [r3]"
+      },
+      {
+        "function": "0x176888",
+        "instruction": "0x17688e",
+        "operation": "ldr",
+        "width": 4,
+        "text": "17688e: 681c         \tldr\tr4, [r3]"
+      },
+      {
+        "function": "0x176888",
+        "instruction": "0x176896",
+        "operation": "str",
+        "width": 4,
+        "text": "176896: 601a         \tstr\tr2, [r3]"
+      }
+    ],
+    "0x25be04": [
+      {
+        "function": "0x1858a4",
+        "instruction": "0x1858ea",
+        "operation": "ldr",
+        "width": 4,
+        "text": "1858ea: 6825         \tldr\tr5, [r4]"
+      },
+      {
+        "function": "0x1858a4",
+        "instruction": "0x1858f0",
+        "operation": "str",
+        "width": 4,
+        "text": "1858f0: 6021         \tstr\tr1, [r4]"
+      }
+    ]
+  },
+  "scope": "Resolve the shown PC-relative literal loads and ADD PC addresses, then match each shown original access width to its source declaration. This bounded inspection does not claim control-flow analysis of all accesses elsewhere in the complete library."
+}

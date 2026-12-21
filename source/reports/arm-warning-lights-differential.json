@@ -1,0 +1,28 @@
+{
+  "functions": 22,
+  "cases_per_function": 172032,
+  "repeats": 3,
+  "comparisons": 11354112,
+  "start_case": 0,
+  "debug_address": null,
+  "returncode": 0,
+  "stdout": "PASS: warning/light decoders, actual AddWarn helpers, warning text tables, caches and full memory effects match original ARM\n",
+  "stderr": "",
+  "source_sha256": {
+    "../libcan59.so": "2b2b7f57833299ce909706a4e23549bcfe0f1d106ef3204243a0fc4098e45a84",
+    "../reverse-engineering/recovered/index.json": "7852b78f9e76af7d9d7b2dcdf6b82eb92a8d782e9da8106342f30c7caeda02ac",
+    "../reverse-engineering/scripts/inventory.py": "3e0d6f0f5af8b921d15ee902aed0e13ceb7c4ff3965ee3f6407729552b6c0240",
+    "abi/state_functions.cpp": "3cdb67fa4c7884c1d05909970d2ecfe1a94f137dc47cc8e8ba2712118f3a772a",
+    "abi/warning_lights.cpp": "c9f11688fb0704e997716414eeac1921e604b9a283f20fbe7729d5fb076a1f07",
+    "include/can59/abi/WarningLights.hpp": "53830bc87b51c7ee85f39d73198acdf32dd25631c0e9a1ab984bc1554185396d",
+    "reports/warning-lights-dependencies.json": "8bb5cfdce39936494e52b5336c2d46bec8f5381d88efdf29a1bb8ff0415c38a5",
+    "reports/warning-lights-globals.json": "bdca5a09cee521a4d77d4cf7045a9871079358172cb5034ded834a2ed0b21b58",
+    "reports/warning-lights-tables.json": "64a68d8e76159c7fc4776c836fb492f4a5690b4d026bae6b8801e61156a39edf",
+    "reports/warning-lights.json": "34f132e75cd425739271b45a8ad18569e3a96be7ee0826393b4fcda2ec6e9af3",
+    "tests/support/legacy_symbols.hpp": "122fbb4a0acb8908e20ddf59b02134c6052b84bb9962091f1faf5e5e34926f76",
+    "tools/test_provenance.py": "a3f50e9681685ddcbec00b70afe27d0838b5a59346caf37f287c621e5e9a9ebb",
+    "tools/test_warning_lights_arm.py": "cc2d6417e54717dd29f6080cba5a1b9b0af3c9edcedfd60519f071e80979863e",
+    "tools/toolchain.py": "ea525fa4ab4b06c3fc3c2c41c3f3ca70de20e403104288cc658a43c309c50120"
+  },
+  "scope": "22 warning/light decoders with two actual reconstructed AddWarn callees. All 336 warning table entries and 210 complete text strings are checked against the relocated original. Full guarded objects, input buffers, four cache bytes, ordered memcpy/memset/memcmp/UI boundaries and effects over three calls are compared. Tests cover first-byte pairs, 32 byte sweeps, signed word edges, bounded intra-object aliases, PSA bitmaps (empty/full/byte patterns), and every BZ slot/length pair at the accepted/rejected packet count boundary. GotoWin is a recording double with deterministic mutations. No hardware access."
+}

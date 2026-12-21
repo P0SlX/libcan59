@@ -1,0 +1,2022 @@
+{
+  "_Z10Can_GetVolv": {
+    "addr": "0xc8b14",
+    "name": "Can_GetVol()",
+    "types": [],
+    "member": false
+  },
+  "_Z10Can_SoSynci": {
+    "addr": "0xc8df8",
+    "name": "Can_SoSync(int)",
+    "types": [
+      "int"
+    ],
+    "member": false
+  },
+  "_Z11Can_CoreVerv": {
+    "addr": "0xc8c90",
+    "name": "Can_CoreVer()",
+    "types": [],
+    "member": false
+  },
+  "_Z11Can_GetLangv": {
+    "addr": "0xc82bc",
+    "name": "Can_GetLang()",
+    "types": [],
+    "member": false
+  },
+  "_Z13Can_GetUIModev": {
+    "addr": "0xc8b08",
+    "name": "Can_GetUIMode()",
+    "types": [],
+    "member": false
+  },
+  "_Z13Gan_IsVolMutev": {
+    "addr": "0xc8b2c",
+    "name": "Gan_IsVolMute()",
+    "types": [],
+    "member": false
+  },
+  "_Z17Can_SendCan360Msghhhhhhhh": {
+    "addr": "0xc828e",
+    "name": "Can_SendCan360Msg(unsigned char, unsigned char, unsigned char, unsigned char, unsigned char, unsigned char, unsigned char, unsigned char)",
+    "types": [
+      "std::uint8_t",
+      "std::uint8_t",
+      "std::uint8_t",
+      "std::uint8_t",
+      "std::uint8_t",
+      "std::uint8_t",
+      "std::uint8_t",
+      "std::uint8_t"
+    ],
+    "member": false
+  },
+  "_Z18Can_SendConfigDataPhi": {
+    "addr": "0xc8c30",
+    "name": "Can_SendConfigData(unsigned char*, int)",
+    "types": [
+      "uintptr_t",
+      "int"
+    ],
+    "member": false
+  },
+  "_Z5Sleepi": {
+    "addr": "0xc8ca8",
+    "name": "Sleep(int)",
+    "types": [
+      "int"
+    ],
+    "member": false
+  },
+  "_Z6GetYw5v": {
+    "addr": "0xc8394",
+    "name": "GetYw5()",
+    "types": [],
+    "member": false
+  },
+  "_Z7GetCansh": {
+    "addr": "0xc83d4",
+    "name": "GetCans(unsigned char)",
+    "types": [
+      "std::uint8_t"
+    ],
+    "member": false
+  },
+  "_Z7GetLgb5v": {
+    "addr": "0xc8364",
+    "name": "GetLgb5()",
+    "types": [],
+    "member": false
+  },
+  "_ZN10CCanAccord6CarSetEhh": {
+    "addr": "0x125858",
+    "name": "CCanAccord::CarSet(unsigned char, unsigned char)",
+    "types": [
+      "uintptr_t",
+      "std::uint8_t",
+      "std::uint8_t"
+    ],
+    "member": true
+  },
+  "_ZN10CCanAccord9QueryDataEhh": {
+    "addr": "0x125816",
+    "name": "CCanAccord::QueryData(unsigned char, unsigned char)",
+    "types": [
+      "uintptr_t",
+      "std::uint8_t",
+      "std::uint8_t"
+    ],
+    "member": true
+  },
+  "_ZN10CCanAudiWc11DealCarTypeEv": {
+    "addr": "0x1f4542",
+    "name": "CCanAudiWc::DealCarType()",
+    "types": [
+      "uintptr_t"
+    ],
+    "member": true
+  },
+  "_ZN10CCanB70_146CarSetEhh": {
+    "addr": "0x12f39c",
+    "name": "CCanB70_14::CarSet(unsigned char, unsigned char)",
+    "types": [
+      "uintptr_t",
+      "std::uint8_t",
+      "std::uint8_t"
+    ],
+    "member": true
+  },
+  "_ZN10CCanBMW_LZ6CarSetEhhh": {
+    "addr": "0x1b3c7a",
+    "name": "CCanBMW_LZ::CarSet(unsigned char, unsigned char, unsigned char)",
+    "types": [
+      "uintptr_t",
+      "std::uint8_t",
+      "std::uint8_t",
+      "std::uint8_t"
+    ],
+    "member": true
+  },
+  "_ZN10CCanBenzWc11CarTypeInitEv": {
+    "addr": "0x184c7c",
+    "name": "CCanBenzWc::CarTypeInit()",
+    "types": [
+      "uintptr_t"
+    ],
+    "member": true
+  },
+  "_ZN10CCanBlsuM311DealCarTypeEv": {
+    "addr": "0x154b00",
+    "name": "CCanBlsuM3::DealCarType()",
+    "types": [
+      "uintptr_t"
+    ],
+    "member": true
+  },
+  "_ZN10CCanCcH1Wc7CarTypeEh": {
+    "addr": "0x18d818",
+    "name": "CCanCcH1Wc::CarType(unsigned char)",
+    "types": [
+      "uintptr_t",
+      "std::uint8_t"
+    ],
+    "member": true
+  },
+  "_ZN10CCanCcH6Wc11DealCarTypeEv": {
+    "addr": "0x187bd0",
+    "name": "CCanCcH6Wc::DealCarType()",
+    "types": [
+      "uintptr_t"
+    ],
+    "member": true
+  },
+  "_ZN10CCanFiatDj11DealCarTypeEv": {
+    "addr": "0x1dac9c",
+    "name": "CCanFiatDj::DealCarType()",
+    "types": [
+      "uintptr_t"
+    ],
+    "member": true
+  },
+  "_ZN10CCanFordDj7NaviStaEh": {
+    "addr": "0x1bc7de",
+    "name": "CCanFordDj::NaviSta(unsigned char)",
+    "types": [
+      "uintptr_t",
+      "std::uint8_t"
+    ],
+    "member": true
+  },
+  "_ZN10CCanFordWc10CarTypeSetEh": {
+    "addr": "0x17f4c0",
+    "name": "CCanFordWc::CarTypeSet(unsigned char)",
+    "types": [
+      "uintptr_t",
+      "std::uint8_t"
+    ],
+    "member": true
+  },
+  "_ZN10CCanGM_Rzc10CarTypeSetEv": {
+    "addr": "0x199bd0",
+    "name": "CCanGM_Rzc::CarTypeSet()",
+    "types": [
+      "uintptr_t"
+    ],
+    "member": true
+  },
+  "_ZN10CCanHM_FML7CarTypeEh": {
+    "addr": "0x14e5a2",
+    "name": "CCanHM_FML::CarType(unsigned char)",
+    "types": [
+      "uintptr_t",
+      "std::uint8_t"
+    ],
+    "member": true
+  },
+  "_ZN10CCanHanler10GetFsCanTpEv": {
+    "addr": "0xc7e16",
+    "name": "CCanHanler::GetFsCanTp()",
+    "types": [],
+    "member": false
+  },
+  "_ZN10CCanMgZsWc6CarSetEhh": {
+    "addr": "0x1a8458",
+    "name": "CCanMgZsWc::CarSet(unsigned char, unsigned char)",
+    "types": [
+      "uintptr_t",
+      "std::uint8_t",
+      "std::uint8_t"
+    ],
+    "member": true
+  },
+  "_ZN10CCanNeZaFl5QueryEii": {
+    "addr": "0x1ca95e",
+    "name": "CCanNeZaFl::Query(int, int)",
+    "types": [
+      "uintptr_t",
+      "int",
+      "int"
+    ],
+    "member": true
+  },
+  "_ZN10CCanObdBnr10EpsTimeSetEh": {
+    "addr": "0x197c66",
+    "name": "CCanObdBnr::EpsTimeSet(unsigned char)",
+    "types": [
+      "uintptr_t",
+      "std::uint8_t"
+    ],
+    "member": true
+  },
+  "_ZN10CCanObdBnr10RpmTimeSetEh": {
+    "addr": "0x197c52",
+    "name": "CCanObdBnr::RpmTimeSet(unsigned char)",
+    "types": [
+      "uintptr_t",
+      "std::uint8_t"
+    ],
+    "member": true
+  },
+  "_ZN10CCanObdBnr12SpeedTimeSetEh": {
+    "addr": "0x197c3e",
+    "name": "CCanObdBnr::SpeedTimeSet(unsigned char)",
+    "types": [
+      "uintptr_t",
+      "std::uint8_t"
+    ],
+    "member": true
+  },
+  "_ZN10CCanObdBnr15WaterTmpTimeSetEh": {
+    "addr": "0x197c2a",
+    "name": "CCanObdBnr::WaterTmpTimeSet(unsigned char)",
+    "types": [
+      "uintptr_t",
+      "std::uint8_t"
+    ],
+    "member": true
+  },
+  "_ZN10CCanOpelWc10CarTypeSetEv": {
+    "addr": "0x1cc592",
+    "name": "CCanOpelWc::CarTypeSet()",
+    "types": [
+      "uintptr_t"
+    ],
+    "member": true
+  },
+  "_ZN10CCanPSARzc10CarTypeSetEhh": {
+    "addr": "0x163b54",
+    "name": "CCanPSARzc::CarTypeSet(unsigned char, unsigned char)",
+    "types": [
+      "uintptr_t",
+      "std::uint8_t",
+      "std::uint8_t"
+    ],
+    "member": true
+  },
+  "_ZN10CCanPSARzc5QueryEhh": {
+    "addr": "0x16350c",
+    "name": "CCanPSARzc::Query(unsigned char, unsigned char)",
+    "types": [
+      "uintptr_t",
+      "std::uint8_t",
+      "std::uint8_t"
+    ],
+    "member": true
+  },
+  "_ZN10CCanRenaul5QueryEii": {
+    "addr": "0x15d98a",
+    "name": "CCanRenaul::Query(int, int)",
+    "types": [
+      "uintptr_t",
+      "int",
+      "int"
+    ],
+    "member": true
+  },
+  "_ZN10CCanSAABWc6CarSetEhh": {
+    "addr": "0x1d2a06",
+    "name": "CCanSAABWc::CarSet(unsigned char, unsigned char)",
+    "types": [
+      "uintptr_t",
+      "std::uint8_t",
+      "std::uint8_t"
+    ],
+    "member": true
+  },
+  "_ZN10CCanSenova5QueryEhh": {
+    "addr": "0x13bd76",
+    "name": "CCanSenova::Query(unsigned char, unsigned char)",
+    "types": [
+      "uintptr_t",
+      "std::uint8_t",
+      "std::uint8_t"
+    ],
+    "member": true
+  },
+  "_ZN10CCanToyota10SetCarTypeEv": {
+    "addr": "0x12043c",
+    "name": "CCanToyota::SetCarType()",
+    "types": [
+      "uintptr_t"
+    ],
+    "member": true
+  },
+  "_ZN10CCanToyota5QueryEhh": {
+    "addr": "0x11ff00",
+    "name": "CCanToyota::Query(unsigned char, unsigned char)",
+    "types": [
+      "uintptr_t",
+      "std::uint8_t",
+      "std::uint8_t"
+    ],
+    "member": true
+  },
+  "_ZN10CCanToyota6AmpSetEhh": {
+    "addr": "0x11ffe0",
+    "name": "CCanToyota::AmpSet(unsigned char, unsigned char)",
+    "types": [
+      "uintptr_t",
+      "std::uint8_t",
+      "std::uint8_t"
+    ],
+    "member": true
+  },
+  "_ZN10CCanToyota7GetLangEv": {
+    "addr": "0x11fea6",
+    "name": "CCanToyota::GetLang()",
+    "types": [
+      "uintptr_t"
+    ],
+    "member": true
+  },
+  "_ZN11CCanAccord710CarTypeSetEh": {
+    "addr": "0x14b868",
+    "name": "CCanAccord7::CarTypeSet(unsigned char)",
+    "types": [
+      "uintptr_t",
+      "std::uint8_t"
+    ],
+    "member": true
+  },
+  "_ZN11CCanAudi2Lz5QueryEh": {
+    "addr": "0x1e2d3a",
+    "name": "CCanAudi2Lz::Query(unsigned char)",
+    "types": [
+      "uintptr_t",
+      "std::uint8_t"
+    ],
+    "member": true
+  },
+  "_ZN11CCanBC_ZMYT13GeetureRecCmdEhhh": {
+    "addr": "0x16c1d2",
+    "name": "CCanBC_ZMYT::GeetureRecCmd(unsigned char, unsigned char, unsigned char)",
+    "types": [
+      "uintptr_t",
+      "std::uint8_t",
+      "std::uint8_t",
+      "std::uint8_t"
+    ],
+    "member": true
+  },
+  "_ZN11CCanBC_ZMYT5QueryEh": {
+    "addr": "0x16bf36",
+    "name": "CCanBC_ZMYT::Query(unsigned char)",
+    "types": [
+      "uintptr_t",
+      "std::uint8_t"
+    ],
+    "member": true
+  },
+  "_ZN11CCanBC_ZMYT9SrcSwitchEhh": {
+    "addr": "0x16bf8a",
+    "name": "CCanBC_ZMYT::SrcSwitch(unsigned char, unsigned char)",
+    "types": [
+      "uintptr_t",
+      "std::uint8_t",
+      "std::uint8_t"
+    ],
+    "member": true
+  },
+  "_ZN11CCanBmwX1Wc10CarTypeSetEv": {
+    "addr": "0x18309a",
+    "name": "CCanBmwX1Wc::CarTypeSet()",
+    "types": [
+      "uintptr_t"
+    ],
+    "member": true
+  },
+  "_ZN11CCanBydS6Sr6AmpSetEhh": {
+    "addr": "0x194bf2",
+    "name": "CCanBydS6Sr::AmpSet(unsigned char, unsigned char)",
+    "types": [
+      "uintptr_t",
+      "std::uint8_t",
+      "std::uint8_t"
+    ],
+    "member": true
+  },
+  "_ZN11CCanChanAWc11DealCarTypeEv": {
+    "addr": "0x19bec8",
+    "name": "CCanChanAWc::DealCarType()",
+    "types": [
+      "uintptr_t"
+    ],
+    "member": true
+  },
+  "_ZN11CCanCheryWc10CarTypeSetEv": {
+    "addr": "0x18c09e",
+    "name": "CCanCheryWc::CarTypeSet()",
+    "types": [
+      "uintptr_t"
+    ],
+    "member": true
+  },
+  "_ZN11CCanDfFg58010CarTypeSetEv": {
+    "addr": "0x145fe4",
+    "name": "CCanDfFg580::CarTypeSet()",
+    "types": [
+      "uintptr_t"
+    ],
+    "member": true
+  },
+  "_ZN11CCanFordRzc12SendLightStaEi": {
+    "addr": "0x1718fa",
+    "name": "CCanFordRzc::SendLightSta(int)",
+    "types": [
+      "uintptr_t",
+      "int"
+    ],
+    "member": true
+  },
+  "_ZN11CCanFordRzc6CarSetEhh": {
+    "addr": "0x172f7c",
+    "name": "CCanFordRzc::CarSet(unsigned char, unsigned char)",
+    "types": [
+      "uintptr_t",
+      "std::uint8_t",
+      "std::uint8_t"
+    ],
+    "member": true
+  },
+  "_ZN11CCanHmFmlWc10CarTypeSetEh": {
+    "addr": "0x18fc8c",
+    "name": "CCanHmFmlWc::CarTypeSet(unsigned char)",
+    "types": [
+      "uintptr_t",
+      "std::uint8_t"
+    ],
+    "member": true
+  },
+  "_ZN11CCanHmV70Wc10CarTypeSetEh": {
+    "addr": "0x18f96e",
+    "name": "CCanHmV70Wc::CarTypeSet(unsigned char)",
+    "types": [
+      "uintptr_t",
+      "std::uint8_t"
+    ],
+    "member": true
+  },
+  "_ZN11CCanHondaDA9QueryDataEhh": {
+    "addr": "0x121b7e",
+    "name": "CCanHondaDA::QueryData(unsigned char, unsigned char)",
+    "types": [
+      "uintptr_t",
+      "std::uint8_t",
+      "std::uint8_t"
+    ],
+    "member": true
+  },
+  "_ZN11CCanHondaWc11DealCarTypeEv": {
+    "addr": "0x17d616",
+    "name": "CCanHondaWc::DealCarType()",
+    "types": [
+      "uintptr_t"
+    ],
+    "member": true
+  },
+  "_ZN11CCanHyundai6SendEQEih": {
+    "addr": "0x12a5b0",
+    "name": "CCanHyundai::SendEQ(int, unsigned char)",
+    "types": [
+      "uintptr_t",
+      "int",
+      "std::uint8_t"
+    ],
+    "member": true
+  },
+  "_ZN11CCanJiMaiFl5QueryEh": {
+    "addr": "0x1d7a3e",
+    "name": "CCanJiMaiFl::Query(unsigned char)",
+    "types": [
+      "uintptr_t",
+      "std::uint8_t"
+    ],
+    "member": true
+  },
+  "_ZN11CCanLexusLz11DealCarTypeEv": {
+    "addr": "0x1969a6",
+    "name": "CCanLexusLz::DealCarType()",
+    "types": [
+      "uintptr_t"
+    ],
+    "member": true
+  },
+  "_ZN11CCanLexusLz6RpmCmdEh": {
+    "addr": "0x196b0e",
+    "name": "CCanLexusLz::RpmCmd(unsigned char)",
+    "types": [
+      "uintptr_t",
+      "std::uint8_t"
+    ],
+    "member": true
+  },
+  "_ZN11CCanLexusLz8SpeedCmdEh": {
+    "addr": "0x196b00",
+    "name": "CCanLexusLz::SpeedCmd(unsigned char)",
+    "types": [
+      "uintptr_t",
+      "std::uint8_t"
+    ],
+    "member": true
+  },
+  "_ZN11CCanMZD_CX512QueryCarInfoEv": {
+    "addr": "0x15a466",
+    "name": "CCanMZD_CX5::QueryCarInfo()",
+    "types": [
+      "uintptr_t"
+    ],
+    "member": true
+  },
+  "_ZN11CCanMZD_CX76ResumeEv": {
+    "addr": "0x14bd90",
+    "name": "CCanMZD_CX7::Resume()",
+    "types": [
+      "uintptr_t"
+    ],
+    "member": true
+  },
+  "_ZN11CCanMZD_CX78InitDataEv": {
+    "addr": "0x14bdb0",
+    "name": "CCanMZD_CX7::InitData()",
+    "types": [
+      "uintptr_t"
+    ],
+    "member": true
+  },
+  "_ZN11CCanMZD_Rzc5QueryEh": {
+    "addr": "0x1ad02c",
+    "name": "CCanMZD_Rzc::Query(unsigned char)",
+    "types": [
+      "uintptr_t",
+      "std::uint8_t"
+    ],
+    "member": true
+  },
+  "_ZN11CCanRw550Wc10CarTypeSetEv": {
+    "addr": "0x196de2",
+    "name": "CCanRw550Wc::CarTypeSet()",
+    "types": [
+      "uintptr_t"
+    ],
+    "member": true
+  },
+  "_ZN12CCanBMW_Mini7HostSetEhh": {
+    "addr": "0x14465a",
+    "name": "CCanBMW_Mini::HostSet(unsigned char, unsigned char)",
+    "types": [
+      "uintptr_t",
+      "std::uint8_t",
+      "std::uint8_t"
+    ],
+    "member": true
+  },
+  "_ZN12CCanBMW_ZMYT7HostSetEhhhh": {
+    "addr": "0x18a146",
+    "name": "CCanBMW_ZMYT::HostSet(unsigned char, unsigned char, unsigned char, unsigned char)",
+    "types": [
+      "uintptr_t",
+      "std::uint8_t",
+      "std::uint8_t",
+      "std::uint8_t",
+      "std::uint8_t"
+    ],
+    "member": true
+  },
+  "_ZN12CCanBaoJunWc7CarTypeEh": {
+    "addr": "0x18cfde",
+    "name": "CCanBaoJunWc::CarType(unsigned char)",
+    "types": [
+      "uintptr_t",
+      "std::uint8_t"
+    ],
+    "member": true
+  },
+  "_ZN12CCanChrysler10SendAmpStaEh": {
+    "addr": "0x12bc4e",
+    "name": "CCanChrysler::SendAmpSta(unsigned char)",
+    "types": [
+      "uintptr_t",
+      "std::uint8_t"
+    ],
+    "member": true
+  },
+  "_ZN12CCanJaguarLz10CarTypeCmdEv": {
+    "addr": "0x1d46a6",
+    "name": "CCanJaguarLz::CarTypeCmd()",
+    "types": [
+      "uintptr_t"
+    ],
+    "member": true
+  },
+  "_ZN12CCanLexusBnr11DealCarTypeEv": {
+    "addr": "0x1d0bb6",
+    "name": "CCanLexusBnr::DealCarType()",
+    "types": [
+      "uintptr_t"
+    ],
+    "member": true
+  },
+  "_ZN12CCanLexusBnr6RpmCmdEh": {
+    "addr": "0x1d0c5a",
+    "name": "CCanLexusBnr::RpmCmd(unsigned char)",
+    "types": [
+      "uintptr_t",
+      "std::uint8_t"
+    ],
+    "member": true
+  },
+  "_ZN12CCanLexusBnr8SpeedCmdEh": {
+    "addr": "0x1d0c4c",
+    "name": "CCanLexusBnr::SpeedCmd(unsigned char)",
+    "types": [
+      "uintptr_t",
+      "std::uint8_t"
+    ],
+    "member": true
+  },
+  "_ZN12CCanLexushLz9SwModeSetEh": {
+    "addr": "0x1cbe46",
+    "name": "CCanLexushLz::SwModeSet(unsigned char)",
+    "types": [
+      "uintptr_t",
+      "std::uint8_t"
+    ],
+    "member": true
+  },
+  "_ZN12CCanNissanWc10CarTypeSetEv": {
+    "addr": "0x177b6c",
+    "name": "CCanNissanWc::CarTypeSet()",
+    "types": [
+      "uintptr_t"
+    ],
+    "member": true
+  },
+  "_ZN12CCanSenovaOd10CarTypeSetEh": {
+    "addr": "0x19f870",
+    "name": "CCanSenovaOd::CarTypeSet(unsigned char)",
+    "types": [
+      "uintptr_t",
+      "std::uint8_t"
+    ],
+    "member": true
+  },
+  "_ZN12CCanSubuarWc10CarTypeSetEv": {
+    "addr": "0x1f60a6",
+    "name": "CCanSubuarWc::CarTypeSet()",
+    "types": [
+      "uintptr_t"
+    ],
+    "member": true
+  },
+  "_ZN12CCanToyotaDj10SetCarTypeEv": {
+    "addr": "0x1b074c",
+    "name": "CCanToyotaDj::SetCarType()",
+    "types": [
+      "uintptr_t"
+    ],
+    "member": true
+  },
+  "_ZN12CCanToyotaTd10SetCarTypeEv": {
+    "addr": "0x1f879a",
+    "name": "CCanToyotaTd::SetCarType()",
+    "types": [
+      "uintptr_t"
+    ],
+    "member": true
+  },
+  "_ZN12CCanToyotaTd5QueryEhh": {
+    "addr": "0x1f856c",
+    "name": "CCanToyotaTd::Query(unsigned char, unsigned char)",
+    "types": [
+      "uintptr_t",
+      "std::uint8_t",
+      "std::uint8_t"
+    ],
+    "member": true
+  },
+  "_ZN12CCanToyotaTd7GetLangEv": {
+    "addr": "0x1f8530",
+    "name": "CCanToyotaTd::GetLang()",
+    "types": [
+      "uintptr_t"
+    ],
+    "member": true
+  },
+  "_ZN12CCanToyotaWc11DealCarTypeEv": {
+    "addr": "0x170ec0",
+    "name": "CCanToyotaWc::DealCarType()",
+    "types": [
+      "uintptr_t"
+    ],
+    "member": true
+  },
+  "_ZN12CCanVolvoXfy10CarTypeSetEh": {
+    "addr": "0x1a128e",
+    "name": "CCanVolvoXfy::CarTypeSet(unsigned char)",
+    "types": [
+      "uintptr_t",
+      "std::uint8_t"
+    ],
+    "member": true
+  },
+  "_ZN12CCanZtDmX5Wc10CarTypeSetEh": {
+    "addr": "0x18f51a",
+    "name": "CCanZtDmX5Wc::CarTypeSet(unsigned char)",
+    "types": [
+      "uintptr_t",
+      "std::uint8_t"
+    ],
+    "member": true
+  },
+  "_ZN12CCan_SGMW_Fl5QueryEh": {
+    "addr": "0x1da576",
+    "name": "CCan_SGMW_Fl::Query(unsigned char)",
+    "types": [
+      "uintptr_t",
+      "std::uint8_t"
+    ],
+    "member": true
+  },
+  "_ZN12CCan_SGMW_Wc10CarTypeSetEv": {
+    "addr": "0x1a29a2",
+    "name": "CCan_SGMW_Wc::CarTypeSet()",
+    "types": [
+      "uintptr_t"
+    ],
+    "member": true
+  },
+  "_ZN13CCanAccordXbs9QueryDataEhh": {
+    "addr": "0x153e82",
+    "name": "CCanAccordXbs::QueryData(unsigned char, unsigned char)",
+    "types": [
+      "uintptr_t",
+      "std::uint8_t",
+      "std::uint8_t"
+    ],
+    "member": true
+  },
+  "_ZN13CCanAudi_ZMYT5QueryEh": {
+    "addr": "0x17a322",
+    "name": "CCanAudi_ZMYT::Query(unsigned char)",
+    "types": [
+      "uintptr_t",
+      "std::uint8_t"
+    ],
+    "member": true
+  },
+  "_ZN13CCanAudi_ZMYT9SrcSwitchEh": {
+    "addr": "0x17a374",
+    "name": "CCanAudi_ZMYT::SrcSwitch(unsigned char)",
+    "types": [
+      "uintptr_t",
+      "std::uint8_t"
+    ],
+    "member": true
+  },
+  "_ZN13CCanB502016Wc10CarTypeSetEh": {
+    "addr": "0x18ea4a",
+    "name": "CCanB502016Wc::CarTypeSet(unsigned char)",
+    "types": [
+      "uintptr_t",
+      "std::uint8_t"
+    ],
+    "member": true
+  },
+  "_ZN13CCanBaoTengWc7CarTypeEh": {
+    "addr": "0x1fd044",
+    "name": "CCanBaoTengWc::CarType(unsigned char)",
+    "types": [
+      "uintptr_t",
+      "std::uint8_t"
+    ],
+    "member": true
+  },
+  "_ZN13CCanBmwMiniOd9QueryDataEhh": {
+    "addr": "0x1d6e24",
+    "name": "CCanBmwMiniOd::QueryData(unsigned char, unsigned char)",
+    "types": [
+      "uintptr_t",
+      "std::uint8_t",
+      "std::uint8_t"
+    ],
+    "member": true
+  },
+  "_ZN13CCanBmwWithCD5QueryEhh": {
+    "addr": "0x16a850",
+    "name": "CCanBmwWithCD::Query(unsigned char, unsigned char)",
+    "types": [
+      "uintptr_t",
+      "std::uint8_t",
+      "std::uint8_t"
+    ],
+    "member": true
+  },
+  "_ZN13CCanFiatAllWc7CarTypeEv": {
+    "addr": "0x1aeec6",
+    "name": "CCanFiatAllWc::CarType()",
+    "types": [
+      "uintptr_t"
+    ],
+    "member": true
+  },
+  "_ZN13CCanHyundaiWc7CarTypeEhh": {
+    "addr": "0x17b1e6",
+    "name": "CCanHyundaiWc::CarType(unsigned char, unsigned char)",
+    "types": [
+      "uintptr_t",
+      "std::uint8_t",
+      "std::uint8_t"
+    ],
+    "member": true
+  },
+  "_ZN13CCanJaguar2Lz6CarSetEhh": {
+    "addr": "0x1d8a96",
+    "name": "CCanJaguar2Lz::CarSet(unsigned char, unsigned char)",
+    "types": [
+      "uintptr_t",
+      "std::uint8_t",
+      "std::uint8_t"
+    ],
+    "member": true
+  },
+  "_ZN13CCanNissanRzc11DealCarTypeEv": {
+    "addr": "0x193c4e",
+    "name": "CCanNissanRzc::DealCarType()",
+    "types": [
+      "uintptr_t"
+    ],
+    "member": true
+  },
+  "_ZN13CCanNissanRzc5QueryEhh": {
+    "addr": "0x194294",
+    "name": "CCanNissanRzc::Query(unsigned char, unsigned char)",
+    "types": [
+      "uintptr_t",
+      "std::uint8_t",
+      "std::uint8_t"
+    ],
+    "member": true
+  },
+  "_ZN13CCanOldFiesta8SaveDataEv": {
+    "addr": "0x13e120",
+    "name": "CCanOldFiesta::SaveData()",
+    "types": [
+      "uintptr_t"
+    ],
+    "member": true
+  },
+  "_ZN13CCanOpelOldXp6PowStaEh": {
+    "addr": "0x1e88a2",
+    "name": "CCanOpelOldXp::PowSta(unsigned char)",
+    "types": [
+      "uintptr_t",
+      "std::uint8_t"
+    ],
+    "member": true
+  },
+  "_ZN13CCanPorsCheDj10SetCarTypeEv": {
+    "addr": "0x1ce654",
+    "name": "CCanPorsCheDj::SetCarType()",
+    "types": [
+      "uintptr_t"
+    ],
+    "member": true
+  },
+  "_ZN13CCanPorsCheLz5QueryEh": {
+    "addr": "0x19f108",
+    "name": "CCanPorsCheLz::Query(unsigned char)",
+    "types": [
+      "uintptr_t",
+      "std::uint8_t"
+    ],
+    "member": true
+  },
+  "_ZN13CCanPsaScrRzc11DealCarTypeEv": {
+    "addr": "0x1b7e86",
+    "name": "CCanPsaScrRzc::DealCarType()",
+    "types": [
+      "uintptr_t"
+    ],
+    "member": true
+  },
+  "_ZN13CCanPsaScrRzc5QueryEh": {
+    "addr": "0x1b7f62",
+    "name": "CCanPsaScrRzc::Query(unsigned char)",
+    "types": [
+      "uintptr_t",
+      "std::uint8_t"
+    ],
+    "member": true
+  },
+  "_ZN13CCanRenaultWc10CarTypeSetEv": {
+    "addr": "0x19d3e6",
+    "name": "CCanRenaultWc::CarTypeSet()",
+    "types": [
+      "uintptr_t"
+    ],
+    "member": true
+  },
+  "_ZN13CCanSaicAllWc10CarTypeSetEv": {
+    "addr": "0x1c7212",
+    "name": "CCanSaicAllWc::CarTypeSet()",
+    "types": [
+      "uintptr_t"
+    ],
+    "member": true
+  },
+  "_ZN13CCanTouaregWc5QueryEhhh": {
+    "addr": "0x16683a",
+    "name": "CCanTouaregWc::Query(unsigned char, unsigned char, unsigned char)",
+    "types": [
+      "uintptr_t",
+      "std::uint8_t",
+      "std::uint8_t",
+      "std::uint8_t"
+    ],
+    "member": true
+  },
+  "_ZN13CCanToyotaBnr5QueryEhh": {
+    "addr": "0x1dd058",
+    "name": "CCanToyotaBnr::Query(unsigned char, unsigned char)",
+    "types": [
+      "uintptr_t",
+      "std::uint8_t",
+      "std::uint8_t"
+    ],
+    "member": true
+  },
+  "_ZN13CCanToyotaBnr6AmpSetEhh": {
+    "addr": "0x1dd06a",
+    "name": "CCanToyotaBnr::AmpSet(unsigned char, unsigned char)",
+    "types": [
+      "uintptr_t",
+      "std::uint8_t",
+      "std::uint8_t"
+    ],
+    "member": true
+  },
+  "_ZN13CCanToyotaBnr7GetLangEv": {
+    "addr": "0x1dd01c",
+    "name": "CCanToyotaBnr::GetLang()",
+    "types": [
+      "uintptr_t"
+    ],
+    "member": true
+  },
+  "_ZN13CCanToyotaRdw5QueryEhh": {
+    "addr": "0x1d9bdc",
+    "name": "CCanToyotaRdw::Query(unsigned char, unsigned char)",
+    "types": [
+      "uintptr_t",
+      "std::uint8_t",
+      "std::uint8_t"
+    ],
+    "member": true
+  },
+  "_ZN13CCanToyotaRzc5QueryEhh": {
+    "addr": "0x1659dc",
+    "name": "CCanToyotaRzc::Query(unsigned char, unsigned char)",
+    "types": [
+      "uintptr_t",
+      "std::uint8_t",
+      "std::uint8_t"
+    ],
+    "member": true
+  },
+  "_ZN13CCanToyotaRzc6AmpSetEhh": {
+    "addr": "0x1659ee",
+    "name": "CCanToyotaRzc::AmpSet(unsigned char, unsigned char)",
+    "types": [
+      "uintptr_t",
+      "std::uint8_t",
+      "std::uint8_t"
+    ],
+    "member": true
+  },
+  "_ZN13CCanToyotaRzc6CarSetEhh": {
+    "addr": "0x1659c8",
+    "name": "CCanToyotaRzc::CarSet(unsigned char, unsigned char)",
+    "types": [
+      "uintptr_t",
+      "std::uint8_t",
+      "std::uint8_t"
+    ],
+    "member": true
+  },
+  "_ZN13CCanToyotaXfy5QueryEhh": {
+    "addr": "0x1cd57e",
+    "name": "CCanToyotaXfy::Query(unsigned char, unsigned char)",
+    "types": [
+      "uintptr_t",
+      "std::uint8_t",
+      "std::uint8_t"
+    ],
+    "member": true
+  },
+  "_ZN13CCanVenuciaWc10CarTypeSetEv": {
+    "addr": "0x185076",
+    "name": "CCanVenuciaWc::CarTypeSet()",
+    "types": [
+      "uintptr_t"
+    ],
+    "member": true
+  },
+  "_ZN13CCanWeiChaiWc10CarTypeSetEv": {
+    "addr": "0x1bc052",
+    "name": "CCanWeiChaiWc::CarTypeSet()",
+    "types": [
+      "uintptr_t"
+    ],
+    "member": true
+  },
+  "_ZN13CCanX802017Wc10CarTypeSetEh": {
+    "addr": "0x18f02c",
+    "name": "CCanX802017Wc::CarTypeSet(unsigned char)",
+    "types": [
+      "uintptr_t",
+      "std::uint8_t"
+    ],
+    "member": true
+  },
+  "_ZN14CCanAccord_Bnr6CarSetEhh": {
+    "addr": "0x1b20a8",
+    "name": "CCanAccord_Bnr::CarSet(unsigned char, unsigned char)",
+    "types": [
+      "uintptr_t",
+      "std::uint8_t",
+      "std::uint8_t"
+    ],
+    "member": true
+  },
+  "_ZN14CCanAccord_Bnr9QueryDataEhh": {
+    "addr": "0x1b2068",
+    "name": "CCanAccord_Bnr::QueryData(unsigned char, unsigned char)",
+    "types": [
+      "uintptr_t",
+      "std::uint8_t",
+      "std::uint8_t"
+    ],
+    "member": true
+  },
+  "_ZN14CCanBaicHsS6Wc10CarTypeSetEh": {
+    "addr": "0x192082",
+    "name": "CCanBaicHsS6Wc::CarTypeSet(unsigned char)",
+    "types": [
+      "uintptr_t",
+      "std::uint8_t"
+    ],
+    "member": true
+  },
+  "_ZN14CCanChryslerWc11DealCarTypeEv": {
+    "addr": "0x1824c0",
+    "name": "CCanChryslerWc::DealCarType()",
+    "types": [
+      "uintptr_t"
+    ],
+    "member": true
+  },
+  "_ZN14CCanChryslerWc5QueryEhh": {
+    "addr": "0x1827a4",
+    "name": "CCanChryslerWc::Query(unsigned char, unsigned char)",
+    "types": [
+      "uintptr_t",
+      "std::uint8_t",
+      "std::uint8_t"
+    ],
+    "member": true
+  },
+  "_ZN14CCanHondaDARzc9QueryDataEhh": {
+    "addr": "0x1b9c6c",
+    "name": "CCanHondaDARzc::QueryData(unsigned char, unsigned char)",
+    "types": [
+      "uintptr_t",
+      "std::uint8_t",
+      "std::uint8_t"
+    ],
+    "member": true
+  },
+  "_ZN14CCanHyundaiXbs6SendEQEih": {
+    "addr": "0x16c468",
+    "name": "CCanHyundaiXbs::SendEQ(int, unsigned char)",
+    "types": [
+      "uintptr_t",
+      "int",
+      "std::uint8_t"
+    ],
+    "member": true
+  },
+  "_ZN14CCanLexus_ZMYT10CarTypeSetEh": {
+    "addr": "0x1976b4",
+    "name": "CCanLexus_ZMYT::CarTypeSet(unsigned char)",
+    "types": [
+      "uintptr_t",
+      "std::uint8_t"
+    ],
+    "member": true
+  },
+  "_ZN14CCanMahindraWc10CarTypeSetEv": {
+    "addr": "0x1b65ce",
+    "name": "CCanMahindraWc::CarTypeSet()",
+    "types": [
+      "uintptr_t"
+    ],
+    "member": true
+  },
+  "_ZN14CCanPeroduaRzc6CarSetEhh": {
+    "addr": "0x1f3878",
+    "name": "CCanPeroduaRzc::CarSet(unsigned char, unsigned char)",
+    "types": [
+      "uintptr_t",
+      "std::uint8_t",
+      "std::uint8_t"
+    ],
+    "member": true
+  },
+  "_ZN14CCanPorscheMrw5QueryEh": {
+    "addr": "0x1e994c",
+    "name": "CCanPorscheMrw::Query(unsigned char)",
+    "types": [
+      "uintptr_t",
+      "std::uint8_t"
+    ],
+    "member": true
+  },
+  "_ZN14CCanSailRwMgWc10CarTypeSetEv": {
+    "addr": "0x18aa80",
+    "name": "CCanSailRwMgWc::CarTypeSet()",
+    "types": [
+      "uintptr_t"
+    ],
+    "member": true
+  },
+  "_ZN14CCanTeanaOldDj11DealCarTypeEv": {
+    "addr": "0x1a0a38",
+    "name": "CCanTeanaOldDj::DealCarType()",
+    "types": [
+      "uintptr_t"
+    ],
+    "member": true
+  },
+  "_ZN14CCanTeanaOldWc10CarTypeSetEv": {
+    "addr": "0x18d536",
+    "name": "CCanTeanaOldWc::CarTypeSet()",
+    "types": [
+      "uintptr_t"
+    ],
+    "member": true
+  },
+  "_ZN14CCanTrumpchiWc11DealCarTypeEv": {
+    "addr": "0x181392",
+    "name": "CCanTrumpchiWc::DealCarType()",
+    "types": [
+      "uintptr_t"
+    ],
+    "member": true
+  },
+  "_ZN14CCan_BaicQd_Fl5QueryEh": {
+    "addr": "0x1edd56",
+    "name": "CCan_BaicQd_Fl::Query(unsigned char)",
+    "types": [
+      "uintptr_t",
+      "std::uint8_t"
+    ],
+    "member": true
+  },
+  "_ZN14CCan_Iveco_Xbs5QueryEh": {
+    "addr": "0x1c5d40",
+    "name": "CCan_Iveco_Xbs::Query(unsigned char)",
+    "types": [
+      "uintptr_t",
+      "std::uint8_t"
+    ],
+    "member": true
+  },
+  "_ZN15CCanChanACos1Wc11DealCarTypeEv": {
+    "addr": "0x1aa010",
+    "name": "CCanChanACos1Wc::DealCarType()",
+    "types": [
+      "uintptr_t"
+    ],
+    "member": true
+  },
+  "_ZN15CCanChanACs75Wc11DealCarTypeEv": {
+    "addr": "0x180a3c",
+    "name": "CCanChanACs75Wc::DealCarType()",
+    "types": [
+      "uintptr_t"
+    ],
+    "member": true
+  },
+  "_ZN15CCanChanACx70Wc11DealCarTypeEv": {
+    "addr": "0x19e9de",
+    "name": "CCanChanACx70Wc::DealCarType()",
+    "types": [
+      "uintptr_t"
+    ],
+    "member": true
+  },
+  "_ZN15CCanChryslerTxb10SendAmpStaEh": {
+    "addr": "0x1a639e",
+    "name": "CCanChryslerTxb::SendAmpSta(unsigned char)",
+    "types": [
+      "uintptr_t",
+      "std::uint8_t"
+    ],
+    "member": true
+  },
+  "_ZN15CCanCrosstour147SendSrcEi": {
+    "addr": "0x12e578",
+    "name": "CCanCrosstour14::SendSrc(int)",
+    "types": [
+      "uintptr_t",
+      "int"
+    ],
+    "member": true
+  },
+  "_ZN15CCanLexusH_ZMYT9ConfigSetEhh": {
+    "addr": "0x1b4fa2",
+    "name": "CCanLexusH_ZMYT::ConfigSet(unsigned char, unsigned char)",
+    "types": [
+      "uintptr_t",
+      "std::uint8_t",
+      "std::uint8_t"
+    ],
+    "member": true
+  },
+  "_ZN15CCanSkyWorthRzc5QueryEhh": {
+    "addr": "0x1d6884",
+    "name": "CCanSkyWorthRzc::Query(unsigned char, unsigned char)",
+    "types": [
+      "uintptr_t",
+      "std::uint8_t",
+      "std::uint8_t"
+    ],
+    "member": true
+  },
+  "_ZN15CCanSkyWorthRzc6CarSetEhh": {
+    "addr": "0x1d6800",
+    "name": "CCanSkyWorthRzc::CarSet(unsigned char, unsigned char)",
+    "types": [
+      "uintptr_t",
+      "std::uint8_t",
+      "std::uint8_t"
+    ],
+    "member": true
+  },
+  "_ZN16CCanAccordLowXbs9QueryDataEhh": {
+    "addr": "0x155e48",
+    "name": "CCanAccordLowXbs::QueryData(unsigned char, unsigned char)",
+    "types": [
+      "uintptr_t",
+      "std::uint8_t",
+      "std::uint8_t"
+    ],
+    "member": true
+  },
+  "_ZN16CCanCheryTiggoXp6CarSetEhh": {
+    "addr": "0x1c0560",
+    "name": "CCanCheryTiggoXp::CarSet(unsigned char, unsigned char)",
+    "types": [
+      "uintptr_t",
+      "std::uint8_t",
+      "std::uint8_t"
+    ],
+    "member": true
+  },
+  "_ZN16CCanHondaCivicLz11DealCarTypeEv": {
+    "addr": "0x1f66ba",
+    "name": "CCanHondaCivicLz::DealCarType()",
+    "types": [
+      "uintptr_t"
+    ],
+    "member": true
+  },
+  "_ZN16CCanLandRover2Lz6SrcCmdEhhh": {
+    "addr": "0x1f111c",
+    "name": "CCanLandRover2Lz::SrcCmd(unsigned char, unsigned char, unsigned char)",
+    "types": [
+      "uintptr_t",
+      "std::uint8_t",
+      "std::uint8_t",
+      "std::uint8_t"
+    ],
+    "member": true
+  },
+  "_ZN16CCanLandRover_Lz5QueryEh": {
+    "addr": "0x1d13ca",
+    "name": "CCanLandRover_Lz::Query(unsigned char)",
+    "types": [
+      "uintptr_t",
+      "std::uint8_t"
+    ],
+    "member": true
+  },
+  "_ZN16CCanMZD3_Cx4_Bnr7RpmInitEh": {
+    "addr": "0x1aab4c",
+    "name": "CCanMZD3_Cx4_Bnr::RpmInit(unsigned char)",
+    "types": [
+      "uintptr_t",
+      "std::uint8_t"
+    ],
+    "member": true
+  },
+  "_ZN16CCanMZD3_Cx4_Bnr9SpeedInitEh": {
+    "addr": "0x1aab60",
+    "name": "CCanMZD3_Cx4_Bnr::SpeedInit(unsigned char)",
+    "types": [
+      "uintptr_t",
+      "std::uint8_t"
+    ],
+    "member": true
+  },
+  "_ZN16CCanRenaulKoleos9AcModeSetEi": {
+    "addr": "0x168aa6",
+    "name": "CCanRenaulKoleos::AcModeSet(int)",
+    "types": [
+      "uintptr_t",
+      "int"
+    ],
+    "member": true
+  },
+  "_ZN16CCan_NewGoNow_Fl5QueryEh": {
+    "addr": "0x1f4bac",
+    "name": "CCan_NewGoNow_Fl::Query(unsigned char)",
+    "types": [
+      "uintptr_t",
+      "std::uint8_t"
+    ],
+    "member": true
+  },
+  "_ZN16CCan_WanXiang_Fl5QueryEh": {
+    "addr": "0x1ef43e",
+    "name": "CCan_WanXiang_Fl::Query(unsigned char)",
+    "types": [
+      "uintptr_t",
+      "std::uint8_t"
+    ],
+    "member": true
+  },
+  "_ZN17CCanAudiWithCdXbs5QueryEh": {
+    "addr": "0x1c176a",
+    "name": "CCanAudiWithCdXbs::Query(unsigned char)",
+    "types": [
+      "uintptr_t",
+      "std::uint8_t"
+    ],
+    "member": true
+  },
+  "_ZN17CCanAudiWithCdXbs9SrcSwitchEh": {
+    "addr": "0x1c177e",
+    "name": "CCanAudiWithCdXbs::SrcSwitch(unsigned char)",
+    "types": [
+      "uintptr_t",
+      "std::uint8_t"
+    ],
+    "member": true
+  },
+  "_ZN17CCanAudiWithCd_Lz5QueryEh": {
+    "addr": "0x1becaa",
+    "name": "CCanAudiWithCd_Lz::Query(unsigned char)",
+    "types": [
+      "uintptr_t",
+      "std::uint8_t"
+    ],
+    "member": true
+  },
+  "_ZN17CCanAudiWithCd_Lz9SrcSwitchEh": {
+    "addr": "0x1becbe",
+    "name": "CCanAudiWithCd_Lz::SrcSwitch(unsigned char)",
+    "types": [
+      "uintptr_t",
+      "std::uint8_t"
+    ],
+    "member": true
+  },
+  "_ZN17CCanBaicYuanbaoFl5QueryEh": {
+    "addr": "0x1e0a9a",
+    "name": "CCanBaicYuanbaoFl::Query(unsigned char)",
+    "types": [
+      "uintptr_t",
+      "std::uint8_t"
+    ],
+    "member": true
+  },
+  "_ZN17CCanFordMustangLz11DealCarTypeEv": {
+    "addr": "0x1ec9a0",
+    "name": "CCanFordMustangLz::DealCarType()",
+    "types": [
+      "uintptr_t"
+    ],
+    "member": true
+  },
+  "_ZN17CCanHondaOldSysWc8MediaCmdEhh": {
+    "addr": "0x1870a6",
+    "name": "CCanHondaOldSysWc::MediaCmd(unsigned char, unsigned char)",
+    "types": [
+      "uintptr_t",
+      "std::uint8_t",
+      "std::uint8_t"
+    ],
+    "member": true
+  },
+  "_ZN17CCanIvecoOs48vRzc5QueryEhh": {
+    "addr": "0x1d8dec",
+    "name": "CCanIvecoOs48vRzc::Query(unsigned char, unsigned char)",
+    "types": [
+      "uintptr_t",
+      "std::uint8_t",
+      "std::uint8_t"
+    ],
+    "member": true
+  },
+  "_ZN17CCanLandRoverZmyt5QueryEh": {
+    "addr": "0x1bb9a4",
+    "name": "CCanLandRoverZmyt::Query(unsigned char)",
+    "types": [
+      "uintptr_t",
+      "std::uint8_t"
+    ],
+    "member": true
+  },
+  "_ZN17CCanLandRoverZmyt9ReqContrlEhh": {
+    "addr": "0x1bb9fa",
+    "name": "CCanLandRoverZmyt::ReqContrl(unsigned char, unsigned char)",
+    "types": [
+      "uintptr_t",
+      "std::uint8_t",
+      "std::uint8_t"
+    ],
+    "member": true
+  },
+  "_ZN17CCanMitSubishiRzc11DealCarTypeEv": {
+    "addr": "0x1afc48",
+    "name": "CCanMitSubishiRzc::DealCarType()",
+    "types": [
+      "uintptr_t"
+    ],
+    "member": true
+  },
+  "_ZN17CCanNissanRich6Wc11DealCarTypeEv": {
+    "addr": "0x1a3c68",
+    "name": "CCanNissanRich6Wc::DealCarType()",
+    "types": [
+      "uintptr_t"
+    ],
+    "member": true
+  },
+  "_ZN17CCanNissanTeanaLz6CarSetEhhh": {
+    "addr": "0x1f596e",
+    "name": "CCanNissanTeanaLz::CarSet(unsigned char, unsigned char, unsigned char)",
+    "types": [
+      "uintptr_t",
+      "std::uint8_t",
+      "std::uint8_t",
+      "std::uint8_t"
+    ],
+    "member": true
+  },
+  "_ZN17CCanToyotaAlphaTy5QueryEh": {
+    "addr": "0x1e21d4",
+    "name": "CCanToyotaAlphaTy::Query(unsigned char)",
+    "types": [
+      "uintptr_t",
+      "std::uint8_t"
+    ],
+    "member": true
+  },
+  "_ZN17CCanToyotaPriusLz11DealCarTypeEv": {
+    "addr": "0x1db846",
+    "name": "CCanToyotaPriusLz::DealCarType()",
+    "types": [
+      "uintptr_t"
+    ],
+    "member": true
+  },
+  "_ZN17CCanToyotaPriusLz6RpmCmdEh": {
+    "addr": "0x1db8f6",
+    "name": "CCanToyotaPriusLz::RpmCmd(unsigned char)",
+    "types": [
+      "uintptr_t",
+      "std::uint8_t"
+    ],
+    "member": true
+  },
+  "_ZN17CCanToyotaPriusLz8SpeedCmdEh": {
+    "addr": "0x1db8e8",
+    "name": "CCanToyotaPriusLz::SpeedCmd(unsigned char)",
+    "types": [
+      "uintptr_t",
+      "std::uint8_t"
+    ],
+    "member": true
+  },
+  "_ZN17CCanVenuciaM50fWc10CarTypeSetEv": {
+    "addr": "0x19e352",
+    "name": "CCanVenuciaM50fWc::CarTypeSet()",
+    "types": [
+      "uintptr_t"
+    ],
+    "member": true
+  },
+  "_ZN17CCanVenuciaM50vWc5QueryEhhh": {
+    "addr": "0x19dcf2",
+    "name": "CCanVenuciaM50vWc::Query(unsigned char, unsigned char, unsigned char)",
+    "types": [
+      "uintptr_t",
+      "std::uint8_t",
+      "std::uint8_t",
+      "std::uint8_t"
+    ],
+    "member": true
+  },
+  "_ZN18CCanBenzSpinterMrw5QueryEh": {
+    "addr": "0x1e6640",
+    "name": "CCanBenzSpinterMrw::Query(unsigned char)",
+    "types": [
+      "uintptr_t",
+      "std::uint8_t"
+    ],
+    "member": true
+  },
+  "_ZN18CCanCadillacWithCD5QueryEh": {
+    "addr": "0x15e212",
+    "name": "CCanCadillacWithCD::Query(unsigned char)",
+    "types": [
+      "uintptr_t",
+      "std::uint8_t"
+    ],
+    "member": true
+  },
+  "_ZN18CCanCadillacWithCD7SetTypeEh": {
+    "addr": "0x15e3a6",
+    "name": "CCanCadillacWithCD::SetType(unsigned char)",
+    "types": [
+      "uintptr_t",
+      "std::uint8_t"
+    ],
+    "member": true
+  },
+  "_ZN18CCanCadillacWithCD9ChoosTypeEv": {
+    "addr": "0x15e3ac",
+    "name": "CCanCadillacWithCD::ChoosType()",
+    "types": [
+      "uintptr_t"
+    ],
+    "member": true
+  },
+  "_ZN18CCanCadillacWithCD9ConfigSetEhh": {
+    "addr": "0x15e226",
+    "name": "CCanCadillacWithCD::ConfigSet(unsigned char, unsigned char)",
+    "types": [
+      "uintptr_t",
+      "std::uint8_t",
+      "std::uint8_t"
+    ],
+    "member": true
+  },
+  "_ZN18CCanHondaAccord9Dj8AudioCmdEhhhh": {
+    "addr": "0x1e10c6",
+    "name": "CCanHondaAccord9Dj::AudioCmd(unsigned char, unsigned char, unsigned char, unsigned char)",
+    "types": [
+      "uintptr_t",
+      "std::uint8_t",
+      "std::uint8_t",
+      "std::uint8_t",
+      "std::uint8_t"
+    ],
+    "member": true
+  },
+  "_ZN19CCanHondaAccord7Cyt6AirKeyEh": {
+    "addr": "0x195098",
+    "name": "CCanHondaAccord7Cyt::AirKey(unsigned char)",
+    "types": [
+      "uintptr_t",
+      "std::uint8_t"
+    ],
+    "member": true
+  },
+  "_ZN19CCanMaserati04_12Lz5QueryEh": {
+    "addr": "0x1e4118",
+    "name": "CCanMaserati04_12Lz::Query(unsigned char)",
+    "types": [
+      "uintptr_t",
+      "std::uint8_t"
+    ],
+    "member": true
+  },
+  "_ZN19CCanMaserati13_19Lz6CarSetEhh": {
+    "addr": "0x1e3884",
+    "name": "CCanMaserati13_19Lz::CarSet(unsigned char, unsigned char)",
+    "types": [
+      "uintptr_t",
+      "std::uint8_t",
+      "std::uint8_t"
+    ],
+    "member": true
+  },
+  "_ZN19CCanNissanPatrolMrw5QueryEh": {
+    "addr": "0x1ebc4c",
+    "name": "CCanNissanPatrolMrw::Query(unsigned char)",
+    "types": [
+      "uintptr_t",
+      "std::uint8_t"
+    ],
+    "member": true
+  },
+  "_ZN20CCanFordMondeo2013Wc10CarTypeSetEh": {
+    "addr": "0x190a60",
+    "name": "CCanFordMondeo2013Wc::CarTypeSet(unsigned char)",
+    "types": [
+      "uintptr_t",
+      "std::uint8_t"
+    ],
+    "member": true
+  },
+  "_ZN20CCanFordMondeo2013Wc5QueryEhh": {
+    "addr": "0x190a02",
+    "name": "CCanFordMondeo2013Wc::Query(unsigned char, unsigned char)",
+    "types": [
+      "uintptr_t",
+      "std::uint8_t",
+      "std::uint8_t"
+    ],
+    "member": true
+  },
+  "_ZN21CCanChryslerCompassWc11DealCarTypeEv": {
+    "addr": "0x188c58",
+    "name": "CCanChryslerCompassWc::DealCarType()",
+    "types": [
+      "uintptr_t"
+    ],
+    "member": true
+  },
+  "_ZN21CCanChryslerCompassWc5QueryEhh": {
+    "addr": "0x188e8c",
+    "name": "CCanChryslerCompassWc::Query(unsigned char, unsigned char)",
+    "types": [
+      "uintptr_t",
+      "std::uint8_t",
+      "std::uint8_t"
+    ],
+    "member": true
+  },
+  "_ZN21CCanRenaulKoleosBaogu10DealAcModeEv": {
+    "addr": "0x1c3230",
+    "name": "CCanRenaulKoleosBaogu::DealAcMode()",
+    "types": [
+      "uintptr_t"
+    ],
+    "member": true
+  },
+  "_ZN23CCanToyotaLandCruiserLz11DealCarTypeEv": {
+    "addr": "0x1eaec6",
+    "name": "CCanToyotaLandCruiserLz::DealCarType()",
+    "types": [
+      "uintptr_t"
+    ],
+    "member": true
+  },
+  "_ZN23CCanToyotaLandCruiserLz6RpmCmdEh": {
+    "addr": "0x1eaf78",
+    "name": "CCanToyotaLandCruiserLz::RpmCmd(unsigned char)",
+    "types": [
+      "uintptr_t",
+      "std::uint8_t"
+    ],
+    "member": true
+  },
+  "_ZN23CCanToyotaLandCruiserLz8SpeedCmdEh": {
+    "addr": "0x1eaf6a",
+    "name": "CCanToyotaLandCruiserLz::SpeedCmd(unsigned char)",
+    "types": [
+      "uintptr_t",
+      "std::uint8_t"
+    ],
+    "member": true
+  },
+  "_ZN25CCanMitSubishiOutLanderWc10CarTypeSetEv": {
+    "addr": "0x1c223a",
+    "name": "CCanMitSubishiOutLanderWc::CarTypeSet()",
+    "types": [
+      "uintptr_t"
+    ],
+    "member": true
+  },
+  "_ZN4CCan10DisconnectEv": {
+    "addr": "0xc4866",
+    "name": "CCan::Disconnect()",
+    "types": [
+      "uintptr_t"
+    ],
+    "member": true
+  },
+  "_ZN4CCan13SendPresetMsgEhhPhhh": {
+    "addr": "0xc4f34",
+    "name": "CCan::SendPresetMsg(unsigned char, unsigned char, unsigned char*, unsigned char, unsigned char)",
+    "types": [
+      "uintptr_t",
+      "std::uint8_t",
+      "std::uint8_t",
+      "unsigned char*",
+      "std::uint8_t",
+      "std::uint8_t"
+    ],
+    "member": true
+  },
+  "_ZN6CCanBZ5QueryEhh": {
+    "addr": "0x1396be",
+    "name": "CCanBZ::Query(unsigned char, unsigned char)",
+    "types": [
+      "uintptr_t",
+      "std::uint8_t",
+      "std::uint8_t"
+    ],
+    "member": true
+  },
+  "_ZN7CCanMZD5StartEv": {
+    "addr": "0x12e7d4",
+    "name": "CCanMZD::Start()",
+    "types": [
+      "uintptr_t"
+    ],
+    "member": true
+  },
+  "_ZN7CCanObd5QueryEh": {
+    "addr": "0x15eafa",
+    "name": "CCanObd::Query(unsigned char)",
+    "types": [
+      "uintptr_t",
+      "std::uint8_t"
+    ],
+    "member": true
+  },
+  "_ZN7CCanPSA15DealSetCarCheckEh": {
+    "addr": "0x127bde",
+    "name": "CCanPSA::DealSetCarCheck(unsigned char)",
+    "types": [
+      "uintptr_t",
+      "std::uint8_t"
+    ],
+    "member": true
+  },
+  "_ZN7CCanPSA5QueryEhh": {
+    "addr": "0x1275ec",
+    "name": "CCanPSA::Query(unsigned char, unsigned char)",
+    "types": [
+      "uintptr_t",
+      "std::uint8_t",
+      "std::uint8_t"
+    ],
+    "member": true
+  },
+  "_ZN7CCanPSA7GetLangEv": {
+    "addr": "0x127c2e",
+    "name": "CCanPSA::GetLang()",
+    "types": [
+      "uintptr_t"
+    ],
+    "member": true
+  },
+  "_ZN8CCanCCWc10CarTypeSetEv": {
+    "addr": "0x17b9ce",
+    "name": "CCanCCWc::CarTypeSet()",
+    "types": [
+      "uintptr_t"
+    ],
+    "member": true
+  },
+  "_ZN8CCanCCWc7CarSet2Ehhhh": {
+    "addr": "0x17ba14",
+    "name": "CCanCCWc::CarSet2(unsigned char, unsigned char, unsigned char, unsigned char)",
+    "types": [
+      "uintptr_t",
+      "std::uint8_t",
+      "std::uint8_t",
+      "std::uint8_t",
+      "std::uint8_t"
+    ],
+    "member": true
+  },
+  "_ZN8CCanCcH211DealCarTypeEv": {
+    "addr": "0x14ccfa",
+    "name": "CCanCcH2::DealCarType()",
+    "types": [
+      "uintptr_t"
+    ],
+    "member": true
+  },
+  "_ZN8CCanDFWc11DealCarTypeEv": {
+    "addr": "0x1801b4",
+    "name": "CCanDFWc::DealCarType()",
+    "types": [
+      "uintptr_t"
+    ],
+    "member": true
+  },
+  "_ZN8CCanFIAT10UsbControlEh": {
+    "addr": "0x1343a0",
+    "name": "CCanFIAT::UsbControl(unsigned char)",
+    "types": [
+      "uintptr_t",
+      "std::uint8_t"
+    ],
+    "member": true
+  },
+  "_ZN8CCanFord12SendLightStaEi": {
+    "addr": "0x1288ae",
+    "name": "CCanFord::SendLightSta(int)",
+    "types": [
+      "uintptr_t",
+      "int"
+    ],
+    "member": true
+  },
+  "_ZN8CCanFord6CarSetEhh": {
+    "addr": "0x12a330",
+    "name": "CCanFord::CarSet(unsigned char, unsigned char)",
+    "types": [
+      "uintptr_t",
+      "std::uint8_t",
+      "std::uint8_t"
+    ],
+    "member": true
+  },
+  "_ZN8CCanGmSb7CarTypeEhhhh": {
+    "addr": "0x15155e",
+    "name": "CCanGmSb::CarType(unsigned char, unsigned char, unsigned char, unsigned char)",
+    "types": [
+      "uintptr_t",
+      "std::uint8_t",
+      "std::uint8_t",
+      "std::uint8_t",
+      "std::uint8_t"
+    ],
+    "member": true
+  },
+  "_ZN8CCanT3Fl3CmdEhhhhh": {
+    "addr": "0x1bf560",
+    "name": "CCanT3Fl::Cmd(unsigned char, unsigned char, unsigned char, unsigned char, unsigned char)",
+    "types": [
+      "uintptr_t",
+      "std::uint8_t",
+      "std::uint8_t",
+      "std::uint8_t",
+      "std::uint8_t",
+      "std::uint8_t"
+    ],
+    "member": true
+  },
+  "_ZN8CCanT3Fl5QueryEh": {
+    "addr": "0x1bf54c",
+    "name": "CCanT3Fl::Query(unsigned char)",
+    "types": [
+      "uintptr_t",
+      "std::uint8_t"
+    ],
+    "member": true
+  },
+  "_ZN8CCanZHWc10CarTypeSetEh": {
+    "addr": "0x1a322e",
+    "name": "CCanZHWc::CarTypeSet(unsigned char)",
+    "types": [
+      "uintptr_t",
+      "std::uint8_t"
+    ],
+    "member": true
+  },
+  "_ZN9CCanBravo10UsbControlEh": {
+    "addr": "0x134644",
+    "name": "CCanBravo::UsbControl(unsigned char)",
+    "types": [
+      "uintptr_t",
+      "std::uint8_t"
+    ],
+    "member": true
+  },
+  "_ZN9CCanBydWc10CarTypeSetEv": {
+    "addr": "0x18b47a",
+    "name": "CCanBydWc::CarTypeSet()",
+    "types": [
+      "uintptr_t"
+    ],
+    "member": true
+  },
+  "_ZN9CCanCC_H611SendAudInitEv": {
+    "addr": "0x14d9be",
+    "name": "CCanCC_H6::SendAudInit()",
+    "types": [
+      "uintptr_t"
+    ],
+    "member": true
+  },
+  "_ZN9CCanCC_H615Car_Message_ReqEhh": {
+    "addr": "0x14d8ec",
+    "name": "CCanCC_H6::Car_Message_Req(unsigned char, unsigned char)",
+    "types": [
+      "uintptr_t",
+      "std::uint8_t",
+      "std::uint8_t"
+    ],
+    "member": true
+  },
+  "_ZN9CCanMG_GS10CarTypeSetEv": {
+    "addr": "0x130e54",
+    "name": "CCanMG_GS::CarTypeSet()",
+    "types": [
+      "uintptr_t"
+    ],
+    "member": true
+  },
+  "_ZN9CCanMzdTs6SrcCmdEhh": {
+    "addr": "0x1c7842",
+    "name": "CCanMzdTs::SrcCmd(unsigned char, unsigned char)",
+    "types": [
+      "uintptr_t",
+      "std::uint8_t",
+      "std::uint8_t"
+    ],
+    "member": true
+  },
+  "_ZN9CCanMzdWc10CarTypeSetEv": {
+    "addr": "0x183fae",
+    "name": "CCanMzdWc::CarTypeSet()",
+    "types": [
+      "uintptr_t"
+    ],
+    "member": true
+  },
+  "_ZN9CCanPsaWc7CarTypeEv": {
+    "addr": "0x17595c",
+    "name": "CCanPsaWc::CarType()",
+    "types": [
+      "uintptr_t"
+    ],
+    "member": true
+  },
+  "_ZN9CCanWwM2010SendPWROffEv": {
+    "addr": "0x158aec",
+    "name": "CCanWwM20::SendPWROff()",
+    "types": [
+      "uintptr_t"
+    ],
+    "member": true
+  },
+  "_ZN9CCanX40Wc10CarTypeSetEh": {
+    "addr": "0x18e4ee",
+    "name": "CCanX40Wc::CarTypeSet(unsigned char)",
+    "types": [
+      "uintptr_t",
+      "std::uint8_t"
+    ],
+    "member": true
+  },
+  "_ZNK4CCan13GetCanSubTypeEv": {
+    "addr": "0xc48ca",
+    "name": "CCan::GetCanSubType() const",
+    "types": [
+      "uintptr_t"
+    ],
+    "member": true
+  }
+}

@@ -1,0 +1,81 @@
+{
+  "executed_test": "tools/test_psa_profile_integrated_arm.py",
+  "pipelines": 8,
+  "decoder_functions": 7,
+  "getter_functions": 8,
+  "cases_per_pipeline": 16384,
+  "repeats": 3,
+  "comparisons": 393216,
+  "returncode": 0,
+  "stdout": "PASS: eight PSA packet-to-JNI paths, all three pages, complete arrays, cache and memory effects match original ARM\n",
+  "stderr": "",
+  "source_sha256": {
+    "../libcan59.so": "2b2b7f57833299ce909706a4e23549bcfe0f1d106ef3204243a0fc4098e45a84",
+    "../reverse-engineering/recovered/index.json": "7852b78f9e76af7d9d7b2dcdf6b82eb92a8d782e9da8106342f30c7caeda02ac",
+    "../reverse-engineering/scripts/inventory.py": "3e0d6f0f5af8b921d15ee902aed0e13ceb7c4ff3965ee3f6407729552b6c0240",
+    "abi/jni_getters.cpp": "6e134e1f0cde98d0fa1bc9f7d367a5caafe1bd2acb210ce406d4c28bffc5a8c6",
+    "abi/psa_bz_getters.cpp": "29e2fc56b58b904d0cf2bbb1b0219746deaf9c8a2e1ac5230defc36d7ec30549",
+    "abi/psa_profile.cpp": "843ef5fcbae03dd7e3728f848defb34ba293eb64d02d7721a12d276c6c65ab0e",
+    "abi/startup.cpp": "1284cf0ebadb99a1d22e6a639fa2bd4d45def1aa74c2c1625ba460d0afe6040e",
+    "abi/state_functions.cpp": "3cdb67fa4c7884c1d05909970d2ecfe1a94f137dc47cc8e8ba2712118f3a772a",
+    "include/can59/abi/CJNIHandler.hpp": "5c9b6bb321f2d66baffd604324d84762da9e855e93782413e56639defcded60a",
+    "include/can59/abi/JniGetters.hpp": "d81b0f2ba63013e3c6622797d73fe091b9dd74b6717e8d16e1d1f0f3daf8ffec",
+    "include/can59/abi/JniMethods.hpp": "42386520b6988c5110c9860fd6a3d1c7473f1437de06e022187a23c3f6dd358f",
+    "include/can59/abi/PsaBzGetters.hpp": "dabff8637c345f15e502ca6333304b005598bd9a0ceed910873af8edc0ee336b",
+    "include/can59/abi/PsaProfile.hpp": "29c04e065bcec017526461fbe8171dcbd8f73a5b8d49e2bcfb6502a9637c57cd",
+    "include/can59/abi/Runtime.hpp": "719a0450b0e628272a36245d42b4b7172c44432c88837d0c9594e49dff26ac1f",
+    "reports/factory.json": "b763fe0802d2842bb6da0242eb9a3c5c74592360bed5a9edebcffdd6c749f7f0",
+    "reports/golf-getters.json": "33b9a39fee8c9591b66132e34d268a5ec63da4b2eee373cb74bca1f0c2718d41",
+    "reports/psa-bz-getters.json": "e740ec857c65340d7af98b8bd616bf45c8ce47b6c8dd8a42683aa17eab278bc2",
+    "reports/psa-pipeline-map.json": "6a6987e7fd737180f7c8c28cd7fdd473e07fdf6f47a21b40c67b2ab7e57f8b12",
+    "reports/psa-profile.json": "ab18338efc452a7a425e13566dd2795a4f7964e7428f35f12d5b7021f95e5d53",
+    "tests/support/legacy_symbols.hpp": "122fbb4a0acb8908e20ddf59b02134c6052b84bb9962091f1faf5e5e34926f76",
+    "tools/test_golf_getters_arm.py": "119a0e0ecd917c01bcf88fb840c73083429696e48c3a90896878725fe31fb2d7",
+    "tools/test_provenance.py": "a3f50e9681685ddcbec00b70afe27d0838b5a59346caf37f287c621e5e9a9ebb",
+    "tools/test_psa_profile_integrated_arm.py": "c099ffdd86cde1df9c27a9efd3d90fbdf6dbd4a5966c6e8c75cff82e365d11af",
+    "tools/toolchain.py": "ea525fa4ab4b06c3fc3c2c41c3f3ca70de20e403104288cc658a43c309c50120"
+  },
+  "links": [
+    {
+      "decoder": "0x1277b6",
+      "getter": "0xd43dc",
+      "cache": "0x25aeb0"
+    },
+    {
+      "decoder": "0x126fc4",
+      "getter": "0xd46f8",
+      "cache": "0x25aeb0"
+    },
+    {
+      "decoder": "0x127148",
+      "getter": "0xd4840",
+      "cache": "0x25aeb0"
+    },
+    {
+      "decoder": "0x1271b2",
+      "getter": "0xd48e8",
+      "cache": "0x25aeb0"
+    },
+    {
+      "decoder": "0x1271b2",
+      "getter": "0xd498c",
+      "cache": "0x25aeb0"
+    },
+    {
+      "decoder": "0x127418",
+      "getter": "0xd4de4",
+      "cache": "0x25aeb0"
+    },
+    {
+      "decoder": "0x1274cc",
+      "getter": "0xd479c",
+      "cache": "0x25aeb0"
+    },
+    {
+      "decoder": "0x12753c",
+      "getter": "0xd50bc",
+      "cache": "0x25aeb0"
+    }
+  ],
+  "scope": "Seven actual PSA receiver bodies followed by eight actual JNI readers. Three repeated page indices 0/1/2, BE16 values and signed validity thresholds, byte combinations, individual alert bits and complete function/check/memory arrays. Actual AddFunc, AddCheck and IsDataValid; factory types 11/58 allocation 7680 and startup cache checked statically. Present/absent PSA cache, two 8-KiB banks, alternative profile caches absent. JNI/UI callbacks mutate state and cache; init results 0/1/-1/2, exact ordered fields, array contents and memory effects. Subtype accessor and JNI/UI/libc are recording boundaries; no VM or hardware."
+}

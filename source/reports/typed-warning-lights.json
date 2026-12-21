@@ -1,0 +1,601 @@
+[
+  {
+    "addr": "0x126f04",
+    "name": "CCanPSA::DealWarnInfo",
+    "symbols": [
+      "_ZN7CCanPSA12DealWarnInfoEPh"
+    ],
+    "dependencies": {
+      "_ZN4CCan7GotoWinEi": {
+        "addr": "0xc48d0",
+        "name": "CCan::GotoWin(int)",
+        "symbol": "_ZN4CCan7GotoWinEi",
+        "types": [
+          "void*",
+          "int"
+        ],
+        "return": "unsigned int",
+        "member": true,
+        "inferred_kuna_return": "unsigned int"
+      },
+      "_ZN7CCanPSA7AddWarnEi": {
+        "addr": "0x126ef0",
+        "name": "CCanPSA::AddWarn(int)",
+        "symbol": "_ZN7CCanPSA7AddWarnEi",
+        "types": [
+          "void*",
+          "int"
+        ],
+        "return": "void",
+        "member": true,
+        "inferred_kuna_return": "void"
+      }
+    },
+    "types": [
+      "void*",
+      "unsigned char*"
+    ],
+    "return": "void",
+    "source": "abi/warning_lights.cpp",
+    "output": "evidence/typed-warning-lights/126f04.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-warning-lights/batch.assertions",
+    "assertions_sha256": "4ae497ab19f0815ed7aa43dc9064fc8edf68029d2f19660e80b5af6e60e010fb",
+    "output_sha256": "d30fa3e274a97e4ae2ed57d116f024aaaacf9ebf00379f7bd3d1753b8b216be4",
+    "json_output": "evidence/typed-warning-lights/batch.json",
+    "json_sha256": "7949d168fed52ff26bd43177c0f0c0ab2b1bc3b0697b0b0a9c73d0ae45946943"
+  },
+  {
+    "addr": "0x1391c8",
+    "name": "CCanBZ::DealWarnInfo",
+    "symbols": [
+      "_ZN6CCanBZ12DealWarnInfoEPh"
+    ],
+    "dependencies": {},
+    "types": [
+      "void*",
+      "unsigned char*"
+    ],
+    "return": "void",
+    "source": "abi/warning_lights.cpp",
+    "output": "evidence/typed-warning-lights/1391c8.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-warning-lights/batch.assertions",
+    "assertions_sha256": "4ae497ab19f0815ed7aa43dc9064fc8edf68029d2f19660e80b5af6e60e010fb",
+    "output_sha256": "e22190ebe462841e15ac898c848efff555ba6ce979451f2736d7c3ecaa57256a",
+    "json_output": "evidence/typed-warning-lights/batch.json",
+    "json_sha256": "7949d168fed52ff26bd43177c0f0c0ab2b1bc3b0697b0b0a9c73d0ae45946943"
+  },
+  {
+    "addr": "0x162e28",
+    "name": "CCanPSARzc::DealWarnInfo",
+    "symbols": [
+      "_ZN10CCanPSARzc12DealWarnInfoEPh"
+    ],
+    "dependencies": {
+      "_ZN10CCanPSARzc7AddWarnEi": {
+        "addr": "0x162e14",
+        "name": "CCanPSARzc::AddWarn(int)",
+        "symbol": "_ZN10CCanPSARzc7AddWarnEi",
+        "types": [
+          "void*",
+          "int"
+        ],
+        "return": "void",
+        "member": true,
+        "inferred_kuna_return": "void"
+      },
+      "_ZN4CCan7GotoWinEi": {
+        "addr": "0xc48d0",
+        "name": "CCan::GotoWin(int)",
+        "symbol": "_ZN4CCan7GotoWinEi",
+        "types": [
+          "void*",
+          "int"
+        ],
+        "return": "unsigned int",
+        "member": true,
+        "inferred_kuna_return": "unsigned int"
+      }
+    },
+    "types": [
+      "void*",
+      "unsigned char*"
+    ],
+    "return": "void",
+    "source": "abi/warning_lights.cpp",
+    "output": "evidence/typed-warning-lights/162e28.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-warning-lights/batch.assertions",
+    "assertions_sha256": "4ae497ab19f0815ed7aa43dc9064fc8edf68029d2f19660e80b5af6e60e010fb",
+    "output_sha256": "657f04116280fc7a388fb8862643700b81b6a0b224b6674e014225b53d008d37",
+    "json_output": "evidence/typed-warning-lights/batch.json",
+    "json_sha256": "7949d168fed52ff26bd43177c0f0c0ab2b1bc3b0697b0b0a9c73d0ae45946943"
+  },
+  {
+    "addr": "0x16e2cc",
+    "name": "CCanGolfWc::DealLightInfo",
+    "symbols": [
+      "_ZN10CCanGolfWc13DealLightInfoEPh"
+    ],
+    "dependencies": {},
+    "types": [
+      "void*",
+      "unsigned char*"
+    ],
+    "return": "void",
+    "source": "abi/warning_lights.cpp",
+    "output": "evidence/typed-warning-lights/16e2cc.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-warning-lights/batch.assertions",
+    "assertions_sha256": "4ae497ab19f0815ed7aa43dc9064fc8edf68029d2f19660e80b5af6e60e010fb",
+    "output_sha256": "5d77564127de8468b93e6197865c78203c87d05b7e2c2116c03dcfce9e5dfe72",
+    "json_output": "evidence/typed-warning-lights/batch.json",
+    "json_sha256": "7949d168fed52ff26bd43177c0f0c0ab2b1bc3b0697b0b0a9c73d0ae45946943"
+  },
+  {
+    "addr": "0x170918",
+    "name": "CCanToyotaWc::DealLightInfo",
+    "symbols": [
+      "_ZN12CCanToyotaWc13DealLightInfoEPh"
+    ],
+    "dependencies": {},
+    "types": [
+      "void*",
+      "unsigned char*"
+    ],
+    "return": "void",
+    "source": "abi/warning_lights.cpp",
+    "output": "evidence/typed-warning-lights/170918.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-warning-lights/batch.assertions",
+    "assertions_sha256": "4ae497ab19f0815ed7aa43dc9064fc8edf68029d2f19660e80b5af6e60e010fb",
+    "output_sha256": "3c04f45bad3c3614fad568857155b02b048b57f85842ec857262ecc33f9eb65c",
+    "json_output": "evidence/typed-warning-lights/batch.json",
+    "json_sha256": "7949d168fed52ff26bd43177c0f0c0ab2b1bc3b0697b0b0a9c73d0ae45946943"
+  },
+  {
+    "addr": "0x17a064",
+    "name": "CCanAudi_ZMYT::DealWarnMsg",
+    "symbols": [
+      "_ZN13CCanAudi_ZMYT11DealWarnMsgEPh"
+    ],
+    "dependencies": {
+      "_ZN4CCan7GotoWinEi": {
+        "addr": "0xc48d0",
+        "name": "CCan::GotoWin(int)",
+        "symbol": "_ZN4CCan7GotoWinEi",
+        "types": [
+          "void*",
+          "int"
+        ],
+        "return": "unsigned int",
+        "member": true,
+        "inferred_kuna_return": "unsigned int"
+      }
+    },
+    "types": [
+      "void*",
+      "unsigned char*"
+    ],
+    "return": "void",
+    "source": "abi/warning_lights.cpp",
+    "output": "evidence/typed-warning-lights/17a064.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-warning-lights/batch.assertions",
+    "assertions_sha256": "4ae497ab19f0815ed7aa43dc9064fc8edf68029d2f19660e80b5af6e60e010fb",
+    "output_sha256": "e930d9f8ffd8230f8c2d0a0e39135cb8de46c79cee3c762ccabfbf848a642562",
+    "json_output": "evidence/typed-warning-lights/batch.json",
+    "json_sha256": "7949d168fed52ff26bd43177c0f0c0ab2b1bc3b0697b0b0a9c73d0ae45946943"
+  },
+  {
+    "addr": "0x17e56c",
+    "name": "CCanFordWc::DealWarnInfo",
+    "symbols": [
+      "_ZN10CCanFordWc12DealWarnInfoEPh"
+    ],
+    "dependencies": {},
+    "types": [
+      "void*",
+      "unsigned char*"
+    ],
+    "return": "void",
+    "source": "abi/warning_lights.cpp",
+    "output": "evidence/typed-warning-lights/17e56c.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-warning-lights/batch.assertions",
+    "assertions_sha256": "4ae497ab19f0815ed7aa43dc9064fc8edf68029d2f19660e80b5af6e60e010fb",
+    "output_sha256": "2e60df32ce6fcbb5049799142eb1fb29b0fa3b8cd9e125dc8e4112fcd89386fd",
+    "json_output": "evidence/typed-warning-lights/batch.json",
+    "json_sha256": "7949d168fed52ff26bd43177c0f0c0ab2b1bc3b0697b0b0a9c73d0ae45946943"
+  },
+  {
+    "addr": "0x18006c",
+    "name": "CCanDFWc::DealWarnInfo",
+    "symbols": [
+      "_ZN8CCanDFWc12DealWarnInfoEPh"
+    ],
+    "dependencies": {
+      "_ZN4CCan7GotoWinEi": {
+        "addr": "0xc48d0",
+        "name": "CCan::GotoWin(int)",
+        "symbol": "_ZN4CCan7GotoWinEi",
+        "types": [
+          "void*",
+          "int"
+        ],
+        "return": "unsigned int",
+        "member": true,
+        "inferred_kuna_return": "unsigned int"
+      }
+    },
+    "types": [
+      "void*",
+      "unsigned char*"
+    ],
+    "return": "void",
+    "source": "abi/warning_lights.cpp",
+    "output": "evidence/typed-warning-lights/18006c.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-warning-lights/batch.assertions",
+    "assertions_sha256": "4ae497ab19f0815ed7aa43dc9064fc8edf68029d2f19660e80b5af6e60e010fb",
+    "output_sha256": "f76134c5408fe898e6b4d71b369882ac6cdd0b54248b49ead7d5a9f86cf140fa",
+    "json_output": "evidence/typed-warning-lights/batch.json",
+    "json_sha256": "7949d168fed52ff26bd43177c0f0c0ab2b1bc3b0697b0b0a9c73d0ae45946943"
+  },
+  {
+    "addr": "0x18f1d0",
+    "name": "CCanZtDmX5Wc::DealWarnInfo",
+    "symbols": [
+      "_ZN12CCanZtDmX5Wc12DealWarnInfoEPh"
+    ],
+    "dependencies": {
+      "_ZN4CCan7GotoWinEi": {
+        "addr": "0xc48d0",
+        "name": "CCan::GotoWin(int)",
+        "symbol": "_ZN4CCan7GotoWinEi",
+        "types": [
+          "void*",
+          "int"
+        ],
+        "return": "unsigned int",
+        "member": true,
+        "inferred_kuna_return": "unsigned int"
+      }
+    },
+    "types": [
+      "void*",
+      "unsigned char*"
+    ],
+    "return": "void",
+    "source": "abi/warning_lights.cpp",
+    "output": "evidence/typed-warning-lights/18f1d0.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-warning-lights/batch.assertions",
+    "assertions_sha256": "4ae497ab19f0815ed7aa43dc9064fc8edf68029d2f19660e80b5af6e60e010fb",
+    "output_sha256": "024a1451f4c2d90820404ea699f697d56793e1b84205c9110ce1b56d66c41735",
+    "json_output": "evidence/typed-warning-lights/batch.json",
+    "json_sha256": "7949d168fed52ff26bd43177c0f0c0ab2b1bc3b0697b0b0a9c73d0ae45946943"
+  },
+  {
+    "addr": "0x19a71e",
+    "name": "CCanHanTang_ElectCar::DealWarnInfo",
+    "symbols": [
+      "_ZN20CCanHanTang_ElectCar12DealWarnInfoEPh"
+    ],
+    "dependencies": {
+      "_ZN4CCan7GotoWinEi": {
+        "addr": "0xc48d0",
+        "name": "CCan::GotoWin(int)",
+        "symbol": "_ZN4CCan7GotoWinEi",
+        "types": [
+          "void*",
+          "int"
+        ],
+        "return": "unsigned int",
+        "member": true,
+        "inferred_kuna_return": "unsigned int"
+      }
+    },
+    "types": [
+      "void*",
+      "unsigned char*"
+    ],
+    "return": "void",
+    "source": "abi/warning_lights.cpp",
+    "output": "evidence/typed-warning-lights/19a71e.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-warning-lights/batch.assertions",
+    "assertions_sha256": "4ae497ab19f0815ed7aa43dc9064fc8edf68029d2f19660e80b5af6e60e010fb",
+    "output_sha256": "1b621d9076e0b35b9e3cea0e4521fbfe7de526337a18cae0e84f5ee65f42e53c",
+    "json_output": "evidence/typed-warning-lights/batch.json",
+    "json_sha256": "7949d168fed52ff26bd43177c0f0c0ab2b1bc3b0697b0b0a9c73d0ae45946943"
+  },
+  {
+    "addr": "0x1a28f0",
+    "name": "CCan_SGMW_Wc::DealWarnInfo",
+    "symbols": [
+      "_ZN12CCan_SGMW_Wc12DealWarnInfoEPh"
+    ],
+    "dependencies": {},
+    "types": [
+      "void*",
+      "unsigned char*"
+    ],
+    "return": "void",
+    "source": "abi/warning_lights.cpp",
+    "output": "evidence/typed-warning-lights/1a28f0.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-warning-lights/batch.assertions",
+    "assertions_sha256": "4ae497ab19f0815ed7aa43dc9064fc8edf68029d2f19660e80b5af6e60e010fb",
+    "output_sha256": "26fc6d61f9bf171563c6f3d8ca2e8373df2acaf359aee1d034b54737baca4cd5",
+    "json_output": "evidence/typed-warning-lights/batch.json",
+    "json_sha256": "7949d168fed52ff26bd43177c0f0c0ab2b1bc3b0697b0b0a9c73d0ae45946943"
+  },
+  {
+    "addr": "0x1ae102",
+    "name": "CCanOldFiestaWc::DealWarnInfo",
+    "symbols": [
+      "_ZN15CCanOldFiestaWc12DealWarnInfoEPh"
+    ],
+    "dependencies": {},
+    "types": [
+      "void*",
+      "unsigned char*"
+    ],
+    "return": "void",
+    "source": "abi/warning_lights.cpp",
+    "output": "evidence/typed-warning-lights/1ae102.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-warning-lights/batch.assertions",
+    "assertions_sha256": "4ae497ab19f0815ed7aa43dc9064fc8edf68029d2f19660e80b5af6e60e010fb",
+    "output_sha256": "48fc12891055f8b63b2381e9b1346882dee733ba74011d92cd05bdada183d9f9",
+    "json_output": "evidence/typed-warning-lights/batch.json",
+    "json_sha256": "7949d168fed52ff26bd43177c0f0c0ab2b1bc3b0697b0b0a9c73d0ae45946943"
+  },
+  {
+    "addr": "0x1bea10",
+    "name": "CCanAudiWithCd_Lz::DealWarnMsg",
+    "symbols": [
+      "_ZN17CCanAudiWithCd_Lz11DealWarnMsgEPh"
+    ],
+    "dependencies": {},
+    "types": [
+      "void*",
+      "unsigned char*"
+    ],
+    "return": "void",
+    "source": "abi/warning_lights.cpp",
+    "output": "evidence/typed-warning-lights/1bea10.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-warning-lights/batch.assertions",
+    "assertions_sha256": "4ae497ab19f0815ed7aa43dc9064fc8edf68029d2f19660e80b5af6e60e010fb",
+    "output_sha256": "8ea9b7710674dfd9cedd502290c0bd9cc5abdb9d7fd99b66724b710a8afd6ad2",
+    "json_output": "evidence/typed-warning-lights/batch.json",
+    "json_sha256": "7949d168fed52ff26bd43177c0f0c0ab2b1bc3b0697b0b0a9c73d0ae45946943"
+  },
+  {
+    "addr": "0x1c14c0",
+    "name": "CCanAudiWithCdXbs::DealWarnMsg",
+    "symbols": [
+      "_ZN17CCanAudiWithCdXbs11DealWarnMsgEPh"
+    ],
+    "dependencies": {},
+    "types": [
+      "void*",
+      "unsigned char*"
+    ],
+    "return": "void",
+    "source": "abi/warning_lights.cpp",
+    "output": "evidence/typed-warning-lights/1c14c0.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-warning-lights/batch.assertions",
+    "assertions_sha256": "4ae497ab19f0815ed7aa43dc9064fc8edf68029d2f19660e80b5af6e60e010fb",
+    "output_sha256": "95cc975f60669b467e24e60cc53146b51e564a1dd213eee606d1dc0706caf239",
+    "json_output": "evidence/typed-warning-lights/batch.json",
+    "json_sha256": "7949d168fed52ff26bd43177c0f0c0ab2b1bc3b0697b0b0a9c73d0ae45946943"
+  },
+  {
+    "addr": "0x1d8c2a",
+    "name": "CCanIvecoOs48vRzc::DealWarnInfo",
+    "symbols": [
+      "_ZN17CCanIvecoOs48vRzc12DealWarnInfoEPh"
+    ],
+    "dependencies": {
+      "_ZN4CCan7GotoWinEi": {
+        "addr": "0xc48d0",
+        "name": "CCan::GotoWin(int)",
+        "symbol": "_ZN4CCan7GotoWinEi",
+        "types": [
+          "void*",
+          "int"
+        ],
+        "return": "unsigned int",
+        "member": true,
+        "inferred_kuna_return": "unsigned int"
+      }
+    },
+    "types": [
+      "void*",
+      "unsigned char*"
+    ],
+    "return": "void",
+    "source": "abi/warning_lights.cpp",
+    "output": "evidence/typed-warning-lights/1d8c2a.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-warning-lights/batch.assertions",
+    "assertions_sha256": "4ae497ab19f0815ed7aa43dc9064fc8edf68029d2f19660e80b5af6e60e010fb",
+    "output_sha256": "00363aadeef76415c44986696039a5a0eae8247a75b1d1790cf3bc9831c49f51",
+    "json_output": "evidence/typed-warning-lights/batch.json",
+    "json_sha256": "7949d168fed52ff26bd43177c0f0c0ab2b1bc3b0697b0b0a9c73d0ae45946943"
+  },
+  {
+    "addr": "0x1e1fd4",
+    "name": "CCanToyotaAlphaTy::DealWarnMsg",
+    "symbols": [
+      "_ZN17CCanToyotaAlphaTy11DealWarnMsgEPh"
+    ],
+    "dependencies": {},
+    "types": [
+      "void*",
+      "unsigned char*"
+    ],
+    "return": "void",
+    "source": "abi/warning_lights.cpp",
+    "output": "evidence/typed-warning-lights/1e1fd4.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-warning-lights/batch.assertions",
+    "assertions_sha256": "4ae497ab19f0815ed7aa43dc9064fc8edf68029d2f19660e80b5af6e60e010fb",
+    "output_sha256": "357b7868b992f442a81df4cc932e1e49f1d1d047f22242654c7a00d4aad23817",
+    "json_output": "evidence/typed-warning-lights/batch.json",
+    "json_sha256": "7949d168fed52ff26bd43177c0f0c0ab2b1bc3b0697b0b0a9c73d0ae45946943"
+  },
+  {
+    "addr": "0x1e28f8",
+    "name": "CCanAudi2Lz::DealWarnMsg",
+    "symbols": [
+      "_ZN11CCanAudi2Lz11DealWarnMsgEPh"
+    ],
+    "dependencies": {},
+    "types": [
+      "void*",
+      "unsigned char*"
+    ],
+    "return": "void",
+    "source": "abi/warning_lights.cpp",
+    "output": "evidence/typed-warning-lights/1e28f8.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-warning-lights/batch.assertions",
+    "assertions_sha256": "4ae497ab19f0815ed7aa43dc9064fc8edf68029d2f19660e80b5af6e60e010fb",
+    "output_sha256": "5b6e844156ab80ad05409e74ab5cba1d763dd75cb551bc0623dba5e310ac5bab",
+    "json_output": "evidence/typed-warning-lights/batch.json",
+    "json_sha256": "7949d168fed52ff26bd43177c0f0c0ab2b1bc3b0697b0b0a9c73d0ae45946943"
+  },
+  {
+    "addr": "0x1e9368",
+    "name": "CCanPorscheMrw::DealWarnMsg",
+    "symbols": [
+      "_ZN14CCanPorscheMrw11DealWarnMsgEPh"
+    ],
+    "dependencies": {},
+    "types": [
+      "void*",
+      "unsigned char*"
+    ],
+    "return": "void",
+    "source": "abi/warning_lights.cpp",
+    "output": "evidence/typed-warning-lights/1e9368.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-warning-lights/batch.assertions",
+    "assertions_sha256": "4ae497ab19f0815ed7aa43dc9064fc8edf68029d2f19660e80b5af6e60e010fb",
+    "output_sha256": "b102a2336628607ca71393b52ffa338ad98f4ad9e1b1964f2ad174e30d94658f",
+    "json_output": "evidence/typed-warning-lights/batch.json",
+    "json_sha256": "7949d168fed52ff26bd43177c0f0c0ab2b1bc3b0697b0b0a9c73d0ae45946943"
+  },
+  {
+    "addr": "0x1eb4ce",
+    "name": "CCanPeroduaWc::DealLightInfo",
+    "symbols": [
+      "_ZN13CCanPeroduaWc13DealLightInfoEPh"
+    ],
+    "dependencies": {},
+    "types": [
+      "void*",
+      "unsigned char*"
+    ],
+    "return": "void",
+    "source": "abi/warning_lights.cpp",
+    "output": "evidence/typed-warning-lights/1eb4ce.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-warning-lights/batch.assertions",
+    "assertions_sha256": "4ae497ab19f0815ed7aa43dc9064fc8edf68029d2f19660e80b5af6e60e010fb",
+    "output_sha256": "fea8135c04172f81ba40c295c38ecec291834247d5fc2ad2fad0b9a1c5b8d331",
+    "json_output": "evidence/typed-warning-lights/batch.json",
+    "json_sha256": "7949d168fed52ff26bd43177c0f0c0ab2b1bc3b0697b0b0a9c73d0ae45946943"
+  },
+  {
+    "addr": "0x1f7b4a",
+    "name": "CCanToyotaTd::DealLightInfo",
+    "symbols": [
+      "_ZN12CCanToyotaTd13DealLightInfoEPh"
+    ],
+    "dependencies": {},
+    "types": [
+      "void*",
+      "unsigned char*"
+    ],
+    "return": "void",
+    "source": "abi/warning_lights.cpp",
+    "output": "evidence/typed-warning-lights/1f7b4a.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-warning-lights/batch.assertions",
+    "assertions_sha256": "4ae497ab19f0815ed7aa43dc9064fc8edf68029d2f19660e80b5af6e60e010fb",
+    "output_sha256": "23b0991386723234741f7751f105c49c98f8797ace00a22a7e94733531c539b2",
+    "json_output": "evidence/typed-warning-lights/batch.json",
+    "json_sha256": "7949d168fed52ff26bd43177c0f0c0ab2b1bc3b0697b0b0a9c73d0ae45946943"
+  },
+  {
+    "addr": "0x1fc852",
+    "name": "CCanBaoTengWc::DealLightInfo",
+    "symbols": [
+      "_ZN13CCanBaoTengWc13DealLightInfoEPh"
+    ],
+    "dependencies": {},
+    "types": [
+      "void*",
+      "unsigned char*"
+    ],
+    "return": "void",
+    "source": "abi/warning_lights.cpp",
+    "output": "evidence/typed-warning-lights/1fc852.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-warning-lights/batch.assertions",
+    "assertions_sha256": "4ae497ab19f0815ed7aa43dc9064fc8edf68029d2f19660e80b5af6e60e010fb",
+    "output_sha256": "dcfed4fa2ae2dc68248002cb28601aba0d2dc9282dd0b7df46a614e3ca19a3b3",
+    "json_output": "evidence/typed-warning-lights/batch.json",
+    "json_sha256": "7949d168fed52ff26bd43177c0f0c0ab2b1bc3b0697b0b0a9c73d0ae45946943"
+  },
+  {
+    "addr": "0x1fd61e",
+    "name": "CCanFotonOd::DealLightInfo",
+    "symbols": [
+      "_ZN11CCanFotonOd13DealLightInfoEPh"
+    ],
+    "dependencies": {},
+    "types": [
+      "void*",
+      "unsigned char*"
+    ],
+    "return": "void",
+    "source": "abi/warning_lights.cpp",
+    "output": "evidence/typed-warning-lights/1fd61e.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-warning-lights/batch.assertions",
+    "assertions_sha256": "4ae497ab19f0815ed7aa43dc9064fc8edf68029d2f19660e80b5af6e60e010fb",
+    "output_sha256": "1632d6838ed77b18f6fa25e1535c5b56eaa14fd7a4936ffb4c19291ccfbd07ee",
+    "json_output": "evidence/typed-warning-lights/batch.json",
+    "json_sha256": "7949d168fed52ff26bd43177c0f0c0ab2b1bc3b0697b0b0a9c73d0ae45946943"
+  }
+]

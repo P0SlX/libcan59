@@ -1,0 +1,191 @@
+[
+  {
+    "addr": "0xc8900",
+    "name": "Can_GetIpodInfo",
+    "symbols": [
+      "_Z15Can_GetIpodInfoR11CanIpodInfo"
+    ],
+    "source": "abi/common_bridge.cpp",
+    "evidence": "evidence/common-bridge.asm",
+    "kuna_c_offset": 3059933,
+    "kuna_c_len": 91,
+    "kuna_sha256": "33514196b94b4932ed6d680892f281f63b29b1e8d90bda88b4f480dff45511b1",
+    "assembly_corrections": [
+      "Entire original function is MOVS R0,#1 followed by BX LR. Keep argument ABI from the mangled symbol; do not invent output or device behavior."
+    ]
+  },
+  {
+    "addr": "0xc8c10",
+    "name": "Can_McuSendXKey",
+    "symbols": [
+      "_Z15Can_McuSendXKeyh"
+    ],
+    "source": "abi/common_bridge.cpp",
+    "evidence": "evidence/common-bridge.asm",
+    "kuna_c_offset": 3069965,
+    "kuna_c_len": 91,
+    "kuna_sha256": "ad94bfba31876e8919f344a297bee7df6b79101bef7566b83b9d6f405a24b7c7",
+    "assembly_corrections": [
+      "Entire original function is MOVS R0,#1 followed by BX LR. Keep argument ABI from the mangled symbol; do not invent output or device behavior."
+    ]
+  },
+  {
+    "addr": "0xc8c14",
+    "name": "Can_VolSet",
+    "symbols": [
+      "_Z10Can_VolSeth"
+    ],
+    "source": "abi/common_bridge.cpp",
+    "evidence": "evidence/common-bridge.asm",
+    "kuna_c_offset": 3070056,
+    "kuna_c_len": 81,
+    "kuna_sha256": "44a5efea21bf31105272864613db5603ebcca3134584c5055f15071511cf2beb",
+    "assembly_corrections": [
+      "Entire original function is MOVS R0,#1 followed by BX LR. Keep argument ABI from the mangled symbol; do not invent output or device behavior."
+    ]
+  },
+  {
+    "addr": "0xc8c30",
+    "name": "Can_SendConfigData",
+    "symbols": [
+      "_Z18Can_SendConfigDataPhi"
+    ],
+    "source": "abi/common_bridge.cpp",
+    "evidence": "evidence/common-bridge.asm",
+    "kuna_c_offset": 3070564,
+    "kuna_c_len": 425,
+    "kuna_sha256": "b816490f47188bc3f1a7b805bd830767697db1688b249dea519e2749f4048dbc",
+    "assembly_corrections": [
+      "c_SendCanMsgConfig receives the original data pointer and signed count in R0/R1; Kuna omitted these live arguments. Logs read the data after that call. Only format-consumed varargs are reconstructed."
+    ]
+  },
+  {
+    "addr": "0xc9148",
+    "name": "Can_Is2EWithAck",
+    "symbols": [
+      "_Z15Can_Is2EWithAcki"
+    ],
+    "source": "abi/common_bridge.cpp",
+    "evidence": "evidence/common-bridge.asm",
+    "kuna_c_offset": 3089980,
+    "kuna_c_len": 241,
+    "kuna_sha256": "3e0bd07bc16c6bc5e09b39472ffda75f8b2f487442cbe022be0229151b9c81e4",
+    "limitations": [
+      "Original bounds test is signed and only checks type > count; negative indices can read before the table. Reconstruction and test guarantee only nonnegative indices within valid table storage or beyond the upper bound."
+    ]
+  },
+  {
+    "addr": "0xc9178",
+    "name": "Can_IsAHaveAc",
+    "symbols": [
+      "_Z13Can_IsAHaveAcv"
+    ],
+    "source": "abi/common_bridge.cpp",
+    "evidence": "evidence/common-bridge.asm",
+    "kuna_c_offset": 3090221,
+    "kuna_c_len": 251,
+    "kuna_sha256": "eddcdf5333673371b0806edb36c459afd007d697d0f3d2cd5494f3729d092f52"
+  },
+  {
+    "addr": "0xc8058",
+    "name": "GetLocalTime",
+    "symbols": [
+      "_Z12GetLocalTimeP11_SYSTEMTIME"
+    ],
+    "source": "abi/runtime_time.cpp",
+    "evidence": "evidence/common-bridge.asm",
+    "kuna_c_offset": 4399261,
+    "kuna_c_len": 434,
+    "kuna_sha256": "c6cec6bd249390a7d402daca4d2bcbe051d9cddfe5523c9390d118c79dc43468",
+    "assembly_corrections": [
+      "Null output returns immediately. Clear 16 bytes before time/localtime. All seven fields are stored as 16-bit values; milliseconds stay zero. Kuna phantom second argument is discarded."
+    ]
+  },
+  {
+    "addr": "0xc8258",
+    "name": "Can_SendClock",
+    "symbols": [
+      "_Z13Can_SendClockv"
+    ],
+    "source": "abi/common_bridge.cpp",
+    "evidence": "evidence/common-bridge.asm",
+    "kuna_c_offset": 4403004,
+    "kuna_c_len": 519,
+    "kuna_sha256": "2a3c23c0b6f2ac1cdb819a43b72322b7015015024ba4fba0ce7a287483c717b2",
+    "global_state": {
+      "original_addr": "0x25ae7c",
+      "source_symbol": "lastClockTick_25ae7c",
+      "type": "uint32_t",
+      "initial": 0
+    }
+  },
+  {
+    "addr": "0xc828e",
+    "name": "Can_SendCan360Msg",
+    "symbols": [
+      "_Z17Can_SendCan360Msghhhhhhhh"
+    ],
+    "source": "abi/common_bridge.cpp",
+    "evidence": "evidence/common-bridge.asm",
+    "kuna_c_offset": 4403608,
+    "kuna_c_len": 369,
+    "kuna_sha256": "242c226e7a0df789d3076dd3df30ab0c712184432dd0777f47c6bc5922020283",
+    "assembly_corrections": [
+      "Original tail branch forwards the external callee R0 unchanged. C++ unsigned return preserves these bits. This does not establish a semantic status-code contract for the hardware library."
+    ]
+  },
+  {
+    "addr": "0xc82bc",
+    "name": "Can_GetLang",
+    "symbols": [
+      "_Z11Can_GetLangv"
+    ],
+    "source": "abi/common_bridge.cpp",
+    "evidence": "evidence/common-bridge.asm",
+    "kuna_c_offset": 4404075,
+    "kuna_c_len": 205,
+    "kuna_sha256": "0ba772df5d750d7bc03bb22cffb5d6e15cb0d47788d93e5f8ddfd8365ed03545"
+  },
+  {
+    "addr": "0xc82e0",
+    "name": "Can_SaveLang",
+    "symbols": [
+      "_Z12Can_SaveLangi"
+    ],
+    "source": "abi/common_bridge.cpp",
+    "evidence": "evidence/common-bridge.asm",
+    "kuna_c_offset": 4404280,
+    "kuna_c_len": 187,
+    "kuna_sha256": "70a6ddcb3ff48d04f4e4f8154846585a0ea18a13a80865488413763ce2f87ccb"
+  },
+  {
+    "addr": "0xc8414",
+    "name": "Can_IIc_1_SendOneByte",
+    "symbols": [
+      "_Z21Can_IIc_1_SendOneBytehhh"
+    ],
+    "source": "abi/common_bridge.cpp",
+    "evidence": "evidence/common-bridge.asm",
+    "kuna_c_offset": 4406147,
+    "kuna_c_len": 118,
+    "kuna_sha256": "d382b14a6057a3155ad38c6f0ecc15ec7522fd6f67f3abd6828fad0204b9dc56",
+    "assembly_corrections": [
+      "Original tail branch forwards the external callee R0 unchanged. C++ unsigned return preserves these bits. This does not establish a semantic status-code contract for the hardware library."
+    ]
+  },
+  {
+    "addr": "0xc85a0",
+    "name": "Can_GetRadioCurFreqStr",
+    "symbols": [
+      "_Z22Can_GetRadioCurFreqStrPc"
+    ],
+    "source": "abi/common_bridge.cpp",
+    "evidence": "evidence/common-bridge.asm",
+    "kuna_c_offset": 4408232,
+    "kuna_c_len": 105,
+    "kuna_sha256": "b037eebe9d7ade6e8face2c8dc2e00f8912ceb13e1064208ec516283ca1413f9",
+    "assembly_corrections": [
+      "Entire original function is MOVS R0,#1 followed by BX LR. Keep argument ABI from the mangled symbol; do not invent output or device behavior."
+    ]
+  }
+]

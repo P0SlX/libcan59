@@ -1,0 +1,38 @@
+{
+  "user_preferences": ["No subagents.", "Minimal commentary and documentation; keep only evidence needed to resume."],
+  "goal": "Complete ARM32 ABI-compatible source reconstruction of libcan59.so from reverse engineering.",
+  "summary": {
+    "inventory_functions": 12129,
+    "reconstructed_exports": 11592,
+    "pending": 537,
+    "differential_verified_functions": 11507,
+    "completion_percent": 95.57,
+    "unresolved_internal_dependencies": 416
+  },
+  "singleton_profiles": {
+    "functions": 474,
+    "comparisons": 93192192,
+    "parallel_shards": 4,
+    "aggregate_report": "reports/arm-singleton-profiles-differential.json",
+    "status": "PASS"
+  },
+  "latest_lots": [
+    ["0x1e7ff0", "0x1d765a", "0x14c506", "0x154fb8", "0x18566a", "0x1c7568", "0x13fc4c", "0x1af4dc", "0x1fb1c4", "0x1b4d14", "0x18d3e8"],
+    ["0x1318b8", "0x13f09e", "0x155052", "0x185bb4", "0x1bf254", "0x15cef4", "0x1adc00", "0x186a5c", "0x181ff2", "0x142c04", "0x12e28e", "0x1376da", "0x1457e4", "0x15dc80", "0x14999a", "0x1e9428"],
+    ["0x1aeec6", "0x12b602", "0x1e80b0", "0x1cb170", "0x1f074c", "0x1b2bfe"],
+    ["0x156b8c", "0x18c3ca", "0x1207a4", "0x16a398", "0x192318", "0x1b5344", "0x1335a6"],
+    ["0x14bdb0", "0x150290", "0x1a3648", "0x1c7c88"]
+  ],
+  "next_candidates": ["0x14d398", "0x132144", "0x1372ea", "0x1afbf8", "0x15b372"],
+  "validation": {
+    "build_arm": "PASS",
+    "link_coverage": "PASS",
+    "duplicate_strong_definitions": 0,
+    "global_validation": "PASS"
+  },
+  "notes": [
+    "Kuna specs are unavailable; recovered Kuna C/ASM plus ARM differential execution are authoritative fallback evidence.",
+    "Do not re-add symbols already reconstructed in other ABI archives; check source_status before each lot.",
+    "Full singleton ARM differential runs in four concurrent shards."
+  ]
+}

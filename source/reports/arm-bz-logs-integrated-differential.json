@@ -1,0 +1,74 @@
+{
+  "executed_test": "tools/test_bz_logs_integrated_arm.py",
+  "pipelines": 3,
+  "decoders": 3,
+  "getters": 2,
+  "trials_per_pipeline": 65536,
+  "repeats": 3,
+  "comparisons": 589824,
+  "returncode": 0,
+  "stdout": "PASS: BZ warning/function/check packet-to-JNI journals, header and text, returns, callbacks and memory effects match original ARM\n",
+  "stderr": "",
+  "source_sha256": {
+    "../libcan59.so": "2b2b7f57833299ce909706a4e23549bcfe0f1d106ef3204243a0fc4098e45a84",
+    "../reverse-engineering/recovered/index.json": "7852b78f9e76af7d9d7b2dcdf6b82eb92a8d782e9da8106342f30c7caeda02ac",
+    "../reverse-engineering/scripts/inventory.py": "3e0d6f0f5af8b921d15ee902aed0e13ceb7c4ff3965ee3f6407729552b6c0240",
+    "abi/bz_log_decoders.cpp": "f28541b4ae846d9f736b98051f03cb5fe94a420b4ef940b72a899814665f0ae1",
+    "abi/jni_getters.cpp": "6e134e1f0cde98d0fa1bc9f7d367a5caafe1bd2acb210ce406d4c28bffc5a8c6",
+    "abi/psa_bz_getters.cpp": "29e2fc56b58b904d0cf2bbb1b0219746deaf9c8a2e1ac5230defc36d7ec30549",
+    "abi/startup.cpp": "1284cf0ebadb99a1d22e6a639fa2bd4d45def1aa74c2c1625ba460d0afe6040e",
+    "abi/warning_lights.cpp": "c9f11688fb0704e997716414eeac1921e604b9a283f20fbe7729d5fb076a1f07",
+    "include/can59/abi/BzLogDecoders.hpp": "cb14cb208b6e2028ed2057900d17eea32b8e00d8ad1fed3fcda664fde0312959",
+    "include/can59/abi/CJNIHandler.hpp": "5c9b6bb321f2d66baffd604324d84762da9e855e93782413e56639defcded60a",
+    "include/can59/abi/JniGetters.hpp": "d81b0f2ba63013e3c6622797d73fe091b9dd74b6717e8d16e1d1f0f3daf8ffec",
+    "include/can59/abi/JniMethods.hpp": "42386520b6988c5110c9860fd6a3d1c7473f1437de06e022187a23c3f6dd358f",
+    "include/can59/abi/PsaBzGetters.hpp": "dabff8637c345f15e502ca6333304b005598bd9a0ceed910873af8edc0ee336b",
+    "include/can59/abi/Runtime.hpp": "719a0450b0e628272a36245d42b4b7172c44432c88837d0c9594e49dff26ac1f",
+    "include/can59/abi/WarningLights.hpp": "53830bc87b51c7ee85f39d73198acdf32dd25631c0e9a1ab984bc1554185396d",
+    "reports/bz-log-decoders.json": "504d502514b3fde9f9b6abc9ee0df0c82061e5c78a7fe00b59abed7f93a609ad",
+    "reports/factory.json": "b763fe0802d2842bb6da0242eb9a3c5c74592360bed5a9edebcffdd6c749f7f0",
+    "reports/psa-bz-getters.json": "e740ec857c65340d7af98b8bd616bf45c8ce47b6c8dd8a42683aa17eab278bc2",
+    "reports/warning-lights.json": "34f132e75cd425739271b45a8ad18569e3a96be7ee0826393b4fcda2ec6e9af3",
+    "tests/support/legacy_symbols.hpp": "122fbb4a0acb8908e20ddf59b02134c6052b84bb9962091f1faf5e5e34926f76",
+    "tools/test_bz_logs_integrated_arm.py": "d7a13f9b4c1959b31ed086600a4813d1b053175ec4c62fd6455362893964fa85",
+    "tools/test_provenance.py": "a3f50e9681685ddcbec00b70afe27d0838b5a59346caf37f287c621e5e9a9ebb",
+    "tools/test_psa_bz_getters_arm.py": "1d71287d4c2c74c652ded7f9fb8ef7c0c0f29a3a64222d69215acf668c9515cb",
+    "tools/toolchain.py": "ea525fa4ab4b06c3fc3c2c41c3f3ca70de20e403104288cc658a43c309c50120"
+  },
+  "links": [
+    {
+      "decoder": "0x1391c8",
+      "selector": "0x85",
+      "capacity": 168,
+      "header": "0xf74",
+      "cache": "0x25af04",
+      "getters": [
+        "0xda730",
+        "0xda808"
+      ]
+    },
+    {
+      "decoder": "0x13933e",
+      "selector": "0x86",
+      "capacity": 9,
+      "header": "0x4690",
+      "cache": "0x25af04",
+      "getters": [
+        "0xda730",
+        "0xda808"
+      ]
+    },
+    {
+      "decoder": "0x1393b8",
+      "selector": "0x87",
+      "capacity": 177,
+      "header": "0x4abe",
+      "cache": "0x25af04",
+      "getters": [
+        "0xda730",
+        "0xda808"
+      ]
+    }
+  ],
+  "scope": "All three BZ journals: real source decoders followed by real BZGetLogInfo then BZGetLogData. Factory type 44 / startup cache 0x25af04 verified statically; factory/startup not executed here. All valid record indices and all byte lengths, count boundary values, both absent and populated caches, two 36-KiB banks, callback mutation and cache swaps, init results 0/1/-1/2, text byte changes and three repeated calls (second without new reception). Full memory, packet, JNI traces and getter returns compared. Initialized records have a NUL within 80 bytes; callbacks preserve the selected terminator. Recording JNI boundary, no VM or hardware."
+}

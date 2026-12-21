@@ -1,0 +1,75 @@
+{
+  "functions": 22,
+  "families": {
+    "DealWarnInfo": 10,
+    "DealLightInfo": 6,
+    "DealWarnMsg": 6
+  },
+  "globals": [
+    "0x25bd8e",
+    "0x25bdc8",
+    "0x25bdc9",
+    "0x25be84"
+  ],
+  "dependencies": {
+    "_ZN4CCan7GotoWinEi": {
+      "addr": "0xc48d0",
+      "name": "CCan::GotoWin(int)",
+      "symbol": "_ZN4CCan7GotoWinEi",
+      "types": [
+        "void*",
+        "int"
+      ],
+      "return": "unsigned int",
+      "member": true,
+      "inferred_kuna_return": "unsigned int"
+    },
+    "_ZN7CCanPSA7AddWarnEi": {
+      "addr": "0x126ef0",
+      "name": "CCanPSA::AddWarn(int)",
+      "symbol": "_ZN7CCanPSA7AddWarnEi",
+      "types": [
+        "void*",
+        "int"
+      ],
+      "return": "void",
+      "member": true,
+      "inferred_kuna_return": "void"
+    },
+    "_ZN10CCanPSARzc7AddWarnEi": {
+      "addr": "0x162e14",
+      "name": "CCanPSARzc::AddWarn(int)",
+      "symbol": "_ZN10CCanPSARzc7AddWarnEi",
+      "types": [
+        "void*",
+        "int"
+      ],
+      "return": "void",
+      "member": true,
+      "inferred_kuna_return": "void"
+    }
+  },
+  "table_summary": [
+    {
+      "addr": "0x247810",
+      "entries": 168,
+      "nonnull": 105,
+      "string_bytes": 3426
+    },
+    {
+      "addr": "0x247eb0",
+      "entries": 168,
+      "nonnull": 105,
+      "string_bytes": 3426
+    }
+  ],
+  "reconstruction_notes": [
+    "Two PSA read-only relocated tables have 168 entries each. Every original non-null string is embedded in the source, with its complete original byte sequence. The decoder checks table presence and does not export these pointer identities.",
+    "PSA clears 816 bytes before enumerating 21 packet bytes, then compares and copies 720-byte warning arrays. The actual AddWarn methods from state_functions.cpp preserve the count/index updates and per-bit alias effects.",
+    "PSA triggers window 192 only for a changed warning array and positive count. Empty and unchanged lists retain original behavior.",
+    "BZ accepts packet count up to 168 and slot indices 0..167, clears an 82-byte slot, and copies length-2 bytes only for stored byte lengths 3..65. Source preserves field/store ordering around overlapping input.",
+    "Four global byte caches are confirmed by eight original load/store instructions. Warning UI transitions for Audi, DFWc and ZtDmX5Wc preserve the original old-value comparisons.",
+    "Light decoders retain turn-indicator combination rules, Toyota/Foton delay bytes, ToyotaWc input cursor and signed received-length gate.",
+    "Fixture links actual state AddWarn functions compiled with normal production optimization; other runtime memory operations and GotoWin are recorded boundaries. Full object allocations and guarded input are compared."
+  ]
+}

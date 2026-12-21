@@ -1,0 +1,473 @@
+{
+  "phase": "Source reconstructed in abi/car_settings.cpp; differential evidence is recorded separately.",
+  "functions": 78,
+  "errors": 0,
+  "signatures": {
+    "['void*', 'unsigned char', 'unsigned char']": 21,
+    "['void*']": 22,
+    "['void*', 'void*']": 1,
+    "['void*', 'unsigned char']": 8,
+    "['void*', 'int', 'int', 'int']": 1,
+    "['void*', 'unsigned char', 'unsigned char', 'unsigned char']": 7,
+    "['void*', 'unsigned char', 'unsigned char', 'unsigned char', 'unsigned char']": 15,
+    "['void*', 'int', 'int', 'int', 'int']": 1,
+    "['void*', 'int', 'int', 'unsigned char', 'unsigned char']": 1,
+    "['void*', 'unsigned char', 'unsigned char', 'unsigned char', 'unsigned char', 'unsigned char', 'unsigned char', 'unsigned char', 'unsigned char', 'unsigned char']": 1
+  },
+  "returns": {
+    "void": 76,
+    "unsigned int": 2
+  },
+  "globals": {
+    "0x252818": [
+      "0x12b4f8",
+      "0x14f354",
+      "0x1fdeb0"
+    ]
+  },
+  "special_constructs": {
+    "code": [
+      "0x11fe80",
+      "0x1232d0",
+      "0x125858",
+      "0x127c04",
+      "0x12b4f8",
+      "0x130e54",
+      "0x138658",
+      "0x13ce0c",
+      "0x13da48",
+      "0x13dd48",
+      "0x141736",
+      "0x1495a4",
+      "0x14b868",
+      "0x14e5f6",
+      "0x14f354",
+      "0x1525c2",
+      "0x154ab8",
+      "0x1554a6",
+      "0x155932",
+      "0x168ae2",
+      "0x170e82",
+      "0x177b6c",
+      "0x177cba",
+      "0x17b27c",
+      "0x17f59c",
+      "0x1802c0",
+      "0x18309a",
+      "0x183f6a",
+      "0x183fae",
+      "0x185076",
+      "0x18837e",
+      "0x18aa80",
+      "0x18aaf4",
+      "0x18b47a",
+      "0x18b4be",
+      "0x18c09e",
+      "0x18d536",
+      "0x190a8e",
+      "0x194222",
+      "0x196de2",
+      "0x19d3e6",
+      "0x19d43a",
+      "0x19e352",
+      "0x19f870",
+      "0x1a3c3a",
+      "0x1a8458",
+      "0x1b20a8",
+      "0x1b65ce",
+      "0x1b769c",
+      "0x1b89c0",
+      "0x1bc052",
+      "0x1bc0ae",
+      "0x1c0560",
+      "0x1c223a",
+      "0x1c5066",
+      "0x1c5b84",
+      "0x1c7212",
+      "0x1c728c",
+      "0x1caa12",
+      "0x1cc592",
+      "0x1cf172",
+      "0x1d473a",
+      "0x1d55a0",
+      "0x1d8e2a",
+      "0x1dcff6",
+      "0x1ea1d8",
+      "0x1effcc",
+      "0x1f596e",
+      "0x1f850a",
+      "0x1fc13e",
+      "0x1fd028",
+      "0x1fdeb0"
+    ],
+    "CONCAT": [
+      "0x1232d0",
+      "0x125858",
+      "0x127c04",
+      "0x12b4f8",
+      "0x130e54",
+      "0x138658",
+      "0x13869a",
+      "0x13ce0c",
+      "0x141736",
+      "0x1495a4",
+      "0x14b868",
+      "0x1525c2",
+      "0x155932",
+      "0x177b6c",
+      "0x18309a",
+      "0x183fae",
+      "0x185076",
+      "0x18aa80",
+      "0x18b47a",
+      "0x18c09e",
+      "0x18d536",
+      "0x194222",
+      "0x196de2",
+      "0x19d3e6",
+      "0x19e352",
+      "0x1b20a8",
+      "0x1b65ce",
+      "0x1b769c",
+      "0x1b89c0",
+      "0x1bc052",
+      "0x1c0560",
+      "0x1c223a",
+      "0x1c7212",
+      "0x1caa12",
+      "0x1cc592",
+      "0x1cf172"
+    ],
+    "stack": [
+      "0x1232d0",
+      "0x125858",
+      "0x127c04",
+      "0x12b4f8",
+      "0x130e54",
+      "0x138658",
+      "0x13869a",
+      "0x13ce0c",
+      "0x141736",
+      "0x1495a4",
+      "0x14b868",
+      "0x14e5f6",
+      "0x14f354",
+      "0x1525c2",
+      "0x154ab8",
+      "0x1554a6",
+      "0x155932",
+      "0x177b6c",
+      "0x18309a",
+      "0x183fae",
+      "0x185076",
+      "0x18aa80",
+      "0x18b47a",
+      "0x18c09e",
+      "0x18d536",
+      "0x194222",
+      "0x196de2",
+      "0x19d3e6",
+      "0x19e352",
+      "0x19f870",
+      "0x1b20a8",
+      "0x1b65ce",
+      "0x1b769c",
+      "0x1b89c0",
+      "0x1bc052",
+      "0x1c0560",
+      "0x1c223a",
+      "0x1c7212",
+      "0x1caa12",
+      "0x1cc592",
+      "0x1cf172",
+      "0x1d8e2a",
+      "0x1ea1d8",
+      "0x1fdeb0"
+    ],
+    "__stack_chk": [
+      "0x12b4f8",
+      "0x14f354",
+      "0x1fdeb0"
+    ],
+    "undefined": [
+      "0x138658",
+      "0x13869a",
+      "0x177b6c",
+      "0x1bc052",
+      "0x1caa12"
+    ]
+  },
+  "calls": {
+    "_ZN10CCanToyota8SaveLangEi": 1,
+    "CarSet": 54,
+    "CONCAT11": 22,
+    "_Z5Sleepi": 11,
+    "_ZN10CCanAccord12ScrLightSaveEi": 1,
+    "_ZN7CCanPSA8SaveLangEi": 1,
+    "__stack_chk_fail": 3,
+    "CarTypeSet": 24,
+    "_ZNK4CCan13GetCanSubTypeEv": 22,
+    "CONCAT31": 19,
+    "CONCAT22": 13,
+    "CONCAT12": 3,
+    "CONCAT13": 3,
+    "_ZN9CCanBMWHc6CarSetER12BMW_Settings": 1,
+    "_ZN11CCanDfFg5807CarTypeEhh": 1,
+    "_ZN8CCanCS757CarTypeEhh": 1,
+    "_Z12GetTickCountv": 2,
+    "_ZN8CCanCCWc7CarTypeEhh": 1,
+    "_ZN10CCanGM_Rzc11DealCarTypeEh": 1,
+    "_ZN11CCanChanAOd7CarTypeEhh": 1,
+    "_ZN14CCanAccord_Bnr12ScrLightSaveEi": 1,
+    "_Z12Can_SaveLangi": 1,
+    "_ZN13CCanToyotaBnr8SaveLangEi": 1,
+    "_ZN12CCanToyotaTd8SaveLangEi": 1
+  },
+  "dependencies": [
+    {
+      "addr": "0x11f9f6",
+      "name": "CCanToyota::SaveLang(int)",
+      "symbol": "_ZN10CCanToyota8SaveLangEi",
+      "types": [
+        "void*",
+        "int"
+      ],
+      "return": "void",
+      "member": true,
+      "inferred_kuna_return": "void"
+    },
+    {
+      "addr": "0xc8ca8",
+      "name": "Sleep(int)",
+      "symbol": "_Z5Sleepi",
+      "types": [
+        "int"
+      ],
+      "return": "unsigned int",
+      "member": false,
+      "inferred_kuna_return": "cxa_finalize(void)"
+    },
+    {
+      "addr": "0x125830",
+      "name": "CCanAccord::ScrLightSave(int)",
+      "symbol": "_ZN10CCanAccord12ScrLightSaveEi",
+      "types": [
+        "void*",
+        "int"
+      ],
+      "return": "void",
+      "member": true,
+      "inferred_kuna_return": "void"
+    },
+    {
+      "addr": "0x127bf2",
+      "name": "CCanPSA::SaveLang(int)",
+      "symbol": "_ZN7CCanPSA8SaveLangEi",
+      "types": [
+        "void*",
+        "int"
+      ],
+      "return": "void",
+      "member": true,
+      "inferred_kuna_return": "void"
+    },
+    {
+      "addr": "0xc48ca",
+      "name": "CCan::GetCanSubType() const",
+      "symbol": "_ZNK4CCan13GetCanSubTypeEv",
+      "types": [
+        "void*"
+      ],
+      "return": "unsigned int",
+      "member": true,
+      "inferred_kuna_return": "unsigned int"
+    },
+    {
+      "addr": "0x138658",
+      "name": "CCanBMWHc::CarSet(BMW_Settings&)",
+      "symbol": "_ZN9CCanBMWHc6CarSetER12BMW_Settings",
+      "types": [
+        "void*",
+        "void*"
+      ],
+      "return": "void",
+      "member": true,
+      "inferred_kuna_return": "void"
+    },
+    {
+      "addr": "0x145fd2",
+      "name": "CCanDfFg580::CarType(unsigned char, unsigned char)",
+      "symbol": "_ZN11CCanDfFg5807CarTypeEhh",
+      "types": [
+        "void*",
+        "unsigned char",
+        "unsigned char"
+      ],
+      "return": "unsigned int",
+      "member": true,
+      "inferred_kuna_return": "void"
+    },
+    {
+      "addr": "0xc8034",
+      "name": "GetTickCount()",
+      "symbol": "_Z12GetTickCountv",
+      "types": [],
+      "return": "unsigned int",
+      "member": false,
+      "inferred_kuna_return": "int4"
+    },
+    {
+      "addr": "0x14ad86",
+      "name": "CCanCS75::CarType(unsigned char, unsigned char)",
+      "symbol": "_ZN8CCanCS757CarTypeEhh",
+      "types": [
+        "void*",
+        "unsigned char",
+        "unsigned char"
+      ],
+      "return": "void",
+      "member": true,
+      "inferred_kuna_return": "void"
+    },
+    {
+      "addr": "0x17b9bc",
+      "name": "CCanCCWc::CarType(unsigned char, unsigned char)",
+      "symbol": "_ZN8CCanCCWc7CarTypeEhh",
+      "types": [
+        "void*",
+        "unsigned char",
+        "unsigned char"
+      ],
+      "return": "void",
+      "member": true,
+      "inferred_kuna_return": "void"
+    },
+    {
+      "addr": "0x199bc2",
+      "name": "CCanGM_Rzc::DealCarType(unsigned char)",
+      "symbol": "_ZN10CCanGM_Rzc11DealCarTypeEh",
+      "types": [
+        "void*",
+        "unsigned char"
+      ],
+      "return": "void",
+      "member": true,
+      "inferred_kuna_return": "void"
+    },
+    {
+      "addr": "0x1b1bb8",
+      "name": "CCanChanAOd::CarType(unsigned char, unsigned char)",
+      "symbol": "_ZN11CCanChanAOd7CarTypeEhh",
+      "types": [
+        "void*",
+        "unsigned char",
+        "unsigned char"
+      ],
+      "return": "void",
+      "member": true,
+      "inferred_kuna_return": "void"
+    },
+    {
+      "addr": "0x1b2080",
+      "name": "CCanAccord_Bnr::ScrLightSave(int)",
+      "symbol": "_ZN14CCanAccord_Bnr12ScrLightSaveEi",
+      "types": [
+        "void*",
+        "int"
+      ],
+      "return": "void",
+      "member": true,
+      "inferred_kuna_return": "void"
+    },
+    {
+      "addr": "0xc82e0",
+      "name": "Can_SaveLang(int)",
+      "symbol": "_Z12Can_SaveLangi",
+      "types": [
+        "int"
+      ],
+      "return": "unsigned int",
+      "member": false,
+      "inferred_kuna_return": "unsigned int"
+    },
+    {
+      "addr": "0x1dcfea",
+      "name": "CCanToyotaBnr::SaveLang(int)",
+      "symbol": "_ZN13CCanToyotaBnr8SaveLangEi",
+      "types": [
+        "void*",
+        "int"
+      ],
+      "return": "void",
+      "member": true,
+      "inferred_kuna_return": "void"
+    },
+    {
+      "addr": "0x1f84fe",
+      "name": "CCanToyotaTd::SaveLang(int)",
+      "symbol": "_ZN12CCanToyotaTd8SaveLangEi",
+      "types": [
+        "void*",
+        "int"
+      ],
+      "return": "void",
+      "member": true,
+      "inferred_kuna_return": "void"
+    }
+  ],
+  "largest_functions": [
+    [
+      105,
+      "0x199bd0",
+      "CCanGM_Rzc::CarTypeSet"
+    ],
+    [
+      98,
+      "0x130e54",
+      "CCanMG_GS::CarTypeSet"
+    ],
+    [
+      60,
+      "0x1b20a8",
+      "CCanAccord_Bnr::CarSet"
+    ],
+    [
+      60,
+      "0x14ad9e",
+      "CCanCS75::CarTypeSet"
+    ],
+    [
+      60,
+      "0x125858",
+      "CCanAccord::CarSet"
+    ],
+    [
+      47,
+      "0x177b6c",
+      "CCanNissanWc::CarTypeSet"
+    ],
+    [
+      43,
+      "0x18c09e",
+      "CCanCheryWc::CarTypeSet"
+    ],
+    [
+      37,
+      "0x13869a",
+      "CCanBMWHc::CarSet"
+    ],
+    [
+      36,
+      "0x13dd48",
+      "CCanOldFiesta::CarSet"
+    ],
+    [
+      28,
+      "0x1fdeb0",
+      "CCan_Shudu_8686_Ts::CarSet"
+    ]
+  ],
+  "next_steps": [
+    "Complete the full comparison and consolidated validation; see car-settings-reconstruction.json."
+  ]
+}

@@ -1,0 +1,161 @@
+{
+  "functions": 4,
+  "cache": "0x25b050",
+  "assembly": "../reverse-engineering/evidence/ford-wc-getters.asm",
+  "literal_strings_verified_with_ELF_string": [
+    {
+      "function": "0xf2884",
+      "vma": "0x235cfc",
+      "string": "FordWcSyncText"
+    },
+    {
+      "function": "0xf2884",
+      "vma": "0x22c0dc",
+      "string": "Update"
+    },
+    {
+      "function": "0xf2884",
+      "vma": "0x22c0d1",
+      "string": "UpdateOnce"
+    },
+    {
+      "function": "0xf2884",
+      "vma": "0x235d0b",
+      "string": "szText1"
+    },
+    {
+      "function": "0xf2884",
+      "vma": "0x235d13",
+      "string": "szText2"
+    },
+    {
+      "function": "0xf2884",
+      "vma": "0x235d1b",
+      "string": "szText3"
+    },
+    {
+      "function": "0xf2b24",
+      "vma": "0x235d81",
+      "string": "FordWcLightSet"
+    },
+    {
+      "function": "0xf2b24",
+      "vma": "0x22c0dc",
+      "string": "Update"
+    },
+    {
+      "function": "0xf2b24",
+      "vma": "0x22c0d1",
+      "string": "UpdateOnce"
+    },
+    {
+      "function": "0xf2b24",
+      "vma": "0x235d90",
+      "string": "Zxdss"
+    },
+    {
+      "function": "0xf2b24",
+      "vma": "0x235d96",
+      "string": "Hjd"
+    },
+    {
+      "function": "0xf2b24",
+      "vma": "0x235334",
+      "string": "Dldw"
+    },
+    {
+      "function": "0xf2b24",
+      "vma": "0x235d9a",
+      "string": "Xxts"
+    },
+    {
+      "function": "0xf2b24",
+      "vma": "0x235d9f",
+      "string": "Jgts"
+    },
+    {
+      "function": "0xf2d7c",
+      "vma": "0x235dfd",
+      "string": "FordWcCarID"
+    },
+    {
+      "function": "0xf2d7c",
+      "vma": "0x22c0dc",
+      "string": "Update"
+    },
+    {
+      "function": "0xf2d7c",
+      "vma": "0x22c0d1",
+      "string": "UpdateOnce"
+    },
+    {
+      "function": "0xf2d7c",
+      "vma": "0x235e09",
+      "string": "ID"
+    },
+    {
+      "function": "0xf3214",
+      "vma": "0x235ed5",
+      "string": "FordWcCAcSet"
+    },
+    {
+      "function": "0xf3214",
+      "vma": "0x22c0dc",
+      "string": "Update"
+    },
+    {
+      "function": "0xf3214",
+      "vma": "0x22c0d1",
+      "string": "UpdateOnce"
+    },
+    {
+      "function": "0xf3214",
+      "vma": "0x22b9ec",
+      "string": "Type"
+    },
+    {
+      "function": "0xf3214",
+      "vma": "0x234fb9",
+      "string": "Lr"
+    }
+  ],
+  "contracts": {
+    "FordWcGetSyncText": {
+      "indices": "0..4 at 0xf28+i*0xc4; 5..8 at 0x12fc+(i-5)*0xc4; 9 at 0x160c. Positive indices >=10 return. Signed first comparison means negative indices are outside documented storage contract and excluded from execution tests.",
+      "flags": "unsigned bytes +0/+1; clear byte +0 only",
+      "arrays": "szText1,szText2,szText3: 16 int32 values each at +4,+0x44,+0x84"
+    },
+    "FordWcGetLightSet": {
+      "offset": "0x1700",
+      "flags": "unsigned bytes +0/+1; clear byte +0 only",
+      "fields": [
+        "Zxdss",
+        "Hjd",
+        "Dldw",
+        "Xxts",
+        "Jgts"
+      ],
+      "field_offsets": [
+        "0x1704",
+        "0x1708",
+        "0x170c",
+        "0x1710",
+        "0x1714"
+      ]
+    },
+    "FordWcGetCarID": {
+      "offset": "0x1774",
+      "flags": "unsigned bytes +0/+1; clear byte +0 only",
+      "ID": "17 int32 values at 0x1778"
+    },
+    "FordWcGetAcSet": {
+      "offset": "0x1920",
+      "flags": "int32 +0/+4; clear word +0 only",
+      "class_name": "FordWcCAcSet",
+      "Type": "0x1928",
+      "Lr": "0x192c"
+    }
+  },
+  "shared_behavior": "All select the cached object before calling InitDataClass, ignore its return value, preserve field-call order and clear the selected original record after the final field/array callback.",
+  "validation": "tools/test_ford_wc_getters_arm.py; 16384 cases \u00d73 repeats\u00d74 functions. Two bounded 16-KiB banks; callback mutations and cache swaps; array storage remains valid. No VM or hardware."
+}

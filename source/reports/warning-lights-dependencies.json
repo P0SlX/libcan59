@@ -1,0 +1,38 @@
+{
+  "0xc48d0": {
+    "addr": "0xc48d0",
+    "name": "CCan::GotoWin(int)",
+    "symbol": "_ZN4CCan7GotoWinEi",
+    "types": [
+      "void*",
+      "int"
+    ],
+    "return": "unsigned int",
+    "member": true,
+    "inferred_kuna_return": "unsigned int"
+  },
+  "0x126ef0": {
+    "addr": "0x126ef0",
+    "name": "CCanPSA::AddWarn(int)",
+    "symbol": "_ZN7CCanPSA7AddWarnEi",
+    "types": [
+      "void*",
+      "int"
+    ],
+    "return": "void",
+    "member": true,
+    "inferred_kuna_return": "void"
+  },
+  "0x162e14": {
+    "addr": "0x162e14",
+    "name": "CCanPSARzc::AddWarn(int)",
+    "symbol": "_ZN10CCanPSARzc7AddWarnEi",
+    "types": [
+      "void*",
+      "int"
+    ],
+    "return": "void",
+    "member": true,
+    "inferred_kuna_return": "void"
+  }
+}

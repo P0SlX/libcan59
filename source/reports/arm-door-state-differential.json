@@ -1,0 +1,26 @@
+{
+  "functions": 23,
+  "cases_per_function": 106496,
+  "repeats": 3,
+  "comparisons": 7348224,
+  "returncode": 0,
+  "stdout": "PASS: door/state decoders, PSA language helper, camera callbacks, full memory effects and ordered boundary calls match original ARM\n",
+  "stderr": "",
+  "source_sha256": {
+    "../libcan59.so": "2b2b7f57833299ce909706a4e23549bcfe0f1d106ef3204243a0fc4098e45a84",
+    "../reverse-engineering/recovered/index.json": "7852b78f9e76af7d9d7b2dcdf6b82eb92a8d782e9da8106342f30c7caeda02ac",
+    "../reverse-engineering/scripts/inventory.py": "3e0d6f0f5af8b921d15ee902aed0e13ceb7c4ff3965ee3f6407729552b6c0240",
+    "abi/door_state.cpp": "9bdd37d3a31aa971537dc9cefdb57d72f3cb97b2c2cd334253339581af953940",
+    "abi/touch_camera.cpp": "cc7d5f812670cd77c5106ab29594133ac4efb712a11079755aa7446ca419cbbe",
+    "include/can59/abi/DoorState.hpp": "1badf4aa3e2e943caad88f2bd32497edd0a22008ad9cffb725d8207edfde2b74",
+    "include/can59/abi/TouchCamera.hpp": "f9c43c02f36b951ff3e816b81c8396cfa2e0d5593db65ba3e088f82b1126ad62",
+    "reports/door-state-dependencies.json": "6418b9ee4e76066a95c9da043153e238327f0627832c2c29ef587939654ef82f",
+    "reports/door-state-globals.json": "b9cee487e059e79a011867e1b8e3948835bd43c546dfc36c56fc8e49557d2a7b",
+    "reports/door-state.json": "e2f0ef5d04f4b119c538546681818102ca5ea39c91448a19d56e524612d94a5a",
+    "tests/support/legacy_symbols.hpp": "122fbb4a0acb8908e20ddf59b02134c6052b84bb9962091f1faf5e5e34926f76",
+    "tools/test_door_state_arm.py": "a3b37930e50c2e6f0710781ee559be793edbf3bf56ddc79122d09f24b857539d",
+    "tools/test_provenance.py": "a3f50e9681685ddcbec00b70afe27d0838b5a59346caf37f287c621e5e9a9ebb",
+    "tools/toolchain.py": "ea525fa4ab4b06c3fc3c2c41c3f3ca70de20e403104288cc658a43c309c50120"
+  },
+  "scope": "12 DealDoor, 10 DealCarSta and PSA DealLang. Real PSA language helper and reconstructed Honda CallRCamer execute together. First-byte pairs, packet-byte sweeps, all byte lengths, BZ threshold values, PSA language state, optional/replacing callbacks and valid intra-object aliases. Three calls compare complete guarded factory allocations, full input buffer, a four-byte cache, memset spans, ordered UI/config/log boundaries and camera effects. HandleDoor, GotoWin, subtype and UI mode are recording doubles; no hardware access."
+}

@@ -1,0 +1,25 @@
+{
+  "executed_test": "tools/test_singleton_profiles_chunk_p_arm.py",
+  "functions": 30,
+  "selected_functions": 8,
+  "shard_count": 4,
+  "shard_index": 1,
+  "trials_per_function": 65536,
+  "start_case": 0,
+  "repeats": 3,
+  "comparisons": 1572864,
+  "returncode": 0,
+  "stdout": "PASS: 30 chunk P exports match original ARM\n",
+  "stderr": "",
+  "source_sha256": {
+    "../libcan59.so": "2b2b7f57833299ce909706a4e23549bcfe0f1d106ef3204243a0fc4098e45a84",
+    "abi/singleton_profiles_chunk_p.cpp": "61901474cdac9a72a59f33ada0f9ef2b4c7b81019d6eaed3413a3c15fbd2af9d",
+    "include/can59/abi/CJNIHandler.hpp": "ff306fc63aa61f339cd6929e961f25a1e3d68e97bc55f8073ecf98d52e98e53e",
+    "include/can59/abi/JniGetters.hpp": "8823178876a6168db6931b7c33895e31ad22f5334da09c2aba3335f5cdd8a1df",
+    "include/can59/abi/SingletonProfilesChunkP.hpp": "15056b22dfda27a50004aa2243be4b75b7a295832bf47053c77499d0e16f6a4e",
+    "reports/singleton-profiles-chunk-p.json": "f48ee20144592568948b7e47aa970766b7a21fc5ee893d57e6e24789bbebe525",
+    "tools/test_provenance.py": "11814632b36ac473f88b420ebc68b8001ea2bad6f3deed9bd62da6f62c9495cd",
+    "tools/test_singleton_profiles_chunk_p_arm.py": "a9aaf557033a04884fe0aebdab4b329d4e09c36cbaf1aec8b17c056a7e06ec42"
+  },
+  "scope": "30 JNI forwarding exports; singleton selection, null paths, argument widths, returns, virtual dispatch and call order."
+}

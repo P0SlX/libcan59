@@ -1,0 +1,1637 @@
+{
+  "purpose": "Read-only preparation for next parallel reconstruction wave; no reconstruction or tests executed.",
+  "generated_utc": "2026-10-03T12:54:24.449565+00:00",
+  "source_root": "/home/fsavoure/Documents/BMW/libcan59/source",
+  "binary": "/home/fsavoure/Documents/BMW/libcan59/libcan59.so",
+  "binary_sha256": "2b2b7f57833299ce909706a4e23549bcfe0f1d106ef3204243a0fc4098e45a84",
+  "coverage_snapshot": {
+    "path": "reports/source-coverage.json",
+    "sha256": "049e3eed16a840e315baa4ead7dc27f4d5f408ed765e950c94a123cd79f937ab",
+    "rows": 12129
+  },
+  "method": [
+    "Select exact native-class pending rows from source-coverage.",
+    "Verify original ELF symbol address (Thumb bit stripped), size and aliases using readelf -Ws.",
+    "Read existing Kuna bodies using recovered/index.json offsets; no Kuna process or network requested.",
+    "Scan every JNI method body for each native-cache address to detect shared exports and misleading names.",
+    "Resolve direct-call dependencies against coverage and identify factory allocation/caches from existing reports and startup source."
+  ],
+  "totals": {
+    "independent_lots": 3,
+    "pending_native": 24,
+    "pending_own_jni": 8,
+    "pending_owned_functions": 32,
+    "shared_pending_jni_excluded": 3
+  },
+  "global_parallel_contract": [
+    "One owner per lot and exclusive proposed paths; no shared-file writes.",
+    "CMake, README, source_status, validate, check_link_coverage and registries remain parent-owned.",
+    "Existing sources/dependency fixtures are read-only; record complete provenance including embedded harness headers and any AST fixture used.",
+    "All execution in later work must be offline with initialized bounded storage and inert environment callbacks; no indeterminate-buffer reproduction.",
+    "This report records inventory status at its coverage snapshot, not functional validation or completion."
+  ],
+  "lots": [
+    {
+      "id": "toyota_wc",
+      "native_class": "CCanToyotaWc",
+      "factory": {
+        "types": [
+          144
+        ],
+        "size": 4920,
+        "constructor": "_ZN12CCanToyotaWcC1Ev",
+        "constructor_addr": "0x16f9a4"
+      },
+      "native_cache_vma": "0x25b01c",
+      "cache_owner": "abi/jni_getters.cpp nativeCache; initialization in abi/startup.cpp",
+      "native_count": {
+        "addresses": 45,
+        "symbols": 47,
+        "pending": 7,
+        "already_covered": 38
+      },
+      "jni_own_pending_count": 2,
+      "pending_native": [
+        {
+          "addr": "0x16fe62",
+          "name": "CCanToyotaWc::DealYhPage2",
+          "symbols": "_ZN12CCanToyotaWc11DealYhPage2EPh",
+          "status": "pending",
+          "elf_symbols": {
+            "_ZN12CCanToyotaWc11DealYhPage2EPh": {
+              "thumb_symbol_value": "0x16fe63",
+              "size_bytes": 48,
+              "type": "FUNC"
+            }
+          },
+          "kuna": {
+            "source": "kuna/libcan59.so.c",
+            "c_offset": 4615056,
+            "c_len": 443,
+            "recovered": "recovered/classes/CCanToyotaWc.c"
+          },
+          "direct_calls_in_existing_kuna": []
+        },
+        {
+          "addr": "0x170650",
+          "name": "CCanToyotaWc::DealAC3",
+          "symbols": "_ZN12CCanToyotaWc7DealAC3EPh",
+          "status": "pending",
+          "elf_symbols": {
+            "_ZN12CCanToyotaWc7DealAC3EPh": {
+              "thumb_symbol_value": "0x170651",
+              "size_bytes": 166,
+              "type": "FUNC"
+            }
+          },
+          "kuna": {
+            "source": "kuna/libcan59.so.c",
+            "c_offset": 4627178,
+            "c_len": 997,
+            "recovered": "recovered/classes/CCanToyotaWc.c"
+          },
+          "direct_calls_in_existing_kuna": [
+            {
+              "symbol": "_ZN12CCanToyotaWc9Temp2Str2Ei",
+              "addr": "0x170344",
+              "status": "reconstructed_export",
+              "source": "abi/temperature_aux.cpp"
+            },
+            {
+              "symbol": "_ZNK4CCan13GetCanSubTypeEv",
+              "addr": "0xc48ca",
+              "status": "reconstructed_export",
+              "source": "abi/native_can.cpp"
+            }
+          ]
+        },
+        {
+          "addr": "0x1707b4",
+          "name": "CCanToyotaWc::DealSrc",
+          "symbols": "_ZN12CCanToyotaWc7DealSrcEPh",
+          "status": "pending",
+          "elf_symbols": {
+            "_ZN12CCanToyotaWc7DealSrcEPh": {
+              "thumb_symbol_value": "0x1707b5",
+              "size_bytes": 80,
+              "type": "FUNC"
+            }
+          },
+          "kuna": {
+            "source": "kuna/libcan59.so.c",
+            "c_offset": 4629737,
+            "c_len": 583,
+            "recovered": "recovered/classes/CCanToyotaWc.c"
+          },
+          "direct_calls_in_existing_kuna": [
+            {
+              "symbol": "_ZN4CCan15HandleKeyDirectEi",
+              "addr": "0xc500c",
+              "status": "reconstructed_export",
+              "source": "abi/native_can.cpp"
+            }
+          ]
+        },
+        {
+          "addr": "0x170804",
+          "name": "CCanToyotaWc::DealBtState",
+          "symbols": "_ZN12CCanToyotaWc11DealBtStateEPh",
+          "status": "pending",
+          "elf_symbols": {
+            "_ZN12CCanToyotaWc11DealBtStateEPh": {
+              "thumb_symbol_value": "0x170805",
+              "size_bytes": 36,
+              "type": "FUNC"
+            }
+          },
+          "kuna": {
+            "source": "kuna/libcan59.so.c",
+            "c_offset": 4630320,
+            "c_len": 355,
+            "recovered": "recovered/classes/CCanToyotaWc.c"
+          },
+          "direct_calls_in_existing_kuna": [
+            {
+              "symbol": "_ZN4CCan15HandleKeyDirectEi",
+              "addr": "0xc500c",
+              "status": "reconstructed_export",
+              "source": "abi/native_can.cpp"
+            }
+          ]
+        },
+        {
+          "addr": "0x170842",
+          "name": "CCanToyotaWc::DealCdcInfo",
+          "symbols": "_ZN12CCanToyotaWc11DealCdcInfoEPh",
+          "status": "pending",
+          "elf_symbols": {
+            "_ZN12CCanToyotaWc11DealCdcInfoEPh": {
+              "thumb_symbol_value": "0x170843",
+              "size_bytes": 172,
+              "type": "FUNC"
+            }
+          },
+          "kuna": {
+            "source": "kuna/libcan59.so.c",
+            "c_offset": 4630940,
+            "c_len": 1131,
+            "recovered": "recovered/classes/CCanToyotaWc.c"
+          },
+          "direct_calls_in_existing_kuna": [
+            {
+              "symbol": "_ZN12CCanToyotaWc8BcdToDecEh",
+              "addr": "0x170828",
+              "status": "reconstructed_export",
+              "source": "abi/bcd_converters.cpp"
+            }
+          ]
+        },
+        {
+          "addr": "0x1708ee",
+          "name": "CCanToyotaWc::DealId3Info",
+          "symbols": "_ZN12CCanToyotaWc11DealId3InfoEPh",
+          "status": "pending",
+          "elf_symbols": {
+            "_ZN12CCanToyotaWc11DealId3InfoEPh": {
+              "thumb_symbol_value": "0x1708ef",
+              "size_bytes": 42,
+              "type": "FUNC"
+            }
+          },
+          "kuna": {
+            "source": "kuna/libcan59.so.c",
+            "c_offset": 4632071,
+            "c_len": 327,
+            "recovered": "recovered/classes/CCanToyotaWc.c"
+          },
+          "direct_calls_in_existing_kuna": [
+            {
+              "symbol": "_Z8ucsncpyhPcPKtj",
+              "addr": "0xc80cc",
+              "status": "reconstructed_export",
+              "source": "abi/id3_text.cpp"
+            }
+          ]
+        },
+        {
+          "addr": "0x170eaa",
+          "name": "CCanToyotaWc::CameraSet",
+          "symbols": "_ZN12CCanToyotaWc9CameraSetEhhh",
+          "status": "pending",
+          "elf_symbols": {
+            "_ZN12CCanToyotaWc9CameraSetEhhh": {
+              "thumb_symbol_value": "0x170eab",
+              "size_bytes": 22,
+              "type": "FUNC"
+            }
+          },
+          "kuna": {
+            "source": "kuna/libcan59.so.c",
+            "c_offset": 411098,
+            "c_len": 200,
+            "recovered": "recovered/classes/CCanToyotaWc.c"
+          },
+          "direct_calls_in_existing_kuna": []
+        }
+      ],
+      "pending_own_jni": [
+        {
+          "addr": "0xeda9c",
+          "name": "ToyotaWcGetYhPage2",
+          "symbols": "ToyotaWcGetYhPage2",
+          "status": "pending",
+          "elf_symbols": {
+            "ToyotaWcGetYhPage2": {
+              "thumb_symbol_value": "0xeda9d",
+              "size_bytes": 120,
+              "type": "FUNC"
+            }
+          },
+          "kuna": {
+            "source": "kuna/libcan59.so.c",
+            "c_offset": 366726,
+            "c_len": 702,
+            "recovered": "recovered/jni/api_T.c"
+          },
+          "direct_calls_in_existing_kuna": [
+            {
+              "symbol": "_ZN11CJNIHandler11SetIntFieldEPKci",
+              "addr": "0xc9348",
+              "status": "reconstructed_export",
+              "source": "src/CJNIHandler.cpp"
+            },
+            {
+              "symbol": "_ZN11CJNIHandler13InitDataClassEP7_JNIEnvP8_jobjectPKc",
+              "addr": "0xc9330",
+              "status": "reconstructed_export",
+              "source": "src/CJNIHandler.cpp"
+            },
+            {
+              "symbol": "_ZN11CJNIHandler16SetIntArrayFieldEPKcPii",
+              "addr": "0xc9450",
+              "status": "reconstructed_export",
+              "source": "src/CJNIHandler.cpp"
+            }
+          ],
+          "jni_signature": "(Lcom/lgb/canmodule/CanDataInfo$ToyotaWcYhPage2;)V"
+        },
+        {
+          "addr": "0xedb14",
+          "name": "ToyotaWcGetHybrid",
+          "symbols": "ToyotaWcGetHybrid",
+          "status": "pending",
+          "elf_symbols": {
+            "ToyotaWcGetHybrid": {
+              "thumb_symbol_value": "0xedb15",
+              "size_bytes": 256,
+              "type": "FUNC"
+            }
+          },
+          "kuna": {
+            "source": "kuna/libcan59.so.c",
+            "c_offset": 367428,
+            "c_len": 1446,
+            "recovered": "recovered/jni/api_T.c"
+          },
+          "direct_calls_in_existing_kuna": [
+            {
+              "symbol": "_ZN11CJNIHandler11SetIntFieldEPKci",
+              "addr": "0xc9348",
+              "status": "reconstructed_export",
+              "source": "src/CJNIHandler.cpp"
+            },
+            {
+              "symbol": "_ZN11CJNIHandler13InitDataClassEP7_JNIEnvP8_jobjectPKc",
+              "addr": "0xc9330",
+              "status": "reconstructed_export",
+              "source": "src/CJNIHandler.cpp"
+            }
+          ],
+          "jni_signature": "(Lcom/lgb/canmodule/CanDataInfo$ToyotaWcHybrid;)V"
+        }
+      ],
+      "covered_direct_dependencies": [
+        {
+          "source": "abi/bcd_converters.cpp",
+          "symbols": [
+            "_ZN12CCanToyotaWc8BcdToDecEh"
+          ]
+        },
+        {
+          "source": "abi/id3_text.cpp",
+          "symbols": [
+            "_Z8ucsncpyhPcPKtj"
+          ]
+        },
+        {
+          "source": "abi/native_can.cpp",
+          "symbols": [
+            "_ZN4CCan15HandleKeyDirectEi",
+            "_ZNK4CCan13GetCanSubTypeEv"
+          ]
+        },
+        {
+          "source": "abi/temperature_aux.cpp",
+          "symbols": [
+            "_ZN12CCanToyotaWc9Temp2Str2Ei"
+          ]
+        },
+        {
+          "source": "src/CJNIHandler.cpp",
+          "symbols": [
+            "_ZN11CJNIHandler11SetIntFieldEPKci",
+            "_ZN11CJNIHandler13InitDataClassEP7_JNIEnvP8_jobjectPKc",
+            "_ZN11CJNIHandler16SetIntArrayFieldEPKcPii"
+          ]
+        }
+      ],
+      "covered_native_sources": [
+        "abi/base_info.cpp",
+        "abi/bcd_converters.cpp",
+        "abi/car_settings.cpp",
+        "abi/climate_decoders.cpp",
+        "abi/constructors.cpp",
+        "abi/destructors.cpp",
+        "abi/ecd_keys.cpp",
+        "abi/formatted_sources.cpp",
+        "abi/id3_senders.cpp",
+        "abi/lifecycle.cpp",
+        "abi/message_dispatchers.cpp",
+        "abi/native_commands.cpp",
+        "abi/pan_keys.cpp",
+        "abi/phone_senders.cpp",
+        "abi/profile_lifecycle.cpp",
+        "abi/radar_aux.cpp",
+        "abi/radar_decoders.cpp",
+        "abi/source_control.cpp",
+        "abi/source_senders.cpp",
+        "abi/state_functions.cpp",
+        "abi/temperature_aux.cpp",
+        "abi/temperature_conversions.cpp",
+        "abi/touch_camera.cpp",
+        "abi/tpms_decoders.cpp",
+        "abi/version_messages.cpp",
+        "abi/warning_lights.cpp"
+      ],
+      "existing_jni_using_cache": [
+        {
+          "addr": "0xed8f4",
+          "name": "ToyotaWcGetYhPage0",
+          "status": "reconstructed_export",
+          "source": "abi/jni_getters.cpp"
+        },
+        {
+          "addr": "0xed9c8",
+          "name": "ToyotaWcGetYhPage1",
+          "status": "reconstructed_export",
+          "source": "abi/jni_getters.cpp"
+        },
+        {
+          "addr": "0xedc14",
+          "name": "ToyotaWcGetCarSet",
+          "status": "reconstructed_export",
+          "source": "abi/jni_getters.cpp"
+        },
+        {
+          "addr": "0xede4c",
+          "name": "ToyotaWcGetAmpInfo",
+          "status": "reconstructed_export",
+          "source": "abi/jni_getters.cpp"
+        },
+        {
+          "addr": "0xedf24",
+          "name": "ToyotaWcGetTpmsInfo",
+          "status": "reconstructed_export",
+          "source": "abi/tpms_getters.cpp"
+        },
+        {
+          "addr": "0xee00c",
+          "name": "ToyotaWcCarSet",
+          "status": "reconstructed_export",
+          "source": "abi/jni_commands.cpp"
+        },
+        {
+          "addr": "0xee030",
+          "name": "ToyotaWcAmpSet",
+          "status": "reconstructed_export",
+          "source": "abi/jni_commands.cpp"
+        },
+        {
+          "addr": "0xee048",
+          "name": "ToyotaWcCameraSet",
+          "status": "reconstructed_export",
+          "source": "abi/jni_commands.cpp"
+        },
+        {
+          "addr": "0xee06c",
+          "name": "ToyotaWcTouchCmd",
+          "status": "reconstructed_export",
+          "source": "abi/jni_commands.cpp"
+        },
+        {
+          "addr": "0xee090",
+          "name": "ToyotaWcAirCmd",
+          "status": "reconstructed_export",
+          "source": "abi/jni_commands.cpp"
+        },
+        {
+          "addr": "0xee0a8",
+          "name": "ToyotaWcLangCmd",
+          "status": "reconstructed_export",
+          "source": "abi/jni_commands.cpp"
+        },
+        {
+          "addr": "0xee0c0",
+          "name": "ToyotaWcGetCdcInfo",
+          "status": "reconstructed_export",
+          "source": "abi/media_getters.cpp"
+        },
+        {
+          "addr": "0xee1d8",
+          "name": "ToyotaWcGetId3Info",
+          "status": "reconstructed_export",
+          "source": "abi/media_getters.cpp"
+        },
+        {
+          "addr": "0xee244",
+          "name": "ToyotaWcSrcCmd",
+          "status": "reconstructed_export",
+          "source": "abi/jni_commands.cpp"
+        },
+        {
+          "addr": "0xcabd0",
+          "name": "CanStart",
+          "status": "reconstructed_export",
+          "source": "abi/startup.cpp"
+        }
+      ],
+      "shared_pending_jni_excluded": [],
+      "proposed_exclusive_files": [
+        "abi/toyota_wc_profile.cpp",
+        "include/can59/abi/ToyotaWcProfile.hpp",
+        "tools/recover_typed_toyota_wc_profile.py",
+        "tools/reconstruct_toyota_wc_profile.py",
+        "reports/toyota-wc-profile.json",
+        "reports/typed-toyota-wc-profile.json",
+        "../reverse-engineering/evidence/toyota-wc-profile.asm",
+        "../reverse-engineering/evidence/typed-toyota-wc-profile/",
+        "abi/toyota_wc_getters.cpp",
+        "include/can59/abi/ToyotaWcGetters.hpp",
+        "tools/recover_typed_toyota_wc_getters.py",
+        "tools/reconstruct_toyota_wc_getters.py",
+        "reports/toyota-wc-getters.json",
+        "reports/typed-toyota-wc-getters.json",
+        "../reverse-engineering/evidence/toyota-wc-getters.asm",
+        "../reverse-engineering/evidence/typed-toyota-wc-getters/",
+        "tools/test_toyota_wc_profile_arm.py",
+        "tools/test_toyota_wc_getters_arm.py",
+        "tools/test_toyota_wc_profile_integrated_arm.py",
+        "reports/arm-toyota-wc-profile-differential.json",
+        "reports/arm-toyota-wc-getters-differential.json",
+        "reports/arm-toyota-wc-profile-integrated-differential.json",
+        "reports/toyota-wc-profile-analysis.json"
+      ],
+      "existing_proposed_paths": [],
+      "implementation_notes": [
+        "DealYhPage2 consumes 61 initialized packet bytes and stores 30 big-endian 16-bit values plus final byte; getter reads 30 int fields at 0xf70 and update at 0xf68.",
+        "DealAC3: repeated subtype tests 7/8; use real Temp2Str2 from temperature_aux, settle erroneous extra Kuna arguments from ASM.",
+        "DealCdcInfo uses real BcdToDec and keeps packet cursor at 0x918; initialize at least 8 bytes.",
+        "DealId3Info clears 40 bytes at 0x114c then copies exactly 16 UTF-16 code units through ucsncpyh; use real id3_text and initialized 32-byte input.",
+        "CameraSet is a small virtual slot 0x38 forwarder, with a fourth machine argument on the stack; existing ToyotaWcCameraSet JNI is already reconstructed."
+      ],
+      "proposed_integrated_paths": [
+        "DealYhPage2 -> new ToyotaWcGetYhPage2",
+        "existing DealHybrid -> new ToyotaWcGetHybrid",
+        "DealCdcInfo -> existing ToyotaWcGetCdcInfo",
+        "DealId3Info -> existing ToyotaWcGetId3Info",
+        "existing ToyotaWcCameraSet JNI -> new CameraSet -> captured virtual slot 0x38"
+      ],
+      "overlap_risks": [
+        "Do not edit shared jni_commands, jni_getters, media_getters, state_functions, temperature_aux, bcd_converters or id3_text; consume real definitions.",
+        "Distinct from Toyota base, Toyota Rzc and Toyota Ts: match exact class prefix CCanToyotaWc::.",
+        "JNI cache is isolated, no other pending own export found by full cache-reference scan."
+      ]
+    },
+    {
+      "id": "toyota_ts",
+      "native_class": "CCanToyotaTs",
+      "factory": {
+        "types": [
+          410
+        ],
+        "size": 5280,
+        "constructor": "_ZN12CCanToyotaTsC1Ev",
+        "constructor_addr": "0x1f11ec"
+      },
+      "native_cache_vma": "0x25b364",
+      "cache_owner": "abi/jni_getters.cpp nativeCache; initialization in abi/startup.cpp",
+      "native_count": {
+        "addresses": 50,
+        "symbols": 52,
+        "pending": 11,
+        "already_covered": 39
+      },
+      "jni_own_pending_count": 4,
+      "pending_native": [
+        {
+          "addr": "0x1f14f0",
+          "name": "CCanToyotaTs::DealMediaCrl",
+          "symbols": "_ZN12CCanToyotaTs12DealMediaCrlEPh",
+          "status": "pending",
+          "elf_symbols": {
+            "_ZN12CCanToyotaTs12DealMediaCrlEPh": {
+              "thumb_symbol_value": "0x1f14f1",
+              "size_bytes": 172,
+              "type": "FUNC"
+            }
+          },
+          "kuna": {
+            "source": "kuna/libcan59.so.c",
+            "c_offset": 8693509,
+            "c_len": 1109,
+            "recovered": "recovered/classes/CCanToyotaTs.c"
+          },
+          "direct_calls_in_existing_kuna": [
+            {
+              "symbol": "_ZN4CCan15HandleKeyDirectEi",
+              "addr": "0xc500c",
+              "status": "reconstructed_export",
+              "source": "abi/native_can.cpp"
+            },
+            {
+              "symbol": "_ZN4CCan9GetBtInfoEv",
+              "addr": "0xc4f9c",
+              "status": "reconstructed_export",
+              "source": "abi/base_control.cpp"
+            }
+          ]
+        },
+        {
+          "addr": "0x1f1a26",
+          "name": "CCanToyotaTs::DealJsmsInfo",
+          "symbols": "_ZN12CCanToyotaTs12DealJsmsInfoEPh",
+          "status": "pending",
+          "elf_symbols": {
+            "_ZN12CCanToyotaTs12DealJsmsInfoEPh": {
+              "thumb_symbol_value": "0x1f1a27",
+              "size_bytes": 168,
+              "type": "FUNC"
+            }
+          },
+          "kuna": {
+            "source": "kuna/libcan59.so.c",
+            "c_offset": 8702413,
+            "c_len": 1104,
+            "recovered": "recovered/classes/CCanToyotaTs.c"
+          },
+          "direct_calls_in_existing_kuna": []
+        },
+        {
+          "addr": "0x1f1b1a",
+          "name": "CCanToyotaTs::DealAcAdt",
+          "symbols": "_ZN12CCanToyotaTs9DealAcAdtEPh",
+          "status": "pending",
+          "elf_symbols": {
+            "_ZN12CCanToyotaTs9DealAcAdtEPh": {
+              "thumb_symbol_value": "0x1f1b1b",
+              "size_bytes": 354,
+              "type": "FUNC"
+            }
+          },
+          "kuna": {
+            "source": "kuna/libcan59.so.c",
+            "c_offset": 8704082,
+            "c_len": 2219,
+            "recovered": "recovered/classes/CCanToyotaTs.c"
+          },
+          "direct_calls_in_existing_kuna": []
+        },
+        {
+          "addr": "0x1f1c7c",
+          "name": "CCanToyotaTs::DealDriveMode",
+          "symbols": "_ZN12CCanToyotaTs13DealDriveModeEPh",
+          "status": "pending",
+          "elf_symbols": {
+            "_ZN12CCanToyotaTs13DealDriveModeEPh": {
+              "thumb_symbol_value": "0x1f1c7d",
+              "size_bytes": 228,
+              "type": "FUNC"
+            }
+          },
+          "kuna": {
+            "source": "kuna/libcan59.so.c",
+            "c_offset": 8706301,
+            "c_len": 1585,
+            "recovered": "recovered/classes/CCanToyotaTs.c"
+          },
+          "direct_calls_in_existing_kuna": []
+        },
+        {
+          "addr": "0x1f1d60",
+          "name": "CCanToyotaTs::DealExtSet",
+          "symbols": "_ZN12CCanToyotaTs10DealExtSetEPh",
+          "status": "pending",
+          "elf_symbols": {
+            "_ZN12CCanToyotaTs10DealExtSetEPh": {
+              "thumb_symbol_value": "0x1f1d61",
+              "size_bytes": 580,
+              "type": "FUNC"
+            }
+          },
+          "kuna": {
+            "source": "kuna/libcan59.so.c",
+            "c_offset": 8707886,
+            "c_len": 3856,
+            "recovered": "recovered/classes/CCanToyotaTs.c"
+          },
+          "direct_calls_in_existing_kuna": []
+        },
+        {
+          "addr": "0x1f1fa4",
+          "name": "CCanToyotaTs::DealInSet",
+          "symbols": "_ZN12CCanToyotaTs9DealInSetEPh",
+          "status": "pending",
+          "elf_symbols": {
+            "_ZN12CCanToyotaTs9DealInSetEPh": {
+              "thumb_symbol_value": "0x1f1fa5",
+              "size_bytes": 570,
+              "type": "FUNC"
+            }
+          },
+          "kuna": {
+            "source": "kuna/libcan59.so.c",
+            "c_offset": 8711742,
+            "c_len": 3671,
+            "recovered": "recovered/classes/CCanToyotaTs.c"
+          },
+          "direct_calls_in_existing_kuna": []
+        },
+        {
+          "addr": "0x1f21de",
+          "name": "CCanToyotaTs::DealOtherSet",
+          "symbols": "_ZN12CCanToyotaTs12DealOtherSetEPh",
+          "status": "pending",
+          "elf_symbols": {
+            "_ZN12CCanToyotaTs12DealOtherSetEPh": {
+              "thumb_symbol_value": "0x1f21df",
+              "size_bytes": 168,
+              "type": "FUNC"
+            }
+          },
+          "kuna": {
+            "source": "kuna/libcan59.so.c",
+            "c_offset": 8715413,
+            "c_len": 1045,
+            "recovered": "recovered/classes/CCanToyotaTs.c"
+          },
+          "direct_calls_in_existing_kuna": []
+        },
+        {
+          "addr": "0x1f2948",
+          "name": "CCanToyotaTs::SaveLang",
+          "symbols": "_ZN12CCanToyotaTs8SaveLangEi",
+          "status": "pending",
+          "elf_symbols": {
+            "_ZN12CCanToyotaTs8SaveLangEi": {
+              "thumb_symbol_value": "0x1f2949",
+              "size_bytes": 12,
+              "type": "FUNC"
+            }
+          },
+          "kuna": {
+            "source": "kuna/libcan59.so.c",
+            "c_offset": 2905129,
+            "c_len": 180,
+            "recovered": "recovered/classes/CCanToyotaTs.c"
+          },
+          "direct_calls_in_existing_kuna": [
+            {
+              "symbol": "_Z12Can_SaveLangi",
+              "addr": "0xc82e0",
+              "status": "reconstructed_export",
+              "source": "abi/common_bridge.cpp"
+            }
+          ]
+        },
+        {
+          "addr": "0x1f2e9e",
+          "name": "CCanToyotaTs::CarSet2",
+          "symbols": "_ZN12CCanToyotaTs7CarSet2Ehh",
+          "status": "pending",
+          "elf_symbols": {
+            "_ZN12CCanToyotaTs7CarSet2Ehh": {
+              "thumb_symbol_value": "0x1f2e9f",
+              "size_bytes": 36,
+              "type": "FUNC"
+            }
+          },
+          "kuna": {
+            "source": "kuna/libcan59.so.c",
+            "c_offset": 2802299,
+            "c_len": 249,
+            "recovered": "recovered/classes/CCanToyotaTs.c"
+          },
+          "direct_calls_in_existing_kuna": [
+            {
+              "symbol": "_ZN12CCanToyotaTs8SaveLangEi",
+              "addr": "0x1f2948",
+              "status": "pending",
+              "source": null
+            }
+          ]
+        },
+        {
+          "addr": "0x1f2ec2",
+          "name": "CCanToyotaTs::GetLang",
+          "symbols": "_ZN12CCanToyotaTs7GetLangEv",
+          "status": "pending",
+          "elf_symbols": {
+            "_ZN12CCanToyotaTs7GetLangEv": {
+              "thumb_symbol_value": "0x1f2ec3",
+              "size_bytes": 42,
+              "type": "FUNC"
+            }
+          },
+          "kuna": {
+            "source": "kuna/libcan59.so.c",
+            "c_offset": 8735811,
+            "c_len": 379,
+            "recovered": "recovered/classes/CCanToyotaTs.c"
+          },
+          "direct_calls_in_existing_kuna": [
+            {
+              "symbol": "_Z11Can_GetLangv",
+              "addr": "0xc82bc",
+              "status": "reconstructed_export",
+              "source": "abi/common_bridge.cpp"
+            },
+            {
+              "symbol": "_ZN12CCanToyotaTs7CarSet2Ehh",
+              "addr": "0x1f2e9e",
+              "status": "pending",
+              "source": null
+            }
+          ]
+        },
+        {
+          "addr": "0x1f2f4c",
+          "name": "CCanToyotaTs::Timer",
+          "symbols": "_ZN12CCanToyotaTs5TimerEv",
+          "status": "pending",
+          "elf_symbols": {
+            "_ZN12CCanToyotaTs5TimerEv": {
+              "thumb_symbol_value": "0x1f2f4d",
+              "size_bytes": 456,
+              "type": "FUNC"
+            }
+          },
+          "kuna": {
+            "source": "kuna/libcan59.so.c",
+            "c_offset": 8736788,
+            "c_len": 3043,
+            "recovered": "recovered/classes/CCanToyotaTs.c"
+          },
+          "direct_calls_in_existing_kuna": [
+            {
+              "symbol": "_ZN12CCanToyotaTs5QueryEhh",
+              "addr": "0x1f2efe",
+              "status": "reconstructed_export",
+              "source": "abi/native_commands.cpp"
+            }
+          ]
+        }
+      ],
+      "pending_own_jni": [
+        {
+          "addr": "0x1174e8",
+          "name": "ToyotaTsGetAcInfo",
+          "symbols": "ToyotaTsGetAcInfo",
+          "status": "pending",
+          "elf_symbols": {
+            "ToyotaTsGetAcInfo": {
+              "thumb_symbol_value": "0x1174e9",
+              "size_bytes": 728,
+              "type": "FUNC"
+            }
+          },
+          "kuna": {
+            "source": "kuna/libcan59.so.c",
+            "c_offset": 2382492,
+            "c_len": 3340,
+            "recovered": "recovered/jni/api_T.c"
+          },
+          "direct_calls_in_existing_kuna": [
+            {
+              "symbol": "_ZN11CJNIHandler11SetIntFieldEPKci",
+              "addr": "0xc9348",
+              "status": "reconstructed_export",
+              "source": "src/CJNIHandler.cpp"
+            },
+            {
+              "symbol": "_ZN11CJNIHandler13InitDataClassEP7_JNIEnvP8_jobjectPKc",
+              "addr": "0xc9330",
+              "status": "reconstructed_export",
+              "source": "src/CJNIHandler.cpp"
+            }
+          ],
+          "jni_signature": "(Lcom/lgb/canmodule/CanDataInfo$ToyotaTsAcInfo;I)V"
+        },
+        {
+          "addr": "0x117a10",
+          "name": "ToyotaTsGetExtSet",
+          "symbols": "ToyotaTsGetExtSet",
+          "status": "pending",
+          "elf_symbols": {
+            "ToyotaTsGetExtSet": {
+              "thumb_symbol_value": "0x117a11",
+              "size_bytes": 536,
+              "type": "FUNC"
+            }
+          },
+          "kuna": {
+            "source": "kuna/libcan59.so.c",
+            "c_offset": 2389137,
+            "c_len": 2547,
+            "recovered": "recovered/jni/api_T.c"
+          },
+          "direct_calls_in_existing_kuna": [
+            {
+              "symbol": "_ZN11CJNIHandler11SetIntFieldEPKci",
+              "addr": "0xc9348",
+              "status": "reconstructed_export",
+              "source": "src/CJNIHandler.cpp"
+            },
+            {
+              "symbol": "_ZN11CJNIHandler13InitDataClassEP7_JNIEnvP8_jobjectPKc",
+              "addr": "0xc9330",
+              "status": "reconstructed_export",
+              "source": "src/CJNIHandler.cpp"
+            }
+          ],
+          "jni_signature": "(Lcom/lgb/canmodule/CanDataInfo$ToyotaTsExtSet;I)V"
+        },
+        {
+          "addr": "0x117c28",
+          "name": "ToyotaTsGetInSet",
+          "symbols": "ToyotaTsGetInSet",
+          "status": "pending",
+          "elf_symbols": {
+            "ToyotaTsGetInSet": {
+              "thumb_symbol_value": "0x117c29",
+              "size_bytes": 552,
+              "type": "FUNC"
+            }
+          },
+          "kuna": {
+            "source": "kuna/libcan59.so.c",
+            "c_offset": 2391684,
+            "c_len": 2606,
+            "recovered": "recovered/jni/api_T.c"
+          },
+          "direct_calls_in_existing_kuna": [
+            {
+              "symbol": "_ZN11CJNIHandler11SetIntFieldEPKci",
+              "addr": "0xc9348",
+              "status": "reconstructed_export",
+              "source": "src/CJNIHandler.cpp"
+            },
+            {
+              "symbol": "_ZN11CJNIHandler13InitDataClassEP7_JNIEnvP8_jobjectPKc",
+              "addr": "0xc9330",
+              "status": "reconstructed_export",
+              "source": "src/CJNIHandler.cpp"
+            }
+          ],
+          "jni_signature": "(Lcom/lgb/canmodule/CanDataInfo$ToyotaTsInSet;I)V"
+        },
+        {
+          "addr": "0x117e50",
+          "name": "ToyotaTsGetOtherSet",
+          "symbols": "ToyotaTsGetOtherSet",
+          "status": "pending",
+          "elf_symbols": {
+            "ToyotaTsGetOtherSet": {
+              "thumb_symbol_value": "0x117e51",
+              "size_bytes": 228,
+              "type": "FUNC"
+            }
+          },
+          "kuna": {
+            "source": "kuna/libcan59.so.c",
+            "c_offset": 2394290,
+            "c_len": 1144,
+            "recovered": "recovered/jni/api_T.c"
+          },
+          "direct_calls_in_existing_kuna": [
+            {
+              "symbol": "_ZN11CJNIHandler11SetIntFieldEPKci",
+              "addr": "0xc9348",
+              "status": "reconstructed_export",
+              "source": "src/CJNIHandler.cpp"
+            },
+            {
+              "symbol": "_ZN11CJNIHandler13InitDataClassEP7_JNIEnvP8_jobjectPKc",
+              "addr": "0xc9330",
+              "status": "reconstructed_export",
+              "source": "src/CJNIHandler.cpp"
+            }
+          ],
+          "jni_signature": "(Lcom/lgb/canmodule/CanDataInfo$ToyotaTsOtherSet;I)V"
+        }
+      ],
+      "covered_direct_dependencies": [
+        {
+          "source": "abi/base_control.cpp",
+          "symbols": [
+            "_ZN4CCan9GetBtInfoEv"
+          ]
+        },
+        {
+          "source": "abi/common_bridge.cpp",
+          "symbols": [
+            "_Z11Can_GetLangv",
+            "_Z12Can_SaveLangi"
+          ]
+        },
+        {
+          "source": "abi/native_can.cpp",
+          "symbols": [
+            "_ZN4CCan15HandleKeyDirectEi"
+          ]
+        },
+        {
+          "source": "abi/native_commands.cpp",
+          "symbols": [
+            "_ZN12CCanToyotaTs5QueryEhh"
+          ]
+        },
+        {
+          "source": "src/CJNIHandler.cpp",
+          "symbols": [
+            "_ZN11CJNIHandler11SetIntFieldEPKci",
+            "_ZN11CJNIHandler13InitDataClassEP7_JNIEnvP8_jobjectPKc"
+          ]
+        }
+      ],
+      "covered_native_sources": [
+        "abi/audio_aux.cpp",
+        "abi/climate_decoders.cpp",
+        "abi/constructors.cpp",
+        "abi/destructors.cpp",
+        "abi/host_compass.cpp",
+        "abi/id3_senders.cpp",
+        "abi/lifecycle.cpp",
+        "abi/message_dispatchers.cpp",
+        "abi/native_commands.cpp",
+        "abi/packet_decoders.cpp",
+        "abi/pan_keys.cpp",
+        "abi/phone_senders.cpp",
+        "abi/query_senders.cpp",
+        "abi/radar_conversions.cpp",
+        "abi/radar_decoders.cpp",
+        "abi/source_control.cpp",
+        "abi/source_packets.cpp",
+        "abi/source_senders.cpp",
+        "abi/state_functions.cpp",
+        "abi/sw_keys.cpp",
+        "abi/temperature_conversions.cpp",
+        "abi/time_senders.cpp",
+        "abi/touch_camera.cpp",
+        "abi/tpms_decoders.cpp",
+        "abi/trip_data.cpp",
+        "abi/version_messages.cpp"
+      ],
+      "existing_jni_using_cache": [
+        {
+          "addr": "0xd07b8",
+          "name": "ToyotaGetTripPerMin",
+          "status": "reconstructed_export",
+          "source": "abi/trip_warning_getters.cpp"
+        },
+        {
+          "addr": "0xd09ac",
+          "name": "ToyotaGetTripHistory",
+          "status": "reconstructed_export",
+          "source": "abi/trip_warning_getters.cpp"
+        },
+        {
+          "addr": "0xd1044",
+          "name": "ToyotaGetCtrlInfo",
+          "status": "reconstructed_export",
+          "source": "abi/toyota_honda_gm_getters.cpp"
+        },
+        {
+          "addr": "0x1173a8",
+          "name": "ToyotaTsGetHybridInfo",
+          "status": "reconstructed_export",
+          "source": "abi/jni_getters.cpp"
+        },
+        {
+          "addr": "0x1177c0",
+          "name": "ToyotaTsGetBaseInfo",
+          "status": "reconstructed_export",
+          "source": "abi/jni_getters.cpp"
+        },
+        {
+          "addr": "0x117858",
+          "name": "ToyotaTsGetDriveMode",
+          "status": "reconstructed_export",
+          "source": "abi/jni_getters.cpp"
+        },
+        {
+          "addr": "0x117f34",
+          "name": "ToyotaTsGetTpmsInfo",
+          "status": "reconstructed_export",
+          "source": "abi/tpms_getters.cpp"
+        },
+        {
+          "addr": "0x118048",
+          "name": "ToyotaTsGetTpmsZsqy",
+          "status": "reconstructed_export",
+          "source": "abi/tpms_getters.cpp"
+        },
+        {
+          "addr": "0x1180f8",
+          "name": "ToyotaTsGetJsmsInfo",
+          "status": "reconstructed_export",
+          "source": "abi/jni_getters.cpp"
+        },
+        {
+          "addr": "0x118240",
+          "name": "ToyotaTsGetTimeInfo",
+          "status": "reconstructed_export",
+          "source": "abi/jni_getters.cpp"
+        },
+        {
+          "addr": "0x10fd5c",
+          "name": "CanCmdAirKey",
+          "status": "reconstructed_export",
+          "source": "abi/jni_commands.cpp"
+        },
+        {
+          "addr": "0x1107b4",
+          "name": "CanCmdQueryData",
+          "status": "reconstructed_export",
+          "source": "abi/jni_commands.cpp"
+        },
+        {
+          "addr": "0x111030",
+          "name": "CanCmdCarSpeakCmd",
+          "status": "reconstructed_export",
+          "source": "abi/jni_commands.cpp"
+        },
+        {
+          "addr": "0xcabd0",
+          "name": "CanStart",
+          "status": "reconstructed_export",
+          "source": "abi/startup.cpp"
+        }
+      ],
+      "shared_pending_jni_excluded": [
+        {
+          "addr": "0x10ffc8",
+          "name": "CanCmdCarSet",
+          "reason": "Multi-profile common dispatcher; coordinate separately, do not reconstruct inside this family lot."
+        },
+        {
+          "addr": "0x110464",
+          "name": "CanCmdCarSet4",
+          "reason": "Multi-profile common dispatcher; coordinate separately, do not reconstruct inside this family lot."
+        },
+        {
+          "addr": "0x110eb0",
+          "name": "CanCmdCarTouchCmd",
+          "reason": "Multi-profile common dispatcher; coordinate separately, do not reconstruct inside this family lot."
+        }
+      ],
+      "proposed_exclusive_files": [
+        "abi/toyota_ts_profile.cpp",
+        "include/can59/abi/ToyotaTsProfile.hpp",
+        "tools/recover_typed_toyota_ts_profile.py",
+        "tools/reconstruct_toyota_ts_profile.py",
+        "reports/toyota-ts-profile.json",
+        "reports/typed-toyota-ts-profile.json",
+        "../reverse-engineering/evidence/toyota-ts-profile.asm",
+        "../reverse-engineering/evidence/typed-toyota-ts-profile/",
+        "abi/toyota_ts_getters.cpp",
+        "include/can59/abi/ToyotaTsGetters.hpp",
+        "tools/recover_typed_toyota_ts_getters.py",
+        "tools/reconstruct_toyota_ts_getters.py",
+        "reports/toyota-ts-getters.json",
+        "reports/typed-toyota-ts-getters.json",
+        "../reverse-engineering/evidence/toyota-ts-getters.asm",
+        "../reverse-engineering/evidence/typed-toyota-ts-getters/",
+        "tools/test_toyota_ts_profile_arm.py",
+        "tools/test_toyota_ts_getters_arm.py",
+        "tools/test_toyota_ts_profile_integrated_arm.py",
+        "reports/arm-toyota-ts-profile-differential.json",
+        "reports/arm-toyota-ts-getters-differential.json",
+        "reports/arm-toyota-ts-profile-integrated-differential.json",
+        "reports/toyota-ts-profile-analysis.json"
+      ],
+      "existing_proposed_paths": [],
+      "implementation_notes": [
+        "Keep SaveLang, GetLang and CarSet2 together: CarSet2 invokes SaveLang only for selector zero, while GetLang translates persisted language and may invoke CarSet2. Test persistence through inert callbacks only.",
+        "Timer has 11 retry states, unsigned retry threshold four and a final wrap to state zero; execute the real Query native emitter and bounded iterations. Preserve loads after callbacks.",
+        "DealJsmsInfo tests declared length >1 yet then reads through byte5; fixtures must initialize six bytes regardless of declared length.",
+        "DealInSet always consumes 11 initialized bytes, and conditionally byte11 for declared length >11. DealExtSet consumes 11, AcAdt/DriveMode five, OtherSet six. These are preliminary Kuna-derived bounds to confirm in ARM ASM.",
+        "GetAcInfo reads one of two 40-byte records at 0xfbb/0xfe3; ExtSet 29-byte records at 0x1029/0x1046; InSet 30-byte records at 0x1063/0x1081; OtherSet 10-byte records at 0x109f/0x10a9. Nonzero selector chooses second record.",
+        "Do not assume the AcAdt decoder populates both AC records: existing Kuna writes the first; establish source of second record separately without adding unrelated functions."
+      ],
+      "proposed_integrated_paths": [
+        "DealAcAdt -> new ToyotaTsGetAcInfo",
+        "DealExtSet/DealInSet/DealOtherSet -> matching new getters for both selector branches",
+        "DealJsmsInfo -> existing ToyotaTsGetJsmsInfo",
+        "DealDriveMode -> existing ToyotaTsGetDriveMode",
+        "Timer -> actual native Query -> captured virtual send",
+        "GetLang -> CarSet2 -> SaveLang with inert persistence callbacks"
+      ],
+      "overlap_risks": [
+        "CanCmdCarSet 0x10ffc8, CanCmdCarSet4 0x110464 and CanCmdCarTouchCmd 0x110eb0 are shared pending exports referencing this cache; exclude them from the independent Toyota Ts lot.",
+        "Shared ToyotaGetTripPerMin/History/CtrlInfo and generic AirKey/QueryData/SpeakCmd are already reconstructed; reuse without changes.",
+        "Do not modify common_bridge, base_control, native_can, native_commands, jni_getters or shared source registries.",
+        "Largest lot: eleven natives and four JNI getters; keep language methods together and all ownership under toyota_ts prefixes."
+      ]
+    },
+    {
+      "id": "nissan",
+      "native_class": "CCanNissan",
+      "factory": {
+        "types": [
+          6
+        ],
+        "size": 4104,
+        "constructor": "_ZN10CCanNissanC1Ev",
+        "constructor_addr": "0x122740"
+      },
+      "native_cache_vma": "0x25aea4",
+      "cache_owner": "abi/jni_getters.cpp nativeCache; initialization in abi/startup.cpp",
+      "native_count": {
+        "addresses": 31,
+        "symbols": 33,
+        "pending": 6,
+        "already_covered": 25
+      },
+      "jni_own_pending_count": 2,
+      "pending_native": [
+        {
+          "addr": "0x1227fc",
+          "name": "CCanNissan::DealMode",
+          "symbols": "_ZN10CCanNissan8DealModeEh",
+          "status": "pending",
+          "elf_symbols": {
+            "_ZN10CCanNissan8DealModeEh": {
+              "thumb_symbol_value": "0x1227fd",
+              "size_bytes": 36,
+              "type": "FUNC"
+            }
+          },
+          "kuna": {
+            "source": "kuna/libcan59.so.c",
+            "c_offset": 2352078,
+            "c_len": 364,
+            "recovered": "recovered/classes/CCanNissan.c"
+          },
+          "direct_calls_in_existing_kuna": [
+            {
+              "symbol": "_Z14Can_TurnToModei",
+              "addr": "0xc8d38",
+              "status": "reconstructed_export",
+              "source": "abi/media_bridge.cpp"
+            },
+            {
+              "symbol": "_ZN4CCan15HandleKeyDirectEi",
+              "addr": "0xc500c",
+              "status": "reconstructed_export",
+              "source": "abi/native_can.cpp"
+            }
+          ]
+        },
+        {
+          "addr": "0x122b5e",
+          "name": "CCanNissan::DealEraGlonass",
+          "symbols": "_ZN10CCanNissan14DealEraGlonassEPh",
+          "status": "pending",
+          "elf_symbols": {
+            "_ZN10CCanNissan14DealEraGlonassEPh": {
+              "thumb_symbol_value": "0x122b5f",
+              "size_bytes": 28,
+              "type": "FUNC"
+            }
+          },
+          "kuna": {
+            "source": "kuna/libcan59.so.c",
+            "c_offset": 2357848,
+            "c_len": 250,
+            "recovered": "recovered/classes/CCanNissan.c"
+          },
+          "direct_calls_in_existing_kuna": [
+            {
+              "symbol": "_Z11Can_MuteSeth",
+              "addr": "0xc8c18",
+              "status": "reconstructed_export",
+              "source": "abi/ui_bridge.cpp"
+            }
+          ]
+        },
+        {
+          "addr": "0x122d24",
+          "name": "CCanNissan::SendCameraKey",
+          "symbols": "_ZN10CCanNissan13SendCameraKeyEh",
+          "status": "pending",
+          "elf_symbols": {
+            "_ZN10CCanNissan13SendCameraKeyEh": {
+              "thumb_symbol_value": "0x122d25",
+              "size_bytes": 88,
+              "type": "FUNC"
+            }
+          },
+          "kuna": {
+            "source": "kuna/libcan59.so.c",
+            "c_offset": 610632,
+            "c_len": 665,
+            "recovered": "recovered/classes/CCanNissan.c"
+          },
+          "direct_calls_in_existing_kuna": [
+            {
+              "symbol": "_ZNK4CCan13GetCanSubTypeEv",
+              "addr": "0xc48ca",
+              "status": "reconstructed_export",
+              "source": "abi/native_can.cpp"
+            }
+          ]
+        },
+        {
+          "addr": "0x123346",
+          "name": "CCanNissan::EuropaCmd",
+          "symbols": "_ZN10CCanNissan9EuropaCmdEhh",
+          "status": "pending",
+          "elf_symbols": {
+            "_ZN10CCanNissan9EuropaCmdEhh": {
+              "thumb_symbol_value": "0x123347",
+              "size_bytes": 30,
+              "type": "FUNC"
+            }
+          },
+          "kuna": {
+            "source": "kuna/libcan59.so.c",
+            "c_offset": 1381049,
+            "c_len": 335,
+            "recovered": "recovered/classes/CCanNissan.c"
+          },
+          "direct_calls_in_existing_kuna": [
+            {
+              "symbol": "_Z5Sleepi",
+              "addr": "0xc8ca8",
+              "status": "reconstructed_export",
+              "source": "abi/runtime_sleep.cpp"
+            }
+          ]
+        },
+        {
+          "addr": "0x123364",
+          "name": "CCanNissan::SendPowMode",
+          "symbols": "_ZN10CCanNissan11SendPowModeEv",
+          "status": "pending",
+          "elf_symbols": {
+            "_ZN10CCanNissan11SendPowModeEv": {
+              "thumb_symbol_value": "0x123365",
+              "size_bytes": 72,
+              "type": "FUNC"
+            }
+          },
+          "kuna": {
+            "source": "kuna/libcan59.so.c",
+            "c_offset": 2370996,
+            "c_len": 710,
+            "recovered": "recovered/classes/CCanNissan.c"
+          },
+          "direct_calls_in_existing_kuna": [
+            {
+              "symbol": "_Z12GetTickCountv",
+              "addr": "0xc8034",
+              "status": "reconstructed_export",
+              "source": "abi/runtime.cpp"
+            },
+            {
+              "symbol": "_ZN10CCanNissan9EuropaCmdEhh",
+              "addr": "0x123346",
+              "status": "pending",
+              "source": null
+            },
+            {
+              "symbol": "_ZN4CCan11CurrenPowerEv",
+              "addr": "0xc5384",
+              "status": "reconstructed_export",
+              "source": "abi/base_control.cpp"
+            },
+            {
+              "symbol": "_ZNK4CCan13GetCanSubTypeEv",
+              "addr": "0xc48ca",
+              "status": "reconstructed_export",
+              "source": "abi/native_can.cpp"
+            }
+          ]
+        },
+        {
+          "addr": "0x1235fc",
+          "name": "CCanNissan::AirCmd",
+          "symbols": "_ZN10CCanNissan6AirCmdEhh",
+          "status": "pending",
+          "elf_symbols": {
+            "_ZN10CCanNissan6AirCmdEhh": {
+              "thumb_symbol_value": "0x1235fd",
+              "size_bytes": 30,
+              "type": "FUNC"
+            }
+          },
+          "kuna": {
+            "source": "kuna/libcan59.so.c",
+            "c_offset": 187136,
+            "c_len": 329,
+            "recovered": "recovered/classes/CCanNissan.c"
+          },
+          "direct_calls_in_existing_kuna": [
+            {
+              "symbol": "_Z5Sleepi",
+              "addr": "0xc8ca8",
+              "status": "reconstructed_export",
+              "source": "abi/runtime_sleep.cpp"
+            }
+          ]
+        }
+      ],
+      "pending_own_jni": [
+        {
+          "addr": "0xe5ec4",
+          "name": "NissanGetCarSet",
+          "symbols": "NissanGetCarSet",
+          "status": "pending",
+          "elf_symbols": {
+            "NissanGetCarSet": {
+              "thumb_symbol_value": "0xe5ec5",
+              "size_bytes": 380,
+              "type": "FUNC"
+            }
+          },
+          "kuna": {
+            "source": "kuna/libcan59.so.c",
+            "c_offset": 66811,
+            "c_len": 1724,
+            "recovered": "recovered/jni/api_N.c"
+          },
+          "direct_calls_in_existing_kuna": [
+            {
+              "symbol": "_ZN11CJNIHandler11SetIntFieldEPKci",
+              "addr": "0xc9348",
+              "status": "reconstructed_export",
+              "source": "src/CJNIHandler.cpp"
+            },
+            {
+              "symbol": "_ZN11CJNIHandler13InitDataClassEP7_JNIEnvP8_jobjectPKc",
+              "addr": "0xc9330",
+              "status": "reconstructed_export",
+              "source": "src/CJNIHandler.cpp"
+            }
+          ],
+          "jni_signature": "(Lcom/lgb/canmodule/CanDataInfo$CanTeanaJukeData;)V"
+        },
+        {
+          "addr": "0xe6040",
+          "name": "NissanGetRvsAssis",
+          "symbols": "NissanGetRvsAssis",
+          "status": "pending",
+          "elf_symbols": {
+            "NissanGetRvsAssis": {
+              "thumb_symbol_value": "0xe6041",
+              "size_bytes": 172,
+              "type": "FUNC"
+            }
+          },
+          "kuna": {
+            "source": "kuna/libcan59.so.c",
+            "c_offset": 68535,
+            "c_len": 857,
+            "recovered": "recovered/jni/api_N.c"
+          },
+          "direct_calls_in_existing_kuna": [
+            {
+              "symbol": "_ZN11CJNIHandler11SetIntFieldEPKci",
+              "addr": "0xc9348",
+              "status": "reconstructed_export",
+              "source": "src/CJNIHandler.cpp"
+            },
+            {
+              "symbol": "_ZN11CJNIHandler13InitDataClassEP7_JNIEnvP8_jobjectPKc",
+              "addr": "0xc9330",
+              "status": "reconstructed_export",
+              "source": "src/CJNIHandler.cpp"
+            },
+            {
+              "symbol": "_ZN11CJNIHandler16SetIntArrayFieldEPKcPii",
+              "addr": "0xc9450",
+              "status": "reconstructed_export",
+              "source": "src/CJNIHandler.cpp"
+            }
+          ],
+          "jni_signature": "(Lcom/lgb/canmodule/CanDataInfo$CanTeanaAvmData;)V"
+        }
+      ],
+      "covered_direct_dependencies": [
+        {
+          "source": "abi/base_control.cpp",
+          "symbols": [
+            "_ZN4CCan11CurrenPowerEv"
+          ]
+        },
+        {
+          "source": "abi/media_bridge.cpp",
+          "symbols": [
+            "_Z14Can_TurnToModei"
+          ]
+        },
+        {
+          "source": "abi/native_can.cpp",
+          "symbols": [
+            "_ZN4CCan15HandleKeyDirectEi",
+            "_ZNK4CCan13GetCanSubTypeEv"
+          ]
+        },
+        {
+          "source": "abi/runtime.cpp",
+          "symbols": [
+            "_Z12GetTickCountv"
+          ]
+        },
+        {
+          "source": "abi/runtime_sleep.cpp",
+          "symbols": [
+            "_Z5Sleepi"
+          ]
+        },
+        {
+          "source": "abi/ui_bridge.cpp",
+          "symbols": [
+            "_Z11Can_MuteSeth"
+          ]
+        },
+        {
+          "source": "src/CJNIHandler.cpp",
+          "symbols": [
+            "_ZN11CJNIHandler11SetIntFieldEPKci",
+            "_ZN11CJNIHandler13InitDataClassEP7_JNIEnvP8_jobjectPKc",
+            "_ZN11CJNIHandler16SetIntArrayFieldEPKcPii"
+          ]
+        }
+      ],
+      "covered_native_sources": [
+        "abi/car_settings.cpp",
+        "abi/climate_decoders.cpp",
+        "abi/destructors.cpp",
+        "abi/host_compass.cpp",
+        "abi/keys.cpp",
+        "abi/lifecycle.cpp",
+        "abi/media_state.cpp",
+        "abi/message_dispatchers.cpp",
+        "abi/native_commands.cpp",
+        "abi/packet_decoders.cpp",
+        "abi/profile_initializers.cpp",
+        "abi/profile_lifecycle.cpp",
+        "abi/query_aux.cpp",
+        "abi/query_senders.cpp",
+        "abi/radar_conversions.cpp",
+        "abi/radar_decoders.cpp",
+        "abi/source_control.cpp",
+        "abi/state_functions.cpp",
+        "abi/temperature_conversions.cpp",
+        "abi/time_senders.cpp",
+        "abi/version_messages.cpp"
+      ],
+      "existing_jni_using_cache": [
+        {
+          "addr": "0xe60ec",
+          "name": "NissanCarSet",
+          "status": "reconstructed_export",
+          "source": "abi/jni_commands.cpp"
+        },
+        {
+          "addr": "0xe6120",
+          "name": "NissanQuery",
+          "status": "reconstructed_export",
+          "source": "abi/jni_commands.cpp"
+        },
+        {
+          "addr": "0xe6150",
+          "name": "NissanAirCmd",
+          "status": "reconstructed_export",
+          "source": "abi/jni_commands.cpp"
+        },
+        {
+          "addr": "0xd2504",
+          "name": "NissanCamera360Key",
+          "status": "reconstructed_export",
+          "source": "abi/jni_commands.cpp"
+        },
+        {
+          "addr": "0xfd0fc",
+          "name": "NissanXzcGetWarnData",
+          "status": "reconstructed_export",
+          "source": "abi/jni_getters.cpp"
+        },
+        {
+          "addr": "0xfd160",
+          "name": "NissanXzcCarSet",
+          "status": "reconstructed_export",
+          "source": "abi/jni_commands.cpp"
+        },
+        {
+          "addr": "0x10f414",
+          "name": "NissanXpCarSet2",
+          "status": "reconstructed_export",
+          "source": "abi/jni_commands.cpp"
+        },
+        {
+          "addr": "0xcabd0",
+          "name": "CanStart",
+          "status": "reconstructed_export",
+          "source": "abi/startup.cpp"
+        }
+      ],
+      "shared_pending_jni_excluded": [],
+      "proposed_exclusive_files": [
+        "abi/nissan_profile.cpp",
+        "include/can59/abi/NissanProfile.hpp",
+        "tools/recover_typed_nissan_profile.py",
+        "tools/reconstruct_nissan_profile.py",
+        "reports/nissan-profile.json",
+        "reports/typed-nissan-profile.json",
+        "../reverse-engineering/evidence/nissan-profile.asm",
+        "../reverse-engineering/evidence/typed-nissan-profile/",
+        "abi/nissan_getters.cpp",
+        "include/can59/abi/NissanGetters.hpp",
+        "tools/recover_typed_nissan_getters.py",
+        "tools/reconstruct_nissan_getters.py",
+        "reports/nissan-getters.json",
+        "reports/typed-nissan-getters.json",
+        "../reverse-engineering/evidence/nissan-getters.asm",
+        "../reverse-engineering/evidence/typed-nissan-getters/",
+        "tools/test_nissan_profile_arm.py",
+        "tools/test_nissan_getters_arm.py",
+        "tools/test_nissan_profile_integrated_arm.py",
+        "reports/arm-nissan-profile-differential.json",
+        "reports/arm-nissan-getters-differential.json",
+        "reports/arm-nissan-profile-integrated-differential.json",
+        "reports/nissan-profile-analysis.json"
+      ],
+      "existing_proposed_paths": [],
+      "fallback_caches": [
+        {
+          "cache": "0x25b0cc",
+          "factory": {
+            "types": [
+              199
+            ],
+            "size": 4680,
+            "constructor": "_ZN13CCanNissanRzcC1Ev",
+            "constructor_addr": "0x192d68"
+          },
+          "role": "Fallback for both pending Nissan getters; no NissanRzc source changes needed."
+        },
+        {
+          "cache": "0x25b26c",
+          "factory": {
+            "types": [
+              337
+            ],
+            "size": 4024,
+            "constructor": "_ZN13CCanNissanBnrC1Ev",
+            "constructor_addr": "0x1ce9e4"
+          },
+          "role": "Existing Nissan commands may select NissanBnr; test base path with alternate caches null or captured, do not claim Bnr family."
+        }
+      ],
+      "implementation_notes": [
+        "Both pending getters prefer base cache and fall back to NissanRzc; CarSet offsets 0xf18/0xf74 with 19 int32 fields; RvsAssis offsets 0xf64/0xf48 with 11 int32 fields including a six-element DirValid array.",
+        "AirCmd and EuropaCmd emit two initialized bytes through virtual slot 0x2c and call Sleep(50); differential harness intercepts sleep, never waits on actual hardware.",
+        "SendCameraKey has subtype-dependent one/two-callback behavior with slot 0x34 and 0x2c. Kuna introduces spurious arguments: verify register/stack signature from ASM.",
+        "SendPowMode uses subtype 7/11, strict unsigned last_tick+800 comparison, CurrenPower and actual EuropaCmd; use deterministic tick and state callbacks.",
+        "DealEraGlonass compares cached byte 0xfec and invokes Can_MuteSet(value==1) after changed-value store."
+      ],
+      "proposed_integrated_paths": [
+        "existing NissanAirCmd JNI -> new CCanNissan::AirCmd -> captured two-byte emitter + intercepted Sleep",
+        "existing NissanCamera360Key -> new SendCameraKey -> captured virtual callbacks",
+        "SendPowMode -> real new EuropaCmd -> captured virtual send + intercepted Sleep",
+        "existing DealDrivingAids -> new NissanGetCarSet",
+        "existing DealAvm -> new NissanGetRvsAssis",
+        "bounded initialized NissanRzc fallback state -> both new getters"
+      ],
+      "overlap_risks": [
+        "Match exact CCanNissan:: only; NissanWc/Rzc/Bnr/Xfy/Rich/etc. are separate families.",
+        "Pending getters must include NissanRzc fallback behavior but must not edit the already reconstructed NissanRzc profile.",
+        "NissanGetAmpInfo is not a base-owned pending export; name similarity alone is insufficient.",
+        "NissanXzcGetWarnData/NissanXzcCarSet and NissanXpCarSet2 use base cache but are already reconstructed.",
+        "Reuse runtime/runtime_sleep/media_bridge/ui_bridge/base_control/native_can/jni_commands/jni_getters without editing them."
+      ]
+    }
+  ]
+}

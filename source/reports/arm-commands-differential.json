@@ -1,0 +1,22 @@
+{
+  "functions": 761,
+  "comparisons": 13952,
+  "returncode": 0,
+  "stdout": "PASS: JNI dispatch priorities and callee arguments match original ARM wrappers\n",
+  "stderr": "",
+  "scope": "JNI wrapper dispatch only: each possible first populated cache plus null-all, eight scalar boundary patterns; recorded vehicle-method identity, this pointer and typed arguments. Vehicle method implementations are not covered by this test.",
+  "source_sha256": {
+    "../libcan59.so": "2b2b7f57833299ce909706a4e23549bcfe0f1d106ef3204243a0fc4098e45a84",
+    "../reverse-engineering/recovered/index.json": "7852b78f9e76af7d9d7b2dcdf6b82eb92a8d782e9da8106342f30c7caeda02ac",
+    "../reverse-engineering/scripts/inventory.py": "3e0d6f0f5af8b921d15ee902aed0e13ceb7c4ff3965ee3f6407729552b6c0240",
+    "abi/jni_commands.cpp": "8d9dd6720ec0c19cee327ff58bed827d0fc8f1e2a201d6d23cad77bb838f92f3",
+    "include/can59/abi/CJNIHandler.hpp": "5c9b6bb321f2d66baffd604324d84762da9e855e93782413e56639defcded60a",
+    "include/can59/abi/JniCommands.hpp": "5112ae7e9f23d2d029938bca7eb5d0753b4f5545a0884301d52b2e8d48042cba",
+    "include/can59/abi/JniGetters.hpp": "d81b0f2ba63013e3c6622797d73fe091b9dd74b6717e8d16e1d1f0f3daf8ffec",
+    "reports/jni-commands.json": "0c5aeda15402cf7a49c7317e491429b4d8e16360a5b9a590c0d2eff60906f751",
+    "tests/support/legacy_symbols.hpp": "122fbb4a0acb8908e20ddf59b02134c6052b84bb9962091f1faf5e5e34926f76",
+    "tools/test_jni_commands_arm.py": "8d89688ae30cf8ed84d3b44e0238d5e421e7c7a9d7b43da71537121e7955f222",
+    "tools/test_provenance.py": "a3f50e9681685ddcbec00b70afe27d0838b5a59346caf37f287c621e5e9a9ebb",
+    "tools/toolchain.py": "ea525fa4ab4b06c3fc3c2c41c3f3ca70de20e403104288cc658a43c309c50120"
+  }
+}

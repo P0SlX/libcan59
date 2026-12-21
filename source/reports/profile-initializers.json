@@ -1,0 +1,813 @@
+[
+  {
+    "addr": "0x11e838",
+    "name": "CCanGolfBase::CCanGolfBase",
+    "symbols": [
+      "_ZN12CCanGolfBaseC1Ev",
+      "_ZN12CCanGolfBaseC2Ev"
+    ],
+    "source": "abi/profile_initializers.cpp",
+    "kind": "constructor",
+    "allocation": 6136,
+    "vtable": "0x2486a8",
+    "dependencies": [
+      "_ZN12CCanGolfBase10AutoShowACEh",
+      "_ZN4CCan10SetCanTypeEj",
+      "_ZN4CCan13SetSubTypeMaxEj",
+      "_ZN4CCanC2Ev"
+    ],
+    "kuna_body_sha256": "fdb80a12be97559c11f3e07b5b3c3bb59b7b7b9f614252dacc9dc521f900003e",
+    "assembly_correction": "MOV r1,#1 at 0x11ea38, BL AutoShowAC at 0x11ea4a"
+  },
+  {
+    "addr": "0x11eaf0",
+    "name": "CCanToyota::CCanToyota",
+    "symbols": [
+      "_ZN10CCanToyotaC1Ev",
+      "_ZN10CCanToyotaC2Ev"
+    ],
+    "source": "abi/profile_initializers.cpp",
+    "kind": "constructor",
+    "allocation": 5472,
+    "vtable": "0x248708",
+    "dependencies": [
+      "_ZN10CCanHanler10GetFsCanTpEv",
+      "_ZN4CCan10SetCanTypeEj",
+      "_ZN4CCan13SetSubTypeMaxEj",
+      "_ZN4CCanC2Ev",
+      "_ZNK4CCan13GetCanSubTypeEv"
+    ],
+    "kuna_body_sha256": "62e27f584d9d0fe718ea7e3c4a8f7a726ef6fcc6fb2c9f47b68ec8be69b7869e",
+    "assembly_correction": null
+  },
+  {
+    "addr": "0x12d748",
+    "name": "CCanRoewe::CCanRoewe",
+    "symbols": [
+      "_ZN9CCanRoeweC1Ev",
+      "_ZN9CCanRoeweC2Ev"
+    ],
+    "source": "abi/profile_initializers.cpp",
+    "kind": "constructor",
+    "allocation": 3912,
+    "vtable": "0x248c48",
+    "dependencies": [
+      "_ZN4CCan10SetCanTypeEj",
+      "_ZN4CCan13SetSubTypeMaxEj",
+      "_ZN4CCanC2Ev",
+      "_ZN9CCanRoewe7InitAdtEv",
+      "_ZNK4CCan13GetCanSubTypeEv"
+    ],
+    "kuna_body_sha256": "b17d3826087915afe213a22e241697a099c0b51c32ae9adf3a5b624f6638994a",
+    "assembly_correction": null
+  },
+  {
+    "addr": "0x12e91c",
+    "name": "CCanMZD::CCanMZD",
+    "symbols": [
+      "_ZN7CCanMZDC1Ev",
+      "_ZN7CCanMZDC2Ev"
+    ],
+    "source": "abi/profile_initializers.cpp",
+    "kind": "constructor",
+    "allocation": 3904,
+    "vtable": "0x248dc8",
+    "dependencies": [
+      "_ZN10CCanTypeFDC2Ev",
+      "_ZN4CCan10SetCanTypeEj",
+      "_ZN4CCan13SetSubTypeMaxEj",
+      "_ZN7CCanMZD10SetKeyTypeEi"
+    ],
+    "kuna_body_sha256": "9a4abb3226a634c85e8b8360887fd0d9e22e50d753596058391e20fdfd82095e",
+    "assembly_correction": null
+  },
+  {
+    "addr": "0x12eff4",
+    "name": "CCanB70_14::CCanB70_14",
+    "symbols": [
+      "_ZN10CCanB70_14C1Ev",
+      "_ZN10CCanB70_14C2Ev"
+    ],
+    "source": "abi/profile_initializers.cpp",
+    "kind": "constructor",
+    "allocation": 3880,
+    "vtable": "0x248e88",
+    "dependencies": [
+      "_Z12GetTickCountv",
+      "_ZN4CCan10SetCanTypeEj",
+      "_ZN4CCanC2Ev"
+    ],
+    "kuna_body_sha256": "72756bb6216d96a12dc6c4e18c62a8ebdb4b74ac062bdb65f217a36194d9d4ff",
+    "assembly_correction": null
+  },
+  {
+    "addr": "0x1324b0",
+    "name": "CCanChryslerOther::CCanChryslerOther",
+    "symbols": [
+      "_ZN17CCanChryslerOtherC1Ev",
+      "_ZN17CCanChryslerOtherC2Ev"
+    ],
+    "source": "abi/profile_initializers.cpp",
+    "kind": "constructor",
+    "allocation": 85748,
+    "vtable": "0x249068",
+    "dependencies": [
+      "_ZN14CCanChrOthBaseC2Ev",
+      "_ZN17CCanChryslerOther7CalcAdtEv",
+      "_ZN4CCan13SetSubTypeMaxEj"
+    ],
+    "kuna_body_sha256": "dfef4abba178eef9526c19fde1d84855e3f0beb8be4cace469aaefdb7cdaeb3d",
+    "assembly_correction": null
+  },
+  {
+    "addr": "0x13587c",
+    "name": "CCanChrOthRZ::CCanChrOthRZ",
+    "symbols": [
+      "_ZN12CCanChrOthRZC1Ev",
+      "_ZN12CCanChrOthRZC2Ev"
+    ],
+    "source": "abi/profile_initializers.cpp",
+    "kind": "constructor",
+    "allocation": 86604,
+    "vtable": "0x249448",
+    "dependencies": [
+      "_ZN12CCanChrOthRZ7CalcAdtEv",
+      "_ZN14CCanChrOthBaseC2Ev",
+      "_ZN4CCan10SetCanTypeEj",
+      "_ZN4CCan13SetSubTypeMaxEj"
+    ],
+    "kuna_body_sha256": "014d81ffdd82db632acbfa59b287f1f133e597d6718a5bd11e0a307446531d9d",
+    "assembly_correction": null
+  },
+  {
+    "addr": "0x138d24",
+    "name": "CCanBZ::CCanBZ",
+    "symbols": [
+      "_ZN6CCanBZC1Ev",
+      "_ZN6CCanBZC2Ev"
+    ],
+    "source": "abi/profile_initializers.cpp",
+    "kind": "constructor",
+    "allocation": 34404,
+    "vtable": "0x2496f8",
+    "dependencies": [
+      "_ZN4CCan10SetCanTypeEj",
+      "_ZN4CCan13SetSubTypeMaxEj",
+      "_ZN4CCanC2Ev",
+      "_ZNK4CCan13GetCanSubTypeEv"
+    ],
+    "kuna_body_sha256": "b4724581687e51b2719b8cfc8fb850ac66b5f04e9f0b3d3a68a58699c97ce199",
+    "assembly_correction": null
+  },
+  {
+    "addr": "0x13a210",
+    "name": "CCanHmM3::CCanHmM3",
+    "symbols": [
+      "_ZN8CCanHmM3C1Ev",
+      "_ZN8CCanHmM3C2Ev"
+    ],
+    "source": "abi/profile_initializers.cpp",
+    "kind": "constructor",
+    "allocation": 3872,
+    "vtable": "0x2497b8",
+    "dependencies": [
+      "_ZN4CCan10SetCanTypeEj",
+      "_ZN4CCan13SetSubTypeMaxEj",
+      "_ZN4CCanC2Ev"
+    ],
+    "kuna_body_sha256": "e59ba0a7f96cae253b488b5d0f27493795c5264d16aa678e83bc50e7093bd50c",
+    "assembly_correction": "MOV r1,#1 at 0x13a238, BL SetSubTypeMax at 0x13a240"
+  },
+  {
+    "addr": "0x1236f4",
+    "name": "CCanGM::CCanGM",
+    "symbols": [
+      "_ZN6CCanGMC1Ev",
+      "_ZN6CCanGMC2Ev"
+    ],
+    "source": "abi/profile_initializers.cpp",
+    "kind": "constructor",
+    "allocation": 4964,
+    "vtable": "0x248888",
+    "dependencies": [
+      "_ZN4CCan10SetCanTypeEj",
+      "_ZN4CCan13SetSubTypeMaxEj",
+      "_ZN4CCanC2Ev",
+      "_ZNK4CCan13GetCanSubTypeEv"
+    ],
+    "kuna_body_sha256": "ed51908025caeca901ef6083c58d820a7840d1a02c1f24aa9672d3c2385447c6",
+    "assembly_correction": null
+  },
+  {
+    "addr": "0x125f16",
+    "name": "CCanAccord::SetAdtData",
+    "symbols": [
+      "_ZN10CCanAccord10SetAdtDataEv"
+    ],
+    "source": "abi/profile_initializers.cpp",
+    "kind": "helper",
+    "allocation": null,
+    "vtable": null,
+    "dependencies": [
+      "_ZNK4CCan13GetCanSubTypeEv"
+    ],
+    "kuna_body_sha256": "1a6e43e7fa8cee87f3e145f0155822444e9d333efe2a30096ac36863d0ef9abe",
+    "assembly_correction": null
+  },
+  {
+    "addr": "0x125f64",
+    "name": "CCanAccord::CCanAccord",
+    "symbols": [
+      "_ZN10CCanAccordC1Ev",
+      "_ZN10CCanAccordC2Ev"
+    ],
+    "source": "abi/profile_initializers.cpp",
+    "kind": "constructor",
+    "allocation": 5124,
+    "vtable": "0x2488e8",
+    "dependencies": [
+      "_ZN10CCanAccord10SetAdtDataEv",
+      "_ZN4CCan10SetCanTypeEj",
+      "_ZN4CCan13SetSubTypeMaxEj",
+      "_ZN4CCanC2Ev",
+      "_ZNK4CCan13GetCanSubTypeEv"
+    ],
+    "kuna_body_sha256": "18b9d49ddc4d12c24060c19d202c087b1cef7dab1f1638cbf0b554413e192319",
+    "assembly_correction": null
+  },
+  {
+    "addr": "0x127216",
+    "name": "CCanPSA::DealAdtInit",
+    "symbols": [
+      "_ZN7CCanPSA11DealAdtInitEv"
+    ],
+    "source": "abi/profile_initializers.cpp",
+    "kind": "helper",
+    "allocation": null,
+    "vtable": null,
+    "dependencies": [
+      "_ZNK4CCan13GetCanSubTypeEv"
+    ],
+    "kuna_body_sha256": "67d593efe8ffc8a5a602cbe06be0172c6322d4c5b149c6c57ccb743c10a44b57",
+    "assembly_correction": null
+  },
+  {
+    "addr": "0x127270",
+    "name": "CCanPSA::CCanPSA",
+    "symbols": [
+      "_ZN7CCanPSAC1Ev",
+      "_ZN7CCanPSAC2Ev"
+    ],
+    "source": "abi/profile_initializers.cpp",
+    "kind": "constructor",
+    "allocation": 7680,
+    "vtable": "0x2489a8",
+    "dependencies": [
+      "_ZN4CCan10SetCanTypeEj",
+      "_ZN4CCan13SetSubTypeMaxEj",
+      "_ZN4CCanC2Ev",
+      "_ZN7CCanPSA11DealAdtInitEv",
+      "_ZNK4CCan13GetCanSubTypeEv"
+    ],
+    "kuna_body_sha256": "b22777c87167dc3cd04d3e3b915cbd544108739b30c16d6c630b161508433da8",
+    "assembly_correction": null
+  },
+  {
+    "addr": "0x13bea4",
+    "name": "CCan_Jiangling::CCan_Jiangling",
+    "symbols": [
+      "_ZN14CCan_JianglingC1Ev",
+      "_ZN14CCan_JianglingC2Ev"
+    ],
+    "source": "abi/profile_initializers.cpp",
+    "kind": "constructor",
+    "allocation": 4244,
+    "vtable": "0x249938",
+    "dependencies": [
+      "_ZN10CCanHanler10GetFsCanTpEv",
+      "_ZN4CCan10SetCanTypeEj",
+      "_ZN4CCan13SetSubTypeMaxEj",
+      "_ZN4CCanC2Ev"
+    ],
+    "kuna_body_sha256": "4c0e0cebfb6af99de66654fd2afbb543f9d952a4c1adfd7f229d96a2b17e4ee2",
+    "assembly_correction": null
+  },
+  {
+    "addr": "0x13ce78",
+    "name": "CCanMondeoChiax::CCanMondeoChiax",
+    "symbols": [
+      "_ZN15CCanMondeoChiaxC1Ev",
+      "_ZN15CCanMondeoChiaxC2Ev"
+    ],
+    "source": "abi/profile_initializers.cpp",
+    "kind": "constructor",
+    "allocation": 4272,
+    "vtable": "0x2499f8",
+    "dependencies": [
+      "_ZN14CCanVolkswagenC1Ev",
+      "_ZN4CCan10SetCanTypeEj"
+    ],
+    "kuna_body_sha256": "5974d63af04c9061eeb628961ba3e8c31ec7e120b8c152ae7c10c4dc0e42e53f",
+    "assembly_correction": null
+  },
+  {
+    "addr": "0x13e254",
+    "name": "CCanOldFiesta::CCanOldFiesta",
+    "symbols": [
+      "_ZN13CCanOldFiestaC1Ev",
+      "_ZN13CCanOldFiestaC2Ev"
+    ],
+    "source": "abi/profile_initializers.cpp",
+    "kind": "constructor",
+    "allocation": 4012,
+    "vtable": "0x249ab8",
+    "dependencies": [
+      "_ZN13CCanOldFiesta7GetDataEv",
+      "_ZN4CCan10SetCanTypeEj",
+      "_ZN4CCanC2Ev"
+    ],
+    "kuna_body_sha256": "80e568a0f57c6324706b4db9688741f21b8d5ae52c03571982d2c5a9c23aedff",
+    "assembly_correction": null
+  },
+  {
+    "addr": "0x144b20",
+    "name": "CCanBMW_Mini::CCanBMW_Mini",
+    "symbols": [
+      "_ZN12CCanBMW_MiniC1Ev",
+      "_ZN12CCanBMW_MiniC2Ev"
+    ],
+    "source": "abi/profile_initializers.cpp",
+    "kind": "constructor",
+    "allocation": null,
+    "vtable": "0x249ed8",
+    "dependencies": [
+      "_ZN12CCanBMW_Mini17InvalidCarSrcModeEv",
+      "_ZN4CCan10SetCanTypeEj",
+      "_ZN4CCanC2Ev"
+    ],
+    "kuna_body_sha256": "bd58a13d91013205a77b0fa6592b2838d92dcf2224e2b74c46e65cc98836dfa1",
+    "assembly_correction": null
+  },
+  {
+    "addr": "0x14bd34",
+    "name": "CCanMZD_CX7::CCanMZD_CX7",
+    "symbols": [
+      "_ZN11CCanMZD_CX7C1Ev",
+      "_ZN11CCanMZD_CX7C2Ev"
+    ],
+    "source": "abi/profile_initializers.cpp",
+    "kind": "constructor",
+    "allocation": 3912,
+    "vtable": "0x24a3b8",
+    "dependencies": [
+      "_ZN4CCan10SetCanTypeEj",
+      "_ZN7CCanMZDC1Ev"
+    ],
+    "kuna_body_sha256": "d357aaa3e3bdf2eaa5cb6b55cb179a8a84383a5c2340c37f273762798e226202",
+    "assembly_correction": null
+  },
+  {
+    "addr": "0x150348",
+    "name": "CCanGmSb::CCanGmSb",
+    "symbols": [
+      "_ZN8CCanGmSbC1Ev",
+      "_ZN8CCanGmSbC2Ev"
+    ],
+    "source": "abi/profile_initializers.cpp",
+    "kind": "constructor",
+    "allocation": 5040,
+    "vtable": "0x24a778",
+    "dependencies": [
+      "_ZN4CCan10SetCanTypeEj",
+      "_ZN4CCan13SetSubTypeMaxEj",
+      "_ZN6CCanGMC1Ev",
+      "_ZNK4CCan13GetCanSubTypeEv"
+    ],
+    "kuna_body_sha256": "c8e3158b18459f3017d6c13d721f3285d47d01c903305a3adb647f8c78bea49f",
+    "assembly_correction": "MOV r0,r5 at 0x15057c; unchanged through POP at 0x15058a"
+  },
+  {
+    "addr": "0x1542e4",
+    "name": "CCanAccordXbs::CCanAccordXbs",
+    "symbols": [
+      "_ZN13CCanAccordXbsC1Ev",
+      "_ZN13CCanAccordXbsC2Ev"
+    ],
+    "source": "abi/profile_initializers.cpp",
+    "kind": "constructor",
+    "allocation": 4684,
+    "vtable": "0x24aa78",
+    "dependencies": [
+      "_ZN13CCanAccordXbs10SetAdtDataEv",
+      "_ZN4CCan10SetCanTypeEj",
+      "_ZN4CCanC2Ev"
+    ],
+    "kuna_body_sha256": "38950d7bdf98f9e60c5b752916463e3f94c3e43a08704f3177eb783325da3de7",
+    "assembly_correction": null
+  },
+  {
+    "addr": "0x1561d4",
+    "name": "CCanAccordLowXbs::CCanAccordLowXbs",
+    "symbols": [
+      "_ZN16CCanAccordLowXbsC1Ev",
+      "_ZN16CCanAccordLowXbsC2Ev"
+    ],
+    "source": "abi/profile_initializers.cpp",
+    "kind": "constructor",
+    "allocation": 4272,
+    "vtable": "0x24abf8",
+    "dependencies": [
+      "_ZN16CCanAccordLowXbs10SetAdtDataEv",
+      "_ZN4CCan10SetCanTypeEj",
+      "_ZN4CCanC2Ev"
+    ],
+    "kuna_body_sha256": "ac0c83aa33536c7e2bba0d619b3add90f275f1de7470c9bd3f6ad259c2d4b0b3",
+    "assembly_correction": null
+  },
+  {
+    "addr": "0x15c854",
+    "name": "CCanAccord8::CCanAccord8",
+    "symbols": [
+      "_ZN11CCanAccord8C1Ev",
+      "_ZN11CCanAccord8C2Ev"
+    ],
+    "source": "abi/profile_initializers.cpp",
+    "kind": "constructor",
+    "allocation": 4400,
+    "vtable": "0x24b1a8",
+    "dependencies": [
+      "_ZN10CCanHanler10GetFsCanTpEv",
+      "_ZN4CCan10SetCanTypeEj",
+      "_ZN4CCanC2Ev"
+    ],
+    "kuna_body_sha256": "bfb1f4f2c7f417012b722e0608db1e2dbb58d3167f1ae762549a769a5e82074c",
+    "assembly_correction": null
+  },
+  {
+    "addr": "0x120ec4",
+    "name": "CCanHondaDA::CCanHondaDA",
+    "symbols": [
+      "_ZN11CCanHondaDAC1Ev",
+      "_ZN11CCanHondaDAC2Ev"
+    ],
+    "source": "abi/profile_initializers.cpp",
+    "kind": "constructor",
+    "allocation": 5236,
+    "vtable": "0x2487c8",
+    "dependencies": [
+      "_ZN4CCan10SetCanTypeEj",
+      "_ZN4CCan13SetSubTypeMaxEj",
+      "_ZN4CCanC2Ev",
+      "_ZNK4CCan13GetCanSubTypeEv"
+    ],
+    "kuna_body_sha256": "97303509350bbacef5cf9301e34039d475854f37eaf0cb0e12094da0238072aa",
+    "assembly_correction": null
+  },
+  {
+    "addr": "0x122740",
+    "name": "CCanNissan::CCanNissan",
+    "symbols": [
+      "_ZN10CCanNissanC1Ev",
+      "_ZN10CCanNissanC2Ev"
+    ],
+    "source": "abi/profile_initializers.cpp",
+    "kind": "constructor",
+    "allocation": 4104,
+    "vtable": "0x248828",
+    "dependencies": [
+      "_ZN4CCan10SetCanTypeEj",
+      "_ZN4CCan13SetSubTypeMaxEj",
+      "_ZN4CCanC2Ev",
+      "_ZNK4CCan13GetCanSubTypeEv"
+    ],
+    "kuna_body_sha256": "f33cfd7efbab64a8c381c2784b5909010d0279e5cb237162dbee4d687b6e49d7",
+    "assembly_correction": null
+  },
+  {
+    "addr": "0x12d71e",
+    "name": "CCanRoewe::InitAdt",
+    "symbols": [
+      "_ZN9CCanRoewe7InitAdtEv"
+    ],
+    "source": "abi/profile_initializers.cpp",
+    "kind": "helper",
+    "allocation": null,
+    "vtable": null,
+    "dependencies": [
+      "_ZNK4CCan13GetCanSubTypeEv"
+    ],
+    "kuna_body_sha256": "2bc604dab61f5255b7349a3268a1b106cd9236385406e57af610fe99bb39f31e",
+    "assembly_correction": null
+  },
+  {
+    "addr": "0x1321ae",
+    "name": "CCanChryslerOther::CalcAdt",
+    "symbols": [
+      "_ZN17CCanChryslerOther7CalcAdtEv"
+    ],
+    "source": "abi/profile_initializers.cpp",
+    "kind": "helper",
+    "allocation": null,
+    "vtable": null,
+    "dependencies": [
+      "_ZNK4CCan13GetCanSubTypeEv"
+    ],
+    "kuna_body_sha256": "004a8816dbdffa85074a15bddff90a1336ec021ed10ed894be7dfc842350ab1b",
+    "assembly_correction": null
+  },
+  {
+    "addr": "0x1352bc",
+    "name": "CCanChrOthRZ::CalcAdt",
+    "symbols": [
+      "_ZN12CCanChrOthRZ7CalcAdtEv"
+    ],
+    "source": "abi/profile_initializers.cpp",
+    "kind": "helper",
+    "allocation": null,
+    "vtable": null,
+    "dependencies": [
+      "_ZNK4CCan13GetCanSubTypeEv"
+    ],
+    "kuna_body_sha256": "781fb21cb34c77a1eb398680ed453b2f8d965d5464424349929c4f038c4fe637",
+    "assembly_correction": null
+  },
+  {
+    "addr": "0x15da7c",
+    "name": "CCanCadillacWithCD::CCanCadillacWithCD",
+    "symbols": [
+      "_ZN18CCanCadillacWithCDC1Ev",
+      "_ZN18CCanCadillacWithCDC2Ev"
+    ],
+    "source": "abi/profile_initializers.cpp",
+    "kind": "constructor",
+    "allocation": 4056,
+    "vtable": "0x24b268",
+    "dependencies": [
+      "_ZN10CCanHanler10GetFsCanTpEv",
+      "_ZN4CCan10SetCanTypeEj",
+      "_ZN4CCan13SetSubTypeMaxEj",
+      "_ZN4CCanC2Ev"
+    ],
+    "kuna_body_sha256": "ede101a298e23165741e6e37f85446a59b9618d50189ba19cf5189377307827d",
+    "assembly_correction": null
+  },
+  {
+    "addr": "0x16108c",
+    "name": "CCanGolfBaseXp::CCanGolfBaseXp",
+    "symbols": [
+      "_ZN14CCanGolfBaseXpC1Ev",
+      "_ZN14CCanGolfBaseXpC2Ev"
+    ],
+    "source": "abi/profile_initializers.cpp",
+    "kind": "constructor",
+    "allocation": 5320,
+    "vtable": "0x24b388",
+    "dependencies": [
+      "_ZN14CCanGolfBaseXp10AutoShowACEh",
+      "_ZN4CCan10SetCanTypeEj",
+      "_ZN4CCan13SetSubTypeMaxEj",
+      "_ZN4CCanC2Ev"
+    ],
+    "kuna_body_sha256": "0452d255b2117e5b09450ca1b56767930b257b8142fbc44fb8974f3881b1f0f0",
+    "assembly_correction": "MOV r1,#1 at 0x161268, BL AutoShowAC at 0x16127c"
+  },
+  {
+    "addr": "0x164a5c",
+    "name": "CCanToyotaRzc::CCanToyotaRzc",
+    "symbols": [
+      "_ZN13CCanToyotaRzcC1Ev",
+      "_ZN13CCanToyotaRzcC2Ev"
+    ],
+    "source": "abi/profile_initializers.cpp",
+    "kind": "constructor",
+    "allocation": 5248,
+    "vtable": "0x24b628",
+    "dependencies": [
+      "_ZN13CCanToyotaRzc12AdaptiveInitEv",
+      "_ZN4CCan10SetCanTypeEj",
+      "_ZN4CCan13SetSubTypeMaxEj",
+      "_ZN4CCanC2Ev"
+    ],
+    "kuna_body_sha256": "8d4defde52885049679654c48bf023b9a08b11576bfce5fe7c2487143ff7882f",
+    "assembly_correction": null
+  },
+  {
+    "addr": "0x172b10",
+    "name": "CCanFordRzc::CCanFordRzc",
+    "symbols": [
+      "_ZN11CCanFordRzcC1Ev",
+      "_ZN11CCanFordRzcC2Ev"
+    ],
+    "source": "abi/profile_initializers.cpp",
+    "kind": "constructor",
+    "allocation": 13320,
+    "vtable": "0x24bda8",
+    "dependencies": [
+      "_ZN11CCanFordRzc7InitAdtEv",
+      "_ZN4CCan10SetCanTypeEj",
+      "_ZN4CCan13SetSubTypeMaxEj",
+      "_ZN4CCanC2Ev",
+      "_ZNK4CCan13GetCanSubTypeEv"
+    ],
+    "kuna_body_sha256": "b6d5c98b4c5e707685220fc36ce1f6cb59c04febe711a65f160deeed8b0b0b00",
+    "assembly_correction": null
+  },
+  {
+    "addr": "0x185130",
+    "name": "CCanDtV80::CCanDtV80",
+    "symbols": [
+      "_ZN9CCanDtV80C1Ev",
+      "_ZN9CCanDtV80C2Ev"
+    ],
+    "source": "abi/profile_initializers.cpp",
+    "kind": "constructor",
+    "allocation": 5972,
+    "vtable": "0x24c588",
+    "dependencies": [
+      "_ZN4CCan10SetCanTypeEj",
+      "_ZN4CCan13SetSubTypeMaxEj",
+      "_ZN4CCanC2Ev"
+    ],
+    "kuna_body_sha256": "453bfe98f4fa940a3def67a23dd601b0ddc57afb571cad560565f84f46b45ab9",
+    "assembly_correction": null
+  },
+  {
+    "addr": "0x18b6a0",
+    "name": "CCanCheryWc::CCanCheryWc",
+    "symbols": [
+      "_ZN11CCanCheryWcC1Ev",
+      "_ZN11CCanCheryWcC2Ev"
+    ],
+    "source": "abi/profile_initializers.cpp",
+    "kind": "constructor",
+    "allocation": 4556,
+    "vtable": "0x24ca68",
+    "dependencies": [
+      "_ZN11CCanCheryWc7AdtInitEv",
+      "_ZN12CCanType5AA5C2Ev",
+      "_ZN4CCan10SetCanTypeEj",
+      "_ZN4CCan13SetSubTypeMaxEj"
+    ],
+    "kuna_body_sha256": "e1eeef7e28fa59bfdc47d60860e50215fbdc9cb0d7a266262a498dfdbc31fe73",
+    "assembly_correction": null
+  },
+  {
+    "addr": "0x1b27a8",
+    "name": "CCanAccord_Bnr::CCanAccord_Bnr",
+    "symbols": [
+      "_ZN14CCanAccord_BnrC1Ev",
+      "_ZN14CCanAccord_BnrC2Ev"
+    ],
+    "source": "abi/profile_initializers.cpp",
+    "kind": "constructor",
+    "allocation": 5152,
+    "vtable": "0x24e9e8",
+    "dependencies": [
+      "_ZN14CCanAccord_Bnr10SetAdtDataEv",
+      "_ZN4CCan10SetCanTypeEj",
+      "_ZN4CCan13SetSubTypeMaxEj",
+      "_ZN4CCanC2Ev",
+      "_ZNK4CCan13GetCanSubTypeEv"
+    ],
+    "kuna_body_sha256": "a0276dcaa707fbf57956db97d45dcc539ecbbb426ab23d4c399e1a41bfa308bf",
+    "assembly_correction": null
+  },
+  {
+    "addr": "0x1b5d58",
+    "name": "CCanEhs3T3::CCanEhs3T3",
+    "symbols": [
+      "_ZN10CCanEhs3T3C1Ev",
+      "_ZN10CCanEhs3T3C2Ev"
+    ],
+    "source": "abi/profile_initializers.cpp",
+    "kind": "constructor",
+    "allocation": 3944,
+    "vtable": "0x24ed48",
+    "dependencies": [
+      "_ZN10CCanHanler10GetFsCanTpEv",
+      "_ZN4CCan10SetCanTypeEj",
+      "_ZN4CCanC2Ev"
+    ],
+    "kuna_body_sha256": "0d6eef6cd1425926ed2b26b3f3aa3a65d14744308df58eefb5cbb7d1fde55009",
+    "assembly_correction": null
+  },
+  {
+    "addr": "0x172ab0",
+    "name": "CCanFordRzc::InitAdt",
+    "symbols": [
+      "_ZN11CCanFordRzc7InitAdtEv"
+    ],
+    "source": "abi/profile_initializers.cpp",
+    "kind": "helper",
+    "allocation": null,
+    "vtable": null,
+    "dependencies": [
+      "_ZNK4CCan13GetCanSubTypeEv"
+    ],
+    "kuna_body_sha256": "0f79a69377c0886762b09e25cd36b74fed0c0ad9505d10f3dae6f616ffdf2012",
+    "assembly_correction": null
+  },
+  {
+    "addr": "0x18b686",
+    "name": "CCanCheryWc::AdtInit",
+    "symbols": [
+      "_ZN11CCanCheryWc7AdtInitEv"
+    ],
+    "source": "abi/profile_initializers.cpp",
+    "kind": "helper",
+    "allocation": null,
+    "vtable": null,
+    "dependencies": [
+      "_ZNK4CCan13GetCanSubTypeEv"
+    ],
+    "kuna_body_sha256": "d7419b3fe132e3b03b3d5fd43c29e665739bc7f70b19edfa5d07ce6721853e35",
+    "assembly_correction": null
+  },
+  {
+    "addr": "0x1b274a",
+    "name": "CCanAccord_Bnr::SetAdtData",
+    "symbols": [
+      "_ZN14CCanAccord_Bnr10SetAdtDataEv"
+    ],
+    "source": "abi/profile_initializers.cpp",
+    "kind": "helper",
+    "allocation": null,
+    "vtable": null,
+    "dependencies": [
+      "_ZNK4CCan13GetCanSubTypeEv"
+    ],
+    "kuna_body_sha256": "bd43397acef8b1cebec5a1a0d02d60db92b993d558185efdb6a8642df3e3ba3d",
+    "assembly_correction": null
+  },
+  {
+    "addr": "0x144b14",
+    "name": "CCanBMW_Mini::InvalidCarSrcMode",
+    "symbols": [
+      "_ZN12CCanBMW_Mini17InvalidCarSrcModeEv"
+    ],
+    "source": "abi/profile_initializers.cpp",
+    "kind": "helper",
+    "allocation": null,
+    "vtable": null,
+    "dependencies": [],
+    "kuna_body_sha256": "fcb262af996a494cfec6d4245816363085ba11db78e3c625c3e491b0291ca21d",
+    "assembly_correction": null
+  },
+  {
+    "addr": "0x129904",
+    "name": "CCanFord::InitAdt",
+    "symbols": [
+      "_ZN8CCanFord7InitAdtEv"
+    ],
+    "source": "abi/profile_initializers.cpp",
+    "kind": "helper",
+    "allocation": null,
+    "vtable": null,
+    "dependencies": [
+      "_ZNK4CCan13GetCanSubTypeEv"
+    ],
+    "kuna_body_sha256": "94596e6d35d1ae0432ad062b87e1b8b2cf11ea54021d4600c928ce2709c9793f",
+    "assembly_correction": null
+  },
+  {
+    "addr": "0x1299c0",
+    "name": "CCanFord::CCanFord",
+    "symbols": [
+      "_ZN8CCanFordC1Ev",
+      "_ZN8CCanFordC2Ev"
+    ],
+    "source": "abi/profile_initializers.cpp",
+    "kind": "constructor",
+    "allocation": 8872,
+    "vtable": "0x248a68",
+    "dependencies": [
+      "_ZN4CCan10SetCanTypeEj",
+      "_ZN4CCan13SetSubTypeMaxEj",
+      "_ZN4CCanC2Ev",
+      "_ZN8CCanFord7InitAdtEv",
+      "_ZNK4CCan13GetCanSubTypeEv"
+    ],
+    "kuna_body_sha256": "9656f35bb180c64d5c122cc3e0eb59c3076d8fc8398ebe4d03f7fa354ce1ed44",
+    "assembly_correction": null
+  },
+  {
+    "addr": "0xc9d98",
+    "name": "CCanVolkswagen::CCanVolkswagen",
+    "symbols": [
+      "_ZN14CCanVolkswagenC1Ev",
+      "_ZN14CCanVolkswagenC2Ev"
+    ],
+    "source": "abi/profile_initializers.cpp",
+    "kind": "constructor",
+    "allocation": 4256,
+    "vtable": "0x248648",
+    "dependencies": [
+      "_ZN10CCanHanler10GetFsCanTpEv",
+      "_ZN4CCan10SetCanTypeEj",
+      "_ZN4CCan13SetSubTypeMaxEj",
+      "_ZN4CCanC2Ev"
+    ],
+    "kuna_body_sha256": "3f0a3955aad31910a014d06f225f1fcadb343ad61db758d204c28c9e58c25ee4",
+    "assembly_correction": null
+  }
+]

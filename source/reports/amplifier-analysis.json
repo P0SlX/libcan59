@@ -1,0 +1,143 @@
+{
+  "functions": 30,
+  "types": {
+    "void*,unsigned char*": 16,
+    "void*,unsigned char,unsigned char": 9,
+    "void*,int,unsigned char": 2,
+    "void*,unsigned char,unsigned char,unsigned char,unsigned char,unsigned char,unsigned char,unsigned char,unsigned char": 2,
+    "void*": 1
+  },
+  "globals": {
+    "dat_252818": [
+      "0x163ca8",
+      "0x1daee8"
+    ]
+  },
+  "special": {
+    "code": [
+      "0x11ffe0",
+      "0x15c10a",
+      "0x163ca8",
+      "0x1659ee",
+      "0x1b8a78",
+      "0x1cbeaa",
+      "0x1cd654",
+      "0x1d9d1e",
+      "0x1daee8",
+      "0x1dd06a",
+      "0x1f857e"
+    ],
+    "._": [
+      "0x15c10a",
+      "0x1b8a78"
+    ],
+    "CONCAT": [
+      "0x15c10a",
+      "0x1b8a78"
+    ]
+  },
+  "dependencies": {
+    "_ZN11CCanHyundai5GetEQER9HyundaiEQ": {
+      "addr": "0x12a5a0",
+      "name": "CCanHyundai::GetEQ(HyundaiEQ&)",
+      "symbol": "_ZN11CCanHyundai5GetEQER9HyundaiEQ",
+      "types": [
+        "void*",
+        "void*"
+      ],
+      "return": "unsigned int",
+      "member": true,
+      "inferred_kuna_return": "unsigned int"
+    },
+    "_ZN11CCanHyundai6SendEQEih": {
+      "addr": "0x12a5b0",
+      "name": "CCanHyundai::SendEQ(int, unsigned char)",
+      "symbol": "_ZN11CCanHyundai6SendEQEih",
+      "types": [
+        "void*",
+        "int",
+        "unsigned char"
+      ],
+      "return": "unsigned int",
+      "member": true,
+      "inferred_kuna_return": "unsigned long long"
+    },
+    "_ZN12CCanChrysler9AmpScrSetEhh": {
+      "addr": "0x12bc3c",
+      "name": "CCanChrysler::AmpScrSet(unsigned char, unsigned char)",
+      "symbol": "_ZN12CCanChrysler9AmpScrSetEhh",
+      "types": [
+        "void*",
+        "unsigned char",
+        "unsigned char"
+      ],
+      "return": "void",
+      "member": true,
+      "inferred_kuna_return": "void"
+    },
+    "_ZN14CCanHyundaiXbs5GetEQER9HyundaiEQ": {
+      "addr": "0x16c458",
+      "name": "CCanHyundaiXbs::GetEQ(HyundaiEQ&)",
+      "symbol": "_ZN14CCanHyundaiXbs5GetEQER9HyundaiEQ",
+      "types": [
+        "void*",
+        "void*"
+      ],
+      "return": "unsigned int",
+      "member": true,
+      "inferred_kuna_return": "unsigned int"
+    },
+    "_Z12GetTickCountv": {
+      "addr": "0xc8034",
+      "name": "GetTickCount()",
+      "symbol": "_Z12GetTickCountv",
+      "types": [],
+      "return": "unsigned int",
+      "member": false,
+      "inferred_kuna_return": "int4"
+    },
+    "_ZN11CCanBydS6Sr6AmpSetEhh": {
+      "addr": "0x194bf2",
+      "name": "CCanBydS6Sr::AmpSet(unsigned char, unsigned char)",
+      "symbol": "_ZN11CCanBydS6Sr6AmpSetEhh",
+      "types": [
+        "void*",
+        "unsigned char",
+        "unsigned char"
+      ],
+      "return": "void",
+      "member": true,
+      "inferred_kuna_return": "void"
+    },
+    "_ZN4CCan7GotoWinEi": {
+      "addr": "0xc48d0",
+      "name": "CCan::GotoWin(int)",
+      "symbol": "_ZN4CCan7GotoWinEi",
+      "types": [
+        "void*",
+        "int"
+      ],
+      "return": "unsigned int",
+      "member": true,
+      "inferred_kuna_return": "unsigned int"
+    },
+    "_Z5Sleepi": {
+      "addr": "0xc8ca8",
+      "name": "Sleep(int)",
+      "symbol": "_Z5Sleepi",
+      "types": [
+        "int"
+      ],
+      "return": "unsigned int",
+      "member": false,
+      "inferred_kuna_return": "cxa_finalize(void)"
+    }
+  },
+  "reconstruction_notes": [
+    "Original Thumb symbols and ARM32 argument widths are retained; two AmpSet routines accept eight byte arguments, including arguments passed on the stack.",
+    "CCanChrOthXbs::AmpSet assembles a seven-byte payload using the original cached values and selected overrides. Partial-word concatenation and scratch storage preserve those bytes.",
+    "Both Hyundai GetEQ helpers write only bytes 1 through 5. SendEQ scratch retains the original saved argument bytes, including the self pointer byte used by the Xbs comparison.",
+    "Hyundai SendEQ returns R0 as a 32-bit value; the untyped decompiler 64-bit return inference is not treated as evidence for a 64-bit interface.",
+    "The only recovered global reference in this module is the stack guard. Timing, UI transitions and virtual transmission are external boundaries; the differential fixture executes the reconstructed Sleep, GetEQ and native amplifier helpers."
+  ]
+}

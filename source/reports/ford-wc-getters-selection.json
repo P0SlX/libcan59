@@ -1,0 +1,42 @@
+[
+  {
+    "index": "908",
+    "table_vma": "0x255a94",
+    "name": "FordWcGetSyncText",
+    "signature": "(Lcom/lgb/canmodule/CanDataInfo$FordWcSyncText;I)V",
+    "pointer": "0xf2885",
+    "addr": "0xf2884",
+    "thumb": "True",
+    "symbols": "FordWcGetSyncText"
+  },
+  {
+    "index": "913",
+    "table_vma": "0x255ad0",
+    "name": "FordWcGetLightSet",
+    "signature": "(Lcom/lgb/canmodule/CanDataInfo$FordWcLightSet;)V",
+    "pointer": "0xf2b25",
+    "addr": "0xf2b24",
+    "thumb": "True",
+    "symbols": "FordWcGetLightSet"
+  },
+  {
+    "index": "917",
+    "table_vma": "0x255b00",
+    "name": "FordWcGetCarID",
+    "signature": "(Lcom/lgb/canmodule/CanDataInfo$FordWcCarID;)V",
+    "pointer": "0xf2d7d",
+    "addr": "0xf2d7c",
+    "thumb": "True",
+    "symbols": "FordWcGetCarID"
+  },
+  {
+    "index": "924",
+    "table_vma": "0x255b54",
+    "name": "FordWcGetAcSet",
+    "signature": "(Lcom/lgb/canmodule/CanDataInfo$FordWcCAcSet;)V",
+    "pointer": "0xf3215",
+    "addr": "0xf3214",
+    "thumb": "True",
+    "symbols": "FordWcGetAcSet"
+  }
+]

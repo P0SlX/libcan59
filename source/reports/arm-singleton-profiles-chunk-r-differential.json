@@ -1,0 +1,30 @@
+{
+  "executed_test": "tools/test_singleton_profiles_chunk_r_arm.py",
+  "functions": 24,
+  "selected_functions": 24,
+  "shard_count": 1,
+  "shard_index": 0,
+  "trials_per_function": 65536,
+  "start_case": 0,
+  "debug_address": null,
+  "repeats": 3,
+  "comparisons": 4718592,
+  "returncode": 0,
+  "stdout": "PASS: 24 chunk R exports match original ARM\n",
+  "stderr": "",
+  "source_sha256": {
+    "../libcan59.so": "2b2b7f57833299ce909706a4e23549bcfe0f1d106ef3204243a0fc4098e45a84",
+    "../reverse-engineering/recovered/index.json": "7852b78f9e76af7d9d7b2dcdf6b82eb92a8d782e9da8106342f30c7caeda02ac",
+    "../reverse-engineering/scripts/inventory.py": "3e0d6f0f5af8b921d15ee902aed0e13ceb7c4ff3965ee3f6407729552b6c0240",
+    "abi/singleton_profiles_chunk_r.cpp": "97a1f405f3517957d4c01a73f60795a41d9deef83185f0b63b37dca73d3041bc",
+    "include/can59/abi/CJNIHandler.hpp": "5c9b6bb321f2d66baffd604324d84762da9e855e93782413e56639defcded60a",
+    "include/can59/abi/JniGetters.hpp": "d81b0f2ba63013e3c6622797d73fe091b9dd74b6717e8d16e1d1f0f3daf8ffec",
+    "include/can59/abi/SingletonProfilesChunkR.hpp": "eedc2411d8a56093535d3c94981d5828c83f77c33f2c2709aa370ea71d7b8100",
+    "reports/singleton-profiles-chunk-r.json": "20eca9b611e8f25f5c54c54f961a54a24d4e0cdaa35a6cd7eaa1ae5e8d9dd2aa",
+    "tests/support/legacy_symbols.hpp": "122fbb4a0acb8908e20ddf59b02134c6052b84bb9962091f1faf5e5e34926f76",
+    "tools/test_provenance.py": "a3f50e9681685ddcbec00b70afe27d0838b5a59346caf37f287c621e5e9a9ebb",
+    "tools/test_singleton_profiles_chunk_r_arm.py": "b712d72ab1f662b836cf96d740b79275804f914312f2e15d2eba4f446617f711",
+    "tools/toolchain.py": "ea525fa4ab4b06c3fc3c2c41c3f3ca70de20e403104288cc658a43c309c50120"
+  },
+  "scope": "24 global chunk R exports; objects, JNI calls, exact fields and arrays, CAN handler, globals, resets, external command arguments."
+}

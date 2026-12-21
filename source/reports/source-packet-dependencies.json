@@ -1,0 +1,199 @@
+{
+  "0xc8b14": {
+    "addr": "0xc8b14",
+    "name": "Can_GetVol()",
+    "symbol": "_Z10Can_GetVolv",
+    "types": [],
+    "return": "unsigned int",
+    "member": false,
+    "inferred_kuna_return": "unsigned int"
+  },
+  "0xc8058": {
+    "addr": "0xc8058",
+    "name": "GetLocalTime(_SYSTEMTIME*)",
+    "symbol": "_Z12GetLocalTimeP11_SYSTEMTIME",
+    "types": [
+      "void*"
+    ],
+    "return": "void",
+    "member": false,
+    "inferred_kuna_return": "void"
+  },
+  "0xc8034": {
+    "addr": "0xc8034",
+    "name": "GetTickCount()",
+    "symbol": "_Z12GetTickCountv",
+    "types": [],
+    "return": "unsigned int",
+    "member": false,
+    "inferred_kuna_return": "int4"
+  },
+  "0xc8418": {
+    "addr": "0xc8418",
+    "name": "Can_GetBtInfo(CanBTInfo&)",
+    "symbol": "_Z13Can_GetBtInfoR9CanBTInfo",
+    "types": [
+      "void*"
+    ],
+    "return": "unsigned int",
+    "member": false,
+    "inferred_kuna_return": "unsigned int"
+  },
+  "0xc8b08": {
+    "addr": "0xc8b08",
+    "name": "Can_GetUIMode()",
+    "symbol": "_Z13Can_GetUIModev",
+    "types": [],
+    "return": "unsigned int",
+    "member": false,
+    "inferred_kuna_return": "unsigned int"
+  },
+  "0xc8be0": {
+    "addr": "0xc8be0",
+    "name": "Can_IsCamMode()",
+    "symbol": "_Z13Can_IsCamModev",
+    "types": [],
+    "return": "unsigned int",
+    "member": false,
+    "inferred_kuna_return": "unsigned int"
+  },
+  "0xc8b2c": {
+    "addr": "0xc8b2c",
+    "name": "Gan_IsVolMute()",
+    "symbol": "_Z13Gan_IsVolMutev",
+    "types": [],
+    "return": "unsigned int",
+    "member": false,
+    "inferred_kuna_return": "unsigned int"
+  },
+  "0xc86bc": {
+    "addr": "0xc86bc",
+    "name": "Can_GetMediaInfo(Can_MediaInfo&)",
+    "symbol": "_Z16Can_GetMediaInfoR13Can_MediaInfo",
+    "types": [
+      "void*"
+    ],
+    "return": "unsigned int",
+    "member": false,
+    "inferred_kuna_return": "unsigned int"
+  },
+  "0xc8bf8": {
+    "addr": "0xc8bf8",
+    "name": "Can_IsAvmCamMode()",
+    "symbol": "_Z16Can_IsAvmCamModev",
+    "types": [],
+    "return": "unsigned int",
+    "member": false,
+    "inferred_kuna_return": "unsigned int"
+  },
+  "0x1997e4": {
+    "addr": "0x1997e4",
+    "name": "CCanGM_Rzc::SendHostInfo()",
+    "symbol": "_ZN10CCanGM_Rzc12SendHostInfoEv",
+    "types": [
+      "void*"
+    ],
+    "return": "unsigned int",
+    "member": true,
+    "inferred_kuna_return": "unsigned int"
+  },
+  "0x197f90": {
+    "addr": "0x197f90",
+    "name": "CCanGM_Rzc::DealInfoRzcUser()",
+    "symbol": "_ZN10CCanGM_Rzc15DealInfoRzcUserEv",
+    "types": [
+      "void*"
+    ],
+    "return": "void",
+    "member": true,
+    "inferred_kuna_return": "void"
+  },
+  "0x199794": {
+    "addr": "0x199794",
+    "name": "CCanGM_Rzc::SendTime()",
+    "symbol": "_ZN10CCanGM_Rzc8SendTimeEv",
+    "types": [
+      "void*"
+    ],
+    "return": "void",
+    "member": true,
+    "inferred_kuna_return": "void"
+  },
+  "0x1f2adc": {
+    "addr": "0x1f2adc",
+    "name": "CCanToyotaTs::SendPhoneNo()",
+    "symbol": "_ZN12CCanToyotaTs11SendPhoneNoEv",
+    "types": [
+      "void*"
+    ],
+    "return": "void",
+    "member": true,
+    "inferred_kuna_return": "void"
+  },
+  "0x1f2b4c": {
+    "addr": "0x1f2b4c",
+    "name": "CCanToyotaTs::SendPhoneName()",
+    "symbol": "_ZN12CCanToyotaTs13SendPhoneNameEv",
+    "types": [
+      "void*"
+    ],
+    "return": "void",
+    "member": true,
+    "inferred_kuna_return": "void"
+  },
+  "0xc4fbe": {
+    "addr": "0xc4fbe",
+    "name": "CCan::GetMediaInfo()",
+    "symbol": "_ZN4CCan12GetMediaInfoEv",
+    "types": [
+      "void*"
+    ],
+    "return": "unsigned int",
+    "member": true,
+    "inferred_kuna_return": "unsigned int"
+  },
+  "0xc4fb4": {
+    "addr": "0xc4fb4",
+    "name": "CCan::GetRadioInfo()",
+    "symbol": "_ZN4CCan12GetRadioInfoEv",
+    "types": [
+      "void*"
+    ],
+    "return": "void",
+    "member": true,
+    "inferred_kuna_return": "void"
+  },
+  "0xc4faa": {
+    "addr": "0xc4faa",
+    "name": "CCan::GetMediaStatus()",
+    "symbol": "_ZN4CCan14GetMediaStatusEv",
+    "types": [
+      "void*"
+    ],
+    "return": "void",
+    "member": true,
+    "inferred_kuna_return": "void"
+  },
+  "0xc4f9c": {
+    "addr": "0xc4f9c",
+    "name": "CCan::GetBtInfo()",
+    "symbol": "_ZN4CCan9GetBtInfoEv",
+    "types": [
+      "void*"
+    ],
+    "return": "unsigned int",
+    "member": true,
+    "inferred_kuna_return": "unsigned int"
+  },
+  "0x130f9c": {
+    "addr": "0x130f9c",
+    "name": "CCanMG_GS::DealCarType()",
+    "symbol": "_ZN9CCanMG_GS11DealCarTypeEv",
+    "types": [
+      "void*"
+    ],
+    "return": "void",
+    "member": true,
+    "inferred_kuna_return": "void"
+  }
+}

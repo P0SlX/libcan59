@@ -1,0 +1,38 @@
+{
+  "reference_sha256": "2b2b7f57833299ce909706a4e23549bcfe0f1d106ef3204243a0fc4098e45a84",
+  "scope": "Defined behavior of ID3 formatting and state updates, with original dependency boundaries. No universal-equivalence claim.",
+  "limitations": [
+    {
+      "function": "CCanHondaWc::SendID3Info",
+      "issue": "Mode-exit packet has three bytes with no original initialization.",
+      "reconstruction": "Scratch padding is initialized to zero. The test normalizes only the three indeterminate bytes; all other bytes and state remain compared.",
+      "evidence": "evidence/id3-senders.asm",
+      "original_addresses": [
+        "0x17d1f4",
+        "0x17d1fe",
+        "0x17d20c",
+        "0x17d220",
+        "0x17d234",
+        "0x17d248"
+      ]
+    },
+    {
+      "function": "CCanChrOthRZ::SendID3 and SendID3Info",
+      "issue": "The original conversion scratch area is finite.",
+      "test_domain": "Text input is bounded so conversion remains inside the scratch area. Original overflow fault behavior is not validated or claimed."
+    }
+  ],
+  "external_boundaries": [
+    "media acquisition",
+    "UI mode",
+    "clock",
+    "subtype getter",
+    "Bluetooth acquisition",
+    "Accord radio control"
+  ],
+  "actual_internal_dependencies": [
+    "all 38 SendID3 methods in this lot",
+    "four text helpers",
+    "Sleep with a recording usleep boundary"
+  ]
+}

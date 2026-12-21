@@ -1,0 +1,30 @@
+[
+  {
+    "index": "116",
+    "table_vma": "0x253574",
+    "name": "GMOnStarDial",
+    "signature": "(Ljava/lang/String;)V",
+    "pointer": "0xd3965",
+    "addr": "0xd3964",
+    "thumb": "True",
+    "symbols": "GMOnStarDial",
+    "return": "void",
+    "arguments": [
+      {
+        "type": "void*",
+        "jni_type": "jobject",
+        "name": "arg0",
+        "signature": "Ljava/lang/String;"
+      }
+    ],
+    "source": "abi/gm_onstar_jni.cpp",
+    "returncode": 0,
+    "error": null,
+    "output": "evidence/typed-gm-onstar-jni/d3964.c",
+    "assertions": "evidence/typed-gm-onstar-jni/batch.assertions",
+    "assertions_sha256": "7cf0bd77e5a72ec5e4306a4aa0e18b9ad141f310460b2587f938ad485a56c9d4",
+    "output_sha256": "af65019875a3f337ab5c69dd9e60f5a178be02d5c3ea750780615c6a31be920d",
+    "json_output": "evidence/typed-gm-onstar-jni/batch.json",
+    "json_sha256": "9588731dc038fe3b0637b52d145a2425547fca8bb15679f90588ffc0e26ea9fa"
+  }
+]

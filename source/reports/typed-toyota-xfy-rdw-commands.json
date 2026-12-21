@@ -1,0 +1,38 @@
+[
+  {
+    "addr": "0x10e2d0",
+    "name": "ToyotaXfyAirCmd",
+    "signature": "(IIII)V",
+    "arguments": [
+      {
+        "jni_type": "jint",
+        "type": "int",
+        "name": "arg0"
+      },
+      {
+        "jni_type": "jint",
+        "type": "int",
+        "name": "arg1"
+      },
+      {
+        "jni_type": "jint",
+        "type": "int",
+        "name": "arg2"
+      },
+      {
+        "jni_type": "jint",
+        "type": "int",
+        "name": "arg3"
+      }
+    ],
+    "return": "void",
+    "source": "abi/toyota_xfy_rdw_commands.cpp",
+    "returncode": 0,
+    "output": "evidence/typed-toyota-xfy-rdw-commands/10e2d0.c",
+    "output_sha256": "87e21f6dd752d733bba894a174ae26dfafdadedf17c449c2a54302481f631ace",
+    "assertions": "evidence/typed-toyota-xfy-rdw-commands/batch.assertions",
+    "assertions_sha256": "6d9958914b43d1f89d15d1a8b4fd455f4f6bf3cb6ba87adc08b5e7562d3d0227",
+    "json_output": "evidence/typed-toyota-xfy-rdw-commands/batch.json",
+    "json_sha256": "04309fffedfae13d7818dc1e215a22cc10a23c5a1174f2bfdf0de20296799f52"
+  }
+]

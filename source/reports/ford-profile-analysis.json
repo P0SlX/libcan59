@@ -1,0 +1,115 @@
+{
+  "module": "Ford native profile and complete Ford JNI readers, including SYNC menu helpers",
+  "sources": [
+    "abi/ford_profile.cpp",
+    "abi/ford_getters.cpp"
+  ],
+  "new_native_methods": 18,
+  "new_internal_comparator": 1,
+  "new_jni_exports": 15,
+  "new_internal_jni_helpers": 2,
+  "class_inventory": {
+    "class": "CCanFord",
+    "addresses": 45,
+    "symbols_including_aliases": 47
+  },
+  "Ford_JNI_exports": 19,
+  "factory": [
+    {
+      "class": "CCanFord",
+      "types": [
+        13,
+        226
+      ],
+      "allocation": 8872,
+      "cache": "0x25aeb8"
+    },
+    {
+      "class": "CCanFordRzc",
+      "types": [
+        146
+      ],
+      "allocation": 13320,
+      "cache": "0x25b024"
+    },
+    {
+      "class": "CCanFordRp3Xp",
+      "types": [
+        374
+      ],
+      "allocation": 4656,
+      "cache": "0x25b2d8"
+    },
+    {
+      "class": "CCanFordMustangLz",
+      "types": [
+        401
+      ],
+      "allocation": 6760,
+      "cache": "0x25b33c"
+    }
+  ],
+  "factory_proof": [
+    "reports/factory.json",
+    "abi/startup.cpp"
+  ],
+  "evidence": [
+    "../reverse-engineering/evidence/ford-profile.asm",
+    "../reverse-engineering/evidence/typed-ford-profile/batch.json",
+    "../reverse-engineering/evidence/ford-getters.asm",
+    "../reverse-engineering/evidence/typed-ford-getters/batch.json"
+  ],
+  "native_contracts": {
+    "SendLightSta": "Two-byte payload [0xa2,(argument&1)*6], compared with and saved to0x228c before command0xc6. Exact initialized local buffer.",
+    "SendSycnSrc": "GetTickCount returns64 bits; compare only low32 against previous0x22a4+1000 with unsigned wrap. Radio mode1 maps bands0/1/4/5 to1/2/3/4, other bands0. Signed modes2..5 map0; other signed modes5. Send0xc6,0xb0,value through virtual slot0x34.",
+    "SendRearSrc": "Clear256 bytes at0xa1c. Mode1 radio,2 media,17 inactive and other modes have distinct source byte pairs. Actual radio/media getter bodies run; only defined media fields enter second payload. Send0xc0 length2, call UIMode again, reload virtual table, then0xc2 length4 for mode1 or0xc3 length6 for others.",
+    "DealActivePark": "Flags0x16e0/0x16e4; values packet0&1 and packet1. Compare previous bytes0x22a0/0x22a1 and call GotoWin0x43 only on change.",
+    "DealSyncMenuItem": "If reset flag0x2234 is nonzero, clear18 item updateOnce words with visible loop index0xb20 left18. Accept selectors1..18 and external header byte2>=4 through pointer0x20d0. Item stride88 at0xf70. Clear64-byte text atrecord+24, copy at most48 bytes from packet+4 into record+26, count nonzero16-bit units until cleared terminator. Log index and count, then reload selected byte0xbcc and write byte length=count*2 atrecord+24.",
+    "DealSyncMediaInfo": "Flags0xf34 then0xf30; three input bytes stored as words0xf38/0xf3c/0xf40; low32 tick at0xf44.",
+    "DealSyncPhoneInfo": "Flags0xf18/0xf1c; ignore input byte0, store packet1/2 at0xf24/0xf28 and low32 tick0xf2c.",
+    "DealSyncCtl": "Selectors0x10/0x11 map direct keys;0x12 sends ARM command1 with LE16 byte1/2;0x20 switches radio key0x10016 when UIMode!=1 then reloads input for ARM command2;0x22/0x23 accept preset1..6. Preserve calls and post-callback input reload.",
+    "DealSyncSrtUp/Dn/Short": "Flags precede clearing32 bytes at0x15b4/0x15dc/0x1604 and fixed copies20/20/5. Remaining zero storage terminates the text.",
+    "DealSyncStatus": "Eleven-word record0x1624. Save packet+1 pointer0x918; decode status, bit flags and packed signal/battery. Conditional callback0x41 observes newly decoded record and old snapshot. Copy record to0x2238 after callback, so callback changes are retained. If0x222c==1, set2 and refresh low32 tick0x2230.",
+    "DealOtherAC": "Original signed receive-length gate>=6 and nonzero0x2294; valid input provides8 bytes. Clear344-byte climate record, preserve per-byte decode/write ordering and normalization masks. Subtype6 produces20-byte rearAC record0x16f0. Signed byte5 external temperature -40..86 maps to tenths, other values -1000; then input byte5 cleared. Actual OtherTemp2Str for left/right runs with captured bits6/3 of packet4; final UI event requires power and a changed normalized8-byte snapshot0x2276, followed by the original second subtype check.",
+    "IsWarnValid": "Signed integer index with unsigned bounds:1..127 only.15..22 use signed-byte table0x241b50;76..79 invalid;80..127 use table0x241b20. Total83 valid identifiers.",
+    "WarningComparator0x128868": "Compare priority descending; equal priority compares identifier ascending. Explicit32-bit wrapping subtraction preserves ARM result for signed-edge direct tests. Embedded priorities are original128 bytes from0x241b58.",
+    "DealWarn": "Signed receive length>16 returns; negative length clears record and publishes an empty result. Otherwise scan available byte bits, use actual IsWarnValid, append identifier/priority8-byte records, call libc qsort with reconstructed comparator. Copy all128 priority entries to0x1bc8 and identifiers to0x1dc8, then GotoWin0x42.",
+    "DealVedioData": "Flags0x20c0/0x20c4 and packet0&1 at0x20c8. Compare shared BSS byte0x25adca, save change before invoking callback0xd9. Callback must be installed on change, matching original contract.",
+    "DealEPS_Bnr": "Only subtype13. Set validity byte0x441, low32 tick0x448, copy signed16 input, clamp\u00b14768 and scale integer(value*1080)/4768 with truncation toward zero. Storehalfword0x442; update previous0x444 and changed byte0x440 only if different.",
+    "DealSyncAudioReq": "Flags0x1650/0x1654, transient word0x1668 and status0x1658. Capture SYNC status in byte0x2264 for status1 and factory226/status3. Mode12 mutes and starts timing, status2 conditionally sends callback0x40 then clears saved byte. Status1/4 callback0x30 observes transient state. Clear transient and execute actual SendCmd0x83, yielding0xc6/0xa1/0x83."
+  },
+  "jni_contracts": {
+    "priority": "Most SYNC getters prefer Ford0x25aeb8, FordRzc0x25b024, then Mustang0x25b33c. Park/front-radar/language/settings insert Rp3Xp0x25b2d8 before Mustang with different record offsets. Rear-radar/rearAC/adaptation use Ford/Rzc only. CarSet uses Ford then Rp3Xp. Video uses Ford only. Readers retain the selected pointer during JNI callbacks.",
+    "FordGetSyncCnUI": "Phone/media/menu/window are distinct Java object arguments; the last two are stacked in ARM32. Each record checks its original update flag and InitDataClass success. Phone/media/menu release the shared handler after clearing update. Window exports update fields then traverses NormalItem5, DialogItem5, NormalSoftKey4, DialogSoftKey4 in this order. JNI table is reloaded on each operation; each item local reference is deleted. Retain original window class and array references/lifetimes.",
+    "Internal0xcaae0": "Guarded menu-item writer: dereference valid record first, skip if first word zero or Java destination null, otherwise call0xcaa0c. This is a native helper, not an additional JNI registration.",
+    "Internal0xcaa0c": "Unguarded writer constructs a local0x52c CJNIHandler. InitDataClass result is intentionally ignored; publish six scalar fields and exactly64 text bytes, release handler, clear record+4, then destruct handler. This is a native helper, not an additional JNI registration.",
+    "FordGetSyncUsUI": "Three distinct Java destinations receive update fields and NUL-terminated text from fixed32-byte records. Each InitDataClass return controls its own block. Preserve initial selected native pointer across all three blocks.",
+    "other_getters": "Status, request, version, park, radar, language, rearAC, settings and adaptation use original field names, order and update gates. CarSet and video intentionally ignore InitDataClass result, unlike gated getters. Original typo FordReadAC/FordVedioData is preserved for Java class lookup."
+  },
+  "validation": {
+    "native": {
+      "report": "reports/arm-ford-profile-differential.json",
+      "comparisons": 4202496,
+      "scope": "Nineteen Ford functions including internal warning comparator. Complete 16-bit EPS input and selector/payload pairs, bounded 18-item menu text records, warning bit masks and length gates, tick rollover, negative/UI mode edges, full state, input and shared video BSS. Exact ordered callback/log/virtual-output/formatting traces and reentrant state changes. Actual GetRadioInfo, GetMediaInfo, OtherTemp2Str, SendCmd, IsWarnValid and warning comparator. External UI/time/subtype/formatting/qsort boundaries recorded; qsort calls each actual comparator, formatting records exact integer/IEEE754 varargs and writes bounded markers. No VM or hardware."
+    },
+    "jni": {
+      "report": "reports/arm-ford-getters-differential.json",
+      "comparisons": 835584,
+      "scope": "Fifteen Ford JNI exports plus guarded and unguarded menu-item writers. Four original cache slots and all present/absent priority combinations, paired16-KiB banks, scalar/array/string field order, callback state changes/cache swaps/JNI table swaps and update clears over three calls. Full Chinese SYNC traversal5+5+4+4 with distinct JNI destinations, field/array/reference operations, null elements, exact64-byte item text and local-handler release timing. Three US SYNC texts are NUL-terminated within their32-byte records. InitDataClass returns0/1/-1/2, including ignored return on the item writer and car getters. JNI is recorded, no VM or hardware."
+    },
+    "pipelines": {
+      "report": "reports/arm-ford-profile-integrated-differential.json",
+      "comparisons": 1966080,
+      "scope": "Ten actual Ford decoder-to-JNI pipelines: Chinese SYNC menu/media/phone to full18-item traversal, three US SYNC strings, active park, SYNC status, shared video state and warning sorting to two128-element arrays. All65536 byte-pair cases with three repeats, bounded menu/text/warning buffers, shared cache swaps, callback state changes and JNI table swaps. Decoder functions, warning comparator and guarded/unguarded JNI item writers all execute on each side. Factory types13/226, allocation8872, cache0x25aeb8 verified. External UI/time/log/qsort and JNI are recorded; no VM or hardware."
+    }
+  },
+  "limitations": [
+    "Finite differential comparisons do not prove universal equivalence.",
+    "Fixtures use16-KiB backing states and bounded packet buffers; factory allocation remains8872 bytes for CCanFord. Libc copy ranges do not overlap; packet aliases are exercised only within bounded scalar records.",
+    "Menu header pointer is valid; copy length<=48 and cleared64-byte record ensure an in-record terminator. Log callback selector mutation stays within18 records.",
+    "Warning sorting calls each side actual comparator at the libc boundary. Production delegates qsort to Android libc; test fixture uses deterministic insertion sorting. Warning entries have distinct identifiers, so the comparator gives a complete order.",
+    "Actual temperature conversion body executes, but sprintf is represented by bounded writes and exact format/integer/IEEE754 argument recordings; decimal-formatting implementation itself is outside this fixture.",
+    "JNI field/array/string/reference operations are recorded; Java VM, real display and vehicle/CAN hardware are not executed.",
+    "All CCanFord symbols and listed Ford JNI exports being present does not establish complete replacement-library linking or validate every other Ford-derived native profile."
+  ]
+}

@@ -1,0 +1,71 @@
+{
+  "globals": 4,
+  "bytes": 4,
+  "resolved_accesses": {
+    "0x25bd8e": [
+      {
+        "function": "0x17a064",
+        "instruction": "0x17a09a",
+        "operation": "ldrb",
+        "width": 1,
+        "text": "17a09a: 7898         \tldrb\tr0, [r3, #0x2]"
+      },
+      {
+        "function": "0x17a064",
+        "instruction": "0x17a0a0",
+        "operation": "strb",
+        "width": 1,
+        "text": "17a0a0: 7099         \tstrb\tr1, [r3, #0x2]"
+      }
+    ],
+    "0x25bdc8": [
+      {
+        "function": "0x18006c",
+        "instruction": "0x180084",
+        "operation": "ldrb",
+        "width": 1,
+        "text": "180084: 7a19         \tldrb\tr1, [r3, #0x8]"
+      },
+      {
+        "function": "0x18006c",
+        "instruction": "0x18009a",
+        "operation": "strb",
+        "width": 1,
+        "text": "18009a: 721c         \tstrb\tr4, [r3, #0x8]"
+      }
+    ],
+    "0x25bdc9": [
+      {
+        "function": "0x18006c",
+        "instruction": "0x18008e",
+        "operation": "ldrb",
+        "width": 1,
+        "text": "18008e: 7a5b         \tldrb\tr3, [r3, #0x9]"
+      },
+      {
+        "function": "0x18006c",
+        "instruction": "0x18009c",
+        "operation": "strb",
+        "width": 1,
+        "text": "18009c: 725a         \tstrb\tr2, [r3, #0x9]"
+      }
+    ],
+    "0x25be84": [
+      {
+        "function": "0x18f1d0",
+        "instruction": "0x18f1e0",
+        "operation": "ldrb",
+        "width": 1,
+        "text": "18f1e0: 7911         \tldrb\tr1, [r2, #0x4]"
+      },
+      {
+        "function": "0x18f1d0",
+        "instruction": "0x18f1ea",
+        "operation": "strb",
+        "width": 1,
+        "text": "18f1ea: 7113         \tstrb\tr3, [r2, #0x4]"
+      }
+    ]
+  },
+  "scope": "Original PC-relative load/store width evidence in selected function bodies; concrete references, not a whole-program alias analysis."
+}

@@ -1,0 +1,41 @@
+{
+  "function": "CCanHondaOldSys::SendSourceInfo",
+  "addr": "0x120a14",
+  "source": "abi/media_state.cpp",
+  "evidence": "../reverse-engineering/evidence/honda-oldsys-ipod.asm",
+  "finding": "The mode-9 branch reads shared local stack bytes after calling the real Can_GetIpodInfo. That getter does not write its argument.",
+  "instructions": [
+    {
+      "addr": "0x120a18",
+      "effect": "Allocate 24 stack bytes without initialization."
+    },
+    {
+      "addr": "0x120a2c",
+      "effect": "Read the per-profile last-time counter at self+0xf68."
+    },
+    {
+      "addr": "0x120a3e",
+      "effect": "Skip GetLocalTime when current tick is at most last-time+1000, using unsigned comparison and addition."
+    },
+    {
+      "addr": "0x120a44",
+      "effect": "The taken update branch passes SP+8 to GetLocalTime, which initializes 16 bytes."
+    },
+    {
+      "addr": "0x120c70",
+      "effect": "Mode 9 passes the same SP+8 local buffer to Can_GetIpodInfo."
+    },
+    {
+      "addr": "0xc8900",
+      "effect": "Can_GetIpodInfo consists of MOVS R0,#1; BX LR and does not write memory."
+    },
+    {
+      "addr": "0x120c82",
+      "effect": "Read the 16-bit field at SP+8, then SP+10 and the 32-bit fields at SP+12/SP+16."
+    }
+  ],
+  "defined_test_domain": "The full media integration opens the time gate for Honda mode 9 on each repeat. Original and reconstructed GetLocalTime initialize the shared buffer, and original and reconstructed Can_GetIpodInfo leave those bytes unchanged.",
+  "excluded_domain": "Mode 9 with no initialization of the local buffer in that invocation may depend on unspecified incoming stack contents. Its byte-for-byte equivalence is not established.",
+  "component_test_limit": "test_media_state_arm.py supplies synthetic iPod values through a recording dependency to exercise caller arithmetic. This is only a component test; it does not demonstrate that the original iPod getter supplies data.",
+  "reconstruction_policy": "Keep the original no-write getter and local-buffer behavior. Do not invent zeroed iPod data, a hardware/JNI read, or a fallback return. Full drop-in equivalence remains unproven."
+}

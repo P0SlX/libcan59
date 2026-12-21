@@ -1,0 +1,28 @@
+{
+  "functions": 18,
+  "cases_per_function": 73728,
+  "repeats": 3,
+  "start_case": 0,
+  "debug_address": null,
+  "comparisons": 3981312,
+  "returncode": 0,
+  "stdout": "PASS: eighteen Ford Rzc native methods, SYNC, host source/lists, charge, full command bytes and complete memory match original ARM\n",
+  "stderr": "",
+  "source_sha256": {
+    "../libcan59.so": "2b2b7f57833299ce909706a4e23549bcfe0f1d106ef3204243a0fc4098e45a84",
+    "../reverse-engineering/recovered/index.json": "7852b78f9e76af7d9d7b2dcdf6b82eb92a8d782e9da8106342f30c7caeda02ac",
+    "../reverse-engineering/scripts/inventory.py": "3e0d6f0f5af8b921d15ee902aed0e13ceb7c4ff3965ee3f6407729552b6c0240",
+    "abi/bcd_converters.cpp": "903fce894d84247a35f5cc0e1ce45ba8afc465e2ebe398f6b0b3f21b54890b79",
+    "abi/ford_rzc_profile.cpp": "c336f2ad46a30b15c29aa8b2a59b627242288622c651bb5691274aaa1321b444",
+    "abi/native_commands.cpp": "c52d7479a460abd1330a9f73d64aedb9e425c69064dbf5899ae081fb1e7cd468",
+    "include/can59/abi/BcdConverters.hpp": "aa6863aee31268239817a9e78ba2492649e485bb5528341dacb93d7347b9c602",
+    "include/can59/abi/FordRzcProfile.hpp": "7e85d1c45733616b5f415a16dfbd27d647c9e93b90fd3d0125d23da54879495a",
+    "include/can59/abi/MediaBridge.hpp": "24f9a2f5b43a84d9626ee2aeb2807d92ed6b8119832dda477e0f97ce75fc86a6",
+    "reports/ford-rzc-profile.json": "302337505a472617d1ac044653d7b6914d10d374c0a0c44eed651c1268233f6c",
+    "tests/support/legacy_symbols.hpp": "122fbb4a0acb8908e20ddf59b02134c6052b84bb9962091f1faf5e5e34926f76",
+    "tools/test_ford_rzc_profile_arm.py": "d0e77f9678e9e12c2c11c804142249be255348e7aba128185dfef26cb07df326",
+    "tools/test_provenance.py": "a3f50e9681685ddcbec00b70afe27d0838b5a59346caf37f287c621e5e9a9ebb",
+    "tools/toolchain.py": "ea525fa4ab4b06c3fc3c2c41c3f3ca70de20e403104288cc658a43c309c50120"
+  },
+  "scope": "Eighteen Ford Rzc native methods, full scalar state/input/shared host-source BSS and ordered UI/time/subtype/disc/log/virtual-output traces over three calls. All65536 byte-pair combinations, additional bounded scalar aliases,18-item SYNC menus, host-list length/selectors/index bounds with30-byte clearing/copying and untouched padding, BCD charge decoding using actual converter, type-sender unsigned threshold/wrap and repeated subtype queries. Actual CarSet/SendCmd/SendCarType/CarSet2 emitters execute including stacked fifth virtual argument; selector-dependent keys and ARM commands, callback mutations and vtable reloads are checked. No VM or hardware."
+}

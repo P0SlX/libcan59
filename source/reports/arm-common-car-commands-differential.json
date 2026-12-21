@@ -1,0 +1,29 @@
+{
+  "functions": 3,
+  "native_targets": 105,
+  "cache_branches": 104,
+  "comparisons": 438272,
+  "returncode": 0,
+  "stdout": "PASS: all105 native targets,104 cache branches, empty selections, priority collisions and independent full-width/byte JNI arguments\n",
+  "stderr": "",
+  "source_sha256": {
+    "../libcan59.so": "2b2b7f57833299ce909706a4e23549bcfe0f1d106ef3204243a0fc4098e45a84",
+    "../reverse-engineering/recovered/index.json": "7852b78f9e76af7d9d7b2dcdf6b82eb92a8d782e9da8106342f30c7caeda02ac",
+    "../reverse-engineering/scripts/inventory.py": "3e0d6f0f5af8b921d15ee902aed0e13ceb7c4ff3965ee3f6407729552b6c0240",
+    "abi/common_car_commands.cpp": "3781730901c2a0af2d09bb4f4504b3715becb76a59d56e60049669060085eaaa",
+    "abi/jni_getters.cpp": "6e134e1f0cde98d0fa1bc9f7d367a5caafe1bd2acb210ce406d4c28bffc5a8c6",
+    "include/can59/abi/CJNIHandler.hpp": "5c9b6bb321f2d66baffd604324d84762da9e855e93782413e56639defcded60a",
+    "include/can59/abi/CommonCarCommands.hpp": "a98d632fd5ba1f13a70a6f707cc5c3ae1c3e3318aa2c8eb62ef13373b1eef367",
+    "include/can59/abi/JniGetters.hpp": "d81b0f2ba63013e3c6622797d73fe091b9dd74b6717e8d16e1d1f0f3daf8ffec",
+    "reports/common-car-commands-dependencies.json": "22e9a2902a788fa283681d21ea811aa096a4c4053daff45f3258333739e1db4d",
+    "reports/common-car-commands.json": "765bdb06ce85b069836fd596f0f70988b3a805fe5b1f0cf1e8b8228f5679c0b5",
+    "reports/jni-commands.json": "0c5aeda15402cf7a49c7317e491429b4d8e16360a5b9a590c0d2eff60906f751",
+    "tests/support/legacy_symbols.hpp": "122fbb4a0acb8908e20ddf59b02134c6052b84bb9962091f1faf5e5e34926f76",
+    "tools/test_common_car_commands_arm.py": "41d7dce70273b07ae53be14b70a52c8fec884f3300acea4a586d4a3e25219c1b",
+    "tools/test_jni_commands_arm.py": "8d89688ae30cf8ed84d3b44e0238d5e421e7c7a9d7b43da71537121e7955f222",
+    "tools/test_provenance.py": "a3f50e9681685ddcbec00b70afe27d0838b5a59346caf37f287c621e5e9a9ebb",
+    "tools/toolchain.py": "ea525fa4ab4b06c3fc3c2c41c3f3ca70de20e403104288cc658a43c309c50120"
+  },
+  "executed_test": "tools/test_common_car_commands_arm.py",
+  "scope": "All first-populated caches and empty selection, suffix presence masks, independent32-bit and byte-boundary Java arguments including stacked fourth argument, full-int Mustang selector0/256, exact native call identity/this/argument vector and335cache identities. All105native bodies are typed recording boundaries here; actual ToyotaTs paths are validated separately."
+}

@@ -1,0 +1,105 @@
+{
+  "new_functions": 3,
+  "class": {
+    "name": "CCanFordRp3Xp",
+    "addresses": 35,
+    "symbols": 37,
+    "all_addresses": [
+      "0x1df25e",
+      "0x1df268",
+      "0x1df298",
+      "0x1df2b4",
+      "0x1df2c8",
+      "0x1df39c",
+      "0x1df400",
+      "0x1df560",
+      "0x1df61c",
+      "0x1df870",
+      "0x1df944",
+      "0x1df990",
+      "0x1dfa48",
+      "0x1dfa70",
+      "0x1dfa9c",
+      "0x1dfaae",
+      "0x1dfb14",
+      "0x1dfb68",
+      "0x1dfc60",
+      "0x1dfca0",
+      "0x1dfe58",
+      "0x1dfef4",
+      "0x1dff04",
+      "0x1dff98",
+      "0x1e0050",
+      "0x1e00c0",
+      "0x1e01c4",
+      "0x1e0230",
+      "0x1e0238",
+      "0x1e0248",
+      "0x1e028c",
+      "0x1e0342",
+      "0x1e0354",
+      "0x1e0366",
+      "0x1e03a6"
+    ],
+    "jni_exports": [
+      "FordRp3XpGetFrontCamera",
+      "FordRp3XpGetAirInfo"
+    ]
+  },
+  "factory": {
+    "type": 374,
+    "allocation_bytes": 4656,
+    "cache": "0x25b2d8",
+    "constructor": "0x1df2c8"
+  },
+  "sources": [
+    "abi/ford_rp3_xp_profile.cpp",
+    "abi/ford_rp3_xp_getters.cpp"
+  ],
+  "manifests": [
+    "reports/ford-rp3-xp-profile.json",
+    "reports/ford-rp3-xp-getters.json"
+  ],
+  "validation_report": "reports/arm-ford-rp3-xp-profile-differential.json",
+  "dependencies": {
+    "profile": [
+      "CCan::HandleKeyDirect",
+      "Can_GetUIMode",
+      "Can_SoToArmCmd",
+      "Can_TurnToMode",
+      "CCanFordRp3Xp::CallRCamer from abi/touch_camera.cpp"
+    ],
+    "getters": [
+      "can59::abi::nativeCache",
+      "can59::abi::dataHandler from abi/jni_getters.cpp"
+    ]
+  },
+  "contracts": {
+    "DealMeterCmd": "Two unsigned-byte parameters. Second is unused. Commands1,3,4 request UI mode, optionally key0x10016 when mode!=1, then ARM command(2,2/0/1,0). Commands2/5\u2192key0x1002d,6\u21920x10015,7\u2192mode0x15,8\u2192key0x10057,0x11/12\u21920x10003/4,0x13/14\u21920x10043/44. Other commands return.",
+    "DealFrontCameraInfo": "Write uint32 flags1 at0x1060/1064. Read packet0 bit7 into word1068, then reread packet0 bit4 into word106c. The read order is significant for bounded packet/record aliases. Compare state with shared BSS byte0x25c0c1; on difference update BSS before actual CallRCamer: argument1 iff both decoded bits are1, else2. CallRCamer uses callback at0x122c and tolerates NULL.",
+    "FordRp3XpGetFrontCamera": "Cache25b2d8. Capture native pointer before InitDataClass and ignore its return. ClassFordRp3XpFrontCamera; scalar fieldsUpdate,UpdateOnce,Visable,Sta at1060/64/68/6c. Clear captured word1060 after last callback; no cache reload."
+  },
+  "literal_strings_verified_with_ELF_string": [
+    {
+      "vma": "0x23c73f",
+      "string": "FordRp3XpFrontCamera"
+    },
+    {
+      "vma": "0x22c0dc",
+      "string": "Update"
+    },
+    {
+      "vma": "0x22c0d1",
+      "string": "UpdateOnce"
+    },
+    {
+      "vma": "0x23c754",
+      "string": "Visable"
+    },
+    {
+      "vma": "0x22b9f1",
+      "string": "Sta"
+    }
+  ],
+  "test_scope": "73728cases \u00d73repeats \u00d74paths =884736 comparisons, including2native methods,1JNI getter and1actual decoder/reader pipeline. Native camera CallRCamer is real on source and original sides. External UI/key/ARM command destinations and JNI setters are recording boundaries. All meter-byte pairs and UI states0/1/UINT_MAX; all packet bytes/BSSvalues; NULL/two callback pointers; callback mutations and bounded input-record aliases; entire backing memory and BSS compared. No vehicle or VM."
+}

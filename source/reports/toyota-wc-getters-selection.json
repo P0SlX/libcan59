@@ -1,0 +1,12 @@
+[
+  {
+    "addr": "0xeda9c",
+    "name": "ToyotaWcGetYhPage2",
+    "signature": "(Lcom/lgb/canmodule/CanDataInfo$ToyotaWcYhPage2;)V"
+  },
+  {
+    "addr": "0xedb14",
+    "name": "ToyotaWcGetHybrid",
+    "signature": "(Lcom/lgb/canmodule/CanDataInfo$ToyotaWcHybrid;)V"
+  }
+]

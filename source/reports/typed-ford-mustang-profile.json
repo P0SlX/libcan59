@@ -1,0 +1,397 @@
+[
+  {
+    "addr": "0x1ebfdc",
+    "name": "CCanFordMustangLz::DealActivePark",
+    "symbols": [
+      "_ZN17CCanFordMustangLz14DealActiveParkEPh"
+    ],
+    "dependencies": {
+      "_ZN4CCan7GotoWinEi": {
+        "addr": "0xc48d0",
+        "name": "CCan::GotoWin(int)",
+        "symbol": "_ZN4CCan7GotoWinEi",
+        "types": [
+          "void*",
+          "int"
+        ],
+        "return": "unsigned int",
+        "member": true,
+        "inferred_kuna_return": "unsigned int"
+      }
+    },
+    "types": [
+      "void*",
+      "unsigned char*"
+    ],
+    "return": "void",
+    "source": "abi/ford_mustang_profile.cpp",
+    "output": "evidence/typed-ford-mustang-profile/1ebfdc.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-ford-mustang-profile/batch.assertions",
+    "assertions_sha256": "2815f066276b907e083024652423fd1f33df9ca7f936d9c55e2773b437e8a025",
+    "output_sha256": "39df8d90c5f56a0b71f08b918727fda343ca7ab6be37cb52aef2cf16ca2d5a94",
+    "json_output": "evidence/typed-ford-mustang-profile/batch.json",
+    "json_sha256": "149f1a0fa061732e6676d7925301dd023679981c22bcae03009b8884f9f426ed"
+  },
+  {
+    "addr": "0x1ec150",
+    "name": "CCanFordMustangLz::DealSyncMenuItem",
+    "symbols": [
+      "_ZN17CCanFordMustangLz16DealSyncMenuItemEPh"
+    ],
+    "dependencies": {},
+    "types": [
+      "void*",
+      "unsigned char*"
+    ],
+    "return": "void",
+    "source": "abi/ford_mustang_profile.cpp",
+    "output": "evidence/typed-ford-mustang-profile/1ec150.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-ford-mustang-profile/batch.assertions",
+    "assertions_sha256": "2815f066276b907e083024652423fd1f33df9ca7f936d9c55e2773b437e8a025",
+    "output_sha256": "f126cf9be0b6b27bf57468026f282599a58b4e87132c955c9715f80fc7d6c70a",
+    "json_output": "evidence/typed-ford-mustang-profile/batch.json",
+    "json_sha256": "149f1a0fa061732e6676d7925301dd023679981c22bcae03009b8884f9f426ed"
+  },
+  {
+    "addr": "0x1ec264",
+    "name": "CCanFordMustangLz::DealSyncMediaInfo",
+    "symbols": [
+      "_ZN17CCanFordMustangLz17DealSyncMediaInfoEPh"
+    ],
+    "dependencies": {
+      "_Z12GetTickCountv": {
+        "addr": "0xc8034",
+        "name": "GetTickCount()",
+        "symbol": "_Z12GetTickCountv",
+        "types": [],
+        "return": "unsigned long long",
+        "member": false,
+        "inferred_kuna_return": "int4"
+      }
+    },
+    "types": [
+      "void*",
+      "unsigned char*"
+    ],
+    "return": "void",
+    "source": "abi/ford_mustang_profile.cpp",
+    "output": "evidence/typed-ford-mustang-profile/1ec264.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-ford-mustang-profile/batch.assertions",
+    "assertions_sha256": "2815f066276b907e083024652423fd1f33df9ca7f936d9c55e2773b437e8a025",
+    "output_sha256": "09f669f648ef39390e6ef7503c8bd8c69a53ead94b8fa98aa9fa65387fac668f",
+    "json_output": "evidence/typed-ford-mustang-profile/batch.json",
+    "json_sha256": "149f1a0fa061732e6676d7925301dd023679981c22bcae03009b8884f9f426ed"
+  },
+  {
+    "addr": "0x1ec28e",
+    "name": "CCanFordMustangLz::DealSyncPhoneInfo",
+    "symbols": [
+      "_ZN17CCanFordMustangLz17DealSyncPhoneInfoEPh"
+    ],
+    "dependencies": {
+      "_Z12GetTickCountv": {
+        "addr": "0xc8034",
+        "name": "GetTickCount()",
+        "symbol": "_Z12GetTickCountv",
+        "types": [],
+        "return": "unsigned long long",
+        "member": false,
+        "inferred_kuna_return": "int4"
+      }
+    },
+    "types": [
+      "void*",
+      "unsigned char*"
+    ],
+    "return": "void",
+    "source": "abi/ford_mustang_profile.cpp",
+    "output": "evidence/typed-ford-mustang-profile/1ec28e.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-ford-mustang-profile/batch.assertions",
+    "assertions_sha256": "2815f066276b907e083024652423fd1f33df9ca7f936d9c55e2773b437e8a025",
+    "output_sha256": "9440de2be32d322e7ebf0c0d7a963d14cf17a5ce533bb1b42a8f0a426ae60733",
+    "json_output": "evidence/typed-ford-mustang-profile/batch.json",
+    "json_sha256": "149f1a0fa061732e6676d7925301dd023679981c22bcae03009b8884f9f426ed"
+  },
+  {
+    "addr": "0x1ec2d8",
+    "name": "CCanFordMustangLz::DealRadioMenInfo",
+    "symbols": [
+      "_ZN17CCanFordMustangLz16DealRadioMenInfoEPh"
+    ],
+    "dependencies": {},
+    "types": [
+      "void*",
+      "unsigned char*"
+    ],
+    "return": "void",
+    "source": "abi/ford_mustang_profile.cpp",
+    "output": "evidence/typed-ford-mustang-profile/1ec2d8.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-ford-mustang-profile/batch.assertions",
+    "assertions_sha256": "2815f066276b907e083024652423fd1f33df9ca7f936d9c55e2773b437e8a025",
+    "output_sha256": "26e3e33236601122ebd7b23c7d7ee80010eff92f692418812725ca78aaf617bc",
+    "json_output": "evidence/typed-ford-mustang-profile/batch.json",
+    "json_sha256": "149f1a0fa061732e6676d7925301dd023679981c22bcae03009b8884f9f426ed"
+  },
+  {
+    "addr": "0x1ec48c",
+    "name": "CCanFordMustangLz::DealSrcInfo",
+    "symbols": [
+      "_ZN17CCanFordMustangLz11DealSrcInfoEPh"
+    ],
+    "dependencies": {
+      "_ZN4CCan7GotoWinEi": {
+        "addr": "0xc48d0",
+        "name": "CCan::GotoWin(int)",
+        "symbol": "_ZN4CCan7GotoWinEi",
+        "types": [
+          "void*",
+          "int"
+        ],
+        "return": "unsigned int",
+        "member": true,
+        "inferred_kuna_return": "unsigned int"
+      }
+    },
+    "types": [
+      "void*",
+      "unsigned char*"
+    ],
+    "return": "void",
+    "source": "abi/ford_mustang_profile.cpp",
+    "output": "evidence/typed-ford-mustang-profile/1ec48c.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-ford-mustang-profile/batch.assertions",
+    "assertions_sha256": "2815f066276b907e083024652423fd1f33df9ca7f936d9c55e2773b437e8a025",
+    "output_sha256": "154ee0e5aff58a7759459f129b999fad45b52ff7e41b52b2441dc17e62d76b6c",
+    "json_output": "evidence/typed-ford-mustang-profile/batch.json",
+    "json_sha256": "149f1a0fa061732e6676d7925301dd023679981c22bcae03009b8884f9f426ed"
+  },
+  {
+    "addr": "0x1ec4cc",
+    "name": "CCanFordMustangLz::DealSyncCtl",
+    "symbols": [
+      "_ZN17CCanFordMustangLz11DealSyncCtlEPh"
+    ],
+    "dependencies": {
+      "_Z13Can_GetUIModev": {
+        "addr": "0xc8b08",
+        "name": "Can_GetUIMode()",
+        "symbol": "_Z13Can_GetUIModev",
+        "types": [],
+        "return": "unsigned int",
+        "member": false,
+        "inferred_kuna_return": "unsigned int"
+      },
+      "_Z14Can_SoToArmCmdiii": {
+        "addr": "0xc8d88",
+        "name": "Can_SoToArmCmd(int, int, int)",
+        "symbol": "_Z14Can_SoToArmCmdiii",
+        "types": [
+          "int",
+          "int",
+          "int"
+        ],
+        "return": "unsigned int",
+        "member": false,
+        "inferred_kuna_return": "unsigned int"
+      },
+      "_ZN4CCan15HandleKeyDirectEi": {
+        "addr": "0xc500c",
+        "name": "CCan::HandleKeyDirect(int)",
+        "symbol": "_ZN4CCan15HandleKeyDirectEi",
+        "types": [
+          "void*",
+          "int"
+        ],
+        "return": "unsigned int",
+        "member": true,
+        "inferred_kuna_return": "unsigned int"
+      }
+    },
+    "types": [
+      "void*",
+      "unsigned char*"
+    ],
+    "return": "void",
+    "source": "abi/ford_mustang_profile.cpp",
+    "output": "evidence/typed-ford-mustang-profile/1ec4cc.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-ford-mustang-profile/batch.assertions",
+    "assertions_sha256": "2815f066276b907e083024652423fd1f33df9ca7f936d9c55e2773b437e8a025",
+    "output_sha256": "a0b47a29b406ac2c4ad855b592f55d504872c933ac5d52db26adaedc69857a36",
+    "json_output": "evidence/typed-ford-mustang-profile/batch.json",
+    "json_sha256": "149f1a0fa061732e6676d7925301dd023679981c22bcae03009b8884f9f426ed"
+  },
+  {
+    "addr": "0x1ec5a4",
+    "name": "CCanFordMustangLz::DealSyncSrtUp",
+    "symbols": [
+      "_ZN17CCanFordMustangLz13DealSyncSrtUpEPh"
+    ],
+    "dependencies": {},
+    "types": [
+      "void*",
+      "unsigned char*"
+    ],
+    "return": "void",
+    "source": "abi/ford_mustang_profile.cpp",
+    "output": "evidence/typed-ford-mustang-profile/1ec5a4.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-ford-mustang-profile/batch.assertions",
+    "assertions_sha256": "2815f066276b907e083024652423fd1f33df9ca7f936d9c55e2773b437e8a025",
+    "output_sha256": "6cb56fbff74b5bc1deddc5d705701cd4247997971b325ca6ce6697a1f76e128b",
+    "json_output": "evidence/typed-ford-mustang-profile/batch.json",
+    "json_sha256": "149f1a0fa061732e6676d7925301dd023679981c22bcae03009b8884f9f426ed"
+  },
+  {
+    "addr": "0x1ec5cc",
+    "name": "CCanFordMustangLz::DealSyncSrtDn",
+    "symbols": [
+      "_ZN17CCanFordMustangLz13DealSyncSrtDnEPh"
+    ],
+    "dependencies": {},
+    "types": [
+      "void*",
+      "unsigned char*"
+    ],
+    "return": "void",
+    "source": "abi/ford_mustang_profile.cpp",
+    "output": "evidence/typed-ford-mustang-profile/1ec5cc.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-ford-mustang-profile/batch.assertions",
+    "assertions_sha256": "2815f066276b907e083024652423fd1f33df9ca7f936d9c55e2773b437e8a025",
+    "output_sha256": "c84d8bd98f7d7d18215e9bfb0e64a8d2cdb26613ed95bd364698193ef276f229",
+    "json_output": "evidence/typed-ford-mustang-profile/batch.json",
+    "json_sha256": "149f1a0fa061732e6676d7925301dd023679981c22bcae03009b8884f9f426ed"
+  },
+  {
+    "addr": "0x1ec5f4",
+    "name": "CCanFordMustangLz::DealSyncSrtShort",
+    "symbols": [
+      "_ZN17CCanFordMustangLz16DealSyncSrtShortEPh"
+    ],
+    "dependencies": {},
+    "types": [
+      "void*",
+      "unsigned char*"
+    ],
+    "return": "void",
+    "source": "abi/ford_mustang_profile.cpp",
+    "output": "evidence/typed-ford-mustang-profile/1ec5f4.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-ford-mustang-profile/batch.assertions",
+    "assertions_sha256": "2815f066276b907e083024652423fd1f33df9ca7f936d9c55e2773b437e8a025",
+    "output_sha256": "bbf5e527354f6864d70ea1072e5dd09ef5a57cfc00056fe71d3faffe234d3818",
+    "json_output": "evidence/typed-ford-mustang-profile/batch.json",
+    "json_sha256": "149f1a0fa061732e6676d7925301dd023679981c22bcae03009b8884f9f426ed"
+  },
+  {
+    "addr": "0x1ec620",
+    "name": "CCanFordMustangLz::DealSyncStatus",
+    "symbols": [
+      "_ZN17CCanFordMustangLz14DealSyncStatusEPh"
+    ],
+    "dependencies": {
+      "_Z12GetTickCountv": {
+        "addr": "0xc8034",
+        "name": "GetTickCount()",
+        "symbol": "_Z12GetTickCountv",
+        "types": [],
+        "return": "unsigned long long",
+        "member": false,
+        "inferred_kuna_return": "int4"
+      }
+    },
+    "types": [
+      "void*",
+      "unsigned char*"
+    ],
+    "return": "void",
+    "source": "abi/ford_mustang_profile.cpp",
+    "output": "evidence/typed-ford-mustang-profile/1ec620.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-ford-mustang-profile/batch.assertions",
+    "assertions_sha256": "2815f066276b907e083024652423fd1f33df9ca7f936d9c55e2773b437e8a025",
+    "output_sha256": "066d75d8b807a67361fc4b9d49a55144b2af9e454c55d693a8847a10ddae2ce3",
+    "json_output": "evidence/typed-ford-mustang-profile/batch.json",
+    "json_sha256": "149f1a0fa061732e6676d7925301dd023679981c22bcae03009b8884f9f426ed"
+  },
+  {
+    "addr": "0x1ecaa4",
+    "name": "CCanFordMustangLz::DealSyncAudioReq",
+    "symbols": [
+      "_ZN17CCanFordMustangLz16DealSyncAudioReqEPh"
+    ],
+    "dependencies": {
+      "_Z12GetTickCountv": {
+        "addr": "0xc8034",
+        "name": "GetTickCount()",
+        "symbol": "_Z12GetTickCountv",
+        "types": [],
+        "return": "unsigned long long",
+        "member": false,
+        "inferred_kuna_return": "int4"
+      },
+      "_Z13Can_GetUIModev": {
+        "addr": "0xc8b08",
+        "name": "Can_GetUIMode()",
+        "symbol": "_Z13Can_GetUIModev",
+        "types": [],
+        "return": "unsigned int",
+        "member": false,
+        "inferred_kuna_return": "unsigned int"
+      },
+      "_Z17Can_ExdPopMuteSetv": {
+        "addr": "0xc8bb0",
+        "name": "Can_ExdPopMuteSet()",
+        "symbol": "_Z17Can_ExdPopMuteSetv",
+        "types": [],
+        "return": "unsigned int",
+        "member": false,
+        "inferred_kuna_return": "unsigned int"
+      },
+      "_ZN17CCanFordMustangLz7SendCmdEh": {
+        "addr": "0x1eca94",
+        "name": "CCanFordMustangLz::SendCmd(unsigned char)",
+        "symbol": "_ZN17CCanFordMustangLz7SendCmdEh",
+        "types": [
+          "void*",
+          "unsigned char"
+        ],
+        "return": "unsigned int",
+        "member": true,
+        "inferred_kuna_return": "void"
+      }
+    },
+    "types": [
+      "void*",
+      "unsigned char*"
+    ],
+    "return": "void",
+    "source": "abi/ford_mustang_profile.cpp",
+    "output": "evidence/typed-ford-mustang-profile/1ecaa4.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-ford-mustang-profile/batch.assertions",
+    "assertions_sha256": "2815f066276b907e083024652423fd1f33df9ca7f936d9c55e2773b437e8a025",
+    "output_sha256": "88cf957a344f8d7603ee1a62080d86931fed3f05c124177986240b84ff1b3bbc",
+    "json_output": "evidence/typed-ford-mustang-profile/batch.json",
+    "json_sha256": "149f1a0fa061732e6676d7925301dd023679981c22bcae03009b8884f9f426ed"
+  }
+]

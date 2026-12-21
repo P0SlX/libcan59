@@ -1,0 +1,29 @@
+{
+  "functions": 11,
+  "cases_per_function": 73728,
+  "repeats": 3,
+  "start_case": 0,
+  "debug_address": null,
+  "comparisons": 2433024,
+  "returncode": 0,
+  "stdout": "PASS: eleven Toyota Rzc native methods, complete state/input/shared globals and callback/output traces match original ARM\n",
+  "stderr": "",
+  "source_sha256": {
+    "../libcan59.so": "2b2b7f57833299ce909706a4e23549bcfe0f1d106ef3204243a0fc4098e45a84",
+    "../reverse-engineering/recovered/index.json": "7852b78f9e76af7d9d7b2dcdf6b82eb92a8d782e9da8106342f30c7caeda02ac",
+    "../reverse-engineering/scripts/inventory.py": "3e0d6f0f5af8b921d15ee902aed0e13ceb7c4ff3965ee3f6407729552b6c0240",
+    "abi/amplifier.cpp": "cba2f26cc7657de08164d30d0850687c9fe71cdbf964ef1d637655db3a0b29a1",
+    "abi/touch_camera.cpp": "cc7d5f812670cd77c5106ab29594133ac4efb712a11079755aa7446ca419cbbe",
+    "abi/toyota_rzc_profile.cpp": "5aa665c9267cbeeb3e879459fb7c8e0b1f32ff4fbdd99cc9c4405a3e15714ca9",
+    "include/can59/abi/Amplifier.hpp": "b8a77cb9ee5919866b9c2497dc930f8a607d7866b251165fc50ec2a1fef7140f",
+    "include/can59/abi/TouchCamera.hpp": "f9c43c02f36b951ff3e816b81c8396cfa2e0d5593db65ba3e088f82b1126ad62",
+    "include/can59/abi/ToyotaRzcProfile.hpp": "a73da762be9207120c5db90e473b9eab8d2ac43a2b86f8bc2267a754209c3211",
+    "reports/toyota-rzc-profile.json": "44ed59b0a0eb9231636b2226d397cef8fe483951afcc942645d92d6b6e3b08fd",
+    "tests/support/legacy_symbols.hpp": "122fbb4a0acb8908e20ddf59b02134c6052b84bb9962091f1faf5e5e34926f76",
+    "tools/test_provenance.py": "a3f50e9681685ddcbec00b70afe27d0838b5a59346caf37f287c621e5e9a9ebb",
+    "tools/test_toyota_rzc_profile_arm.py": "4d08efa6892e8deeb074bffca159d70103e2c4e9a18ff1f5a37cad44964297a5",
+    "tools/toolchain.py": "ea525fa4ab4b06c3fc3c2c41c3f3ca70de20e403104288cc658a43c309c50120"
+  },
+  "executed_test": "tools/test_toyota_rzc_profile_arm.py",
+  "scope": "Eleven Toyota Rzc methods: complete byte key pairs and bounded packet aliases, settings bits, AC2 input mutation and subtype gates, actual camera callback dispatch and actual AmpSet, system mode/touch global change detection, trip sentinels and signed receive lengths with initialized12-byte storage, timeout decrement and uint32 wraps, repeated volume queries and tick boundaries, all20initialized configuration bytes and log currentpage, retry and callback reload effects. Full8KiB object, packet, shared globals and ordered calls compared over three calls. No hardware."
+}

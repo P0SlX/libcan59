@@ -1,0 +1,3112 @@
+[
+  {
+    "addr": "0x128430",
+    "name": "CCanTS::DealPanKey",
+    "symbols": [
+      "_ZN6CCanTS10DealPanKeyEhh"
+    ],
+    "dependencies": {
+      "_ZN4CCan15HandleKeyDirectEi": {
+        "addr": "0xc500c",
+        "name": "CCan::HandleKeyDirect(int)",
+        "symbol": "_ZN4CCan15HandleKeyDirectEi",
+        "types": [
+          "void*",
+          "int"
+        ],
+        "return": "unsigned int",
+        "member": true,
+        "inferred_kuna_return": "unsigned int"
+      }
+    },
+    "types": [
+      "void*",
+      "unsigned char",
+      "unsigned char"
+    ],
+    "return": "void",
+    "source": "abi/pan_keys.cpp",
+    "output": "evidence/typed-pan-keys/128430.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-pan-keys/batch.assertions",
+    "assertions_sha256": "2602fe24c2c55fe01b1a87fcc6d6d4af89c4e6e7eb74d80d4d848c5e3b24ad20",
+    "output_sha256": "0950f8bce173a99e7f9bafc855076a2787d8b988eb88e397128c3028513e8763",
+    "json_output": "evidence/typed-pan-keys/batch.json",
+    "json_sha256": "d8bedfc377a62f8eb7430c8257eea350d5d20158c4b6aef5559d714b765f9fdd"
+  },
+  {
+    "addr": "0x12cc0c",
+    "name": "CCanTrumpchi::DealPanKey",
+    "symbols": [
+      "_ZN12CCanTrumpchi10DealPanKeyEhh"
+    ],
+    "dependencies": {
+      "_Z13Can_GetUIModev": {
+        "addr": "0xc8b08",
+        "name": "Can_GetUIMode()",
+        "symbol": "_Z13Can_GetUIModev",
+        "types": [],
+        "return": "unsigned int",
+        "member": false,
+        "inferred_kuna_return": "unsigned int"
+      },
+      "_Z14Can_TurnToModei": {
+        "addr": "0xc8d38",
+        "name": "Can_TurnToMode(int)",
+        "symbol": "_Z14Can_TurnToModei",
+        "types": [
+          "int"
+        ],
+        "return": "unsigned int",
+        "member": false,
+        "inferred_kuna_return": "unsigned int"
+      },
+      "_ZN4CCan15HandleKeyDirectEi": {
+        "addr": "0xc500c",
+        "name": "CCan::HandleKeyDirect(int)",
+        "symbol": "_ZN4CCan15HandleKeyDirectEi",
+        "types": [
+          "void*",
+          "int"
+        ],
+        "return": "unsigned int",
+        "member": true,
+        "inferred_kuna_return": "unsigned int"
+      }
+    },
+    "types": [
+      "void*",
+      "unsigned char",
+      "unsigned char"
+    ],
+    "return": "void",
+    "source": "abi/pan_keys.cpp",
+    "output": "evidence/typed-pan-keys/12cc0c.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-pan-keys/batch.assertions",
+    "assertions_sha256": "2602fe24c2c55fe01b1a87fcc6d6d4af89c4e6e7eb74d80d4d848c5e3b24ad20",
+    "output_sha256": "333267e28e250dd1352d9d07fe4b8bcebf04fd094c3ab234d09b3f82cbb1589a",
+    "json_output": "evidence/typed-pan-keys/batch.json",
+    "json_sha256": "d8bedfc377a62f8eb7430c8257eea350d5d20158c4b6aef5559d714b765f9fdd"
+  },
+  {
+    "addr": "0x13c9fc",
+    "name": "CCanHM_M5::DealPanKey",
+    "symbols": [
+      "_ZN9CCanHM_M510DealPanKeyEhh"
+    ],
+    "dependencies": {
+      "_ZN4CCan15HandleKeyDirectEi": {
+        "addr": "0xc500c",
+        "name": "CCan::HandleKeyDirect(int)",
+        "symbol": "_ZN4CCan15HandleKeyDirectEi",
+        "types": [
+          "void*",
+          "int"
+        ],
+        "return": "unsigned int",
+        "member": true,
+        "inferred_kuna_return": "unsigned int"
+      }
+    },
+    "types": [
+      "void*",
+      "unsigned char",
+      "unsigned char"
+    ],
+    "return": "void",
+    "source": "abi/pan_keys.cpp",
+    "output": "evidence/typed-pan-keys/13c9fc.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-pan-keys/batch.assertions",
+    "assertions_sha256": "2602fe24c2c55fe01b1a87fcc6d6d4af89c4e6e7eb74d80d4d848c5e3b24ad20",
+    "output_sha256": "195166dbb843546cb07fdbae958ae211354258ac9a1ed6cc7fc3b79b9b7c7869",
+    "json_output": "evidence/typed-pan-keys/batch.json",
+    "json_sha256": "d8bedfc377a62f8eb7430c8257eea350d5d20158c4b6aef5559d714b765f9fdd"
+  },
+  {
+    "addr": "0x1448ac",
+    "name": "CCanBMW_Mini::DealPanKey",
+    "symbols": [
+      "_ZN12CCanBMW_Mini10DealPanKeyEhh"
+    ],
+    "dependencies": {
+      "_Z13Can_GetUIModev": {
+        "addr": "0xc8b08",
+        "name": "Can_GetUIMode()",
+        "symbol": "_Z13Can_GetUIModev",
+        "types": [],
+        "return": "unsigned int",
+        "member": false,
+        "inferred_kuna_return": "unsigned int"
+      },
+      "_ZN12CCanBMW_Mini12IsCarSrcModeEv": {
+        "addr": "0x144754",
+        "name": "CCanBMW_Mini::IsCarSrcMode()",
+        "symbol": "_ZN12CCanBMW_Mini12IsCarSrcModeEv",
+        "types": [
+          "void*"
+        ],
+        "return": "unsigned int",
+        "member": true,
+        "inferred_kuna_return": "bool"
+      },
+      "_ZN4CCan15HandleKeyDirectEi": {
+        "addr": "0xc500c",
+        "name": "CCan::HandleKeyDirect(int)",
+        "symbol": "_ZN4CCan15HandleKeyDirectEi",
+        "types": [
+          "void*",
+          "int"
+        ],
+        "return": "unsigned int",
+        "member": true,
+        "inferred_kuna_return": "unsigned int"
+      },
+      "_ZN4CCan9GetBtInfoEv": {
+        "addr": "0xc4f9c",
+        "name": "CCan::GetBtInfo()",
+        "symbol": "_ZN4CCan9GetBtInfoEv",
+        "types": [
+          "void*"
+        ],
+        "return": "unsigned int",
+        "member": true,
+        "inferred_kuna_return": "unsigned int"
+      }
+    },
+    "types": [
+      "void*",
+      "unsigned char",
+      "unsigned char"
+    ],
+    "return": "void",
+    "source": "abi/pan_keys.cpp",
+    "output": "evidence/typed-pan-keys/1448ac.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-pan-keys/batch.assertions",
+    "assertions_sha256": "2602fe24c2c55fe01b1a87fcc6d6d4af89c4e6e7eb74d80d4d848c5e3b24ad20",
+    "output_sha256": "e005bee5a5bcdcb4c66b5b59193ea7443a792520bd694ebd0955671c5f77d85c",
+    "json_output": "evidence/typed-pan-keys/batch.json",
+    "json_sha256": "d8bedfc377a62f8eb7430c8257eea350d5d20158c4b6aef5559d714b765f9fdd"
+  },
+  {
+    "addr": "0x145bb8",
+    "name": "CCanDfFg580::DealPanKey",
+    "symbols": [
+      "_ZN11CCanDfFg58010DealPanKeyEPh"
+    ],
+    "dependencies": {
+      "_ZN4CCan15HandleKeyDirectEi": {
+        "addr": "0xc500c",
+        "name": "CCan::HandleKeyDirect(int)",
+        "symbol": "_ZN4CCan15HandleKeyDirectEi",
+        "types": [
+          "void*",
+          "int"
+        ],
+        "return": "unsigned int",
+        "member": true,
+        "inferred_kuna_return": "unsigned int"
+      }
+    },
+    "types": [
+      "void*",
+      "unsigned char*"
+    ],
+    "return": "void",
+    "source": "abi/pan_keys.cpp",
+    "output": "evidence/typed-pan-keys/145bb8.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-pan-keys/batch.assertions",
+    "assertions_sha256": "2602fe24c2c55fe01b1a87fcc6d6d4af89c4e6e7eb74d80d4d848c5e3b24ad20",
+    "output_sha256": "cfe48953153673ff09d8c444fdc9372a1dc72cce93b95bf7281879cb0e99ed33",
+    "json_output": "evidence/typed-pan-keys/batch.json",
+    "json_sha256": "d8bedfc377a62f8eb7430c8257eea350d5d20158c4b6aef5559d714b765f9fdd"
+  },
+  {
+    "addr": "0x147a7c",
+    "name": "CCanB50_2016::DealPanKey",
+    "symbols": [
+      "_ZN12CCanB50_201610DealPanKeyEhh"
+    ],
+    "dependencies": {
+      "_ZN4CCan15HandleKeyDirectEi": {
+        "addr": "0xc500c",
+        "name": "CCan::HandleKeyDirect(int)",
+        "symbol": "_ZN4CCan15HandleKeyDirectEi",
+        "types": [
+          "void*",
+          "int"
+        ],
+        "return": "unsigned int",
+        "member": true,
+        "inferred_kuna_return": "unsigned int"
+      },
+      "_ZNK4CCan13GetCanSubTypeEv": {
+        "addr": "0xc48ca",
+        "name": "CCan::GetCanSubType() const",
+        "symbol": "_ZNK4CCan13GetCanSubTypeEv",
+        "types": [
+          "void*"
+        ],
+        "return": "unsigned int",
+        "member": true,
+        "inferred_kuna_return": "unsigned int"
+      }
+    },
+    "types": [
+      "void*",
+      "unsigned char",
+      "unsigned char"
+    ],
+    "return": "void",
+    "source": "abi/pan_keys.cpp",
+    "output": "evidence/typed-pan-keys/147a7c.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-pan-keys/batch.assertions",
+    "assertions_sha256": "2602fe24c2c55fe01b1a87fcc6d6d4af89c4e6e7eb74d80d4d848c5e3b24ad20",
+    "output_sha256": "36046dbd000a49c2ca5a63ec21ae125044f44ae8e2ab68e9698b64dd428b520d",
+    "json_output": "evidence/typed-pan-keys/batch.json",
+    "json_sha256": "d8bedfc377a62f8eb7430c8257eea350d5d20158c4b6aef5559d714b765f9fdd"
+  },
+  {
+    "addr": "0x14c934",
+    "name": "CCanCcH2::DealPanKey",
+    "symbols": [
+      "_ZN8CCanCcH210DealPanKeyEhh"
+    ],
+    "dependencies": {
+      "_Z13Can_IsCamModev": {
+        "addr": "0xc8be0",
+        "name": "Can_IsCamMode()",
+        "symbol": "_Z13Can_IsCamModev",
+        "types": [],
+        "return": "unsigned int",
+        "member": false,
+        "inferred_kuna_return": "unsigned int"
+      },
+      "_Z5Sleepi": {
+        "addr": "0xc8ca8",
+        "name": "Sleep(int)",
+        "symbol": "_Z5Sleepi",
+        "types": [
+          "int"
+        ],
+        "return": "unsigned int",
+        "member": false,
+        "inferred_kuna_return": "cxa_finalize(void)"
+      },
+      "_Z6GetYw6v": {
+        "addr": "0xc83a4",
+        "name": "GetYw6()",
+        "symbol": "_Z6GetYw6v",
+        "types": [],
+        "return": "unsigned int",
+        "member": false,
+        "inferred_kuna_return": "unsigned int"
+      },
+      "_ZN4CCan11CurrenPowerEv": {
+        "addr": "0xc5384",
+        "name": "CCan::CurrenPower()",
+        "symbol": "_ZN4CCan11CurrenPowerEv",
+        "types": [
+          "void*"
+        ],
+        "return": "unsigned int",
+        "member": true,
+        "inferred_kuna_return": "unsigned int"
+      },
+      "_ZN4CCan15HandleKeyDirectEi": {
+        "addr": "0xc500c",
+        "name": "CCan::HandleKeyDirect(int)",
+        "symbol": "_ZN4CCan15HandleKeyDirectEi",
+        "types": [
+          "void*",
+          "int"
+        ],
+        "return": "unsigned int",
+        "member": true,
+        "inferred_kuna_return": "unsigned int"
+      },
+      "_ZN4CCan8HandleACEv": {
+        "addr": "0xc5550",
+        "name": "CCan::HandleAC()",
+        "symbol": "_ZN4CCan8HandleACEv",
+        "types": [
+          "void*"
+        ],
+        "return": "unsigned int",
+        "member": true,
+        "inferred_kuna_return": "unsigned int"
+      },
+      "_ZN8CCanCcH26CarSetEhhh": {
+        "addr": "0x14c86c",
+        "name": "CCanCcH2::CarSet(unsigned char, unsigned char, unsigned char)",
+        "symbol": "_ZN8CCanCcH26CarSetEhhh",
+        "types": [
+          "void*",
+          "unsigned char",
+          "unsigned char",
+          "unsigned char"
+        ],
+        "return": "void",
+        "member": true,
+        "inferred_kuna_return": "void"
+      },
+      "_ZN8CCanCcH29RevCamSetEh": {
+        "addr": "0x14c888",
+        "name": "CCanCcH2::RevCamSet(unsigned char)",
+        "symbol": "_ZN8CCanCcH29RevCamSetEh",
+        "types": [
+          "void*",
+          "unsigned char"
+        ],
+        "return": "void",
+        "member": true,
+        "inferred_kuna_return": "void"
+      },
+      "_ZNK4CCan13GetCanSubTypeEv": {
+        "addr": "0xc48ca",
+        "name": "CCan::GetCanSubType() const",
+        "symbol": "_ZNK4CCan13GetCanSubTypeEv",
+        "types": [
+          "void*"
+        ],
+        "return": "unsigned int",
+        "member": true,
+        "inferred_kuna_return": "unsigned int"
+      }
+    },
+    "types": [
+      "void*",
+      "unsigned char",
+      "unsigned char"
+    ],
+    "return": "void",
+    "source": "abi/pan_keys.cpp",
+    "output": "evidence/typed-pan-keys/14c934.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-pan-keys/batch.assertions",
+    "assertions_sha256": "2602fe24c2c55fe01b1a87fcc6d6d4af89c4e6e7eb74d80d4d848c5e3b24ad20",
+    "output_sha256": "b0d3dc4ba7af90aab3fa23a6aefc24d4db0369ccda39b24fd8c15795bcc55cf1",
+    "json_output": "evidence/typed-pan-keys/batch.json",
+    "json_sha256": "d8bedfc377a62f8eb7430c8257eea350d5d20158c4b6aef5559d714b765f9fdd"
+  },
+  {
+    "addr": "0x151a4c",
+    "name": "CCanKaiYi3X::DealPanKey",
+    "symbols": [
+      "_ZN11CCanKaiYi3X10DealPanKeyEhh"
+    ],
+    "dependencies": {
+      "_ZN4CCan15HandleKeyDirectEi": {
+        "addr": "0xc500c",
+        "name": "CCan::HandleKeyDirect(int)",
+        "symbol": "_ZN4CCan15HandleKeyDirectEi",
+        "types": [
+          "void*",
+          "int"
+        ],
+        "return": "unsigned int",
+        "member": true,
+        "inferred_kuna_return": "unsigned int"
+      }
+    },
+    "types": [
+      "void*",
+      "unsigned char",
+      "unsigned char"
+    ],
+    "return": "void",
+    "source": "abi/pan_keys.cpp",
+    "output": "evidence/typed-pan-keys/151a4c.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-pan-keys/batch.assertions",
+    "assertions_sha256": "2602fe24c2c55fe01b1a87fcc6d6d4af89c4e6e7eb74d80d4d848c5e3b24ad20",
+    "output_sha256": "347737e3d833624041ff97a397c0681561bd09720cec06faaf976b7918459d42",
+    "json_output": "evidence/typed-pan-keys/batch.json",
+    "json_sha256": "d8bedfc377a62f8eb7430c8257eea350d5d20158c4b6aef5559d714b765f9fdd"
+  },
+  {
+    "addr": "0x1533ec",
+    "name": "CCanBlsu::DealPanKey",
+    "symbols": [
+      "_ZN8CCanBlsu10DealPanKeyEhh"
+    ],
+    "dependencies": {
+      "_Z13Can_GetUIModev": {
+        "addr": "0xc8b08",
+        "name": "Can_GetUIMode()",
+        "symbol": "_Z13Can_GetUIModev",
+        "types": [],
+        "return": "unsigned int",
+        "member": false,
+        "inferred_kuna_return": "unsigned int"
+      },
+      "_ZN4CCan15HandleKeyDirectEi": {
+        "addr": "0xc500c",
+        "name": "CCan::HandleKeyDirect(int)",
+        "symbol": "_ZN4CCan15HandleKeyDirectEi",
+        "types": [
+          "void*",
+          "int"
+        ],
+        "return": "unsigned int",
+        "member": true,
+        "inferred_kuna_return": "unsigned int"
+      }
+    },
+    "types": [
+      "void*",
+      "unsigned char",
+      "unsigned char"
+    ],
+    "return": "void",
+    "source": "abi/pan_keys.cpp",
+    "output": "evidence/typed-pan-keys/1533ec.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-pan-keys/batch.assertions",
+    "assertions_sha256": "2602fe24c2c55fe01b1a87fcc6d6d4af89c4e6e7eb74d80d4d848c5e3b24ad20",
+    "output_sha256": "16709de804c0c7c608c0830114f5363286c85f93c30fb33da9a7ac79fe7a8af1",
+    "json_output": "evidence/typed-pan-keys/batch.json",
+    "json_sha256": "d8bedfc377a62f8eb7430c8257eea350d5d20158c4b6aef5559d714b765f9fdd"
+  },
+  {
+    "addr": "0x154680",
+    "name": "CCanBlsuM3::DealPanKey",
+    "symbols": [
+      "_ZN10CCanBlsuM310DealPanKeyEhh"
+    ],
+    "dependencies": {
+      "_ZN4CCan10DealVolKeyEiiii": {
+        "addr": "0xc531c",
+        "name": "CCan::DealVolKey(int, int, int, int)",
+        "symbol": "_ZN4CCan10DealVolKeyEiiii",
+        "types": [
+          "void*",
+          "int",
+          "int",
+          "int",
+          "int"
+        ],
+        "return": "void",
+        "member": true,
+        "inferred_kuna_return": "void"
+      },
+      "_ZN4CCan15HandleKeyDirectEi": {
+        "addr": "0xc500c",
+        "name": "CCan::HandleKeyDirect(int)",
+        "symbol": "_ZN4CCan15HandleKeyDirectEi",
+        "types": [
+          "void*",
+          "int"
+        ],
+        "return": "unsigned int",
+        "member": true,
+        "inferred_kuna_return": "unsigned int"
+      }
+    },
+    "types": [
+      "void*",
+      "unsigned char",
+      "unsigned char"
+    ],
+    "return": "void",
+    "source": "abi/pan_keys.cpp",
+    "output": "evidence/typed-pan-keys/154680.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-pan-keys/batch.assertions",
+    "assertions_sha256": "2602fe24c2c55fe01b1a87fcc6d6d4af89c4e6e7eb74d80d4d848c5e3b24ad20",
+    "output_sha256": "f483f5b51b842bb37567064a89f0dfa58565d733d341a27e061cc03979468686",
+    "json_output": "evidence/typed-pan-keys/batch.json",
+    "json_sha256": "d8bedfc377a62f8eb7430c8257eea350d5d20158c4b6aef5559d714b765f9fdd"
+  },
+  {
+    "addr": "0x163eec",
+    "name": "CCanToyotaRzc::DealPanKey",
+    "symbols": [
+      "_ZN13CCanToyotaRzc10DealPanKeyEhh"
+    ],
+    "dependencies": {
+      "_ZN4CCan15HandleKeyDirectEi": {
+        "addr": "0xc500c",
+        "name": "CCan::HandleKeyDirect(int)",
+        "symbol": "_ZN4CCan15HandleKeyDirectEi",
+        "types": [
+          "void*",
+          "int"
+        ],
+        "return": "unsigned int",
+        "member": true,
+        "inferred_kuna_return": "unsigned int"
+      }
+    },
+    "types": [
+      "void*",
+      "unsigned char",
+      "unsigned char"
+    ],
+    "return": "void",
+    "source": "abi/pan_keys.cpp",
+    "output": "evidence/typed-pan-keys/163eec.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-pan-keys/batch.assertions",
+    "assertions_sha256": "2602fe24c2c55fe01b1a87fcc6d6d4af89c4e6e7eb74d80d4d848c5e3b24ad20",
+    "output_sha256": "c03eaffcfcbd89722de71b6981e3aba08d693aa93628491d1bd2b63a0e0470a5",
+    "json_output": "evidence/typed-pan-keys/batch.json",
+    "json_sha256": "d8bedfc377a62f8eb7430c8257eea350d5d20158c4b6aef5559d714b765f9fdd"
+  },
+  {
+    "addr": "0x16a500",
+    "name": "CCanBmwWithCD::DealPanKey",
+    "symbols": [
+      "_ZN13CCanBmwWithCD10DealPanKeyEhh"
+    ],
+    "dependencies": {
+      "_ZN4CCan15HandleKeyDirectEi": {
+        "addr": "0xc500c",
+        "name": "CCan::HandleKeyDirect(int)",
+        "symbol": "_ZN4CCan15HandleKeyDirectEi",
+        "types": [
+          "void*",
+          "int"
+        ],
+        "return": "unsigned int",
+        "member": true,
+        "inferred_kuna_return": "unsigned int"
+      },
+      "_ZN4CCan9GetBtInfoEv": {
+        "addr": "0xc4f9c",
+        "name": "CCan::GetBtInfo()",
+        "symbol": "_ZN4CCan9GetBtInfoEv",
+        "types": [
+          "void*"
+        ],
+        "return": "unsigned int",
+        "member": true,
+        "inferred_kuna_return": "unsigned int"
+      }
+    },
+    "types": [
+      "void*",
+      "unsigned char",
+      "unsigned char"
+    ],
+    "return": "void",
+    "source": "abi/pan_keys.cpp",
+    "output": "evidence/typed-pan-keys/16a500.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-pan-keys/batch.assertions",
+    "assertions_sha256": "2602fe24c2c55fe01b1a87fcc6d6d4af89c4e6e7eb74d80d4d848c5e3b24ad20",
+    "output_sha256": "133cb6e352c0da279b21e801d3ef49d9a893d934d825c5a58db3e2c49aa1e1b1",
+    "json_output": "evidence/typed-pan-keys/batch.json",
+    "json_sha256": "d8bedfc377a62f8eb7430c8257eea350d5d20158c4b6aef5559d714b765f9fdd"
+  },
+  {
+    "addr": "0x16f568",
+    "name": "CCanVwWc::DealPanKey",
+    "symbols": [
+      "_ZN8CCanVwWc10DealPanKeyEPh"
+    ],
+    "dependencies": {
+      "_ZN4CCan15HandleKeyDirectEi": {
+        "addr": "0xc500c",
+        "name": "CCan::HandleKeyDirect(int)",
+        "symbol": "_ZN4CCan15HandleKeyDirectEi",
+        "types": [
+          "void*",
+          "int"
+        ],
+        "return": "unsigned int",
+        "member": true,
+        "inferred_kuna_return": "unsigned int"
+      },
+      "_ZN4CCan8HandleACEv": {
+        "addr": "0xc5550",
+        "name": "CCan::HandleAC()",
+        "symbol": "_ZN4CCan8HandleACEv",
+        "types": [
+          "void*"
+        ],
+        "return": "unsigned int",
+        "member": true,
+        "inferred_kuna_return": "unsigned int"
+      }
+    },
+    "types": [
+      "void*",
+      "unsigned char*"
+    ],
+    "return": "void",
+    "source": "abi/pan_keys.cpp",
+    "output": "evidence/typed-pan-keys/16f568.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-pan-keys/batch.assertions",
+    "assertions_sha256": "2602fe24c2c55fe01b1a87fcc6d6d4af89c4e6e7eb74d80d4d848c5e3b24ad20",
+    "output_sha256": "e6a3588c1d10d3fd2d8e978293ef3246ddcf3e683d57444a356b3245806d2b2a",
+    "json_output": "evidence/typed-pan-keys/batch.json",
+    "json_sha256": "d8bedfc377a62f8eb7430c8257eea350d5d20158c4b6aef5559d714b765f9fdd"
+  },
+  {
+    "addr": "0x16fd00",
+    "name": "CCanToyotaWc::DealPanKey",
+    "symbols": [
+      "_ZN12CCanToyotaWc10DealPanKeyEhh"
+    ],
+    "dependencies": {
+      "_ZN4CCan15HandleKeyDirectEi": {
+        "addr": "0xc500c",
+        "name": "CCan::HandleKeyDirect(int)",
+        "symbol": "_ZN4CCan15HandleKeyDirectEi",
+        "types": [
+          "void*",
+          "int"
+        ],
+        "return": "unsigned int",
+        "member": true,
+        "inferred_kuna_return": "unsigned int"
+      },
+      "_ZN4CCan8HandleACEv": {
+        "addr": "0xc5550",
+        "name": "CCan::HandleAC()",
+        "symbol": "_ZN4CCan8HandleACEv",
+        "types": [
+          "void*"
+        ],
+        "return": "unsigned int",
+        "member": true,
+        "inferred_kuna_return": "unsigned int"
+      }
+    },
+    "types": [
+      "void*",
+      "unsigned char",
+      "unsigned char"
+    ],
+    "return": "void",
+    "source": "abi/pan_keys.cpp",
+    "output": "evidence/typed-pan-keys/16fd00.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-pan-keys/batch.assertions",
+    "assertions_sha256": "2602fe24c2c55fe01b1a87fcc6d6d4af89c4e6e7eb74d80d4d848c5e3b24ad20",
+    "output_sha256": "83e0a56e3fe6f7bc25395f8223345e2beed14f7a1782ae03619fe3c6909f92f3",
+    "json_output": "evidence/typed-pan-keys/batch.json",
+    "json_sha256": "d8bedfc377a62f8eb7430c8257eea350d5d20158c4b6aef5559d714b765f9fdd"
+  },
+  {
+    "addr": "0x17475a",
+    "name": "CCanPsaWc::DealPanKey",
+    "symbols": [
+      "_ZN9CCanPsaWc10DealPanKeyEha"
+    ],
+    "dependencies": {
+      "_ZN9CCanPsaWc12DealPKey_C4lEhh": {
+        "addr": "0x176594",
+        "name": "CCanPsaWc::DealPKey_C4l(unsigned char, unsigned char)",
+        "symbol": "_ZN9CCanPsaWc12DealPKey_C4lEhh",
+        "types": [
+          "void*",
+          "unsigned char",
+          "unsigned char"
+        ],
+        "return": "void",
+        "member": true,
+        "inferred_kuna_return": "void"
+      },
+      "_ZN9CCanPsaWc13DealPKey_TyC5Ehh": {
+        "addr": "0x176810",
+        "name": "CCanPsaWc::DealPKey_TyC5(unsigned char, unsigned char)",
+        "symbol": "_ZN9CCanPsaWc13DealPKey_TyC5Ehh",
+        "types": [
+          "void*",
+          "unsigned char",
+          "unsigned char"
+        ],
+        "return": "void",
+        "member": true,
+        "inferred_kuna_return": "void"
+      },
+      "_ZN9CCanPsaWc17DealPKey_407_2006Ehh": {
+        "addr": "0x176888",
+        "name": "CCanPsaWc::DealPKey_407_2006(unsigned char, unsigned char)",
+        "symbol": "_ZN9CCanPsaWc17DealPKey_407_2006Ehh",
+        "types": [
+          "void*",
+          "unsigned char",
+          "unsigned char"
+        ],
+        "return": "void",
+        "member": true,
+        "inferred_kuna_return": "void"
+      },
+      "_ZN9CCanPsaWc18DealPKey_4008_2014Ehh": {
+        "addr": "0x176328",
+        "name": "CCanPsaWc::DealPKey_4008_2014(unsigned char, unsigned char)",
+        "symbol": "_ZN9CCanPsaWc18DealPKey_4008_2014Ehh",
+        "types": [
+          "void*",
+          "unsigned char",
+          "unsigned char"
+        ],
+        "return": "void",
+        "member": true,
+        "inferred_kuna_return": "void"
+      },
+      "_ZN9CCanPsaWc18DealPKey_508_HiVerEhh": {
+        "addr": "0x176360",
+        "name": "CCanPsaWc::DealPKey_508_HiVer(unsigned char, unsigned char)",
+        "symbol": "_ZN9CCanPsaWc18DealPKey_508_HiVerEhh",
+        "types": [
+          "void*",
+          "unsigned char",
+          "unsigned char"
+        ],
+        "return": "void",
+        "member": true,
+        "inferred_kuna_return": "void"
+      },
+      "_ZN9CCanPsaWc18DealPKey_508_LoVerEhh": {
+        "addr": "0x176498",
+        "name": "CCanPsaWc::DealPKey_508_LoVer(unsigned char, unsigned char)",
+        "symbol": "_ZN9CCanPsaWc18DealPKey_508_LoVerEhh",
+        "types": [
+          "void*",
+          "unsigned char",
+          "unsigned char"
+        ],
+        "return": "void",
+        "member": true,
+        "inferred_kuna_return": "void"
+      },
+      "_ZN9CCanPsaWc18DealPKey_Ds4_HiVerEhh": {
+        "addr": "0x176100",
+        "name": "CCanPsaWc::DealPKey_Ds4_HiVer(unsigned char, unsigned char)",
+        "symbol": "_ZN9CCanPsaWc18DealPKey_Ds4_HiVerEhh",
+        "types": [
+          "void*",
+          "unsigned char",
+          "unsigned char"
+        ],
+        "return": "void",
+        "member": true,
+        "inferred_kuna_return": "void"
+      },
+      "_ZN9CCanPsaWc18DealPKey_Ds4_LoVerEhh": {
+        "addr": "0x176214",
+        "name": "CCanPsaWc::DealPKey_Ds4_LoVer(unsigned char, unsigned char)",
+        "symbol": "_ZN9CCanPsaWc18DealPKey_Ds4_LoVerEhh",
+        "types": [
+          "void*",
+          "unsigned char",
+          "unsigned char"
+        ],
+        "return": "void",
+        "member": true,
+        "inferred_kuna_return": "void"
+      },
+      "_ZN9CCanPsaWc18DealPKey_Ds5_HiVerEhh": {
+        "addr": "0x175cc0",
+        "name": "CCanPsaWc::DealPKey_Ds5_HiVer(unsigned char, unsigned char)",
+        "symbol": "_ZN9CCanPsaWc18DealPKey_Ds5_HiVerEhh",
+        "types": [
+          "void*",
+          "unsigned char",
+          "unsigned char"
+        ],
+        "return": "void",
+        "member": true,
+        "inferred_kuna_return": "void"
+      },
+      "_ZN9CCanPsaWc18DealPKey_Ds5_LoVerEhh": {
+        "addr": "0x175dd0",
+        "name": "CCanPsaWc::DealPKey_Ds5_LoVer(unsigned char, unsigned char)",
+        "symbol": "_ZN9CCanPsaWc18DealPKey_Ds5_LoVerEhh",
+        "types": [
+          "void*",
+          "unsigned char",
+          "unsigned char"
+        ],
+        "return": "void",
+        "member": true,
+        "inferred_kuna_return": "void"
+      },
+      "_ZN9CCanPsaWc19DealPKey_4008_HiVerEhh": {
+        "addr": "0x17669c",
+        "name": "CCanPsaWc::DealPKey_4008_HiVer(unsigned char, unsigned char)",
+        "symbol": "_ZN9CCanPsaWc19DealPKey_4008_HiVerEhh",
+        "types": [
+          "void*",
+          "unsigned char",
+          "unsigned char"
+        ],
+        "return": "void",
+        "member": true,
+        "inferred_kuna_return": "void"
+      },
+      "_ZN9CCanPsaWc20DealPKey_508_WithAmpEhh": {
+        "addr": "0x176720",
+        "name": "CCanPsaWc::DealPKey_508_WithAmp(unsigned char, unsigned char)",
+        "symbol": "_ZN9CCanPsaWc20DealPKey_508_WithAmpEhh",
+        "types": [
+          "void*",
+          "unsigned char",
+          "unsigned char"
+        ],
+        "return": "void",
+        "member": true,
+        "inferred_kuna_return": "void"
+      },
+      "_ZN9CCanPsaWc20DealPKey_Ds5Ls_HiVerEhh": {
+        "addr": "0x175ee0",
+        "name": "CCanPsaWc::DealPKey_Ds5Ls_HiVer(unsigned char, unsigned char)",
+        "symbol": "_ZN9CCanPsaWc20DealPKey_Ds5Ls_HiVerEhh",
+        "types": [
+          "void*",
+          "unsigned char",
+          "unsigned char"
+        ],
+        "return": "void",
+        "member": true,
+        "inferred_kuna_return": "void"
+      },
+      "_ZN9CCanPsaWc20DealPKey_Ds5Ls_LoVerEhh": {
+        "addr": "0x175ff0",
+        "name": "CCanPsaWc::DealPKey_Ds5Ls_LoVer(unsigned char, unsigned char)",
+        "symbol": "_ZN9CCanPsaWc20DealPKey_Ds5Ls_LoVerEhh",
+        "types": [
+          "void*",
+          "unsigned char",
+          "unsigned char"
+        ],
+        "return": "void",
+        "member": true,
+        "inferred_kuna_return": "void"
+      },
+      "_ZNK4CCan13GetCanSubTypeEv": {
+        "addr": "0xc48ca",
+        "name": "CCan::GetCanSubType() const",
+        "symbol": "_ZNK4CCan13GetCanSubTypeEv",
+        "types": [
+          "void*"
+        ],
+        "return": "unsigned int",
+        "member": true,
+        "inferred_kuna_return": "unsigned int"
+      }
+    },
+    "types": [
+      "void*",
+      "unsigned char",
+      "signed char"
+    ],
+    "return": "void",
+    "source": "abi/pan_keys.cpp",
+    "output": "evidence/typed-pan-keys/17475a.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-pan-keys/batch.assertions",
+    "assertions_sha256": "2602fe24c2c55fe01b1a87fcc6d6d4af89c4e6e7eb74d80d4d848c5e3b24ad20",
+    "output_sha256": "adf933f52891f48d246d9331e5e2b18134e94ab0a49aa334b8a92677da6f6bc0",
+    "json_output": "evidence/typed-pan-keys/batch.json",
+    "json_sha256": "d8bedfc377a62f8eb7430c8257eea350d5d20158c4b6aef5559d714b765f9fdd"
+  },
+  {
+    "addr": "0x1788bc",
+    "name": "CCanGmWc::DealPanKey",
+    "symbols": [
+      "_ZN8CCanGmWc10DealPanKeyEhh"
+    ],
+    "dependencies": {
+      "_ZN4CCan15HandleKeyDirectEi": {
+        "addr": "0xc500c",
+        "name": "CCan::HandleKeyDirect(int)",
+        "symbol": "_ZN4CCan15HandleKeyDirectEi",
+        "types": [
+          "void*",
+          "int"
+        ],
+        "return": "unsigned int",
+        "member": true,
+        "inferred_kuna_return": "unsigned int"
+      }
+    },
+    "types": [
+      "void*",
+      "unsigned char",
+      "unsigned char"
+    ],
+    "return": "void",
+    "source": "abi/pan_keys.cpp",
+    "output": "evidence/typed-pan-keys/1788bc.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-pan-keys/batch.assertions",
+    "assertions_sha256": "2602fe24c2c55fe01b1a87fcc6d6d4af89c4e6e7eb74d80d4d848c5e3b24ad20",
+    "output_sha256": "17f98873f1c2093b183095479a4405a0c7b2e86b0dff86495a26671721242a1a",
+    "json_output": "evidence/typed-pan-keys/batch.json",
+    "json_sha256": "d8bedfc377a62f8eb7430c8257eea350d5d20158c4b6aef5559d714b765f9fdd"
+  },
+  {
+    "addr": "0x17a6d4",
+    "name": "CCanHyundaiWc::DealPanKey",
+    "symbols": [
+      "_ZN13CCanHyundaiWc10DealPanKeyEPh"
+    ],
+    "dependencies": {
+      "_ZN4CCan15HandleKeyDirectEi": {
+        "addr": "0xc500c",
+        "name": "CCan::HandleKeyDirect(int)",
+        "symbol": "_ZN4CCan15HandleKeyDirectEi",
+        "types": [
+          "void*",
+          "int"
+        ],
+        "return": "unsigned int",
+        "member": true,
+        "inferred_kuna_return": "unsigned int"
+      }
+    },
+    "types": [
+      "void*",
+      "unsigned char*"
+    ],
+    "return": "void",
+    "source": "abi/pan_keys.cpp",
+    "output": "evidence/typed-pan-keys/17a6d4.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-pan-keys/batch.assertions",
+    "assertions_sha256": "2602fe24c2c55fe01b1a87fcc6d6d4af89c4e6e7eb74d80d4d848c5e3b24ad20",
+    "output_sha256": "036e81d0433f916e4b7654ade97484ae0b08cf9663b68442bfb3ee5b07f349e8",
+    "json_output": "evidence/typed-pan-keys/batch.json",
+    "json_sha256": "d8bedfc377a62f8eb7430c8257eea350d5d20158c4b6aef5559d714b765f9fdd"
+  },
+  {
+    "addr": "0x17b48c",
+    "name": "CCanCCWc::DealPanKey",
+    "symbols": [
+      "_ZN8CCanCCWc10DealPanKeyEPh"
+    ],
+    "dependencies": {
+      "_ZN4CCan15HandleKeyDirectEi": {
+        "addr": "0xc500c",
+        "name": "CCan::HandleKeyDirect(int)",
+        "symbol": "_ZN4CCan15HandleKeyDirectEi",
+        "types": [
+          "void*",
+          "int"
+        ],
+        "return": "unsigned int",
+        "member": true,
+        "inferred_kuna_return": "unsigned int"
+      }
+    },
+    "types": [
+      "void*",
+      "unsigned char*"
+    ],
+    "return": "void",
+    "source": "abi/pan_keys.cpp",
+    "output": "evidence/typed-pan-keys/17b48c.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-pan-keys/batch.assertions",
+    "assertions_sha256": "2602fe24c2c55fe01b1a87fcc6d6d4af89c4e6e7eb74d80d4d848c5e3b24ad20",
+    "output_sha256": "222b8a73370c8ec1625abd9010bda7fcf0bca7ac9e20d7c02c53c09087d91b0d",
+    "json_output": "evidence/typed-pan-keys/batch.json",
+    "json_sha256": "d8bedfc377a62f8eb7430c8257eea350d5d20158c4b6aef5559d714b765f9fdd"
+  },
+  {
+    "addr": "0x17c49c",
+    "name": "CCanHondaWc::DealPanKey",
+    "symbols": [
+      "_ZN11CCanHondaWc10DealPanKeyEhh"
+    ],
+    "dependencies": {
+      "_ZN4CCan15HandleKeyDirectEi": {
+        "addr": "0xc500c",
+        "name": "CCan::HandleKeyDirect(int)",
+        "symbol": "_ZN4CCan15HandleKeyDirectEi",
+        "types": [
+          "void*",
+          "int"
+        ],
+        "return": "unsigned int",
+        "member": true,
+        "inferred_kuna_return": "unsigned int"
+      }
+    },
+    "types": [
+      "void*",
+      "unsigned char",
+      "unsigned char"
+    ],
+    "return": "void",
+    "source": "abi/pan_keys.cpp",
+    "output": "evidence/typed-pan-keys/17c49c.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-pan-keys/batch.assertions",
+    "assertions_sha256": "2602fe24c2c55fe01b1a87fcc6d6d4af89c4e6e7eb74d80d4d848c5e3b24ad20",
+    "output_sha256": "a355fbd8fa4786bd3a820a1185f28fd44d4eb570ae00ca750f230d88750872fd",
+    "json_output": "evidence/typed-pan-keys/batch.json",
+    "json_sha256": "d8bedfc377a62f8eb7430c8257eea350d5d20158c4b6aef5559d714b765f9fdd"
+  },
+  {
+    "addr": "0x17efa4",
+    "name": "CCanFordWc::DealPanKey",
+    "symbols": [
+      "_ZN10CCanFordWc10DealPanKeyEhh"
+    ],
+    "dependencies": {
+      "_Z13Can_GetUIModev": {
+        "addr": "0xc8b08",
+        "name": "Can_GetUIMode()",
+        "symbol": "_Z13Can_GetUIModev",
+        "types": [],
+        "return": "unsigned int",
+        "member": false,
+        "inferred_kuna_return": "unsigned int"
+      },
+      "_ZN10CCanFordWc7SyncKeyEhhh": {
+        "addr": "0x17ef8c",
+        "name": "CCanFordWc::SyncKey(unsigned char, unsigned char, unsigned char)",
+        "symbol": "_ZN10CCanFordWc7SyncKeyEhhh",
+        "types": [
+          "void*",
+          "unsigned char",
+          "unsigned char",
+          "unsigned char"
+        ],
+        "return": "void",
+        "member": true,
+        "inferred_kuna_return": "void"
+      },
+      "_ZN4CCan15HandleKeyDirectEi": {
+        "addr": "0xc500c",
+        "name": "CCan::HandleKeyDirect(int)",
+        "symbol": "_ZN4CCan15HandleKeyDirectEi",
+        "types": [
+          "void*",
+          "int"
+        ],
+        "return": "unsigned int",
+        "member": true,
+        "inferred_kuna_return": "unsigned int"
+      }
+    },
+    "types": [
+      "void*",
+      "unsigned char",
+      "unsigned char"
+    ],
+    "return": "void",
+    "source": "abi/pan_keys.cpp",
+    "output": "evidence/typed-pan-keys/17efa4.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-pan-keys/batch.assertions",
+    "assertions_sha256": "2602fe24c2c55fe01b1a87fcc6d6d4af89c4e6e7eb74d80d4d848c5e3b24ad20",
+    "output_sha256": "fc9c196540b40c60fb35645de1ba446c8f685f6a5869456352725c8ac5f41caf",
+    "json_output": "evidence/typed-pan-keys/batch.json",
+    "json_sha256": "d8bedfc377a62f8eb7430c8257eea350d5d20158c4b6aef5559d714b765f9fdd"
+  },
+  {
+    "addr": "0x17f78c",
+    "name": "CCanBJ20Wc::DealPanKey",
+    "symbols": [
+      "_ZN10CCanBJ20Wc10DealPanKeyEPh"
+    ],
+    "dependencies": {
+      "_ZN4CCan15HandleKeyDirectEi": {
+        "addr": "0xc500c",
+        "name": "CCan::HandleKeyDirect(int)",
+        "symbol": "_ZN4CCan15HandleKeyDirectEi",
+        "types": [
+          "void*",
+          "int"
+        ],
+        "return": "unsigned int",
+        "member": true,
+        "inferred_kuna_return": "unsigned int"
+      }
+    },
+    "types": [
+      "void*",
+      "unsigned char*"
+    ],
+    "return": "void",
+    "source": "abi/pan_keys.cpp",
+    "output": "evidence/typed-pan-keys/17f78c.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-pan-keys/batch.assertions",
+    "assertions_sha256": "2602fe24c2c55fe01b1a87fcc6d6d4af89c4e6e7eb74d80d4d848c5e3b24ad20",
+    "output_sha256": "dba906dc7378155c1240592da0d88e5441840a22236b98dc66dc26640b76dacf",
+    "json_output": "evidence/typed-pan-keys/batch.json",
+    "json_sha256": "d8bedfc377a62f8eb7430c8257eea350d5d20158c4b6aef5559d714b765f9fdd"
+  },
+  {
+    "addr": "0x17fd08",
+    "name": "CCanDFWc::DealPanKey",
+    "symbols": [
+      "_ZN8CCanDFWc10DealPanKeyEhh"
+    ],
+    "dependencies": {
+      "_ZN4CCan15HandleKeyDirectEi": {
+        "addr": "0xc500c",
+        "name": "CCan::HandleKeyDirect(int)",
+        "symbol": "_ZN4CCan15HandleKeyDirectEi",
+        "types": [
+          "void*",
+          "int"
+        ],
+        "return": "unsigned int",
+        "member": true,
+        "inferred_kuna_return": "unsigned int"
+      }
+    },
+    "types": [
+      "void*",
+      "unsigned char",
+      "unsigned char"
+    ],
+    "return": "void",
+    "source": "abi/pan_keys.cpp",
+    "output": "evidence/typed-pan-keys/17fd08.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-pan-keys/batch.assertions",
+    "assertions_sha256": "2602fe24c2c55fe01b1a87fcc6d6d4af89c4e6e7eb74d80d4d848c5e3b24ad20",
+    "output_sha256": "78dd216cf194f1adaebe0ec84439a79c62ca1ea8e985137783684a3e2fb4c32e",
+    "json_output": "evidence/typed-pan-keys/batch.json",
+    "json_sha256": "d8bedfc377a62f8eb7430c8257eea350d5d20158c4b6aef5559d714b765f9fdd"
+  },
+  {
+    "addr": "0x18045c",
+    "name": "CCanChanACs75Wc::DealPanKey",
+    "symbols": [
+      "_ZN15CCanChanACs75Wc10DealPanKeyEhh"
+    ],
+    "dependencies": {
+      "_ZN4CCan15HandleKeyDirectEi": {
+        "addr": "0xc500c",
+        "name": "CCan::HandleKeyDirect(int)",
+        "symbol": "_ZN4CCan15HandleKeyDirectEi",
+        "types": [
+          "void*",
+          "int"
+        ],
+        "return": "unsigned int",
+        "member": true,
+        "inferred_kuna_return": "unsigned int"
+      }
+    },
+    "types": [
+      "void*",
+      "unsigned char",
+      "unsigned char"
+    ],
+    "return": "void",
+    "source": "abi/pan_keys.cpp",
+    "output": "evidence/typed-pan-keys/18045c.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-pan-keys/batch.assertions",
+    "assertions_sha256": "2602fe24c2c55fe01b1a87fcc6d6d4af89c4e6e7eb74d80d4d848c5e3b24ad20",
+    "output_sha256": "963df79a73e7989f9bef765a816c9e406f1f27b0b864f240c975b9064254cbd7",
+    "json_output": "evidence/typed-pan-keys/batch.json",
+    "json_sha256": "d8bedfc377a62f8eb7430c8257eea350d5d20158c4b6aef5559d714b765f9fdd"
+  },
+  {
+    "addr": "0x180cc8",
+    "name": "CCanTrumpchiWc::DealPanKey",
+    "symbols": [
+      "_ZN14CCanTrumpchiWc10DealPanKeyEhh"
+    ],
+    "dependencies": {
+      "_ZN4CCan15HandleKeyDirectEi": {
+        "addr": "0xc500c",
+        "name": "CCan::HandleKeyDirect(int)",
+        "symbol": "_ZN4CCan15HandleKeyDirectEi",
+        "types": [
+          "void*",
+          "int"
+        ],
+        "return": "unsigned int",
+        "member": true,
+        "inferred_kuna_return": "unsigned int"
+      }
+    },
+    "types": [
+      "void*",
+      "unsigned char",
+      "unsigned char"
+    ],
+    "return": "void",
+    "source": "abi/pan_keys.cpp",
+    "output": "evidence/typed-pan-keys/180cc8.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-pan-keys/batch.assertions",
+    "assertions_sha256": "2602fe24c2c55fe01b1a87fcc6d6d4af89c4e6e7eb74d80d4d848c5e3b24ad20",
+    "output_sha256": "d6e4ca537c9935ef1196ec297dcb7668c775e2cdd7e144302d6880b9f6bfc42b",
+    "json_output": "evidence/typed-pan-keys/batch.json",
+    "json_sha256": "d8bedfc377a62f8eb7430c8257eea350d5d20158c4b6aef5559d714b765f9fdd"
+  },
+  {
+    "addr": "0x1817e0",
+    "name": "CCanChryslerWc::DealPanKey",
+    "symbols": [
+      "_ZN14CCanChryslerWc10DealPanKeyEhh"
+    ],
+    "dependencies": {
+      "_ZN4CCan15HandleKeyDirectEi": {
+        "addr": "0xc500c",
+        "name": "CCan::HandleKeyDirect(int)",
+        "symbol": "_ZN4CCan15HandleKeyDirectEi",
+        "types": [
+          "void*",
+          "int"
+        ],
+        "return": "unsigned int",
+        "member": true,
+        "inferred_kuna_return": "unsigned int"
+      }
+    },
+    "types": [
+      "void*",
+      "unsigned char",
+      "unsigned char"
+    ],
+    "return": "void",
+    "source": "abi/pan_keys.cpp",
+    "output": "evidence/typed-pan-keys/1817e0.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-pan-keys/batch.assertions",
+    "assertions_sha256": "2602fe24c2c55fe01b1a87fcc6d6d4af89c4e6e7eb74d80d4d848c5e3b24ad20",
+    "output_sha256": "0c616ef5767ff1df698998f91937333c689e27cac0aeced320d57f465163d5be",
+    "json_output": "evidence/typed-pan-keys/batch.json",
+    "json_sha256": "d8bedfc377a62f8eb7430c8257eea350d5d20158c4b6aef5559d714b765f9fdd"
+  },
+  {
+    "addr": "0x182958",
+    "name": "CCanBmwX1Wc::DealPanKey",
+    "symbols": [
+      "_ZN11CCanBmwX1Wc10DealPanKeyEPh"
+    ],
+    "dependencies": {
+      "_ZN4CCan15HandleKeyDirectEi": {
+        "addr": "0xc500c",
+        "name": "CCan::HandleKeyDirect(int)",
+        "symbol": "_ZN4CCan15HandleKeyDirectEi",
+        "types": [
+          "void*",
+          "int"
+        ],
+        "return": "unsigned int",
+        "member": true,
+        "inferred_kuna_return": "unsigned int"
+      },
+      "_ZN4CCan8HandleACEv": {
+        "addr": "0xc5550",
+        "name": "CCan::HandleAC()",
+        "symbol": "_ZN4CCan8HandleACEv",
+        "types": [
+          "void*"
+        ],
+        "return": "unsigned int",
+        "member": true,
+        "inferred_kuna_return": "unsigned int"
+      }
+    },
+    "types": [
+      "void*",
+      "unsigned char*"
+    ],
+    "return": "void",
+    "source": "abi/pan_keys.cpp",
+    "output": "evidence/typed-pan-keys/182958.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-pan-keys/batch.assertions",
+    "assertions_sha256": "2602fe24c2c55fe01b1a87fcc6d6d4af89c4e6e7eb74d80d4d848c5e3b24ad20",
+    "output_sha256": "d3ef77291f535e6b3de3cf1d872a204ffd7974dfe41ffdb59a833dde2a35c268",
+    "json_output": "evidence/typed-pan-keys/batch.json",
+    "json_sha256": "d8bedfc377a62f8eb7430c8257eea350d5d20158c4b6aef5559d714b765f9fdd"
+  },
+  {
+    "addr": "0x183368",
+    "name": "CCanMzdWc::DealPanKey",
+    "symbols": [
+      "_ZN9CCanMzdWc10DealPanKeyEhh"
+    ],
+    "dependencies": {
+      "_ZN4CCan15HandleKeyDirectEi": {
+        "addr": "0xc500c",
+        "name": "CCan::HandleKeyDirect(int)",
+        "symbol": "_ZN4CCan15HandleKeyDirectEi",
+        "types": [
+          "void*",
+          "int"
+        ],
+        "return": "unsigned int",
+        "member": true,
+        "inferred_kuna_return": "unsigned int"
+      }
+    },
+    "types": [
+      "void*",
+      "unsigned char",
+      "unsigned char"
+    ],
+    "return": "void",
+    "source": "abi/pan_keys.cpp",
+    "output": "evidence/typed-pan-keys/183368.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-pan-keys/batch.assertions",
+    "assertions_sha256": "2602fe24c2c55fe01b1a87fcc6d6d4af89c4e6e7eb74d80d4d848c5e3b24ad20",
+    "output_sha256": "c66254714b5eba0a2aa9f30d0787be9e7722d917492b403f9c0e7c9c50aa84c5",
+    "json_output": "evidence/typed-pan-keys/batch.json",
+    "json_sha256": "d8bedfc377a62f8eb7430c8257eea350d5d20158c4b6aef5559d714b765f9fdd"
+  },
+  {
+    "addr": "0x1844f0",
+    "name": "CCanBenzWc::DealPanKey",
+    "symbols": [
+      "_ZN10CCanBenzWc10DealPanKeyEPh"
+    ],
+    "dependencies": {
+      "_ZN4CCan15HandleKeyDirectEi": {
+        "addr": "0xc500c",
+        "name": "CCan::HandleKeyDirect(int)",
+        "symbol": "_ZN4CCan15HandleKeyDirectEi",
+        "types": [
+          "void*",
+          "int"
+        ],
+        "return": "unsigned int",
+        "member": true,
+        "inferred_kuna_return": "unsigned int"
+      }
+    },
+    "types": [
+      "void*",
+      "unsigned char*"
+    ],
+    "return": "void",
+    "source": "abi/pan_keys.cpp",
+    "output": "evidence/typed-pan-keys/1844f0.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-pan-keys/batch.assertions",
+    "assertions_sha256": "2602fe24c2c55fe01b1a87fcc6d6d4af89c4e6e7eb74d80d4d848c5e3b24ad20",
+    "output_sha256": "114a822ea9a4de4246e21d5bfde86b8d103351879c3944da673fd3666e44df25",
+    "json_output": "evidence/typed-pan-keys/batch.json",
+    "json_sha256": "d8bedfc377a62f8eb7430c8257eea350d5d20158c4b6aef5559d714b765f9fdd"
+  },
+  {
+    "addr": "0x184df8",
+    "name": "CCanVenuciaWc::DealPanKey",
+    "symbols": [
+      "_ZN13CCanVenuciaWc10DealPanKeyEhh"
+    ],
+    "dependencies": {
+      "_ZN4CCan15HandleKeyDirectEi": {
+        "addr": "0xc500c",
+        "name": "CCan::HandleKeyDirect(int)",
+        "symbol": "_ZN4CCan15HandleKeyDirectEi",
+        "types": [
+          "void*",
+          "int"
+        ],
+        "return": "unsigned int",
+        "member": true,
+        "inferred_kuna_return": "unsigned int"
+      }
+    },
+    "types": [
+      "void*",
+      "unsigned char",
+      "unsigned char"
+    ],
+    "return": "void",
+    "source": "abi/pan_keys.cpp",
+    "output": "evidence/typed-pan-keys/184df8.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-pan-keys/batch.assertions",
+    "assertions_sha256": "2602fe24c2c55fe01b1a87fcc6d6d4af89c4e6e7eb74d80d4d848c5e3b24ad20",
+    "output_sha256": "7f371a84e54062b20c0605d1cd71e323b595badd90f6b590596e26045d8caa2f",
+    "json_output": "evidence/typed-pan-keys/batch.json",
+    "json_sha256": "d8bedfc377a62f8eb7430c8257eea350d5d20158c4b6aef5559d714b765f9fdd"
+  },
+  {
+    "addr": "0x1865fc",
+    "name": "CCanElysionWc::DealPanKey",
+    "symbols": [
+      "_ZN13CCanElysionWc10DealPanKeyEPh"
+    ],
+    "dependencies": {
+      "_ZN4CCan15HandleKeyDirectEi": {
+        "addr": "0xc500c",
+        "name": "CCan::HandleKeyDirect(int)",
+        "symbol": "_ZN4CCan15HandleKeyDirectEi",
+        "types": [
+          "void*",
+          "int"
+        ],
+        "return": "unsigned int",
+        "member": true,
+        "inferred_kuna_return": "unsigned int"
+      }
+    },
+    "types": [
+      "void*",
+      "unsigned char*"
+    ],
+    "return": "void",
+    "source": "abi/pan_keys.cpp",
+    "output": "evidence/typed-pan-keys/1865fc.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-pan-keys/batch.assertions",
+    "assertions_sha256": "2602fe24c2c55fe01b1a87fcc6d6d4af89c4e6e7eb74d80d4d848c5e3b24ad20",
+    "output_sha256": "234fb34e59ee2362e2bea792f153910decdcd8a25f79882c06b4f8823eb81138",
+    "json_output": "evidence/typed-pan-keys/batch.json",
+    "json_sha256": "d8bedfc377a62f8eb7430c8257eea350d5d20158c4b6aef5559d714b765f9fdd"
+  },
+  {
+    "addr": "0x187404",
+    "name": "CCanCcH6Wc::DealPanKey",
+    "symbols": [
+      "_ZN10CCanCcH6Wc10DealPanKeyEPh"
+    ],
+    "dependencies": {
+      "_ZN4CCan15HandleKeyDirectEi": {
+        "addr": "0xc500c",
+        "name": "CCan::HandleKeyDirect(int)",
+        "symbol": "_ZN4CCan15HandleKeyDirectEi",
+        "types": [
+          "void*",
+          "int"
+        ],
+        "return": "unsigned int",
+        "member": true,
+        "inferred_kuna_return": "unsigned int"
+      }
+    },
+    "types": [
+      "void*",
+      "unsigned char*"
+    ],
+    "return": "void",
+    "source": "abi/pan_keys.cpp",
+    "output": "evidence/typed-pan-keys/187404.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-pan-keys/batch.assertions",
+    "assertions_sha256": "2602fe24c2c55fe01b1a87fcc6d6d4af89c4e6e7eb74d80d4d848c5e3b24ad20",
+    "output_sha256": "e1fa2071cdc315ba6396b800896618a58dd8aed8b4489a7a4f372807e0954e32",
+    "json_output": "evidence/typed-pan-keys/batch.json",
+    "json_sha256": "d8bedfc377a62f8eb7430c8257eea350d5d20158c4b6aef5559d714b765f9fdd"
+  },
+  {
+    "addr": "0x1885d4",
+    "name": "CCanChryslerCompassWc::DealPanKey",
+    "symbols": [
+      "_ZN21CCanChryslerCompassWc10DealPanKeyEhh"
+    ],
+    "dependencies": {
+      "_ZN4CCan15HandleKeyDirectEi": {
+        "addr": "0xc500c",
+        "name": "CCan::HandleKeyDirect(int)",
+        "symbol": "_ZN4CCan15HandleKeyDirectEi",
+        "types": [
+          "void*",
+          "int"
+        ],
+        "return": "unsigned int",
+        "member": true,
+        "inferred_kuna_return": "unsigned int"
+      }
+    },
+    "types": [
+      "void*",
+      "unsigned char",
+      "unsigned char"
+    ],
+    "return": "void",
+    "source": "abi/pan_keys.cpp",
+    "output": "evidence/typed-pan-keys/1885d4.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-pan-keys/batch.assertions",
+    "assertions_sha256": "2602fe24c2c55fe01b1a87fcc6d6d4af89c4e6e7eb74d80d4d848c5e3b24ad20",
+    "output_sha256": "3e8e6e8cc9f6d1389024d91fb9bc91dc5d5ccd1d4f9180dba6d1bb85d1f58cfc",
+    "json_output": "evidence/typed-pan-keys/batch.json",
+    "json_sha256": "d8bedfc377a62f8eb7430c8257eea350d5d20158c4b6aef5559d714b765f9fdd"
+  },
+  {
+    "addr": "0x1890bc",
+    "name": "CCanCcH2Wc::DealPanKey",
+    "symbols": [
+      "_ZN10CCanCcH2Wc10DealPanKeyEPh"
+    ],
+    "dependencies": {
+      "_ZN4CCan15HandleKeyDirectEi": {
+        "addr": "0xc500c",
+        "name": "CCan::HandleKeyDirect(int)",
+        "symbol": "_ZN4CCan15HandleKeyDirectEi",
+        "types": [
+          "void*",
+          "int"
+        ],
+        "return": "unsigned int",
+        "member": true,
+        "inferred_kuna_return": "unsigned int"
+      },
+      "_ZNK4CCan13GetCanSubTypeEv": {
+        "addr": "0xc48ca",
+        "name": "CCan::GetCanSubType() const",
+        "symbol": "_ZNK4CCan13GetCanSubTypeEv",
+        "types": [
+          "void*"
+        ],
+        "return": "unsigned int",
+        "member": true,
+        "inferred_kuna_return": "unsigned int"
+      }
+    },
+    "types": [
+      "void*",
+      "unsigned char*"
+    ],
+    "return": "void",
+    "source": "abi/pan_keys.cpp",
+    "output": "evidence/typed-pan-keys/1890bc.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-pan-keys/batch.assertions",
+    "assertions_sha256": "2602fe24c2c55fe01b1a87fcc6d6d4af89c4e6e7eb74d80d4d848c5e3b24ad20",
+    "output_sha256": "d1d0d9a7ee6ab1870e338f663916ff55bcf64974bacdb87b6ad856ea31504d6f",
+    "json_output": "evidence/typed-pan-keys/batch.json",
+    "json_sha256": "d8bedfc377a62f8eb7430c8257eea350d5d20158c4b6aef5559d714b765f9fdd"
+  },
+  {
+    "addr": "0x18a52c",
+    "name": "CCanSailRwMgWc::DealPanKey",
+    "symbols": [
+      "_ZN14CCanSailRwMgWc10DealPanKeyEPh"
+    ],
+    "dependencies": {
+      "_ZN4CCan15HandleKeyDirectEi": {
+        "addr": "0xc500c",
+        "name": "CCan::HandleKeyDirect(int)",
+        "symbol": "_ZN4CCan15HandleKeyDirectEi",
+        "types": [
+          "void*",
+          "int"
+        ],
+        "return": "unsigned int",
+        "member": true,
+        "inferred_kuna_return": "unsigned int"
+      }
+    },
+    "types": [
+      "void*",
+      "unsigned char*"
+    ],
+    "return": "void",
+    "source": "abi/pan_keys.cpp",
+    "output": "evidence/typed-pan-keys/18a52c.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-pan-keys/batch.assertions",
+    "assertions_sha256": "2602fe24c2c55fe01b1a87fcc6d6d4af89c4e6e7eb74d80d4d848c5e3b24ad20",
+    "output_sha256": "09c340fb56911ac155cc621ec4433f376cf58abb2281943b1377758390976dc4",
+    "json_output": "evidence/typed-pan-keys/batch.json",
+    "json_sha256": "d8bedfc377a62f8eb7430c8257eea350d5d20158c4b6aef5559d714b765f9fdd"
+  },
+  {
+    "addr": "0x18b5b8",
+    "name": "CCanCheryWc::DealPanKey",
+    "symbols": [
+      "_ZN11CCanCheryWc10DealPanKeyEPh"
+    ],
+    "dependencies": {
+      "_ZN4CCan15HandleKeyDirectEi": {
+        "addr": "0xc500c",
+        "name": "CCan::HandleKeyDirect(int)",
+        "symbol": "_ZN4CCan15HandleKeyDirectEi",
+        "types": [
+          "void*",
+          "int"
+        ],
+        "return": "unsigned int",
+        "member": true,
+        "inferred_kuna_return": "unsigned int"
+      },
+      "_ZN4CCan9GetBtInfoEv": {
+        "addr": "0xc4f9c",
+        "name": "CCan::GetBtInfo()",
+        "symbol": "_ZN4CCan9GetBtInfoEv",
+        "types": [
+          "void*"
+        ],
+        "return": "unsigned int",
+        "member": true,
+        "inferred_kuna_return": "unsigned int"
+      }
+    },
+    "types": [
+      "void*",
+      "unsigned char*"
+    ],
+    "return": "void",
+    "source": "abi/pan_keys.cpp",
+    "output": "evidence/typed-pan-keys/18b5b8.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-pan-keys/batch.assertions",
+    "assertions_sha256": "2602fe24c2c55fe01b1a87fcc6d6d4af89c4e6e7eb74d80d4d848c5e3b24ad20",
+    "output_sha256": "06a4c7d6268501b35ecb12a642bf5c7c7aff2b3df3002b88ea78d8f31f8b1f0d",
+    "json_output": "evidence/typed-pan-keys/batch.json",
+    "json_sha256": "d8bedfc377a62f8eb7430c8257eea350d5d20158c4b6aef5559d714b765f9fdd"
+  },
+  {
+    "addr": "0x18c798",
+    "name": "CCanBaoJunWc::DealPanKey",
+    "symbols": [
+      "_ZN12CCanBaoJunWc10DealPanKeyEPh"
+    ],
+    "dependencies": {
+      "_ZN4CCan15HandleKeyDirectEi": {
+        "addr": "0xc500c",
+        "name": "CCan::HandleKeyDirect(int)",
+        "symbol": "_ZN4CCan15HandleKeyDirectEi",
+        "types": [
+          "void*",
+          "int"
+        ],
+        "return": "unsigned int",
+        "member": true,
+        "inferred_kuna_return": "unsigned int"
+      }
+    },
+    "types": [
+      "void*",
+      "unsigned char*"
+    ],
+    "return": "void",
+    "source": "abi/pan_keys.cpp",
+    "output": "evidence/typed-pan-keys/18c798.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-pan-keys/batch.assertions",
+    "assertions_sha256": "2602fe24c2c55fe01b1a87fcc6d6d4af89c4e6e7eb74d80d4d848c5e3b24ad20",
+    "output_sha256": "2aa50e91678ca85dbe268e831c88dbe5d345a92414a4cab92569c64d94b22afc",
+    "json_output": "evidence/typed-pan-keys/batch.json",
+    "json_sha256": "d8bedfc377a62f8eb7430c8257eea350d5d20158c4b6aef5559d714b765f9fdd"
+  },
+  {
+    "addr": "0x18e3c0",
+    "name": "CCanX40Wc::DealPanKey",
+    "symbols": [
+      "_ZN9CCanX40Wc10DealPanKeyEPh"
+    ],
+    "dependencies": {
+      "_ZN4CCan15HandleKeyDirectEi": {
+        "addr": "0xc500c",
+        "name": "CCan::HandleKeyDirect(int)",
+        "symbol": "_ZN4CCan15HandleKeyDirectEi",
+        "types": [
+          "void*",
+          "int"
+        ],
+        "return": "unsigned int",
+        "member": true,
+        "inferred_kuna_return": "unsigned int"
+      }
+    },
+    "types": [
+      "void*",
+      "unsigned char*"
+    ],
+    "return": "void",
+    "source": "abi/pan_keys.cpp",
+    "output": "evidence/typed-pan-keys/18e3c0.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-pan-keys/batch.assertions",
+    "assertions_sha256": "2602fe24c2c55fe01b1a87fcc6d6d4af89c4e6e7eb74d80d4d848c5e3b24ad20",
+    "output_sha256": "59994acb1957cbde15a74dc1c26ccb7abc51b7771965e6705909a6dc2c4c4f4d",
+    "json_output": "evidence/typed-pan-keys/batch.json",
+    "json_sha256": "d8bedfc377a62f8eb7430c8257eea350d5d20158c4b6aef5559d714b765f9fdd"
+  },
+  {
+    "addr": "0x18e634",
+    "name": "CCanB502016Wc::DealPanKey",
+    "symbols": [
+      "_ZN13CCanB502016Wc10DealPanKeyEPh"
+    ],
+    "dependencies": {
+      "_ZN4CCan15HandleKeyDirectEi": {
+        "addr": "0xc500c",
+        "name": "CCan::HandleKeyDirect(int)",
+        "symbol": "_ZN4CCan15HandleKeyDirectEi",
+        "types": [
+          "void*",
+          "int"
+        ],
+        "return": "unsigned int",
+        "member": true,
+        "inferred_kuna_return": "unsigned int"
+      }
+    },
+    "types": [
+      "void*",
+      "unsigned char*"
+    ],
+    "return": "void",
+    "source": "abi/pan_keys.cpp",
+    "output": "evidence/typed-pan-keys/18e634.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-pan-keys/batch.assertions",
+    "assertions_sha256": "2602fe24c2c55fe01b1a87fcc6d6d4af89c4e6e7eb74d80d4d848c5e3b24ad20",
+    "output_sha256": "db217ee50b647da82841b7e63c87cbcaa1af0e9ca783216286118b8d5aec76e2",
+    "json_output": "evidence/typed-pan-keys/batch.json",
+    "json_sha256": "d8bedfc377a62f8eb7430c8257eea350d5d20158c4b6aef5559d714b765f9fdd"
+  },
+  {
+    "addr": "0x18eb98",
+    "name": "CCanX802017Wc::DealPanKey",
+    "symbols": [
+      "_ZN13CCanX802017Wc10DealPanKeyEPh"
+    ],
+    "dependencies": {
+      "_ZN4CCan15HandleKeyDirectEi": {
+        "addr": "0xc500c",
+        "name": "CCan::HandleKeyDirect(int)",
+        "symbol": "_ZN4CCan15HandleKeyDirectEi",
+        "types": [
+          "void*",
+          "int"
+        ],
+        "return": "unsigned int",
+        "member": true,
+        "inferred_kuna_return": "unsigned int"
+      }
+    },
+    "types": [
+      "void*",
+      "unsigned char*"
+    ],
+    "return": "void",
+    "source": "abi/pan_keys.cpp",
+    "output": "evidence/typed-pan-keys/18eb98.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-pan-keys/batch.assertions",
+    "assertions_sha256": "2602fe24c2c55fe01b1a87fcc6d6d4af89c4e6e7eb74d80d4d848c5e3b24ad20",
+    "output_sha256": "8201a8c2ba03053234a5586aa89426be26e08922db4f6b5debeaaa67706542f6",
+    "json_output": "evidence/typed-pan-keys/batch.json",
+    "json_sha256": "d8bedfc377a62f8eb7430c8257eea350d5d20158c4b6aef5559d714b765f9fdd"
+  },
+  {
+    "addr": "0x18f6d0",
+    "name": "CCanHmV70Wc::DealPanKey",
+    "symbols": [
+      "_ZN11CCanHmV70Wc10DealPanKeyEPh"
+    ],
+    "dependencies": {
+      "_ZN4CCan15HandleKeyDirectEi": {
+        "addr": "0xc500c",
+        "name": "CCan::HandleKeyDirect(int)",
+        "symbol": "_ZN4CCan15HandleKeyDirectEi",
+        "types": [
+          "void*",
+          "int"
+        ],
+        "return": "unsigned int",
+        "member": true,
+        "inferred_kuna_return": "unsigned int"
+      }
+    },
+    "types": [
+      "void*",
+      "unsigned char*"
+    ],
+    "return": "void",
+    "source": "abi/pan_keys.cpp",
+    "output": "evidence/typed-pan-keys/18f6d0.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-pan-keys/batch.assertions",
+    "assertions_sha256": "2602fe24c2c55fe01b1a87fcc6d6d4af89c4e6e7eb74d80d4d848c5e3b24ad20",
+    "output_sha256": "fc6c1d6d5bc956c91e77c6bd0e11bbd72333ce413c3cf480ec7dc2e09305e4ca",
+    "json_output": "evidence/typed-pan-keys/batch.json",
+    "json_sha256": "d8bedfc377a62f8eb7430c8257eea350d5d20158c4b6aef5559d714b765f9fdd"
+  },
+  {
+    "addr": "0x18ff6c",
+    "name": "CCanFordMondeo2013Wc::DealPanKey",
+    "symbols": [
+      "_ZN20CCanFordMondeo2013Wc10DealPanKeyEhh"
+    ],
+    "dependencies": {
+      "_ZN4CCan15HandleKeyDirectEi": {
+        "addr": "0xc500c",
+        "name": "CCan::HandleKeyDirect(int)",
+        "symbol": "_ZN4CCan15HandleKeyDirectEi",
+        "types": [
+          "void*",
+          "int"
+        ],
+        "return": "unsigned int",
+        "member": true,
+        "inferred_kuna_return": "unsigned int"
+      }
+    },
+    "types": [
+      "void*",
+      "unsigned char",
+      "unsigned char"
+    ],
+    "return": "void",
+    "source": "abi/pan_keys.cpp",
+    "output": "evidence/typed-pan-keys/18ff6c.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-pan-keys/batch.assertions",
+    "assertions_sha256": "2602fe24c2c55fe01b1a87fcc6d6d4af89c4e6e7eb74d80d4d848c5e3b24ad20",
+    "output_sha256": "a9d56606bf4b83a600ce9e4bb3cf88bc2e31cf2aeb657bf165bbad04f2b53c79",
+    "json_output": "evidence/typed-pan-keys/batch.json",
+    "json_sha256": "d8bedfc377a62f8eb7430c8257eea350d5d20158c4b6aef5559d714b765f9fdd"
+  },
+  {
+    "addr": "0x19b9e8",
+    "name": "CCanChanAWc::DealPanKey",
+    "symbols": [
+      "_ZN11CCanChanAWc10DealPanKeyEhh"
+    ],
+    "dependencies": {
+      "_ZN4CCan15HandleKeyDirectEi": {
+        "addr": "0xc500c",
+        "name": "CCan::HandleKeyDirect(int)",
+        "symbol": "_ZN4CCan15HandleKeyDirectEi",
+        "types": [
+          "void*",
+          "int"
+        ],
+        "return": "unsigned int",
+        "member": true,
+        "inferred_kuna_return": "unsigned int"
+      }
+    },
+    "types": [
+      "void*",
+      "unsigned char",
+      "unsigned char"
+    ],
+    "return": "void",
+    "source": "abi/pan_keys.cpp",
+    "output": "evidence/typed-pan-keys/19b9e8.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-pan-keys/batch.assertions",
+    "assertions_sha256": "2602fe24c2c55fe01b1a87fcc6d6d4af89c4e6e7eb74d80d4d848c5e3b24ad20",
+    "output_sha256": "417f41b2e79780aee07adfb1632598cc6e3eef7c936edef4c04e093e726cabe7",
+    "json_output": "evidence/typed-pan-keys/batch.json",
+    "json_sha256": "d8bedfc377a62f8eb7430c8257eea350d5d20158c4b6aef5559d714b765f9fdd"
+  },
+  {
+    "addr": "0x19df78",
+    "name": "CCanVenuciaM50fWc::DealPanKey",
+    "symbols": [
+      "_ZN17CCanVenuciaM50fWc10DealPanKeyEhh"
+    ],
+    "dependencies": {
+      "_ZN4CCan15HandleKeyDirectEi": {
+        "addr": "0xc500c",
+        "name": "CCan::HandleKeyDirect(int)",
+        "symbol": "_ZN4CCan15HandleKeyDirectEi",
+        "types": [
+          "void*",
+          "int"
+        ],
+        "return": "unsigned int",
+        "member": true,
+        "inferred_kuna_return": "unsigned int"
+      }
+    },
+    "types": [
+      "void*",
+      "unsigned char",
+      "unsigned char"
+    ],
+    "return": "void",
+    "source": "abi/pan_keys.cpp",
+    "output": "evidence/typed-pan-keys/19df78.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-pan-keys/batch.assertions",
+    "assertions_sha256": "2602fe24c2c55fe01b1a87fcc6d6d4af89c4e6e7eb74d80d4d848c5e3b24ad20",
+    "output_sha256": "b3826c57b3d913b13603c90c73fbfe63014b0b7b225efe8e441aa841b5c0582e",
+    "json_output": "evidence/typed-pan-keys/batch.json",
+    "json_sha256": "d8bedfc377a62f8eb7430c8257eea350d5d20158c4b6aef5559d714b765f9fdd"
+  },
+  {
+    "addr": "0x1a2e4c",
+    "name": "CCanZHWc::DealPanKey",
+    "symbols": [
+      "_ZN8CCanZHWc10DealPanKeyEPh"
+    ],
+    "dependencies": {
+      "_ZN4CCan15HandleKeyDirectEi": {
+        "addr": "0xc500c",
+        "name": "CCan::HandleKeyDirect(int)",
+        "symbol": "_ZN4CCan15HandleKeyDirectEi",
+        "types": [
+          "void*",
+          "int"
+        ],
+        "return": "unsigned int",
+        "member": true,
+        "inferred_kuna_return": "unsigned int"
+      }
+    },
+    "types": [
+      "void*",
+      "unsigned char*"
+    ],
+    "return": "void",
+    "source": "abi/pan_keys.cpp",
+    "output": "evidence/typed-pan-keys/1a2e4c.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-pan-keys/batch.assertions",
+    "assertions_sha256": "2602fe24c2c55fe01b1a87fcc6d6d4af89c4e6e7eb74d80d4d848c5e3b24ad20",
+    "output_sha256": "90d284494ffd951a13db0c0408dc792475166183252576581c1da34fe31a9509",
+    "json_output": "evidence/typed-pan-keys/batch.json",
+    "json_sha256": "d8bedfc377a62f8eb7430c8257eea350d5d20158c4b6aef5559d714b765f9fdd"
+  },
+  {
+    "addr": "0x1a3778",
+    "name": "CCanNissanRich6Wc::DealPanKey",
+    "symbols": [
+      "_ZN17CCanNissanRich6Wc10DealPanKeyEhh"
+    ],
+    "dependencies": {
+      "_ZN4CCan15HandleKeyDirectEi": {
+        "addr": "0xc500c",
+        "name": "CCan::HandleKeyDirect(int)",
+        "symbol": "_ZN4CCan15HandleKeyDirectEi",
+        "types": [
+          "void*",
+          "int"
+        ],
+        "return": "unsigned int",
+        "member": true,
+        "inferred_kuna_return": "unsigned int"
+      }
+    },
+    "types": [
+      "void*",
+      "unsigned char",
+      "unsigned char"
+    ],
+    "return": "void",
+    "source": "abi/pan_keys.cpp",
+    "output": "evidence/typed-pan-keys/1a3778.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-pan-keys/batch.assertions",
+    "assertions_sha256": "2602fe24c2c55fe01b1a87fcc6d6d4af89c4e6e7eb74d80d4d848c5e3b24ad20",
+    "output_sha256": "35427d9a2aac59219e1fa0ad81117794236cf46ff7eae483b2edeef6265cf226",
+    "json_output": "evidence/typed-pan-keys/batch.json",
+    "json_sha256": "d8bedfc377a62f8eb7430c8257eea350d5d20158c4b6aef5559d714b765f9fdd"
+  },
+  {
+    "addr": "0x1a7330",
+    "name": "CCanLuxgenWc::DealPanKey",
+    "symbols": [
+      "_ZN12CCanLuxgenWc10DealPanKeyEPh"
+    ],
+    "dependencies": {
+      "_ZN4CCan15HandleKeyDirectEi": {
+        "addr": "0xc500c",
+        "name": "CCan::HandleKeyDirect(int)",
+        "symbol": "_ZN4CCan15HandleKeyDirectEi",
+        "types": [
+          "void*",
+          "int"
+        ],
+        "return": "unsigned int",
+        "member": true,
+        "inferred_kuna_return": "unsigned int"
+      }
+    },
+    "types": [
+      "void*",
+      "unsigned char*"
+    ],
+    "return": "void",
+    "source": "abi/pan_keys.cpp",
+    "output": "evidence/typed-pan-keys/1a7330.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-pan-keys/batch.assertions",
+    "assertions_sha256": "2602fe24c2c55fe01b1a87fcc6d6d4af89c4e6e7eb74d80d4d848c5e3b24ad20",
+    "output_sha256": "5974ed171cded39066179cecec7da8668d9b8e9712fe2da3c5f45b5a4f4db484",
+    "json_output": "evidence/typed-pan-keys/batch.json",
+    "json_sha256": "d8bedfc377a62f8eb7430c8257eea350d5d20158c4b6aef5559d714b765f9fdd"
+  },
+  {
+    "addr": "0x1a7eac",
+    "name": "CCanMgZsWc::DealPanKey",
+    "symbols": [
+      "_ZN10CCanMgZsWc10DealPanKeyEPh"
+    ],
+    "dependencies": {
+      "_ZN4CCan15HandleKeyDirectEi": {
+        "addr": "0xc500c",
+        "name": "CCan::HandleKeyDirect(int)",
+        "symbol": "_ZN4CCan15HandleKeyDirectEi",
+        "types": [
+          "void*",
+          "int"
+        ],
+        "return": "unsigned int",
+        "member": true,
+        "inferred_kuna_return": "unsigned int"
+      }
+    },
+    "types": [
+      "void*",
+      "unsigned char*"
+    ],
+    "return": "void",
+    "source": "abi/pan_keys.cpp",
+    "output": "evidence/typed-pan-keys/1a7eac.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-pan-keys/batch.assertions",
+    "assertions_sha256": "2602fe24c2c55fe01b1a87fcc6d6d4af89c4e6e7eb74d80d4d848c5e3b24ad20",
+    "output_sha256": "869539cc4a332d8e4089dbcd80b8844f39de08751d047039decc6ec5b7fd69a9",
+    "json_output": "evidence/typed-pan-keys/batch.json",
+    "json_sha256": "d8bedfc377a62f8eb7430c8257eea350d5d20158c4b6aef5559d714b765f9fdd"
+  },
+  {
+    "addr": "0x1a9470",
+    "name": "CCanChanACos1Wc::DealPanKey",
+    "symbols": [
+      "_ZN15CCanChanACos1Wc10DealPanKeyEhh"
+    ],
+    "dependencies": {
+      "_ZN4CCan15HandleKeyDirectEi": {
+        "addr": "0xc500c",
+        "name": "CCan::HandleKeyDirect(int)",
+        "symbol": "_ZN4CCan15HandleKeyDirectEi",
+        "types": [
+          "void*",
+          "int"
+        ],
+        "return": "unsigned int",
+        "member": true,
+        "inferred_kuna_return": "unsigned int"
+      },
+      "_ZN4CCan7GotoWinEi": {
+        "addr": "0xc48d0",
+        "name": "CCan::GotoWin(int)",
+        "symbol": "_ZN4CCan7GotoWinEi",
+        "types": [
+          "void*",
+          "int"
+        ],
+        "return": "unsigned int",
+        "member": true,
+        "inferred_kuna_return": "unsigned int"
+      }
+    },
+    "types": [
+      "void*",
+      "unsigned char",
+      "unsigned char"
+    ],
+    "return": "void",
+    "source": "abi/pan_keys.cpp",
+    "output": "evidence/typed-pan-keys/1a9470.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-pan-keys/batch.assertions",
+    "assertions_sha256": "2602fe24c2c55fe01b1a87fcc6d6d4af89c4e6e7eb74d80d4d848c5e3b24ad20",
+    "output_sha256": "a13f49126f5e16e20d58b3a61ff58e2f0f5916ab52158d4d5aa661248bda3a44",
+    "json_output": "evidence/typed-pan-keys/batch.json",
+    "json_sha256": "d8bedfc377a62f8eb7430c8257eea350d5d20158c4b6aef5559d714b765f9fdd"
+  },
+  {
+    "addr": "0x1ab61c",
+    "name": "CCanDfJyX5Wc::DealPanKey",
+    "symbols": [
+      "_ZN12CCanDfJyX5Wc10DealPanKeyEhh"
+    ],
+    "dependencies": {
+      "_ZN4CCan15HandleKeyDirectEi": {
+        "addr": "0xc500c",
+        "name": "CCan::HandleKeyDirect(int)",
+        "symbol": "_ZN4CCan15HandleKeyDirectEi",
+        "types": [
+          "void*",
+          "int"
+        ],
+        "return": "unsigned int",
+        "member": true,
+        "inferred_kuna_return": "unsigned int"
+      }
+    },
+    "types": [
+      "void*",
+      "unsigned char",
+      "unsigned char"
+    ],
+    "return": "void",
+    "source": "abi/pan_keys.cpp",
+    "output": "evidence/typed-pan-keys/1ab61c.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-pan-keys/batch.assertions",
+    "assertions_sha256": "2602fe24c2c55fe01b1a87fcc6d6d4af89c4e6e7eb74d80d4d848c5e3b24ad20",
+    "output_sha256": "e743e513e91d119c2e754b6270f35343dba28e18e665c70ba77275211cd1e57b",
+    "json_output": "evidence/typed-pan-keys/batch.json",
+    "json_sha256": "d8bedfc377a62f8eb7430c8257eea350d5d20158c4b6aef5559d714b765f9fdd"
+  },
+  {
+    "addr": "0x1ad168",
+    "name": "CCanMZD_Rzc::DealPanKey",
+    "symbols": [
+      "_ZN11CCanMZD_Rzc10DealPanKeyEhh"
+    ],
+    "dependencies": {
+      "_ZN11CCanMZD_Rzc8AudioSetEhh": {
+        "addr": "0x1ad150",
+        "name": "CCanMZD_Rzc::AudioSet(unsigned char, unsigned char)",
+        "symbol": "_ZN11CCanMZD_Rzc8AudioSetEhh",
+        "types": [
+          "void*",
+          "unsigned char",
+          "unsigned char"
+        ],
+        "return": "void",
+        "member": true,
+        "inferred_kuna_return": "void"
+      },
+      "_ZN4CCan15HandleKeyDirectEi": {
+        "addr": "0xc500c",
+        "name": "CCan::HandleKeyDirect(int)",
+        "symbol": "_ZN4CCan15HandleKeyDirectEi",
+        "types": [
+          "void*",
+          "int"
+        ],
+        "return": "unsigned int",
+        "member": true,
+        "inferred_kuna_return": "unsigned int"
+      },
+      "_ZNK4CCan13GetCanSubTypeEv": {
+        "addr": "0xc48ca",
+        "name": "CCan::GetCanSubType() const",
+        "symbol": "_ZNK4CCan13GetCanSubTypeEv",
+        "types": [
+          "void*"
+        ],
+        "return": "unsigned int",
+        "member": true,
+        "inferred_kuna_return": "unsigned int"
+      }
+    },
+    "types": [
+      "void*",
+      "unsigned char",
+      "unsigned char"
+    ],
+    "return": "void",
+    "source": "abi/pan_keys.cpp",
+    "output": "evidence/typed-pan-keys/1ad168.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-pan-keys/batch.assertions",
+    "assertions_sha256": "2602fe24c2c55fe01b1a87fcc6d6d4af89c4e6e7eb74d80d4d848c5e3b24ad20",
+    "output_sha256": "a7f7660508244ac0922a11fa52950c64641e425165658969ea97d75c4be8bf47",
+    "json_output": "evidence/typed-pan-keys/batch.json",
+    "json_sha256": "d8bedfc377a62f8eb7430c8257eea350d5d20158c4b6aef5559d714b765f9fdd"
+  },
+  {
+    "addr": "0x1ae4dc",
+    "name": "CCanFiatAllWc::DealPanKey",
+    "symbols": [
+      "_ZN13CCanFiatAllWc10DealPanKeyEPh"
+    ],
+    "dependencies": {
+      "_ZN4CCan15HandleKeyDirectEi": {
+        "addr": "0xc500c",
+        "name": "CCan::HandleKeyDirect(int)",
+        "symbol": "_ZN4CCan15HandleKeyDirectEi",
+        "types": [
+          "void*",
+          "int"
+        ],
+        "return": "unsigned int",
+        "member": true,
+        "inferred_kuna_return": "unsigned int"
+      }
+    },
+    "types": [
+      "void*",
+      "unsigned char*"
+    ],
+    "return": "void",
+    "source": "abi/pan_keys.cpp",
+    "output": "evidence/typed-pan-keys/1ae4dc.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-pan-keys/batch.assertions",
+    "assertions_sha256": "2602fe24c2c55fe01b1a87fcc6d6d4af89c4e6e7eb74d80d4d848c5e3b24ad20",
+    "output_sha256": "3607b550256c46b91522b76aba76a8149a79f003e92d7c2048bca59120865fc8",
+    "json_output": "evidence/typed-pan-keys/batch.json",
+    "json_sha256": "d8bedfc377a62f8eb7430c8257eea350d5d20158c4b6aef5559d714b765f9fdd"
+  },
+  {
+    "addr": "0x1b5804",
+    "name": "CCanTaTaWc::DealPanKey",
+    "symbols": [
+      "_ZN10CCanTaTaWc10DealPanKeyEPh"
+    ],
+    "dependencies": {
+      "_ZN4CCan15HandleKeyDirectEi": {
+        "addr": "0xc500c",
+        "name": "CCan::HandleKeyDirect(int)",
+        "symbol": "_ZN4CCan15HandleKeyDirectEi",
+        "types": [
+          "void*",
+          "int"
+        ],
+        "return": "unsigned int",
+        "member": true,
+        "inferred_kuna_return": "unsigned int"
+      }
+    },
+    "types": [
+      "void*",
+      "unsigned char*"
+    ],
+    "return": "void",
+    "source": "abi/pan_keys.cpp",
+    "output": "evidence/typed-pan-keys/1b5804.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-pan-keys/batch.assertions",
+    "assertions_sha256": "2602fe24c2c55fe01b1a87fcc6d6d4af89c4e6e7eb74d80d4d848c5e3b24ad20",
+    "output_sha256": "98ecccd6f3d93450f51716df68040f99259e006f6993154b63c60c886ce6b1bd",
+    "json_output": "evidence/typed-pan-keys/batch.json",
+    "json_sha256": "d8bedfc377a62f8eb7430c8257eea350d5d20158c4b6aef5559d714b765f9fdd"
+  },
+  {
+    "addr": "0x1b9998",
+    "name": "CCanHondaDARzc::DealPanKey",
+    "symbols": [
+      "_ZN14CCanHondaDARzc10DealPanKeyEhh"
+    ],
+    "dependencies": {
+      "_ZN4CCan15HandleKeyDirectEi": {
+        "addr": "0xc500c",
+        "name": "CCan::HandleKeyDirect(int)",
+        "symbol": "_ZN4CCan15HandleKeyDirectEi",
+        "types": [
+          "void*",
+          "int"
+        ],
+        "return": "unsigned int",
+        "member": true,
+        "inferred_kuna_return": "unsigned int"
+      }
+    },
+    "types": [
+      "void*",
+      "unsigned char",
+      "unsigned char"
+    ],
+    "return": "void",
+    "source": "abi/pan_keys.cpp",
+    "output": "evidence/typed-pan-keys/1b9998.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-pan-keys/batch.assertions",
+    "assertions_sha256": "2602fe24c2c55fe01b1a87fcc6d6d4af89c4e6e7eb74d80d4d848c5e3b24ad20",
+    "output_sha256": "8de9313fa99f2b6f948c52743ad1d8c822579a5a338f1e6e9638eca48dcc4dfa",
+    "json_output": "evidence/typed-pan-keys/batch.json",
+    "json_sha256": "d8bedfc377a62f8eb7430c8257eea350d5d20158c4b6aef5559d714b765f9fdd"
+  },
+  {
+    "addr": "0x1baeb0",
+    "name": "CCanLandRoverZmyt::DealPanKey",
+    "symbols": [
+      "_ZN17CCanLandRoverZmyt10DealPanKeyEhh"
+    ],
+    "dependencies": {
+      "_ZN4CCan11CurrenPowerEv": {
+        "addr": "0xc5384",
+        "name": "CCan::CurrenPower()",
+        "symbol": "_ZN4CCan11CurrenPowerEv",
+        "types": [
+          "void*"
+        ],
+        "return": "unsigned int",
+        "member": true,
+        "inferred_kuna_return": "unsigned int"
+      },
+      "_ZN4CCan15HandleKeyDirectEi": {
+        "addr": "0xc500c",
+        "name": "CCan::HandleKeyDirect(int)",
+        "symbol": "_ZN4CCan15HandleKeyDirectEi",
+        "types": [
+          "void*",
+          "int"
+        ],
+        "return": "unsigned int",
+        "member": true,
+        "inferred_kuna_return": "unsigned int"
+      },
+      "_ZNK4CCan13GetCanSubTypeEv": {
+        "addr": "0xc48ca",
+        "name": "CCan::GetCanSubType() const",
+        "symbol": "_ZNK4CCan13GetCanSubTypeEv",
+        "types": [
+          "void*"
+        ],
+        "return": "unsigned int",
+        "member": true,
+        "inferred_kuna_return": "unsigned int"
+      }
+    },
+    "types": [
+      "void*",
+      "unsigned char",
+      "unsigned char"
+    ],
+    "return": "void",
+    "source": "abi/pan_keys.cpp",
+    "output": "evidence/typed-pan-keys/1baeb0.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-pan-keys/batch.assertions",
+    "assertions_sha256": "2602fe24c2c55fe01b1a87fcc6d6d4af89c4e6e7eb74d80d4d848c5e3b24ad20",
+    "output_sha256": "ff4b0581350a988d2a941ca9257b47ebd75b64924981226c7ca0e7fccbecce5a",
+    "json_output": "evidence/typed-pan-keys/batch.json",
+    "json_sha256": "d8bedfc377a62f8eb7430c8257eea350d5d20158c4b6aef5559d714b765f9fdd"
+  },
+  {
+    "addr": "0x1bbc20",
+    "name": "CCanWeiChaiWc::DealPanKey",
+    "symbols": [
+      "_ZN13CCanWeiChaiWc10DealPanKeyEPh"
+    ],
+    "dependencies": {
+      "_ZN4CCan15HandleKeyDirectEi": {
+        "addr": "0xc500c",
+        "name": "CCan::HandleKeyDirect(int)",
+        "symbol": "_ZN4CCan15HandleKeyDirectEi",
+        "types": [
+          "void*",
+          "int"
+        ],
+        "return": "unsigned int",
+        "member": true,
+        "inferred_kuna_return": "unsigned int"
+      },
+      "_ZN4CCan9GetBtInfoEv": {
+        "addr": "0xc4f9c",
+        "name": "CCan::GetBtInfo()",
+        "symbol": "_ZN4CCan9GetBtInfoEv",
+        "types": [
+          "void*"
+        ],
+        "return": "unsigned int",
+        "member": true,
+        "inferred_kuna_return": "unsigned int"
+      }
+    },
+    "types": [
+      "void*",
+      "unsigned char*"
+    ],
+    "return": "void",
+    "source": "abi/pan_keys.cpp",
+    "output": "evidence/typed-pan-keys/1bbc20.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-pan-keys/batch.assertions",
+    "assertions_sha256": "2602fe24c2c55fe01b1a87fcc6d6d4af89c4e6e7eb74d80d4d848c5e3b24ad20",
+    "output_sha256": "e3a9df8351e563920e84345046f518d3ad110321094b4cc361ee456390a099b2",
+    "json_output": "evidence/typed-pan-keys/batch.json",
+    "json_sha256": "d8bedfc377a62f8eb7430c8257eea350d5d20158c4b6aef5559d714b765f9fdd"
+  },
+  {
+    "addr": "0x1bd448",
+    "name": "CCanAudiRzc::DealPanKey",
+    "symbols": [
+      "_ZN11CCanAudiRzc10DealPanKeyEhh"
+    ],
+    "dependencies": {
+      "_ZN4CCan15HandleKeyDirectEi": {
+        "addr": "0xc500c",
+        "name": "CCan::HandleKeyDirect(int)",
+        "symbol": "_ZN4CCan15HandleKeyDirectEi",
+        "types": [
+          "void*",
+          "int"
+        ],
+        "return": "unsigned int",
+        "member": true,
+        "inferred_kuna_return": "unsigned int"
+      }
+    },
+    "types": [
+      "void*",
+      "unsigned char",
+      "unsigned char"
+    ],
+    "return": "void",
+    "source": "abi/pan_keys.cpp",
+    "output": "evidence/typed-pan-keys/1bd448.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-pan-keys/batch.assertions",
+    "assertions_sha256": "2602fe24c2c55fe01b1a87fcc6d6d4af89c4e6e7eb74d80d4d848c5e3b24ad20",
+    "output_sha256": "0f351f32c5f009cd3af07b4af75ec22ab1bfb6242a4271e72140529fa9e88064",
+    "json_output": "evidence/typed-pan-keys/batch.json",
+    "json_sha256": "d8bedfc377a62f8eb7430c8257eea350d5d20158c4b6aef5559d714b765f9fdd"
+  },
+  {
+    "addr": "0x1be1a8",
+    "name": "CCanGmExcelleWc::DealPanKey",
+    "symbols": [
+      "_ZN15CCanGmExcelleWc10DealPanKeyEhh"
+    ],
+    "dependencies": {
+      "_ZN4CCan15HandleKeyDirectEi": {
+        "addr": "0xc500c",
+        "name": "CCan::HandleKeyDirect(int)",
+        "symbol": "_ZN4CCan15HandleKeyDirectEi",
+        "types": [
+          "void*",
+          "int"
+        ],
+        "return": "unsigned int",
+        "member": true,
+        "inferred_kuna_return": "unsigned int"
+      },
+      "_ZN4CCan9GetBtInfoEv": {
+        "addr": "0xc4f9c",
+        "name": "CCan::GetBtInfo()",
+        "symbol": "_ZN4CCan9GetBtInfoEv",
+        "types": [
+          "void*"
+        ],
+        "return": "unsigned int",
+        "member": true,
+        "inferred_kuna_return": "unsigned int"
+      }
+    },
+    "types": [
+      "void*",
+      "unsigned char",
+      "unsigned char"
+    ],
+    "return": "void",
+    "source": "abi/pan_keys.cpp",
+    "output": "evidence/typed-pan-keys/1be1a8.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-pan-keys/batch.assertions",
+    "assertions_sha256": "2602fe24c2c55fe01b1a87fcc6d6d4af89c4e6e7eb74d80d4d848c5e3b24ad20",
+    "output_sha256": "d1e7f80f84477be9245ac17d315981fc79d7bdd157366d040dcb4def3988d6a6",
+    "json_output": "evidence/typed-pan-keys/batch.json",
+    "json_sha256": "d8bedfc377a62f8eb7430c8257eea350d5d20158c4b6aef5559d714b765f9fdd"
+  },
+  {
+    "addr": "0x1c07ac",
+    "name": "CCanCrownhWc::DealPanKey",
+    "symbols": [
+      "_ZN12CCanCrownhWc10DealPanKeyEhh"
+    ],
+    "dependencies": {
+      "_ZN4CCan15HandleKeyDirectEi": {
+        "addr": "0xc500c",
+        "name": "CCan::HandleKeyDirect(int)",
+        "symbol": "_ZN4CCan15HandleKeyDirectEi",
+        "types": [
+          "void*",
+          "int"
+        ],
+        "return": "unsigned int",
+        "member": true,
+        "inferred_kuna_return": "unsigned int"
+      }
+    },
+    "types": [
+      "void*",
+      "unsigned char",
+      "unsigned char"
+    ],
+    "return": "void",
+    "source": "abi/pan_keys.cpp",
+    "output": "evidence/typed-pan-keys/1c07ac.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-pan-keys/batch.assertions",
+    "assertions_sha256": "2602fe24c2c55fe01b1a87fcc6d6d4af89c4e6e7eb74d80d4d848c5e3b24ad20",
+    "output_sha256": "9d20401dcf123780442d2748b94872e9f27d80dbdaadf652879171653db54834",
+    "json_output": "evidence/typed-pan-keys/batch.json",
+    "json_sha256": "d8bedfc377a62f8eb7430c8257eea350d5d20158c4b6aef5559d714b765f9fdd"
+  },
+  {
+    "addr": "0x1c4710",
+    "name": "CCanInfinitiWc::DealPanKey",
+    "symbols": [
+      "_ZN14CCanInfinitiWc10DealPanKeyEhh"
+    ],
+    "dependencies": {
+      "_ZN4CCan15HandleKeyDirectEi": {
+        "addr": "0xc500c",
+        "name": "CCan::HandleKeyDirect(int)",
+        "symbol": "_ZN4CCan15HandleKeyDirectEi",
+        "types": [
+          "void*",
+          "int"
+        ],
+        "return": "unsigned int",
+        "member": true,
+        "inferred_kuna_return": "unsigned int"
+      }
+    },
+    "types": [
+      "void*",
+      "unsigned char",
+      "unsigned char"
+    ],
+    "return": "void",
+    "source": "abi/pan_keys.cpp",
+    "output": "evidence/typed-pan-keys/1c4710.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-pan-keys/batch.assertions",
+    "assertions_sha256": "2602fe24c2c55fe01b1a87fcc6d6d4af89c4e6e7eb74d80d4d848c5e3b24ad20",
+    "output_sha256": "71fa502bda3a119d4505e22a5975b34bef951f0f861765464be2e06950e8f004",
+    "json_output": "evidence/typed-pan-keys/batch.json",
+    "json_sha256": "d8bedfc377a62f8eb7430c8257eea350d5d20158c4b6aef5559d714b765f9fdd"
+  },
+  {
+    "addr": "0x1c67a8",
+    "name": "CCanSaicAllWc::DealPanKey",
+    "symbols": [
+      "_ZN13CCanSaicAllWc10DealPanKeyEPh"
+    ],
+    "dependencies": {
+      "_ZN4CCan15HandleKeyDirectEi": {
+        "addr": "0xc500c",
+        "name": "CCan::HandleKeyDirect(int)",
+        "symbol": "_ZN4CCan15HandleKeyDirectEi",
+        "types": [
+          "void*",
+          "int"
+        ],
+        "return": "unsigned int",
+        "member": true,
+        "inferred_kuna_return": "unsigned int"
+      }
+    },
+    "types": [
+      "void*",
+      "unsigned char*"
+    ],
+    "return": "void",
+    "source": "abi/pan_keys.cpp",
+    "output": "evidence/typed-pan-keys/1c67a8.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-pan-keys/batch.assertions",
+    "assertions_sha256": "2602fe24c2c55fe01b1a87fcc6d6d4af89c4e6e7eb74d80d4d848c5e3b24ad20",
+    "output_sha256": "16ebe6be03bc8579ca0fa263096dfb26d926955a29d8eb939a6b9cd756e7346f",
+    "json_output": "evidence/typed-pan-keys/batch.json",
+    "json_sha256": "d8bedfc377a62f8eb7430c8257eea350d5d20158c4b6aef5559d714b765f9fdd"
+  },
+  {
+    "addr": "0x1cc6f8",
+    "name": "CCanFordEdgeExplorerWc::DealPanKey",
+    "symbols": [
+      "_ZN22CCanFordEdgeExplorerWc10DealPanKeyEhh"
+    ],
+    "dependencies": {
+      "_ZN4CCan15HandleKeyDirectEi": {
+        "addr": "0xc500c",
+        "name": "CCan::HandleKeyDirect(int)",
+        "symbol": "_ZN4CCan15HandleKeyDirectEi",
+        "types": [
+          "void*",
+          "int"
+        ],
+        "return": "unsigned int",
+        "member": true,
+        "inferred_kuna_return": "unsigned int"
+      }
+    },
+    "types": [
+      "void*",
+      "unsigned char",
+      "unsigned char"
+    ],
+    "return": "void",
+    "source": "abi/pan_keys.cpp",
+    "output": "evidence/typed-pan-keys/1cc6f8.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-pan-keys/batch.assertions",
+    "assertions_sha256": "2602fe24c2c55fe01b1a87fcc6d6d4af89c4e6e7eb74d80d4d848c5e3b24ad20",
+    "output_sha256": "605f19d0c5dbf43c7a0961c59a9cd438860b8f4efd2b91104d90617d027fb790",
+    "json_output": "evidence/typed-pan-keys/batch.json",
+    "json_sha256": "d8bedfc377a62f8eb7430c8257eea350d5d20158c4b6aef5559d714b765f9fdd"
+  },
+  {
+    "addr": "0x1d503c",
+    "name": "CCanUazWc::DealPanKey",
+    "symbols": [
+      "_ZN9CCanUazWc10DealPanKeyEPh"
+    ],
+    "dependencies": {
+      "_ZN4CCan15HandleKeyDirectEi": {
+        "addr": "0xc500c",
+        "name": "CCan::HandleKeyDirect(int)",
+        "symbol": "_ZN4CCan15HandleKeyDirectEi",
+        "types": [
+          "void*",
+          "int"
+        ],
+        "return": "unsigned int",
+        "member": true,
+        "inferred_kuna_return": "unsigned int"
+      }
+    },
+    "types": [
+      "void*",
+      "unsigned char*"
+    ],
+    "return": "void",
+    "source": "abi/pan_keys.cpp",
+    "output": "evidence/typed-pan-keys/1d503c.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-pan-keys/batch.assertions",
+    "assertions_sha256": "2602fe24c2c55fe01b1a87fcc6d6d4af89c4e6e7eb74d80d4d848c5e3b24ad20",
+    "output_sha256": "7d7fc793de7928a0c17b167efb8d0f274a3fcafc146d8125aaf45f2bfab078e4",
+    "json_output": "evidence/typed-pan-keys/batch.json",
+    "json_sha256": "d8bedfc377a62f8eb7430c8257eea350d5d20158c4b6aef5559d714b765f9fdd"
+  },
+  {
+    "addr": "0x1e4cac",
+    "name": "CCanHondaAccord7Wc::DealPanKey",
+    "symbols": [
+      "_ZN18CCanHondaAccord7Wc10DealPanKeyEhh"
+    ],
+    "dependencies": {
+      "_ZN4CCan15HandleKeyDirectEi": {
+        "addr": "0xc500c",
+        "name": "CCan::HandleKeyDirect(int)",
+        "symbol": "_ZN4CCan15HandleKeyDirectEi",
+        "types": [
+          "void*",
+          "int"
+        ],
+        "return": "unsigned int",
+        "member": true,
+        "inferred_kuna_return": "unsigned int"
+      }
+    },
+    "types": [
+      "void*",
+      "unsigned char",
+      "unsigned char"
+    ],
+    "return": "void",
+    "source": "abi/pan_keys.cpp",
+    "output": "evidence/typed-pan-keys/1e4cac.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-pan-keys/batch.assertions",
+    "assertions_sha256": "2602fe24c2c55fe01b1a87fcc6d6d4af89c4e6e7eb74d80d4d848c5e3b24ad20",
+    "output_sha256": "c212fa46ad8cc3148d0e27f598ea6f9b9a2ca1b6297918b546db989551f99160",
+    "json_output": "evidence/typed-pan-keys/batch.json",
+    "json_sha256": "d8bedfc377a62f8eb7430c8257eea350d5d20158c4b6aef5559d714b765f9fdd"
+  },
+  {
+    "addr": "0x1ea204",
+    "name": "CCanNissanBy::DealPanKey",
+    "symbols": [
+      "_ZN12CCanNissanBy10DealPanKeyEhh"
+    ],
+    "dependencies": {
+      "_ZN12CCanNissanBy7CarSet2Ehh": {
+        "addr": "0x1ea1ec",
+        "name": "CCanNissanBy::CarSet2(unsigned char, unsigned char)",
+        "symbol": "_ZN12CCanNissanBy7CarSet2Ehh",
+        "types": [
+          "void*",
+          "unsigned char",
+          "unsigned char"
+        ],
+        "return": "void",
+        "member": true,
+        "inferred_kuna_return": "void"
+      },
+      "_ZN4CCan10DealVolKeyEiiii": {
+        "addr": "0xc531c",
+        "name": "CCan::DealVolKey(int, int, int, int)",
+        "symbol": "_ZN4CCan10DealVolKeyEiiii",
+        "types": [
+          "void*",
+          "int",
+          "int",
+          "int",
+          "int"
+        ],
+        "return": "void",
+        "member": true,
+        "inferred_kuna_return": "void"
+      },
+      "_ZN4CCan15HandleKeyDirectEi": {
+        "addr": "0xc500c",
+        "name": "CCan::HandleKeyDirect(int)",
+        "symbol": "_ZN4CCan15HandleKeyDirectEi",
+        "types": [
+          "void*",
+          "int"
+        ],
+        "return": "unsigned int",
+        "member": true,
+        "inferred_kuna_return": "unsigned int"
+      },
+      "_ZN4CCan8HandleACEv": {
+        "addr": "0xc5550",
+        "name": "CCan::HandleAC()",
+        "symbol": "_ZN4CCan8HandleACEv",
+        "types": [
+          "void*"
+        ],
+        "return": "unsigned int",
+        "member": true,
+        "inferred_kuna_return": "unsigned int"
+      }
+    },
+    "types": [
+      "void*",
+      "unsigned char",
+      "unsigned char"
+    ],
+    "return": "unsigned int",
+    "source": "abi/pan_keys.cpp",
+    "output": "evidence/typed-pan-keys/1ea204.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-pan-keys/batch.assertions",
+    "assertions_sha256": "2602fe24c2c55fe01b1a87fcc6d6d4af89c4e6e7eb74d80d4d848c5e3b24ad20",
+    "output_sha256": "a7494e32c16973fa5b76481a8101dbb56a43797415cc2709f7a414bef3a3d92b",
+    "json_output": "evidence/typed-pan-keys/batch.json",
+    "json_sha256": "d8bedfc377a62f8eb7430c8257eea350d5d20158c4b6aef5559d714b765f9fdd"
+  },
+  {
+    "addr": "0x1ea618",
+    "name": "CCanToyotaLandCruiserLz::DealPanKey",
+    "symbols": [
+      "_ZN23CCanToyotaLandCruiserLz10DealPanKeyEhh"
+    ],
+    "dependencies": {
+      "_Z13Can_GetUIModev": {
+        "addr": "0xc8b08",
+        "name": "Can_GetUIMode()",
+        "symbol": "_Z13Can_GetUIModev",
+        "types": [],
+        "return": "unsigned int",
+        "member": false,
+        "inferred_kuna_return": "unsigned int"
+      },
+      "_ZN4CCan15HandleKeyDirectEi": {
+        "addr": "0xc500c",
+        "name": "CCan::HandleKeyDirect(int)",
+        "symbol": "_ZN4CCan15HandleKeyDirectEi",
+        "types": [
+          "void*",
+          "int"
+        ],
+        "return": "unsigned int",
+        "member": true,
+        "inferred_kuna_return": "unsigned int"
+      },
+      "_ZN4CCan8HandleACEv": {
+        "addr": "0xc5550",
+        "name": "CCan::HandleAC()",
+        "symbol": "_ZN4CCan8HandleACEv",
+        "types": [
+          "void*"
+        ],
+        "return": "unsigned int",
+        "member": true,
+        "inferred_kuna_return": "unsigned int"
+      }
+    },
+    "types": [
+      "void*",
+      "unsigned char",
+      "unsigned char"
+    ],
+    "return": "void",
+    "source": "abi/pan_keys.cpp",
+    "output": "evidence/typed-pan-keys/1ea618.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-pan-keys/batch.assertions",
+    "assertions_sha256": "2602fe24c2c55fe01b1a87fcc6d6d4af89c4e6e7eb74d80d4d848c5e3b24ad20",
+    "output_sha256": "857ebca553384e6d335c4ba2b60e649f311a3229f2138a9de748dabccbb6595a",
+    "json_output": "evidence/typed-pan-keys/batch.json",
+    "json_sha256": "d8bedfc377a62f8eb7430c8257eea350d5d20158c4b6aef5559d714b765f9fdd"
+  },
+  {
+    "addr": "0x1f1618",
+    "name": "CCanToyotaTs::DealPanKey",
+    "symbols": [
+      "_ZN12CCanToyotaTs10DealPanKeyEhh"
+    ],
+    "dependencies": {
+      "_ZN4CCan10DealVolKeyEiiii": {
+        "addr": "0xc531c",
+        "name": "CCan::DealVolKey(int, int, int, int)",
+        "symbol": "_ZN4CCan10DealVolKeyEiiii",
+        "types": [
+          "void*",
+          "int",
+          "int",
+          "int",
+          "int"
+        ],
+        "return": "void",
+        "member": true,
+        "inferred_kuna_return": "void"
+      },
+      "_ZN4CCan11CurrenPowerEv": {
+        "addr": "0xc5384",
+        "name": "CCan::CurrenPower()",
+        "symbol": "_ZN4CCan11CurrenPowerEv",
+        "types": [
+          "void*"
+        ],
+        "return": "unsigned int",
+        "member": true,
+        "inferred_kuna_return": "unsigned int"
+      },
+      "_ZN4CCan15HandleKeyDirectEi": {
+        "addr": "0xc500c",
+        "name": "CCan::HandleKeyDirect(int)",
+        "symbol": "_ZN4CCan15HandleKeyDirectEi",
+        "types": [
+          "void*",
+          "int"
+        ],
+        "return": "unsigned int",
+        "member": true,
+        "inferred_kuna_return": "unsigned int"
+      },
+      "_ZN4CCan7GotoWinEi": {
+        "addr": "0xc48d0",
+        "name": "CCan::GotoWin(int)",
+        "symbol": "_ZN4CCan7GotoWinEi",
+        "types": [
+          "void*",
+          "int"
+        ],
+        "return": "unsigned int",
+        "member": true,
+        "inferred_kuna_return": "unsigned int"
+      },
+      "_ZN4CCan8HandleACEv": {
+        "addr": "0xc5550",
+        "name": "CCan::HandleAC()",
+        "symbol": "_ZN4CCan8HandleACEv",
+        "types": [
+          "void*"
+        ],
+        "return": "unsigned int",
+        "member": true,
+        "inferred_kuna_return": "unsigned int"
+      }
+    },
+    "types": [
+      "void*",
+      "unsigned char",
+      "unsigned char"
+    ],
+    "return": "void",
+    "source": "abi/pan_keys.cpp",
+    "output": "evidence/typed-pan-keys/1f1618.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-pan-keys/batch.assertions",
+    "assertions_sha256": "2602fe24c2c55fe01b1a87fcc6d6d4af89c4e6e7eb74d80d4d848c5e3b24ad20",
+    "output_sha256": "305174396a6baa63036aa3f7e655d516752faeba2c94c533ef83a9644ded7f0b",
+    "json_output": "evidence/typed-pan-keys/batch.json",
+    "json_sha256": "d8bedfc377a62f8eb7430c8257eea350d5d20158c4b6aef5559d714b765f9fdd"
+  },
+  {
+    "addr": "0x1f43dc",
+    "name": "CCanAudiWc::DealPanKey",
+    "symbols": [
+      "_ZN10CCanAudiWc10DealPanKeyEPh"
+    ],
+    "dependencies": {
+      "_ZN4CCan15HandleKeyDirectEi": {
+        "addr": "0xc500c",
+        "name": "CCan::HandleKeyDirect(int)",
+        "symbol": "_ZN4CCan15HandleKeyDirectEi",
+        "types": [
+          "void*",
+          "int"
+        ],
+        "return": "unsigned int",
+        "member": true,
+        "inferred_kuna_return": "unsigned int"
+      },
+      "_ZN4CCan8HandleACEv": {
+        "addr": "0xc5550",
+        "name": "CCan::HandleAC()",
+        "symbol": "_ZN4CCan8HandleACEv",
+        "types": [
+          "void*"
+        ],
+        "return": "unsigned int",
+        "member": true,
+        "inferred_kuna_return": "unsigned int"
+      }
+    },
+    "types": [
+      "void*",
+      "unsigned char*"
+    ],
+    "return": "void",
+    "source": "abi/pan_keys.cpp",
+    "output": "evidence/typed-pan-keys/1f43dc.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-pan-keys/batch.assertions",
+    "assertions_sha256": "2602fe24c2c55fe01b1a87fcc6d6d4af89c4e6e7eb74d80d4d848c5e3b24ad20",
+    "output_sha256": "e1933c6b82eb4196fa50ffef681b0348d62db974dd3d88121b459229997c416d",
+    "json_output": "evidence/typed-pan-keys/batch.json",
+    "json_sha256": "d8bedfc377a62f8eb7430c8257eea350d5d20158c4b6aef5559d714b765f9fdd"
+  },
+  {
+    "addr": "0x1f88e0",
+    "name": "CCanKey5aa5Wc::DealPanKey",
+    "symbols": [
+      "_ZN13CCanKey5aa5Wc10DealPanKeyEPh"
+    ],
+    "dependencies": {
+      "_ZN4CCan15HandleKeyDirectEi": {
+        "addr": "0xc500c",
+        "name": "CCan::HandleKeyDirect(int)",
+        "symbol": "_ZN4CCan15HandleKeyDirectEi",
+        "types": [
+          "void*",
+          "int"
+        ],
+        "return": "unsigned int",
+        "member": true,
+        "inferred_kuna_return": "unsigned int"
+      },
+      "_ZN4CCan8HandleACEv": {
+        "addr": "0xc5550",
+        "name": "CCan::HandleAC()",
+        "symbol": "_ZN4CCan8HandleACEv",
+        "types": [
+          "void*"
+        ],
+        "return": "unsigned int",
+        "member": true,
+        "inferred_kuna_return": "unsigned int"
+      }
+    },
+    "types": [
+      "void*",
+      "unsigned char*"
+    ],
+    "return": "void",
+    "source": "abi/pan_keys.cpp",
+    "output": "evidence/typed-pan-keys/1f88e0.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-pan-keys/batch.assertions",
+    "assertions_sha256": "2602fe24c2c55fe01b1a87fcc6d6d4af89c4e6e7eb74d80d4d848c5e3b24ad20",
+    "output_sha256": "27755b17e7452954c423173dbff05d1d28e2896411ac8432ac3fc98c1c5566c1",
+    "json_output": "evidence/typed-pan-keys/batch.json",
+    "json_sha256": "d8bedfc377a62f8eb7430c8257eea350d5d20158c4b6aef5559d714b765f9fdd"
+  },
+  {
+    "addr": "0x1fc5cc",
+    "name": "CCanBaoTengWc::DealPanKey",
+    "symbols": [
+      "_ZN13CCanBaoTengWc10DealPanKeyEPh"
+    ],
+    "dependencies": {
+      "_ZN4CCan15HandleKeyDirectEi": {
+        "addr": "0xc500c",
+        "name": "CCan::HandleKeyDirect(int)",
+        "symbol": "_ZN4CCan15HandleKeyDirectEi",
+        "types": [
+          "void*",
+          "int"
+        ],
+        "return": "unsigned int",
+        "member": true,
+        "inferred_kuna_return": "unsigned int"
+      }
+    },
+    "types": [
+      "void*",
+      "unsigned char*"
+    ],
+    "return": "void",
+    "source": "abi/pan_keys.cpp",
+    "output": "evidence/typed-pan-keys/1fc5cc.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-pan-keys/batch.assertions",
+    "assertions_sha256": "2602fe24c2c55fe01b1a87fcc6d6d4af89c4e6e7eb74d80d4d848c5e3b24ad20",
+    "output_sha256": "d32d38464ff56d545b20781280aa685f93ac675d82cac6d09116a9ee6b1ad1f3",
+    "json_output": "evidence/typed-pan-keys/batch.json",
+    "json_sha256": "d8bedfc377a62f8eb7430c8257eea350d5d20158c4b6aef5559d714b765f9fdd"
+  }
+]

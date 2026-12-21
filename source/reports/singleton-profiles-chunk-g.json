@@ -1,0 +1,16 @@
+[
+  {"addr":"0x1fb358","name":"CCanG2Ts::Deal_SWKey","symbols":["_ZN8CCanG2Ts10Deal_SWKeyEhh"],"types":["void*","unsigned char","unsigned char"],"return":"void","source":"abi/singleton_profiles_chunk_g.cpp"},
+  {"addr":"0x17a488","name":"CCanAudi_ZMYT::Send90ub927Cmd","symbols":["_ZN13CCanAudi_ZMYT14Send90ub927CmdEv"],"types":["void*"],"return":"void","source":"abi/singleton_profiles_chunk_g.cpp"},
+  {"addr":"0x1b3a06","name":"CCanBMW_LZ::DealTextInfo","symbols":["_ZN10CCanBMW_LZ12DealTextInfoEPh"],"types":["void*","unsigned char*"],"return":"void","source":"abi/singleton_profiles_chunk_g.cpp"},
+  {"addr":"0x1bf330","name":"CCanT3Fl::DealTexlInfo","symbols":["_ZN8CCanT3Fl12DealTexlInfoEPh"],"types":["void*","unsigned char*"],"return":"void","source":"abi/singleton_profiles_chunk_g.cpp"},
+  {"addr":"0x1c186c","name":"CCanAudiWithCdXbs::Send90ub927Cmd","symbols":["_ZN17CCanAudiWithCdXbs14Send90ub927CmdEv"],"types":["void*"],"return":"void","source":"abi/singleton_profiles_chunk_g.cpp"},
+  {"addr":"0x1f8f24","name":"CCanInfinitiRzc::_DealKey","symbols":["_ZN15CCanInfinitiRzc8_DealKeyEhh"],"types":["void*","unsigned char","unsigned char"],"return":"unsigned int","source":"abi/singleton_profiles_chunk_g.cpp"},
+  {"addr":"0x13a24c","name":"CCanHmM3::_DealKey","symbols":["_ZN8CCanHmM38_DealKeyEh"],"types":["void*","unsigned char"],"return":"unsigned int","source":"abi/singleton_profiles_chunk_g.cpp"},
+  {"addr":"0x1b17b0","name":"CCanChanAOd::dealSWKey","symbols":["_ZN11CCanChanAOd9dealSWKeyEhh"],"types":["void*","unsigned char","unsigned char"],"return":"void","source":"abi/singleton_profiles_chunk_g.cpp"},
+  {"addr":"0x17c5c2","name":"CCanHondaWc::DealCameraSta","symbols":["_ZN11CCanHondaWc13DealCameraStaEPh"],"types":["void*","unsigned char*"],"return":"void","source":"abi/singleton_profiles_chunk_g.cpp"},
+  {"addr":"0x1af550","name":"CCanMitSubishiRzc::DealTouch","symbols":["_ZN17CCanMitSubishiRzc9DealTouchEPh"],"types":["void*","unsigned char*"],"return":"void","source":"abi/singleton_profiles_chunk_g.cpp"},
+  {"addr":"0x1bab1c","name":"CCanHondaDARzc::SendCarType","symbols":["_ZN14CCanHondaDARzc11SendCarTypeEv"],"types":["void*"],"return":"void","source":"abi/singleton_profiles_chunk_g.cpp"},
+  {"addr":"0x1fb2a4","name":"CCanG2Ts::DealTimeInfo","symbols":["_ZN8CCanG2Ts12DealTimeInfoEPh"],"types":["void*","unsigned char*"],"return":"void","source":"abi/singleton_profiles_chunk_g.cpp"},
+  {"addr":"0x16bc2a","name":"CCanBC_ZMYT::DealDevAdt","symbols":["_ZN11CCanBC_ZMYT10DealDevAdtEPh"],"types":["void*","unsigned char*"],"return":"void","source":"abi/singleton_profiles_chunk_g.cpp"},
+  {"addr":"0x12d110","name":"CCanTrumpchi::IsHaveSetOpt","symbols":["_ZN12CCanTrumpchi12IsHaveSetOptEv"],"types":["void*"],"return":"bool","source":"abi/singleton_profiles_chunk_g.cpp"}
+]

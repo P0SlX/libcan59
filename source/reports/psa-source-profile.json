@@ -1,0 +1,459 @@
+[
+  {
+    "addr": "0x15647c",
+    "name": "CCanPeugeot::KeyDispatch",
+    "symbols": [
+      "_ZN11CCanPeugeot11KeyDispatchEh"
+    ],
+    "dependencies": {
+      "_ZN4CCan15HandleKeyDirectEi": {
+        "addr": "0xc500c",
+        "name": "CCan::HandleKeyDirect(int)",
+        "symbol": "_ZN4CCan15HandleKeyDirectEi",
+        "types": [
+          "void*",
+          "int"
+        ],
+        "return": "unsigned int",
+        "member": true,
+        "inferred_kuna_return": "unsigned int"
+      }
+    },
+    "types": [
+      "void*",
+      "unsigned char"
+    ],
+    "return": "unsigned int",
+    "source": "abi/psa_source_profile.cpp",
+    "output": "evidence/typed-psa-source-profile/15647c.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-psa-source-profile/batch.assertions",
+    "assertions_sha256": "1943abecf160c96ceb3656cf44b9873599f26b542d5d479cfe6f462b5c389495",
+    "output_sha256": "89b6b78695192b390dd789037234b726896effb6c916021dc43c0b2b88e874fa",
+    "json_output": "evidence/typed-psa-source-profile/batch.json",
+    "json_sha256": "0b653ca0d588c8940292c6d1c90d1c7ad658a037b95c4f3dbbe5fd782b301eba",
+    "evidence": "evidence/psa-source-profile.asm",
+    "assembly_corrections": [
+      "Preserve original typed arguments, zero returns, object-backed payloads, state clears and callback order.",
+      "Resolve missing transmit size and stacked arguments from Thumb registers and loads; call actual reconstructed SendSta, UsbCtrl and IsDataValid helpers."
+    ]
+  },
+  {
+    "addr": "0x15657c",
+    "name": "CCanPeugeot::SendSta",
+    "symbols": [
+      "_ZN11CCanPeugeot7SendStaEv"
+    ],
+    "dependencies": {},
+    "types": [
+      "void*"
+    ],
+    "return": "unsigned int",
+    "source": "abi/psa_source_profile.cpp",
+    "output": "evidence/typed-psa-source-profile/15657c.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-psa-source-profile/batch.assertions",
+    "assertions_sha256": "1943abecf160c96ceb3656cf44b9873599f26b542d5d479cfe6f462b5c389495",
+    "output_sha256": "17ea9a9b8841b76c56046db734e193d1c7189ad347e055d78bba2d503a2516ba",
+    "json_output": "evidence/typed-psa-source-profile/batch.json",
+    "json_sha256": "0b653ca0d588c8940292c6d1c90d1c7ad658a037b95c4f3dbbe5fd782b301eba",
+    "evidence": "evidence/psa-source-profile.asm",
+    "assembly_corrections": [
+      "Preserve original typed arguments, zero returns, object-backed payloads, state clears and callback order.",
+      "Resolve missing transmit size and stacked arguments from Thumb registers and loads; call actual reconstructed SendSta, UsbCtrl and IsDataValid helpers."
+    ]
+  },
+  {
+    "addr": "0x1567c4",
+    "name": "CCanPeugeot::KeyDown",
+    "symbols": [
+      "_ZN11CCanPeugeot7KeyDownEh"
+    ],
+    "dependencies": {
+      "_ZN11CCanPeugeot7SendStaEv": {
+        "addr": "0x15657c",
+        "name": "CCanPeugeot::SendSta()",
+        "symbol": "_ZN11CCanPeugeot7SendStaEv",
+        "types": [
+          "void*"
+        ],
+        "return": "unsigned int",
+        "member": true,
+        "inferred_kuna_return": "unsigned int"
+      }
+    },
+    "types": [
+      "void*",
+      "unsigned char"
+    ],
+    "return": "unsigned int",
+    "source": "abi/psa_source_profile.cpp",
+    "output": "evidence/typed-psa-source-profile/1567c4.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-psa-source-profile/batch.assertions",
+    "assertions_sha256": "1943abecf160c96ceb3656cf44b9873599f26b542d5d479cfe6f462b5c389495",
+    "output_sha256": "20cfd9446c873761e4fa16fb50985774d53a81eda86d56d407d141624f765a36",
+    "json_output": "evidence/typed-psa-source-profile/batch.json",
+    "json_sha256": "0b653ca0d588c8940292c6d1c90d1c7ad658a037b95c4f3dbbe5fd782b301eba",
+    "evidence": "evidence/psa-source-profile.asm",
+    "assembly_corrections": [
+      "Preserve original typed arguments, zero returns, object-backed payloads, state clears and callback order.",
+      "Resolve missing transmit size and stacked arguments from Thumb registers and loads; call actual reconstructed SendSta, UsbCtrl and IsDataValid helpers."
+    ]
+  },
+  {
+    "addr": "0x1567f4",
+    "name": "CCanPeugeot::KeyUp",
+    "symbols": [
+      "_ZN11CCanPeugeot5KeyUpEv"
+    ],
+    "dependencies": {
+      "_ZN11CCanPeugeot7SendStaEv": {
+        "addr": "0x15657c",
+        "name": "CCanPeugeot::SendSta()",
+        "symbol": "_ZN11CCanPeugeot7SendStaEv",
+        "types": [
+          "void*"
+        ],
+        "return": "unsigned int",
+        "member": true,
+        "inferred_kuna_return": "unsigned int"
+      }
+    },
+    "types": [
+      "void*"
+    ],
+    "return": "unsigned int",
+    "source": "abi/psa_source_profile.cpp",
+    "output": "evidence/typed-psa-source-profile/1567f4.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-psa-source-profile/batch.assertions",
+    "assertions_sha256": "1943abecf160c96ceb3656cf44b9873599f26b542d5d479cfe6f462b5c389495",
+    "output_sha256": "db02bf8f93fbe2d29973cb64314a56b624470a5621de40112198aa89cd5dd356",
+    "json_output": "evidence/typed-psa-source-profile/batch.json",
+    "json_sha256": "0b653ca0d588c8940292c6d1c90d1c7ad658a037b95c4f3dbbe5fd782b301eba",
+    "evidence": "evidence/psa-source-profile.asm",
+    "assembly_corrections": [
+      "Preserve original typed arguments, zero returns, object-backed payloads, state clears and callback order.",
+      "Resolve missing transmit size and stacked arguments from Thumb registers and loads; call actual reconstructed SendSta, UsbCtrl and IsDataValid helpers."
+    ]
+  },
+  {
+    "addr": "0x15681c",
+    "name": "CCanPeugeot::UsbCtrl",
+    "symbols": [
+      "_ZN11CCanPeugeot7UsbCtrlEh"
+    ],
+    "dependencies": {},
+    "types": [
+      "void*",
+      "unsigned char"
+    ],
+    "return": "unsigned int",
+    "source": "abi/psa_source_profile.cpp",
+    "output": "evidence/typed-psa-source-profile/15681c.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-psa-source-profile/batch.assertions",
+    "assertions_sha256": "1943abecf160c96ceb3656cf44b9873599f26b542d5d479cfe6f462b5c389495",
+    "output_sha256": "e936057fb93062107d8b549c3f9faa7c43868c4bb83aea9c3fa3368de6656996",
+    "json_output": "evidence/typed-psa-source-profile/batch.json",
+    "json_sha256": "0b653ca0d588c8940292c6d1c90d1c7ad658a037b95c4f3dbbe5fd782b301eba",
+    "evidence": "evidence/psa-source-profile.asm",
+    "assembly_corrections": [
+      "Preserve original typed arguments, zero returns, object-backed payloads, state clears and callback order.",
+      "Resolve missing transmit size and stacked arguments from Thumb registers and loads; call actual reconstructed SendSta, UsbCtrl and IsDataValid helpers."
+    ]
+  },
+  {
+    "addr": "0x156852",
+    "name": "CCanPeugeot::UsbEnter",
+    "symbols": [
+      "_ZN11CCanPeugeot8UsbEnterEv"
+    ],
+    "dependencies": {
+      "_ZN11CCanPeugeot7UsbCtrlEh": {
+        "addr": "0x15681c",
+        "name": "CCanPeugeot::UsbCtrl(unsigned char)",
+        "symbol": "_ZN11CCanPeugeot7UsbCtrlEh",
+        "types": [
+          "void*",
+          "unsigned char"
+        ],
+        "return": "unsigned int",
+        "member": true,
+        "inferred_kuna_return": "unsigned int"
+      }
+    },
+    "types": [
+      "void*"
+    ],
+    "return": "void",
+    "source": "abi/psa_source_profile.cpp",
+    "output": "evidence/typed-psa-source-profile/156852.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-psa-source-profile/batch.assertions",
+    "assertions_sha256": "1943abecf160c96ceb3656cf44b9873599f26b542d5d479cfe6f462b5c389495",
+    "output_sha256": "62b921e76a8c24cbd19d1e162325fa8b75dd8a603521d61b054824a4d26a3955",
+    "json_output": "evidence/typed-psa-source-profile/batch.json",
+    "json_sha256": "0b653ca0d588c8940292c6d1c90d1c7ad658a037b95c4f3dbbe5fd782b301eba",
+    "evidence": "evidence/psa-source-profile.asm",
+    "assembly_corrections": [
+      "Preserve original typed arguments, zero returns, object-backed payloads, state clears and callback order.",
+      "Resolve missing transmit size and stacked arguments from Thumb registers and loads; call actual reconstructed SendSta, UsbCtrl and IsDataValid helpers."
+    ]
+  },
+  {
+    "addr": "0x156858",
+    "name": "CCanPeugeot::UsbExit",
+    "symbols": [
+      "_ZN11CCanPeugeot7UsbExitEv"
+    ],
+    "dependencies": {
+      "_ZN11CCanPeugeot7UsbCtrlEh": {
+        "addr": "0x15681c",
+        "name": "CCanPeugeot::UsbCtrl(unsigned char)",
+        "symbol": "_ZN11CCanPeugeot7UsbCtrlEh",
+        "types": [
+          "void*",
+          "unsigned char"
+        ],
+        "return": "unsigned int",
+        "member": true,
+        "inferred_kuna_return": "unsigned int"
+      }
+    },
+    "types": [
+      "void*"
+    ],
+    "return": "void",
+    "source": "abi/psa_source_profile.cpp",
+    "output": "evidence/typed-psa-source-profile/156858.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-psa-source-profile/batch.assertions",
+    "assertions_sha256": "1943abecf160c96ceb3656cf44b9873599f26b542d5d479cfe6f462b5c389495",
+    "output_sha256": "7015a92ba7f55350fa4ca11ac1781e94f04edf7ecec443ecb1ae52e261ba56b1",
+    "json_output": "evidence/typed-psa-source-profile/batch.json",
+    "json_sha256": "0b653ca0d588c8940292c6d1c90d1c7ad658a037b95c4f3dbbe5fd782b301eba",
+    "evidence": "evidence/psa-source-profile.asm",
+    "assembly_corrections": [
+      "Preserve original typed arguments, zero returns, object-backed payloads, state clears and callback order.",
+      "Resolve missing transmit size and stacked arguments from Thumb registers and loads; call actual reconstructed SendSta, UsbCtrl and IsDataValid helpers."
+    ]
+  },
+  {
+    "addr": "0x1b7d62",
+    "name": "CCanPsaScrRzc::IsDataValid",
+    "symbols": [
+      "_ZN13CCanPsaScrRzc11IsDataValidEiii"
+    ],
+    "dependencies": {},
+    "types": [
+      "void*",
+      "int",
+      "int",
+      "int"
+    ],
+    "return": "unsigned int",
+    "source": "abi/psa_source_profile.cpp",
+    "output": "evidence/typed-psa-source-profile/1b7d62.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-psa-source-profile/batch.assertions",
+    "assertions_sha256": "1943abecf160c96ceb3656cf44b9873599f26b542d5d479cfe6f462b5c389495",
+    "output_sha256": "71f3f51e47710e17143eb2ad0ff0d3875db7454743e46e47b8e3cdd51a66d45e",
+    "json_output": "evidence/typed-psa-source-profile/batch.json",
+    "json_sha256": "0b653ca0d588c8940292c6d1c90d1c7ad658a037b95c4f3dbbe5fd782b301eba",
+    "evidence": "evidence/psa-source-profile.asm",
+    "assembly_corrections": [
+      "Preserve original typed arguments, zero returns, object-backed payloads, state clears and callback order.",
+      "Resolve missing transmit size and stacked arguments from Thumb registers and loads; call actual reconstructed SendSta, UsbCtrl and IsDataValid helpers."
+    ]
+  },
+  {
+    "addr": "0x1b7db4",
+    "name": "CCanPsaScrRzc::DealPage",
+    "symbols": [
+      "_ZN13CCanPsaScrRzc8DealPageEPhh"
+    ],
+    "dependencies": {
+      "_ZN13CCanPsaScrRzc11IsDataValidEiii": {
+        "addr": "0x1b7d62",
+        "name": "CCanPsaScrRzc::IsDataValid(int, int, int)",
+        "symbol": "_ZN13CCanPsaScrRzc11IsDataValidEiii",
+        "types": [
+          "void*",
+          "int",
+          "int",
+          "int"
+        ],
+        "return": "unsigned int",
+        "member": true,
+        "inferred_kuna_return": "bool"
+      }
+    },
+    "types": [
+      "void*",
+      "unsigned char*",
+      "unsigned char"
+    ],
+    "return": "void",
+    "source": "abi/psa_source_profile.cpp",
+    "output": "evidence/typed-psa-source-profile/1b7db4.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-psa-source-profile/batch.assertions",
+    "assertions_sha256": "1943abecf160c96ceb3656cf44b9873599f26b542d5d479cfe6f462b5c389495",
+    "output_sha256": "1cfcb5994459f2fa0d6d4d7a263e65c929e2eb14fa082462a28cf6b5ea6c0e3b",
+    "json_output": "evidence/typed-psa-source-profile/batch.json",
+    "json_sha256": "0b653ca0d588c8940292c6d1c90d1c7ad658a037b95c4f3dbbe5fd782b301eba",
+    "evidence": "evidence/psa-source-profile.asm",
+    "assembly_corrections": [
+      "Preserve original typed arguments, zero returns, object-backed payloads, state clears and callback order.",
+      "Resolve missing transmit size and stacked arguments from Thumb registers and loads; call actual reconstructed SendSta, UsbCtrl and IsDataValid helpers."
+    ]
+  },
+  {
+    "addr": "0x1b7eb0",
+    "name": "CCanPsaScrRzc::UsbCtrl",
+    "symbols": [
+      "_ZN13CCanPsaScrRzc7UsbCtrlEh"
+    ],
+    "dependencies": {},
+    "types": [
+      "void*",
+      "unsigned char"
+    ],
+    "return": "unsigned int",
+    "source": "abi/psa_source_profile.cpp",
+    "output": "evidence/typed-psa-source-profile/1b7eb0.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-psa-source-profile/batch.assertions",
+    "assertions_sha256": "1943abecf160c96ceb3656cf44b9873599f26b542d5d479cfe6f462b5c389495",
+    "output_sha256": "a4a08f8fc8cf2137c1a3abaabe4661a7e72138ab35491026476573bf537f1f03",
+    "json_output": "evidence/typed-psa-source-profile/batch.json",
+    "json_sha256": "0b653ca0d588c8940292c6d1c90d1c7ad658a037b95c4f3dbbe5fd782b301eba",
+    "evidence": "evidence/psa-source-profile.asm",
+    "assembly_corrections": [
+      "Preserve original typed arguments, zero returns, object-backed payloads, state clears and callback order.",
+      "Resolve missing transmit size and stacked arguments from Thumb registers and loads; call actual reconstructed SendSta, UsbCtrl and IsDataValid helpers."
+    ]
+  },
+  {
+    "addr": "0x1b7ee6",
+    "name": "CCanPsaScrRzc::UsbEnter",
+    "symbols": [
+      "_ZN13CCanPsaScrRzc8UsbEnterEv"
+    ],
+    "dependencies": {
+      "_ZN13CCanPsaScrRzc7UsbCtrlEh": {
+        "addr": "0x1b7eb0",
+        "name": "CCanPsaScrRzc::UsbCtrl(unsigned char)",
+        "symbol": "_ZN13CCanPsaScrRzc7UsbCtrlEh",
+        "types": [
+          "void*",
+          "unsigned char"
+        ],
+        "return": "unsigned int",
+        "member": true,
+        "inferred_kuna_return": "unsigned int"
+      }
+    },
+    "types": [
+      "void*"
+    ],
+    "return": "void",
+    "source": "abi/psa_source_profile.cpp",
+    "output": "evidence/typed-psa-source-profile/1b7ee6.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-psa-source-profile/batch.assertions",
+    "assertions_sha256": "1943abecf160c96ceb3656cf44b9873599f26b542d5d479cfe6f462b5c389495",
+    "output_sha256": "25cf526fcebad1379c0c2fdc5c06f28ef9c042ee1f61301013ff97c739fb8831",
+    "json_output": "evidence/typed-psa-source-profile/batch.json",
+    "json_sha256": "0b653ca0d588c8940292c6d1c90d1c7ad658a037b95c4f3dbbe5fd782b301eba",
+    "evidence": "evidence/psa-source-profile.asm",
+    "assembly_corrections": [
+      "Preserve original typed arguments, zero returns, object-backed payloads, state clears and callback order.",
+      "Resolve missing transmit size and stacked arguments from Thumb registers and loads; call actual reconstructed SendSta, UsbCtrl and IsDataValid helpers."
+    ]
+  },
+  {
+    "addr": "0x1b7eec",
+    "name": "CCanPsaScrRzc::UsbExit",
+    "symbols": [
+      "_ZN13CCanPsaScrRzc7UsbExitEv"
+    ],
+    "dependencies": {
+      "_ZN13CCanPsaScrRzc7UsbCtrlEh": {
+        "addr": "0x1b7eb0",
+        "name": "CCanPsaScrRzc::UsbCtrl(unsigned char)",
+        "symbol": "_ZN13CCanPsaScrRzc7UsbCtrlEh",
+        "types": [
+          "void*",
+          "unsigned char"
+        ],
+        "return": "unsigned int",
+        "member": true,
+        "inferred_kuna_return": "unsigned int"
+      }
+    },
+    "types": [
+      "void*"
+    ],
+    "return": "void",
+    "source": "abi/psa_source_profile.cpp",
+    "output": "evidence/typed-psa-source-profile/1b7eec.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-psa-source-profile/batch.assertions",
+    "assertions_sha256": "1943abecf160c96ceb3656cf44b9873599f26b542d5d479cfe6f462b5c389495",
+    "output_sha256": "73d9fd0025ba01140796e22cf47f52b1848b40009b40e2a3b9b332addc537949",
+    "json_output": "evidence/typed-psa-source-profile/batch.json",
+    "json_sha256": "0b653ca0d588c8940292c6d1c90d1c7ad658a037b95c4f3dbbe5fd782b301eba",
+    "evidence": "evidence/psa-source-profile.asm",
+    "assembly_corrections": [
+      "Preserve original typed arguments, zero returns, object-backed payloads, state clears and callback order.",
+      "Resolve missing transmit size and stacked arguments from Thumb registers and loads; call actual reconstructed SendSta, UsbCtrl and IsDataValid helpers."
+    ]
+  },
+  {
+    "addr": "0x1b7ef2",
+    "name": "CCanPsaScrRzc::ArmCtrl",
+    "symbols": [
+      "_ZN13CCanPsaScrRzc7ArmCtrlEhhhhhh"
+    ],
+    "dependencies": {},
+    "types": [
+      "void*",
+      "unsigned char",
+      "unsigned char",
+      "unsigned char",
+      "unsigned char",
+      "unsigned char",
+      "unsigned char"
+    ],
+    "return": "unsigned int",
+    "source": "abi/psa_source_profile.cpp",
+    "output": "evidence/typed-psa-source-profile/1b7ef2.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-psa-source-profile/batch.assertions",
+    "assertions_sha256": "1943abecf160c96ceb3656cf44b9873599f26b542d5d479cfe6f462b5c389495",
+    "output_sha256": "a66c076dbb9eb1554e658c1626f177bd22952f389b59c8e8e4056bd33320d08d",
+    "json_output": "evidence/typed-psa-source-profile/batch.json",
+    "json_sha256": "0b653ca0d588c8940292c6d1c90d1c7ad658a037b95c4f3dbbe5fd782b301eba",
+    "evidence": "evidence/psa-source-profile.asm",
+    "assembly_corrections": [
+      "Preserve original typed arguments, zero returns, object-backed payloads, state clears and callback order.",
+      "Resolve missing transmit size and stacked arguments from Thumb registers and loads; call actual reconstructed SendSta, UsbCtrl and IsDataValid helpers."
+    ]
+  }
+]

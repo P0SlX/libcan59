@@ -1,0 +1,24 @@
+{
+  "functions": 43,
+  "comparisons": 29884416,
+  "repeats": 2,
+  "case_limit": 0,
+  "recording_dependencies": 1,
+  "reference_call_sites": 88,
+  "returncode": 0,
+  "stdout": "PASS: encoder signed positions, full objects and ordered calls match original ARM\n",
+  "stderr": "",
+  "source_sha256": {
+    "../libcan59.so": "2b2b7f57833299ce909706a4e23549bcfe0f1d106ef3204243a0fc4098e45a84",
+    "../reverse-engineering/recovered/index.json": "7852b78f9e76af7d9d7b2dcdf6b82eb92a8d782e9da8106342f30c7caeda02ac",
+    "../reverse-engineering/scripts/inventory.py": "3e0d6f0f5af8b921d15ee902aed0e13ceb7c4ff3965ee3f6407729552b6c0240",
+    "abi/ecd_keys.cpp": "f62f25c2643f162dfed64c9a32ed4e418b059a05f9706c3f117558d2a0ee7988",
+    "include/can59/abi/EcdKeys.hpp": "921d47c79e7d1d3172af11fe56aede70bde4705cceb095e818373d30ba736267",
+    "reports/ecd-keys.json": "07e422f603345ec5e335968b729560a298842e203f307b94a01cdfedfa70e7ce",
+    "tests/support/legacy_symbols.hpp": "122fbb4a0acb8908e20ddf59b02134c6052b84bb9962091f1faf5e5e34926f76",
+    "tools/test_ecd_keys_arm.py": "4977ff649eb3791eafeefb36d006bd7243de291e02788e42c88bf19dcd6dd2eb",
+    "tools/test_provenance.py": "a3f50e9681685ddcbec00b70afe27d0838b5a59346caf37f287c621e5e9a9ebb",
+    "tools/toolchain.py": "ea525fa4ab4b06c3fc3c2c41c3f3ca70de20e403104288cc658a43c309c50120"
+  },
+  "scope": "For every explicitly handled selector and 0/255, compare all 256 old signed-byte positions against all 256 new positions. Also cover all 256 selector/input pairs with varied previous positions. Each case runs a second input with its sign bit reversed while retaining object state. The HandleKeyDirect double records ordered arguments and object identity, changes an unrelated word, and on the second call sequence mutates all position fields to verify call/store ordering. Compare entire original factory-sized objects plus 64-byte guards. Reference Thumb handler bodies remain unchanged except dependency calls. No input device or vehicle effects execute."
+}

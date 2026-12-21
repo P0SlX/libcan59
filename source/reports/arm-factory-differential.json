@@ -1,0 +1,22 @@
+{
+  "functions": 1,
+  "factory_ids": 441,
+  "previous_object_states": 2,
+  "comparisons": 882,
+  "returncode": 0,
+  "stdout": "PASS: factory selection, allocation, destruction, constructor dependency and returns match original ARM\n",
+  "stderr": "",
+  "scope": "Complete factory switch versus original ARM for types 0..440, with and without an existing object. Identical allocation/constructor/get-type/log dependency recorders; checks selection, allocation size, deleting virtual call, order, stored pointer and return. Allocation failures and constructor exceptions are outside this test.",
+  "source_sha256": {
+    "../libcan59.so": "2b2b7f57833299ce909706a4e23549bcfe0f1d106ef3204243a0fc4098e45a84",
+    "../reverse-engineering/recovered/index.json": "7852b78f9e76af7d9d7b2dcdf6b82eb92a8d782e9da8106342f30c7caeda02ac",
+    "../reverse-engineering/scripts/inventory.py": "3e0d6f0f5af8b921d15ee902aed0e13ceb7c4ff3965ee3f6407729552b6c0240",
+    "abi/factory.cpp": "778fecde61cd1cf7c857ec83d5048025b2033de381f53a9e1a63a9a39dc4fbd0",
+    "include/can59/abi/Factory.hpp": "05c14b403c259ba1a649bb978c5598618534b7127bb33fb94817c94636359529",
+    "reports/factory.json": "b763fe0802d2842bb6da0242eb9a3c5c74592360bed5a9edebcffdd6c749f7f0",
+    "tests/support/legacy_symbols.hpp": "122fbb4a0acb8908e20ddf59b02134c6052b84bb9962091f1faf5e5e34926f76",
+    "tools/test_factory_arm.py": "db96d8c1a1321f799e289805ee9a53ae874426685ab941be91d7370076ae625e",
+    "tools/test_provenance.py": "a3f50e9681685ddcbec00b70afe27d0838b5a59346caf37f287c621e5e9a9ebb",
+    "tools/toolchain.py": "ea525fa4ab4b06c3fc3c2c41c3f3ca70de20e403104288cc658a43c309c50120"
+  }
+}

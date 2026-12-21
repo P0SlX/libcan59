@@ -1,0 +1,32 @@
+{
+  "functions": 11,
+  "cases_per_function": 73728,
+  "repeats": 3,
+  "start_case": 0,
+  "debug_address": null,
+  "comparisons": 2433024,
+  "returncode": 0,
+  "stdout": "PASS: eleven Toyota Ts native methods, complete state/input, real language/Query/BT chains and callback/output traces match original ARM\n",
+  "stderr": "",
+  "source_sha256": {
+    "../libcan59.so": "2b2b7f57833299ce909706a4e23549bcfe0f1d106ef3204243a0fc4098e45a84",
+    "../reverse-engineering/recovered/index.json": "7852b78f9e76af7d9d7b2dcdf6b82eb92a8d782e9da8106342f30c7caeda02ac",
+    "../reverse-engineering/scripts/inventory.py": "3e0d6f0f5af8b921d15ee902aed0e13ceb7c4ff3965ee3f6407729552b6c0240",
+    "abi/base_control.cpp": "12eba14c10fefe68e4cb23826737e86d6a5e526e4f84f7a9a89a2d0cc087bfb1",
+    "abi/common_bridge.cpp": "da24d3a9940d3cbd7aaf6352476bd7c95931c408c705e90136b6b8e9d67922cd",
+    "abi/native_commands.cpp": "c52d7479a460abd1330a9f73d64aedb9e425c69064dbf5899ae081fb1e7cd468",
+    "abi/toyota_ts_profile.cpp": "abccc72322cf94d02011d30e98959482988c66089de76d77df6c5c10b43c9ada",
+    "include/can59/NativeState.hpp": "b4e66ce0b3147261f7190efa1cd2327bd5590fe60158a540da6153f0664d8ad2",
+    "include/can59/abi/CCan.hpp": "fd6fc65fc413e86b11ca92f407d78328ef0d83a46e555df35c8cfcd0e1fa79b3",
+    "include/can59/abi/CommonBridge.hpp": "d12e715231b90b258fa784e54ef4e1c766f26b89b061b52b1db9160ddfc35a3c",
+    "include/can59/abi/Runtime.hpp": "719a0450b0e628272a36245d42b4b7172c44432c88837d0c9594e49dff26ac1f",
+    "include/can59/abi/ToyotaTsProfile.hpp": "bbc39adb41d4cd9f8416a0bc2e96eee0f874c0ed56e6ecd1581292f52cc5d584",
+    "reports/toyota-ts-profile.json": "149e3fd9fcd10232f96cb05609923c1dbe0e29d4cf14d5bc8b3a1047e2dbbf8d",
+    "tests/support/legacy_symbols.hpp": "122fbb4a0acb8908e20ddf59b02134c6052b84bb9962091f1faf5e5e34926f76",
+    "tools/test_provenance.py": "a3f50e9681685ddcbec00b70afe27d0838b5a59346caf37f287c621e5e9a9ebb",
+    "tools/test_toyota_ts_profile_arm.py": "07cb61796c0179c86bb98ccbd2656ef7c7ea7bb49e36f74a673688065b491f95",
+    "tools/toolchain.py": "ea525fa4ab4b06c3fc3c2c41c3f3ca70de20e403104288cc658a43c309c50120"
+  },
+  "executed_test": "tools/test_toyota_ts_profile_arm.py",
+  "scope": "Eleven Toyota Ts native methods: all byte pairs, integer language edges, 8192 bounded packet/state alias trials, complete 8KiB initialized object and 256-byte packet. Actual GetLang/CarSet2/SaveLang/CommonBridge with inert persistence and logging, actual Query sender and GetBtInfo. Timer all states and retries with post-callback mutation/reloads; full state, packet, saved language and ordered trace comparisons over three successive calls. Receive-length gates use initialized storage through byte11; no hardware."
+}

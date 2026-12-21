@@ -1,0 +1,113 @@
+{
+  "module": "GolfBase native profile and two auxiliary JNI readers",
+  "native_source": "abi/golf_base_profile.cpp",
+  "jni_source": "abi/golf_aux_getters.cpp",
+  "new_native_functions": 20,
+  "new_jni_functions": 2,
+  "class_inventory": {
+    "class": "CCanGolfBase",
+    "addresses": 56,
+    "symbols_including_aliases": 58
+  },
+  "factory": {
+    "type": 2,
+    "native_allocation_bytes": 6136,
+    "cache": "0x25ae8c",
+    "proof": [
+      "reports/factory.json",
+      "abi/startup.cpp"
+    ]
+  },
+  "evidence": [
+    "../reverse-engineering/evidence/golf-base-profile.asm",
+    "../reverse-engineering/evidence/typed-golf-base-profile/batch.json",
+    "../reverse-engineering/evidence/golf-aux-getters.asm",
+    "../reverse-engineering/evidence/typed-golf-aux-getters/batch.json"
+  ],
+  "corrections": [
+    {
+      "function": "SendParaCmd",
+      "address": "0x11dab8",
+      "detail": "Rebuild 22 nonidentity signed-int command mappings. All other IDs send their low byte. Two-byte payload {mapped ID, argument}, virtual slot 0x2c, wire command 0xc6. Discard artificial extra Kuna stack argument."
+    },
+    {
+      "function": "SetCarTime",
+      "address": "0x11e13c",
+      "detail": "Shared 38-byte GolfTimeLayout. Zero eight local bytes and send first seven with wire command 0xa6. Year below 2000 becomes zero; otherwise low byte of year-2000. Hour and date-format bytes are ORed with mode/AST bit 7 without invented low-bit masking. Capture/check stack guard; void observed contract."
+    },
+    {
+      "function": "Task_ParkStatus",
+      "address": "0x11e270",
+      "detail": "Recover omitted logger argument R3 from assembly. Gate 0x1660 clears tick 0x165c when false. Otherwise increment uint32 tick with wrap, log its signed bit pattern, then reload tick after callback. Unsigned tick > 20 clamps to 20 and invokes actual QueryData(self,0x22,0)."
+    },
+    {
+      "function": "Deal_Eps",
+      "address": "0x11e61e",
+      "detail": "Actual GetTickCount updates 0x448. Copy int16 angle to 0x442, multiply by 1080, divide by 19712 truncating toward zero, negate/truncate to 16 bits. Compare against 0x444 before setting change flag 0x440."
+    }
+  ],
+  "command_mapping": {
+    "0x70": "0x65",
+    "0x71": "0x66",
+    "0x72": "0x67",
+    "0x73": "0x68",
+    "0xa2": "0x24",
+    "0xa3": "0x25",
+    "0xa4": "0x26",
+    "0xa5": "0x27",
+    "0xa6": "0x28",
+    "0xd6": "0xe2",
+    "0xd7": "0xe1",
+    "0xd9": "0xe4",
+    "0xda": "0xe5",
+    "0xdb": "0xe6",
+    "0xdc": "0xe7",
+    "0xdd": "0xe3",
+    "0xde": "0xe8",
+    "0x200": "0xa0",
+    "0x201": "0xa1",
+    "0x202": "0xa2",
+    "0x203": "0xa3",
+    "0x204": "0xa4"
+  },
+  "layout": {
+    "0x1438": "Rear AC: 44 bytes cleared, word flags and nine fields; last word 0x1460 remains zero.",
+    "0x1508": "Energy history flags; selector 0 updates 0x150c. Selectors 0x10/0x11 expand 15 LE16 values into words at 0x1510/0x154c. Object loop counter 0xb20 ends at 15.",
+    "0xf24": "Parking flags and volume; state bit at 0x1650 compared with previous 0x1658, resets counter 0x165c and gate 0x1660 on change.",
+    "0xf28": "38-byte GolfTime value/valid halfword pairs. Received byte 0xff is invalid; year adds 2000; hour/mode and date-format/AST split from received bytes.",
+    "0xf68": "CarStatus selector-dependent fields through 0x1053. Seat selector 0xa0 invokes GotoWin(0xba)/GotoWin(0xdd) on edges, preserving packet reloads after callbacks.",
+    "0x12d8": "Self-adaptation word fields through 0x14b4, with original shared destinations and gaps preserved.",
+    "0x10f8": "Driving range and consumption, distance, speed, time, electrical fields through 0x124d. Unsigned LE32 distance converts to double/10.0; 0xffff invalid markers and original floating arithmetic retained.",
+    "0x1058": "Car tips: clear 28 bytes, accept counts 1..6. Invalid count resets to zero; state 0x1651 == 8 permits separate packet[7] start-stop update.",
+    "0x1074": "Car reports: clear 132 bytes, LE16 count clamped to 30, LE16 entries expanded to words. JNI returns 32 entries; two tail entries remain zero.",
+    "0x1250": "Consumer list: clear 20 bytes, accept counts 1..3 and expand bytes to words. JNI returns four entries, last remains zero.",
+    "0x1264": "Service string: clear 66 bytes; flags then copy min(length-1,63) bytes only for length > 1. Day/distance blocks at 0x12a8/0x12b0/0x12b8/0x12c0; distances multiply LE16 by 100. Always set flags 0x12c8/0x12c9.",
+    "0x1588": "Three 64-byte electrical-management blocks at 0x1588/0x15c8/0x1608. Selector 0 updates enabled flags; 1/2/3 populate corresponding block."
+  },
+  "jni_rules": {
+    "TeramontGetRearAir": "0xe2bac; cache 0x25ae8c then 0x25ae90 at block 0x1438, fallback 0x25b014 at block 0x136c. Eleven word fields.",
+    "GolfRzcGetEleManageInfo": "0x10e088; preferred cache 0x25ae8c blocks 0x1588/0x15c8/0x1608, fallback 0x25b014 blocks 0x13e8/0x1428/0x1468. Signed selector 1 means second block, 2 means third, all others first. Sixteen word fields.",
+    "callbacks": "Init return ignored. Clear first word of originally captured block after JNI callbacks, preserving cache changes.",
+    "scope": "Only these two additional exports are claimed; no completion claim for every GolfRzc export."
+  },
+  "tests": {
+    "native": "reports/arm-golf-base-profile-differential.json",
+    "jni": "reports/arm-golf-aux-getters-differential.json",
+    "integration": "reports/arm-golf-base-profile-integrated-differential.json",
+    "results": {
+      "native_comparisons": 4423680,
+      "jni_comparisons": 98304,
+      "integration_comparisons": 1081344
+    },
+    "native_scope": "73728 cases x 20 methods x 3 repeats; all 16-bit command, angle, time-year and report-count values plus signed/random 32-bit command IDs. Compare 8-KiB object, 256-byte packet and callback traces, with bounded aliases and actual GetTickCount/QueryData.",
+    "jni_scope": "Three cache choices, two banks each, signed selector boundaries, callback/cache mutations, init results 0/1/-1/2.",
+    "integration_scope": "8192 cases x 44 links x 3 repeats. Twelve actual receivers followed by 44 distinct JNI readers. Forced selector sets documented per link; two 8-KiB banks, present/absent primary cache, other profile caches absent, JNI/UI mutations and swaps, complete arrays and floating values. Factory/startup mapping checked statically.",
+    "mapping": "reports/golf-base-pipeline-map.json"
+  },
+  "limitations": [
+    "Finite documented test domains do not prove universal equivalence.",
+    "Service memcpy overlapping inputs excluded; integration service strings remain NUL-terminated within 64 bytes.",
+    "Recording platform/JNI/UI/transmission boundaries; no Java VM or vehicle hardware.",
+    "Complete native class export coverage does not establish a replacement shared library; other profiles and full linking remain."
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "functions": 9,
+  "trials_per_function": 2048,
+  "comparisons": 18432,
+  "returncode": 0,
+  "stdout": "PASS: ARM sender state, ten-byte display message, dependencies and returns match original ARM\n",
+  "stderr": "",
+  "scope": "Whole CArmInfo/CArmSender methods versus original ARM. Stateful period transitions, constructors preserving other bytes, allocation request, full ten-byte display packets and media dependency ordering. Null GetInfo input and SenderFunc object; signed/unsigned boundary states. Java, allocation and hardware output are test doubles; void constructor/destructor returns excluded.",
+  "source_sha256": {
+    "../libcan59.so": "2b2b7f57833299ce909706a4e23549bcfe0f1d106ef3204243a0fc4098e45a84",
+    "../reverse-engineering/recovered/index.json": "7852b78f9e76af7d9d7b2dcdf6b82eb92a8d782e9da8106342f30c7caeda02ac",
+    "../reverse-engineering/scripts/inventory.py": "3e0d6f0f5af8b921d15ee902aed0e13ceb7c4ff3965ee3f6407729552b6c0240",
+    "abi/arm_sender.cpp": "bec7bdf790094860ace12dab14ee32661ee7b94d4376b2119341f4e90be400f6",
+    "include/can59/abi/ArmSender.hpp": "459c58cd14e3e6061fc28192290d8cd1597062ef0fee7dd86e2df437068c102c",
+    "include/can59/abi/MediaBridge.hpp": "24f9a2f5b43a84d9626ee2aeb2807d92ed6b8119832dda477e0f97ce75fc86a6",
+    "reports/arm-sender.json": "c5e48601cca6cdca7e82b61a033ffc7ce1eb33be99a2d21bbf62e441b3b71955",
+    "tests/support/legacy_symbols.hpp": "122fbb4a0acb8908e20ddf59b02134c6052b84bb9962091f1faf5e5e34926f76",
+    "tools/test_arm_sender_arm.py": "0013d997365a70a489eb49d61b05af448aa69bfd5e540d9908c5b1b578e1166c",
+    "tools/test_provenance.py": "a3f50e9681685ddcbec00b70afe27d0838b5a59346caf37f287c621e5e9a9ebb",
+    "tools/toolchain.py": "ea525fa4ab4b06c3fc3c2c41c3f3ca70de20e403104288cc658a43c309c50120"
+  }
+}

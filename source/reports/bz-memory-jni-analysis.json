@@ -1,0 +1,27 @@
+{
+  "function": "BZMemTabSet",
+  "addr": "0xdabd4",
+  "source": "abi/bz_memory_jni.cpp",
+  "signature": "(Lcom/lgb/canmodule/CanDataInfo$C4LMemTab;I)V",
+  "evidence": "../reverse-engineering/evidence/bz-memory-jni.asm",
+  "findings": [
+    "Kuna split one contiguous stack C4LMemTab into disjoint locals. Instructions prove a 52-byte zeroed object at sp+4: table-valid is at +8, five validity words at +12 and five data words at +32.",
+    "The integer JNI argument is unused. The object argument is passed to InitDataClass with C4LMemTab.",
+    "The initial native cache check precedes all JNI access. Failed InitDataClass returns without native transmission.",
+    "After GetIntField and both GetIntArrayField calls the native cache is reloaded, so a callback can change which receiver handles the encoded table.",
+    "Source uses the shared dataHandler/nativeCache and the real reconstructed SetC4LMemTable, preserving six-byte encoding."
+  ],
+  "test": "reports/arm-bz-memory-jni-differential.json",
+  "scope": [
+    "Original and reconstructed native encoders both execute; JNI reads and virtual transmission are recording boundaries.",
+    "Partial array writes verify the initial zeros and array offsets; all flag combinations and signed word/low-byte patterns are included.",
+    "Cache swaps are between two valid native objects; initial absent cache is also tested."
+  ],
+  "abi_audit": {
+    "CCanBZ_function_addresses": 35,
+    "CCanBZ_symbols_including_aliases": 37,
+    "BZ_prefixed_JNI_symbols": 15,
+    "report": "reports/link-coverage.json"
+  },
+  "limitation": "Complete BZ symbol coverage is not a full-library link or an Android/hardware integration test."
+}

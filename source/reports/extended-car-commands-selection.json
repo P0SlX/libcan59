@@ -1,0 +1,72 @@
+[
+  {
+    "index": "1891",
+    "table_vma": "0x2588a8",
+    "name": "CanCmdAirSet6",
+    "signature": "(IIIIII)V",
+    "pointer": "0x10ff21",
+    "addr": "0x10ff20",
+    "thumb": "True",
+    "symbols": "CanCmdAirSet6"
+  },
+  {
+    "index": "1894",
+    "table_vma": "0x2588cc",
+    "name": "CanCmdCarSet5",
+    "signature": "(IIIII)V",
+    "pointer": "0x110659",
+    "addr": "0x110658",
+    "thumb": "True",
+    "symbols": "CanCmdCarSet5"
+  },
+  {
+    "index": "1895",
+    "table_vma": "0x2588d8",
+    "name": "CanCmdCarSet6",
+    "signature": "(IIIIII)V",
+    "pointer": "0x1106e1",
+    "addr": "0x1106e0",
+    "thumb": "True",
+    "symbols": "CanCmdCarSet6"
+  },
+  {
+    "index": "1896",
+    "table_vma": "0x2588e4",
+    "name": "CanCmdCarSet9",
+    "signature": "(IIIIIIIII)V",
+    "pointer": "0x110759",
+    "addr": "0x110758",
+    "thumb": "True",
+    "symbols": "CanCmdCarSet9"
+  },
+  {
+    "index": "1898",
+    "table_vma": "0x2588fc",
+    "name": "CanCmdTimeSet",
+    "signature": "(IIIIIII)V",
+    "pointer": "0x110bb9",
+    "addr": "0x110bb8",
+    "thumb": "True",
+    "symbols": "CanCmdTimeSet"
+  },
+  {
+    "index": "1900",
+    "table_vma": "0x258914",
+    "name": "CanCmdAmpSet",
+    "signature": "(IIIIIII)V",
+    "pointer": "0x110de5",
+    "addr": "0x110de4",
+    "thumb": "True",
+    "symbols": "CanCmdAmpSet"
+  },
+  {
+    "index": "1902",
+    "table_vma": "0x25892c",
+    "name": "CanCmdCarTouchCmd4",
+    "signature": "(IIII)V",
+    "pointer": "0x111009",
+    "addr": "0x111008",
+    "thumb": "True",
+    "symbols": "CanCmdCarTouchCmd4"
+  }
+]

@@ -1,0 +1,74 @@
+name: Build and test
+
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  portable:
+    name: Portable API (${{ matrix.compiler }})
+    runs-on: ubuntu-24.04
+    strategy:
+      fail-fast: false
+      matrix:
+        compiler: [gcc, clang]
+    defaults:
+      run:
+        working-directory: source
+    steps:
+      - uses: actions/checkout@v4
+      - name: Configure
+        env:
+          CC: ${{ matrix.compiler == 'gcc' && 'gcc' || 'clang' }}
+          CXX: ${{ matrix.compiler == 'gcc' && 'g++' || 'clang++' }}
+        run: cmake --preset portable
+      - name: Build
+        run: cmake --build --preset portable --parallel 2
+      - name: Test API, example, and installed package
+        run: ctest --preset portable
+
+  jni:
+    name: JNI bindings
+    runs-on: ubuntu-24.04
+    defaults:
+      run:
+        working-directory: source
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: '17'
+      - name: Configure
+        run: cmake --preset host-jni
+      - name: Build
+        run: cmake --build --preset host-jni --parallel 2
+      - name: Test
+        run: ctest --preset host-jni
+
+  android:
+    name: Android ARM32 source build
+    runs-on: ubuntu-24.04
+    env:
+      NDK_VERSION: 27.1.12297006
+    defaults:
+      run:
+        working-directory: source
+    steps:
+      - uses: actions/checkout@v4
+      - name: Install Android NDK
+        run: '"$ANDROID_HOME/cmdline-tools/latest/bin/sdkmanager" "ndk;$NDK_VERSION"'
+      - name: Check C++ formatting with the pinned NDK
+        run: >-
+          python3 tools/check_format.py
+          --clang-format "$ANDROID_HOME/ndk/$NDK_VERSION/toolchains/llvm/prebuilt/linux-x86_64/bin/clang-format"
+      - name: Configure without hardware binaries
+        run: |
+          export ANDROID_NDK_HOME="$ANDROID_HOME/ndk/$NDK_VERSION"
+          cmake --preset android-arm32-archives
+      - name: Compile all ARM32 modules
+        run: cmake --build --preset android-arm32-archives --parallel 2

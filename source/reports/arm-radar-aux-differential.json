@@ -1,0 +1,24 @@
+{
+  "functions": 61,
+  "configurations": 32,
+  "comparisons": 21529088,
+  "recording_dependencies": 2,
+  "reference_call_sites": 17,
+  "returncode": 0,
+  "stdout": "PASS: auxiliary radar conversions, configuration accesses and base-object memory match original ARM\n",
+  "stderr": "",
+  "scope": "All 256 byte values for every byte argument, including the complete two-byte domain, plus 16 integer boundaries for the integer-input method and 18 second-integer cases. Thirty-two subtype/configuration states cover all observed branches and GetCans settings zero, one, two and three. Compare return registers, ordered settings accesses, and the complete 4096-byte base-object fixture (including guard space); setting doubles can mutate fields. Original integer division helpers execute unchanged.",
+  "source_sha256": {
+    "../libcan59.so": "2b2b7f57833299ce909706a4e23549bcfe0f1d106ef3204243a0fc4098e45a84",
+    "../reverse-engineering/recovered/index.json": "7852b78f9e76af7d9d7b2dcdf6b82eb92a8d782e9da8106342f30c7caeda02ac",
+    "../reverse-engineering/scripts/inventory.py": "3e0d6f0f5af8b921d15ee902aed0e13ceb7c4ff3965ee3f6407729552b6c0240",
+    "abi/radar_aux.cpp": "d461918720db665839374f9a678ca4908a2bb3a34c23ed8047d67079ed1781fd",
+    "include/can59/abi/RadarAux.hpp": "5f67890212b74adede0ff2c6b58c900aafda6d192688a74605b62bf272c8d41b",
+    "reports/radar-aux-dependencies.json": "8fcf664670c57166eeec41f6022cc2fbf6aae063ad2c534220b38eaafc3c5ac7",
+    "reports/radar-aux.json": "1fd15b9e418f600da1a8f2309830cac3c0bcedf56ef9ecf69f03f508e4762a11",
+    "tests/support/legacy_symbols.hpp": "122fbb4a0acb8908e20ddf59b02134c6052b84bb9962091f1faf5e5e34926f76",
+    "tools/test_provenance.py": "a3f50e9681685ddcbec00b70afe27d0838b5a59346caf37f287c621e5e9a9ebb",
+    "tools/test_radar_aux_arm.py": "5e50c41c58abb39a127d90ae94e4612b391c68a7ecb4cf5fc5c3cefa9ec38203",
+    "tools/toolchain.py": "ea525fa4ab4b06c3fc3c2c41c3f3ca70de20e403104288cc658a43c309c50120"
+  }
+}

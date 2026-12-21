@@ -1,0 +1,63 @@
+{
+  "module": "Ford Mustang Lz remaining native profile and shared/dedicated JNI integration",
+  "sources": [
+    "abi/ford_mustang_profile.cpp"
+  ],
+  "new_native_methods": 12,
+  "class_inventory": {
+    "class": "CCanFordMustangLz",
+    "addresses": 48,
+    "symbols_including_aliases": 50
+  },
+  "FordMustangLz_JNI_exports": 7,
+  "factory": {
+    "type": 401,
+    "allocation": 6760,
+    "cache": "0x25b33c"
+  },
+  "factory_proof": [
+    "reports/factory.json",
+    "abi/startup.cpp"
+  ],
+  "evidence": [
+    "../reverse-engineering/evidence/ford-mustang-profile.asm",
+    "../reverse-engineering/evidence/typed-ford-mustang-profile/batch.json"
+  ],
+  "native_contracts": {
+    "DealActivePark": "Flags0x1690/0x1694 and values input0&1/input1 at0x1698/0x169c; compare previous bytes0x1a58/0x1a59, save before GotoWin0x43.",
+    "DealSyncMenuItem": "Reset word0x1a54 clears18 updateOnce words and leaves loop index0xb20 at18. Header pointer0x1a60 with header byte2>=4; selectors1..18. Records stride88 at0xf70. Clear64 text bytes, copy min(header length-4,48) atrecord+26, count16-bit units, log, reload selected byte0xbcc before storing byte length. Shared Ford menu readers execute original record layout.",
+    "DealSyncMediaInfo/PhoneInfo": "Media flags0xf34/0xf30, input0..2 at0xf38..0xf40 and low32 tick0xf44. Phone flags0xf18/0xf1c, input1/2 at0xf24/0xf28 and low32 tick0xf2c.",
+    "DealRadioMenInfo": "Input1 preset1..6 is captured before writes. Count is wrapping32-bit receive length0xefc minus2. Reject zero count and signed count>=7; original unsigned condition allows signed negative count but loop then performs no copies. Input0 bands0..4 select five groups of six16-byte records starting0x1788,0x17e8,0x1848,0x18a8,0x1908. Write both update flags and copy positive count1..6 bytes torecord+8. No clearing or terminator; trailing bytes are preserved. Preserve sequential copy reads for bounded aliases.",
+    "DealSrcInfo": "Always set flags0x19c0/0x19bc first. Only signed SYNC status0x162c<=1 reads/stores input0 at0x19c4. Compare shared BSS byte0x25c0e8 and update it before GotoWin0xd1; only changed values1/2 issue the callback. Other changed byte values still update shared state.",
+    "DealSyncCtl": "Selector0x10 direct key0x10015;0x11 maps byte1 values1..6 to keys0x1005f,0x10060,0x10042,0x10041,0x10043,0x10044. Selector0x12 sends ARM(1,LE16(input1/2),0). Selector0x20 queries UIMode, optionally direct key0x10016, reloads input and sends ARM(2,input1,LE16(input2/3)). Selectors0x22/0x23 accept presets1..6 and send key0x10006+preset. Unknown values return.",
+    "DealSyncSrtUp/Dn/Short": "Flags and32-byte clearing at0x15b4/0x15dc/0x1604, followed by copies20/20/5 bytes. The cleared tail supplies terminators for shared text readers.",
+    "DealSyncStatus": "Record0x1624..0x164c, packet+1 pointer at0x918; flags, status, bitfields and packed signal/battery. Previous voice/call at0x1a34/0x1a38 drive callback0x41. Copy44-byte snapshot to0x1a1c after callback, retaining callback changes. Timer0x1a48==1 becomes2 then low32 tick0x1a4c.",
+    "DealSyncAudioReq": "Flags0x1650/0x1654, status0x1658, transient0x1668. Status1 saves low byte of SYNC status0x162c at0x1a50. Mode12 mutes, sets timer0x1a48/0x1a4c, conditionally callback0x40 forstatus2 then clears saved byte. Status1/4 callback0x30 observes transient. Clear transient then actual SendCmd0x1eca94 emits command0xc6 plus0xa1/0x83."
+  },
+  "jni_contracts": {
+    "shared": "Ford SYNC menu, phone, media, US texts, status/request and active-park readers run with only Mustang cache0x25b33c populated. Other Ford caches are cleared. Native pointer selection and table/cache mutation behavior compared.",
+    "FordMustangLzGetRadioMenInfo": "Band0..4, zero-based preset index, stride16; record at0x1788+band*96+index*16. Original reader has no index bound. Tests keep index0..5 while checking valid/invalid bands. Publishes Update,UpdateOnce,exact six-byte szText then clears Update; InitDataClass result ignored.",
+    "FordMustangLzGetSrcInfo": "Existing JNI reader consumes newly decoded source record0x19bc through actual jni_getters body."
+  },
+  "validation": {
+    "native": {
+      "report": "reports/arm-ford-mustang-profile-differential.json",
+      "comparisons": 2654208,
+      "returncode": 0
+    },
+    "integrated": {
+      "report": "reports/arm-ford-mustang-profile-integrated-differential.json",
+      "pipelines": 11,
+      "comparisons": 2162688,
+      "returncode": 0
+    },
+    "total_comparisons": 4816896
+  },
+  "domain_limits": [
+    "Offline ARM fixtures compare bounded memory, input, output traces and shared source BSS; no hardware, JVM or vehicle execution.",
+    "SYNC menu header/source storage is valid and libc copy ranges do not overlap. The selected item stays inside18 records, including callback mutations.",
+    "Radio preset decoder aliases remain inside backing storage; JNI preset index is limited to0..5 because original reader lacks a bound. No out-of-range memory access is reproduced.",
+    "Radio text is an exact six-byte field with unchanged tail after shorter writes, never a presumed NUL string.",
+    "All Mustang exports supplied does not establish a complete replacement shared library; other profiles and global integration remain pending."
+  ]
+}

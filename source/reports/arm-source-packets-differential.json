@@ -1,0 +1,24 @@
+{
+  "functions": 24,
+  "trials_per_function": 24576,
+  "comparisons": 589824,
+  "recording_dependencies": 19,
+  "reference_call_sites": 96,
+  "returncode": 0,
+  "stdout": "PASS: source packets, full objects, transmitted bytes, retained pointers and ordered dependencies match original ARM\n",
+  "stderr": "",
+  "scope": "All 256 UI mode values, 32 object/subtype/state configurations and three successive calls. Compare full objects with guards, defined return values, ordered dependency calls and every transmitted byte. Typed doubles provide radio/media/Bluetooth/date data and can mutate the object and outgoing payload. Clock values advance and include uint32 wraparound. Three retained stack pointers are checked to address byte six of their own transmitted packet before normalizing their numeric addresses for object comparison. Original sender instructions execute unchanged; direct dependency call sites and virtual table entries are routed to the same recording doubles.",
+  "source_sha256": {
+    "../libcan59.so": "2b2b7f57833299ce909706a4e23549bcfe0f1d106ef3204243a0fc4098e45a84",
+    "../reverse-engineering/recovered/index.json": "7852b78f9e76af7d9d7b2dcdf6b82eb92a8d782e9da8106342f30c7caeda02ac",
+    "../reverse-engineering/scripts/inventory.py": "3e0d6f0f5af8b921d15ee902aed0e13ceb7c4ff3965ee3f6407729552b6c0240",
+    "abi/source_packets.cpp": "668aba57bb7a14b7a7953cd0c3f9daa5de8878b7ac0ed6246a262d35336031b9",
+    "include/can59/abi/SourcePackets.hpp": "c5949cd5f047d4e3d8f250fd6148b2ac7574bfd66549267f1001adab6d006ad1",
+    "reports/source-packet-dependencies.json": "e0a2975d07db40b66a4b7e081d41af4767c09da60d1c6c915f629d070bf44df6",
+    "reports/source-packets.json": "5f98d3e7e1809b7a4b2a149fdcfcb31a26b1f4970e05d3e390358bcf7fc87fbf",
+    "tests/support/legacy_symbols.hpp": "122fbb4a0acb8908e20ddf59b02134c6052b84bb9962091f1faf5e5e34926f76",
+    "tools/test_provenance.py": "a3f50e9681685ddcbec00b70afe27d0838b5a59346caf37f287c621e5e9a9ebb",
+    "tools/test_source_packets_arm.py": "1ce84a99994ff0ff6e8aa344f15412910d0c24f983e92d56adda9ba96e54a22d",
+    "tools/toolchain.py": "ea525fa4ab4b06c3fc3c2c41c3f3ca70de20e403104288cc658a43c309c50120"
+  }
+}

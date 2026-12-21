@@ -1,0 +1,138 @@
+[
+  {
+    "addr": "0x10470c",
+    "name": "ToyotaDjGetSourcrInfo",
+    "signature": "(Lcom/lgb/canmodule/CanDataInfo$ToyotaDj_SourcrInfo;)V",
+    "return": "void",
+    "arguments": [
+      {
+        "type": "void*",
+        "jni_type": "jobject",
+        "name": "arg0",
+        "signature": "Lcom/lgb/canmodule/CanDataInfo$ToyotaDj_SourcrInfo;"
+      }
+    ],
+    "source": "abi/toyota_dj_getters.cpp",
+    "returncode": 0,
+    "error": null,
+    "output": "evidence/typed-toyota-dj-getters/10470c.c",
+    "assertions": "evidence/typed-toyota-dj-getters/batch.assertions",
+    "assertions_sha256": "32a4eb3863461fa62f1bf611c847677522204ef3ccaabef00ddec20cd92c1a48",
+    "output_sha256": "81719afcaa4a2adba8bd10c62c3348d451615ad33a4c778091729e66d4409b58",
+    "json_output": "evidence/typed-toyota-dj-getters/batch.json",
+    "json_sha256": "e26b8ac7d6ff5d7b3fcbdcbdc76703c03abd88ddd0204a295401716df36c1ea6",
+    "symbols": [
+      "ToyotaDjGetSourcrInfo"
+    ],
+    "caches": [
+      "0x25b18c",
+      "0x25b290"
+    ],
+    "evidence": "evidence/toyota-dj-getters.asm",
+    "assembly_corrections": [
+      "Capture first present Dj/Xc cache before callbacks; ignore initialization return; preserve exact32-bit fields and ordered Updatewordclears."
+    ]
+  },
+  {
+    "addr": "0x104a14",
+    "name": "ToyotaDjGetRearAir",
+    "signature": "(Lcom/lgb/canmodule/CanDataInfo$ToyotaDj_RearAir;)V",
+    "return": "void",
+    "arguments": [
+      {
+        "type": "void*",
+        "jni_type": "jobject",
+        "name": "arg0",
+        "signature": "Lcom/lgb/canmodule/CanDataInfo$ToyotaDj_RearAir;"
+      }
+    ],
+    "source": "abi/toyota_dj_getters.cpp",
+    "returncode": 0,
+    "error": null,
+    "output": "evidence/typed-toyota-dj-getters/104a14.c",
+    "assertions": "evidence/typed-toyota-dj-getters/batch.assertions",
+    "assertions_sha256": "32a4eb3863461fa62f1bf611c847677522204ef3ccaabef00ddec20cd92c1a48",
+    "output_sha256": "b58fffd33298ab55c11505f737a1e8f73883a25eea2eb6e54206d30e0f68b1df",
+    "json_output": "evidence/typed-toyota-dj-getters/batch.json",
+    "json_sha256": "e26b8ac7d6ff5d7b3fcbdcbdc76703c03abd88ddd0204a295401716df36c1ea6",
+    "symbols": [
+      "ToyotaDjGetRearAir"
+    ],
+    "caches": [
+      "0x25b18c",
+      "0x25b290"
+    ],
+    "evidence": "evidence/toyota-dj-getters.asm",
+    "assembly_corrections": [
+      "Capture first present Dj/Xc cache before callbacks; ignore initialization return; preserve exact32-bit fields and ordered Updatewordclears."
+    ]
+  },
+  {
+    "addr": "0x104acc",
+    "name": "ToyotaDjGetAirAssit",
+    "signature": "(Lcom/lgb/canmodule/CanDataInfo$ToyotaDj_AirAssit;)V",
+    "return": "void",
+    "arguments": [
+      {
+        "type": "void*",
+        "jni_type": "jobject",
+        "name": "arg0",
+        "signature": "Lcom/lgb/canmodule/CanDataInfo$ToyotaDj_AirAssit;"
+      }
+    ],
+    "source": "abi/toyota_dj_getters.cpp",
+    "returncode": 0,
+    "error": null,
+    "output": "evidence/typed-toyota-dj-getters/104acc.c",
+    "assertions": "evidence/typed-toyota-dj-getters/batch.assertions",
+    "assertions_sha256": "32a4eb3863461fa62f1bf611c847677522204ef3ccaabef00ddec20cd92c1a48",
+    "output_sha256": "6f241c97b459c7945c5461aade2340fc662a12fb1f4aa0b6bd3e9f14d4cf8cef",
+    "json_output": "evidence/typed-toyota-dj-getters/batch.json",
+    "json_sha256": "e26b8ac7d6ff5d7b3fcbdcbdc76703c03abd88ddd0204a295401716df36c1ea6",
+    "symbols": [
+      "ToyotaDjGetAirAssit"
+    ],
+    "caches": [
+      "0x25b18c",
+      "0x25b290"
+    ],
+    "evidence": "evidence/toyota-dj-getters.asm",
+    "assembly_corrections": [
+      "Capture first present Dj/Xc cache before callbacks; ignore initialization return; preserve exact32-bit fields and ordered Updatewordclears."
+    ]
+  },
+  {
+    "addr": "0x104be8",
+    "name": "ToyotaDjGetAMPInfo",
+    "signature": "(Lcom/lgb/canmodule/CanDataInfo$ToyotaDj_AMPInfo;)V",
+    "return": "void",
+    "arguments": [
+      {
+        "type": "void*",
+        "jni_type": "jobject",
+        "name": "arg0",
+        "signature": "Lcom/lgb/canmodule/CanDataInfo$ToyotaDj_AMPInfo;"
+      }
+    ],
+    "source": "abi/toyota_dj_getters.cpp",
+    "returncode": 0,
+    "error": null,
+    "output": "evidence/typed-toyota-dj-getters/104be8.c",
+    "assertions": "evidence/typed-toyota-dj-getters/batch.assertions",
+    "assertions_sha256": "32a4eb3863461fa62f1bf611c847677522204ef3ccaabef00ddec20cd92c1a48",
+    "output_sha256": "392b21c9b1690b7870084160d687d8ba0871a919252b59e9b4fe82bbaff8abc0",
+    "json_output": "evidence/typed-toyota-dj-getters/batch.json",
+    "json_sha256": "e26b8ac7d6ff5d7b3fcbdcbdc76703c03abd88ddd0204a295401716df36c1ea6",
+    "symbols": [
+      "ToyotaDjGetAMPInfo"
+    ],
+    "caches": [
+      "0x25b18c",
+      "0x25b290"
+    ],
+    "evidence": "evidence/toyota-dj-getters.asm",
+    "assembly_corrections": [
+      "Capture first present Dj/Xc cache before callbacks; ignore initialization return; preserve exact32-bit fields and ordered Updatewordclears."
+    ]
+  }
+]

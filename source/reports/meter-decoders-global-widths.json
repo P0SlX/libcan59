@@ -1,0 +1,30 @@
+{
+  "globals": 1,
+  "bytes": 1,
+  "resolved_accesses": {
+    "0x25c018": [
+      {
+        "function": "0x1cb9b0",
+        "instruction": "0x1cba0c",
+        "operation": "ldrb",
+        "width": 1,
+        "text": "1cba0c: 7832         \tldrb\tr2, [r6]"
+      },
+      {
+        "function": "0x1cb9b0",
+        "instruction": "0x1cba12",
+        "operation": "strb",
+        "width": 1,
+        "text": "1cba12: 7033         \tstrb\tr3, [r6]"
+      },
+      {
+        "function": "0x1cb9b0",
+        "instruction": "0x1cba22",
+        "operation": "ldrb",
+        "width": 1,
+        "text": "1cba22: 7833         \tldrb\tr3, [r6]"
+      }
+    ]
+  },
+  "scope": "Original PC-relative load/store width evidence in selected function bodies; concrete references, not a whole-program alias analysis."
+}

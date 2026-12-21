@@ -1,0 +1,661 @@
+{
+  "phase": "reconstructed; integrated ARM differential campaign passed",
+  "functions": 52,
+  "errors": 0,
+  "signatures": {
+    "void*": 51,
+    "void*,int": 1
+  },
+  "globals": {
+    "dat_25adb8": [
+      "0x122204"
+    ],
+    "dat_25adb4": [
+      "0x122204"
+    ],
+    "dat_252818": [
+      "0x12bb9c",
+      "0x12d288",
+      "0x131fbc",
+      "0x138150",
+      "0x13e734",
+      "0x14120c",
+      "0x141e50",
+      "0x148dcc",
+      "0x1497dc",
+      "0x14cdd4",
+      "0x14fd08",
+      "0x152410",
+      "0x152e78",
+      "0x156bf4",
+      "0x169438",
+      "0x1825f8",
+      "0x188d30",
+      "0x1a6278",
+      "0x1a6e88",
+      "0x1b2f28",
+      "0x1b6ac4",
+      "0x1b7440",
+      "0x1bdd54",
+      "0x1c0434",
+      "0x1c2ebc",
+      "0x1c883c",
+      "0x1d0fa0",
+      "0x1d891c",
+      "0x1ee604",
+      "0x1f5c64",
+      "0x1f6700",
+      "0x1f70d4"
+    ],
+    "dat_25bc14": [
+      "0x14120c"
+    ],
+    "dat_25bc18": [
+      "0x14120c"
+    ],
+    "dat_25bc78": [
+      "0x148dcc"
+    ],
+    "dat_25bc90": [
+      "0x1497dc"
+    ],
+    "dat_242298": [
+      "0x14cdd4"
+    ],
+    "dat_25bc9c": [
+      "0x152410"
+    ],
+    "dat_25bca0": [
+      "0x152410"
+    ],
+    "dat_25bca4": [
+      "0x152e78"
+    ],
+    "dat_25bcb8": [
+      "0x156bf4"
+    ],
+    "dat_25bcb9": [
+      "0x156bf4"
+    ],
+    "dat_25bcc9": [
+      "0x156bf4"
+    ],
+    "dat_25bf90": [
+      "0x1b7440"
+    ],
+    "dat_25ae38": [
+      "0x1b7bec"
+    ],
+    "dat_25ae3c": [
+      "0x1ba164"
+    ],
+    "dat_25ae40": [
+      "0x1ba164"
+    ],
+    "dat_25bffc": [
+      "0x1c883c"
+    ],
+    "dat_25ae5c": [
+      "0x1d7b58"
+    ],
+    "dat_25ae60": [
+      "0x1d7b58"
+    ]
+  },
+  "special": {
+    "__aeabi": [
+      "0x122204",
+      "0x136ea4",
+      "0x138150",
+      "0x13e734",
+      "0x14120c",
+      "0x152e78",
+      "0x156bf4",
+      "0x1825f8",
+      "0x1b2f28",
+      "0x1b7bec",
+      "0x1ba164",
+      "0x1d0fa0",
+      "0x1d2584",
+      "0x1f5c64",
+      "0x1f6700"
+    ],
+    "code": [
+      "0x122204",
+      "0x127a78",
+      "0x12bb9c",
+      "0x12d288",
+      "0x12e578",
+      "0x131fbc",
+      "0x136ea4",
+      "0x138150",
+      "0x13b004",
+      "0x13e734",
+      "0x14120c",
+      "0x141e50",
+      "0x148dcc",
+      "0x1497dc",
+      "0x14cdd4",
+      "0x14fd08",
+      "0x150216",
+      "0x152410",
+      "0x152e78",
+      "0x156bf4",
+      "0x15b26a",
+      "0x169438",
+      "0x1726b0",
+      "0x1825f8",
+      "0x188d30",
+      "0x19f30c",
+      "0x1a35d8",
+      "0x1a6278",
+      "0x1a6e88",
+      "0x1a7bf0",
+      "0x1b2f28",
+      "0x1b385a",
+      "0x1b6ac4",
+      "0x1b7440",
+      "0x1b7bec",
+      "0x1b8532",
+      "0x1ba164",
+      "0x1bdd54",
+      "0x1c0434",
+      "0x1c2ebc",
+      "0x1c883c",
+      "0x1d0fa0",
+      "0x1d2584",
+      "0x1d7b58",
+      "0x1d891c",
+      "0x1e2c98",
+      "0x1e3690",
+      "0x1e3fd6",
+      "0x1ee604",
+      "0x1f5c64",
+      "0x1f6700",
+      "0x1f70d4"
+    ],
+    "CONCAT": [
+      "0x127a78",
+      "0x12bb9c",
+      "0x12e578",
+      "0x131fbc",
+      "0x138150",
+      "0x13e734",
+      "0x14120c",
+      "0x141e50",
+      "0x14cdd4",
+      "0x152e78",
+      "0x15b26a",
+      "0x1726b0",
+      "0x1a6278",
+      "0x1a6e88",
+      "0x1a7bf0",
+      "0x1b2f28",
+      "0x1b385a",
+      "0x1b7440",
+      "0x1b8532",
+      "0x1c0434",
+      "0x1c2ebc",
+      "0x1c883c",
+      "0x1d7b58",
+      "0x1e2c98",
+      "0x1e3690",
+      "0x1e3fd6",
+      "0x1f5c64"
+    ],
+    "SUB": [
+      "0x127a78",
+      "0x12d288",
+      "0x1825f8",
+      "0x188d30"
+    ],
+    "strlen": [
+      "0x12d288",
+      "0x136ea4",
+      "0x14120c",
+      "0x1497dc",
+      "0x152410",
+      "0x1a6e88",
+      "0x1c2ebc",
+      "0x1d0fa0",
+      "0x1d2584"
+    ],
+    "memcpy": [
+      "0x131fbc",
+      "0x136ea4",
+      "0x138150",
+      "0x13e734",
+      "0x14120c",
+      "0x141e50",
+      "0x148dcc",
+      "0x14cdd4",
+      "0x14fd08",
+      "0x152410",
+      "0x156bf4",
+      "0x169438",
+      "0x1b2f28",
+      "0x1b7440",
+      "0x1b7bec",
+      "0x1c0434",
+      "0x1d2584",
+      "0x1f5c64"
+    ],
+    "sprintf": [
+      "0x136ea4",
+      "0x1825f8",
+      "0x188d30",
+      "0x1d0fa0",
+      "0x1d2584"
+    ]
+  },
+  "largest": [
+    {
+      "addr": "0x1ba164",
+      "name": "CCanHondaDARzc::SendSRC",
+      "lines": 179
+    },
+    {
+      "addr": "0x122204",
+      "name": "CCanHondaDA::SendSRC",
+      "lines": 174
+    },
+    {
+      "addr": "0x136ea4",
+      "name": "CCanChrOthRZ::SendSrc",
+      "lines": 164
+    },
+    {
+      "addr": "0x14120c",
+      "name": "CCanCheryAiRuize::SendSRC",
+      "lines": 155
+    },
+    {
+      "addr": "0x12d288",
+      "name": "CCanTrumpchi::SendSrc",
+      "lines": 125
+    },
+    {
+      "addr": "0x1497dc",
+      "name": "CCanCS75::SendSrc",
+      "lines": 114
+    },
+    {
+      "addr": "0x1d2584",
+      "name": "CCanFreemontXc::SendSrc",
+      "lines": 113
+    },
+    {
+      "addr": "0x1d0fa0",
+      "name": "CCanLandRover_Lz::SendSrc",
+      "lines": 110
+    },
+    {
+      "addr": "0x156bf4",
+      "name": "CCanKrSeries::SendSrc",
+      "lines": 107
+    },
+    {
+      "addr": "0x1b7bec",
+      "name": "CCanPsaScrRzc::SendSrc",
+      "lines": 107
+    },
+    {
+      "addr": "0x152410",
+      "name": "CCanGeelyBoy::SendSRC",
+      "lines": 104
+    },
+    {
+      "addr": "0x1c2ebc",
+      "name": "CCanRenaulKoleosBaogu::SendSrc",
+      "lines": 97
+    }
+  ],
+  "dependencies": [
+    {
+      "addr": "0xc8b14",
+      "name": "Can_GetVol()",
+      "symbol": "_Z10Can_GetVolv",
+      "types": [],
+      "return": "unsigned int",
+      "member": false,
+      "inferred_kuna_return": "unsigned int"
+    },
+    {
+      "addr": "0xc8b08",
+      "name": "Can_GetUIMode()",
+      "symbol": "_Z13Can_GetUIModev",
+      "types": [],
+      "return": "unsigned int",
+      "member": false,
+      "inferred_kuna_return": "unsigned int"
+    },
+    {
+      "addr": "0xc8b2c",
+      "name": "Gan_IsVolMute()",
+      "symbol": "_Z13Gan_IsVolMutev",
+      "types": [],
+      "return": "unsigned int",
+      "member": false,
+      "inferred_kuna_return": "unsigned int"
+    },
+    {
+      "addr": "0xc8900",
+      "name": "Can_GetIpodInfo(CanIpodInfo&)",
+      "symbol": "_Z15Can_GetIpodInfoR11CanIpodInfo",
+      "types": [
+        "void*"
+      ],
+      "return": "unsigned int",
+      "member": false,
+      "inferred_kuna_return": "unsigned int"
+    },
+    {
+      "addr": "0xc8ca8",
+      "name": "Sleep(int)",
+      "symbol": "_Z5Sleepi",
+      "types": [
+        "int"
+      ],
+      "return": "unsigned int",
+      "member": false,
+      "inferred_kuna_return": "cxa_finalize(void)"
+    },
+    {
+      "addr": "0x121f0c",
+      "name": "CCanHondaDA::OdysseyCarSet(unsigned char)",
+      "symbol": "_ZN11CCanHondaDA13OdysseyCarSetEh",
+      "types": [
+        "void*",
+        "unsigned char"
+      ],
+      "return": "void",
+      "member": true,
+      "inferred_kuna_return": "void"
+    },
+    {
+      "addr": "0xc4fbe",
+      "name": "CCan::GetMediaInfo()",
+      "symbol": "_ZN4CCan12GetMediaInfoEv",
+      "types": [
+        "void*"
+      ],
+      "return": "unsigned int",
+      "member": true,
+      "inferred_kuna_return": "unsigned int"
+    },
+    {
+      "addr": "0xc4fb4",
+      "name": "CCan::GetRadioInfo()",
+      "symbol": "_ZN4CCan12GetRadioInfoEv",
+      "types": [
+        "void*"
+      ],
+      "return": "void",
+      "member": true,
+      "inferred_kuna_return": "void"
+    },
+    {
+      "addr": "0xc4f9c",
+      "name": "CCan::GetBtInfo()",
+      "symbol": "_ZN4CCan9GetBtInfoEv",
+      "types": [
+        "void*"
+      ],
+      "return": "unsigned int",
+      "member": true,
+      "inferred_kuna_return": "unsigned int"
+    },
+    {
+      "addr": "0xc48ca",
+      "name": "CCan::GetCanSubType() const",
+      "symbol": "_ZNK4CCan13GetCanSubTypeEv",
+      "types": [
+        "void*"
+      ],
+      "return": "unsigned int",
+      "member": true,
+      "inferred_kuna_return": "unsigned int"
+    },
+    {
+      "addr": "0xc8034",
+      "name": "GetTickCount()",
+      "symbol": "_Z12GetTickCountv",
+      "types": [],
+      "return": "unsigned int",
+      "member": false,
+      "inferred_kuna_return": "int4"
+    },
+    {
+      "addr": "0xc8418",
+      "name": "Can_GetBtInfo(CanBTInfo&)",
+      "symbol": "_Z13Can_GetBtInfoR9CanBTInfo",
+      "types": [
+        "void*"
+      ],
+      "return": "unsigned int",
+      "member": false,
+      "inferred_kuna_return": "unsigned int"
+    },
+    {
+      "addr": "0xc8c04",
+      "name": "Can_IsCarplayMode()",
+      "symbol": "_Z17Can_IsCarplayModev",
+      "types": [],
+      "return": "unsigned int",
+      "member": false,
+      "inferred_kuna_return": "unsigned int"
+    },
+    {
+      "addr": "0x136e1c",
+      "name": "CCanChrOthRZ::RZCDCtrl(unsigned char, unsigned char, unsigned char)",
+      "symbol": "_ZN12CCanChrOthRZ8RZCDCtrlEhhh",
+      "types": [
+        "void*",
+        "unsigned char",
+        "unsigned char",
+        "unsigned char"
+      ],
+      "return": "void",
+      "member": true,
+      "inferred_kuna_return": "void"
+    },
+    {
+      "addr": "0xc86bc",
+      "name": "Can_GetMediaInfo(Can_MediaInfo&)",
+      "symbol": "_Z16Can_GetMediaInfoR13Can_MediaInfo",
+      "types": [
+        "void*"
+      ],
+      "return": "unsigned int",
+      "member": false,
+      "inferred_kuna_return": "unsigned int"
+    },
+    {
+      "addr": "0x1501a6",
+      "name": "CCanChryslerOne::SendDiscInfo()",
+      "symbol": "_ZN15CCanChryslerOne12SendDiscInfoEv",
+      "types": [
+        "void*"
+      ],
+      "return": "void",
+      "member": true,
+      "inferred_kuna_return": "void"
+    },
+    {
+      "addr": "0x150108",
+      "name": "CCanChryslerOne::SendRadioInfo()",
+      "symbol": "_ZN15CCanChryslerOne13SendRadioInfoEv",
+      "types": [
+        "void*"
+      ],
+      "return": "void",
+      "member": true,
+      "inferred_kuna_return": "void"
+    },
+    {
+      "addr": "0x1a3568",
+      "name": "CCanChryslerOneHc::SendDiscInfo()",
+      "symbol": "_ZN17CCanChryslerOneHc12SendDiscInfoEv",
+      "types": [
+        "void*"
+      ],
+      "return": "void",
+      "member": true,
+      "inferred_kuna_return": "void"
+    },
+    {
+      "addr": "0x1a34ca",
+      "name": "CCanChryslerOneHc::SendRadioInfo()",
+      "symbol": "_ZN17CCanChryslerOneHc13SendRadioInfoEv",
+      "types": [
+        "void*"
+      ],
+      "return": "void",
+      "member": true,
+      "inferred_kuna_return": "void"
+    },
+    {
+      "addr": "0xc8b20",
+      "name": "Can_IsVolShow()",
+      "symbol": "_Z13Can_IsVolShowv",
+      "types": [],
+      "return": "unsigned int",
+      "member": false,
+      "inferred_kuna_return": "unsigned int"
+    },
+    {
+      "addr": "0xc85a0",
+      "name": "Can_GetRadioCurFreqStr(char*)",
+      "symbol": "_Z22Can_GetRadioCurFreqStrPc",
+      "types": [
+        "char*"
+      ],
+      "return": "unsigned int",
+      "member": false,
+      "inferred_kuna_return": "unsigned int"
+    }
+  ],
+  "implementation_notes": [
+    "Use host_compass generator support for variable formats, raw ARM double words and string pointer tables; phone_senders alone is insufficient.",
+    "122204 HondaDA and 1ba164 HondaDARzc have one-argument __aeabi_idiv decompiler artifacts: recover R1 divisors from original assembly.",
+    "122204/1ba164 case 9 call the existing no-write Can_GetIpodInfo getter on scratch initialized with self and saved caller registers. Do not claim universal equivalence for indeterminate fields; inspect the exact payload/return ABI.",
+    "156bf4 KrSeries globals form one region 25bcb8..25bcca (18 bytes): status byte at offset 0; packet cache starts offset 1, bulk access length 6 at 156d3a and 156d54; retransmission byte at offset 17. Preserve shared storage and any return pointer to its cache.",
+    "14cdd4 copies six constant bytes from 242298 then indexes an eight-byte scratch array by radio band &7; bands 6/7 read uninitialized bytes in that branch. Preserve initialized-domain evidence explicitly.",
+    "Byte lookup table 24259c contains 5 entries guarded by BT state <=4. String pointer tables 247e80,24854c,248564 each have six radio-band entries; use semantic band domains.",
+    "No exact known address names of the 20 referenced globals/constants appeared in existing abi/*.cpp; this check does not prove absence of enclosing-region aliases."
+  ],
+  "constant_tables": [
+    {
+      "addr": "0x242298",
+      "size": 6,
+      "bytes": [
+        1,
+        2,
+        3,
+        0,
+        17,
+        18
+      ]
+    },
+    {
+      "addr": "0x24259c",
+      "size": 5,
+      "bytes": [
+        5,
+        4,
+        1,
+        3,
+        2
+      ]
+    },
+    {
+      "addr": "0x247e80",
+      "entries": [
+        {
+          "pointer": "0x24039b",
+          "text": "FM1"
+        },
+        {
+          "pointer": "0x24039f",
+          "text": "FM2"
+        },
+        {
+          "pointer": "0x2403a3",
+          "text": "FM3"
+        },
+        {
+          "pointer": "0x2402ef",
+          "text": "OT "
+        },
+        {
+          "pointer": "0x2403a7",
+          "text": "AM1"
+        },
+        {
+          "pointer": "0x2403ab",
+          "text": "AM2"
+        }
+      ]
+    },
+    {
+      "addr": "0x24854c",
+      "entries": [
+        {
+          "pointer": "0x24030d",
+          "text": "FM "
+        },
+        {
+          "pointer": "0x24030d",
+          "text": "FM "
+        },
+        {
+          "pointer": "0x24030d",
+          "text": "FM "
+        },
+        {
+          "pointer": "0x2402ef",
+          "text": "OT "
+        },
+        {
+          "pointer": "0x240311",
+          "text": "AM "
+        },
+        {
+          "pointer": "0x240311",
+          "text": "AM "
+        }
+      ]
+    },
+    {
+      "addr": "0x248564",
+      "entries": [
+        {
+          "pointer": "0x24039b",
+          "text": "FM1"
+        },
+        {
+          "pointer": "0x24039f",
+          "text": "FM2"
+        },
+        {
+          "pointer": "0x2403a3",
+          "text": "FM3"
+        },
+        {
+          "pointer": "0x2402ef",
+          "text": "OT "
+        },
+        {
+          "pointer": "0x2403a7",
+          "text": "AM1"
+        },
+        {
+          "pointer": "0x2403ab",
+          "text": "AM2"
+        }
+      ]
+    }
+  ],
+  "reconstruction": "reports/source-selectors-reconstruction.json",
+  "validation": "reports/arm-source-selectors-differential.json"
+}

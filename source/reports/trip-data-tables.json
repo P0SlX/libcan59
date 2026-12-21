@@ -1,0 +1,156 @@
+[
+  {
+    "addr": "0x24197c",
+    "width": 4,
+    "size": 48,
+    "symbol": "tripTable_24197c",
+    "values": [
+      60,
+      10,
+      12,
+      20,
+      30,
+      40,
+      50,
+      60,
+      70,
+      80,
+      90,
+      100
+    ],
+    "function": "0x121bf4",
+    "signed_index": true
+  },
+  {
+    "addr": "0x241a14",
+    "width": 4,
+    "size": 48,
+    "symbol": "tripTable_241a14",
+    "values": [
+      60,
+      10,
+      12,
+      20,
+      30,
+      40,
+      50,
+      60,
+      70,
+      80,
+      90,
+      100
+    ],
+    "function": "0x125980",
+    "signed_index": false
+  },
+  {
+    "addr": "0x241df4",
+    "width": 1,
+    "size": 12,
+    "symbol": "tripTable_241df4",
+    "values": [
+      60,
+      10,
+      12,
+      20,
+      30,
+      40,
+      50,
+      60,
+      70,
+      80,
+      90,
+      100
+    ],
+    "function": "0x12e3e8",
+    "signed_index": false
+  },
+  {
+    "addr": "0x242524",
+    "width": 4,
+    "size": 48,
+    "symbol": "tripTable_242524",
+    "values": [
+      60,
+      10,
+      12,
+      20,
+      30,
+      40,
+      50,
+      60,
+      70,
+      80,
+      90,
+      100
+    ],
+    "function": "0x153f28",
+    "signed_index": false
+  },
+  {
+    "addr": "0x242564",
+    "width": 4,
+    "size": 48,
+    "symbol": "tripTable_242564",
+    "values": [
+      60,
+      10,
+      12,
+      20,
+      30,
+      40,
+      50,
+      60,
+      70,
+      80,
+      90,
+      100
+    ],
+    "function": "0x155ef0",
+    "signed_index": false
+  },
+  {
+    "addr": "0x24515c",
+    "width": 4,
+    "size": 48,
+    "symbol": "tripTable_24515c",
+    "values": [
+      60,
+      10,
+      12,
+      20,
+      30,
+      40,
+      50,
+      60,
+      70,
+      80,
+      90,
+      100
+    ],
+    "function": "0x1b21d0",
+    "signed_index": false
+  },
+  {
+    "addr": "0x24548c",
+    "width": 4,
+    "size": 48,
+    "symbol": "tripTable_24548c",
+    "values": [
+      60,
+      10,
+      12,
+      20,
+      30,
+      40,
+      50,
+      60,
+      70,
+      80,
+      90,
+      100
+    ],
+    "function": "0x1b9d00",
+    "signed_index": true
+  }
+]

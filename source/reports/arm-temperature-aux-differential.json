@@ -1,0 +1,24 @@
+{
+  "functions": 36,
+  "trials_per_function": 34816,
+  "comparisons": 1253376,
+  "recording_dependencies": 2,
+  "reference_call_sites": 10,
+  "returncode": 0,
+  "stdout": "PASS: temperature calculations, exact formatting arguments, strings, dependency order and complete object memory match ARM\n",
+  "stderr": "",
+  "scope": "All 256 temperature byte values plus 16 integer boundaries, four side selectors and 32 configuration/state combinations (eight subtypes times Celsius/Fahrenheit setting times second argument, plus both values of the Lgb2 0xf00 flag). Compare full object+guards, ordered accessors, copied strings, formatting destinations, format text and exact integer/IEEE754 varargs, and non-void returns. A bounded seven-byte marker models sprintf output; libc decimal formatting itself is not exercised. Accessors can mutate source fields; original arithmetic instructions execute unchanged.",
+  "source_sha256": {
+    "../libcan59.so": "2b2b7f57833299ce909706a4e23549bcfe0f1d106ef3204243a0fc4098e45a84",
+    "../reverse-engineering/recovered/index.json": "7852b78f9e76af7d9d7b2dcdf6b82eb92a8d782e9da8106342f30c7caeda02ac",
+    "../reverse-engineering/scripts/inventory.py": "3e0d6f0f5af8b921d15ee902aed0e13ceb7c4ff3965ee3f6407729552b6c0240",
+    "abi/temperature_aux.cpp": "acbe57155cbc295b8cfca9d33c043d62c19aa999914876823addac218bfafbf4",
+    "include/can59/abi/TemperatureAux.hpp": "06f2808b72a0ad28f3a6883f5c69642fd328d02057d15bd241e9a2378f59c6db",
+    "reports/temperature-aux-dependencies.json": "e3769aa560b2360079d9a14070921144028fb241686ce18ed3e0ba669461e2b1",
+    "reports/temperature-aux.json": "a90f7f5e7a973e3b0678185750b7e51fd90d146ae9a7aa8e6d047c740a37db2a",
+    "tests/support/legacy_symbols.hpp": "122fbb4a0acb8908e20ddf59b02134c6052b84bb9962091f1faf5e5e34926f76",
+    "tools/test_provenance.py": "a3f50e9681685ddcbec00b70afe27d0838b5a59346caf37f287c621e5e9a9ebb",
+    "tools/test_temperature_aux_arm.py": "b02952a06310f01c40f6c4d2af920fe1611453d30c3c71eb546ef8862bde9155",
+    "tools/toolchain.py": "ea525fa4ab4b06c3fc3c2c41c3f3ca70de20e403104288cc658a43c309c50120"
+  }
+}

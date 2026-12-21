@@ -1,0 +1,58 @@
+[
+  {
+    "addr": "0x25bc99",
+    "size": 1,
+    "initial": 0,
+    "symbol": "mediaDecoderState_25bc99",
+    "type": "uint8_t",
+    "external": false
+  },
+  {
+    "addr": "0x25bd00",
+    "size": 4,
+    "initial": 0,
+    "symbol": "mediaDecoderState_25bd00",
+    "type": "uint32_t",
+    "external": false
+  },
+  {
+    "addr": "0x25bed4",
+    "size": 4,
+    "initial": 0,
+    "symbol": "mediaDecoderState_25bed4",
+    "type": "uint32_t",
+    "external": false
+  },
+  {
+    "addr": "0x25c050",
+    "size": 4,
+    "initial": 0,
+    "symbol": "mediaDecoderState_25c050",
+    "type": "uint32_t",
+    "external": false
+  },
+  {
+    "addr": "0x25c078",
+    "size": 4,
+    "initial": 0,
+    "symbol": "mediaDecoderState_25c078",
+    "type": "uint32_t",
+    "external": false
+  },
+  {
+    "addr": "0x25c0e0",
+    "size": 4,
+    "initial": 0,
+    "symbol": "mediaDecoderState_25c0e0",
+    "type": "uint32_t",
+    "external": false
+  },
+  {
+    "addr": "0x25c128",
+    "size": 4,
+    "initial": 0,
+    "symbol": "mediaDecoderState_25c128",
+    "type": "uint32_t",
+    "external": false
+  }
+]

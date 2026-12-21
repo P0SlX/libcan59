@@ -1,0 +1,409 @@
+{
+  "phase": "Typed decompilation evidence only; implementations not reconstructed or counted yet.",
+  "functions": 73,
+  "signatures": {
+    "['void*', 'unsigned char', 'unsigned char']": 65,
+    "['void*', 'unsigned char']": 2,
+    "['void*']": 5,
+    "['void*', 'unsigned char*']": 1
+  },
+  "returns": {
+    "void": 56,
+    "unsigned char": 1,
+    "unsigned int": 16
+  },
+  "globals": {
+    "0x25adbc": [
+      "0x122d7c"
+    ],
+    "0x25bc8c": [
+      "0x1492cc"
+    ],
+    "0x25c04d": [
+      "0x1cf928"
+    ]
+  },
+  "table_references": {
+    "0x241928": [
+      {
+        "function": "0xca494",
+        "context": "  param1_00 = 0;\n  v1 = (uint4)param1 - 1 & 0xff;\n  if (v1 <= 0x13)\n    param1_00 = *(int4 *)(v1 * 4 + 0x241928);\n  _ZN4CCan15HandleKeyDirectEi(self,param1_00); // tail-call"
+      }
+    ],
+    "0x241e00": [
+      {
+        "function": "0x12f03c",
+        "context": "    _ZN4CCan10DealVolKeyEiiii(self,1,2,(uint4)param1,(uint4)(param2 == 2));\n  else {\n    v1 = (uint4)param1 - 1 & 0xff;\n    if ((v1 <= 0x18) && (param1_00 = *(int4 *)(v1 * 4 + 0x241e00), param1_00)) {\n      _ZN4CCan15HandleKeyDirectEi(self,param1_00); // tail-call"
+      }
+    ],
+    "0x2422d0": [
+      {
+        "function": "0x14f004",
+        "context": "  param1_00 = 0;\n  v1 = (uint4)param1 - 1 & 0xff;\n  if (v1 <= 9)\n    param1_00 = *(int4 *)(v1 * 4 + 0x2422d0);\n  _ZN4CCan15HandleKeyDirectEi(self,param1_00); // tail-call"
+      }
+    ],
+    "0x2426e0": [
+      {
+        "function": "0x15ac5c",
+        "context": "  param1_00 = 0;\n  v1 = (uint4)param1 - 1 & 0xff;\n  if (v1 <= 7)\n    param1_00 = *(int4 *)(v1 * 4 + 0x2426e0);\n  _ZN4CCan15HandleKeyDirectEi(self,param1_00); // tail-call"
+      }
+    ],
+    "0x244784": [
+      {
+        "function": "0x194a68",
+        "context": "    _ZN4CCan10DealVolKeyEiiii(self,1,2,(uint4)param1,(uint4)(param2 == 2));\n  else {\n    v1 = (uint4)param1 - 1 & 0xff;\n    if ((v1 <= 8) && (param1_00 = *(int4 *)(v1 * 4 + 0x244784), param1_00)) {\n      _ZN4CCan15HandleKeyDirectEi(self,param1_00); // tail-call"
+      }
+    ],
+    "0x2452f8": [
+      {
+        "function": "0x1b8098",
+        "context": "  else {\n    v1 = (uint4)param1 - 1 & 0xff;\n    v2 = 1;\n    if ((v1 <= 0x15) && (param1_00 = *(int4 *)(v1 * 4 + 0x2452f8), param1_00))\n      _ZN4CCan15HandleKeyDirectEi(self,param1_00);"
+      }
+    ],
+    "0x2459e4": [
+      {
+        "function": "0x1c793c",
+        "context": "  param1_00 = 0;\n  v1 = (uint4)param1 - 1 & 0xff;\n  if (v1 <= 7)\n    param1_00 = *(int4 *)(v1 * 4 + 0x2459e4);\n  _ZN4CCan15HandleKeyDirectEi(self,param1_00); // tail-call"
+      }
+    ],
+    "0x245acc": [
+      {
+        "function": "0x1cac1c",
+        "context": "  else {\n    v1 = (uint4)param1 - 1 & 0xff;\n    v2 = 1;\n    if ((v1 <= 0x15) && (param1_00 = *(int4 *)(v1 * 4 + 0x245acc), param1_00))\n      _ZN4CCan15HandleKeyDirectEi(self,param1_00);"
+      }
+    ],
+    "0x245dd0": [
+      {
+        "function": "0x1db9e8",
+        "context": "  else {\n    v1 = (uint4)param1 - 1 & 0xff;\n    v2 = 1;\n    if ((v1 <= 0x1a) && (param1_00 = *(int4 *)(v1 * 4 + 0x245dd0), param1_00))\n      _ZN4CCan15HandleKeyDirectEi(self,param1_00);"
+      }
+    ],
+    "0x246144": [
+      {
+        "function": "0x1e9b84",
+        "context": "  else {\n    v1 = (uint4)param1 - 1 & 0xff;\n    v2 = 1;\n    if ((v1 <= 0x15) && (param1_00 = *(int4 *)(v1 * 4 + 0x246144), param1_00))\n      _ZN4CCan15HandleKeyDirectEi(self,param1_00);"
+      }
+    ]
+  },
+  "special_binary_constructs": [
+    "0x1a1e3c"
+  ],
+  "dependencies": [
+    {
+      "addr": "0xc531c",
+      "name": "CCan::DealVolKey(int, int, int, int)",
+      "symbol": "_ZN4CCan10DealVolKeyEiiii",
+      "types": [
+        "void*",
+        "int",
+        "int",
+        "int",
+        "int"
+      ],
+      "return": "void",
+      "member": true,
+      "inferred_kuna_return": "void"
+    },
+    {
+      "addr": "0xc500c",
+      "name": "CCan::HandleKeyDirect(int)",
+      "symbol": "_ZN4CCan15HandleKeyDirectEi",
+      "types": [
+        "void*",
+        "int"
+      ],
+      "return": "unsigned int",
+      "member": true,
+      "inferred_kuna_return": "unsigned int"
+    },
+    {
+      "addr": "0xc8c18",
+      "name": "Can_MuteSet(unsigned char)",
+      "symbol": "_Z11Can_MuteSeth",
+      "types": [
+        "unsigned char"
+      ],
+      "return": "unsigned int",
+      "member": false,
+      "inferred_kuna_return": "unsigned int"
+    },
+    {
+      "addr": "0x122d24",
+      "name": "CCanNissan::SendCameraKey(unsigned char)",
+      "symbol": "_ZN10CCanNissan13SendCameraKeyEh",
+      "types": [
+        "void*",
+        "unsigned char"
+      ],
+      "return": "void",
+      "member": true,
+      "inferred_kuna_return": "void"
+    },
+    {
+      "addr": "0xc5384",
+      "name": "CCan::CurrenPower()",
+      "symbol": "_ZN4CCan11CurrenPowerEv",
+      "types": [
+        "void*"
+      ],
+      "return": "unsigned int",
+      "member": true,
+      "inferred_kuna_return": "unsigned int"
+    },
+    {
+      "addr": "0xc48d0",
+      "name": "CCan::GotoWin(int)",
+      "symbol": "_ZN4CCan7GotoWinEi",
+      "types": [
+        "void*",
+        "int"
+      ],
+      "return": "unsigned int",
+      "member": true,
+      "inferred_kuna_return": "unsigned int"
+    },
+    {
+      "addr": "0xc4f9c",
+      "name": "CCan::GetBtInfo()",
+      "symbol": "_ZN4CCan9GetBtInfoEv",
+      "types": [
+        "void*"
+      ],
+      "return": "unsigned int",
+      "member": true,
+      "inferred_kuna_return": "unsigned int"
+    },
+    {
+      "addr": "0xc48ca",
+      "name": "CCan::GetCanSubType() const",
+      "symbol": "_ZNK4CCan13GetCanSubTypeEv",
+      "types": [
+        "void*"
+      ],
+      "return": "unsigned int",
+      "member": true,
+      "inferred_kuna_return": "unsigned int"
+    },
+    {
+      "addr": "0xc5550",
+      "name": "CCan::HandleAC()",
+      "symbol": "_ZN4CCan8HandleACEv",
+      "types": [
+        "void*"
+      ],
+      "return": "unsigned int",
+      "member": true,
+      "inferred_kuna_return": "unsigned int"
+    },
+    {
+      "addr": "0xc52be",
+      "name": "CCan::DealLongPressKey(int, int, int, int, int)",
+      "symbol": "_ZN4CCan16DealLongPressKeyEiiiii",
+      "types": [
+        "void*",
+        "int",
+        "int",
+        "int",
+        "int",
+        "int"
+      ],
+      "return": "void",
+      "member": true,
+      "inferred_kuna_return": "void"
+    },
+    {
+      "addr": "0xc48a0",
+      "name": "CCan::IsRadioWin()",
+      "symbol": "_ZN4CCan10IsRadioWinEv",
+      "types": [
+        "void*"
+      ],
+      "return": "unsigned int",
+      "member": true,
+      "inferred_kuna_return": "unsigned int"
+    },
+    {
+      "addr": "0xc8be0",
+      "name": "Can_IsCamMode()",
+      "symbol": "_Z13Can_IsCamModev",
+      "types": [],
+      "return": "unsigned int",
+      "member": false,
+      "inferred_kuna_return": "unsigned int"
+    },
+    {
+      "addr": "0x1482ae",
+      "name": "CCanGeelyEC7::CallSlideCam(int)",
+      "symbol": "_ZN12CCanGeelyEC712CallSlideCamEi",
+      "types": [
+        "void*",
+        "int"
+      ],
+      "return": "void",
+      "member": true,
+      "inferred_kuna_return": "void"
+    },
+    {
+      "addr": "0x1492b0",
+      "name": "CCanGeelyEC7::CarCameraSet(unsigned char)",
+      "symbol": "_ZN12CCanGeelyEC712CarCameraSetEh",
+      "types": [
+        "void*",
+        "unsigned char"
+      ],
+      "return": "void",
+      "member": true,
+      "inferred_kuna_return": "void"
+    },
+    {
+      "addr": "0x14e5f6",
+      "name": "CCanHM_FML::CarSet(unsigned char)",
+      "symbol": "_ZN10CCanHM_FML6CarSetEh",
+      "types": [
+        "void*",
+        "unsigned char"
+      ],
+      "return": "void",
+      "member": true,
+      "inferred_kuna_return": "void"
+    },
+    {
+      "addr": "0x156ef0",
+      "name": "CCanKrSeries::DealSWKey(unsigned char)",
+      "symbol": "_ZN12CCanKrSeries9DealSWKeyEh",
+      "types": [
+        "void*",
+        "unsigned char"
+      ],
+      "return": "unsigned int",
+      "member": true,
+      "inferred_kuna_return": "unsigned int"
+    },
+    {
+      "addr": "0xc8b08",
+      "name": "Can_GetUIMode()",
+      "symbol": "_Z13Can_GetUIModev",
+      "types": [],
+      "return": "unsigned int",
+      "member": false,
+      "inferred_kuna_return": "unsigned int"
+    },
+    {
+      "addr": "0xc8d38",
+      "name": "Can_TurnToMode(int)",
+      "symbol": "_Z14Can_TurnToModei",
+      "types": [
+        "int"
+      ],
+      "return": "unsigned int",
+      "member": false,
+      "inferred_kuna_return": "unsigned int"
+    },
+    {
+      "addr": "0xc8334",
+      "name": "GetLgb2()",
+      "symbol": "_Z7GetLgb2v",
+      "types": [],
+      "return": "unsigned int",
+      "member": false,
+      "inferred_kuna_return": "unsigned int"
+    },
+    {
+      "addr": "0xc8364",
+      "name": "GetLgb5()",
+      "symbol": "_Z7GetLgb5v",
+      "types": [],
+      "return": "unsigned int",
+      "member": false,
+      "inferred_kuna_return": "unsigned int"
+    },
+    {
+      "addr": "0xc8354",
+      "name": "GetLgb4()",
+      "symbol": "_Z7GetLgb4v",
+      "types": [],
+      "return": "unsigned int",
+      "member": false,
+      "inferred_kuna_return": "unsigned int"
+    },
+    {
+      "addr": "0x18024a",
+      "name": "CCanDFWc::CameraSet(unsigned char, unsigned char)",
+      "symbol": "_ZN8CCanDFWc9CameraSetEhh",
+      "types": [
+        "void*",
+        "unsigned char",
+        "unsigned char"
+      ],
+      "return": "void",
+      "member": true,
+      "inferred_kuna_return": "void"
+    },
+    {
+      "addr": "0x1895e4",
+      "name": "CCanCcH2Wc::CameraSet(unsigned char, unsigned char)",
+      "symbol": "_ZN10CCanCcH2Wc9CameraSetEhh",
+      "types": [
+        "void*",
+        "unsigned char",
+        "unsigned char"
+      ],
+      "return": "void",
+      "member": true,
+      "inferred_kuna_return": "void"
+    },
+    {
+      "addr": "0x18f536",
+      "name": "CCanZtDmX5Wc::CameraSet(unsigned char, unsigned char)",
+      "symbol": "_ZN12CCanZtDmX5Wc9CameraSetEhh",
+      "types": [
+        "void*",
+        "unsigned char",
+        "unsigned char"
+      ],
+      "return": "void",
+      "member": true,
+      "inferred_kuna_return": "void"
+    },
+    {
+      "addr": "0x193cac",
+      "name": "CCanNissanRzc::SendCameraKey(unsigned char)",
+      "symbol": "_ZN13CCanNissanRzc13SendCameraKeyEh",
+      "types": [
+        "void*",
+        "unsigned char"
+      ],
+      "return": "void",
+      "member": true,
+      "inferred_kuna_return": "void"
+    },
+    {
+      "addr": "0x1a5536",
+      "name": "CCanBydM6Dj::CallRCamer(int)",
+      "symbol": "_ZN11CCanBydM6Dj10CallRCamerEi",
+      "types": [
+        "void*",
+        "int"
+      ],
+      "return": "void",
+      "member": true,
+      "inferred_kuna_return": "void"
+    },
+    {
+      "addr": "0xc83d4",
+      "name": "GetCans(unsigned char)",
+      "symbol": "_Z7GetCansh",
+      "types": [
+        "unsigned char"
+      ],
+      "return": "unsigned char",
+      "member": false,
+      "inferred_kuna_return": "char"
+    }
+  ],
+  "next_steps": [
+    "Resolve original widths and lookup bounds before generation.",
+    "Audit CMP/IT lifting and signed byte loads against assembly.",
+    "Generate ARM32 source, compile and compare full objects, globals, ordered calls and defined returns."
+  ]
+}

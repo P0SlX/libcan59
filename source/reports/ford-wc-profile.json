@@ -1,0 +1,391 @@
+[
+  {
+    "addr": "0x17dc40",
+    "name": "CCanFordWc::DealVehicleStatus",
+    "symbols": [
+      "_ZN10CCanFordWc17DealVehicleStatusEPh"
+    ],
+    "dependencies": {
+      "_ZN4CCan7GotoWinEi": {
+        "addr": "0xc48d0",
+        "name": "CCan::GotoWin(int)",
+        "symbol": "_ZN4CCan7GotoWinEi",
+        "types": [
+          "void*",
+          "int"
+        ],
+        "return": "unsigned int",
+        "member": true,
+        "inferred_kuna_return": "unsigned int"
+      }
+    },
+    "types": [
+      "void*",
+      "unsigned char*"
+    ],
+    "return": "void",
+    "source": "abi/ford_wc_profile.cpp",
+    "output": "evidence/typed-ford-wc-profile/17dc40.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-ford-wc-profile/batch.assertions",
+    "assertions_sha256": "b0fd2aa290ef7b25dda1a777b504958c85076bd7ea48678a13878df3be7b8b78",
+    "output_sha256": "6dcf581b9ec7e080c892ff4e047b7ac90bb3d33903ce1073e8982f4585d4cb04",
+    "json_output": "evidence/typed-ford-wc-profile/batch.json",
+    "json_sha256": "8791bd7d3f5f5904793f03fe57351a982e8184905cbb994a97d45bbc195441b2",
+    "evidence": "evidence/ford-wc-profile.asm",
+    "assembly_corrections": [
+      "Preserve original ARM widths, exact argument count, SYNC-specific offsets, callback reloads, shared host-source state and fixed wire bytes."
+    ]
+  },
+  {
+    "addr": "0x17e24c",
+    "name": "CCanFordWc::DealSyncInfo",
+    "symbols": [
+      "_ZN10CCanFordWc12DealSyncInfoEPh"
+    ],
+    "dependencies": {},
+    "types": [
+      "void*",
+      "unsigned char*"
+    ],
+    "return": "void",
+    "source": "abi/ford_wc_profile.cpp",
+    "output": "evidence/typed-ford-wc-profile/17e24c.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-ford-wc-profile/batch.assertions",
+    "assertions_sha256": "b0fd2aa290ef7b25dda1a777b504958c85076bd7ea48678a13878df3be7b8b78",
+    "output_sha256": "08811701144fbd64c44f1f03dd07be9c4229defbe0333f07efc361dfd2526123",
+    "json_output": "evidence/typed-ford-wc-profile/batch.json",
+    "json_sha256": "8791bd7d3f5f5904793f03fe57351a982e8184905cbb994a97d45bbc195441b2",
+    "evidence": "evidence/ford-wc-profile.asm",
+    "assembly_corrections": [
+      "Preserve original ARM widths, exact argument count, SYNC-specific offsets, callback reloads, shared host-source state and fixed wire bytes."
+    ],
+    "domain_preconditions": [
+      "At least18 source bytes for text segments; libc clear storage and all ordered input accesses remain within valid backing memory."
+    ]
+  },
+  {
+    "addr": "0x17e39e",
+    "name": "CCanFordWc::DealSyncStatus",
+    "symbols": [
+      "_ZN10CCanFordWc14DealSyncStatusEPh"
+    ],
+    "dependencies": {},
+    "types": [
+      "void*",
+      "unsigned char*"
+    ],
+    "return": "void",
+    "source": "abi/ford_wc_profile.cpp",
+    "output": "evidence/typed-ford-wc-profile/17e39e.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-ford-wc-profile/batch.assertions",
+    "assertions_sha256": "b0fd2aa290ef7b25dda1a777b504958c85076bd7ea48678a13878df3be7b8b78",
+    "output_sha256": "960b545f52af92886b15133e8671fdd6e6e84a10daa33dfa327b326be09100fc",
+    "json_output": "evidence/typed-ford-wc-profile/batch.json",
+    "json_sha256": "8791bd7d3f5f5904793f03fe57351a982e8184905cbb994a97d45bbc195441b2",
+    "evidence": "evidence/ford-wc-profile.asm",
+    "assembly_corrections": [
+      "Preserve original ARM widths, exact argument count, SYNC-specific offsets, callback reloads, shared host-source state and fixed wire bytes."
+    ]
+  },
+  {
+    "addr": "0x17e3f4",
+    "name": "CCanFordWc::DealSyncSmartSpeech",
+    "symbols": [
+      "_ZN10CCanFordWc19DealSyncSmartSpeechEPh"
+    ],
+    "dependencies": {
+      "_Z13Can_GetUIModev": {
+        "addr": "0xc8b08",
+        "name": "Can_GetUIMode()",
+        "symbol": "_Z13Can_GetUIModev",
+        "types": [],
+        "return": "unsigned int",
+        "member": false,
+        "inferred_kuna_return": "unsigned int"
+      },
+      "_Z14Can_SoToArmCmdiii": {
+        "addr": "0xc8d88",
+        "name": "Can_SoToArmCmd(int, int, int)",
+        "symbol": "_Z14Can_SoToArmCmdiii",
+        "types": [
+          "int",
+          "int",
+          "int"
+        ],
+        "return": "unsigned int",
+        "member": false,
+        "inferred_kuna_return": "unsigned int"
+      },
+      "_ZN4CCan15HandleKeyDirectEi": {
+        "addr": "0xc500c",
+        "name": "CCan::HandleKeyDirect(int)",
+        "symbol": "_ZN4CCan15HandleKeyDirectEi",
+        "types": [
+          "void*",
+          "int"
+        ],
+        "return": "unsigned int",
+        "member": true,
+        "inferred_kuna_return": "unsigned int"
+      }
+    },
+    "types": [
+      "void*",
+      "unsigned char*"
+    ],
+    "return": "void",
+    "source": "abi/ford_wc_profile.cpp",
+    "output": "evidence/typed-ford-wc-profile/17e3f4.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-ford-wc-profile/batch.assertions",
+    "assertions_sha256": "b0fd2aa290ef7b25dda1a777b504958c85076bd7ea48678a13878df3be7b8b78",
+    "output_sha256": "c7671c4e0c033fa499e09eef8e2b6c779ae6dc0b0d81e71810ec0dac775559bb",
+    "json_output": "evidence/typed-ford-wc-profile/batch.json",
+    "json_sha256": "8791bd7d3f5f5904793f03fe57351a982e8184905cbb994a97d45bbc195441b2",
+    "evidence": "evidence/ford-wc-profile.asm",
+    "assembly_corrections": [
+      "Preserve original ARM widths, exact argument count, SYNC-specific offsets, callback reloads, shared host-source state and fixed wire bytes."
+    ]
+  },
+  {
+    "addr": "0x17e618",
+    "name": "CCanFordWc::DealCarId",
+    "symbols": [
+      "_ZN10CCanFordWc9DealCarIdEPh"
+    ],
+    "dependencies": {},
+    "types": [
+      "void*",
+      "unsigned char*"
+    ],
+    "return": "void",
+    "source": "abi/ford_wc_profile.cpp",
+    "output": "evidence/typed-ford-wc-profile/17e618.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-ford-wc-profile/batch.assertions",
+    "assertions_sha256": "b0fd2aa290ef7b25dda1a777b504958c85076bd7ea48678a13878df3be7b8b78",
+    "output_sha256": "9db2e1782ef8b86f577c164bcff4f332aab854bc00811f835da38c91bd92afb9",
+    "json_output": "evidence/typed-ford-wc-profile/batch.json",
+    "json_sha256": "8791bd7d3f5f5904793f03fe57351a982e8184905cbb994a97d45bbc195441b2",
+    "evidence": "evidence/ford-wc-profile.asm",
+    "assembly_corrections": [
+      "Preserve original ARM widths, exact argument count, SYNC-specific offsets, callback reloads, shared host-source state and fixed wire bytes."
+    ]
+  },
+  {
+    "addr": "0x17e722",
+    "name": "CCanFordWc::DealRadioListInfo",
+    "symbols": [
+      "_ZN10CCanFordWc17DealRadioListInfoEPh"
+    ],
+    "dependencies": {},
+    "types": [
+      "void*",
+      "unsigned char*"
+    ],
+    "return": "void",
+    "source": "abi/ford_wc_profile.cpp",
+    "output": "evidence/typed-ford-wc-profile/17e722.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-ford-wc-profile/batch.assertions",
+    "assertions_sha256": "b0fd2aa290ef7b25dda1a777b504958c85076bd7ea48678a13878df3be7b8b78",
+    "output_sha256": "9b6a6cf56d7e99edd4506329ee7afa3a77e2bad3e35628f79584eef8a4a12554",
+    "json_output": "evidence/typed-ford-wc-profile/batch.json",
+    "json_sha256": "8791bd7d3f5f5904793f03fe57351a982e8184905cbb994a97d45bbc195441b2",
+    "evidence": "evidence/ford-wc-profile.asm",
+    "assembly_corrections": [
+      "Preserve original ARM widths, exact argument count, SYNC-specific offsets, callback reloads, shared host-source state and fixed wire bytes."
+    ]
+  },
+  {
+    "addr": "0x17e7c6",
+    "name": "CCanFordWc::DealCdId3Info",
+    "symbols": [
+      "_ZN10CCanFordWc13DealCdId3InfoEPh"
+    ],
+    "dependencies": {},
+    "types": [
+      "void*",
+      "unsigned char*"
+    ],
+    "return": "void",
+    "source": "abi/ford_wc_profile.cpp",
+    "output": "evidence/typed-ford-wc-profile/17e7c6.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-ford-wc-profile/batch.assertions",
+    "assertions_sha256": "b0fd2aa290ef7b25dda1a777b504958c85076bd7ea48678a13878df3be7b8b78",
+    "output_sha256": "ec96ac660e23f9e523e0d92648d71741a879883e7c69116b1c055d6be2fb8cf5",
+    "json_output": "evidence/typed-ford-wc-profile/batch.json",
+    "json_sha256": "8791bd7d3f5f5904793f03fe57351a982e8184905cbb994a97d45bbc195441b2",
+    "evidence": "evidence/ford-wc-profile.asm",
+    "assembly_corrections": [
+      "Preserve original ARM widths, exact argument count, SYNC-specific offsets, callback reloads, shared host-source state and fixed wire bytes."
+    ]
+  },
+  {
+    "addr": "0x17ef8c",
+    "name": "CCanFordWc::SyncKey",
+    "symbols": [
+      "_ZN10CCanFordWc7SyncKeyEhhh"
+    ],
+    "dependencies": {},
+    "types": [
+      "void*",
+      "unsigned char",
+      "unsigned char",
+      "unsigned char"
+    ],
+    "return": "void",
+    "source": "abi/ford_wc_profile.cpp",
+    "output": "evidence/typed-ford-wc-profile/17ef8c.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-ford-wc-profile/batch.assertions",
+    "assertions_sha256": "b0fd2aa290ef7b25dda1a777b504958c85076bd7ea48678a13878df3be7b8b78",
+    "output_sha256": "aed81a63ffa5c4dcadff8b7883335cb7058023150adfde4c64378f4715e1c557",
+    "json_output": "evidence/typed-ford-wc-profile/batch.json",
+    "json_sha256": "8791bd7d3f5f5904793f03fe57351a982e8184905cbb994a97d45bbc195441b2",
+    "evidence": "evidence/ford-wc-profile.asm",
+    "assembly_corrections": [
+      "Preserve original ARM widths, exact argument count, SYNC-specific offsets, callback reloads, shared host-source state and fixed wire bytes."
+    ]
+  },
+  {
+    "addr": "0x17f5ca",
+    "name": "CCanFordWc::RadioCmd",
+    "symbols": [
+      "_ZN10CCanFordWc8RadioCmdEhhhh"
+    ],
+    "dependencies": {},
+    "types": [
+      "void*",
+      "unsigned char",
+      "unsigned char",
+      "unsigned char",
+      "unsigned char"
+    ],
+    "return": "void",
+    "source": "abi/ford_wc_profile.cpp",
+    "output": "evidence/typed-ford-wc-profile/17f5ca.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-ford-wc-profile/batch.assertions",
+    "assertions_sha256": "b0fd2aa290ef7b25dda1a777b504958c85076bd7ea48678a13878df3be7b8b78",
+    "output_sha256": "2106b0423639e54bf214e32a51badfcf42387c78df43f3afa4f07e37c101a0c3",
+    "json_output": "evidence/typed-ford-wc-profile/batch.json",
+    "json_sha256": "8791bd7d3f5f5904793f03fe57351a982e8184905cbb994a97d45bbc195441b2",
+    "evidence": "evidence/ford-wc-profile.asm",
+    "assembly_corrections": [
+      "Preserve original ARM widths, exact argument count, SYNC-specific offsets, callback reloads, shared host-source state and fixed wire bytes."
+    ]
+  },
+  {
+    "addr": "0x18ff14",
+    "name": "CCanFordMondeo2013Wc::DealVehicleStatus",
+    "symbols": [
+      "_ZN20CCanFordMondeo2013Wc17DealVehicleStatusEPh"
+    ],
+    "dependencies": {
+      "_ZN4CCan7GotoWinEi": {
+        "addr": "0xc48d0",
+        "name": "CCan::GotoWin(int)",
+        "symbol": "_ZN4CCan7GotoWinEi",
+        "types": [
+          "void*",
+          "int"
+        ],
+        "return": "unsigned int",
+        "member": true,
+        "inferred_kuna_return": "unsigned int"
+      }
+    },
+    "types": [
+      "void*",
+      "unsigned char*"
+    ],
+    "return": "void",
+    "source": "abi/ford_wc_profile.cpp",
+    "output": "evidence/typed-ford-wc-profile/18ff14.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-ford-wc-profile/batch.assertions",
+    "assertions_sha256": "b0fd2aa290ef7b25dda1a777b504958c85076bd7ea48678a13878df3be7b8b78",
+    "output_sha256": "9063c72430712c6c36d326b1aa037d57d591aaf7f24b0738c0e43c740bbf880d",
+    "json_output": "evidence/typed-ford-wc-profile/batch.json",
+    "json_sha256": "8791bd7d3f5f5904793f03fe57351a982e8184905cbb994a97d45bbc195441b2",
+    "evidence": "evidence/ford-wc-profile.asm",
+    "assembly_corrections": [
+      "Preserve original ARM widths, exact argument count, SYNC-specific offsets, callback reloads, shared host-source state and fixed wire bytes."
+    ]
+  },
+  {
+    "addr": "0x190930",
+    "name": "CCanFordMondeo2013Wc::SendTime",
+    "symbols": [
+      "_ZN20CCanFordMondeo2013Wc8SendTimeEv"
+    ],
+    "dependencies": {
+      "_Z12GetLocalTimeP11_SYSTEMTIME": {
+        "addr": "0xc8058",
+        "name": "GetLocalTime(_SYSTEMTIME*)",
+        "symbol": "_Z12GetLocalTimeP11_SYSTEMTIME",
+        "types": [
+          "void*"
+        ],
+        "return": "void",
+        "member": false,
+        "inferred_kuna_return": "void"
+      },
+      "_Z12GetTickCountv": {
+        "addr": "0xc8034",
+        "name": "GetTickCount()",
+        "symbol": "_Z12GetTickCountv",
+        "types": [],
+        "return": "unsigned long long",
+        "member": false,
+        "inferred_kuna_return": "int4"
+      },
+      "_Z5Sleepi": {
+        "addr": "0xc8ca8",
+        "name": "Sleep(int)",
+        "symbol": "_Z5Sleepi",
+        "types": [
+          "int"
+        ],
+        "return": "unsigned int",
+        "member": false,
+        "inferred_kuna_return": "cxa_finalize(void)"
+      }
+    },
+    "types": [
+      "void*"
+    ],
+    "return": "void",
+    "source": "abi/ford_wc_profile.cpp",
+    "output": "evidence/typed-ford-wc-profile/190930.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-ford-wc-profile/batch.assertions",
+    "assertions_sha256": "b0fd2aa290ef7b25dda1a777b504958c85076bd7ea48678a13878df3be7b8b78",
+    "output_sha256": "6a7b75fe3b2f24f2daa8b49089fec8c9d863c8202ccedf25a68c129759894bbd",
+    "json_output": "evidence/typed-ford-wc-profile/batch.json",
+    "json_sha256": "8791bd7d3f5f5904793f03fe57351a982e8184905cbb994a97d45bbc195441b2",
+    "evidence": "evidence/ford-wc-profile.asm",
+    "assembly_corrections": [
+      "Preserve original ARM widths, exact argument count, SYNC-specific offsets, callback reloads, shared host-source state and fixed wire bytes."
+    ],
+    "domain_preconditions": [
+      "Original differential output comparisons use initialized local-time year>2000. Source defines payload byte6 as zero for earlier years; this explicit repair is tested without executing the original indeterminate-output branch."
+    ]
+  }
+]

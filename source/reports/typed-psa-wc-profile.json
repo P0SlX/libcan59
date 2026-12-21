@@ -1,0 +1,256 @@
+[
+  {
+    "addr": "0x17472a",
+    "name": "CCanPsaWc::DealPage",
+    "symbols": [
+      "_ZN9CCanPsaWc8DealPageEPhh"
+    ],
+    "dependencies": {},
+    "types": [
+      "void*",
+      "unsigned char*",
+      "unsigned char"
+    ],
+    "return": "void",
+    "source": "abi/psa_wc_profile.cpp",
+    "output": "evidence/typed-psa-wc-profile/17472a.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-psa-wc-profile/batch.assertions",
+    "assertions_sha256": "fe8f1b3104e316e31f55acbcf754f3648530239f8fbd5b38a350971b382902f8",
+    "output_sha256": "c7a235343c68cd61c5752dc25971bac39de3b2b0b5ca60a9d6654c598bc4b88d",
+    "json_output": "evidence/typed-psa-wc-profile/batch.json",
+    "json_sha256": "948d495081cf213b5b0436d29ce25706e5b28f487fe880d66d5737f95dbbd044"
+  },
+  {
+    "addr": "0x174c0c",
+    "name": "CCanPsaWc::DealCarSet2",
+    "symbols": [
+      "_ZN9CCanPsaWc11DealCarSet2EPh"
+    ],
+    "dependencies": {
+      "_ZNK4CCan13GetCanSubTypeEv": {
+        "addr": "0xc48ca",
+        "name": "CCan::GetCanSubType() const",
+        "symbol": "_ZNK4CCan13GetCanSubTypeEv",
+        "types": [
+          "void*"
+        ],
+        "return": "unsigned int",
+        "member": true,
+        "inferred_kuna_return": "unsigned int"
+      }
+    },
+    "types": [
+      "void*",
+      "unsigned char*"
+    ],
+    "return": "void",
+    "source": "abi/psa_wc_profile.cpp",
+    "output": "evidence/typed-psa-wc-profile/174c0c.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-psa-wc-profile/batch.assertions",
+    "assertions_sha256": "fe8f1b3104e316e31f55acbcf754f3648530239f8fbd5b38a350971b382902f8",
+    "output_sha256": "fb62a7b2b8617d1a491993bf6c2fa6b5014bc07f99af2901b6e2aec209b3d797",
+    "json_output": "evidence/typed-psa-wc-profile/batch.json",
+    "json_sha256": "948d495081cf213b5b0436d29ce25706e5b28f487fe880d66d5737f95dbbd044"
+  },
+  {
+    "addr": "0x174d08",
+    "name": "CCanPsaWc::DealMemTab",
+    "symbols": [
+      "_ZN9CCanPsaWc10DealMemTabEPh"
+    ],
+    "dependencies": {},
+    "types": [
+      "void*",
+      "unsigned char*"
+    ],
+    "return": "void",
+    "source": "abi/psa_wc_profile.cpp",
+    "output": "evidence/typed-psa-wc-profile/174d08.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-psa-wc-profile/batch.assertions",
+    "assertions_sha256": "fe8f1b3104e316e31f55acbcf754f3648530239f8fbd5b38a350971b382902f8",
+    "output_sha256": "76adaf25b6665fb8fb7ee636632b060f1e60362f8dc5460158fd96c4279fd4de",
+    "json_output": "evidence/typed-psa-wc-profile/batch.json",
+    "json_sha256": "948d495081cf213b5b0436d29ce25706e5b28f487fe880d66d5737f95dbbd044"
+  },
+  {
+    "addr": "0x174da4",
+    "name": "CCanPsaWc::DealCruiseLimit",
+    "symbols": [
+      "_ZN9CCanPsaWc15DealCruiseLimitEPh"
+    ],
+    "dependencies": {},
+    "types": [
+      "void*",
+      "unsigned char*"
+    ],
+    "return": "void",
+    "source": "abi/psa_wc_profile.cpp",
+    "output": "evidence/typed-psa-wc-profile/174da4.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-psa-wc-profile/batch.assertions",
+    "assertions_sha256": "fe8f1b3104e316e31f55acbcf754f3648530239f8fbd5b38a350971b382902f8",
+    "output_sha256": "057fb7ff81c824c9a563b0ff6baebfba86773fbfb2360a7eb649e3f12d059767",
+    "json_output": "evidence/typed-psa-wc-profile/batch.json",
+    "json_sha256": "948d495081cf213b5b0436d29ce25706e5b28f487fe880d66d5737f95dbbd044"
+  },
+  {
+    "addr": "0x174e92",
+    "name": "CCanPsaWc::DealUnitInfo",
+    "symbols": [
+      "_ZN9CCanPsaWc12DealUnitInfoEPh"
+    ],
+    "dependencies": {},
+    "types": [
+      "void*",
+      "unsigned char*"
+    ],
+    "return": "void",
+    "source": "abi/psa_wc_profile.cpp",
+    "output": "evidence/typed-psa-wc-profile/174e92.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-psa-wc-profile/batch.assertions",
+    "assertions_sha256": "fe8f1b3104e316e31f55acbcf754f3648530239f8fbd5b38a350971b382902f8",
+    "output_sha256": "e672fdf9f587171282aed2b8259beb26d11c85708f8ea687661d22b8e970d6ce",
+    "json_output": "evidence/typed-psa-wc-profile/batch.json",
+    "json_sha256": "948d495081cf213b5b0436d29ce25706e5b28f487fe880d66d5737f95dbbd044"
+  },
+  {
+    "addr": "0x175548",
+    "name": "CCanPsaWc::SendSrc2Info",
+    "symbols": [
+      "_ZN9CCanPsaWc12SendSrc2InfoEv"
+    ],
+    "dependencies": {
+      "_Z12GetTickCountv": {
+        "addr": "0xc8034",
+        "name": "GetTickCount()",
+        "symbol": "_Z12GetTickCountv",
+        "types": [],
+        "return": "unsigned int",
+        "member": false,
+        "inferred_kuna_return": "int4"
+      },
+      "_Z13Can_GetBtInfoR9CanBTInfo": {
+        "addr": "0xc8418",
+        "name": "Can_GetBtInfo(CanBTInfo&)",
+        "symbol": "_Z13Can_GetBtInfoR9CanBTInfo",
+        "types": [
+          "void*"
+        ],
+        "return": "unsigned int",
+        "member": false,
+        "inferred_kuna_return": "unsigned int"
+      },
+      "_Z13Can_GetUIModev": {
+        "addr": "0xc8b08",
+        "name": "Can_GetUIMode()",
+        "symbol": "_Z13Can_GetUIModev",
+        "types": [],
+        "return": "unsigned int",
+        "member": false,
+        "inferred_kuna_return": "unsigned int"
+      },
+      "_Z16Can_GetMediaInfoR13Can_MediaInfo": {
+        "addr": "0xc86bc",
+        "name": "Can_GetMediaInfo(Can_MediaInfo&)",
+        "symbol": "_Z16Can_GetMediaInfoR13Can_MediaInfo",
+        "types": [
+          "void*"
+        ],
+        "return": "unsigned int",
+        "member": false,
+        "inferred_kuna_return": "unsigned int"
+      },
+      "_ZN4CCan12GetRadioInfoEv": {
+        "addr": "0xc4fb4",
+        "name": "CCan::GetRadioInfo()",
+        "symbol": "_ZN4CCan12GetRadioInfoEv",
+        "types": [
+          "void*"
+        ],
+        "return": "void",
+        "member": true,
+        "inferred_kuna_return": "void"
+      }
+    },
+    "types": [
+      "void*"
+    ],
+    "return": "unsigned int",
+    "source": "abi/psa_wc_profile.cpp",
+    "output": "evidence/typed-psa-wc-profile/175548.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-psa-wc-profile/batch.assertions",
+    "assertions_sha256": "fe8f1b3104e316e31f55acbcf754f3648530239f8fbd5b38a350971b382902f8",
+    "output_sha256": "1464545c403aa0802eccd0642ae519d3931669ac279d013710a96878d01cdc71",
+    "json_output": "evidence/typed-psa-wc-profile/batch.json",
+    "json_sha256": "948d495081cf213b5b0436d29ce25706e5b28f487fe880d66d5737f95dbbd044"
+  },
+  {
+    "addr": "0x17595c",
+    "name": "CCanPsaWc::CarType",
+    "symbols": [
+      "_ZN9CCanPsaWc7CarTypeEv"
+    ],
+    "dependencies": {
+      "_ZNK4CCan13GetCanSubTypeEv": {
+        "addr": "0xc48ca",
+        "name": "CCan::GetCanSubType() const",
+        "symbol": "_ZNK4CCan13GetCanSubTypeEv",
+        "types": [
+          "void*"
+        ],
+        "return": "unsigned int",
+        "member": true,
+        "inferred_kuna_return": "unsigned int"
+      }
+    },
+    "types": [
+      "void*"
+    ],
+    "return": "void",
+    "source": "abi/psa_wc_profile.cpp",
+    "output": "evidence/typed-psa-wc-profile/17595c.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-psa-wc-profile/batch.assertions",
+    "assertions_sha256": "fe8f1b3104e316e31f55acbcf754f3648530239f8fbd5b38a350971b382902f8",
+    "output_sha256": "4aa88e2a612ff4cfa420a40784c4151feb089a4b1858dbdcbd5c11f56f9a9973",
+    "json_output": "evidence/typed-psa-wc-profile/batch.json",
+    "json_sha256": "948d495081cf213b5b0436d29ce25706e5b28f487fe880d66d5737f95dbbd044"
+  },
+  {
+    "addr": "0x175ad6",
+    "name": "CCanPsaWc::CarPcSet",
+    "symbols": [
+      "_ZN9CCanPsaWc8CarPcSetEhhhh"
+    ],
+    "dependencies": {},
+    "types": [
+      "void*",
+      "unsigned char",
+      "unsigned char",
+      "unsigned char",
+      "unsigned char"
+    ],
+    "return": "void",
+    "source": "abi/psa_wc_profile.cpp",
+    "output": "evidence/typed-psa-wc-profile/175ad6.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-psa-wc-profile/batch.assertions",
+    "assertions_sha256": "fe8f1b3104e316e31f55acbcf754f3648530239f8fbd5b38a350971b382902f8",
+    "output_sha256": "cd72a0df6d50b111a28cd877344f5002432aa58781119a010fe5280ed5fec8de",
+    "json_output": "evidence/typed-psa-wc-profile/batch.json",
+    "json_sha256": "948d495081cf213b5b0436d29ce25706e5b28f487fe880d66d5737f95dbbd044"
+  }
+]

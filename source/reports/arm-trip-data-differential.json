@@ -1,0 +1,23 @@
+{
+  "functions": 36,
+  "cases_per_function": 106496,
+  "repeats": 3,
+  "comparisons": 11501568,
+  "returncode": 0,
+  "stdout": "PASS: trip history ordering, consumption tables, actual helpers, flags, counters and full memory effects match original ARM\n",
+  "stderr": "",
+  "source_sha256": {
+    "../libcan59.so": "2b2b7f57833299ce909706a4e23549bcfe0f1d106ef3204243a0fc4098e45a84",
+    "../reverse-engineering/recovered/index.json": "7852b78f9e76af7d9d7b2dcdf6b82eb92a8d782e9da8106342f30c7caeda02ac",
+    "../reverse-engineering/scripts/inventory.py": "3e0d6f0f5af8b921d15ee902aed0e13ceb7c4ff3965ee3f6407729552b6c0240",
+    "abi/trip_data.cpp": "a683a4ff3d6e418ce48389de8f5e3b9e93c73c1f30986927a9c816bf95cc74e6",
+    "include/can59/abi/TripData.hpp": "792ae940d3a9d26f6f85bf19e00b478119998c2dbd26a0be5e8dd9987d3d165e",
+    "reports/trip-data-tables.json": "da63ffa1ee821f32379b22000072e735bb1361699fb65ceebe5469fcbc08622c",
+    "reports/trip-data.json": "ab531b0b6a78346fe32ba4e54d88dd44d4a325d2c86b6578b399d263fe03f686",
+    "tests/support/legacy_symbols.hpp": "122fbb4a0acb8908e20ddf59b02134c6052b84bb9962091f1faf5e5e34926f76",
+    "tools/test_provenance.py": "a3f50e9681685ddcbec00b70afe27d0838b5a59346caf37f287c621e5e9a9ebb",
+    "tools/test_trip_data_arm.py": "fb8ba57661c0534a690dd01e93605a8d8026a6a3ce1077c0506439aab7f77a2c",
+    "tools/toolchain.py": "ea525fa4ab4b06c3fc3c2c41c3f3ca70de20e403104288cc658a43c309c50120"
+  },
+  "scope": "29 trip/history decoders and seven CalcYhlc table helpers, linked together. Exact readonly table bytes, first-byte pairs, 32 byte sweeps with all trip selector modes forced across repeated calls, valid intra-object aliases, full factory allocations and guarded input, memset spans, counters and returned values compared over three calls. Helper tests cover every nonnegative 16-bit index plus larger word edges; signed-index helper calls retain the nonnegative precondition of their packet callers. Negative signed indices are outside the lookup-table domain and are not tested. No hardware access."
+}

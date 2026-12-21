@@ -1,0 +1,24 @@
+{
+  "functions": 2,
+  "cases_per_function": 135168,
+  "repeats": 3,
+  "comparisons": 811008,
+  "start_case": 0,
+  "debug_address": null,
+  "returncode": 0,
+  "stdout": "PASS: BZ function/check log decoders, count/index/length boundaries, aliases and full memory effects match original ARM\n",
+  "stderr": "",
+  "source_sha256": {
+    "../libcan59.so": "2b2b7f57833299ce909706a4e23549bcfe0f1d106ef3204243a0fc4098e45a84",
+    "../reverse-engineering/recovered/index.json": "7852b78f9e76af7d9d7b2dcdf6b82eb92a8d782e9da8106342f30c7caeda02ac",
+    "../reverse-engineering/scripts/inventory.py": "3e0d6f0f5af8b921d15ee902aed0e13ceb7c4ff3965ee3f6407729552b6c0240",
+    "abi/bz_log_decoders.cpp": "f28541b4ae846d9f736b98051f03cb5fe94a420b4ef940b72a899814665f0ae1",
+    "include/can59/abi/BzLogDecoders.hpp": "cb14cb208b6e2028ed2057900d17eea32b8e00d8ad1fed3fcda664fde0312959",
+    "reports/bz-log-decoders.json": "504d502514b3fde9f9b6abc9ee0df0c82061e5c78a7fe00b59abed7f93a609ad",
+    "tests/support/legacy_symbols.hpp": "122fbb4a0acb8908e20ddf59b02134c6052b84bb9962091f1faf5e5e34926f76",
+    "tools/test_bz_log_decoders_arm.py": "9462939f0a5bbe3ce009499f2e8e1ae0eb46cc8b5fe93ec279c54c21c0819ebe",
+    "tools/test_provenance.py": "a3f50e9681685ddcbec00b70afe27d0838b5a59346caf37f287c621e5e9a9ebb",
+    "tools/toolchain.py": "ea525fa4ab4b06c3fc3c2c41c3f3ca70de20e403104288cc658a43c309c50120"
+  },
+  "scope": "Both BZ function/check log decoders. Every count/index byte pair, every index/length byte pair at counts capacity-1/capacity/capacity+1, bounded nonoverlapping packet/object aliases (headers, flags, packet length) and three repeated calls. Full guarded object, input packet and ordered memset/memcpy traces are compared with original ARM using common libc implementations. No hardware."
+}

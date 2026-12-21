@@ -1,0 +1,383 @@
+{
+  "global_storage": [
+    {
+      "addr": "0x25b9f4",
+      "size": 36,
+      "symbol": "hostState_25b9f4",
+      "type": "uint8_t[]",
+      "initial": 0,
+      "external": false
+    },
+    {
+      "addr": "0x25bcd4",
+      "size": 36,
+      "symbol": "hostState_25bcd4",
+      "type": "uint8_t[]",
+      "initial": 0,
+      "external": false
+    },
+    {
+      "addr": "0x25bea8",
+      "size": 36,
+      "symbol": "hostState_25bea8",
+      "type": "uint8_t[]",
+      "initial": 0,
+      "external": false
+    },
+    {
+      "addr": "0x25bd38",
+      "size": 4,
+      "symbol": "hostState_25bd38",
+      "type": "uint8_t[]",
+      "initial": 0,
+      "external": false
+    },
+    {
+      "addr": "0x25bd4c",
+      "size": 4,
+      "symbol": "hostState_25bd4c",
+      "type": "uint8_t[]",
+      "initial": 0,
+      "external": false
+    },
+    {
+      "addr": "0x25bdf8",
+      "size": 4,
+      "symbol": "hostState_25bdf8",
+      "type": "uint8_t[]",
+      "initial": 0,
+      "external": false
+    },
+    {
+      "addr": "0x25be08",
+      "size": 4,
+      "symbol": "hostState_25be08",
+      "type": "uint8_t[]",
+      "initial": 0,
+      "external": false
+    },
+    {
+      "addr": "0x25be64",
+      "size": 4,
+      "symbol": "hostState_25be64",
+      "type": "uint8_t[]",
+      "initial": 0,
+      "external": false
+    },
+    {
+      "addr": "0x25bf04",
+      "size": 4,
+      "symbol": "hostState_25bf04",
+      "type": "uint8_t[]",
+      "initial": 0,
+      "external": false
+    },
+    {
+      "addr": "0x25bf14",
+      "size": 4,
+      "symbol": "hostState_25bf14",
+      "type": "uint8_t[]",
+      "initial": 0,
+      "external": false
+    },
+    {
+      "addr": "0x25bfd8",
+      "size": 4,
+      "symbol": "hostState_25bfd8",
+      "type": "uint8_t[]",
+      "initial": 0,
+      "external": false
+    },
+    {
+      "addr": "0x25c028",
+      "size": 4,
+      "symbol": "hostState_25c028",
+      "type": "uint8_t[]",
+      "initial": 0,
+      "external": false
+    }
+  ],
+  "timer_accesses": {
+    "0x25b9f4": [
+      {
+        "function": "0x11d454",
+        "address": "0x11d462",
+        "width": 4,
+        "instruction": "11d462: 681a         \tldr\tr2, [r3]"
+      },
+      {
+        "function": "0x11d454",
+        "address": "0x11d46e",
+        "width": 4,
+        "instruction": "11d46e: 6018         \tstr\tr0, [r3]"
+      }
+    ],
+    "0x25bcd4": [
+      {
+        "function": "0x160314",
+        "address": "0x160322",
+        "width": 4,
+        "instruction": "160322: 681a         \tldr\tr2, [r3]"
+      },
+      {
+        "function": "0x160314",
+        "address": "0x16032e",
+        "width": 4,
+        "instruction": "16032e: 6018         \tstr\tr0, [r3]"
+      }
+    ],
+    "0x25bea8": [
+      {
+        "function": "0x1927dc",
+        "address": "0x1927ea",
+        "width": 4,
+        "instruction": "1927ea: 681a         \tldr\tr2, [r3]"
+      },
+      {
+        "function": "0x1927dc",
+        "address": "0x1927f6",
+        "width": 4,
+        "instruction": "1927f6: 6018         \tstr\tr0, [r3]"
+      }
+    ],
+    "0x25bd38": [
+      {
+        "function": "0x16e684",
+        "address": "0x16e6a4",
+        "width": 4,
+        "instruction": "16e6a4: 685a         \tldr\tr2, [r3, #0x4]"
+      },
+      {
+        "function": "0x16e684",
+        "address": "0x16e6b0",
+        "width": 4,
+        "instruction": "16e6b0: 6058         \tstr\tr0, [r3, #0x4]"
+      }
+    ],
+    "0x25bd4c": [
+      {
+        "function": "0x16f768",
+        "address": "0x16f780",
+        "width": 4,
+        "instruction": "16f780: 689a         \tldr\tr2, [r3, #0x8]"
+      },
+      {
+        "function": "0x16f768",
+        "address": "0x16f790",
+        "width": 4,
+        "instruction": "16f790: 6098         \tstr\tr0, [r3, #0x8]"
+      }
+    ],
+    "0x25bdf8": [
+      {
+        "function": "0x1846f0",
+        "address": "0x184708",
+        "width": 4,
+        "instruction": "184708: 689a         \tldr\tr2, [r3, #0x8]"
+      },
+      {
+        "function": "0x1846f0",
+        "address": "0x184714",
+        "width": 4,
+        "instruction": "184714: 6098         \tstr\tr0, [r3, #0x8]"
+      }
+    ],
+    "0x25be08": [
+      {
+        "function": "0x1862d8",
+        "address": "0x1862f0",
+        "width": 4,
+        "instruction": "1862f0: 681a         \tldr\tr2, [r3]"
+      },
+      {
+        "function": "0x1862d8",
+        "address": "0x186300",
+        "width": 4,
+        "instruction": "186300: 6018         \tstr\tr0, [r3]"
+      }
+    ],
+    "0x25be64": [
+      {
+        "function": "0x18e130",
+        "address": "0x18e148",
+        "width": 4,
+        "instruction": "18e148: 681a         \tldr\tr2, [r3]"
+      },
+      {
+        "function": "0x18e130",
+        "address": "0x18e158",
+        "width": 4,
+        "instruction": "18e158: 6018         \tstr\tr0, [r3]"
+      }
+    ],
+    "0x25bf04": [
+      {
+        "function": "0x19e388",
+        "address": "0x19e3a0",
+        "width": 4,
+        "instruction": "19e3a0: 689b         \tldr\tr3, [r3, #0x8]"
+      },
+      {
+        "function": "0x19e388",
+        "address": "0x19e3c4",
+        "width": 4,
+        "instruction": "19e3c4: 6098         \tstr\tr0, [r3, #0x8]"
+      }
+    ],
+    "0x25bf14": [
+      {
+        "function": "0x1a2b6c",
+        "address": "0x1a2b84",
+        "width": 4,
+        "instruction": "1a2b84: 681a         \tldr\tr2, [r3]"
+      },
+      {
+        "function": "0x1a2b6c",
+        "address": "0x1a2b92",
+        "width": 4,
+        "instruction": "1a2b92: 6018         \tstr\tr0, [r3]"
+      }
+    ],
+    "0x25bfd8": [
+      {
+        "function": "0x1c56b8",
+        "address": "0x1c56c4",
+        "width": 4,
+        "instruction": "1c56c4: 681a         \tldr\tr2, [r3]"
+      },
+      {
+        "function": "0x1c56b8",
+        "address": "0x1c56ce",
+        "width": 4,
+        "instruction": "1c56ce: 6018         \tstr\tr0, [r3]"
+      }
+    ],
+    "0x25c028": [
+      {
+        "function": "0x1cc3e8",
+        "address": "0x1cc402",
+        "width": 4,
+        "instruction": "1cc402: 685a         \tldr\tr2, [r3, #0x4]"
+      },
+      {
+        "function": "0x1cc3e8",
+        "address": "0x1cc412",
+        "width": 4,
+        "instruction": "1cc412: 6058         \tstr\tr0, [r3, #0x4]"
+      }
+    ]
+  },
+  "packet_cache_regions": [
+    {
+      "base": "0x25b9f4",
+      "size": 36,
+      "layout": {
+        "timer": {
+          "offset": 0,
+          "size": 4
+        },
+        "volume": {
+          "offset": 4,
+          "size": 1
+        },
+        "phone_packet": {
+          "offset": 5,
+          "size": 16
+        },
+        "phone_state_cache": {
+          "offset": 21,
+          "size": 2
+        },
+        "phone_text_cache": {
+          "offset": 23,
+          "size": 13
+        }
+      }
+    },
+    {
+      "base": "0x25bcd4",
+      "size": 36,
+      "layout": {
+        "timer": {
+          "offset": 0,
+          "size": 4
+        },
+        "volume": {
+          "offset": 4,
+          "size": 1
+        },
+        "phone_packet": {
+          "offset": 5,
+          "size": 16
+        },
+        "phone_state_cache": {
+          "offset": 21,
+          "size": 2
+        },
+        "phone_text_cache": {
+          "offset": 23,
+          "size": 13
+        }
+      }
+    },
+    {
+      "base": "0x25bea8",
+      "size": 36,
+      "layout": {
+        "timer": {
+          "offset": 0,
+          "size": 4
+        },
+        "volume": {
+          "offset": 4,
+          "size": 1
+        },
+        "phone_packet": {
+          "offset": 5,
+          "size": 16
+        },
+        "phone_state_cache": {
+          "offset": 21,
+          "size": 2
+        },
+        "phone_text_cache": {
+          "offset": 23,
+          "size": 13
+        }
+      }
+    }
+  ],
+  "format_argument_repairs": [
+    {
+      "function": "0x1846f0",
+      "call": "0x1847c0",
+      "argument": "R2 = radio frequency at this+0xcac",
+      "load": "18476e: f8d4 2cac    \tldr.w\tr2, [r4, #0xcac]",
+      "call_instruction": "1847c0: f73f ed28    \tblx\t0xc4214 <.plt+0x74>     @ imm = #-0xc05b0"
+    },
+    {
+      "function": "0x186bc0",
+      "call": "0x186cc4",
+      "argument": "R2 = radio frequency at this+0xcac",
+      "load": "186c7c: f8d4 2cac    \tldr.w\tr2, [r4, #0xcac]",
+      "call_instruction": "186cc4: f73d eaa6    \tblx\t0xc4214 <.plt+0x74>     @ imm = #-0xc2ab4"
+    },
+    {
+      "function": "0x19e388",
+      "call": "0x19e45e",
+      "argument": "R2 = radio frequency at this+0xcac",
+      "load": "19e416: f8d5 2cac    \tldr.w\tr2, [r5, #0xcac]",
+      "call_instruction": "19e45e: f725 eeda    \tblx\t0xc4214 <.plt+0x74>     @ imm = #-0xda24c"
+    },
+    {
+      "function": "0x1c1e78",
+      "call": "0x1c1f74",
+      "argument": "R2 = radio frequency at this+0xcac",
+      "load": "1c1f2c: f8d4 2cac    \tldr.w\tr2, [r4, #0xcac]",
+      "call_instruction": "1c1f74: f702 e94e    \tblx\t0xc4214 <.plt+0x74>     @ imm = #-0xfdd64"
+    }
+  ],
+  "source_manifest": "reports/host-compass.json",
+  "tables": "reports/host-compass-tables.json",
+  "scope": "Twelve timer fields use 32-bit LDR/STR. Three contiguous regions preserve the original aliases and memcpy/memset extents. Four missing integer formatting arguments are restored from the original R2 loads. This report is not a whole-program alias proof."
+}

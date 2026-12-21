@@ -1,0 +1,360 @@
+{
+  "functions": 24,
+  "globals": {
+    "0x25ae88": [
+      "0xc9f18"
+    ],
+    "0x25bc91": [
+      "0x14a15c"
+    ],
+    "0x25bd45": [
+      "0x16f240"
+    ]
+  },
+  "dependencies": {
+    "_ZN10CCanHanler10GetFsCanTpEv": {
+      "addr": "0xc7e16",
+      "name": "CCanHanler::GetFsCanTp()",
+      "symbol": "_ZN10CCanHanler10GetFsCanTpEv",
+      "types": [],
+      "return": "unsigned int",
+      "member": false,
+      "inferred_kuna_return": "void"
+    },
+    "_ZN4CCan7GotoWinEi": {
+      "addr": "0xc48d0",
+      "name": "CCan::GotoWin(int)",
+      "symbol": "_ZN4CCan7GotoWinEi",
+      "types": [
+        "void*",
+        "int"
+      ],
+      "return": "unsigned int",
+      "member": true,
+      "inferred_kuna_return": "unsigned int"
+    },
+    "_Z12GetTickCountv": {
+      "addr": "0xc8034",
+      "name": "GetTickCount()",
+      "symbol": "_Z12GetTickCountv",
+      "types": [],
+      "return": "unsigned int",
+      "member": false,
+      "inferred_kuna_return": "int4"
+    },
+    "_Z13Can_IsCamModev": {
+      "addr": "0xc8be0",
+      "name": "Can_IsCamMode()",
+      "symbol": "_Z13Can_IsCamModev",
+      "types": [],
+      "return": "unsigned int",
+      "member": false,
+      "inferred_kuna_return": "unsigned int"
+    },
+    "_Z16Can_IsAvmCamModev": {
+      "addr": "0xc8bf8",
+      "name": "Can_IsAvmCamMode()",
+      "symbol": "_Z16Can_IsAvmCamModev",
+      "types": [],
+      "return": "unsigned int",
+      "member": false,
+      "inferred_kuna_return": "unsigned int"
+    },
+    "_Z17Can_UpdateOutTempv": {
+      "addr": "0xc8bd4",
+      "name": "Can_UpdateOutTemp()",
+      "symbol": "_Z17Can_UpdateOutTempv",
+      "types": [],
+      "return": "unsigned int",
+      "member": false,
+      "inferred_kuna_return": "unsigned int"
+    },
+    "_ZN10CCanSailWc9DealSWKeyEhh": {
+      "addr": "0x126524",
+      "name": "CCanSailWc::DealSWKey(unsigned char, unsigned char)",
+      "symbol": "_ZN10CCanSailWc9DealSWKeyEhh",
+      "types": [
+        "void*",
+        "unsigned char",
+        "unsigned char"
+      ],
+      "return": "void",
+      "member": true,
+      "inferred_kuna_return": "void"
+    },
+    "_ZN4CCan10HandleDoorEv": {
+      "addr": "0xc553a",
+      "name": "CCan::HandleDoor()",
+      "symbol": "_ZN4CCan10HandleDoorEv",
+      "types": [
+        "void*"
+      ],
+      "return": "unsigned int",
+      "member": true,
+      "inferred_kuna_return": "unsigned int"
+    },
+    "_ZN13CCanOldFiesta11GetInfoTextEh": {
+      "addr": "0x13dde4",
+      "name": "CCanOldFiesta::GetInfoText(unsigned char)",
+      "symbol": "_ZN13CCanOldFiesta11GetInfoTextEh",
+      "types": [
+        "void*",
+        "unsigned char"
+      ],
+      "return": "unsigned int",
+      "member": true,
+      "inferred_kuna_return": "unsigned int"
+    },
+    "_ZNK4CCan13GetCanSubTypeEv": {
+      "addr": "0xc48ca",
+      "name": "CCan::GetCanSubType() const",
+      "symbol": "_ZNK4CCan13GetCanSubTypeEv",
+      "types": [
+        "void*"
+      ],
+      "return": "unsigned int",
+      "member": true,
+      "inferred_kuna_return": "unsigned int"
+    }
+  },
+  "special": {
+    "float8": [
+      "0xc9f18",
+      "0x1bd578"
+    ],
+    "int8": [
+      "0xc9f18",
+      "0x1bd578"
+    ],
+    "__aeabi": [
+      "0x11d0f8",
+      "0x154f54",
+      "0x185d08",
+      "0x1acb14",
+      "0x1e7120"
+    ],
+    "__android_log_print": [
+      "0x11f218",
+      "0x1677f4",
+      "0x19ac84",
+      "0x1a4ed0",
+      "0x1b46a8"
+    ],
+    "code": [
+      "0x12e144"
+    ],
+    "0x242558": [
+      "0x154f54"
+    ],
+    "CONCAT": [
+      "0x178996"
+    ],
+    "0x246138": [
+      "0x1e7120"
+    ]
+  },
+  "numeric_corrections": [
+    {
+      "addr": "0xc9f18",
+      "corrections": [
+        "Retain binary64 multiplication by 0.01 followed by signed int32 truncation; values originate from an unsigned 16-bit packet field."
+      ]
+    },
+    {
+      "addr": "0x11f218",
+      "corrections": [
+        "0x11f23a ldrsb and live R3 at 0x11f24e: signed temperature byte and missing fourth log argument restored."
+      ]
+    },
+    {
+      "addr": "0x13dde4",
+      "corrections": [
+        "Return pointers into the recovered readonly string pool, preserving original offsets and complete byte contents."
+      ]
+    },
+    {
+      "addr": "0x1b46a8",
+      "corrections": [
+        "0x1b46c8 ldrsb followed by cmp zero/bge: negate only if the packet sign bit is set."
+      ]
+    },
+    {
+      "addr": "0x1bd578",
+      "corrections": [
+        "Retain binary64 multiplication by 0.01 followed by signed int32 truncation; values originate from an unsigned 16-bit packet field."
+      ]
+    }
+  ],
+  "readonly_data": [
+    {
+      "addr": "0x242558",
+      "size": 11,
+      "symbol": "vehicleInfoThreshold_242558"
+    },
+    {
+      "addr": "0x246138",
+      "size": 11,
+      "symbol": "vehicleInfoThreshold_246138"
+    },
+    {
+      "addr": "0x240401",
+      "size": 582,
+      "symbol": "vehicleInfoText"
+    }
+  ],
+  "families": {
+    "DealCarInfo": 15,
+    "DealCarInfo1": 8,
+    "GetInfoText": 1
+  },
+  "state_evidence": [
+    "Three one-byte caches are backed by seven original byte load/store accesses; see vehicle-info-global-widths.json.",
+    "Readonly data consists of two 11-byte BAIC threshold tables and the complete 582-byte Fiesta text pool. Source objects contain no pointers into the original ELF.",
+    "Crosstour callback at self+0x1130 preserves the cached high bits of input[1], while following fields are reloaded after the callback.",
+    "Fiesta GetInfoText executes as a real helper and preserves all text pool offsets and door-flag side effects. Comparisons normalize text pointers by pool offset.",
+    "The differential alias domain excludes Fiesta input overlapping text-pointer output bytes: those numeric bytes change after relocation. Other valid aliases are compared.",
+    "Crown and Golf steering conversions preserve negation in 16-bit storage, clamping to +/-540 and doubling. Tests cover every 16-bit encoded angle."
+  ],
+  "selected_numeric_instructions": {
+    "0xc9f18": [
+      "ca024: eb02 2201    \tadd.w\tr2, r2, r1, lsl #8",
+      "ca02e: eb02 2201    \tadd.w\tr2, r2, r1, lsl #8",
+      "ca036: eeb8 6be7    \tvcvt.f64.s32\td6, s15",
+      "ca03a: ed9f 7b31    \tvldr\td7, [pc, #196]          @ 0xca100 <_ZN14CCanVolkswagen11DealCarInfoEPhh+0x1e8>",
+      "ca03e: ee26 7b07    \tvmul.f64\td7, d6, d7",
+      "ca042: eefd 6bc7    \tvcvt.s32.f64\ts13, d7",
+      "ca04e: eb02 2201    \tadd.w\tr2, r2, r1, lsl #8",
+      "ca058: eb02 2201    \tadd.w\tr2, r2, r1, lsl #8",
+      "ca05e: eb01 2202    \tadd.w\tr2, r1, r2, lsl #8",
+      "ca076: eb03 2302    \tadd.w\tr3, r3, r2, lsl #8",
+      "ca07a: f8a0 3f22    \tstrh.w\tr3, [r0, #0xf22]",
+      "ca082: eb03 2302    \tadd.w\tr3, r3, r2, lsl #8",
+      "ca086: f8a0 3f24    \tstrh.w\tr3, [r0, #0xf24]",
+      "ca08e: eb03 2302    \tadd.w\tr3, r3, r2, lsl #8",
+      "ca092: f8a0 3f26    \tstrh.w\tr3, [r0, #0xf26]",
+      "ca09a: eb03 2302    \tadd.w\tr3, r3, r2, lsl #8",
+      "ca09e: f8a0 3f28    \tstrh.w\tr3, [r0, #0xf28]",
+      "ca0a6: eb03 2302    \tadd.w\tr3, r3, r2, lsl #8",
+      "ca0ac: eb02 2303    \tadd.w\tr3, r2, r3, lsl #8",
+      "ca0b6: f8a0 3f30    \tstrh.w\tr3, [r0, #0xf30]"
+    ],
+    "0x1bd578": [
+      "1bd622: eb03 2302    \tadd.w\tr3, r3, r2, lsl #8",
+      "1bd62e: eb03 2302    \tadd.w\tr3, r3, r2, lsl #8",
+      "1bd636: eeb8 6be7    \tvcvt.f64.s32\td6, s15",
+      "1bd63a: ed9f 7b33    \tvldr\td7, [pc, #204]          @ 0x1bd708 <_ZN11CCanAudiRzc11DealCarInfoEPh+0x190>",
+      "1bd63e: ee26 7b07    \tvmul.f64\td7, d6, d7",
+      "1bd642: eefd 6bc7    \tvcvt.s32.f64\ts13, d7",
+      "1bd652: eb03 2302    \tadd.w\tr3, r3, r2, lsl #8",
+      "1bd65e: eb03 2302    \tadd.w\tr3, r3, r2, lsl #8",
+      "1bd662: b21b         \tsxth\tr3, r3",
+      "1bd66c: eb03 2302    \tadd.w\tr3, r3, r2, lsl #8",
+      "1bd672: eb02 2303    \tadd.w\tr3, r2, r3, lsl #8"
+    ],
+    "0x11d0f8": [
+      "11d108: e8df f013    \ttbh\t[pc, r3, lsl #1]",
+      "11d10e: 00fe         \tlsls\tr6, r7, #0x3",
+      "11d112: 0040         \tlsls\tr0, r0, #0x1",
+      "11d114: 00fe         \tlsls\tr6, r7, #0x3",
+      "11d116: 00ab         \tlsls\tr3, r5, #0x2",
+      "11d118: 00fe         \tlsls\tr6, r7, #0x3",
+      "11d11a: 00c0         \tlsls\tr0, r0, #0x3",
+      "11d11c: 00fe         \tlsls\tr6, r7, #0x3",
+      "11d11e: 00a1         \tlsls\tr1, r4, #0x2",
+      "11d17c: eb03 2000    \tadd.w\tr0, r3, r0, lsl #8",
+      "11d1a2: eb03 2302    \taddgt.w\tr3, r3, r2, lsl #8",
+      "11d1aa: eb02 2303    \taddgt.w\tr3, r2, r3, lsl #8",
+      "11d1ba: eb03 2000    \tadd.w\tr0, r3, r0, lsl #8",
+      "11d1ec: eb03 2000    \tadd.w\tr0, r3, r0, lsl #8",
+      "11d1f2: eb03 2000    \tadd.w\tr0, r3, r0, lsl #8",
+      "11d222: eb03 2000    \tadd.w\tr0, r3, r0, lsl #8",
+      "11d228: eb03 2000    \tadd.w\tr0, r3, r0, lsl #8",
+      "11d258: eb03 2302    \tadd.w\tr3, r3, r2, lsl #8",
+      "11d29e: f513 7f07    \tcmn.w\tr3, #0x21c",
+      "11d2a8: f8a4 1442    \tstrhlt.w\tr1, [r4, #0x442]",
+      "11d2b4: 005b         \tlsls\tr3, r3, #0x1",
+      "11d2b8: f8a4 3442    \tstrh.w\tr3, [r4, #0x442]",
+      "11d2c0: f8a4 3444    \tstrh.w\tr3, [r4, #0x444]",
+      "11d2ec: 425b         \trsbs\tr3, r3, #0",
+      "11d2f0: f8a4 3442    \tstrh.w\tr3, [r4, #0x442]",
+      "11d2f4: b21b         \tsxth\tr3, r3",
+      "11d2f6: f5b3 7f07    \tcmp.w\tr3, #0x21c",
+      "11d2fc: f44f 7307    \tmovgt.w\tr3, #0x21c",
+      "11d300: f8a4 3442    \tstrhgt.w\tr3, [r4, #0x442]"
+    ],
+    "0x185d08": [
+      "185d90: eb03 2000    \tadd.w\tr0, r3, r0, lsl #8",
+      "185de6: 425b         \trsbs\tr3, r3, #0",
+      "185dea: f8a4 3442    \tstrh.w\tr3, [r4, #0x442]",
+      "185dee: b21b         \tsxth\tr3, r3",
+      "185df0: f5b3 7f07    \tcmp.w\tr3, #0x21c",
+      "185df6: f44f 7307    \tmovgt.w\tr3, #0x21c",
+      "185dfc: f513 7f07    \tcmn.w\tr3, #0x21c",
+      "185e06: f8a4 3442    \tstrh.w\tr3, [r4, #0x442]",
+      "185e12: 005b         \tlsls\tr3, r3, #0x1",
+      "185e16: f8a4 3442    \tstrh.w\tr3, [r4, #0x442]",
+      "185e1e: f8a4 3444    \tstrh.w\tr3, [r4, #0x444]",
+      "185e2c: eb03 2302    \tadd.w\tr3, r3, r2, lsl #8"
+    ],
+    "0x1c06e4": [
+      "1c0766: 425b         \trsbs\tr3, r3, #0",
+      "1c076a: f8a4 3442    \tstrh.w\tr3, [r4, #0x442]",
+      "1c076e: b21b         \tsxth\tr3, r3",
+      "1c0770: f5b3 7f07    \tcmp.w\tr3, #0x21c",
+      "1c0776: f44f 7307    \tmovgt.w\tr3, #0x21c",
+      "1c077c: f513 7f07    \tcmn.w\tr3, #0x21c",
+      "1c0786: f8a4 3442    \tstrh.w\tr3, [r4, #0x442]",
+      "1c0792: 005b         \tlsls\tr3, r3, #0x1",
+      "1c0796: f8a4 3442    \tstrh.w\tr3, [r4, #0x442]",
+      "1c079e: f8a4 3444    \tstrh.w\tr3, [r4, #0x444]"
+    ],
+    "0x154f54": [
+      "154f72: eb03 2000    \tadd.w\tr0, r3, r0, lsl #8",
+      "154f78: eb03 2000    \tadd.w\tr0, r3, r0, lsl #8"
+    ],
+    "0x1e7120": [
+      "1e713e: eb03 2000    \tadd.w\tr0, r3, r0, lsl #8",
+      "1e7144: eb03 2000    \tadd.w\tr0, r3, r0, lsl #8"
+    ]
+  },
+  "test_domain": {
+    "cases_per_function": 172032,
+    "repeats": 3,
+    "packet_bytes_swept": 32,
+    "globals": {
+      "count": 3,
+      "total_bytes": 3
+    },
+    "explicit_subtype_paths": [
+      "CS75 2 and other subtypes",
+      "BAIC EC180 zero/nonzero",
+      "BAIC EleOd 0,2,3 and word edges"
+    ],
+    "word_sweeps": [
+      "Volkswagen/AudiRzc bytes3:4 binary64 speed",
+      "Crown/Crownh bytes6:7 steering",
+      "GolfBase bytes1:2 steering in camera mode",
+      "BencRzc bytes1:2 temperature",
+      "SitechDevCw bytes7:8 temperature"
+    ]
+  },
+  "export_signatures": {
+    "unsigned_byte_length_parameter": [
+      "0xc9f18"
+    ],
+    "text_pointer_in_r0": [
+      "0x13dde4"
+    ],
+    "otherwise": "void member methods taking an ARM32 object and unsigned-byte packet pointer"
+  },
+  "source_artifacts": [
+    "abi/vehicle_info.cpp",
+    "include/can59/abi/VehicleInfo.hpp"
+  ],
+  "evidence_artifacts": [
+    "../reverse-engineering/evidence/typed-vehicle-info/batch.json",
+    "../reverse-engineering/evidence/vehicle-info.asm",
+    "reports/vehicle-info-global-widths.json",
+    "reports/vehicle-info-data.json"
+  ]
+}

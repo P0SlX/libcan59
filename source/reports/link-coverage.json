@@ -1,0 +1,1572 @@
+{
+  "ford_wc_profile_exports": {
+    "expected": 97,
+    "supplied": 97,
+    "missing": []
+  },
+  "ford_wc_jni_exports": {
+    "expected": 43,
+    "supplied": 43,
+    "missing": []
+  },
+  "ford_mustang_profile_exports": {
+    "expected": 50,
+    "supplied": 50,
+    "missing": []
+  },
+  "ford_mustang_jni_exports": {
+    "expected": 7,
+    "supplied": 7,
+    "missing": []
+  },
+  "ford_rzc_profile_exports": {
+    "expected": 64,
+    "supplied": 64,
+    "missing": []
+  },
+  "ford_rzc_jni_exports": {
+    "expected": 20,
+    "supplied": 20,
+    "missing": []
+  },
+  "ford_profile_exports": {
+    "expected": 47,
+    "supplied": 47,
+    "missing": []
+  },
+  "ford_jni_exports": {
+    "expected": 19,
+    "supplied": 19,
+    "missing": []
+  },
+  "ok": true,
+  "gm_sb_aux_profile_exports": {
+    "expected": 75,
+    "supplied": 75,
+    "missing": []
+  },
+  "gm_sb_jni_exports": {
+    "expected": 18,
+    "supplied": 18,
+    "missing": []
+  },
+  "gm_wc_and_enclave_profile_exports": {
+    "expected": 76,
+    "supplied": 76,
+    "missing": []
+  },
+  "gm_wc_jni_exports": {
+    "expected": 38,
+    "supplied": 38,
+    "missing": []
+  },
+  "gm_profile_exports": {
+    "expected": 59,
+    "supplied": 59,
+    "missing": []
+  },
+  "gm_jni_exports": {
+    "expected": 27,
+    "supplied": 27,
+    "missing": []
+  },
+  "gm_rzc_profile_exports": {
+    "expected": 73,
+    "supplied": 73,
+    "missing": []
+  },
+  "gm_rzc_jni_exports": {
+    "expected": 9,
+    "supplied": 9,
+    "missing": []
+  },
+  "peugeot_profile_exports": {
+    "expected": 17,
+    "supplied": 17,
+    "missing": []
+  },
+  "psa_source_profile_exports": {
+    "expected": 25,
+    "supplied": 25,
+    "missing": []
+  },
+  "psa_source_jni_exports": {
+    "expected": 6,
+    "supplied": 6,
+    "missing": []
+  },
+  "peugeot_command_exports": {
+    "expected": 3,
+    "supplied": 3,
+    "missing": []
+  },
+  "psa_wc_profile_selected_exports": {
+    "expected": 8,
+    "supplied": 8,
+    "missing": []
+  },
+  "psa_wc_jni_selected_exports": {
+    "expected": 4,
+    "supplied": 4,
+    "missing": []
+  },
+  "psa_wc_getter_exports": {
+    "expected": 12,
+    "supplied": 12,
+    "missing": []
+  },
+  "psa_rzc_profile_exports": {
+    "expected": 54,
+    "supplied": 54,
+    "missing": []
+  },
+  "psa_memory_jni_exports": {
+    "expected": 3,
+    "supplied": 3,
+    "missing": []
+  },
+  "psa_profile_exports": {
+    "expected": 56,
+    "supplied": 56,
+    "missing": []
+  },
+  "golf_base_xp_profile_exports": {
+    "expected": 49,
+    "supplied": 49,
+    "missing": []
+  },
+  "magoten_getter_exports": {
+    "expected": 4,
+    "supplied": 4,
+    "missing": []
+  },
+  "golf_base_profile_exports": {
+    "expected": 58,
+    "supplied": 58,
+    "missing": []
+  },
+  "golf_aux_getter_exports": {
+    "expected": 2,
+    "supplied": 2,
+    "missing": []
+  },
+  "bmw_mini_profile_exports": {
+    "expected": 51,
+    "supplied": 51,
+    "missing": []
+  },
+  "bmw_mini_getter_exports": {
+    "expected": 9,
+    "supplied": 9,
+    "missing": []
+  },
+  "golf_wc_profile_exports": {
+    "expected": 74,
+    "supplied": 74,
+    "missing": []
+  },
+  "golf_wc_getter_exports": {
+    "expected": 21,
+    "supplied": 21,
+    "missing": []
+  },
+  "golf_wc_driving_exports": {
+    "expected": 1,
+    "supplied": 1,
+    "missing": []
+  },
+  "bz_jni_exports": {
+    "expected": 15,
+    "supplied": 15,
+    "missing": []
+  },
+  "bz_profile_exports": {
+    "expected": 37,
+    "supplied": 37,
+    "missing": []
+  },
+  "bz_log_decoder_exports": {
+    "expected": 2,
+    "supplied": 2,
+    "missing": []
+  },
+  "psa_bz_getter_family_exports": {
+    "expected": 20,
+    "supplied": 20,
+    "missing": []
+  },
+  "core_jni_getter_exports": {
+    "expected": 16,
+    "supplied": 16,
+    "missing": []
+  },
+  "toyota_honda_gm_getter_family_exports": {
+    "expected": 35,
+    "supplied": 35,
+    "missing": []
+  },
+  "golf_getter_family_exports": {
+    "expected": 52,
+    "supplied": 52,
+    "missing": []
+  },
+  "trip_warning_getter_exports": {
+    "expected": 28,
+    "supplied": 28,
+    "missing": []
+  },
+  "media_getter_exports": {
+    "expected": 62,
+    "supplied": 62,
+    "missing": []
+  },
+  "factory_ids": 435,
+  "factory_constructor_symbols": 418,
+  "supplied_factory_constructors": 418,
+  "missing_factory_constructors": [],
+  "start_stop_symbols": 848,
+  "supplied_start_stop_symbols": 848,
+  "missing_start_stop_symbols": [],
+  "complete_decoder_families": {
+    "DealWarnInfo": {
+      "expected": 12,
+      "supplied": 12,
+      "missing": []
+    },
+    "DealWarnMsg": {
+      "expected": 6,
+      "supplied": 6,
+      "missing": []
+    },
+    "DealLightInfo": {
+      "expected": 13,
+      "supplied": 13,
+      "missing": []
+    },
+    "AddWarn": {
+      "expected": 2,
+      "supplied": 2,
+      "missing": []
+    },
+    "DealMediaInfo": {
+      "expected": 14,
+      "supplied": 14,
+      "missing": []
+    },
+    "DealRadioInfo": {
+      "expected": 18,
+      "supplied": 18,
+      "missing": []
+    },
+    "DealCdInfo": {
+      "expected": 13,
+      "supplied": 13,
+      "missing": []
+    },
+    "DealCdSta": {
+      "expected": 6,
+      "supplied": 6,
+      "missing": []
+    },
+    "DealCdPlayInfo": {
+      "expected": 4,
+      "supplied": 4,
+      "missing": []
+    },
+    "DealCdID3": {
+      "expected": 4,
+      "supplied": 4,
+      "missing": []
+    },
+    "DealCdText": {
+      "expected": 4,
+      "supplied": 4,
+      "missing": []
+    },
+    "DealTripHistory": {
+      "expected": 11,
+      "supplied": 11,
+      "missing": []
+    },
+    "DealTrip15Min": {
+      "expected": 10,
+      "supplied": 10,
+      "missing": []
+    },
+    "DealTripInfo": {
+      "expected": 10,
+      "supplied": 10,
+      "missing": []
+    },
+    "CalcYhlc": {
+      "expected": 7,
+      "supplied": 7,
+      "missing": []
+    },
+    "DealCarInfo": {
+      "expected": 88,
+      "supplied": 88,
+      "missing": []
+    },
+    "DealCarInfo1": {
+      "expected": 11,
+      "supplied": 11,
+      "missing": []
+    },
+    "GetInfoText": {
+      "expected": 1,
+      "supplied": 1,
+      "missing": []
+    },
+    "DealDoor": {
+      "expected": 13,
+      "supplied": 13,
+      "missing": []
+    },
+    "DealCarSta": {
+      "expected": 14,
+      "supplied": 14,
+      "missing": []
+    },
+    "DealLang": {
+      "expected": 13,
+      "supplied": 13,
+      "missing": []
+    },
+    "BcdToDec": {
+      "expected": 11,
+      "supplied": 11,
+      "missing": []
+    },
+    "DealMeterInfo": {
+      "expected": 20,
+      "supplied": 20,
+      "missing": []
+    },
+    "DealSpeedInfo": {
+      "expected": 39,
+      "supplied": 39,
+      "missing": []
+    },
+    "DealAmp": {
+      "expected": 13,
+      "supplied": 13,
+      "missing": []
+    },
+    "DealAMP": {
+      "expected": 9,
+      "supplied": 9,
+      "missing": []
+    },
+    "AmpSet": {
+      "expected": 42,
+      "supplied": 42,
+      "missing": []
+    },
+    "SendEQ": {
+      "expected": 2,
+      "supplied": 2,
+      "missing": []
+    },
+    "Deal_Ver": {
+      "expected": 23,
+      "supplied": 23,
+      "missing": []
+    },
+    "DealFactoryVer": {
+      "expected": 6,
+      "supplied": 6,
+      "missing": []
+    },
+    "TouchCmd": {
+      "expected": 29,
+      "supplied": 29,
+      "missing": []
+    },
+    "AvmTouch": {
+      "expected": 12,
+      "supplied": 12,
+      "missing": []
+    },
+    "SetRtCamCallBack": {
+      "expected": 21,
+      "supplied": 21,
+      "missing": []
+    },
+    "CallRCamer": {
+      "expected": 19,
+      "supplied": 19,
+      "missing": []
+    },
+    "DealDirectTpms": {
+      "expected": 1,
+      "supplied": 1,
+      "missing": []
+    },
+    "DealTPMS": {
+      "expected": 11,
+      "supplied": 11,
+      "missing": []
+    },
+    "DealTPMSData": {
+      "expected": 1,
+      "supplied": 1,
+      "missing": []
+    },
+    "DealTPMSData1": {
+      "expected": 1,
+      "supplied": 1,
+      "missing": []
+    },
+    "DealTPMSWarn": {
+      "expected": 1,
+      "supplied": 1,
+      "missing": []
+    },
+    "DealTpms": {
+      "expected": 7,
+      "supplied": 7,
+      "missing": []
+    },
+    "DealTpmsData": {
+      "expected": 6,
+      "supplied": 6,
+      "missing": []
+    },
+    "DealTpmsInfo": {
+      "expected": 29,
+      "supplied": 29,
+      "missing": []
+    },
+    "DealTpmsWarn": {
+      "expected": 10,
+      "supplied": 10,
+      "missing": []
+    },
+    "DealTpmsZsqy": {
+      "expected": 1,
+      "supplied": 1,
+      "missing": []
+    },
+    "Deal_Tpms": {
+      "expected": 3,
+      "supplied": 3,
+      "missing": []
+    },
+    "Deal_TpmsWarn": {
+      "expected": 3,
+      "supplied": 3,
+      "missing": []
+    },
+    "SendNaviInfo": {
+      "expected": 16,
+      "supplied": 16,
+      "missing": []
+    },
+    "SendNaviNameInfo": {
+      "expected": 6,
+      "supplied": 6,
+      "missing": []
+    },
+    "SendNaviNextNameInfo": {
+      "expected": 1,
+      "supplied": 1,
+      "missing": []
+    },
+    "SendSrc": {
+      "expected": 32,
+      "supplied": 32,
+      "missing": []
+    },
+    "SendSRC": {
+      "expected": 20,
+      "supplied": 20,
+      "missing": []
+    },
+    "SendVol": {
+      "expected": 5,
+      "supplied": 5,
+      "missing": []
+    },
+    "SendVolInfo": {
+      "expected": 12,
+      "supplied": 12,
+      "missing": []
+    },
+    "SendRadioInfo": {
+      "expected": 2,
+      "supplied": 2,
+      "missing": []
+    },
+    "SendDiscInfo": {
+      "expected": 2,
+      "supplied": 2,
+      "missing": []
+    },
+    "RZCDCtrl": {
+      "expected": 1,
+      "supplied": 1,
+      "missing": []
+    },
+    "SendPhoneInfo": {
+      "expected": 18,
+      "supplied": 18,
+      "missing": []
+    },
+    "SendPhoneNo": {
+      "expected": 8,
+      "supplied": 8,
+      "missing": []
+    },
+    "SendPhoneName": {
+      "expected": 4,
+      "supplied": 4,
+      "missing": []
+    },
+    "SendPhone": {
+      "expected": 1,
+      "supplied": 1,
+      "missing": []
+    },
+    "SendBtInfo": {
+      "expected": 11,
+      "supplied": 11,
+      "missing": []
+    },
+    "SendBtSta": {
+      "expected": 1,
+      "supplied": 1,
+      "missing": []
+    },
+    "SendHostInfo": {
+      "expected": 34,
+      "supplied": 34,
+      "missing": []
+    },
+    "SendCompass": {
+      "expected": 33,
+      "supplied": 33,
+      "missing": []
+    },
+    "SendID3": {
+      "expected": 38,
+      "supplied": 38,
+      "missing": []
+    },
+    "SendID3Info": {
+      "expected": 41,
+      "supplied": 41,
+      "missing": []
+    },
+    "DealCarSet": {
+      "expected": 65,
+      "supplied": 65,
+      "missing": []
+    },
+    "DealSetInfo": {
+      "expected": 46,
+      "supplied": 46,
+      "missing": []
+    },
+    "CarSet": {
+      "expected": 194,
+      "supplied": 194,
+      "missing": []
+    },
+    "CarTypeSet": {
+      "expected": 39,
+      "supplied": 39,
+      "missing": []
+    },
+    "DealBaseInfo": {
+      "expected": 310,
+      "supplied": 310,
+      "missing": []
+    },
+    "DealOutTemp": {
+      "expected": 49,
+      "supplied": 49,
+      "missing": []
+    },
+    "Deal_OutTemp": {
+      "expected": 3,
+      "supplied": 3,
+      "missing": []
+    },
+    "DealOutTempInfo": {
+      "expected": 3,
+      "supplied": 3,
+      "missing": []
+    },
+    "DealEPS": {
+      "expected": 224,
+      "supplied": 224,
+      "missing": []
+    },
+    "DealDoorInfo": {
+      "expected": 65,
+      "supplied": 65,
+      "missing": []
+    },
+    "Temp2Str": {
+      "expected": 287,
+      "supplied": 287,
+      "missing": []
+    },
+    "DealAC": {
+      "expected": 252,
+      "supplied": 252,
+      "missing": []
+    },
+    "dealAC": {
+      "expected": 11,
+      "supplied": 11,
+      "missing": []
+    },
+    "Deal_AC": {
+      "expected": 8,
+      "supplied": 8,
+      "missing": []
+    },
+    "_DealAC": {
+      "expected": 23,
+      "supplied": 23,
+      "missing": []
+    },
+    "DealAc": {
+      "expected": 2,
+      "supplied": 2,
+      "missing": []
+    },
+    "DealAC2": {
+      "expected": 2,
+      "supplied": 2,
+      "missing": []
+    },
+    "DealRearAC": {
+      "expected": 2,
+      "supplied": 2,
+      "missing": []
+    },
+    "DealACQuery": {
+      "expected": 3,
+      "supplied": 3,
+      "missing": []
+    },
+    "_Temp2Str": {
+      "expected": 12,
+      "supplied": 12,
+      "missing": []
+    },
+    "TempR2Str": {
+      "expected": 10,
+      "supplied": 10,
+      "missing": []
+    },
+    "RTemp2Str": {
+      "expected": 3,
+      "supplied": 3,
+      "missing": []
+    },
+    "Temp2RStr": {
+      "expected": 3,
+      "supplied": 3,
+      "missing": []
+    },
+    "TempToStr": {
+      "expected": 2,
+      "supplied": 2,
+      "missing": []
+    },
+    "KingTemp2Str": {
+      "expected": 1,
+      "supplied": 1,
+      "missing": []
+    },
+    "temp2Str": {
+      "expected": 1,
+      "supplied": 1,
+      "missing": []
+    },
+    "_ZtTemp2Str": {
+      "expected": 1,
+      "supplied": 1,
+      "missing": []
+    },
+    "Temp2Str2": {
+      "expected": 1,
+      "supplied": 1,
+      "missing": []
+    },
+    "OutTemp2Str": {
+      "expected": 1,
+      "supplied": 1,
+      "missing": []
+    },
+    "OtherTemp2Str": {
+      "expected": 1,
+      "supplied": 1,
+      "missing": []
+    },
+    "DealRadar": {
+      "expected": 216,
+      "supplied": 216,
+      "missing": []
+    },
+    "dealRadar": {
+      "expected": 26,
+      "supplied": 26,
+      "missing": []
+    },
+    "DealForeRadar": {
+      "expected": 13,
+      "supplied": 13,
+      "missing": []
+    },
+    "DealRearRadar": {
+      "expected": 10,
+      "supplied": 10,
+      "missing": []
+    },
+    "DealLrRadar": {
+      "expected": 7,
+      "supplied": 7,
+      "missing": []
+    },
+    "Deal_Radar": {
+      "expected": 6,
+      "supplied": 6,
+      "missing": []
+    },
+    "DealFrontRadar": {
+      "expected": 2,
+      "supplied": 2,
+      "missing": []
+    },
+    "DealRadar2": {
+      "expected": 2,
+      "supplied": 2,
+      "missing": []
+    },
+    "_DearRadar": {
+      "expected": 1,
+      "supplied": 1,
+      "missing": []
+    },
+    "DealRadarVol": {
+      "expected": 1,
+      "supplied": 1,
+      "missing": []
+    },
+    "DealRadarFore": {
+      "expected": 1,
+      "supplied": 1,
+      "missing": []
+    },
+    "dealRadar2": {
+      "expected": 1,
+      "supplied": 1,
+      "missing": []
+    },
+    "DearRadar": {
+      "expected": 1,
+      "supplied": 1,
+      "missing": []
+    },
+    "DealRadarEx": {
+      "expected": 1,
+      "supplied": 1,
+      "missing": []
+    },
+    "DealRearRadarInfo": {
+      "expected": 1,
+      "supplied": 1,
+      "missing": []
+    },
+    "CalcRadar": {
+      "expected": 223,
+      "supplied": 223,
+      "missing": []
+    },
+    "calcRadar": {
+      "expected": 26,
+      "supplied": 26,
+      "missing": []
+    },
+    "CalcLtRadar": {
+      "expected": 6,
+      "supplied": 6,
+      "missing": []
+    },
+    "CalcLrRadar": {
+      "expected": 1,
+      "supplied": 1,
+      "missing": []
+    },
+    "CalcLrRadarValue": {
+      "expected": 1,
+      "supplied": 1,
+      "missing": []
+    },
+    "_CalcRadarVal": {
+      "expected": 1,
+      "supplied": 1,
+      "missing": []
+    },
+    "calcRadar2": {
+      "expected": 1,
+      "supplied": 1,
+      "missing": []
+    }
+  },
+  "source_sender_exports": {
+    "expected": 332,
+    "supplied": 332,
+    "missing": []
+  },
+  "source_control_exports": {
+    "expected": 79,
+    "supplied": 79,
+    "missing": []
+  },
+  "time_sender_exports": {
+    "expected": 121,
+    "supplied": 121,
+    "missing": []
+  },
+  "query_sender_exports": {
+    "expected": 206,
+    "supplied": 206,
+    "missing": []
+  },
+  "query_aux_exports": {
+    "expected": 48,
+    "supplied": 48,
+    "missing": []
+  },
+  "ui_bridge_exports": {
+    "expected": 25,
+    "supplied": 25,
+    "missing": []
+  },
+  "jni_query_bridge_exports": {
+    "expected": 6,
+    "supplied": 6,
+    "missing": []
+  },
+  "common_bridge_exports": {
+    "expected": 13,
+    "supplied": 13,
+    "missing": []
+  },
+  "sw_key_exports": {
+    "expected": 183,
+    "supplied": 183,
+    "missing": []
+  },
+  "ecd_key_exports": {
+    "expected": 43,
+    "supplied": 43,
+    "missing": []
+  },
+  "pan_key_exports": {
+    "expected": 69,
+    "supplied": 69,
+    "missing": []
+  },
+  "p_key_exports": {
+    "expected": 62,
+    "supplied": 62,
+    "missing": []
+  },
+  "key_exports": {
+    "expected": 73,
+    "supplied": 73,
+    "missing": []
+  },
+  "duplicate_strong_definitions": {},
+  "unresolved_original_dependencies": [
+    {
+      "symbol": "__aeabi_idiv",
+      "name": "__aeabi_idiv",
+      "addr": "0x1fdfdc"
+    },
+    {
+      "symbol": "__aeabi_uidiv",
+      "name": "__aeabi_uidiv",
+      "addr": "0x1fdf14"
+    }
+  ],
+  "unresolved_original_dependency_count": 2,
+  "scope": "Compiled archives plus leaf object. All factory constructor, CCan Start/Stop, DealEPS, DealDoorInfo, Temp2Str and climate/radar decoder and converter exports must exist, and strong definitions must be unique. Remaining internal references are an inventory, not a successful full-library link; external Android/hardware/C++ runtime imports are excluded.",
+  "ford_rp3_xp_profile_exports": {
+    "expected": 37,
+    "supplied": 37,
+    "missing": []
+  },
+  "ford_rp3_xp_jni_exports": {
+    "expected": 2,
+    "supplied": 2,
+    "missing": []
+  },
+  "ford_transit_profile_exports": {
+    "expected": 28,
+    "supplied": 28,
+    "missing": []
+  },
+  "ford_transit_jni_exports": {
+    "expected": 3,
+    "supplied": 3,
+    "missing": []
+  },
+  "ford_xc_profile_exports": {
+    "expected": 43,
+    "supplied": 43,
+    "missing": []
+  },
+  "ford_xc_jni_exports": {
+    "expected": 20,
+    "supplied": 20,
+    "missing": []
+  },
+  "ford_xfy_profile_exports": {
+    "expected": 45,
+    "supplied": 45,
+    "missing": []
+  },
+  "ford_xfy_jni_exports": {
+    "expected": 4,
+    "supplied": 4,
+    "missing": []
+  },
+  "ford_escort_profile_exports": {
+    "expected": 18,
+    "supplied": 18,
+    "missing": []
+  },
+  "ford_escort_jni_exports": {
+    "expected": 0,
+    "supplied": 0,
+    "missing": []
+  },
+  "old_fiesta_wc_profile_exports": {
+    "expected": 18,
+    "supplied": 18,
+    "missing": []
+  },
+  "old_fiesta_wc_jni_exports": {
+    "expected": 2,
+    "supplied": 2,
+    "missing": []
+  },
+  "old_fiesta_profile_exports": {
+    "expected": 21,
+    "supplied": 21,
+    "missing": []
+  },
+  "old_fiesta_jni_exports": {
+    "expected": 4,
+    "supplied": 4,
+    "missing": []
+  },
+  "toyota_rzc_profile_exports": {
+    "expected": 63,
+    "supplied": 63,
+    "missing": []
+  },
+  "toyota_rzc_jni_exports": {
+    "expected": 7,
+    "supplied": 7,
+    "missing": []
+  },
+  "toyota_wc_profile_exports": {
+    "expected": 47,
+    "supplied": 47,
+    "missing": []
+  },
+  "toyota_wc_jni_exports": {
+    "expected": 16,
+    "supplied": 16,
+    "missing": []
+  },
+  "toyota_ts_profile_exports": {
+    "expected": 52,
+    "supplied": 52,
+    "missing": []
+  },
+  "toyota_ts_jni_exports": {
+    "expected": 11,
+    "supplied": 11,
+    "missing": []
+  },
+  "nissan_rzc_profile_exports": {
+    "expected": 56,
+    "supplied": 56,
+    "missing": []
+  },
+  "nissan_rzc_jni_exports": {
+    "expected": 4,
+    "supplied": 4,
+    "missing": []
+  },
+  "toyota_xfy_rdw_profile_exports": {
+    "expected": 80,
+    "supplied": 80,
+    "missing": []
+  },
+  "toyota_xfy_rdw_jni_exports": {
+    "expected": 3,
+    "supplied": 3,
+    "missing": []
+  },
+  "toyota_dj_profile_exports": {
+    "expected": 35,
+    "supplied": 35,
+    "missing": []
+  },
+  "toyota_dj_jni_exports": {
+    "expected": 15,
+    "supplied": 15,
+    "missing": []
+  },
+  "toyota_xc_profile_exports": {
+    "expected": 47,
+    "supplied": 47,
+    "missing": []
+  },
+  "toyota_spy_profile_exports": {
+    "expected": 25,
+    "supplied": 25,
+    "missing": []
+  },
+  "toyota_spy_jni_exports": {
+    "expected": 5,
+    "supplied": 5,
+    "missing": []
+  },
+  "toyota_td_profile_exports": {
+    "expected": 48,
+    "supplied": 48,
+    "missing": []
+  },
+  "toyota_bnr_profile_exports": {
+    "expected": 41,
+    "supplied": 41,
+    "missing": []
+  },
+  "toyota_profile_exports": {
+    "expected": 54,
+    "supplied": 54,
+    "missing": []
+  },
+  "toyota_jni_exports": {
+    "expected": 14,
+    "supplied": 14,
+    "missing": []
+  },
+  "car_info_getter_exports": {
+    "expected": 2,
+    "supplied": 2,
+    "missing": []
+  },
+  "jni_unload_exports": {
+    "expected": 2,
+    "supplied": 2,
+    "missing": []
+  },
+  "common_car_command_exports": {
+    "expected": 3,
+    "supplied": 3,
+    "missing": []
+  },
+  "nissan_profile_exports": {
+    "expected": 33,
+    "supplied": 33,
+    "missing": []
+  },
+  "nissan_base_jni_exports": {
+    "expected": 6,
+    "supplied": 6,
+    "missing": []
+  },
+  "nissan_wc_profile_exports": {
+    "expected": 36,
+    "supplied": 36,
+    "missing": []
+  },
+  "nissan_bnr_profile_exports": {
+    "expected": 28,
+    "supplied": 28,
+    "missing": []
+  },
+  "nissan_wc_avm_jni_exports": {
+    "expected": 1,
+    "supplied": 1,
+    "missing": []
+  },
+  "accord_low_xbs_profile_exports": {
+    "expected": 29,
+    "supplied": 29,
+    "missing": []
+  },
+  "alfa_romeo_profile_exports": {
+    "expected": 13,
+    "supplied": 13,
+    "missing": []
+  },
+  "audi_a3_profile_exports": {
+    "expected": 11,
+    "supplied": 11,
+    "missing": []
+  },
+  "audi_rzc_profile_exports": {
+    "expected": 23,
+    "supplied": 23,
+    "missing": []
+  },
+  "bc_vito_profile_exports": {
+    "expected": 20,
+    "supplied": 20,
+    "missing": []
+  },
+  "bx80_profile_exports": {
+    "expected": 15,
+    "supplied": 15,
+    "missing": []
+  },
+  "bravo_profile_exports": {
+    "expected": 11,
+    "supplied": 11,
+    "missing": []
+  },
+  "bus_esse_profile_exports": {
+    "expected": 16,
+    "supplied": 16,
+    "missing": []
+  },
+  "bwm_mini_lz_profile_exports": {
+    "expected": 25,
+    "supplied": 25,
+    "missing": []
+  },
+  "byd_rsw_profile_exports": {
+    "expected": 27,
+    "supplied": 27,
+    "missing": []
+  },
+  "cc_h2_wc_profile_exports": {
+    "expected": 27,
+    "supplied": 27,
+    "missing": []
+  },
+  "cc_h6_wc_profile_exports": {
+    "expected": 39,
+    "supplied": 39,
+    "missing": []
+  },
+  "chana_cos1_wc_profile_exports": {
+    "expected": 36,
+    "supplied": 36,
+    "missing": []
+  },
+  "chana_cs75_wc_profile_exports": {
+    "expected": 27,
+    "supplied": 27,
+    "missing": []
+  },
+  "chana_cx70_wc_profile_exports": {
+    "expected": 23,
+    "supplied": 23,
+    "missing": []
+  },
+  "chery_airuize_profile_exports": {
+    "expected": 32,
+    "supplied": 32,
+    "missing": []
+  },
+  "chery_tiggo_profile_exports": {
+    "expected": 21,
+    "supplied": 21,
+    "missing": []
+  },
+  "chery_wc_profile_exports": {
+    "expected": 34,
+    "supplied": 34,
+    "missing": []
+  },
+  "chrysler_cnbt_profile_exports": {
+    "expected": 20,
+    "supplied": 20,
+    "missing": []
+  },
+  "crownh_wc_profile_exports": {
+    "expected": 24,
+    "supplied": 24,
+    "missing": []
+  },
+  "cyt_s6_profile_exports": {
+    "expected": 11,
+    "supplied": 11,
+    "missing": []
+  },
+  "dayun_ts_profile_exports": {
+    "expected": 17,
+    "supplied": 17,
+    "missing": []
+  },
+  "df_jy_x5_profile_exports": {
+    "expected": 27,
+    "supplied": 27,
+    "missing": []
+  },
+  "dffg_s560_profile_exports": {
+    "expected": 18,
+    "supplied": 18,
+    "missing": []
+  },
+  "fiat_profile_exports": {
+    "expected": 14,
+    "supplied": 14,
+    "missing": []
+  },
+  "hm_fml_profile_exports": {
+    "expected": 23,
+    "supplied": 23,
+    "missing": []
+  },
+  "geely_boy_od_profile_exports": {
+    "expected": 20,
+    "supplied": 20,
+    "missing": []
+  },
+  "dffg_sx5_xzc_profile_exports": {
+    "expected": 21,
+    "supplied": 21,
+    "missing": []
+  },
+  "kaiyi_3x_profile_exports": {
+    "expected": 21,
+    "supplied": 21,
+    "missing": []
+  },
+  "jaguar_lz_profile_exports": {
+    "expected": 27,
+    "supplied": 27,
+    "missing": []
+  },
+  "honda_accord9_wc_profile_exports": {
+    "expected": 37,
+    "supplied": 37,
+    "missing": []
+  },
+  "volvo_xc60_lz_profile_exports": {
+    "expected": 28,
+    "supplied": 28,
+    "missing": []
+  },
+  "nissan_by_profile_exports": {
+    "expected": 29,
+    "supplied": 29,
+    "missing": []
+  },
+  "family_profile_exports": {
+    "expected": 11,
+    "supplied": 11,
+    "missing": []
+  },
+  "subuar_rzc_profile_exports": {
+    "expected": 32,
+    "supplied": 32,
+    "missing": []
+  },
+  "luxgen_od_profile_exports": {
+    "expected": 20,
+    "supplied": 20,
+    "missing": []
+  },
+  "renault_koleos_baogu_profile_exports": {
+    "expected": 26,
+    "supplied": 26,
+    "missing": []
+  },
+  "mzd_profile_exports": {
+    "expected": 13,
+    "supplied": 13,
+    "missing": []
+  },
+  "qoros_bnr_profile_exports": {
+    "expected": 31,
+    "supplied": 31,
+    "missing": []
+  },
+  "volvo_od_profile_exports": {
+    "expected": 19,
+    "supplied": 19,
+    "missing": []
+  },
+  "honda_civic_lz_profile_exports": {
+    "expected": 25,
+    "supplied": 25,
+    "missing": []
+  },
+  "beiben_bb94_ts_profile_exports": {
+    "expected": 14,
+    "supplied": 14,
+    "missing": []
+  },
+  "iveco_xbs_profile_exports": {
+    "expected": 13,
+    "supplied": 13,
+    "missing": []
+  },
+  "toyota_alpha_ty_profile_exports": {
+    "expected": 29,
+    "supplied": 29,
+    "missing": []
+  },
+  "subaru_forester_xbs_profile_exports": {
+    "expected": 15,
+    "supplied": 15,
+    "missing": []
+  },
+  "zlzk_yjy01_ts_profile_exports": {
+    "expected": 35,
+    "supplied": 35,
+    "missing": []
+  },
+  "pg2x_rz_profile_exports": {
+    "expected": 9,
+    "supplied": 9,
+    "missing": []
+  },
+  "pg2x_xp_profile_exports": {
+    "expected": 9,
+    "supplied": 9,
+    "missing": []
+  },
+  "subuar_xp_profile_exports": {
+    "expected": 31,
+    "supplied": 31,
+    "missing": []
+  },
+  "land_rover_rzc_profile_exports": {
+    "expected": 28,
+    "supplied": 28,
+    "missing": []
+  },
+  "freemont_xc_profile_exports": {
+    "expected": 29,
+    "supplied": 29,
+    "missing": []
+  },
+  "baic_qd_fl_profile_exports": {
+    "expected": 23,
+    "supplied": 23,
+    "missing": []
+  },
+  "jac_refine_od_profile_exports": {
+    "expected": 22,
+    "supplied": 22,
+    "missing": []
+  },
+  "ww_m20_profile_exports": {
+    "expected": 10,
+    "supplied": 10,
+    "missing": []
+  },
+  "lexus_lz_profile_exports": {
+    "expected": 32,
+    "supplied": 32,
+    "missing": []
+  },
+  "lexus_bnr_profile_exports": {
+    "expected": 31,
+    "supplied": 31,
+    "missing": []
+  },
+  "subuar_lz_profile_exports": {
+    "expected": 23,
+    "supplied": 23,
+    "missing": []
+  },
+  "sl_outlander_ys_profile_exports": {
+    "expected": 25,
+    "supplied": 25,
+    "missing": []
+  },
+  "toyota_land_cruiser_lz_profile_exports": {
+    "expected": 36,
+    "supplied": 36,
+    "missing": []
+  },
+  "porsche_dj_profile_exports": {
+    "expected": 19,
+    "supplied": 19,
+    "missing": []
+  },
+  "honda_accord7_wc_profile_exports": {
+    "expected": 19,
+    "supplied": 19,
+    "missing": []
+  },
+  "honda_accord7_cyt_profile_exports": {
+    "expected": 16,
+    "supplied": 16,
+    "missing": []
+  },
+  "nissan_rich6_wc_profile_exports": {
+    "expected": 25,
+    "supplied": 25,
+    "missing": []
+  },
+  "landwind_od_profile_exports": {
+    "expected": 25,
+    "supplied": 25,
+    "missing": []
+  },
+  "sedx7_rzc_profile_exports": {
+    "expected": 26,
+    "supplied": 26,
+    "missing": []
+  },
+  "venucia_profile_exports": {
+    "expected": 24,
+    "supplied": 24,
+    "missing": []
+  },
+  "weichai_wc_profile_exports": {
+    "expected": 21,
+    "supplied": 21,
+    "missing": []
+  },
+  "skyworth_rzc_profile_exports": {
+    "expected": 27,
+    "supplied": 27,
+    "missing": []
+  },
+  "type2d_profile_exports": {
+    "expected": 11,
+    "supplied": 11,
+    "missing": []
+  },
+  "elysion_wc_profile_exports": {
+    "expected": 21,
+    "supplied": 21,
+    "missing": []
+  },
+  "teana_old_dj_profile_exports": {
+    "expected": 22,
+    "supplied": 22,
+    "missing": []
+  },
+  "pg508_profile_exports": {
+    "expected": 9,
+    "supplied": 9,
+    "missing": []
+  },
+  "iveco2_rzc_profile_exports": {
+    "expected": 13,
+    "supplied": 13,
+    "missing": []
+  },
+  "renault_bg_profile_exports": {
+    "expected": 11,
+    "supplied": 11,
+    "missing": []
+  },
+  "hyundai_xbs_profile_exports": {
+    "expected": 23,
+    "supplied": 23,
+    "missing": []
+  },
+  "blsu_od_profile_exports": {
+    "expected": 23,
+    "supplied": 23,
+    "missing": []
+  },
+  "b70_14_profile_exports": {
+    "expected": 19,
+    "supplied": 19,
+    "missing": []
+  },
+  "bmw_x1_wc_profile_exports": {
+    "expected": 23,
+    "supplied": 23,
+    "missing": []
+  },
+  "ts_profile_exports": {
+    "expected": 22,
+    "supplied": 22,
+    "missing": []
+  },
+  "cc_wc_profile_exports": {
+    "expected": 34,
+    "supplied": 34,
+    "missing": []
+  },
+  "b50_2013_profile_exports": {
+    "expected": 12,
+    "supplied": 12,
+    "missing": []
+  },
+  "geely_boy_profile_exports": {
+    "expected": 23,
+    "supplied": 23,
+    "missing": []
+  },
+  "swm_rzc_profile_exports": {
+    "expected": 29,
+    "supplied": 29,
+    "missing": []
+  },
+  "chrysler_profile_exports": {
+    "expected": 23,
+    "supplied": 23,
+    "missing": []
+  },
+  "chrysler_txb_profile_exports": {
+    "expected": 17,
+    "supplied": 17,
+    "missing": []
+  },
+  "foton_od_profile_exports": {
+    "expected": 29,
+    "supplied": 29,
+    "missing": []
+  },
+  "saic_all_wc_profile_exports": {
+    "expected": 36,
+    "supplied": 36,
+    "missing": []
+  },
+  "landwind_rzc_profile_exports": {
+    "expected": 23,
+    "supplied": 23,
+    "missing": []
+  },
+  "zx_auto_od_profile_exports": {
+    "expected": 21,
+    "supplied": 21,
+    "missing": []
+  },
+  "common_car_native_targets": {
+    "expected": 105,
+    "supplied": 105,
+    "missing": []
+  },
+  "extended_car_native_targets": {
+    "expected": 38,
+    "supplied": 38,
+    "missing": []
+  },
+  "extended_car_command_exports": {
+    "expected": 7,
+    "supplied": 7,
+    "missing": []
+  },
+  "common_command_jni_exports": {
+    "expected": 22,
+    "supplied": 22,
+    "missing": []
+  }
+}

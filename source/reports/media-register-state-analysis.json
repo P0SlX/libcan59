@@ -1,0 +1,7 @@
+{
+  "scope": "Static ABI observation only; no execution of undefined caller-register cases. Function remains pending.",
+  "function": "0x16c9f4",
+  "name": "CCanHyundaiXbs::SendSourceInfo",
+  "assembly": "evidence/media-state-16c9f4.asm",
+  "finding": "The original initializes the first five payload bytes. Some paths transmit eight bytes, whose remaining reserved bytes retain unspecified caller-register state. A deterministic C++ body cannot claim equality of those unspecified bytes. Preserve this as an explicit fidelity limitation until a defined contract for those reserved bytes is established."
+}

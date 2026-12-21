@@ -1,0 +1,71 @@
+{
+  "module": "GolfBaseXp native profile and remaining Magoten JNI readers",
+  "native_source": "abi/golf_base_xp_profile.cpp",
+  "jni_source": "abi/magoten_getters.cpp",
+  "new_native_functions": 16,
+  "new_jni_functions": 3,
+  "class_inventory": {
+    "class": "CCanGolfBaseXp",
+    "addresses": 47,
+    "symbols_including_aliases": 49
+  },
+  "factory": {
+    "type": 122,
+    "native_allocation_bytes": 5320,
+    "cache": "0x25ae90",
+    "proof": [
+      "reports/factory.json",
+      "abi/startup.cpp"
+    ]
+  },
+  "evidence": [
+    "../reverse-engineering/evidence/golf-base-xp-profile.asm",
+    "../reverse-engineering/evidence/typed-golf-base-xp-profile/batch.json",
+    "../reverse-engineering/evidence/magoten-getters.asm",
+    "../reverse-engineering/evidence/typed-magoten-getters/batch.json"
+  ],
+  "wire_contracts": {
+    "SendParaCmd": "0x16057c. Unsigned byte command. Allowlist: 00,10,20..23,30..39,40..49,50..5e,60..64,70..73,80..8b,90..95,a2..ca,d0..de. Only 70..73 remap to 65..68. All other allowed IDs retain their value; unsupported IDs do not transmit. Wire command c6, two-byte payload, virtual slot 2c. Artificial fifth Kuna argument removed.",
+    "SetCarTime": "0x160b38. Shared 38-byte GolfTimeLayout with value/valid halfword pairs. Zero eight local bytes, send first seven via command a6. Year >= 2000 maps to low(year-2000), otherwise zero. Month/day/hour/minute/second/date format preserve low bytes, with time mode and AST ORed into bit 7. No extra masks. Original stack-guard check retained.",
+    "Deal_Eps": "0x160e9e. Update flag 441 and actual GetTickCount at 448; copy signed halfword to 442, multiply by 1080, divide by 19712 truncating toward zero, negate and truncate to 16 bits. Compare previous 444 before setting change flag 440.",
+    "DealEraGlonass": "0x15f00e. Compare input with byte 14c3. On change store byte, then reread input and call actual Can_MuteSet(input == 1). Alias/read order preserved. Tests exercise real mute bridge down to recording CJNIUIHandler calls.",
+    "Deal_AirCare": "0x15f09c. Clear twelve bytes at 14ac, set two word flags, then reread input and store unsigned byte as word 14b4."
+  },
+  "layouts": {
+    "base_info": "Bit zero gates door-information update at 438..43f. Nonzero upper six bits invoke GotoWin(0x80).",
+    "keys": "Steering keys 1..8 dispatch only when second byte is 1. SWCmd maps 1..4 and 11/12, ignoring second byte as in original.",
+    "car_time": "Clear 38 bytes at f28. Byte ff invalidates the corresponding field; mode/hour share packet[3], AST/date format share packet[6].",
+    "car_status": "Selectors 00,10,20,30,31,40,50,51,52,60,70,80,90,a0,a1,b0,c0,d0 retain XP-specific widths and fields. a0 press edge calls GotoWin(0xba), with immediate return; no invented second UI action. c0 targets air-condition settings at 1002; d0 targets camera at ff3.",
+    "self_adaptation": "Selectors 10,20,30,31,40,50,51,60,70,80,90 write original word flags and capability fields.",
+    "driving": "Shared range at 10f8; three pages for distance (LE32/10.0), consumption (LE16 with ffff invalid marker), average speed (LE16) and duration (LE24). Selector 60 writes consumer data. Original double arithmetic retained with floating contraction disabled.",
+    "car_tip": "Clear 28 bytes at 1058, accept 1..6 entries expanded to words. Otherwise count zero; XP state byte 14c1 == 8 enables packet[7] start-stop value.",
+    "car_reports": "Clear 132 bytes at 1074, LE16 count capped at 30; expand LE16 entries to words. JNI exposes 32 entries, leaving two cleared tail entries.",
+    "consumers": "Clear 20 bytes at 1250; accept 1..3 byte entries expanded to words. JNI exposes four entries.",
+    "service": "Always set flags 12c8/c9. Selector 0 clears 66 bytes at 1264 and copies min(length-1,63) bytes only if length > 1. Selectors 10/20 days; 11/21 distance with LE16*100. Unit bits retained."
+  },
+  "jni_rules": {
+    "coverage": "Three new methods complete all four MagotenGet exports; MagotenGetBackgroundlight2 was already reconstructed.",
+    "cache": "Prefer GolfBase 25ae8c, fall back to GolfBaseXp 25ae90. Capture native pointer before callbacks; ignore InitDataClass return. Clear only original block update byte after fields.",
+    "background": "0xdf4a4: seven unsigned byte fields at ffb..1001; last field name Hjzm recovered from read-only strings.",
+    "seat": "0xdf5f8: seven unsigned byte fields at fec..ff2; last field Jrqd.",
+    "camera": "0xdf6a8: eight unsigned byte fields at ff3..ffa, including AvmMode and RadarSw. Getter returns fields the XP receiver leaves untouched, preserving prior state."
+  },
+  "validation": {
+    "native": "reports/arm-golf-base-xp-profile-differential.json",
+    "jni": "reports/arm-magoten-getters-differential.json",
+    "integration": "reports/arm-golf-base-xp-profile-integrated-differential.json",
+    "mapping": "reports/golf-base-xp-pipeline-map.json",
+    "native_comparisons": 3538944,
+    "jni_comparisons": 147456,
+    "native_scope": "73728 cases x 16 methods x three repeats. All 65536 command/argument byte combinations, 16-bit EPS/time-year/report-count inputs, selectors and lengths, 8-KiB state, 256-byte packet, bounded aliases and callbacks mutating state/input/vtable. Actual GetTickCount and Can_MuteSet; UI helper, key, clock and transmitter boundaries recorded.",
+    "jni_scope": "16384 cases x three methods x three repeats; cache presence/priority, two banks per cache, mutations and cache swaps, init 0/1/-1/2.",
+    "integration_scope": "37 mapped paths: 34 XP paths plus three GolfBase/Magoten paths; nine distinct receivers, 34 distinct readers. Factory/startup mapping statically checked. Platform/JNI/UI recording boundaries, no VM/hardware.",
+    "integration_comparisons": 909312
+  },
+  "limitations": [
+    "Finite test domains do not establish universal equivalence.",
+    "Service memcpy overlaps excluded; integration service strings remain NUL-terminated within 64 bytes.",
+    "Integration uses only selectors explicitly listed in the map; individual native tests cover all byte selectors.",
+    "Class export coverage is complete, but the complete replacement library still requires remaining profiles and final linking."
+  ]
+}

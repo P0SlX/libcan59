@@ -1,0 +1,16 @@
+[
+  {
+    "addr": "0xc8ca8",
+    "name": "Sleep",
+    "symbols": [
+      "_Z5Sleepi"
+    ],
+    "source": "abi/runtime_sleep.cpp",
+    "return": "unsigned int",
+    "types": [
+      "int"
+    ],
+    "evidence": "evidence/source-sender-return-callees.asm",
+    "semantics": "Multiply milliseconds by 1000 modulo 2^32 and return the raw usleep R0 result."
+  }
+]

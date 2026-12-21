@@ -1,0 +1,47 @@
+[
+  {
+    "index": "262",
+    "table_vma": "0x253c4c",
+    "name": "BZMemTabSet",
+    "signature": "(Lcom/lgb/canmodule/CanDataInfo$C4LMemTab;I)V",
+    "pointer": "0xdabd5",
+    "addr": "0xdabd4",
+    "thumb": "True",
+    "symbols": [
+      "BZMemTabSet"
+    ],
+    "return": "void",
+    "arguments": [
+      {
+        "type": "void*",
+        "jni_type": "jobject",
+        "name": "arg0",
+        "signature": "Lcom/lgb/canmodule/CanDataInfo$C4LMemTab;"
+      },
+      {
+        "type": "int",
+        "jni_type": "jint",
+        "name": "arg1",
+        "signature": "I"
+      }
+    ],
+    "source": "abi/bz_memory_jni.cpp",
+    "returncode": 0,
+    "error": null,
+    "output": "evidence/typed-bz-memory-jni/dabd4.c",
+    "assertions": "evidence/typed-bz-memory-jni/batch.assertions",
+    "assertions_sha256": "1b704cffc8e4ae636ac5eb68954c3829c997616683dfd61463942c0b7fed8fd0",
+    "output_sha256": "35d351725766c5039673d83c21990d279e2809cb080e025098789ec596c5c35e",
+    "json_output": "evidence/typed-bz-memory-jni/batch.json",
+    "json_sha256": "0d969610812810bea8beab8848462db91338d7b55747aa536d0014f8beb2e004",
+    "evidence": "evidence/bz-memory-jni.asm",
+    "caches": [
+      "0x25af04"
+    ],
+    "assembly_corrections": [
+      "Merge decompiler locals into the actual 52-byte C4LMemTab: flags at +8, arrays at +12 and +32.",
+      "Retain ignored jint argument from JNI registration.",
+      "Reload native cache after all Java field reads; call reconstructed SetC4LMemTable."
+    ]
+  }
+]

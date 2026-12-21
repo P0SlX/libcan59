@@ -1,0 +1,24 @@
+{
+  "functions": 303,
+  "trials_per_function": 32768,
+  "comparisons": 9928704,
+  "recording_dependencies": 312,
+  "reference_call_sites": 1015,
+  "returncode": 0,
+  "stdout": "PASS: climate decoders, full objects, mutable payloads, retained caches, formatting and ordered dependencies match original ARM\n",
+  "stderr": "",
+  "scope": "All 256 byte values in four payload matrices (varying bytes, uniform bytes, walking byte with boundary values, alternating bytes), 16 subtype/length/state configurations and two successive calls per case. Compare non-void return values, full allocated object plus guards, input mutations (Cadillac cache length constrained to 0..8 bytes), eight bytes of process-wide cache state, ordered dependency calls and typed arguments, copied strings and exact integer formatting arguments. Recording doubles can mutate the input and object. A bounded seven-byte marker models sprintf output; decimal formatting itself is outside this test. Original call sites are patched; original decoder instructions execute unchanged.",
+  "source_sha256": {
+    "../libcan59.so": "2b2b7f57833299ce909706a4e23549bcfe0f1d106ef3204243a0fc4098e45a84",
+    "../reverse-engineering/recovered/index.json": "7852b78f9e76af7d9d7b2dcdf6b82eb92a8d782e9da8106342f30c7caeda02ac",
+    "../reverse-engineering/scripts/inventory.py": "3e0d6f0f5af8b921d15ee902aed0e13ceb7c4ff3965ee3f6407729552b6c0240",
+    "abi/climate_decoders.cpp": "8f3d0b5b8f5c2e5736ce3d701e9a8d106f075fd39930c39cc4d3daafd8583eb1",
+    "include/can59/abi/ClimateDecoders.hpp": "09245e2321d2051ddc25e726395283147bbea5da07cba5e2c3500252e8068cd2",
+    "reports/climate-decoders.json": "c08c7bec601bf37aca4c572b78d8ebd842e536fd1578e8c01e6037e67654b75b",
+    "reports/climate-dependencies.json": "88b367362ba3aa5a946aece1f417ebf6ec67cd49554729b3cf139499e6d58fab",
+    "tests/support/legacy_symbols.hpp": "122fbb4a0acb8908e20ddf59b02134c6052b84bb9962091f1faf5e5e34926f76",
+    "tools/test_climate_arm.py": "abb52e041c31f5171e666c05c6f8de5343d06504e39234d639e554c75ae33b0a",
+    "tools/test_provenance.py": "a3f50e9681685ddcbec00b70afe27d0838b5a59346caf37f287c621e5e9a9ebb",
+    "tools/toolchain.py": "ea525fa4ab4b06c3fc3c2c41c3f3ca70de20e403104288cc658a43c309c50120"
+  }
+}

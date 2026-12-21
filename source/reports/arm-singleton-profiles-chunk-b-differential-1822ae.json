@@ -1,0 +1,24 @@
+{
+  "executed_test": "tools/test_singleton_profiles_chunk_b_arm.py",
+  "functions": 14,
+  "selected_functions": 1,
+  "shard_count": 1,
+  "shard_index": 0,
+  "trials_per_function": 65536,
+  "start_case": 0,
+  "debug_address": "0x1822ae",
+  "repeats": 3,
+  "comparisons": 196608,
+  "returncode": 0,
+  "stdout": "PASS: 14 chunk B profile exports match original ARM\n",
+  "stderr": "",
+  "source_sha256": {
+    "../libcan59.so": "2b2b7f57833299ce909706a4e23549bcfe0f1d106ef3204243a0fc4098e45a84",
+    "abi/singleton_profiles_chunk_b.cpp": "2248429e47ce10adbf689b9feeeff33ed85472b3150db34060079499e31d8b92",
+    "include/can59/abi/SingletonProfilesChunkB.hpp": "c2963370ad3ca14e4f98985468aab66453d685be12f881bbf5ec4ed05beaf7c6",
+    "reports/singleton-profiles-chunk-b.json": "99665adaa04fd8034490dda843a578b090499dab6421e64d52cfcd17515d2149",
+    "tools/test_provenance.py": "11814632b36ac473f88b420ebc68b8001ea2bad6f3deed9bd62da6f62c9495cd",
+    "tools/test_singleton_profiles_chunk_b_arm.py": "ac6012eb16ba5a9fe8ff00c6b9c2381d1ccd162f680a238e570de71644d8792c"
+  },
+  "scope": "14 isolated chunk B exports; compares full objects and packets, pointer aliasing, virtual sends, external call order and persistent global behavior."
+}

@@ -1,0 +1,553 @@
+{
+  "functions": 69,
+  "source": "abi/pan_keys.cpp",
+  "header": "include/can59/abi/PanKeys.hpp",
+  "assembly": "evidence/pan-keys.asm",
+  "interface_counts": {
+    "two_unsigned_bytes": 40,
+    "unsigned_key_signed_event": 1,
+    "pointer_to_two_unsigned_bytes": 28
+  },
+  "data": {
+    "word_globals": 50,
+    "word_global_bytes": 200,
+    "initial_values": "All zero in the original BSS",
+    "word_width_evidence": "reports/pan-keys-global-widths.json",
+    "int32_key_tables": 33,
+    "byte_validity_tables": 1,
+    "tables": [
+      {
+        "addr": "0x241a48",
+        "elements": 54,
+        "element_type": "int32_t",
+        "original_bytes_sha256": "db8f60e5a4f77c4df3427bb1308e8980b3fa964424852beaffa3dd06a9863708",
+        "references": [
+          {
+            "function": "0x128430",
+            "guard_and_access": "    if (0x36 <= v1) // branch-flip\n      param1_00 = 0;\n    else {\n      param1_00 = *(int4 *)(v1 * 4 + 0x241a48);\n    }"
+          }
+        ]
+      },
+      {
+        "addr": "0x241c68",
+        "elements": 4,
+        "element_type": "int32_t",
+        "original_bytes_sha256": "721a1666f8396080f14b2a3206ccb8bb1ff36d3d966b23b21ade45c9fb3bea39",
+        "references": [
+          {
+            "function": "0x12cc0c",
+            "guard_and_access": "  \n  v1 = param1 - 0x10;\n  if (v1 <= 3) {\n    param1_00 = *(int4 *)((uint4)v1 * 4 + 0x241c68);\n    if (!param2)"
+          }
+        ]
+      },
+      {
+        "addr": "0x241fe4",
+        "elements": 16,
+        "element_type": "int32_t",
+        "original_bytes_sha256": "0305b3302fecb71b9a8e4372c930a824cdef26cf5f64dffd4bb9b9408e1ff94a",
+        "references": [
+          {
+            "function": "0x13c9fc",
+            "guard_and_access": "  \n  param1_00 = 0;\n  v1 = (uint1)(param1 - 0x21);\n  if ((0x10 <= v1) || (param1_00 = *(int4 *)(v1 * 4 + 0x241fe4), !*(char *)(v1 + 0x242024))) {\n    if (param2 != 1)"
+          }
+        ]
+      },
+      {
+        "addr": "0x242314",
+        "elements": 54,
+        "element_type": "int32_t",
+        "original_bytes_sha256": "db8f60e5a4f77c4df3427bb1308e8980b3fa964424852beaffa3dd06a9863708",
+        "references": [
+          {
+            "function": "0x151a4c",
+            "guard_and_access": "    if (0x36 <= v1) // branch-flip\n      param1_00 = 0;\n    else {\n      param1_00 = *(int4 *)(v1 * 4 + 0x242314);\n    }"
+          }
+        ]
+      },
+      {
+        "addr": "0x242490",
+        "elements": 4,
+        "element_type": "int32_t",
+        "original_bytes_sha256": "27f5a08afca5b5656fa76fb53c982a30004c069e7eae6c99917c374161d9d6b8",
+        "references": [
+          {
+            "function": "0x1533ec",
+            "guard_and_access": "  \n  v1 = param1 - 0x10;\n  if (v1 <= 3) {\n    param1_00 = *(int4 *)((uint4)v1 * 4 + 0x242490);\n    if (!param2)"
+          }
+        ]
+      },
+      {
+        "addr": "0x242ac4",
+        "elements": 99,
+        "element_type": "int32_t",
+        "original_bytes_sha256": "8aefed96de8fdc5571b382d9c259330cf984a04016fa39b17c56fafe33883497",
+        "references": [
+          {
+            "function": "0x16f568",
+            "guard_and_access": "  param1_00 = 0;\n  v1 = (uint4)*param1 - 1 & 0xff;\n  if (v1 <= 0x62)\n    param1_00 = *(int4 *)(v1 * 4 + 0x242ac4);\n  v1 = param1[1];"
+          }
+        ]
+      },
+      {
+        "addr": "0x242c58",
+        "elements": 97,
+        "element_type": "int32_t",
+        "original_bytes_sha256": "f12a74fec83a67fc1e87ed83637a97a0a29c7ea18bce1d1274e6460383bbba6b",
+        "references": [
+          {
+            "function": "0x16fd00",
+            "guard_and_access": "  param1_00 = 0;\n  v2 = v1 - 1 & 0xff;\n  if (v2 <= 0x60)\n    param1_00 = *(int4 *)(v2 * 4 + 0x242c58);\n  if (dat_25bd58 == v1)"
+          }
+        ]
+      },
+      {
+        "addr": "0x242f30",
+        "elements": 75,
+        "element_type": "int32_t",
+        "original_bytes_sha256": "905f9db2afb9ca5c36a8f3bab469fbb9ca1ff64d611c55241a810a0020657006",
+        "references": [
+          {
+            "function": "0x1788bc",
+            "guard_and_access": "  if (0x4b <= param1) // branch-flip\n    param1_00 = 0;\n  else {\n    param1_00 = *(int4 *)((uint4)param1 * 4 + 0x242f30);\n  }"
+          }
+        ]
+      },
+      {
+        "addr": "0x243178",
+        "elements": 101,
+        "element_type": "int32_t",
+        "original_bytes_sha256": "aabfbdfbaafb58e3f0871586c40a05b66658326b074a4957727026376bc115af",
+        "references": [
+          {
+            "function": "0x17a6d4",
+            "guard_and_access": "  param1_00 = 0;\n  v1 = (uint4)*param1 - 1 & 0xff;\n  if (v1 <= 100)\n    param1_00 = *(int4 *)(v1 * 4 + 0x243178);\n  v1 = param1[1];"
+          }
+        ]
+      },
+      {
+        "addr": "0x243320",
+        "elements": 26,
+        "element_type": "int32_t",
+        "original_bytes_sha256": "1f38eed82bcd1f6677f49b21f789acad52af071381b215bf4fd47820a36797e0",
+        "references": [
+          {
+            "function": "0x17c49c",
+            "guard_and_access": "  if (0x1a <= param1) // branch-flip\n    param1_00 = 0;\n  else {\n    param1_00 = *(int4 *)((uint4)param1 * 4 + 0x243320);\n  }"
+          }
+        ]
+      },
+      {
+        "addr": "0x243414",
+        "elements": 63,
+        "element_type": "int32_t",
+        "original_bytes_sha256": "3165119baa90097e7e9f2dd9f2140a8c54e3cc04133a401704bf06639e7ed50a",
+        "references": [
+          {
+            "function": "0x180cc8",
+            "guard_and_access": "  if (0x3f <= param1) // branch-flip\n    param1_00 = 0;\n  else {\n    param1_00 = *(int4 *)((uint4)param1 * 4 + 0x243414);\n  }"
+          }
+        ]
+      },
+      {
+        "addr": "0x243510",
+        "elements": 99,
+        "element_type": "int32_t",
+        "original_bytes_sha256": "8aefed96de8fdc5571b382d9c259330cf984a04016fa39b17c56fafe33883497",
+        "references": [
+          {
+            "function": "0x182958",
+            "guard_and_access": "  param1_00 = 0;\n  v1 = (uint4)*param1 - 1 & 0xff;\n  if (v1 <= 0x62)\n    param1_00 = *(int4 *)(v1 * 4 + 0x243510);\n  v1 = param1[1];"
+          }
+        ]
+      },
+      {
+        "addr": "0x2436f4",
+        "elements": 79,
+        "element_type": "int32_t",
+        "original_bytes_sha256": "67dec4390ed1dfa44d7f1c3be52535d914fd9934ccd0464494df3d9adc9d1948",
+        "references": [
+          {
+            "function": "0x183368",
+            "guard_and_access": "  if (0x4f <= param1) // branch-flip\n    param1_00 = 0;\n  else {\n    param1_00 = *(int4 *)((uint4)param1 * 4 + 0x2436f4);\n  }"
+          }
+        ]
+      },
+      {
+        "addr": "0x2438c4",
+        "elements": 70,
+        "element_type": "int32_t",
+        "original_bytes_sha256": "bccd7ea986388ffeb57a745463d60f7bdfdf81199ef8fad920faf105d9fa3bd9",
+        "references": [
+          {
+            "function": "0x1844f0",
+            "guard_and_access": "  param1_00 = 0;\n  v1 = (uint4)*param1 - 1 & 0xff;\n  if (v1 <= 0x45)\n    param1_00 = *(int4 *)(v1 * 4 + 0x2438c4);\n  v1 = param1[1];"
+          }
+        ]
+      },
+      {
+        "addr": "0x243ad8",
+        "elements": 97,
+        "element_type": "int32_t",
+        "original_bytes_sha256": "2bca980217042580797d709ad4b45d6709bd96166e9bf97c95359bbaad5ce35e",
+        "references": [
+          {
+            "function": "0x1865fc",
+            "guard_and_access": "  param1_00 = 0;\n  v1 = (uint4)*param1 - 1 & 0xff;\n  if (v1 <= 0x60)\n    param1_00 = *(int4 *)(v1 * 4 + 0x243ad8);\n  v1 = param1[1];"
+          }
+        ]
+      },
+      {
+        "addr": "0x243c90",
+        "elements": 97,
+        "element_type": "int32_t",
+        "original_bytes_sha256": "08edc90e467dc6f42c568b31ed238c580bf77898e8dd516bcae35a5ee42cc344",
+        "references": [
+          {
+            "function": "0x187404",
+            "guard_and_access": "  param1_00 = 0;\n  v1 = (uint4)*param1 - 1 & 0xff;\n  if (v1 <= 0x60)\n    param1_00 = *(int4 *)(v1 * 4 + 0x243c90);\n  v1 = param1[1];"
+          }
+        ]
+      },
+      {
+        "addr": "0x243e4c",
+        "elements": 47,
+        "element_type": "int32_t",
+        "original_bytes_sha256": "31ab5afe3ebeb47e54bdcfa55b0df26b354964a0e8ae637b6bd258d0a19bff77",
+        "references": [
+          {
+            "function": "0x18a52c",
+            "guard_and_access": "  param1_00 = 0;\n  v1 = (uint4)*param1 - 1 & 0xff;\n  if (v1 <= 0x2e)\n    param1_00 = *(int4 *)(v1 * 4 + 0x243e4c);\n  v1 = param1[1];"
+          }
+        ]
+      },
+      {
+        "addr": "0x243f90",
+        "elements": 97,
+        "element_type": "int32_t",
+        "original_bytes_sha256": "82f8f07a365f9f5defaee14d615a0c24c2d3397c0e12882b79dd702546b7fc85",
+        "references": [
+          {
+            "function": "0x18c798",
+            "guard_and_access": "  param1_00 = 0;\n  v1 = (uint4)*param1 - 1 & 0xff;\n  if (v1 <= 0x60)\n    param1_00 = *(int4 *)(v1 * 4 + 0x243f90);\n  v1 = param1[1];"
+          }
+        ]
+      },
+      {
+        "addr": "0x244238",
+        "elements": 62,
+        "element_type": "int32_t",
+        "original_bytes_sha256": "db65a00ed9ea883c3c1705e6ab335d5d227349ec4fb87c642685ca8928caff8a",
+        "references": [
+          {
+            "function": "0x18e3c0",
+            "guard_and_access": "  param1_00 = 0;\n  v1 = (uint4)*param1 - 1 & 0xff;\n  if (v1 <= 0x3d)\n    param1_00 = *(int4 *)(v1 * 4 + 0x244238);\n  v1 = param1[1];"
+          }
+        ]
+      },
+      {
+        "addr": "0x2443e8",
+        "elements": 13,
+        "element_type": "int32_t",
+        "original_bytes_sha256": "2f938091eff8b3d3b2c4c765fb5f250c9b96946835682067721a5c868b8a1395",
+        "references": [
+          {
+            "function": "0x18f6d0",
+            "guard_and_access": "  if (0xd <= v1) // branch-flip\n    v2 = 0;\n  else {\n    v2 = *(int4 *)(v1 * 4 + 0x2443e8);\n  }"
+          }
+        ]
+      },
+      {
+        "addr": "0x2444a0",
+        "elements": 64,
+        "element_type": "int32_t",
+        "original_bytes_sha256": "975ddd75d3c17a1cf3a8f58f23b5f79fcc6c380e4dc12c03d03a9270e19e52c4",
+        "references": [
+          {
+            "function": "0x18ff6c",
+            "guard_and_access": "  uint4 v2; // r2\n  \n  v2 = param2;\n  if ((((dat_25be9c != v2) && (dat_25be9c = v2, v2 == 1)) && (v1 = (uint4)param1 - 1 & 0xff, v1 <= 0x3f)) && (param1_00 = *(int4 *)(v1 * 4 + 0x2444a0), param1_00)) {\n    _ZN4CCan15HandleKeyDirectEi(self,param1_00); // tail-call"
+          }
+        ]
+      },
+      {
+        "addr": "0x244bb8",
+        "elements": 57,
+        "element_type": "int32_t",
+        "original_bytes_sha256": "ce41c11971982e3ae651387bb84f731b2ea9641a425c291e7e9db994c4ebb6c2",
+        "references": [
+          {
+            "function": "0x1a3778",
+            "guard_and_access": "  if (0x39 <= param1) // branch-flip\n    param1_00 = 0;\n  else {\n    param1_00 = *(int4 *)((uint4)param1 * 4 + 0x244bb8);\n  }"
+          }
+        ]
+      },
+      {
+        "addr": "0x244d08",
+        "elements": 69,
+        "element_type": "int32_t",
+        "original_bytes_sha256": "c53e702d062b068d65baa58e6f39fd0b47bfa66eb1c07416d2abd366cfffdc69",
+        "references": [
+          {
+            "function": "0x1a7330",
+            "guard_and_access": "  param1_00 = 0;\n  v1 = (uint4)*param1 - 2 & 0xff;\n  if (v1 <= 0x44)\n    param1_00 = *(int4 *)(v1 * 4 + 0x244d08);\n  v1 = param1[1];"
+          }
+        ]
+      },
+      {
+        "addr": "0x244ea8",
+        "elements": 34,
+        "element_type": "int32_t",
+        "original_bytes_sha256": "3d9174ec7214190fed7f0b98922fa486e66500b54077248257f6c550bccd5103",
+        "references": [
+          {
+            "function": "0x1a7eac",
+            "guard_and_access": "  param1_00 = 0;\n  v1 = (uint4)*param1 - 0x25 & 0xff;\n  if (v1 <= 0x21)\n    param1_00 = *(int4 *)(v1 * 4 + 0x244ea8);\n  v1 = param1[1];"
+          }
+        ]
+      },
+      {
+        "addr": "0x244fc8",
+        "elements": 70,
+        "element_type": "int32_t",
+        "original_bytes_sha256": "12b3867b151989c46b7e6e5fa13158a691ff4e9f28e9a2605b2e449eaada0012",
+        "references": [
+          {
+            "function": "0x1ae4dc",
+            "guard_and_access": "  param1_00 = 0;\n  v1 = (uint4)*param1 - 1 & 0xff;\n  if (v1 <= 0x45)\n    param1_00 = *(int4 *)(v1 * 4 + 0x244fc8);\n  v1 = param1[1];"
+          }
+        ]
+      },
+      {
+        "addr": "0x245194",
+        "elements": 84,
+        "element_type": "int32_t",
+        "original_bytes_sha256": "5a8d1cce6c93d58ba70d6b33dd10bbdc1fa6fe4472698f90e8a9f83217ebbfb5",
+        "references": [
+          {
+            "function": "0x1b5804",
+            "guard_and_access": "  param1_00 = 0;\n  v1 = (uint4)*param1 - 1 & 0xff;\n  if (v1 <= 0x53)\n    param1_00 = *(int4 *)(v1 * 4 + 0x245194);\n  v1 = param1[1];"
+          }
+        ]
+      },
+      {
+        "addr": "0x245384",
+        "elements": 66,
+        "element_type": "int32_t",
+        "original_bytes_sha256": "6877161c19bb1c3e424aae38fece84d9f62944e5ff947545864af999e1287407",
+        "references": [
+          {
+            "function": "0x1b9998",
+            "guard_and_access": "  int4 param1_00; // r1\n  uint4 v1; // r1\n  \n  if (((param2 == 1) && (v1 = (uint4)param1 - 1 & 0xff, v1 <= 0x41)) && (param1_00 = *(int4 *)(v1 * 4 + 0x245384), param1_00)) {\n    _ZN4CCan15HandleKeyDirectEi(self,param1_00); // tail-call"
+          }
+        ]
+      },
+      {
+        "addr": "0x2456d0",
+        "elements": 98,
+        "element_type": "int32_t",
+        "original_bytes_sha256": "528639af8395aa5cc282f482146756442ec435c66d2d7c430f18b48fde61b16e",
+        "references": [
+          {
+            "function": "0x1c4710",
+            "guard_and_access": "  if (0x62 <= param1) // branch-flip\n    param1_00 = 0;\n  else {\n    param1_00 = *(int4 *)((uint4)param1 * 4 + 0x2456d0);\n  }"
+          }
+        ]
+      },
+      {
+        "addr": "0x2458c8",
+        "elements": 70,
+        "element_type": "int32_t",
+        "original_bytes_sha256": "8e9572c1b464d162adef9eee95a9e407d2bafbb9dbba4a5cb9d8422834da6698",
+        "references": [
+          {
+            "function": "0x1c67a8",
+            "guard_and_access": "  param1_00 = 0;\n  v1 = (uint4)*param1 - 1 & 0xff;\n  if (v1 <= 0x45)\n    param1_00 = *(int4 *)(v1 * 4 + 0x2458c8);\n  v1 = param1[1];"
+          }
+        ]
+      },
+      {
+        "addr": "0x245bcc",
+        "elements": 64,
+        "element_type": "int32_t",
+        "original_bytes_sha256": "2e8adb1e22dfe498c5e07cb936ae3adfb68aaf54eee2243903a0938a15974902",
+        "references": [
+          {
+            "function": "0x1cc6f8",
+            "guard_and_access": "  uint4 v2; // r2\n  \n  v2 = param2;\n  if ((((dat_25c030 != v2) && (dat_25c030 = v2, v2 == 1)) && (v1 = (uint4)param1 - 1 & 0xff, v1 <= 0x3f)) && (param1_00 = *(int4 *)(v1 * 4 + 0x245bcc), param1_00)) {\n    _ZN4CCan15HandleKeyDirectEi(self,param1_00); // tail-call"
+          }
+        ]
+      },
+      {
+        "addr": "0x245fa4",
+        "elements": 99,
+        "element_type": "int32_t",
+        "original_bytes_sha256": "57fcdbfa20583071be8e101d78ffd084c51a0a4687ae3e0dc868a19503bba993",
+        "references": [
+          {
+            "function": "0x1e4cac",
+            "guard_and_access": "  uint4 v2; // r2\n  \n  v2 = param2;\n  if ((((dat_25c0cc != v2) && (dat_25c0cc = v2, v2 == 1)) && (v1 = (uint4)param1 - 1 & 0xff, v1 <= 0x62)) && (param1_00 = *(int4 *)(v1 * 4 + 0x245fa4), param1_00)) {\n    _ZN4CCan15HandleKeyDirectEi(self,param1_00); // tail-call"
+          }
+        ]
+      },
+      {
+        "addr": "0x2461f8",
+        "elements": 99,
+        "element_type": "int32_t",
+        "original_bytes_sha256": "8aefed96de8fdc5571b382d9c259330cf984a04016fa39b17c56fafe33883497",
+        "references": [
+          {
+            "function": "0x1f43dc",
+            "guard_and_access": "  param1_00 = 0;\n  v1 = (uint4)*param1 - 1 & 0xff;\n  if (v1 <= 0x62)\n    param1_00 = *(int4 *)(v1 * 4 + 0x2461f8);\n  v1 = param1[1];"
+          }
+        ]
+      },
+      {
+        "addr": "0x2463a0",
+        "elements": 99,
+        "element_type": "int32_t",
+        "original_bytes_sha256": "ddb31c91e16f3d9c8d37dd5f7493c4d0264593055afab47379f70ed8854b6ac6",
+        "references": [
+          {
+            "function": "0x1f88e0",
+            "guard_and_access": "  param1_00 = 0;\n  v1 = (uint4)*param1 - 1 & 0xff;\n  if (v1 <= 0x62)\n    param1_00 = *(int4 *)(v1 * 4 + 0x2463a0);\n  v1 = param1[1];"
+          }
+        ]
+      },
+      {
+        "addr": "0x242024",
+        "elements": 16,
+        "element_type": "uint8_t",
+        "original_bytes_sha256": "c2ca1d0ce6af9b7f843bb94dbb85f8aba8d292b81403ea65614edd0d675f1768",
+        "references": [
+          {
+            "function": "0x13c9fc",
+            "guard_and_access": "  \n  param1_00 = 0;\n  v1 = (uint1)(param1 - 0x21);\n  if ((0x10 <= v1) || (param1_00 = *(int4 *)(v1 * 4 + 0x241fe4), !*(char *)(v1 + 0x242024))) {\n    if (param2 != 1)"
+          }
+        ]
+      }
+    ]
+  },
+  "kuna_corrections": [
+    {
+      "addr": "0x17fd08",
+      "global": "0x25bdc4",
+      "event_store_instruction": "0x17fd56",
+      "mapping": {
+        "0x1": "0x10014",
+        "0x2": "0x10043",
+        "0x3": "0x10044",
+        "0x9": "0x10000",
+        "0x33": "0x10034",
+        "0x45": "0x10001",
+        "0x46": "0x10002"
+      },
+      "reason": "Original CMP/IT selects a translated key in R1 while preserving flags. Kuna switch lifting incorrectly compares a translated R1 as an input key. Restore the original selection and cache update before dispatch."
+    },
+    {
+      "addr": "0x18045c",
+      "global": "0x25bdd0",
+      "event_store_instruction": "0x1804a2",
+      "mapping": {
+        "0x1": "0x10014",
+        "0x9": "0x10000",
+        "0x2b": "0x10047",
+        "0x2d": "0x10057",
+        "0x45": "0x10001",
+        "0x46": "0x10002"
+      },
+      "reason": "Original CMP/IT selects a translated key in R1 while preserving flags. Kuna switch lifting incorrectly compares a translated R1 as an input key. Restore the original selection and cache update before dispatch."
+    },
+    {
+      "addr": "0x1817e0",
+      "global": "0x25bde0",
+      "event_store_instruction": "0x18181c",
+      "mapping": {
+        "0x1": "0x10012",
+        "0x6": "0x10023",
+        "0x9": "0x10000",
+        "0x31": "0x10039",
+        "0x32": "0x10005"
+      },
+      "reason": "Original CMP/IT selects a translated key in R1 while preserving flags. Kuna switch lifting incorrectly compares a translated R1 as an input key. Restore the original selection and cache update before dispatch."
+    },
+    {
+      "addr": "0x1885d4",
+      "global": "0x25be2c",
+      "event_store_instruction": "0x188610",
+      "mapping": {
+        "0x1": "0x10012",
+        "0x6": "0x10023",
+        "0x9": "0x10000",
+        "0x31": "0x10039",
+        "0x32": "0x10005"
+      },
+      "reason": "Original CMP/IT selects a translated key in R1 while preserving flags. Kuna switch lifting incorrectly compares a translated R1 as an input key. Restore the original selection and cache update before dispatch."
+    },
+    {
+      "addr": "0x19b9e8",
+      "global": "0x25bee8",
+      "event_store_instruction": "0x19ba36",
+      "mapping": {
+        "0x1": "0x10014",
+        "0x2": "0x10043",
+        "0x3": "0x10044",
+        "0x9": "0x10000",
+        "0x33": "0x10034",
+        "0x45": "0x10001",
+        "0x46": "0x10002"
+      },
+      "reason": "Original CMP/IT selects a translated key in R1 while preserving flags. Kuna switch lifting incorrectly compares a translated R1 as an input key. Restore the original selection and cache update before dispatch."
+    },
+    {
+      "addr": "0x1a9470",
+      "global": "0x25bf44",
+      "event_store_instruction": "0x1a94d4",
+      "mapping": {
+        "0x1": "0x10014",
+        "0x2": "0x10043",
+        "0x3": "0x10044",
+        "0x2b": "0x10047",
+        "0x2d": "0x10057",
+        "0x45": "0x10001",
+        "0x46": "0x10002",
+        "0x5f": "0x1001b",
+        "0x60": "0x1004c"
+      },
+      "reason": "Original CMP/IT selects a translated key in R1 while preserving flags. Kuna switch lifting incorrectly compares a translated R1 as an input key. Restore the original selection and cache update before dispatch."
+    },
+    {
+      "addr": "0x1c07ac",
+      "global": "0x25bfbc",
+      "event_store_instruction": "0x1c07f6",
+      "mapping": {
+        "0x1": "0x10014",
+        "0x20": "0x1001b",
+        "0x24": "0x10055",
+        "0x2f": "0x10047",
+        "0x30": "0x10003",
+        "0x39": "0x10039",
+        "0x42": "0x1001c"
+      },
+      "reason": "Original CMP/IT selects a translated key in R1 while preserving flags. Kuna switch lifting incorrectly compares a translated R1 as an input key. Restore the original selection and cache update before dispatch."
+    }
+  ],
+  "special_cases": [
+    {
+      "addr": "0x1a9470",
+      "behavior": "Translated key 0x1004c (input 0x60) dispatches GotoWin(0xd1), not HandleKeyDirect; cache is written first."
+    },
+    {
+      "addr": "0x17475a",
+      "behavior": "PSA preserves its signed input ABI, dispatches by subtype to 14 named handlers, and truncates the event to unsigned byte (UXTB) before every tail call."
+    },
+    {
+      "addr": "0x1ea204",
+      "behavior": "NissanBy returns 1 for press event 1, including unknown keys, and returns 0 after passing other events through DealVolKey."
+    },
+    {
+      "addr": "0x18f6d0",
+      "behavior": "HmV70 incoming second byte is loaded unsigned at 18f702, but the previous object byte at offset 0xf21 is sign-extended by LDRSB at 18f704. Preserve the asymmetric comparison, optional second key emission and final byte store."
+    }
+  ],
+  "component_validation": "reports/arm-pan-keys-differential.json",
+  "scope": "Functional source reconstruction preserves original mangled symbols, byte/pointer arguments, original cache widths and byte-exact lookup arrays. The differential test replaces 32 callees with recording doubles; those dependencies are not implicitly treated as reconstructed by this module."
+}

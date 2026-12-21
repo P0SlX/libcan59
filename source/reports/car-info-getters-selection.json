@@ -1,0 +1,22 @@
+[
+  {
+    "index": "499",
+    "table_vma": "0x254768",
+    "name": "GetCarInfo",
+    "signature": "(Lcom/lgb/canmodule/CanDataInfo$CAN_Msg;)V",
+    "pointer": "0xe4a99",
+    "addr": "0xe4a98",
+    "thumb": "True",
+    "symbols": "GetCarInfo"
+  },
+  {
+    "index": "500",
+    "table_vma": "0x254774",
+    "name": "GetCarInfoAidl",
+    "signature": "(Lcom/lgb/canmodule/CanDataInfo$CAN_Msg;)V",
+    "pointer": "0xe4fa9",
+    "addr": "0xe4fa8",
+    "thumb": "True",
+    "symbols": "GetCarInfoAidl"
+  }
+]

@@ -1,0 +1,3983 @@
+[
+  {
+    "addr": "0xca198",
+    "name": "CCanVolkswagen::SendCompass",
+    "symbols": [
+      "_ZN14CCanVolkswagen11SendCompassEv"
+    ],
+    "dependencies": {
+      "_Z12GetTickCountv": {
+        "addr": "0xc8034",
+        "name": "GetTickCount()",
+        "symbol": "_Z12GetTickCountv",
+        "types": [],
+        "return": "unsigned int",
+        "member": false,
+        "inferred_kuna_return": "int4"
+      },
+      "_Z15Can_GetNaviInfoR12Can_NaviInfo": {
+        "addr": "0xc8904",
+        "name": "Can_GetNaviInfo(Can_NaviInfo&)",
+        "symbol": "_Z15Can_GetNaviInfoR12Can_NaviInfo",
+        "types": [
+          "void*"
+        ],
+        "return": "unsigned int",
+        "member": false,
+        "inferred_kuna_return": "unsigned int"
+      }
+    },
+    "types": [
+      "void*"
+    ],
+    "return": "unsigned int",
+    "source": "abi/host_compass.cpp",
+    "output": "evidence/typed-host-compass/ca198.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-host-compass/batch.assertions",
+    "assertions_sha256": "e8e96d23eaae2e3dc6ea70f33a03bb5c718a5dd8d447b9f9790fad1473a08c46",
+    "output_sha256": "4c906ad464e50f6bf1a7f41e3b88f16e03db6f9c9bc3489e8ba2520ec27abc34",
+    "json_output": "evidence/typed-host-compass/batch.json",
+    "json_sha256": "a7142ea701a55e7512654a05893aedc8fc02df4e8275404e749c10ddf6b7d514"
+  },
+  {
+    "addr": "0x11d454",
+    "name": "CCanGolfBase::SendHostInfo",
+    "symbols": [
+      "_ZN12CCanGolfBase12SendHostInfoEv"
+    ],
+    "dependencies": {
+      "_Z10Can_GetVolv": {
+        "addr": "0xc8b14",
+        "name": "Can_GetVol()",
+        "symbol": "_Z10Can_GetVolv",
+        "types": [],
+        "return": "unsigned int",
+        "member": false,
+        "inferred_kuna_return": "unsigned int"
+      },
+      "_Z12GetTickCountv": {
+        "addr": "0xc8034",
+        "name": "GetTickCount()",
+        "symbol": "_Z12GetTickCountv",
+        "types": [],
+        "return": "unsigned int",
+        "member": false,
+        "inferred_kuna_return": "int4"
+      },
+      "_Z13Can_GetUIModev": {
+        "addr": "0xc8b08",
+        "name": "Can_GetUIMode()",
+        "symbol": "_Z13Can_GetUIModev",
+        "types": [],
+        "return": "unsigned int",
+        "member": false,
+        "inferred_kuna_return": "unsigned int"
+      },
+      "_Z13Gan_IsVolMutev": {
+        "addr": "0xc8b2c",
+        "name": "Gan_IsVolMute()",
+        "symbol": "_Z13Gan_IsVolMutev",
+        "types": [],
+        "return": "unsigned int",
+        "member": false,
+        "inferred_kuna_return": "unsigned int"
+      },
+      "_Z5Sleepi": {
+        "addr": "0xc8ca8",
+        "name": "Sleep(int)",
+        "symbol": "_Z5Sleepi",
+        "types": [
+          "int"
+        ],
+        "return": "unsigned int",
+        "member": false,
+        "inferred_kuna_return": "cxa_finalize(void)"
+      },
+      "_ZN4CCan12GetMediaInfoEv": {
+        "addr": "0xc4fbe",
+        "name": "CCan::GetMediaInfo()",
+        "symbol": "_ZN4CCan12GetMediaInfoEv",
+        "types": [
+          "void*"
+        ],
+        "return": "unsigned int",
+        "member": true,
+        "inferred_kuna_return": "unsigned int"
+      },
+      "_ZN4CCan12GetRadioInfoEv": {
+        "addr": "0xc4fb4",
+        "name": "CCan::GetRadioInfo()",
+        "symbol": "_ZN4CCan12GetRadioInfoEv",
+        "types": [
+          "void*"
+        ],
+        "return": "void",
+        "member": true,
+        "inferred_kuna_return": "void"
+      },
+      "_ZN4CCan9GetBtInfoEv": {
+        "addr": "0xc4f9c",
+        "name": "CCan::GetBtInfo()",
+        "symbol": "_ZN4CCan9GetBtInfoEv",
+        "types": [
+          "void*"
+        ],
+        "return": "unsigned int",
+        "member": true,
+        "inferred_kuna_return": "unsigned int"
+      },
+      "_ZNK4CCan13GetCanSubTypeEv": {
+        "addr": "0xc48ca",
+        "name": "CCan::GetCanSubType() const",
+        "symbol": "_ZNK4CCan13GetCanSubTypeEv",
+        "types": [
+          "void*"
+        ],
+        "return": "unsigned int",
+        "member": true,
+        "inferred_kuna_return": "unsigned int"
+      }
+    },
+    "types": [
+      "void*"
+    ],
+    "return": "void",
+    "source": "abi/host_compass.cpp",
+    "output": "evidence/typed-host-compass/11d454.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-host-compass/batch.assertions",
+    "assertions_sha256": "e8e96d23eaae2e3dc6ea70f33a03bb5c718a5dd8d447b9f9790fad1473a08c46",
+    "output_sha256": "dc90dade8d53fd0a6403447f9f40fa3e91e4b5d24949227005118445c0b29b38",
+    "json_output": "evidence/typed-host-compass/batch.json",
+    "json_sha256": "a7142ea701a55e7512654a05893aedc8fc02df4e8275404e749c10ddf6b7d514"
+  },
+  {
+    "addr": "0x11e1bc",
+    "name": "CCanGolfBase::SendCompass",
+    "symbols": [
+      "_ZN12CCanGolfBase11SendCompassEv"
+    ],
+    "dependencies": {
+      "_Z12GetTickCountv": {
+        "addr": "0xc8034",
+        "name": "GetTickCount()",
+        "symbol": "_Z12GetTickCountv",
+        "types": [],
+        "return": "unsigned int",
+        "member": false,
+        "inferred_kuna_return": "int4"
+      },
+      "_Z15Can_GetNaviInfoR12Can_NaviInfo": {
+        "addr": "0xc8904",
+        "name": "Can_GetNaviInfo(Can_NaviInfo&)",
+        "symbol": "_Z15Can_GetNaviInfoR12Can_NaviInfo",
+        "types": [
+          "void*"
+        ],
+        "return": "unsigned int",
+        "member": false,
+        "inferred_kuna_return": "unsigned int"
+      }
+    },
+    "types": [
+      "void*"
+    ],
+    "return": "void",
+    "source": "abi/host_compass.cpp",
+    "output": "evidence/typed-host-compass/11e1bc.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-host-compass/batch.assertions",
+    "assertions_sha256": "e8e96d23eaae2e3dc6ea70f33a03bb5c718a5dd8d447b9f9790fad1473a08c46",
+    "output_sha256": "436f6f03bb76ad4b3230a3baf62373ce9c1cd0d3d949d2deb46f2d44a0e19805",
+    "json_output": "evidence/typed-host-compass/batch.json",
+    "json_sha256": "a7142ea701a55e7512654a05893aedc8fc02df4e8275404e749c10ddf6b7d514"
+  },
+  {
+    "addr": "0x11fd98",
+    "name": "CCanToyota::SendCompass",
+    "symbols": [
+      "_ZN10CCanToyota11SendCompassEv"
+    ],
+    "dependencies": {
+      "_Z12GetTickCountv": {
+        "addr": "0xc8034",
+        "name": "GetTickCount()",
+        "symbol": "_Z12GetTickCountv",
+        "types": [],
+        "return": "unsigned int",
+        "member": false,
+        "inferred_kuna_return": "int4"
+      },
+      "_Z15Can_GetNaviInfoR12Can_NaviInfo": {
+        "addr": "0xc8904",
+        "name": "Can_GetNaviInfo(Can_NaviInfo&)",
+        "symbol": "_Z15Can_GetNaviInfoR12Can_NaviInfo",
+        "types": [
+          "void*"
+        ],
+        "return": "unsigned int",
+        "member": false,
+        "inferred_kuna_return": "unsigned int"
+      }
+    },
+    "types": [
+      "void*"
+    ],
+    "return": "unsigned int",
+    "source": "abi/host_compass.cpp",
+    "output": "evidence/typed-host-compass/11fd98.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-host-compass/batch.assertions",
+    "assertions_sha256": "e8e96d23eaae2e3dc6ea70f33a03bb5c718a5dd8d447b9f9790fad1473a08c46",
+    "output_sha256": "21e89643e9cc620bb9c8e4d189d13aef68602a269f364115efdfa5bc28e10ad6",
+    "json_output": "evidence/typed-host-compass/batch.json",
+    "json_sha256": "a7142ea701a55e7512654a05893aedc8fc02df4e8275404e749c10ddf6b7d514"
+  },
+  {
+    "addr": "0x122cac",
+    "name": "CCanNissan::SendCompass",
+    "symbols": [
+      "_ZN10CCanNissan11SendCompassEv"
+    ],
+    "dependencies": {
+      "_Z12GetTickCountv": {
+        "addr": "0xc8034",
+        "name": "GetTickCount()",
+        "symbol": "_Z12GetTickCountv",
+        "types": [],
+        "return": "unsigned int",
+        "member": false,
+        "inferred_kuna_return": "int4"
+      },
+      "_Z15Can_GetNaviInfoR12Can_NaviInfo": {
+        "addr": "0xc8904",
+        "name": "Can_GetNaviInfo(Can_NaviInfo&)",
+        "symbol": "_Z15Can_GetNaviInfoR12Can_NaviInfo",
+        "types": [
+          "void*"
+        ],
+        "return": "unsigned int",
+        "member": false,
+        "inferred_kuna_return": "unsigned int"
+      }
+    },
+    "types": [
+      "void*"
+    ],
+    "return": "unsigned int",
+    "source": "abi/host_compass.cpp",
+    "output": "evidence/typed-host-compass/122cac.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-host-compass/batch.assertions",
+    "assertions_sha256": "e8e96d23eaae2e3dc6ea70f33a03bb5c718a5dd8d447b9f9790fad1473a08c46",
+    "output_sha256": "d347bc008a78afa70fd7221e716602d1f9cdeb2e92ad38de5ab694868f4e95a8",
+    "json_output": "evidence/typed-host-compass/batch.json",
+    "json_sha256": "a7142ea701a55e7512654a05893aedc8fc02df4e8275404e749c10ddf6b7d514"
+  },
+  {
+    "addr": "0x1262da",
+    "name": "CCanAccord::SendHostInfo",
+    "symbols": [
+      "_ZN10CCanAccord12SendHostInfoEv"
+    ],
+    "dependencies": {
+      "_ZN10CCanAccord11SendID3InfoEv": {
+        "addr": "0x12611a",
+        "name": "CCanAccord::SendID3Info()",
+        "symbol": "_ZN10CCanAccord11SendID3InfoEv",
+        "types": [
+          "void*"
+        ],
+        "return": "unsigned int",
+        "member": true,
+        "inferred_kuna_return": "unsigned int"
+      },
+      "_ZN10CCanAccord11SendPhoneNoEv": {
+        "addr": "0x125e98",
+        "name": "CCanAccord::SendPhoneNo()",
+        "symbol": "_ZN10CCanAccord11SendPhoneNoEv",
+        "types": [
+          "void*"
+        ],
+        "return": "void",
+        "member": true,
+        "inferred_kuna_return": "void"
+      },
+      "_ZN10CCanAccord11SendSrcInfoEv": {
+        "addr": "0x125d82",
+        "name": "CCanAccord::SendSrcInfo()",
+        "symbol": "_ZN10CCanAccord11SendSrcInfoEv",
+        "types": [
+          "void*"
+        ],
+        "return": "void",
+        "member": true,
+        "inferred_kuna_return": "void"
+      },
+      "_ZN10CCanAccord11SendVolInfoEv": {
+        "addr": "0x125c86",
+        "name": "CCanAccord::SendVolInfo()",
+        "symbol": "_ZN10CCanAccord11SendVolInfoEv",
+        "types": [
+          "void*"
+        ],
+        "return": "void",
+        "member": true,
+        "inferred_kuna_return": "void"
+      },
+      "_ZN10CCanAccord13SendPhoneInfoEv": {
+        "addr": "0x125cc8",
+        "name": "CCanAccord::SendPhoneInfo()",
+        "symbol": "_ZN10CCanAccord13SendPhoneInfoEv",
+        "types": [
+          "void*"
+        ],
+        "return": "unsigned int",
+        "member": true,
+        "inferred_kuna_return": "bool"
+      },
+      "_ZN4CCan9GetBtInfoEv": {
+        "addr": "0xc4f9c",
+        "name": "CCan::GetBtInfo()",
+        "symbol": "_ZN4CCan9GetBtInfoEv",
+        "types": [
+          "void*"
+        ],
+        "return": "unsigned int",
+        "member": true,
+        "inferred_kuna_return": "unsigned int"
+      }
+    },
+    "types": [
+      "void*"
+    ],
+    "return": "void",
+    "source": "abi/host_compass.cpp",
+    "output": "evidence/typed-host-compass/1262da.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-host-compass/batch.assertions",
+    "assertions_sha256": "e8e96d23eaae2e3dc6ea70f33a03bb5c718a5dd8d447b9f9790fad1473a08c46",
+    "output_sha256": "2e8f4dfc91300b927b0c58d740fbe00b48d656884bc07093748e39ebbef1ea01",
+    "json_output": "evidence/typed-host-compass/batch.json",
+    "json_sha256": "a7142ea701a55e7512654a05893aedc8fc02df4e8275404e749c10ddf6b7d514"
+  },
+  {
+    "addr": "0x12d478",
+    "name": "CCanTrumpchi::SendCompass",
+    "symbols": [
+      "_ZN12CCanTrumpchi11SendCompassEv"
+    ],
+    "dependencies": {
+      "_Z12GetTickCountv": {
+        "addr": "0xc8034",
+        "name": "GetTickCount()",
+        "symbol": "_Z12GetTickCountv",
+        "types": [],
+        "return": "unsigned int",
+        "member": false,
+        "inferred_kuna_return": "int4"
+      },
+      "_Z15Can_GetNaviInfoR12Can_NaviInfo": {
+        "addr": "0xc8904",
+        "name": "Can_GetNaviInfo(Can_NaviInfo&)",
+        "symbol": "_Z15Can_GetNaviInfoR12Can_NaviInfo",
+        "types": [
+          "void*"
+        ],
+        "return": "unsigned int",
+        "member": false,
+        "inferred_kuna_return": "unsigned int"
+      }
+    },
+    "types": [
+      "void*"
+    ],
+    "return": "void",
+    "source": "abi/host_compass.cpp",
+    "output": "evidence/typed-host-compass/12d478.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-host-compass/batch.assertions",
+    "assertions_sha256": "e8e96d23eaae2e3dc6ea70f33a03bb5c718a5dd8d447b9f9790fad1473a08c46",
+    "output_sha256": "30a85a313dc25731503f49481fd01b7bf13aef22a7827685d5beef01ba001d12",
+    "json_output": "evidence/typed-host-compass/batch.json",
+    "json_sha256": "a7142ea701a55e7512654a05893aedc8fc02df4e8275404e749c10ddf6b7d514"
+  },
+  {
+    "addr": "0x12e99c",
+    "name": "CCanMZD::SendHostInfo",
+    "symbols": [
+      "_ZN7CCanMZD12SendHostInfoEv"
+    ],
+    "dependencies": {
+      "_Z10Can_GetVolv": {
+        "addr": "0xc8b14",
+        "name": "Can_GetVol()",
+        "symbol": "_Z10Can_GetVolv",
+        "types": [],
+        "return": "unsigned int",
+        "member": false,
+        "inferred_kuna_return": "unsigned int"
+      },
+      "_Z13Can_GetUIModev": {
+        "addr": "0xc8b08",
+        "name": "Can_GetUIMode()",
+        "symbol": "_Z13Can_GetUIModev",
+        "types": [],
+        "return": "unsigned int",
+        "member": false,
+        "inferred_kuna_return": "unsigned int"
+      },
+      "_Z13Can_IsVolShowv": {
+        "addr": "0xc8b20",
+        "name": "Can_IsVolShow()",
+        "symbol": "_Z13Can_IsVolShowv",
+        "types": [],
+        "return": "unsigned int",
+        "member": false,
+        "inferred_kuna_return": "unsigned int"
+      },
+      "_Z13Gan_IsVolMutev": {
+        "addr": "0xc8b2c",
+        "name": "Gan_IsVolMute()",
+        "symbol": "_Z13Gan_IsVolMutev",
+        "types": [],
+        "return": "unsigned int",
+        "member": false,
+        "inferred_kuna_return": "unsigned int"
+      },
+      "_Z16Can_GetMediaInfoR13Can_MediaInfo": {
+        "addr": "0xc86bc",
+        "name": "Can_GetMediaInfo(Can_MediaInfo&)",
+        "symbol": "_Z16Can_GetMediaInfoR13Can_MediaInfo",
+        "types": [
+          "void*"
+        ],
+        "return": "unsigned int",
+        "member": false,
+        "inferred_kuna_return": "unsigned int"
+      },
+      "_Z22Can_GetRadioCurFreqStrPc": {
+        "addr": "0xc85a0",
+        "name": "Can_GetRadioCurFreqStr(char*)",
+        "symbol": "_Z22Can_GetRadioCurFreqStrPc",
+        "types": [
+          "char*"
+        ],
+        "return": "unsigned int",
+        "member": false,
+        "inferred_kuna_return": "unsigned int"
+      },
+      "_ZN4CCan12GetRadioInfoEv": {
+        "addr": "0xc4fb4",
+        "name": "CCan::GetRadioInfo()",
+        "symbol": "_ZN4CCan12GetRadioInfoEv",
+        "types": [
+          "void*"
+        ],
+        "return": "void",
+        "member": true,
+        "inferred_kuna_return": "void"
+      }
+    },
+    "types": [
+      "void*"
+    ],
+    "return": "unsigned int",
+    "source": "abi/host_compass.cpp",
+    "output": "evidence/typed-host-compass/12e99c.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-host-compass/batch.assertions",
+    "assertions_sha256": "e8e96d23eaae2e3dc6ea70f33a03bb5c718a5dd8d447b9f9790fad1473a08c46",
+    "output_sha256": "72996ceae2db42624ef623dbc60f2622ef4c7a4a40e04150ee6f814658ee86b2",
+    "json_output": "evidence/typed-host-compass/batch.json",
+    "json_sha256": "a7142ea701a55e7512654a05893aedc8fc02df4e8275404e749c10ddf6b7d514"
+  },
+  {
+    "addr": "0x12ed6c",
+    "name": "CCanRzB70::SendHostInfo",
+    "symbols": [
+      "_ZN9CCanRzB7012SendHostInfoEv"
+    ],
+    "dependencies": {
+      "_Z10Can_GetVolv": {
+        "addr": "0xc8b14",
+        "name": "Can_GetVol()",
+        "symbol": "_Z10Can_GetVolv",
+        "types": [],
+        "return": "unsigned int",
+        "member": false,
+        "inferred_kuna_return": "unsigned int"
+      },
+      "_Z13Can_GetUIModev": {
+        "addr": "0xc8b08",
+        "name": "Can_GetUIMode()",
+        "symbol": "_Z13Can_GetUIModev",
+        "types": [],
+        "return": "unsigned int",
+        "member": false,
+        "inferred_kuna_return": "unsigned int"
+      },
+      "_Z13Can_IsVolShowv": {
+        "addr": "0xc8b20",
+        "name": "Can_IsVolShow()",
+        "symbol": "_Z13Can_IsVolShowv",
+        "types": [],
+        "return": "unsigned int",
+        "member": false,
+        "inferred_kuna_return": "unsigned int"
+      },
+      "_Z13Gan_IsVolMutev": {
+        "addr": "0xc8b2c",
+        "name": "Gan_IsVolMute()",
+        "symbol": "_Z13Gan_IsVolMutev",
+        "types": [],
+        "return": "unsigned int",
+        "member": false,
+        "inferred_kuna_return": "unsigned int"
+      },
+      "_Z16Can_GetMediaInfoR13Can_MediaInfo": {
+        "addr": "0xc86bc",
+        "name": "Can_GetMediaInfo(Can_MediaInfo&)",
+        "symbol": "_Z16Can_GetMediaInfoR13Can_MediaInfo",
+        "types": [
+          "void*"
+        ],
+        "return": "unsigned int",
+        "member": false,
+        "inferred_kuna_return": "unsigned int"
+      },
+      "_Z22Can_GetRadioCurFreqStrPc": {
+        "addr": "0xc85a0",
+        "name": "Can_GetRadioCurFreqStr(char*)",
+        "symbol": "_Z22Can_GetRadioCurFreqStrPc",
+        "types": [
+          "char*"
+        ],
+        "return": "unsigned int",
+        "member": false,
+        "inferred_kuna_return": "unsigned int"
+      },
+      "_ZN4CCan12GetRadioInfoEv": {
+        "addr": "0xc4fb4",
+        "name": "CCan::GetRadioInfo()",
+        "symbol": "_ZN4CCan12GetRadioInfoEv",
+        "types": [
+          "void*"
+        ],
+        "return": "void",
+        "member": true,
+        "inferred_kuna_return": "void"
+      }
+    },
+    "types": [
+      "void*"
+    ],
+    "return": "unsigned int",
+    "source": "abi/host_compass.cpp",
+    "output": "evidence/typed-host-compass/12ed6c.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-host-compass/batch.assertions",
+    "assertions_sha256": "e8e96d23eaae2e3dc6ea70f33a03bb5c718a5dd8d447b9f9790fad1473a08c46",
+    "output_sha256": "a682f4f8a429e8d9f83f56cd76afa4af63119fceed470e4f47c740b90052f316",
+    "json_output": "evidence/typed-host-compass/batch.json",
+    "json_sha256": "a7142ea701a55e7512654a05893aedc8fc02df4e8275404e749c10ddf6b7d514"
+  },
+  {
+    "addr": "0x133258",
+    "name": "CCanChryslerOther::SendCompass",
+    "symbols": [
+      "_ZN17CCanChryslerOther11SendCompassEv"
+    ],
+    "dependencies": {
+      "_Z12GetTickCountv": {
+        "addr": "0xc8034",
+        "name": "GetTickCount()",
+        "symbol": "_Z12GetTickCountv",
+        "types": [],
+        "return": "unsigned int",
+        "member": false,
+        "inferred_kuna_return": "int4"
+      },
+      "_Z15Can_GetNaviInfoR12Can_NaviInfo": {
+        "addr": "0xc8904",
+        "name": "Can_GetNaviInfo(Can_NaviInfo&)",
+        "symbol": "_Z15Can_GetNaviInfoR12Can_NaviInfo",
+        "types": [
+          "void*"
+        ],
+        "return": "unsigned int",
+        "member": false,
+        "inferred_kuna_return": "unsigned int"
+      }
+    },
+    "types": [
+      "void*"
+    ],
+    "return": "unsigned int",
+    "source": "abi/host_compass.cpp",
+    "output": "evidence/typed-host-compass/133258.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-host-compass/batch.assertions",
+    "assertions_sha256": "e8e96d23eaae2e3dc6ea70f33a03bb5c718a5dd8d447b9f9790fad1473a08c46",
+    "output_sha256": "f1a4c9aa33fcb2ef0fc5e6fb4145ef164656b02c57183eb6cb5c0ae14e8833be",
+    "json_output": "evidence/typed-host-compass/batch.json",
+    "json_sha256": "a7142ea701a55e7512654a05893aedc8fc02df4e8275404e749c10ddf6b7d514"
+  },
+  {
+    "addr": "0x13732c",
+    "name": "CCanChrOthRZ::SendCompass",
+    "symbols": [
+      "_ZN12CCanChrOthRZ11SendCompassEv"
+    ],
+    "dependencies": {
+      "_Z12GetTickCountv": {
+        "addr": "0xc8034",
+        "name": "GetTickCount()",
+        "symbol": "_Z12GetTickCountv",
+        "types": [],
+        "return": "unsigned int",
+        "member": false,
+        "inferred_kuna_return": "int4"
+      },
+      "_Z15Can_GetNaviInfoR12Can_NaviInfo": {
+        "addr": "0xc8904",
+        "name": "Can_GetNaviInfo(Can_NaviInfo&)",
+        "symbol": "_Z15Can_GetNaviInfoR12Can_NaviInfo",
+        "types": [
+          "void*"
+        ],
+        "return": "unsigned int",
+        "member": false,
+        "inferred_kuna_return": "unsigned int"
+      }
+    },
+    "types": [
+      "void*"
+    ],
+    "return": "unsigned int",
+    "source": "abi/host_compass.cpp",
+    "output": "evidence/typed-host-compass/13732c.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-host-compass/batch.assertions",
+    "assertions_sha256": "e8e96d23eaae2e3dc6ea70f33a03bb5c718a5dd8d447b9f9790fad1473a08c46",
+    "output_sha256": "267ff9a285478ba18cf5e8736de976d33f80d3dd175544a85ab573afd0602733",
+    "json_output": "evidence/typed-host-compass/batch.json",
+    "json_sha256": "a7142ea701a55e7512654a05893aedc8fc02df4e8275404e749c10ddf6b7d514"
+  },
+  {
+    "addr": "0x14036c",
+    "name": "CCanSLOutLander::SendHostInfo",
+    "symbols": [
+      "_ZN15CCanSLOutLander12SendHostInfoEv"
+    ],
+    "dependencies": {
+      "_Z12GetTickCountv": {
+        "addr": "0xc8034",
+        "name": "GetTickCount()",
+        "symbol": "_Z12GetTickCountv",
+        "types": [],
+        "return": "unsigned int",
+        "member": false,
+        "inferred_kuna_return": "int4"
+      },
+      "_Z13Can_GetUIModev": {
+        "addr": "0xc8b08",
+        "name": "Can_GetUIMode()",
+        "symbol": "_Z13Can_GetUIModev",
+        "types": [],
+        "return": "unsigned int",
+        "member": false,
+        "inferred_kuna_return": "unsigned int"
+      },
+      "_ZN15CCanSLOutLander11SendPhoneNoEv": {
+        "addr": "0x14026c",
+        "name": "CCanSLOutLander::SendPhoneNo()",
+        "symbol": "_ZN15CCanSLOutLander11SendPhoneNoEv",
+        "types": [
+          "void*"
+        ],
+        "return": "void",
+        "member": true,
+        "inferred_kuna_return": "void"
+      },
+      "_ZN15CCanSLOutLander13SendPhoneNameEv": {
+        "addr": "0x1402e0",
+        "name": "CCanSLOutLander::SendPhoneName()",
+        "symbol": "_ZN15CCanSLOutLander13SendPhoneNameEv",
+        "types": [
+          "void*"
+        ],
+        "return": "void",
+        "member": true,
+        "inferred_kuna_return": "void"
+      },
+      "_ZN4CCan12GetMediaInfoEv": {
+        "addr": "0xc4fbe",
+        "name": "CCan::GetMediaInfo()",
+        "symbol": "_ZN4CCan12GetMediaInfoEv",
+        "types": [
+          "void*"
+        ],
+        "return": "unsigned int",
+        "member": true,
+        "inferred_kuna_return": "unsigned int"
+      },
+      "_ZN4CCan12GetRadioInfoEv": {
+        "addr": "0xc4fb4",
+        "name": "CCan::GetRadioInfo()",
+        "symbol": "_ZN4CCan12GetRadioInfoEv",
+        "types": [
+          "void*"
+        ],
+        "return": "void",
+        "member": true,
+        "inferred_kuna_return": "void"
+      },
+      "_ZN4CCan9GetBtInfoEv": {
+        "addr": "0xc4f9c",
+        "name": "CCan::GetBtInfo()",
+        "symbol": "_ZN4CCan9GetBtInfoEv",
+        "types": [
+          "void*"
+        ],
+        "return": "unsigned int",
+        "member": true,
+        "inferred_kuna_return": "unsigned int"
+      }
+    },
+    "types": [
+      "void*"
+    ],
+    "return": "void",
+    "source": "abi/host_compass.cpp",
+    "output": "evidence/typed-host-compass/14036c.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-host-compass/batch.assertions",
+    "assertions_sha256": "e8e96d23eaae2e3dc6ea70f33a03bb5c718a5dd8d447b9f9790fad1473a08c46",
+    "output_sha256": "52c42a858ebec682c9bbb47d76cf0832a8b93743e6f66eefbe19f463b9f99c4a",
+    "json_output": "evidence/typed-host-compass/batch.json",
+    "json_sha256": "a7142ea701a55e7512654a05893aedc8fc02df4e8275404e749c10ddf6b7d514"
+  },
+  {
+    "addr": "0x142d3c",
+    "name": "CCanZtDMx5::SendHostInfo",
+    "symbols": [
+      "_ZN10CCanZtDMx512SendHostInfoEv"
+    ],
+    "dependencies": {
+      "_Z12GetTickCountv": {
+        "addr": "0xc8034",
+        "name": "GetTickCount()",
+        "symbol": "_Z12GetTickCountv",
+        "types": [],
+        "return": "unsigned int",
+        "member": false,
+        "inferred_kuna_return": "int4"
+      },
+      "_Z13Can_GetUIModev": {
+        "addr": "0xc8b08",
+        "name": "Can_GetUIMode()",
+        "symbol": "_Z13Can_GetUIModev",
+        "types": [],
+        "return": "unsigned int",
+        "member": false,
+        "inferred_kuna_return": "unsigned int"
+      }
+    },
+    "types": [
+      "void*"
+    ],
+    "return": "unsigned int",
+    "source": "abi/host_compass.cpp",
+    "output": "evidence/typed-host-compass/142d3c.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-host-compass/batch.assertions",
+    "assertions_sha256": "e8e96d23eaae2e3dc6ea70f33a03bb5c718a5dd8d447b9f9790fad1473a08c46",
+    "output_sha256": "1dafbc385c5a4aa97cff8c958f0c1f8de7e91144ef2ad441df25b8690f49b6b7",
+    "json_output": "evidence/typed-host-compass/batch.json",
+    "json_sha256": "a7142ea701a55e7512654a05893aedc8fc02df4e8275404e749c10ddf6b7d514"
+  },
+  {
+    "addr": "0x147ee0",
+    "name": "CCanB50_2016::SendHostInfo",
+    "symbols": [
+      "_ZN12CCanB50_201612SendHostInfoEv"
+    ],
+    "dependencies": {
+      "_Z12GetTickCountv": {
+        "addr": "0xc8034",
+        "name": "GetTickCount()",
+        "symbol": "_Z12GetTickCountv",
+        "types": [],
+        "return": "unsigned int",
+        "member": false,
+        "inferred_kuna_return": "int4"
+      },
+      "_Z13Can_GetUIModev": {
+        "addr": "0xc8b08",
+        "name": "Can_GetUIMode()",
+        "symbol": "_Z13Can_GetUIModev",
+        "types": [],
+        "return": "unsigned int",
+        "member": false,
+        "inferred_kuna_return": "unsigned int"
+      },
+      "_Z16Can_GetMediaInfoR13Can_MediaInfo": {
+        "addr": "0xc86bc",
+        "name": "Can_GetMediaInfo(Can_MediaInfo&)",
+        "symbol": "_Z16Can_GetMediaInfoR13Can_MediaInfo",
+        "types": [
+          "void*"
+        ],
+        "return": "unsigned int",
+        "member": false,
+        "inferred_kuna_return": "unsigned int"
+      },
+      "_ZN4CCan12GetRadioInfoEv": {
+        "addr": "0xc4fb4",
+        "name": "CCan::GetRadioInfo()",
+        "symbol": "_ZN4CCan12GetRadioInfoEv",
+        "types": [
+          "void*"
+        ],
+        "return": "void",
+        "member": true,
+        "inferred_kuna_return": "void"
+      }
+    },
+    "types": [
+      "void*"
+    ],
+    "return": "void",
+    "source": "abi/host_compass.cpp",
+    "output": "evidence/typed-host-compass/147ee0.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-host-compass/batch.assertions",
+    "assertions_sha256": "e8e96d23eaae2e3dc6ea70f33a03bb5c718a5dd8d447b9f9790fad1473a08c46",
+    "output_sha256": "d0b1d19ec99c9effb94b7fdaff17756858f8d5952845a0082f9071b8250007cf",
+    "json_output": "evidence/typed-host-compass/batch.json",
+    "json_sha256": "a7142ea701a55e7512654a05893aedc8fc02df4e8275404e749c10ddf6b7d514"
+  },
+  {
+    "addr": "0x154294",
+    "name": "CCanAccordXbs::SendHostInfo",
+    "symbols": [
+      "_ZN13CCanAccordXbs12SendHostInfoEv"
+    ],
+    "dependencies": {
+      "_ZN13CCanAccordXbs11SendSrcInfoEv": {
+        "addr": "0x15421a",
+        "name": "CCanAccordXbs::SendSrcInfo()",
+        "symbol": "_ZN13CCanAccordXbs11SendSrcInfoEv",
+        "types": [
+          "void*"
+        ],
+        "return": "void",
+        "member": true,
+        "inferred_kuna_return": "void"
+      }
+    },
+    "types": [
+      "void*"
+    ],
+    "return": "void",
+    "source": "abi/host_compass.cpp",
+    "output": "evidence/typed-host-compass/154294.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-host-compass/batch.assertions",
+    "assertions_sha256": "e8e96d23eaae2e3dc6ea70f33a03bb5c718a5dd8d447b9f9790fad1473a08c46",
+    "output_sha256": "c9cb1d91bbec74c1826c4e4ac34f4961ac49bf09d47135d3b0454c2280833992",
+    "json_output": "evidence/typed-host-compass/batch.json",
+    "json_sha256": "a7142ea701a55e7512654a05893aedc8fc02df4e8275404e749c10ddf6b7d514"
+  },
+  {
+    "addr": "0x155298",
+    "name": "CCanBaicEC180::SendHostInfo",
+    "symbols": [
+      "_ZN13CCanBaicEC18012SendHostInfoEv"
+    ],
+    "dependencies": {
+      "_Z12GetTickCountv": {
+        "addr": "0xc8034",
+        "name": "GetTickCount()",
+        "symbol": "_Z12GetTickCountv",
+        "types": [],
+        "return": "unsigned int",
+        "member": false,
+        "inferred_kuna_return": "int4"
+      },
+      "_Z13Can_GetUIModev": {
+        "addr": "0xc8b08",
+        "name": "Can_GetUIMode()",
+        "symbol": "_Z13Can_GetUIModev",
+        "types": [],
+        "return": "unsigned int",
+        "member": false,
+        "inferred_kuna_return": "unsigned int"
+      },
+      "_ZN4CCan12GetMediaInfoEv": {
+        "addr": "0xc4fbe",
+        "name": "CCan::GetMediaInfo()",
+        "symbol": "_ZN4CCan12GetMediaInfoEv",
+        "types": [
+          "void*"
+        ],
+        "return": "unsigned int",
+        "member": true,
+        "inferred_kuna_return": "unsigned int"
+      },
+      "_ZN4CCan12GetRadioInfoEv": {
+        "addr": "0xc4fb4",
+        "name": "CCan::GetRadioInfo()",
+        "symbol": "_ZN4CCan12GetRadioInfoEv",
+        "types": [
+          "void*"
+        ],
+        "return": "void",
+        "member": true,
+        "inferred_kuna_return": "void"
+      }
+    },
+    "types": [
+      "void*"
+    ],
+    "return": "void",
+    "source": "abi/host_compass.cpp",
+    "output": "evidence/typed-host-compass/155298.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-host-compass/batch.assertions",
+    "assertions_sha256": "e8e96d23eaae2e3dc6ea70f33a03bb5c718a5dd8d447b9f9790fad1473a08c46",
+    "output_sha256": "47328b645669fd0c05726f820c72f15473571c156f550ab95467fec3d04b4758",
+    "json_output": "evidence/typed-host-compass/batch.json",
+    "json_sha256": "a7142ea701a55e7512654a05893aedc8fc02df4e8275404e749c10ddf6b7d514"
+  },
+  {
+    "addr": "0x15617e",
+    "name": "CCanAccordLowXbs::SendHostInfo",
+    "symbols": [
+      "_ZN16CCanAccordLowXbs12SendHostInfoEv"
+    ],
+    "dependencies": {
+      "_ZN16CCanAccordLowXbs11SendSrcInfoEv": {
+        "addr": "0x15610e",
+        "name": "CCanAccordLowXbs::SendSrcInfo()",
+        "symbol": "_ZN16CCanAccordLowXbs11SendSrcInfoEv",
+        "types": [
+          "void*"
+        ],
+        "return": "void",
+        "member": true,
+        "inferred_kuna_return": "void"
+      }
+    },
+    "types": [
+      "void*"
+    ],
+    "return": "void",
+    "source": "abi/host_compass.cpp",
+    "output": "evidence/typed-host-compass/15617e.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-host-compass/batch.assertions",
+    "assertions_sha256": "e8e96d23eaae2e3dc6ea70f33a03bb5c718a5dd8d447b9f9790fad1473a08c46",
+    "output_sha256": "e2720f6dc6a32c26aea2770d9fc3ea43076a9c75871be8877b79d62058f01dfc",
+    "json_output": "evidence/typed-host-compass/batch.json",
+    "json_sha256": "a7142ea701a55e7512654a05893aedc8fc02df4e8275404e749c10ddf6b7d514"
+  },
+  {
+    "addr": "0x156e06",
+    "name": "CCanKrSeries::SendCompass",
+    "symbols": [
+      "_ZN12CCanKrSeries11SendCompassEv"
+    ],
+    "dependencies": {
+      "_Z12GetTickCountv": {
+        "addr": "0xc8034",
+        "name": "GetTickCount()",
+        "symbol": "_Z12GetTickCountv",
+        "types": [],
+        "return": "unsigned int",
+        "member": false,
+        "inferred_kuna_return": "int4"
+      },
+      "_Z15Can_GetNaviInfoR12Can_NaviInfo": {
+        "addr": "0xc8904",
+        "name": "Can_GetNaviInfo(Can_NaviInfo&)",
+        "symbol": "_Z15Can_GetNaviInfoR12Can_NaviInfo",
+        "types": [
+          "void*"
+        ],
+        "return": "unsigned int",
+        "member": false,
+        "inferred_kuna_return": "unsigned int"
+      }
+    },
+    "types": [
+      "void*"
+    ],
+    "return": "void",
+    "source": "abi/host_compass.cpp",
+    "output": "evidence/typed-host-compass/156e06.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-host-compass/batch.assertions",
+    "assertions_sha256": "e8e96d23eaae2e3dc6ea70f33a03bb5c718a5dd8d447b9f9790fad1473a08c46",
+    "output_sha256": "cb59e52ee665044650b9bc4543e622042d0d52fbbe4e9ede4683ebb21bd3c982",
+    "json_output": "evidence/typed-host-compass/batch.json",
+    "json_sha256": "a7142ea701a55e7512654a05893aedc8fc02df4e8275404e749c10ddf6b7d514"
+  },
+  {
+    "addr": "0x15aa18",
+    "name": "CCanToyotaSpy::SendCompass",
+    "symbols": [
+      "_ZN13CCanToyotaSpy11SendCompassEv"
+    ],
+    "dependencies": {
+      "_Z12GetTickCountv": {
+        "addr": "0xc8034",
+        "name": "GetTickCount()",
+        "symbol": "_Z12GetTickCountv",
+        "types": [],
+        "return": "unsigned int",
+        "member": false,
+        "inferred_kuna_return": "int4"
+      },
+      "_Z15Can_GetNaviInfoR12Can_NaviInfo": {
+        "addr": "0xc8904",
+        "name": "Can_GetNaviInfo(Can_NaviInfo&)",
+        "symbol": "_Z15Can_GetNaviInfoR12Can_NaviInfo",
+        "types": [
+          "void*"
+        ],
+        "return": "unsigned int",
+        "member": false,
+        "inferred_kuna_return": "unsigned int"
+      }
+    },
+    "types": [
+      "void*"
+    ],
+    "return": "unsigned int",
+    "source": "abi/host_compass.cpp",
+    "output": "evidence/typed-host-compass/15aa18.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-host-compass/batch.assertions",
+    "assertions_sha256": "e8e96d23eaae2e3dc6ea70f33a03bb5c718a5dd8d447b9f9790fad1473a08c46",
+    "output_sha256": "2087ac391f26ed9b9611bcec428398609e7f74ee25ed25adece8a1e3fe418fbc",
+    "json_output": "evidence/typed-host-compass/batch.json",
+    "json_sha256": "a7142ea701a55e7512654a05893aedc8fc02df4e8275404e749c10ddf6b7d514"
+  },
+  {
+    "addr": "0x160314",
+    "name": "CCanGolfBaseXp::SendHostInfo",
+    "symbols": [
+      "_ZN14CCanGolfBaseXp12SendHostInfoEv"
+    ],
+    "dependencies": {
+      "_Z10Can_GetVolv": {
+        "addr": "0xc8b14",
+        "name": "Can_GetVol()",
+        "symbol": "_Z10Can_GetVolv",
+        "types": [],
+        "return": "unsigned int",
+        "member": false,
+        "inferred_kuna_return": "unsigned int"
+      },
+      "_Z12GetTickCountv": {
+        "addr": "0xc8034",
+        "name": "GetTickCount()",
+        "symbol": "_Z12GetTickCountv",
+        "types": [],
+        "return": "unsigned int",
+        "member": false,
+        "inferred_kuna_return": "int4"
+      },
+      "_Z13Can_GetUIModev": {
+        "addr": "0xc8b08",
+        "name": "Can_GetUIMode()",
+        "symbol": "_Z13Can_GetUIModev",
+        "types": [],
+        "return": "unsigned int",
+        "member": false,
+        "inferred_kuna_return": "unsigned int"
+      },
+      "_Z13Gan_IsVolMutev": {
+        "addr": "0xc8b2c",
+        "name": "Gan_IsVolMute()",
+        "symbol": "_Z13Gan_IsVolMutev",
+        "types": [],
+        "return": "unsigned int",
+        "member": false,
+        "inferred_kuna_return": "unsigned int"
+      },
+      "_Z5Sleepi": {
+        "addr": "0xc8ca8",
+        "name": "Sleep(int)",
+        "symbol": "_Z5Sleepi",
+        "types": [
+          "int"
+        ],
+        "return": "unsigned int",
+        "member": false,
+        "inferred_kuna_return": "cxa_finalize(void)"
+      },
+      "_ZN4CCan12GetMediaInfoEv": {
+        "addr": "0xc4fbe",
+        "name": "CCan::GetMediaInfo()",
+        "symbol": "_ZN4CCan12GetMediaInfoEv",
+        "types": [
+          "void*"
+        ],
+        "return": "unsigned int",
+        "member": true,
+        "inferred_kuna_return": "unsigned int"
+      },
+      "_ZN4CCan12GetRadioInfoEv": {
+        "addr": "0xc4fb4",
+        "name": "CCan::GetRadioInfo()",
+        "symbol": "_ZN4CCan12GetRadioInfoEv",
+        "types": [
+          "void*"
+        ],
+        "return": "void",
+        "member": true,
+        "inferred_kuna_return": "void"
+      },
+      "_ZN4CCan9GetBtInfoEv": {
+        "addr": "0xc4f9c",
+        "name": "CCan::GetBtInfo()",
+        "symbol": "_ZN4CCan9GetBtInfoEv",
+        "types": [
+          "void*"
+        ],
+        "return": "unsigned int",
+        "member": true,
+        "inferred_kuna_return": "unsigned int"
+      }
+    },
+    "types": [
+      "void*"
+    ],
+    "return": "void",
+    "source": "abi/host_compass.cpp",
+    "output": "evidence/typed-host-compass/160314.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-host-compass/batch.assertions",
+    "assertions_sha256": "e8e96d23eaae2e3dc6ea70f33a03bb5c718a5dd8d447b9f9790fad1473a08c46",
+    "output_sha256": "623fafbd6432768600627a513952bdb7fcf7181efb65c1cf8eb035d02870c53b",
+    "json_output": "evidence/typed-host-compass/batch.json",
+    "json_sha256": "a7142ea701a55e7512654a05893aedc8fc02df4e8275404e749c10ddf6b7d514"
+  },
+  {
+    "addr": "0x161620",
+    "name": "CCanMZD6_Xbs::SendHostInfo",
+    "symbols": [
+      "_ZN12CCanMZD6_Xbs12SendHostInfoEv"
+    ],
+    "dependencies": {
+      "_Z10Can_GetVolv": {
+        "addr": "0xc8b14",
+        "name": "Can_GetVol()",
+        "symbol": "_Z10Can_GetVolv",
+        "types": [],
+        "return": "unsigned int",
+        "member": false,
+        "inferred_kuna_return": "unsigned int"
+      },
+      "_Z13Can_GetUIModev": {
+        "addr": "0xc8b08",
+        "name": "Can_GetUIMode()",
+        "symbol": "_Z13Can_GetUIModev",
+        "types": [],
+        "return": "unsigned int",
+        "member": false,
+        "inferred_kuna_return": "unsigned int"
+      },
+      "_Z13Can_IsVolShowv": {
+        "addr": "0xc8b20",
+        "name": "Can_IsVolShow()",
+        "symbol": "_Z13Can_IsVolShowv",
+        "types": [],
+        "return": "unsigned int",
+        "member": false,
+        "inferred_kuna_return": "unsigned int"
+      },
+      "_Z13Gan_IsVolMutev": {
+        "addr": "0xc8b2c",
+        "name": "Gan_IsVolMute()",
+        "symbol": "_Z13Gan_IsVolMutev",
+        "types": [],
+        "return": "unsigned int",
+        "member": false,
+        "inferred_kuna_return": "unsigned int"
+      },
+      "_Z16Can_GetMediaInfoR13Can_MediaInfo": {
+        "addr": "0xc86bc",
+        "name": "Can_GetMediaInfo(Can_MediaInfo&)",
+        "symbol": "_Z16Can_GetMediaInfoR13Can_MediaInfo",
+        "types": [
+          "void*"
+        ],
+        "return": "unsigned int",
+        "member": false,
+        "inferred_kuna_return": "unsigned int"
+      },
+      "_Z22Can_GetRadioCurFreqStrPc": {
+        "addr": "0xc85a0",
+        "name": "Can_GetRadioCurFreqStr(char*)",
+        "symbol": "_Z22Can_GetRadioCurFreqStrPc",
+        "types": [
+          "char*"
+        ],
+        "return": "unsigned int",
+        "member": false,
+        "inferred_kuna_return": "unsigned int"
+      },
+      "_ZN4CCan12GetRadioInfoEv": {
+        "addr": "0xc4fb4",
+        "name": "CCan::GetRadioInfo()",
+        "symbol": "_ZN4CCan12GetRadioInfoEv",
+        "types": [
+          "void*"
+        ],
+        "return": "void",
+        "member": true,
+        "inferred_kuna_return": "void"
+      }
+    },
+    "types": [
+      "void*"
+    ],
+    "return": "unsigned int",
+    "source": "abi/host_compass.cpp",
+    "output": "evidence/typed-host-compass/161620.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-host-compass/batch.assertions",
+    "assertions_sha256": "e8e96d23eaae2e3dc6ea70f33a03bb5c718a5dd8d447b9f9790fad1473a08c46",
+    "output_sha256": "b9bb87686b2978901125e974807e20b1ac61fc995a9ef6a3210fcd2fbf7d82c3",
+    "json_output": "evidence/typed-host-compass/batch.json",
+    "json_sha256": "a7142ea701a55e7512654a05893aedc8fc02df4e8275404e749c10ddf6b7d514"
+  },
+  {
+    "addr": "0x165750",
+    "name": "CCanToyotaRzc::SendCompass",
+    "symbols": [
+      "_ZN13CCanToyotaRzc11SendCompassEv"
+    ],
+    "dependencies": {
+      "_Z12GetTickCountv": {
+        "addr": "0xc8034",
+        "name": "GetTickCount()",
+        "symbol": "_Z12GetTickCountv",
+        "types": [],
+        "return": "unsigned int",
+        "member": false,
+        "inferred_kuna_return": "int4"
+      },
+      "_Z15Can_GetNaviInfoR12Can_NaviInfo": {
+        "addr": "0xc8904",
+        "name": "Can_GetNaviInfo(Can_NaviInfo&)",
+        "symbol": "_Z15Can_GetNaviInfoR12Can_NaviInfo",
+        "types": [
+          "void*"
+        ],
+        "return": "unsigned int",
+        "member": false,
+        "inferred_kuna_return": "unsigned int"
+      },
+      "_Z6GetYw2v": {
+        "addr": "0xc8374",
+        "name": "GetYw2()",
+        "symbol": "_Z6GetYw2v",
+        "types": [],
+        "return": "unsigned int",
+        "member": false,
+        "inferred_kuna_return": "unsigned int"
+      }
+    },
+    "types": [
+      "void*"
+    ],
+    "return": "unsigned int",
+    "source": "abi/host_compass.cpp",
+    "output": "evidence/typed-host-compass/165750.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-host-compass/batch.assertions",
+    "assertions_sha256": "e8e96d23eaae2e3dc6ea70f33a03bb5c718a5dd8d447b9f9790fad1473a08c46",
+    "output_sha256": "05317a07662f1396e089bf77fc32bacfd461bbc03a521ef2d3af639e94c13090",
+    "json_output": "evidence/typed-host-compass/batch.json",
+    "json_sha256": "a7142ea701a55e7512654a05893aedc8fc02df4e8275404e749c10ddf6b7d514"
+  },
+  {
+    "addr": "0x167e48",
+    "name": "CCanQorosBnr::SendCompass",
+    "symbols": [
+      "_ZN12CCanQorosBnr11SendCompassEv"
+    ],
+    "dependencies": {
+      "_Z12GetTickCountv": {
+        "addr": "0xc8034",
+        "name": "GetTickCount()",
+        "symbol": "_Z12GetTickCountv",
+        "types": [],
+        "return": "unsigned int",
+        "member": false,
+        "inferred_kuna_return": "int4"
+      },
+      "_Z15Can_GetNaviInfoR12Can_NaviInfo": {
+        "addr": "0xc8904",
+        "name": "Can_GetNaviInfo(Can_NaviInfo&)",
+        "symbol": "_Z15Can_GetNaviInfoR12Can_NaviInfo",
+        "types": [
+          "void*"
+        ],
+        "return": "unsigned int",
+        "member": false,
+        "inferred_kuna_return": "unsigned int"
+      }
+    },
+    "types": [
+      "void*"
+    ],
+    "return": "unsigned int",
+    "source": "abi/host_compass.cpp",
+    "output": "evidence/typed-host-compass/167e48.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-host-compass/batch.assertions",
+    "assertions_sha256": "e8e96d23eaae2e3dc6ea70f33a03bb5c718a5dd8d447b9f9790fad1473a08c46",
+    "output_sha256": "6c8e38527bb0a1b9461cb5b4f04ff512814aa50ff5aa0c9722d671b284ea982f",
+    "json_output": "evidence/typed-host-compass/batch.json",
+    "json_sha256": "a7142ea701a55e7512654a05893aedc8fc02df4e8275404e749c10ddf6b7d514"
+  },
+  {
+    "addr": "0x16e684",
+    "name": "CCanGolfWc::SendHostInfo",
+    "symbols": [
+      "_ZN10CCanGolfWc12SendHostInfoEv"
+    ],
+    "dependencies": {
+      "_Z12GetTickCountv": {
+        "addr": "0xc8034",
+        "name": "GetTickCount()",
+        "symbol": "_Z12GetTickCountv",
+        "types": [],
+        "return": "unsigned int",
+        "member": false,
+        "inferred_kuna_return": "int4"
+      },
+      "_Z13Can_GetUIModev": {
+        "addr": "0xc8b08",
+        "name": "Can_GetUIMode()",
+        "symbol": "_Z13Can_GetUIModev",
+        "types": [],
+        "return": "unsigned int",
+        "member": false,
+        "inferred_kuna_return": "unsigned int"
+      },
+      "_ZN4CCan12GetMediaInfoEv": {
+        "addr": "0xc4fbe",
+        "name": "CCan::GetMediaInfo()",
+        "symbol": "_ZN4CCan12GetMediaInfoEv",
+        "types": [
+          "void*"
+        ],
+        "return": "unsigned int",
+        "member": true,
+        "inferred_kuna_return": "unsigned int"
+      },
+      "_ZN4CCan12GetRadioInfoEv": {
+        "addr": "0xc4fb4",
+        "name": "CCan::GetRadioInfo()",
+        "symbol": "_ZN4CCan12GetRadioInfoEv",
+        "types": [
+          "void*"
+        ],
+        "return": "void",
+        "member": true,
+        "inferred_kuna_return": "void"
+      },
+      "_ZN4CCan9GetBtInfoEv": {
+        "addr": "0xc4f9c",
+        "name": "CCan::GetBtInfo()",
+        "symbol": "_ZN4CCan9GetBtInfoEv",
+        "types": [
+          "void*"
+        ],
+        "return": "unsigned int",
+        "member": true,
+        "inferred_kuna_return": "unsigned int"
+      }
+    },
+    "types": [
+      "void*"
+    ],
+    "return": "unsigned int",
+    "source": "abi/host_compass.cpp",
+    "output": "evidence/typed-host-compass/16e684.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-host-compass/batch.assertions",
+    "assertions_sha256": "e8e96d23eaae2e3dc6ea70f33a03bb5c718a5dd8d447b9f9790fad1473a08c46",
+    "output_sha256": "8f20cb2462a6b80bec775f4cd00864cad64c6b357585bb0b1d7f9e7a4ed9f300",
+    "json_output": "evidence/typed-host-compass/batch.json",
+    "json_sha256": "a7142ea701a55e7512654a05893aedc8fc02df4e8275404e749c10ddf6b7d514"
+  },
+  {
+    "addr": "0x16f768",
+    "name": "CCanVwWc::SendHostInfo",
+    "symbols": [
+      "_ZN8CCanVwWc12SendHostInfoEv"
+    ],
+    "dependencies": {
+      "_Z12GetTickCountv": {
+        "addr": "0xc8034",
+        "name": "GetTickCount()",
+        "symbol": "_Z12GetTickCountv",
+        "types": [],
+        "return": "unsigned int",
+        "member": false,
+        "inferred_kuna_return": "int4"
+      },
+      "_Z13Can_GetBtInfoR9CanBTInfo": {
+        "addr": "0xc8418",
+        "name": "Can_GetBtInfo(CanBTInfo&)",
+        "symbol": "_Z13Can_GetBtInfoR9CanBTInfo",
+        "types": [
+          "void*"
+        ],
+        "return": "unsigned int",
+        "member": false,
+        "inferred_kuna_return": "unsigned int"
+      },
+      "_Z13Can_GetUIModev": {
+        "addr": "0xc8b08",
+        "name": "Can_GetUIMode()",
+        "symbol": "_Z13Can_GetUIModev",
+        "types": [],
+        "return": "unsigned int",
+        "member": false,
+        "inferred_kuna_return": "unsigned int"
+      },
+      "_Z16Can_GetMediaInfoR13Can_MediaInfo": {
+        "addr": "0xc86bc",
+        "name": "Can_GetMediaInfo(Can_MediaInfo&)",
+        "symbol": "_Z16Can_GetMediaInfoR13Can_MediaInfo",
+        "types": [
+          "void*"
+        ],
+        "return": "unsigned int",
+        "member": false,
+        "inferred_kuna_return": "unsigned int"
+      },
+      "_ZN4CCan12GetRadioInfoEv": {
+        "addr": "0xc4fb4",
+        "name": "CCan::GetRadioInfo()",
+        "symbol": "_ZN4CCan12GetRadioInfoEv",
+        "types": [
+          "void*"
+        ],
+        "return": "void",
+        "member": true,
+        "inferred_kuna_return": "void"
+      }
+    },
+    "types": [
+      "void*"
+    ],
+    "return": "unsigned int",
+    "source": "abi/host_compass.cpp",
+    "output": "evidence/typed-host-compass/16f768.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-host-compass/batch.assertions",
+    "assertions_sha256": "e8e96d23eaae2e3dc6ea70f33a03bb5c718a5dd8d447b9f9790fad1473a08c46",
+    "output_sha256": "d3e9f70cbd5bbbf8fa2e68d7ffb0b1c24bca53c641e84d6bc7c4d4121766e953",
+    "json_output": "evidence/typed-host-compass/batch.json",
+    "json_sha256": "a7142ea701a55e7512654a05893aedc8fc02df4e8275404e749c10ddf6b7d514"
+  },
+  {
+    "addr": "0x172de0",
+    "name": "CCanFordRzc::SendCompass",
+    "symbols": [
+      "_ZN11CCanFordRzc11SendCompassEv"
+    ],
+    "dependencies": {
+      "_Z12GetTickCountv": {
+        "addr": "0xc8034",
+        "name": "GetTickCount()",
+        "symbol": "_Z12GetTickCountv",
+        "types": [],
+        "return": "unsigned int",
+        "member": false,
+        "inferred_kuna_return": "int4"
+      },
+      "_Z15Can_GetNaviInfoR12Can_NaviInfo": {
+        "addr": "0xc8904",
+        "name": "Can_GetNaviInfo(Can_NaviInfo&)",
+        "symbol": "_Z15Can_GetNaviInfoR12Can_NaviInfo",
+        "types": [
+          "void*"
+        ],
+        "return": "unsigned int",
+        "member": false,
+        "inferred_kuna_return": "unsigned int"
+      },
+      "_Z6GetYw2v": {
+        "addr": "0xc8374",
+        "name": "GetYw2()",
+        "symbol": "_Z6GetYw2v",
+        "types": [],
+        "return": "unsigned int",
+        "member": false,
+        "inferred_kuna_return": "unsigned int"
+      }
+    },
+    "types": [
+      "void*"
+    ],
+    "return": "void",
+    "source": "abi/host_compass.cpp",
+    "output": "evidence/typed-host-compass/172de0.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-host-compass/batch.assertions",
+    "assertions_sha256": "e8e96d23eaae2e3dc6ea70f33a03bb5c718a5dd8d447b9f9790fad1473a08c46",
+    "output_sha256": "e16e75447f7cf994c5d3d74ab325744f6fe2c44ad4f1f16a6b02bcb308b97df5",
+    "json_output": "evidence/typed-host-compass/batch.json",
+    "json_sha256": "a7142ea701a55e7512654a05893aedc8fc02df4e8275404e749c10ddf6b7d514"
+  },
+  {
+    "addr": "0x18128c",
+    "name": "CCanTrumpchiWc::SendCompass",
+    "symbols": [
+      "_ZN14CCanTrumpchiWc11SendCompassEv"
+    ],
+    "dependencies": {
+      "_Z12GetTickCountv": {
+        "addr": "0xc8034",
+        "name": "GetTickCount()",
+        "symbol": "_Z12GetTickCountv",
+        "types": [],
+        "return": "unsigned int",
+        "member": false,
+        "inferred_kuna_return": "int4"
+      },
+      "_Z15Can_GetNaviInfoR12Can_NaviInfo": {
+        "addr": "0xc8904",
+        "name": "Can_GetNaviInfo(Can_NaviInfo&)",
+        "symbol": "_Z15Can_GetNaviInfoR12Can_NaviInfo",
+        "types": [
+          "void*"
+        ],
+        "return": "unsigned int",
+        "member": false,
+        "inferred_kuna_return": "unsigned int"
+      }
+    },
+    "types": [
+      "void*"
+    ],
+    "return": "unsigned int",
+    "source": "abi/host_compass.cpp",
+    "output": "evidence/typed-host-compass/18128c.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-host-compass/batch.assertions",
+    "assertions_sha256": "e8e96d23eaae2e3dc6ea70f33a03bb5c718a5dd8d447b9f9790fad1473a08c46",
+    "output_sha256": "3f78195e12f596b2aa565248d17741521619d5ef8d29f17ffa167b17d20022a2",
+    "json_output": "evidence/typed-host-compass/batch.json",
+    "json_sha256": "a7142ea701a55e7512654a05893aedc8fc02df4e8275404e749c10ddf6b7d514"
+  },
+  {
+    "addr": "0x182540",
+    "name": "CCanChryslerWc::SendCompass",
+    "symbols": [
+      "_ZN14CCanChryslerWc11SendCompassEv"
+    ],
+    "dependencies": {
+      "_Z12GetTickCountv": {
+        "addr": "0xc8034",
+        "name": "GetTickCount()",
+        "symbol": "_Z12GetTickCountv",
+        "types": [],
+        "return": "unsigned int",
+        "member": false,
+        "inferred_kuna_return": "int4"
+      },
+      "_Z15Can_GetNaviInfoR12Can_NaviInfo": {
+        "addr": "0xc8904",
+        "name": "Can_GetNaviInfo(Can_NaviInfo&)",
+        "symbol": "_Z15Can_GetNaviInfoR12Can_NaviInfo",
+        "types": [
+          "void*"
+        ],
+        "return": "unsigned int",
+        "member": false,
+        "inferred_kuna_return": "unsigned int"
+      }
+    },
+    "types": [
+      "void*"
+    ],
+    "return": "unsigned int",
+    "source": "abi/host_compass.cpp",
+    "output": "evidence/typed-host-compass/182540.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-host-compass/batch.assertions",
+    "assertions_sha256": "e8e96d23eaae2e3dc6ea70f33a03bb5c718a5dd8d447b9f9790fad1473a08c46",
+    "output_sha256": "e46f9d967d904481aba6844f3a44695ce6378a0dbc08de559ce344be42492284",
+    "json_output": "evidence/typed-host-compass/batch.json",
+    "json_sha256": "a7142ea701a55e7512654a05893aedc8fc02df4e8275404e749c10ddf6b7d514"
+  },
+  {
+    "addr": "0x1846f0",
+    "name": "CCanBenzWc::SendHostInfo",
+    "symbols": [
+      "_ZN10CCanBenzWc12SendHostInfoEv"
+    ],
+    "dependencies": {
+      "_Z12GetTickCountv": {
+        "addr": "0xc8034",
+        "name": "GetTickCount()",
+        "symbol": "_Z12GetTickCountv",
+        "types": [],
+        "return": "unsigned int",
+        "member": false,
+        "inferred_kuna_return": "int4"
+      },
+      "_Z13Can_GetUIModev": {
+        "addr": "0xc8b08",
+        "name": "Can_GetUIMode()",
+        "symbol": "_Z13Can_GetUIModev",
+        "types": [],
+        "return": "unsigned int",
+        "member": false,
+        "inferred_kuna_return": "unsigned int"
+      },
+      "_ZN4CCan12GetMediaInfoEv": {
+        "addr": "0xc4fbe",
+        "name": "CCan::GetMediaInfo()",
+        "symbol": "_ZN4CCan12GetMediaInfoEv",
+        "types": [
+          "void*"
+        ],
+        "return": "unsigned int",
+        "member": true,
+        "inferred_kuna_return": "unsigned int"
+      },
+      "_ZN4CCan12GetRadioInfoEv": {
+        "addr": "0xc4fb4",
+        "name": "CCan::GetRadioInfo()",
+        "symbol": "_ZN4CCan12GetRadioInfoEv",
+        "types": [
+          "void*"
+        ],
+        "return": "void",
+        "member": true,
+        "inferred_kuna_return": "void"
+      },
+      "_ZNK4CCan13GetCanSubTypeEv": {
+        "addr": "0xc48ca",
+        "name": "CCan::GetCanSubType() const",
+        "symbol": "_ZNK4CCan13GetCanSubTypeEv",
+        "types": [
+          "void*"
+        ],
+        "return": "unsigned int",
+        "member": true,
+        "inferred_kuna_return": "unsigned int"
+      }
+    },
+    "types": [
+      "void*"
+    ],
+    "return": "unsigned int",
+    "source": "abi/host_compass.cpp",
+    "output": "evidence/typed-host-compass/1846f0.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-host-compass/batch.assertions",
+    "assertions_sha256": "e8e96d23eaae2e3dc6ea70f33a03bb5c718a5dd8d447b9f9790fad1473a08c46",
+    "output_sha256": "75f5a6ab9a11940c07d8c79c2ffe0fe4a6faae671b02a52ca5c4692a609f7e39",
+    "json_output": "evidence/typed-host-compass/batch.json",
+    "json_sha256": "a7142ea701a55e7512654a05893aedc8fc02df4e8275404e749c10ddf6b7d514"
+  },
+  {
+    "addr": "0x1862d8",
+    "name": "CCanJeepWc::SendHostInfo",
+    "symbols": [
+      "_ZN10CCanJeepWc12SendHostInfoEv"
+    ],
+    "dependencies": {
+      "_Z12GetTickCountv": {
+        "addr": "0xc8034",
+        "name": "GetTickCount()",
+        "symbol": "_Z12GetTickCountv",
+        "types": [],
+        "return": "unsigned int",
+        "member": false,
+        "inferred_kuna_return": "int4"
+      },
+      "_Z13Can_GetBtInfoR9CanBTInfo": {
+        "addr": "0xc8418",
+        "name": "Can_GetBtInfo(CanBTInfo&)",
+        "symbol": "_Z13Can_GetBtInfoR9CanBTInfo",
+        "types": [
+          "void*"
+        ],
+        "return": "unsigned int",
+        "member": false,
+        "inferred_kuna_return": "unsigned int"
+      },
+      "_Z13Can_GetUIModev": {
+        "addr": "0xc8b08",
+        "name": "Can_GetUIMode()",
+        "symbol": "_Z13Can_GetUIModev",
+        "types": [],
+        "return": "unsigned int",
+        "member": false,
+        "inferred_kuna_return": "unsigned int"
+      },
+      "_Z16Can_GetMediaInfoR13Can_MediaInfo": {
+        "addr": "0xc86bc",
+        "name": "Can_GetMediaInfo(Can_MediaInfo&)",
+        "symbol": "_Z16Can_GetMediaInfoR13Can_MediaInfo",
+        "types": [
+          "void*"
+        ],
+        "return": "unsigned int",
+        "member": false,
+        "inferred_kuna_return": "unsigned int"
+      },
+      "_ZN4CCan12GetRadioInfoEv": {
+        "addr": "0xc4fb4",
+        "name": "CCan::GetRadioInfo()",
+        "symbol": "_ZN4CCan12GetRadioInfoEv",
+        "types": [
+          "void*"
+        ],
+        "return": "void",
+        "member": true,
+        "inferred_kuna_return": "void"
+      }
+    },
+    "types": [
+      "void*"
+    ],
+    "return": "unsigned int",
+    "source": "abi/host_compass.cpp",
+    "output": "evidence/typed-host-compass/1862d8.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-host-compass/batch.assertions",
+    "assertions_sha256": "e8e96d23eaae2e3dc6ea70f33a03bb5c718a5dd8d447b9f9790fad1473a08c46",
+    "output_sha256": "d9b9e1348af0999446902ccdd11a1c81f4b3760f3a35223100413be3a152a13f",
+    "json_output": "evidence/typed-host-compass/batch.json",
+    "json_sha256": "a7142ea701a55e7512654a05893aedc8fc02df4e8275404e749c10ddf6b7d514"
+  },
+  {
+    "addr": "0x186bc0",
+    "name": "CCanHondaOldSysWc::SendHostInfo",
+    "symbols": [
+      "_ZN17CCanHondaOldSysWc12SendHostInfoEv"
+    ],
+    "dependencies": {
+      "_Z13Can_GetBtInfoR9CanBTInfo": {
+        "addr": "0xc8418",
+        "name": "Can_GetBtInfo(CanBTInfo&)",
+        "symbol": "_Z13Can_GetBtInfoR9CanBTInfo",
+        "types": [
+          "void*"
+        ],
+        "return": "unsigned int",
+        "member": false,
+        "inferred_kuna_return": "unsigned int"
+      },
+      "_Z13Can_GetUIModev": {
+        "addr": "0xc8b08",
+        "name": "Can_GetUIMode()",
+        "symbol": "_Z13Can_GetUIModev",
+        "types": [],
+        "return": "unsigned int",
+        "member": false,
+        "inferred_kuna_return": "unsigned int"
+      },
+      "_Z16Can_GetMediaInfoR13Can_MediaInfo": {
+        "addr": "0xc86bc",
+        "name": "Can_GetMediaInfo(Can_MediaInfo&)",
+        "symbol": "_Z16Can_GetMediaInfoR13Can_MediaInfo",
+        "types": [
+          "void*"
+        ],
+        "return": "unsigned int",
+        "member": false,
+        "inferred_kuna_return": "unsigned int"
+      },
+      "_ZN4CCan12GetRadioInfoEv": {
+        "addr": "0xc4fb4",
+        "name": "CCan::GetRadioInfo()",
+        "symbol": "_ZN4CCan12GetRadioInfoEv",
+        "types": [
+          "void*"
+        ],
+        "return": "void",
+        "member": true,
+        "inferred_kuna_return": "void"
+      }
+    },
+    "types": [
+      "void*"
+    ],
+    "return": "unsigned int",
+    "source": "abi/host_compass.cpp",
+    "output": "evidence/typed-host-compass/186bc0.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-host-compass/batch.assertions",
+    "assertions_sha256": "e8e96d23eaae2e3dc6ea70f33a03bb5c718a5dd8d447b9f9790fad1473a08c46",
+    "output_sha256": "be6f06772a50ea655450877a12982a4e632729e1df0d28020e7756621e12dd13",
+    "json_output": "evidence/typed-host-compass/batch.json",
+    "json_sha256": "a7142ea701a55e7512654a05893aedc8fc02df4e8275404e749c10ddf6b7d514"
+  },
+  {
+    "addr": "0x188c74",
+    "name": "CCanChryslerCompassWc::SendCompass",
+    "symbols": [
+      "_ZN21CCanChryslerCompassWc11SendCompassEv"
+    ],
+    "dependencies": {
+      "_Z12GetTickCountv": {
+        "addr": "0xc8034",
+        "name": "GetTickCount()",
+        "symbol": "_Z12GetTickCountv",
+        "types": [],
+        "return": "unsigned int",
+        "member": false,
+        "inferred_kuna_return": "int4"
+      },
+      "_Z15Can_GetNaviInfoR12Can_NaviInfo": {
+        "addr": "0xc8904",
+        "name": "Can_GetNaviInfo(Can_NaviInfo&)",
+        "symbol": "_Z15Can_GetNaviInfoR12Can_NaviInfo",
+        "types": [
+          "void*"
+        ],
+        "return": "unsigned int",
+        "member": false,
+        "inferred_kuna_return": "unsigned int"
+      }
+    },
+    "types": [
+      "void*"
+    ],
+    "return": "unsigned int",
+    "source": "abi/host_compass.cpp",
+    "output": "evidence/typed-host-compass/188c74.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-host-compass/batch.assertions",
+    "assertions_sha256": "e8e96d23eaae2e3dc6ea70f33a03bb5c718a5dd8d447b9f9790fad1473a08c46",
+    "output_sha256": "c518e01ae618ea3b5559c0a250b89c20ecff3865f891ba4b84bbe7711560978f",
+    "json_output": "evidence/typed-host-compass/batch.json",
+    "json_sha256": "a7142ea701a55e7512654a05893aedc8fc02df4e8275404e749c10ddf6b7d514"
+  },
+  {
+    "addr": "0x18e130",
+    "name": "CCanX802013Wc::SendHostInfo",
+    "symbols": [
+      "_ZN13CCanX802013Wc12SendHostInfoEv"
+    ],
+    "dependencies": {
+      "_Z12GetTickCountv": {
+        "addr": "0xc8034",
+        "name": "GetTickCount()",
+        "symbol": "_Z12GetTickCountv",
+        "types": [],
+        "return": "unsigned int",
+        "member": false,
+        "inferred_kuna_return": "int4"
+      },
+      "_Z13Can_GetBtInfoR9CanBTInfo": {
+        "addr": "0xc8418",
+        "name": "Can_GetBtInfo(CanBTInfo&)",
+        "symbol": "_Z13Can_GetBtInfoR9CanBTInfo",
+        "types": [
+          "void*"
+        ],
+        "return": "unsigned int",
+        "member": false,
+        "inferred_kuna_return": "unsigned int"
+      },
+      "_Z13Can_GetUIModev": {
+        "addr": "0xc8b08",
+        "name": "Can_GetUIMode()",
+        "symbol": "_Z13Can_GetUIModev",
+        "types": [],
+        "return": "unsigned int",
+        "member": false,
+        "inferred_kuna_return": "unsigned int"
+      },
+      "_Z16Can_GetMediaInfoR13Can_MediaInfo": {
+        "addr": "0xc86bc",
+        "name": "Can_GetMediaInfo(Can_MediaInfo&)",
+        "symbol": "_Z16Can_GetMediaInfoR13Can_MediaInfo",
+        "types": [
+          "void*"
+        ],
+        "return": "unsigned int",
+        "member": false,
+        "inferred_kuna_return": "unsigned int"
+      },
+      "_ZN4CCan12GetRadioInfoEv": {
+        "addr": "0xc4fb4",
+        "name": "CCan::GetRadioInfo()",
+        "symbol": "_ZN4CCan12GetRadioInfoEv",
+        "types": [
+          "void*"
+        ],
+        "return": "void",
+        "member": true,
+        "inferred_kuna_return": "void"
+      }
+    },
+    "types": [
+      "void*"
+    ],
+    "return": "unsigned int",
+    "source": "abi/host_compass.cpp",
+    "output": "evidence/typed-host-compass/18e130.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-host-compass/batch.assertions",
+    "assertions_sha256": "e8e96d23eaae2e3dc6ea70f33a03bb5c718a5dd8d447b9f9790fad1473a08c46",
+    "output_sha256": "5b32594491d8720970e73381ac5e80755e255712a22b6ccc2c4f0eb0261f5b41",
+    "json_output": "evidence/typed-host-compass/batch.json",
+    "json_sha256": "a7142ea701a55e7512654a05893aedc8fc02df4e8275404e749c10ddf6b7d514"
+  },
+  {
+    "addr": "0x1927dc",
+    "name": "CCanProscheOd::SendHostInfo",
+    "symbols": [
+      "_ZN13CCanProscheOd12SendHostInfoEv"
+    ],
+    "dependencies": {
+      "_Z10Can_GetVolv": {
+        "addr": "0xc8b14",
+        "name": "Can_GetVol()",
+        "symbol": "_Z10Can_GetVolv",
+        "types": [],
+        "return": "unsigned int",
+        "member": false,
+        "inferred_kuna_return": "unsigned int"
+      },
+      "_Z12GetTickCountv": {
+        "addr": "0xc8034",
+        "name": "GetTickCount()",
+        "symbol": "_Z12GetTickCountv",
+        "types": [],
+        "return": "unsigned int",
+        "member": false,
+        "inferred_kuna_return": "int4"
+      },
+      "_Z13Can_GetUIModev": {
+        "addr": "0xc8b08",
+        "name": "Can_GetUIMode()",
+        "symbol": "_Z13Can_GetUIModev",
+        "types": [],
+        "return": "unsigned int",
+        "member": false,
+        "inferred_kuna_return": "unsigned int"
+      },
+      "_Z13Gan_IsVolMutev": {
+        "addr": "0xc8b2c",
+        "name": "Gan_IsVolMute()",
+        "symbol": "_Z13Gan_IsVolMutev",
+        "types": [],
+        "return": "unsigned int",
+        "member": false,
+        "inferred_kuna_return": "unsigned int"
+      },
+      "_Z5Sleepi": {
+        "addr": "0xc8ca8",
+        "name": "Sleep(int)",
+        "symbol": "_Z5Sleepi",
+        "types": [
+          "int"
+        ],
+        "return": "unsigned int",
+        "member": false,
+        "inferred_kuna_return": "cxa_finalize(void)"
+      },
+      "_ZN4CCan12GetMediaInfoEv": {
+        "addr": "0xc4fbe",
+        "name": "CCan::GetMediaInfo()",
+        "symbol": "_ZN4CCan12GetMediaInfoEv",
+        "types": [
+          "void*"
+        ],
+        "return": "unsigned int",
+        "member": true,
+        "inferred_kuna_return": "unsigned int"
+      },
+      "_ZN4CCan12GetRadioInfoEv": {
+        "addr": "0xc4fb4",
+        "name": "CCan::GetRadioInfo()",
+        "symbol": "_ZN4CCan12GetRadioInfoEv",
+        "types": [
+          "void*"
+        ],
+        "return": "void",
+        "member": true,
+        "inferred_kuna_return": "void"
+      },
+      "_ZN4CCan9GetBtInfoEv": {
+        "addr": "0xc4f9c",
+        "name": "CCan::GetBtInfo()",
+        "symbol": "_ZN4CCan9GetBtInfoEv",
+        "types": [
+          "void*"
+        ],
+        "return": "unsigned int",
+        "member": true,
+        "inferred_kuna_return": "unsigned int"
+      }
+    },
+    "types": [
+      "void*"
+    ],
+    "return": "void",
+    "source": "abi/host_compass.cpp",
+    "output": "evidence/typed-host-compass/1927dc.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-host-compass/batch.assertions",
+    "assertions_sha256": "e8e96d23eaae2e3dc6ea70f33a03bb5c718a5dd8d447b9f9790fad1473a08c46",
+    "output_sha256": "4a92eac8d5c1d2eabfacfb0500b44e2d232c7db43cc9cd45227dc5818ab4ece1",
+    "json_output": "evidence/typed-host-compass/batch.json",
+    "json_sha256": "a7142ea701a55e7512654a05893aedc8fc02df4e8275404e749c10ddf6b7d514"
+  },
+  {
+    "addr": "0x192aec",
+    "name": "CCanProscheOd::SendCompass",
+    "symbols": [
+      "_ZN13CCanProscheOd11SendCompassEv"
+    ],
+    "dependencies": {
+      "_Z12GetTickCountv": {
+        "addr": "0xc8034",
+        "name": "GetTickCount()",
+        "symbol": "_Z12GetTickCountv",
+        "types": [],
+        "return": "unsigned int",
+        "member": false,
+        "inferred_kuna_return": "int4"
+      },
+      "_Z15Can_GetNaviInfoR12Can_NaviInfo": {
+        "addr": "0xc8904",
+        "name": "Can_GetNaviInfo(Can_NaviInfo&)",
+        "symbol": "_Z15Can_GetNaviInfoR12Can_NaviInfo",
+        "types": [
+          "void*"
+        ],
+        "return": "unsigned int",
+        "member": false,
+        "inferred_kuna_return": "unsigned int"
+      },
+      "_ZN13CCanProscheOd7SendCmdEhh": {
+        "addr": "0x192a34",
+        "name": "CCanProscheOd::SendCmd(unsigned char, unsigned char)",
+        "symbol": "_ZN13CCanProscheOd7SendCmdEhh",
+        "types": [
+          "void*",
+          "unsigned char",
+          "unsigned char"
+        ],
+        "return": "void",
+        "member": true,
+        "inferred_kuna_return": "void"
+      }
+    },
+    "types": [
+      "void*"
+    ],
+    "return": "void",
+    "source": "abi/host_compass.cpp",
+    "output": "evidence/typed-host-compass/192aec.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-host-compass/batch.assertions",
+    "assertions_sha256": "e8e96d23eaae2e3dc6ea70f33a03bb5c718a5dd8d447b9f9790fad1473a08c46",
+    "output_sha256": "c47542ce9e17cfa6bd381e6aa2c9b03fe25542af94a52e0c0b2d9bce1d8617b6",
+    "json_output": "evidence/typed-host-compass/batch.json",
+    "json_sha256": "a7142ea701a55e7512654a05893aedc8fc02df4e8275404e749c10ddf6b7d514"
+  },
+  {
+    "addr": "0x1997e4",
+    "name": "CCanGM_Rzc::SendHostInfo",
+    "symbols": [
+      "_ZN10CCanGM_Rzc12SendHostInfoEv"
+    ],
+    "dependencies": {
+      "_Z12GetTickCountv": {
+        "addr": "0xc8034",
+        "name": "GetTickCount()",
+        "symbol": "_Z12GetTickCountv",
+        "types": [],
+        "return": "unsigned int",
+        "member": false,
+        "inferred_kuna_return": "int4"
+      },
+      "_Z13Can_GetUIModev": {
+        "addr": "0xc8b08",
+        "name": "Can_GetUIMode()",
+        "symbol": "_Z13Can_GetUIModev",
+        "types": [],
+        "return": "unsigned int",
+        "member": false,
+        "inferred_kuna_return": "unsigned int"
+      },
+      "_Z16Can_GetMediaInfoR13Can_MediaInfo": {
+        "addr": "0xc86bc",
+        "name": "Can_GetMediaInfo(Can_MediaInfo&)",
+        "symbol": "_Z16Can_GetMediaInfoR13Can_MediaInfo",
+        "types": [
+          "void*"
+        ],
+        "return": "unsigned int",
+        "member": false,
+        "inferred_kuna_return": "unsigned int"
+      },
+      "_Z22Can_GetRadioCurFreqStrPc": {
+        "addr": "0xc85a0",
+        "name": "Can_GetRadioCurFreqStr(char*)",
+        "symbol": "_Z22Can_GetRadioCurFreqStrPc",
+        "types": [
+          "char*"
+        ],
+        "return": "unsigned int",
+        "member": false,
+        "inferred_kuna_return": "unsigned int"
+      },
+      "_ZN4CCan12GetRadioInfoEv": {
+        "addr": "0xc4fb4",
+        "name": "CCan::GetRadioInfo()",
+        "symbol": "_ZN4CCan12GetRadioInfoEv",
+        "types": [
+          "void*"
+        ],
+        "return": "void",
+        "member": true,
+        "inferred_kuna_return": "void"
+      },
+      "_ZNK4CCan13GetCanSubTypeEv": {
+        "addr": "0xc48ca",
+        "name": "CCan::GetCanSubType() const",
+        "symbol": "_ZNK4CCan13GetCanSubTypeEv",
+        "types": [
+          "void*"
+        ],
+        "return": "unsigned int",
+        "member": true,
+        "inferred_kuna_return": "unsigned int"
+      }
+    },
+    "types": [
+      "void*"
+    ],
+    "return": "unsigned int",
+    "source": "abi/host_compass.cpp",
+    "output": "evidence/typed-host-compass/1997e4.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-host-compass/batch.assertions",
+    "assertions_sha256": "e8e96d23eaae2e3dc6ea70f33a03bb5c718a5dd8d447b9f9790fad1473a08c46",
+    "output_sha256": "4502c20a91d2362526dd3563f4a6c08e07351e5f5fa5cdb94edd8d612876b6f2",
+    "json_output": "evidence/typed-host-compass/batch.json",
+    "json_sha256": "a7142ea701a55e7512654a05893aedc8fc02df4e8275404e749c10ddf6b7d514"
+  },
+  {
+    "addr": "0x19b174",
+    "name": "CCanBencRzc::SendHostInfo",
+    "symbols": [
+      "_ZN11CCanBencRzc12SendHostInfoEv"
+    ],
+    "dependencies": {
+      "_Z12GetTickCountv": {
+        "addr": "0xc8034",
+        "name": "GetTickCount()",
+        "symbol": "_Z12GetTickCountv",
+        "types": [],
+        "return": "unsigned int",
+        "member": false,
+        "inferred_kuna_return": "int4"
+      },
+      "_Z13Can_GetBtInfoR9CanBTInfo": {
+        "addr": "0xc8418",
+        "name": "Can_GetBtInfo(CanBTInfo&)",
+        "symbol": "_Z13Can_GetBtInfoR9CanBTInfo",
+        "types": [
+          "void*"
+        ],
+        "return": "unsigned int",
+        "member": false,
+        "inferred_kuna_return": "unsigned int"
+      },
+      "_Z13Can_GetUIModev": {
+        "addr": "0xc8b08",
+        "name": "Can_GetUIMode()",
+        "symbol": "_Z13Can_GetUIModev",
+        "types": [],
+        "return": "unsigned int",
+        "member": false,
+        "inferred_kuna_return": "unsigned int"
+      },
+      "_Z16Can_GetMediaInfoR13Can_MediaInfo": {
+        "addr": "0xc86bc",
+        "name": "Can_GetMediaInfo(Can_MediaInfo&)",
+        "symbol": "_Z16Can_GetMediaInfoR13Can_MediaInfo",
+        "types": [
+          "void*"
+        ],
+        "return": "unsigned int",
+        "member": false,
+        "inferred_kuna_return": "unsigned int"
+      },
+      "_ZN4CCan12GetRadioInfoEv": {
+        "addr": "0xc4fb4",
+        "name": "CCan::GetRadioInfo()",
+        "symbol": "_ZN4CCan12GetRadioInfoEv",
+        "types": [
+          "void*"
+        ],
+        "return": "void",
+        "member": true,
+        "inferred_kuna_return": "void"
+      },
+      "_ZNK4CCan13GetCanSubTypeEv": {
+        "addr": "0xc48ca",
+        "name": "CCan::GetCanSubType() const",
+        "symbol": "_ZNK4CCan13GetCanSubTypeEv",
+        "types": [
+          "void*"
+        ],
+        "return": "unsigned int",
+        "member": true,
+        "inferred_kuna_return": "unsigned int"
+      }
+    },
+    "types": [
+      "void*"
+    ],
+    "return": "void",
+    "source": "abi/host_compass.cpp",
+    "output": "evidence/typed-host-compass/19b174.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-host-compass/batch.assertions",
+    "assertions_sha256": "e8e96d23eaae2e3dc6ea70f33a03bb5c718a5dd8d447b9f9790fad1473a08c46",
+    "output_sha256": "7c1e4ebf738e52ba0d2fcced1e796afe0344b681d8064b491f372fe14c3627f1",
+    "json_output": "evidence/typed-host-compass/batch.json",
+    "json_sha256": "a7142ea701a55e7512654a05893aedc8fc02df4e8275404e749c10ddf6b7d514"
+  },
+  {
+    "addr": "0x19e388",
+    "name": "CCanVenuciaM50fWc::SendHostInfo",
+    "symbols": [
+      "_ZN17CCanVenuciaM50fWc12SendHostInfoEv"
+    ],
+    "dependencies": {
+      "_Z12GetTickCountv": {
+        "addr": "0xc8034",
+        "name": "GetTickCount()",
+        "symbol": "_Z12GetTickCountv",
+        "types": [],
+        "return": "unsigned int",
+        "member": false,
+        "inferred_kuna_return": "int4"
+      },
+      "_Z13Can_GetUIModev": {
+        "addr": "0xc8b08",
+        "name": "Can_GetUIMode()",
+        "symbol": "_Z13Can_GetUIModev",
+        "types": [],
+        "return": "unsigned int",
+        "member": false,
+        "inferred_kuna_return": "unsigned int"
+      },
+      "_Z16Can_GetMediaInfoR13Can_MediaInfo": {
+        "addr": "0xc86bc",
+        "name": "Can_GetMediaInfo(Can_MediaInfo&)",
+        "symbol": "_Z16Can_GetMediaInfoR13Can_MediaInfo",
+        "types": [
+          "void*"
+        ],
+        "return": "unsigned int",
+        "member": false,
+        "inferred_kuna_return": "unsigned int"
+      },
+      "_ZN4CCan12GetRadioInfoEv": {
+        "addr": "0xc4fb4",
+        "name": "CCan::GetRadioInfo()",
+        "symbol": "_ZN4CCan12GetRadioInfoEv",
+        "types": [
+          "void*"
+        ],
+        "return": "void",
+        "member": true,
+        "inferred_kuna_return": "void"
+      }
+    },
+    "types": [
+      "void*"
+    ],
+    "return": "unsigned int",
+    "source": "abi/host_compass.cpp",
+    "output": "evidence/typed-host-compass/19e388.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-host-compass/batch.assertions",
+    "assertions_sha256": "e8e96d23eaae2e3dc6ea70f33a03bb5c718a5dd8d447b9f9790fad1473a08c46",
+    "output_sha256": "c6e4c7f57786acbcda3e27b490a939014dac6f87993401d70d47eb3c8c0e8437",
+    "json_output": "evidence/typed-host-compass/batch.json",
+    "json_sha256": "a7142ea701a55e7512654a05893aedc8fc02df4e8275404e749c10ddf6b7d514"
+  },
+  {
+    "addr": "0x19f176",
+    "name": "CCanPorsCheLz::SendCompass",
+    "symbols": [
+      "_ZN13CCanPorsCheLz11SendCompassEv"
+    ],
+    "dependencies": {
+      "_Z12GetTickCountv": {
+        "addr": "0xc8034",
+        "name": "GetTickCount()",
+        "symbol": "_Z12GetTickCountv",
+        "types": [],
+        "return": "unsigned int",
+        "member": false,
+        "inferred_kuna_return": "int4"
+      },
+      "_Z15Can_GetNaviInfoR12Can_NaviInfo": {
+        "addr": "0xc8904",
+        "name": "Can_GetNaviInfo(Can_NaviInfo&)",
+        "symbol": "_Z15Can_GetNaviInfoR12Can_NaviInfo",
+        "types": [
+          "void*"
+        ],
+        "return": "unsigned int",
+        "member": false,
+        "inferred_kuna_return": "unsigned int"
+      },
+      "_ZN13CCanPorsCheLz10CompassSetEh": {
+        "addr": "0x19f166",
+        "name": "CCanPorsCheLz::CompassSet(unsigned char)",
+        "symbol": "_ZN13CCanPorsCheLz10CompassSetEh",
+        "types": [
+          "void*",
+          "unsigned char"
+        ],
+        "return": "void",
+        "member": true,
+        "inferred_kuna_return": "void"
+      }
+    },
+    "types": [
+      "void*"
+    ],
+    "return": "void",
+    "source": "abi/host_compass.cpp",
+    "output": "evidence/typed-host-compass/19f176.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-host-compass/batch.assertions",
+    "assertions_sha256": "e8e96d23eaae2e3dc6ea70f33a03bb5c718a5dd8d447b9f9790fad1473a08c46",
+    "output_sha256": "7e427d8284aebc81ebe4b4327e2ab2ff9252d72b3502bfde68e394316cca1a04",
+    "json_output": "evidence/typed-host-compass/batch.json",
+    "json_sha256": "a7142ea701a55e7512654a05893aedc8fc02df4e8275404e749c10ddf6b7d514"
+  },
+  {
+    "addr": "0x1a1ad8",
+    "name": "CCanCcHfDj::SendCompass",
+    "symbols": [
+      "_ZN10CCanCcHfDj11SendCompassEv"
+    ],
+    "dependencies": {
+      "_Z12GetTickCountv": {
+        "addr": "0xc8034",
+        "name": "GetTickCount()",
+        "symbol": "_Z12GetTickCountv",
+        "types": [],
+        "return": "unsigned int",
+        "member": false,
+        "inferred_kuna_return": "int4"
+      },
+      "_Z15Can_GetNaviInfoR12Can_NaviInfo": {
+        "addr": "0xc8904",
+        "name": "Can_GetNaviInfo(Can_NaviInfo&)",
+        "symbol": "_Z15Can_GetNaviInfoR12Can_NaviInfo",
+        "types": [
+          "void*"
+        ],
+        "return": "unsigned int",
+        "member": false,
+        "inferred_kuna_return": "unsigned int"
+      }
+    },
+    "types": [
+      "void*"
+    ],
+    "return": "unsigned int",
+    "source": "abi/host_compass.cpp",
+    "output": "evidence/typed-host-compass/1a1ad8.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-host-compass/batch.assertions",
+    "assertions_sha256": "e8e96d23eaae2e3dc6ea70f33a03bb5c718a5dd8d447b9f9790fad1473a08c46",
+    "output_sha256": "76518cafb07c1ed0cbefdeca50e831d3e8094b8472dfcfc302fb0e556b56f96c",
+    "json_output": "evidence/typed-host-compass/batch.json",
+    "json_sha256": "a7142ea701a55e7512654a05893aedc8fc02df4e8275404e749c10ddf6b7d514"
+  },
+  {
+    "addr": "0x1a2b6c",
+    "name": "CCanLieBaoWc::SendHostInfo",
+    "symbols": [
+      "_ZN12CCanLieBaoWc12SendHostInfoEv"
+    ],
+    "dependencies": {
+      "_Z12GetTickCountv": {
+        "addr": "0xc8034",
+        "name": "GetTickCount()",
+        "symbol": "_Z12GetTickCountv",
+        "types": [],
+        "return": "unsigned int",
+        "member": false,
+        "inferred_kuna_return": "int4"
+      },
+      "_Z13Can_GetBtInfoR9CanBTInfo": {
+        "addr": "0xc8418",
+        "name": "Can_GetBtInfo(CanBTInfo&)",
+        "symbol": "_Z13Can_GetBtInfoR9CanBTInfo",
+        "types": [
+          "void*"
+        ],
+        "return": "unsigned int",
+        "member": false,
+        "inferred_kuna_return": "unsigned int"
+      },
+      "_Z13Can_GetUIModev": {
+        "addr": "0xc8b08",
+        "name": "Can_GetUIMode()",
+        "symbol": "_Z13Can_GetUIModev",
+        "types": [],
+        "return": "unsigned int",
+        "member": false,
+        "inferred_kuna_return": "unsigned int"
+      },
+      "_ZN4CCan12GetRadioInfoEv": {
+        "addr": "0xc4fb4",
+        "name": "CCan::GetRadioInfo()",
+        "symbol": "_ZN4CCan12GetRadioInfoEv",
+        "types": [
+          "void*"
+        ],
+        "return": "void",
+        "member": true,
+        "inferred_kuna_return": "void"
+      }
+    },
+    "types": [
+      "void*"
+    ],
+    "return": "unsigned int",
+    "source": "abi/host_compass.cpp",
+    "output": "evidence/typed-host-compass/1a2b6c.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-host-compass/batch.assertions",
+    "assertions_sha256": "e8e96d23eaae2e3dc6ea70f33a03bb5c718a5dd8d447b9f9790fad1473a08c46",
+    "output_sha256": "8f204c8b438321a0608e1dfb6b59dc2a2480f26096236a438038e6d7064d92e3",
+    "json_output": "evidence/typed-host-compass/batch.json",
+    "json_sha256": "a7142ea701a55e7512654a05893aedc8fc02df4e8275404e749c10ddf6b7d514"
+  },
+  {
+    "addr": "0x1a4184",
+    "name": "CCanSeDx7Rzc::SendCompass",
+    "symbols": [
+      "_ZN12CCanSeDx7Rzc11SendCompassEv"
+    ],
+    "dependencies": {
+      "_Z12GetTickCountv": {
+        "addr": "0xc8034",
+        "name": "GetTickCount()",
+        "symbol": "_Z12GetTickCountv",
+        "types": [],
+        "return": "unsigned int",
+        "member": false,
+        "inferred_kuna_return": "int4"
+      },
+      "_Z15Can_GetNaviInfoR12Can_NaviInfo": {
+        "addr": "0xc8904",
+        "name": "Can_GetNaviInfo(Can_NaviInfo&)",
+        "symbol": "_Z15Can_GetNaviInfoR12Can_NaviInfo",
+        "types": [
+          "void*"
+        ],
+        "return": "unsigned int",
+        "member": false,
+        "inferred_kuna_return": "unsigned int"
+      }
+    },
+    "types": [
+      "void*"
+    ],
+    "return": "unsigned int",
+    "source": "abi/host_compass.cpp",
+    "output": "evidence/typed-host-compass/1a4184.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-host-compass/batch.assertions",
+    "assertions_sha256": "e8e96d23eaae2e3dc6ea70f33a03bb5c718a5dd8d447b9f9790fad1473a08c46",
+    "output_sha256": "e17098e4aee51f928f817de79cd78f937730d12c886b0c3386dd7dbcc56eed97",
+    "json_output": "evidence/typed-host-compass/batch.json",
+    "json_sha256": "a7142ea701a55e7512654a05893aedc8fc02df4e8275404e749c10ddf6b7d514"
+  },
+  {
+    "addr": "0x1a8e88",
+    "name": "CCanFlatRzc::SendCompass",
+    "symbols": [
+      "_ZN11CCanFlatRzc11SendCompassEv"
+    ],
+    "dependencies": {
+      "_Z12GetTickCountv": {
+        "addr": "0xc8034",
+        "name": "GetTickCount()",
+        "symbol": "_Z12GetTickCountv",
+        "types": [],
+        "return": "unsigned int",
+        "member": false,
+        "inferred_kuna_return": "int4"
+      },
+      "_Z15Can_GetNaviInfoR12Can_NaviInfo": {
+        "addr": "0xc8904",
+        "name": "Can_GetNaviInfo(Can_NaviInfo&)",
+        "symbol": "_Z15Can_GetNaviInfoR12Can_NaviInfo",
+        "types": [
+          "void*"
+        ],
+        "return": "unsigned int",
+        "member": false,
+        "inferred_kuna_return": "unsigned int"
+      }
+    },
+    "types": [
+      "void*"
+    ],
+    "return": "void",
+    "source": "abi/host_compass.cpp",
+    "output": "evidence/typed-host-compass/1a8e88.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-host-compass/batch.assertions",
+    "assertions_sha256": "e8e96d23eaae2e3dc6ea70f33a03bb5c718a5dd8d447b9f9790fad1473a08c46",
+    "output_sha256": "a0ff120d1c3eee29e0873e1477f063460b0be19efcf89c67e8511d7b989ac9c0",
+    "json_output": "evidence/typed-host-compass/batch.json",
+    "json_sha256": "a7142ea701a55e7512654a05893aedc8fc02df4e8275404e749c10ddf6b7d514"
+  },
+  {
+    "addr": "0x1b2b04",
+    "name": "CCanAccord_Bnr::SendHostInfo",
+    "symbols": [
+      "_ZN14CCanAccord_Bnr12SendHostInfoEv"
+    ],
+    "dependencies": {
+      "_ZN14CCanAccord_Bnr11SendID3InfoEv": {
+        "addr": "0x1b2956",
+        "name": "CCanAccord_Bnr::SendID3Info()",
+        "symbol": "_ZN14CCanAccord_Bnr11SendID3InfoEv",
+        "types": [
+          "void*"
+        ],
+        "return": "unsigned int",
+        "member": true,
+        "inferred_kuna_return": "unsigned int"
+      },
+      "_ZN14CCanAccord_Bnr11SendPhoneNoEv": {
+        "addr": "0x1b26cc",
+        "name": "CCanAccord_Bnr::SendPhoneNo()",
+        "symbol": "_ZN14CCanAccord_Bnr11SendPhoneNoEv",
+        "types": [
+          "void*"
+        ],
+        "return": "void",
+        "member": true,
+        "inferred_kuna_return": "void"
+      },
+      "_ZN14CCanAccord_Bnr11SendSrcInfoEv": {
+        "addr": "0x1b25b6",
+        "name": "CCanAccord_Bnr::SendSrcInfo()",
+        "symbol": "_ZN14CCanAccord_Bnr11SendSrcInfoEv",
+        "types": [
+          "void*"
+        ],
+        "return": "void",
+        "member": true,
+        "inferred_kuna_return": "void"
+      },
+      "_ZN14CCanAccord_Bnr11SendVolInfoEv": {
+        "addr": "0x1b24ba",
+        "name": "CCanAccord_Bnr::SendVolInfo()",
+        "symbol": "_ZN14CCanAccord_Bnr11SendVolInfoEv",
+        "types": [
+          "void*"
+        ],
+        "return": "void",
+        "member": true,
+        "inferred_kuna_return": "void"
+      },
+      "_ZN14CCanAccord_Bnr13SendPhoneInfoEv": {
+        "addr": "0x1b24fc",
+        "name": "CCanAccord_Bnr::SendPhoneInfo()",
+        "symbol": "_ZN14CCanAccord_Bnr13SendPhoneInfoEv",
+        "types": [
+          "void*"
+        ],
+        "return": "unsigned int",
+        "member": true,
+        "inferred_kuna_return": "bool"
+      },
+      "_ZN4CCan9GetBtInfoEv": {
+        "addr": "0xc4f9c",
+        "name": "CCan::GetBtInfo()",
+        "symbol": "_ZN4CCan9GetBtInfoEv",
+        "types": [
+          "void*"
+        ],
+        "return": "unsigned int",
+        "member": true,
+        "inferred_kuna_return": "unsigned int"
+      }
+    },
+    "types": [
+      "void*"
+    ],
+    "return": "void",
+    "source": "abi/host_compass.cpp",
+    "output": "evidence/typed-host-compass/1b2b04.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-host-compass/batch.assertions",
+    "assertions_sha256": "e8e96d23eaae2e3dc6ea70f33a03bb5c718a5dd8d447b9f9790fad1473a08c46",
+    "output_sha256": "bac4cf12a6559856e65957c1850ba41ecc314d7fb4a77fed0e5a402e92a61a77",
+    "json_output": "evidence/typed-host-compass/batch.json",
+    "json_sha256": "a7142ea701a55e7512654a05893aedc8fc02df4e8275404e749c10ddf6b7d514"
+  },
+  {
+    "addr": "0x1b885c",
+    "name": "CCanSubuarXp::SendCompass",
+    "symbols": [
+      "_ZN12CCanSubuarXp11SendCompassEv"
+    ],
+    "dependencies": {
+      "_Z12GetTickCountv": {
+        "addr": "0xc8034",
+        "name": "GetTickCount()",
+        "symbol": "_Z12GetTickCountv",
+        "types": [],
+        "return": "unsigned int",
+        "member": false,
+        "inferred_kuna_return": "int4"
+      },
+      "_Z15Can_GetNaviInfoR12Can_NaviInfo": {
+        "addr": "0xc8904",
+        "name": "Can_GetNaviInfo(Can_NaviInfo&)",
+        "symbol": "_Z15Can_GetNaviInfoR12Can_NaviInfo",
+        "types": [
+          "void*"
+        ],
+        "return": "unsigned int",
+        "member": false,
+        "inferred_kuna_return": "unsigned int"
+      }
+    },
+    "types": [
+      "void*"
+    ],
+    "return": "unsigned int",
+    "source": "abi/host_compass.cpp",
+    "output": "evidence/typed-host-compass/1b885c.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-host-compass/batch.assertions",
+    "assertions_sha256": "e8e96d23eaae2e3dc6ea70f33a03bb5c718a5dd8d447b9f9790fad1473a08c46",
+    "output_sha256": "d83fc6d5279c0a65a884a148ee29f6713aab0cdec3e9af5002aa1860351554e1",
+    "json_output": "evidence/typed-host-compass/batch.json",
+    "json_sha256": "a7142ea701a55e7512654a05893aedc8fc02df4e8275404e749c10ddf6b7d514"
+  },
+  {
+    "addr": "0x1baacc",
+    "name": "CCanHondaDARzc::SendCompass",
+    "symbols": [
+      "_ZN14CCanHondaDARzc11SendCompassEv"
+    ],
+    "dependencies": {
+      "_Z12GetTickCountv": {
+        "addr": "0xc8034",
+        "name": "GetTickCount()",
+        "symbol": "_Z12GetTickCountv",
+        "types": [],
+        "return": "unsigned int",
+        "member": false,
+        "inferred_kuna_return": "int4"
+      },
+      "_Z15Can_GetNaviInfoR12Can_NaviInfo": {
+        "addr": "0xc8904",
+        "name": "Can_GetNaviInfo(Can_NaviInfo&)",
+        "symbol": "_Z15Can_GetNaviInfoR12Can_NaviInfo",
+        "types": [
+          "void*"
+        ],
+        "return": "unsigned int",
+        "member": false,
+        "inferred_kuna_return": "unsigned int"
+      }
+    },
+    "types": [
+      "void*"
+    ],
+    "return": "void",
+    "source": "abi/host_compass.cpp",
+    "output": "evidence/typed-host-compass/1baacc.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-host-compass/batch.assertions",
+    "assertions_sha256": "e8e96d23eaae2e3dc6ea70f33a03bb5c718a5dd8d447b9f9790fad1473a08c46",
+    "output_sha256": "07d8b05e3840c158b3441e9d451ec174450414574486761e13edd21c1fbc3d04",
+    "json_output": "evidence/typed-host-compass/batch.json",
+    "json_sha256": "a7142ea701a55e7512654a05893aedc8fc02df4e8275404e749c10ddf6b7d514"
+  },
+  {
+    "addr": "0x1bd91c",
+    "name": "CCanAudiRzc::SendHostInfo",
+    "symbols": [
+      "_ZN11CCanAudiRzc12SendHostInfoEv"
+    ],
+    "dependencies": {
+      "_Z12GetTickCountv": {
+        "addr": "0xc8034",
+        "name": "GetTickCount()",
+        "symbol": "_Z12GetTickCountv",
+        "types": [],
+        "return": "unsigned int",
+        "member": false,
+        "inferred_kuna_return": "int4"
+      },
+      "_Z13Can_GetUIModev": {
+        "addr": "0xc8b08",
+        "name": "Can_GetUIMode()",
+        "symbol": "_Z13Can_GetUIModev",
+        "types": [],
+        "return": "unsigned int",
+        "member": false,
+        "inferred_kuna_return": "unsigned int"
+      },
+      "_Z16Can_GetMediaInfoR13Can_MediaInfo": {
+        "addr": "0xc86bc",
+        "name": "Can_GetMediaInfo(Can_MediaInfo&)",
+        "symbol": "_Z16Can_GetMediaInfoR13Can_MediaInfo",
+        "types": [
+          "void*"
+        ],
+        "return": "unsigned int",
+        "member": false,
+        "inferred_kuna_return": "unsigned int"
+      },
+      "_ZN4CCan12GetRadioInfoEv": {
+        "addr": "0xc4fb4",
+        "name": "CCan::GetRadioInfo()",
+        "symbol": "_ZN4CCan12GetRadioInfoEv",
+        "types": [
+          "void*"
+        ],
+        "return": "void",
+        "member": true,
+        "inferred_kuna_return": "void"
+      }
+    },
+    "types": [
+      "void*"
+    ],
+    "return": "void",
+    "source": "abi/host_compass.cpp",
+    "output": "evidence/typed-host-compass/1bd91c.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-host-compass/batch.assertions",
+    "assertions_sha256": "e8e96d23eaae2e3dc6ea70f33a03bb5c718a5dd8d447b9f9790fad1473a08c46",
+    "output_sha256": "e4c16e3fe48c565618fc78de74ab51ab1865981e9b35ee766e1a5e54b833d7f7",
+    "json_output": "evidence/typed-host-compass/batch.json",
+    "json_sha256": "a7142ea701a55e7512654a05893aedc8fc02df4e8275404e749c10ddf6b7d514"
+  },
+  {
+    "addr": "0x1c1e78",
+    "name": "CCanMitSubishiOutLanderWc::SendHostInfo",
+    "symbols": [
+      "_ZN25CCanMitSubishiOutLanderWc12SendHostInfoEv"
+    ],
+    "dependencies": {
+      "_Z12GetTickCountv": {
+        "addr": "0xc8034",
+        "name": "GetTickCount()",
+        "symbol": "_Z12GetTickCountv",
+        "types": [],
+        "return": "unsigned int",
+        "member": false,
+        "inferred_kuna_return": "int4"
+      },
+      "_Z13Can_GetBtInfoR9CanBTInfo": {
+        "addr": "0xc8418",
+        "name": "Can_GetBtInfo(CanBTInfo&)",
+        "symbol": "_Z13Can_GetBtInfoR9CanBTInfo",
+        "types": [
+          "void*"
+        ],
+        "return": "unsigned int",
+        "member": false,
+        "inferred_kuna_return": "unsigned int"
+      },
+      "_Z13Can_GetUIModev": {
+        "addr": "0xc8b08",
+        "name": "Can_GetUIMode()",
+        "symbol": "_Z13Can_GetUIModev",
+        "types": [],
+        "return": "unsigned int",
+        "member": false,
+        "inferred_kuna_return": "unsigned int"
+      },
+      "_ZN4CCan12GetMediaInfoEv": {
+        "addr": "0xc4fbe",
+        "name": "CCan::GetMediaInfo()",
+        "symbol": "_ZN4CCan12GetMediaInfoEv",
+        "types": [
+          "void*"
+        ],
+        "return": "unsigned int",
+        "member": true,
+        "inferred_kuna_return": "unsigned int"
+      },
+      "_ZN4CCan12GetRadioInfoEv": {
+        "addr": "0xc4fb4",
+        "name": "CCan::GetRadioInfo()",
+        "symbol": "_ZN4CCan12GetRadioInfoEv",
+        "types": [
+          "void*"
+        ],
+        "return": "void",
+        "member": true,
+        "inferred_kuna_return": "void"
+      }
+    },
+    "types": [
+      "void*"
+    ],
+    "return": "unsigned int",
+    "source": "abi/host_compass.cpp",
+    "output": "evidence/typed-host-compass/1c1e78.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-host-compass/batch.assertions",
+    "assertions_sha256": "e8e96d23eaae2e3dc6ea70f33a03bb5c718a5dd8d447b9f9790fad1473a08c46",
+    "output_sha256": "59ae839dcbb426d1ee6a60b4b516a136a1f17261b3fd9830d0d6788a1a3fe8f2",
+    "json_output": "evidence/typed-host-compass/batch.json",
+    "json_sha256": "a7142ea701a55e7512654a05893aedc8fc02df4e8275404e749c10ddf6b7d514"
+  },
+  {
+    "addr": "0x1c415a",
+    "name": "CCanBmwRzc::SendHostInfo",
+    "symbols": [
+      "_ZN10CCanBmwRzc12SendHostInfoEv"
+    ],
+    "dependencies": {
+      "_Z13Can_GetUIModev": {
+        "addr": "0xc8b08",
+        "name": "Can_GetUIMode()",
+        "symbol": "_Z13Can_GetUIModev",
+        "types": [],
+        "return": "unsigned int",
+        "member": false,
+        "inferred_kuna_return": "unsigned int"
+      },
+      "_ZN4CCan12GetMediaInfoEv": {
+        "addr": "0xc4fbe",
+        "name": "CCan::GetMediaInfo()",
+        "symbol": "_ZN4CCan12GetMediaInfoEv",
+        "types": [
+          "void*"
+        ],
+        "return": "unsigned int",
+        "member": true,
+        "inferred_kuna_return": "unsigned int"
+      },
+      "_ZN4CCan12GetRadioInfoEv": {
+        "addr": "0xc4fb4",
+        "name": "CCan::GetRadioInfo()",
+        "symbol": "_ZN4CCan12GetRadioInfoEv",
+        "types": [
+          "void*"
+        ],
+        "return": "void",
+        "member": true,
+        "inferred_kuna_return": "void"
+      },
+      "_ZN4CCan9GetBtInfoEv": {
+        "addr": "0xc4f9c",
+        "name": "CCan::GetBtInfo()",
+        "symbol": "_ZN4CCan9GetBtInfoEv",
+        "types": [
+          "void*"
+        ],
+        "return": "unsigned int",
+        "member": true,
+        "inferred_kuna_return": "unsigned int"
+      }
+    },
+    "types": [
+      "void*"
+    ],
+    "return": "void",
+    "source": "abi/host_compass.cpp",
+    "output": "evidence/typed-host-compass/1c415a.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-host-compass/batch.assertions",
+    "assertions_sha256": "e8e96d23eaae2e3dc6ea70f33a03bb5c718a5dd8d447b9f9790fad1473a08c46",
+    "output_sha256": "0cc4a9b89e894df22c650a36c895402ddf51669445dec93b3c3a49febfbf88e4",
+    "json_output": "evidence/typed-host-compass/batch.json",
+    "json_sha256": "a7142ea701a55e7512654a05893aedc8fc02df4e8275404e749c10ddf6b7d514"
+  },
+  {
+    "addr": "0x1c56b8",
+    "name": "CCanSubuarRzc::SendHostInfo",
+    "symbols": [
+      "_ZN13CCanSubuarRzc12SendHostInfoEv"
+    ],
+    "dependencies": {
+      "_Z12GetTickCountv": {
+        "addr": "0xc8034",
+        "name": "GetTickCount()",
+        "symbol": "_Z12GetTickCountv",
+        "types": [],
+        "return": "unsigned int",
+        "member": false,
+        "inferred_kuna_return": "int4"
+      },
+      "_Z13Can_GetUIModev": {
+        "addr": "0xc8b08",
+        "name": "Can_GetUIMode()",
+        "symbol": "_Z13Can_GetUIModev",
+        "types": [],
+        "return": "unsigned int",
+        "member": false,
+        "inferred_kuna_return": "unsigned int"
+      },
+      "_ZN4CCan12GetMediaInfoEv": {
+        "addr": "0xc4fbe",
+        "name": "CCan::GetMediaInfo()",
+        "symbol": "_ZN4CCan12GetMediaInfoEv",
+        "types": [
+          "void*"
+        ],
+        "return": "unsigned int",
+        "member": true,
+        "inferred_kuna_return": "unsigned int"
+      },
+      "_ZN4CCan12GetRadioInfoEv": {
+        "addr": "0xc4fb4",
+        "name": "CCan::GetRadioInfo()",
+        "symbol": "_ZN4CCan12GetRadioInfoEv",
+        "types": [
+          "void*"
+        ],
+        "return": "void",
+        "member": true,
+        "inferred_kuna_return": "void"
+      },
+      "_ZN4CCan9GetBtInfoEv": {
+        "addr": "0xc4f9c",
+        "name": "CCan::GetBtInfo()",
+        "symbol": "_ZN4CCan9GetBtInfoEv",
+        "types": [
+          "void*"
+        ],
+        "return": "unsigned int",
+        "member": true,
+        "inferred_kuna_return": "unsigned int"
+      }
+    },
+    "types": [
+      "void*"
+    ],
+    "return": "void",
+    "source": "abi/host_compass.cpp",
+    "output": "evidence/typed-host-compass/1c56b8.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-host-compass/batch.assertions",
+    "assertions_sha256": "e8e96d23eaae2e3dc6ea70f33a03bb5c718a5dd8d447b9f9790fad1473a08c46",
+    "output_sha256": "2e6df91aa685cdc53c61d31138fea486ea3634b5f6b90b765771939b662cfd59",
+    "json_output": "evidence/typed-host-compass/batch.json",
+    "json_sha256": "a7142ea701a55e7512654a05893aedc8fc02df4e8275404e749c10ddf6b7d514"
+  },
+  {
+    "addr": "0x1c5a9c",
+    "name": "CCanSubuarRzc::SendCompass",
+    "symbols": [
+      "_ZN13CCanSubuarRzc11SendCompassEv"
+    ],
+    "dependencies": {
+      "_Z12GetTickCountv": {
+        "addr": "0xc8034",
+        "name": "GetTickCount()",
+        "symbol": "_Z12GetTickCountv",
+        "types": [],
+        "return": "unsigned int",
+        "member": false,
+        "inferred_kuna_return": "int4"
+      },
+      "_Z15Can_GetNaviInfoR12Can_NaviInfo": {
+        "addr": "0xc8904",
+        "name": "Can_GetNaviInfo(Can_NaviInfo&)",
+        "symbol": "_Z15Can_GetNaviInfoR12Can_NaviInfo",
+        "types": [
+          "void*"
+        ],
+        "return": "unsigned int",
+        "member": false,
+        "inferred_kuna_return": "unsigned int"
+      }
+    },
+    "types": [
+      "void*"
+    ],
+    "return": "unsigned int",
+    "source": "abi/host_compass.cpp",
+    "output": "evidence/typed-host-compass/1c5a9c.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-host-compass/batch.assertions",
+    "assertions_sha256": "e8e96d23eaae2e3dc6ea70f33a03bb5c718a5dd8d447b9f9790fad1473a08c46",
+    "output_sha256": "6cf6121bd8666fed182c17a4ab92da145a9566011fc53be5d9b03a52fc2024c2",
+    "json_output": "evidence/typed-host-compass/batch.json",
+    "json_sha256": "a7142ea701a55e7512654a05893aedc8fc02df4e8275404e749c10ddf6b7d514"
+  },
+  {
+    "addr": "0x1c95e0",
+    "name": "CCanFordXc::SendCompass",
+    "symbols": [
+      "_ZN10CCanFordXc11SendCompassEv"
+    ],
+    "dependencies": {
+      "_Z12GetTickCountv": {
+        "addr": "0xc8034",
+        "name": "GetTickCount()",
+        "symbol": "_Z12GetTickCountv",
+        "types": [],
+        "return": "unsigned int",
+        "member": false,
+        "inferred_kuna_return": "int4"
+      },
+      "_Z15Can_GetNaviInfoR12Can_NaviInfo": {
+        "addr": "0xc8904",
+        "name": "Can_GetNaviInfo(Can_NaviInfo&)",
+        "symbol": "_Z15Can_GetNaviInfoR12Can_NaviInfo",
+        "types": [
+          "void*"
+        ],
+        "return": "unsigned int",
+        "member": false,
+        "inferred_kuna_return": "unsigned int"
+      }
+    },
+    "types": [
+      "void*"
+    ],
+    "return": "void",
+    "source": "abi/host_compass.cpp",
+    "output": "evidence/typed-host-compass/1c95e0.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-host-compass/batch.assertions",
+    "assertions_sha256": "e8e96d23eaae2e3dc6ea70f33a03bb5c718a5dd8d447b9f9790fad1473a08c46",
+    "output_sha256": "7c51c792269b06ea2cc20dd1af78103c2bded11f585aed1c4c60190ed1b32499",
+    "json_output": "evidence/typed-host-compass/batch.json",
+    "json_sha256": "a7142ea701a55e7512654a05893aedc8fc02df4e8275404e749c10ddf6b7d514"
+  },
+  {
+    "addr": "0x1cc3e8",
+    "name": "CCanOpelWc::SendHostInfo",
+    "symbols": [
+      "_ZN10CCanOpelWc12SendHostInfoEv"
+    ],
+    "dependencies": {
+      "_Z12GetTickCountv": {
+        "addr": "0xc8034",
+        "name": "GetTickCount()",
+        "symbol": "_Z12GetTickCountv",
+        "types": [],
+        "return": "unsigned int",
+        "member": false,
+        "inferred_kuna_return": "int4"
+      },
+      "_Z13Can_GetUIModev": {
+        "addr": "0xc8b08",
+        "name": "Can_GetUIMode()",
+        "symbol": "_Z13Can_GetUIModev",
+        "types": [],
+        "return": "unsigned int",
+        "member": false,
+        "inferred_kuna_return": "unsigned int"
+      },
+      "_ZN4CCan12GetMediaInfoEv": {
+        "addr": "0xc4fbe",
+        "name": "CCan::GetMediaInfo()",
+        "symbol": "_ZN4CCan12GetMediaInfoEv",
+        "types": [
+          "void*"
+        ],
+        "return": "unsigned int",
+        "member": true,
+        "inferred_kuna_return": "unsigned int"
+      },
+      "_ZN4CCan12GetRadioInfoEv": {
+        "addr": "0xc4fb4",
+        "name": "CCan::GetRadioInfo()",
+        "symbol": "_ZN4CCan12GetRadioInfoEv",
+        "types": [
+          "void*"
+        ],
+        "return": "void",
+        "member": true,
+        "inferred_kuna_return": "void"
+      }
+    },
+    "types": [
+      "void*"
+    ],
+    "return": "unsigned int",
+    "source": "abi/host_compass.cpp",
+    "output": "evidence/typed-host-compass/1cc3e8.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-host-compass/batch.assertions",
+    "assertions_sha256": "e8e96d23eaae2e3dc6ea70f33a03bb5c718a5dd8d447b9f9790fad1473a08c46",
+    "output_sha256": "b926209b7767ac22d758e06926af9e4e7dd5607911b1522b1e0a7c17aae558df",
+    "json_output": "evidence/typed-host-compass/batch.json",
+    "json_sha256": "a7142ea701a55e7512654a05893aedc8fc02df4e8275404e749c10ddf6b7d514"
+  },
+  {
+    "addr": "0x1d24fe",
+    "name": "CCanFreemontXc::SendCompass",
+    "symbols": [
+      "_ZN14CCanFreemontXc11SendCompassEv"
+    ],
+    "dependencies": {
+      "_Z12GetTickCountv": {
+        "addr": "0xc8034",
+        "name": "GetTickCount()",
+        "symbol": "_Z12GetTickCountv",
+        "types": [],
+        "return": "unsigned int",
+        "member": false,
+        "inferred_kuna_return": "int4"
+      },
+      "_Z15Can_GetNaviInfoR12Can_NaviInfo": {
+        "addr": "0xc8904",
+        "name": "Can_GetNaviInfo(Can_NaviInfo&)",
+        "symbol": "_Z15Can_GetNaviInfoR12Can_NaviInfo",
+        "types": [
+          "void*"
+        ],
+        "return": "unsigned int",
+        "member": false,
+        "inferred_kuna_return": "unsigned int"
+      }
+    },
+    "types": [
+      "void*"
+    ],
+    "return": "void",
+    "source": "abi/host_compass.cpp",
+    "output": "evidence/typed-host-compass/1d24fe.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-host-compass/batch.assertions",
+    "assertions_sha256": "e8e96d23eaae2e3dc6ea70f33a03bb5c718a5dd8d447b9f9790fad1473a08c46",
+    "output_sha256": "3382bb5cbfc3f49e7109020bd1ca91a768a3de16ab9f1a659b957337990d7738",
+    "json_output": "evidence/typed-host-compass/batch.json",
+    "json_sha256": "a7142ea701a55e7512654a05893aedc8fc02df4e8275404e749c10ddf6b7d514"
+  },
+  {
+    "addr": "0x1d3d90",
+    "name": "CCanToyotaXc::SendCompass",
+    "symbols": [
+      "_ZN12CCanToyotaXc11SendCompassEv"
+    ],
+    "dependencies": {
+      "_Z12GetTickCountv": {
+        "addr": "0xc8034",
+        "name": "GetTickCount()",
+        "symbol": "_Z12GetTickCountv",
+        "types": [],
+        "return": "unsigned int",
+        "member": false,
+        "inferred_kuna_return": "int4"
+      },
+      "_Z15Can_GetNaviInfoR12Can_NaviInfo": {
+        "addr": "0xc8904",
+        "name": "Can_GetNaviInfo(Can_NaviInfo&)",
+        "symbol": "_Z15Can_GetNaviInfoR12Can_NaviInfo",
+        "types": [
+          "void*"
+        ],
+        "return": "unsigned int",
+        "member": false,
+        "inferred_kuna_return": "unsigned int"
+      }
+    },
+    "types": [
+      "void*"
+    ],
+    "return": "unsigned int",
+    "source": "abi/host_compass.cpp",
+    "output": "evidence/typed-host-compass/1d3d90.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-host-compass/batch.assertions",
+    "assertions_sha256": "e8e96d23eaae2e3dc6ea70f33a03bb5c718a5dd8d447b9f9790fad1473a08c46",
+    "output_sha256": "39ea1ec654418b43536bf6e614d53abe5af4331c16a06fe7a402a908f4cec3d4",
+    "json_output": "evidence/typed-host-compass/batch.json",
+    "json_sha256": "a7142ea701a55e7512654a05893aedc8fc02df4e8275404e749c10ddf6b7d514"
+  },
+  {
+    "addr": "0x1d9ae0",
+    "name": "CCanToyotaRdw::SendCompass",
+    "symbols": [
+      "_ZN13CCanToyotaRdw11SendCompassEv"
+    ],
+    "dependencies": {
+      "_Z12GetTickCountv": {
+        "addr": "0xc8034",
+        "name": "GetTickCount()",
+        "symbol": "_Z12GetTickCountv",
+        "types": [],
+        "return": "unsigned int",
+        "member": false,
+        "inferred_kuna_return": "int4"
+      },
+      "_Z15Can_GetNaviInfoR12Can_NaviInfo": {
+        "addr": "0xc8904",
+        "name": "Can_GetNaviInfo(Can_NaviInfo&)",
+        "symbol": "_Z15Can_GetNaviInfoR12Can_NaviInfo",
+        "types": [
+          "void*"
+        ],
+        "return": "unsigned int",
+        "member": false,
+        "inferred_kuna_return": "unsigned int"
+      }
+    },
+    "types": [
+      "void*"
+    ],
+    "return": "unsigned int",
+    "source": "abi/host_compass.cpp",
+    "output": "evidence/typed-host-compass/1d9ae0.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-host-compass/batch.assertions",
+    "assertions_sha256": "e8e96d23eaae2e3dc6ea70f33a03bb5c718a5dd8d447b9f9790fad1473a08c46",
+    "output_sha256": "be4482e210c171e6d0df642863ad398f37808169c12eb1eee8a1bce59243b957",
+    "json_output": "evidence/typed-host-compass/batch.json",
+    "json_sha256": "a7142ea701a55e7512654a05893aedc8fc02df4e8275404e749c10ddf6b7d514"
+  },
+  {
+    "addr": "0x1df0f4",
+    "name": "CCanAudiXp::SendHostInfo",
+    "symbols": [
+      "_ZN10CCanAudiXp12SendHostInfoEv"
+    ],
+    "dependencies": {
+      "_Z12GetTickCountv": {
+        "addr": "0xc8034",
+        "name": "GetTickCount()",
+        "symbol": "_Z12GetTickCountv",
+        "types": [],
+        "return": "unsigned int",
+        "member": false,
+        "inferred_kuna_return": "int4"
+      },
+      "_Z13Can_GetBtInfoR9CanBTInfo": {
+        "addr": "0xc8418",
+        "name": "Can_GetBtInfo(CanBTInfo&)",
+        "symbol": "_Z13Can_GetBtInfoR9CanBTInfo",
+        "types": [
+          "void*"
+        ],
+        "return": "unsigned int",
+        "member": false,
+        "inferred_kuna_return": "unsigned int"
+      },
+      "_Z13Can_GetUIModev": {
+        "addr": "0xc8b08",
+        "name": "Can_GetUIMode()",
+        "symbol": "_Z13Can_GetUIModev",
+        "types": [],
+        "return": "unsigned int",
+        "member": false,
+        "inferred_kuna_return": "unsigned int"
+      },
+      "_ZN4CCan12GetMediaInfoEv": {
+        "addr": "0xc4fbe",
+        "name": "CCan::GetMediaInfo()",
+        "symbol": "_ZN4CCan12GetMediaInfoEv",
+        "types": [
+          "void*"
+        ],
+        "return": "unsigned int",
+        "member": true,
+        "inferred_kuna_return": "unsigned int"
+      },
+      "_ZN4CCan12GetRadioInfoEv": {
+        "addr": "0xc4fb4",
+        "name": "CCan::GetRadioInfo()",
+        "symbol": "_ZN4CCan12GetRadioInfoEv",
+        "types": [
+          "void*"
+        ],
+        "return": "void",
+        "member": true,
+        "inferred_kuna_return": "void"
+      }
+    },
+    "types": [
+      "void*"
+    ],
+    "return": "void",
+    "source": "abi/host_compass.cpp",
+    "output": "evidence/typed-host-compass/1df0f4.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-host-compass/batch.assertions",
+    "assertions_sha256": "e8e96d23eaae2e3dc6ea70f33a03bb5c718a5dd8d447b9f9790fad1473a08c46",
+    "output_sha256": "8386dfb1adc0211c4d338b798ebebd700d7a75c1fd798360916bf32d1da61bee",
+    "json_output": "evidence/typed-host-compass/batch.json",
+    "json_sha256": "a7142ea701a55e7512654a05893aedc8fc02df4e8275404e749c10ddf6b7d514"
+  },
+  {
+    "addr": "0x1df400",
+    "name": "CCanFordRp3Xp::SendHostInfo",
+    "symbols": [
+      "_ZN13CCanFordRp3Xp12SendHostInfoEv"
+    ],
+    "dependencies": {
+      "_Z12GetTickCountv": {
+        "addr": "0xc8034",
+        "name": "GetTickCount()",
+        "symbol": "_Z12GetTickCountv",
+        "types": [],
+        "return": "unsigned int",
+        "member": false,
+        "inferred_kuna_return": "int4"
+      },
+      "_Z13Can_GetBtInfoR9CanBTInfo": {
+        "addr": "0xc8418",
+        "name": "Can_GetBtInfo(CanBTInfo&)",
+        "symbol": "_Z13Can_GetBtInfoR9CanBTInfo",
+        "types": [
+          "void*"
+        ],
+        "return": "unsigned int",
+        "member": false,
+        "inferred_kuna_return": "unsigned int"
+      },
+      "_Z13Can_GetUIModev": {
+        "addr": "0xc8b08",
+        "name": "Can_GetUIMode()",
+        "symbol": "_Z13Can_GetUIModev",
+        "types": [],
+        "return": "unsigned int",
+        "member": false,
+        "inferred_kuna_return": "unsigned int"
+      },
+      "_ZN4CCan12GetMediaInfoEv": {
+        "addr": "0xc4fbe",
+        "name": "CCan::GetMediaInfo()",
+        "symbol": "_ZN4CCan12GetMediaInfoEv",
+        "types": [
+          "void*"
+        ],
+        "return": "unsigned int",
+        "member": true,
+        "inferred_kuna_return": "unsigned int"
+      },
+      "_ZN4CCan12GetRadioInfoEv": {
+        "addr": "0xc4fb4",
+        "name": "CCan::GetRadioInfo()",
+        "symbol": "_ZN4CCan12GetRadioInfoEv",
+        "types": [
+          "void*"
+        ],
+        "return": "void",
+        "member": true,
+        "inferred_kuna_return": "void"
+      }
+    },
+    "types": [
+      "void*"
+    ],
+    "return": "void",
+    "source": "abi/host_compass.cpp",
+    "output": "evidence/typed-host-compass/1df400.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-host-compass/batch.assertions",
+    "assertions_sha256": "e8e96d23eaae2e3dc6ea70f33a03bb5c718a5dd8d447b9f9790fad1473a08c46",
+    "output_sha256": "0255dc9cb97c3345dc18e1240f6f69cd93a2dcc2d35c19a9453a2559a42215cf",
+    "json_output": "evidence/typed-host-compass/batch.json",
+    "json_sha256": "a7142ea701a55e7512654a05893aedc8fc02df4e8275404e749c10ddf6b7d514"
+  },
+  {
+    "addr": "0x1dff04",
+    "name": "CCanFordRp3Xp::SendCompass",
+    "symbols": [
+      "_ZN13CCanFordRp3Xp11SendCompassEv"
+    ],
+    "dependencies": {
+      "_Z12GetTickCountv": {
+        "addr": "0xc8034",
+        "name": "GetTickCount()",
+        "symbol": "_Z12GetTickCountv",
+        "types": [],
+        "return": "unsigned int",
+        "member": false,
+        "inferred_kuna_return": "int4"
+      },
+      "_Z15Can_GetNaviInfoR12Can_NaviInfo": {
+        "addr": "0xc8904",
+        "name": "Can_GetNaviInfo(Can_NaviInfo&)",
+        "symbol": "_Z15Can_GetNaviInfoR12Can_NaviInfo",
+        "types": [
+          "void*"
+        ],
+        "return": "unsigned int",
+        "member": false,
+        "inferred_kuna_return": "unsigned int"
+      }
+    },
+    "types": [
+      "void*"
+    ],
+    "return": "void",
+    "source": "abi/host_compass.cpp",
+    "output": "evidence/typed-host-compass/1dff04.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-host-compass/batch.assertions",
+    "assertions_sha256": "e8e96d23eaae2e3dc6ea70f33a03bb5c718a5dd8d447b9f9790fad1473a08c46",
+    "output_sha256": "fa56c1e7c4ce234ddefa0ff77d4ce702d274d4aa0321027bc4c0a99d26e00054",
+    "json_output": "evidence/typed-host-compass/batch.json",
+    "json_sha256": "a7142ea701a55e7512654a05893aedc8fc02df4e8275404e749c10ddf6b7d514"
+  },
+  {
+    "addr": "0x1e17a0",
+    "name": "CCanSubaruForesterXbs::SendHostInfo",
+    "symbols": [
+      "_ZN21CCanSubaruForesterXbs12SendHostInfoEv"
+    ],
+    "dependencies": {
+      "_Z12GetTickCountv": {
+        "addr": "0xc8034",
+        "name": "GetTickCount()",
+        "symbol": "_Z12GetTickCountv",
+        "types": [],
+        "return": "unsigned int",
+        "member": false,
+        "inferred_kuna_return": "int4"
+      },
+      "_Z13Can_GetBtInfoR9CanBTInfo": {
+        "addr": "0xc8418",
+        "name": "Can_GetBtInfo(CanBTInfo&)",
+        "symbol": "_Z13Can_GetBtInfoR9CanBTInfo",
+        "types": [
+          "void*"
+        ],
+        "return": "unsigned int",
+        "member": false,
+        "inferred_kuna_return": "unsigned int"
+      },
+      "_Z13Can_GetUIModev": {
+        "addr": "0xc8b08",
+        "name": "Can_GetUIMode()",
+        "symbol": "_Z13Can_GetUIModev",
+        "types": [],
+        "return": "unsigned int",
+        "member": false,
+        "inferred_kuna_return": "unsigned int"
+      },
+      "_ZN21CCanSubaruForesterXbs8HexToBcdEm": {
+        "addr": "0x1e175c",
+        "name": "CCanSubaruForesterXbs::HexToBcd(unsigned long)",
+        "symbol": "_ZN21CCanSubaruForesterXbs8HexToBcdEm",
+        "types": [
+          "void*",
+          "unsigned long"
+        ],
+        "return": "unsigned int",
+        "member": true,
+        "inferred_kuna_return": "int4"
+      },
+      "_ZN4CCan12GetMediaInfoEv": {
+        "addr": "0xc4fbe",
+        "name": "CCan::GetMediaInfo()",
+        "symbol": "_ZN4CCan12GetMediaInfoEv",
+        "types": [
+          "void*"
+        ],
+        "return": "unsigned int",
+        "member": true,
+        "inferred_kuna_return": "unsigned int"
+      },
+      "_ZN4CCan12GetRadioInfoEv": {
+        "addr": "0xc4fb4",
+        "name": "CCan::GetRadioInfo()",
+        "symbol": "_ZN4CCan12GetRadioInfoEv",
+        "types": [
+          "void*"
+        ],
+        "return": "void",
+        "member": true,
+        "inferred_kuna_return": "void"
+      }
+    },
+    "types": [
+      "void*"
+    ],
+    "return": "void",
+    "source": "abi/host_compass.cpp",
+    "output": "evidence/typed-host-compass/1e17a0.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-host-compass/batch.assertions",
+    "assertions_sha256": "e8e96d23eaae2e3dc6ea70f33a03bb5c718a5dd8d447b9f9790fad1473a08c46",
+    "output_sha256": "e4f01fb5ba2ea4662e8f649bbcb9c18dbfded9037ef29cf6d216b843aa057697",
+    "json_output": "evidence/typed-host-compass/batch.json",
+    "json_sha256": "a7142ea701a55e7512654a05893aedc8fc02df4e8275404e749c10ddf6b7d514"
+  },
+  {
+    "addr": "0x1e3896",
+    "name": "CCanMaserati13_19Lz::SendCompass",
+    "symbols": [
+      "_ZN19CCanMaserati13_19Lz11SendCompassEv"
+    ],
+    "dependencies": {
+      "_Z12GetTickCountv": {
+        "addr": "0xc8034",
+        "name": "GetTickCount()",
+        "symbol": "_Z12GetTickCountv",
+        "types": [],
+        "return": "unsigned int",
+        "member": false,
+        "inferred_kuna_return": "int4"
+      },
+      "_Z15Can_GetNaviInfoR12Can_NaviInfo": {
+        "addr": "0xc8904",
+        "name": "Can_GetNaviInfo(Can_NaviInfo&)",
+        "symbol": "_Z15Can_GetNaviInfoR12Can_NaviInfo",
+        "types": [
+          "void*"
+        ],
+        "return": "unsigned int",
+        "member": false,
+        "inferred_kuna_return": "unsigned int"
+      },
+      "_ZN19CCanMaserati13_19Lz6CarSetEhh": {
+        "addr": "0x1e3884",
+        "name": "CCanMaserati13_19Lz::CarSet(unsigned char, unsigned char)",
+        "symbol": "_ZN19CCanMaserati13_19Lz6CarSetEhh",
+        "types": [
+          "void*",
+          "unsigned char",
+          "unsigned char"
+        ],
+        "return": "void",
+        "member": true,
+        "inferred_kuna_return": "void"
+      }
+    },
+    "types": [
+      "void*"
+    ],
+    "return": "void",
+    "source": "abi/host_compass.cpp",
+    "output": "evidence/typed-host-compass/1e3896.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-host-compass/batch.assertions",
+    "assertions_sha256": "e8e96d23eaae2e3dc6ea70f33a03bb5c718a5dd8d447b9f9790fad1473a08c46",
+    "output_sha256": "0241a030d64d8a804a6cc3875ea4efcfae680bbddf3f3f46dbe6d6ce0e89c61c",
+    "json_output": "evidence/typed-host-compass/batch.json",
+    "json_sha256": "a7142ea701a55e7512654a05893aedc8fc02df4e8275404e749c10ddf6b7d514"
+  },
+  {
+    "addr": "0x1e744c",
+    "name": "CCanBaicEleOd::SendHostInfo",
+    "symbols": [
+      "_ZN13CCanBaicEleOd12SendHostInfoEv"
+    ],
+    "dependencies": {
+      "_Z12GetTickCountv": {
+        "addr": "0xc8034",
+        "name": "GetTickCount()",
+        "symbol": "_Z12GetTickCountv",
+        "types": [],
+        "return": "unsigned int",
+        "member": false,
+        "inferred_kuna_return": "int4"
+      },
+      "_Z13Can_GetUIModev": {
+        "addr": "0xc8b08",
+        "name": "Can_GetUIMode()",
+        "symbol": "_Z13Can_GetUIModev",
+        "types": [],
+        "return": "unsigned int",
+        "member": false,
+        "inferred_kuna_return": "unsigned int"
+      },
+      "_ZN4CCan12GetMediaInfoEv": {
+        "addr": "0xc4fbe",
+        "name": "CCan::GetMediaInfo()",
+        "symbol": "_ZN4CCan12GetMediaInfoEv",
+        "types": [
+          "void*"
+        ],
+        "return": "unsigned int",
+        "member": true,
+        "inferred_kuna_return": "unsigned int"
+      },
+      "_ZN4CCan12GetRadioInfoEv": {
+        "addr": "0xc4fb4",
+        "name": "CCan::GetRadioInfo()",
+        "symbol": "_ZN4CCan12GetRadioInfoEv",
+        "types": [
+          "void*"
+        ],
+        "return": "void",
+        "member": true,
+        "inferred_kuna_return": "void"
+      }
+    },
+    "types": [
+      "void*"
+    ],
+    "return": "void",
+    "source": "abi/host_compass.cpp",
+    "output": "evidence/typed-host-compass/1e744c.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-host-compass/batch.assertions",
+    "assertions_sha256": "e8e96d23eaae2e3dc6ea70f33a03bb5c718a5dd8d447b9f9790fad1473a08c46",
+    "output_sha256": "ef7133225d08d1bb2235fa2844fae86d3123a89e169208b9614a0558497bf148",
+    "json_output": "evidence/typed-host-compass/batch.json",
+    "json_sha256": "a7142ea701a55e7512654a05893aedc8fc02df4e8275404e749c10ddf6b7d514"
+  },
+  {
+    "addr": "0x1e82a6",
+    "name": "CCanLincolnOd::SendCompass",
+    "symbols": [
+      "_ZN13CCanLincolnOd11SendCompassEv"
+    ],
+    "dependencies": {
+      "_Z12GetTickCountv": {
+        "addr": "0xc8034",
+        "name": "GetTickCount()",
+        "symbol": "_Z12GetTickCountv",
+        "types": [],
+        "return": "unsigned int",
+        "member": false,
+        "inferred_kuna_return": "int4"
+      },
+      "_Z15Can_GetNaviInfoR12Can_NaviInfo": {
+        "addr": "0xc8904",
+        "name": "Can_GetNaviInfo(Can_NaviInfo&)",
+        "symbol": "_Z15Can_GetNaviInfoR12Can_NaviInfo",
+        "types": [
+          "void*"
+        ],
+        "return": "unsigned int",
+        "member": false,
+        "inferred_kuna_return": "unsigned int"
+      }
+    },
+    "types": [
+      "void*"
+    ],
+    "return": "void",
+    "source": "abi/host_compass.cpp",
+    "output": "evidence/typed-host-compass/1e82a6.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-host-compass/batch.assertions",
+    "assertions_sha256": "e8e96d23eaae2e3dc6ea70f33a03bb5c718a5dd8d447b9f9790fad1473a08c46",
+    "output_sha256": "a905b3e009555d0815519c7b628cad389275939f19dc14883a5c498842be4c43",
+    "json_output": "evidence/typed-host-compass/batch.json",
+    "json_sha256": "a7142ea701a55e7512654a05893aedc8fc02df4e8275404e749c10ddf6b7d514"
+  },
+  {
+    "addr": "0x1e8598",
+    "name": "CCanOpelOldXp::SendHostInfo",
+    "symbols": [
+      "_ZN13CCanOpelOldXp12SendHostInfoEv"
+    ],
+    "dependencies": {
+      "_Z10Can_GetVolv": {
+        "addr": "0xc8b14",
+        "name": "Can_GetVol()",
+        "symbol": "_Z10Can_GetVolv",
+        "types": [],
+        "return": "unsigned int",
+        "member": false,
+        "inferred_kuna_return": "unsigned int"
+      },
+      "_Z12GetTickCountv": {
+        "addr": "0xc8034",
+        "name": "GetTickCount()",
+        "symbol": "_Z12GetTickCountv",
+        "types": [],
+        "return": "unsigned int",
+        "member": false,
+        "inferred_kuna_return": "int4"
+      },
+      "_Z13Can_GetUIModev": {
+        "addr": "0xc8b08",
+        "name": "Can_GetUIMode()",
+        "symbol": "_Z13Can_GetUIModev",
+        "types": [],
+        "return": "unsigned int",
+        "member": false,
+        "inferred_kuna_return": "unsigned int"
+      },
+      "_Z13Can_IsVolShowv": {
+        "addr": "0xc8b20",
+        "name": "Can_IsVolShow()",
+        "symbol": "_Z13Can_IsVolShowv",
+        "types": [],
+        "return": "unsigned int",
+        "member": false,
+        "inferred_kuna_return": "unsigned int"
+      },
+      "_Z13Gan_IsVolMutev": {
+        "addr": "0xc8b2c",
+        "name": "Gan_IsVolMute()",
+        "symbol": "_Z13Gan_IsVolMutev",
+        "types": [],
+        "return": "unsigned int",
+        "member": false,
+        "inferred_kuna_return": "unsigned int"
+      },
+      "_Z16Can_GetMediaInfoR13Can_MediaInfo": {
+        "addr": "0xc86bc",
+        "name": "Can_GetMediaInfo(Can_MediaInfo&)",
+        "symbol": "_Z16Can_GetMediaInfoR13Can_MediaInfo",
+        "types": [
+          "void*"
+        ],
+        "return": "unsigned int",
+        "member": false,
+        "inferred_kuna_return": "unsigned int"
+      },
+      "_Z22Can_GetRadioCurFreqStrPc": {
+        "addr": "0xc85a0",
+        "name": "Can_GetRadioCurFreqStr(char*)",
+        "symbol": "_Z22Can_GetRadioCurFreqStrPc",
+        "types": [
+          "char*"
+        ],
+        "return": "unsigned int",
+        "member": false,
+        "inferred_kuna_return": "unsigned int"
+      },
+      "_ZN4CCan12GetRadioInfoEv": {
+        "addr": "0xc4fb4",
+        "name": "CCan::GetRadioInfo()",
+        "symbol": "_ZN4CCan12GetRadioInfoEv",
+        "types": [
+          "void*"
+        ],
+        "return": "void",
+        "member": true,
+        "inferred_kuna_return": "void"
+      }
+    },
+    "types": [
+      "void*"
+    ],
+    "return": "void",
+    "source": "abi/host_compass.cpp",
+    "output": "evidence/typed-host-compass/1e8598.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-host-compass/batch.assertions",
+    "assertions_sha256": "e8e96d23eaae2e3dc6ea70f33a03bb5c718a5dd8d447b9f9790fad1473a08c46",
+    "output_sha256": "ad5e039d350b7288ba8887491c7b99f149f53e61b0c80979a9ae0d71d8c503f5",
+    "json_output": "evidence/typed-host-compass/batch.json",
+    "json_sha256": "a7142ea701a55e7512654a05893aedc8fc02df4e8275404e749c10ddf6b7d514"
+  },
+  {
+    "addr": "0x1e98b8",
+    "name": "CCanPorscheMrw::SendCompass",
+    "symbols": [
+      "_ZN14CCanPorscheMrw11SendCompassEv"
+    ],
+    "dependencies": {
+      "_Z12GetTickCountv": {
+        "addr": "0xc8034",
+        "name": "GetTickCount()",
+        "symbol": "_Z12GetTickCountv",
+        "types": [],
+        "return": "unsigned int",
+        "member": false,
+        "inferred_kuna_return": "int4"
+      },
+      "_Z15Can_GetNaviInfoR12Can_NaviInfo": {
+        "addr": "0xc8904",
+        "name": "Can_GetNaviInfo(Can_NaviInfo&)",
+        "symbol": "_Z15Can_GetNaviInfoR12Can_NaviInfo",
+        "types": [
+          "void*"
+        ],
+        "return": "unsigned int",
+        "member": false,
+        "inferred_kuna_return": "unsigned int"
+      }
+    },
+    "types": [
+      "void*"
+    ],
+    "return": "void",
+    "source": "abi/host_compass.cpp",
+    "output": "evidence/typed-host-compass/1e98b8.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-host-compass/batch.assertions",
+    "assertions_sha256": "e8e96d23eaae2e3dc6ea70f33a03bb5c718a5dd8d447b9f9790fad1473a08c46",
+    "output_sha256": "c48eea57adc39e42626a3d9102a30076965c242e46e3aaa56c1d7678c6086e68",
+    "json_output": "evidence/typed-host-compass/batch.json",
+    "json_sha256": "a7142ea701a55e7512654a05893aedc8fc02df4e8275404e749c10ddf6b7d514"
+  },
+  {
+    "addr": "0x1eca0c",
+    "name": "CCanFordMustangLz::SendCompass",
+    "symbols": [
+      "_ZN17CCanFordMustangLz11SendCompassEv"
+    ],
+    "dependencies": {
+      "_Z12GetTickCountv": {
+        "addr": "0xc8034",
+        "name": "GetTickCount()",
+        "symbol": "_Z12GetTickCountv",
+        "types": [],
+        "return": "unsigned int",
+        "member": false,
+        "inferred_kuna_return": "int4"
+      },
+      "_Z15Can_GetNaviInfoR12Can_NaviInfo": {
+        "addr": "0xc8904",
+        "name": "Can_GetNaviInfo(Can_NaviInfo&)",
+        "symbol": "_Z15Can_GetNaviInfoR12Can_NaviInfo",
+        "types": [
+          "void*"
+        ],
+        "return": "unsigned int",
+        "member": false,
+        "inferred_kuna_return": "unsigned int"
+      }
+    },
+    "types": [
+      "void*"
+    ],
+    "return": "void",
+    "source": "abi/host_compass.cpp",
+    "output": "evidence/typed-host-compass/1eca0c.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-host-compass/batch.assertions",
+    "assertions_sha256": "e8e96d23eaae2e3dc6ea70f33a03bb5c718a5dd8d447b9f9790fad1473a08c46",
+    "output_sha256": "90dc0ef1459e21e4b2438c4046f377387eaa6cbe86dc6de2fadf4cfb6eba629f",
+    "json_output": "evidence/typed-host-compass/batch.json",
+    "json_sha256": "a7142ea701a55e7512654a05893aedc8fc02df4e8275404e749c10ddf6b7d514"
+  },
+  {
+    "addr": "0x1f2d20",
+    "name": "CCanToyotaTs::SendCompass",
+    "symbols": [
+      "_ZN12CCanToyotaTs11SendCompassEv"
+    ],
+    "dependencies": {
+      "_Z12GetTickCountv": {
+        "addr": "0xc8034",
+        "name": "GetTickCount()",
+        "symbol": "_Z12GetTickCountv",
+        "types": [],
+        "return": "unsigned int",
+        "member": false,
+        "inferred_kuna_return": "int4"
+      },
+      "_Z15Can_GetNaviInfoR12Can_NaviInfo": {
+        "addr": "0xc8904",
+        "name": "Can_GetNaviInfo(Can_NaviInfo&)",
+        "symbol": "_Z15Can_GetNaviInfoR12Can_NaviInfo",
+        "types": [
+          "void*"
+        ],
+        "return": "unsigned int",
+        "member": false,
+        "inferred_kuna_return": "unsigned int"
+      }
+    },
+    "types": [
+      "void*"
+    ],
+    "return": "unsigned int",
+    "source": "abi/host_compass.cpp",
+    "output": "evidence/typed-host-compass/1f2d20.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-host-compass/batch.assertions",
+    "assertions_sha256": "e8e96d23eaae2e3dc6ea70f33a03bb5c718a5dd8d447b9f9790fad1473a08c46",
+    "output_sha256": "dc40e2041968b51166bcc0012b6c9d91e8e849456c12ba145afd913848aa9811",
+    "json_output": "evidence/typed-host-compass/batch.json",
+    "json_sha256": "a7142ea701a55e7512654a05893aedc8fc02df4e8275404e749c10ddf6b7d514"
+  }
+]

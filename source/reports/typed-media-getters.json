@@ -1,0 +1,2077 @@
+[
+  {
+    "index": "81",
+    "table_vma": "0x2533d0",
+    "name": "HondaOldGetMediaDev",
+    "signature": "(Lcom/lgb/canmodule/CanDataInfo$HondaMediaDev;)V",
+    "pointer": "0xd1595",
+    "addr": "0xd1594",
+    "thumb": "True",
+    "symbols": "HondaOldGetMediaDev",
+    "dependencies": [
+      "_ZN11CJNIHandler11SetIntFieldEPKci",
+      "_ZN11CJNIHandler13InitDataClassEP7_JNIEnvP8_jobjectPKc"
+    ],
+    "return": "void",
+    "arguments": [
+      {
+        "type": "void*",
+        "jni_type": "jobject",
+        "name": "arg0",
+        "signature": "Lcom/lgb/canmodule/CanDataInfo$HondaMediaDev;"
+      }
+    ],
+    "source": "abi/media_getters.cpp",
+    "returncode": 0,
+    "error": null,
+    "output": "evidence/typed-media-getters/d1594.c",
+    "assertions": "evidence/typed-media-getters/batch.assertions",
+    "assertions_sha256": "a3677b98af6c1c10a4c9592bae6568d8aa7482e835d0777abfb8367ef2880942",
+    "output_sha256": "53d0360092c0a1b7b64b919630232c349e603fcecc99c2e3ced07767e9ee5ca4",
+    "json_output": "evidence/typed-media-getters/batch.json",
+    "json_sha256": "58143af6b81ceb0e268ee82ef594e4024db048bb5227d0817adcaad619dcf921"
+  },
+  {
+    "index": "124",
+    "table_vma": "0x2535d4",
+    "name": "AccordGetRadCurFreq",
+    "signature": "(Lcom/lgb/canmodule/CanDataInfo$AccordRadCurFreq;)V",
+    "pointer": "0xd3f0d",
+    "addr": "0xd3f0c",
+    "thumb": "True",
+    "symbols": "AccordGetRadCurFreq",
+    "dependencies": [
+      "_ZN11CJNIHandler11SetIntFieldEPKci",
+      "_ZN11CJNIHandler13InitDataClassEP7_JNIEnvP8_jobjectPKc"
+    ],
+    "return": "void",
+    "arguments": [
+      {
+        "type": "void*",
+        "jni_type": "jobject",
+        "name": "arg0",
+        "signature": "Lcom/lgb/canmodule/CanDataInfo$AccordRadCurFreq;"
+      }
+    ],
+    "source": "abi/media_getters.cpp",
+    "returncode": 0,
+    "error": null,
+    "output": "evidence/typed-media-getters/d3f0c.c",
+    "assertions": "evidence/typed-media-getters/batch.assertions",
+    "assertions_sha256": "a3677b98af6c1c10a4c9592bae6568d8aa7482e835d0777abfb8367ef2880942",
+    "output_sha256": "540752a3c7c24672b0a1c47e785064be6ab923f6ac11e0499d9dcd9579a84e43",
+    "json_output": "evidence/typed-media-getters/batch.json",
+    "json_sha256": "58143af6b81ceb0e268ee82ef594e4024db048bb5227d0817adcaad619dcf921"
+  },
+  {
+    "index": "125",
+    "table_vma": "0x2535e0",
+    "name": "AccordGetRadPresetFm",
+    "signature": "(Lcom/lgb/canmodule/CanDataInfo$AccordRadPreset;)V",
+    "pointer": "0xd3ffd",
+    "addr": "0xd3ffc",
+    "thumb": "True",
+    "symbols": "AccordGetRadPresetFm",
+    "dependencies": [
+      "_ZN11CJNIHandler11SetIntFieldEPKci",
+      "_ZN11CJNIHandler13InitDataClassEP7_JNIEnvP8_jobjectPKc",
+      "_ZN11CJNIHandler16SetIntArrayFieldEPKcPii"
+    ],
+    "return": "void",
+    "arguments": [
+      {
+        "type": "void*",
+        "jni_type": "jobject",
+        "name": "arg0",
+        "signature": "Lcom/lgb/canmodule/CanDataInfo$AccordRadPreset;"
+      }
+    ],
+    "source": "abi/media_getters.cpp",
+    "returncode": 0,
+    "error": null,
+    "output": "evidence/typed-media-getters/d3ffc.c",
+    "assertions": "evidence/typed-media-getters/batch.assertions",
+    "assertions_sha256": "a3677b98af6c1c10a4c9592bae6568d8aa7482e835d0777abfb8367ef2880942",
+    "output_sha256": "449d5120a2149ed6540a747a3958c8453557f58ccaf79c2076dcd1bc17cb2254",
+    "json_output": "evidence/typed-media-getters/batch.json",
+    "json_sha256": "58143af6b81ceb0e268ee82ef594e4024db048bb5227d0817adcaad619dcf921"
+  },
+  {
+    "index": "126",
+    "table_vma": "0x2535ec",
+    "name": "AccordGetRadPresetAm",
+    "signature": "(Lcom/lgb/canmodule/CanDataInfo$AccordRadPreset;)V",
+    "pointer": "0xd408d",
+    "addr": "0xd408c",
+    "thumb": "True",
+    "symbols": "AccordGetRadPresetAm",
+    "dependencies": [
+      "_ZN11CJNIHandler11SetIntFieldEPKci",
+      "_ZN11CJNIHandler13InitDataClassEP7_JNIEnvP8_jobjectPKc",
+      "_ZN11CJNIHandler16SetIntArrayFieldEPKcPii"
+    ],
+    "return": "void",
+    "arguments": [
+      {
+        "type": "void*",
+        "jni_type": "jobject",
+        "name": "arg0",
+        "signature": "Lcom/lgb/canmodule/CanDataInfo$AccordRadPreset;"
+      }
+    ],
+    "source": "abi/media_getters.cpp",
+    "returncode": 0,
+    "error": null,
+    "output": "evidence/typed-media-getters/d408c.c",
+    "assertions": "evidence/typed-media-getters/batch.assertions",
+    "assertions_sha256": "a3677b98af6c1c10a4c9592bae6568d8aa7482e835d0777abfb8367ef2880942",
+    "output_sha256": "41b03f5f1c92000be6aac271250bdd36cc554fe28c82274a2a9a2522695f3f30",
+    "json_output": "evidence/typed-media-getters/batch.json",
+    "json_sha256": "58143af6b81ceb0e268ee82ef594e4024db048bb5227d0817adcaad619dcf921"
+  },
+  {
+    "index": "127",
+    "table_vma": "0x2535f8",
+    "name": "AccordGetRadListFm",
+    "signature": "(Lcom/lgb/canmodule/CanDataInfo$AccordRadList;)V",
+    "pointer": "0xd4121",
+    "addr": "0xd4120",
+    "thumb": "True",
+    "symbols": "AccordGetRadListFm",
+    "dependencies": [
+      "_ZN11CJNIHandler11SetIntFieldEPKci",
+      "_ZN11CJNIHandler13InitDataClassEP7_JNIEnvP8_jobjectPKc",
+      "_ZN11CJNIHandler16SetIntArrayFieldEPKcPii"
+    ],
+    "return": "void",
+    "arguments": [
+      {
+        "type": "void*",
+        "jni_type": "jobject",
+        "name": "arg0",
+        "signature": "Lcom/lgb/canmodule/CanDataInfo$AccordRadList;"
+      }
+    ],
+    "source": "abi/media_getters.cpp",
+    "returncode": 0,
+    "error": null,
+    "output": "evidence/typed-media-getters/d4120.c",
+    "assertions": "evidence/typed-media-getters/batch.assertions",
+    "assertions_sha256": "a3677b98af6c1c10a4c9592bae6568d8aa7482e835d0777abfb8367ef2880942",
+    "output_sha256": "0d9b3149e91ed453cdd1deeb6f4aac480d89f410fc294b895ce7bb746cf819b3",
+    "json_output": "evidence/typed-media-getters/batch.json",
+    "json_sha256": "58143af6b81ceb0e268ee82ef594e4024db048bb5227d0817adcaad619dcf921"
+  },
+  {
+    "index": "128",
+    "table_vma": "0x253604",
+    "name": "AccordGetRadListAm",
+    "signature": "(Lcom/lgb/canmodule/CanDataInfo$AccordRadList;)V",
+    "pointer": "0xd41c5",
+    "addr": "0xd41c4",
+    "thumb": "True",
+    "symbols": "AccordGetRadListAm",
+    "dependencies": [
+      "_ZN11CJNIHandler11SetIntFieldEPKci",
+      "_ZN11CJNIHandler13InitDataClassEP7_JNIEnvP8_jobjectPKc",
+      "_ZN11CJNIHandler16SetIntArrayFieldEPKcPii"
+    ],
+    "return": "void",
+    "arguments": [
+      {
+        "type": "void*",
+        "jni_type": "jobject",
+        "name": "arg0",
+        "signature": "Lcom/lgb/canmodule/CanDataInfo$AccordRadList;"
+      }
+    ],
+    "source": "abi/media_getters.cpp",
+    "returncode": 0,
+    "error": null,
+    "output": "evidence/typed-media-getters/d41c4.c",
+    "assertions": "evidence/typed-media-getters/batch.assertions",
+    "assertions_sha256": "a3677b98af6c1c10a4c9592bae6568d8aa7482e835d0777abfb8367ef2880942",
+    "output_sha256": "5931c9918a25cf9dab9cbd8296e739d8bdd2c2a5dfd75ed6d2999fe33f5d5269",
+    "json_output": "evidence/typed-media-getters/batch.json",
+    "json_sha256": "58143af6b81ceb0e268ee82ef594e4024db048bb5227d0817adcaad619dcf921"
+  },
+  {
+    "index": "224",
+    "table_vma": "0x253a84",
+    "name": "ChrOthGetID3",
+    "signature": "(Lcom/lgb/canmodule/CanDataInfo$ChrOthText;Lcom/lgb/canmodule/CanDataInfo$ChrOthText;Lcom/lgb/canmodule/CanDataInfo$ChrOthText;)V",
+    "pointer": "0xd9371",
+    "addr": "0xd9370",
+    "thumb": "True",
+    "symbols": "ChrOthGetID3",
+    "dependencies": [
+      "_ZN11CJNIHandler11SetIntFieldEPKci",
+      "_ZN11CJNIHandler13InitDataClassEP7_JNIEnvP8_jobjectPKc",
+      "_ZN11CJNIHandler17SetByteArrayFieldEPKciS1_i"
+    ],
+    "return": "void",
+    "arguments": [
+      {
+        "type": "void*",
+        "jni_type": "jobject",
+        "name": "arg0",
+        "signature": "Lcom/lgb/canmodule/CanDataInfo$ChrOthText;"
+      },
+      {
+        "type": "void*",
+        "jni_type": "jobject",
+        "name": "arg1",
+        "signature": "Lcom/lgb/canmodule/CanDataInfo$ChrOthText;"
+      },
+      {
+        "type": "void*",
+        "jni_type": "jobject",
+        "name": "arg2",
+        "signature": "Lcom/lgb/canmodule/CanDataInfo$ChrOthText;"
+      }
+    ],
+    "source": "abi/media_getters.cpp",
+    "returncode": 0,
+    "error": null,
+    "output": "evidence/typed-media-getters/d9370.c",
+    "assertions": "evidence/typed-media-getters/batch.assertions",
+    "assertions_sha256": "a3677b98af6c1c10a4c9592bae6568d8aa7482e835d0777abfb8367ef2880942",
+    "output_sha256": "795f085fd9d14ab9047c1894de64ef1764d8bfb5625c274008e221b6317485fd",
+    "json_output": "evidence/typed-media-getters/batch.json",
+    "json_sha256": "58143af6b81ceb0e268ee82ef594e4024db048bb5227d0817adcaad619dcf921"
+  },
+  {
+    "index": "238",
+    "table_vma": "0x253b2c",
+    "name": "AxelaGetCdSta",
+    "signature": "()I",
+    "pointer": "0xd9fd1",
+    "addr": "0xd9fd0",
+    "thumb": "True",
+    "symbols": "AxelaGetCdSta",
+    "dependencies": [],
+    "return": "int",
+    "arguments": [],
+    "source": "abi/media_getters.cpp",
+    "returncode": 0,
+    "error": null,
+    "output": "evidence/typed-media-getters/d9fd0.c",
+    "assertions": "evidence/typed-media-getters/batch.assertions",
+    "assertions_sha256": "a3677b98af6c1c10a4c9592bae6568d8aa7482e835d0777abfb8367ef2880942",
+    "output_sha256": "8c4da899ced50a87d56a62a3edd607e502c9c498d62b96fcacd737d9bbfdaf2e",
+    "json_output": "evidence/typed-media-getters/batch.json",
+    "json_sha256": "58143af6b81ceb0e268ee82ef594e4024db048bb5227d0817adcaad619dcf921"
+  },
+  {
+    "index": "239",
+    "table_vma": "0x253b38",
+    "name": "AxelaGetCdInfo",
+    "signature": "(Lcom/lgb/canmodule/CanDataInfo$Axela_Cd_Sta;Lcom/lgb/canmodule/CanDataInfo$Axela_Cd_PlayInfo;Lcom/lgb/canmodule/CanDataInfo$Axela_Cd_Id3;)V",
+    "pointer": "0xd9fe5",
+    "addr": "0xd9fe4",
+    "thumb": "True",
+    "symbols": "AxelaGetCdInfo",
+    "dependencies": [
+      "_ZN11CJNIHandler11SetIntFieldEPKci",
+      "_ZN11CJNIHandler13InitDataClassEP7_JNIEnvP8_jobjectPKc",
+      "_ZN11CJNIHandler17SetByteArrayFieldEPKciS1_i"
+    ],
+    "return": "void",
+    "arguments": [
+      {
+        "type": "void*",
+        "jni_type": "jobject",
+        "name": "arg0",
+        "signature": "Lcom/lgb/canmodule/CanDataInfo$Axela_Cd_Sta;"
+      },
+      {
+        "type": "void*",
+        "jni_type": "jobject",
+        "name": "arg1",
+        "signature": "Lcom/lgb/canmodule/CanDataInfo$Axela_Cd_PlayInfo;"
+      },
+      {
+        "type": "void*",
+        "jni_type": "jobject",
+        "name": "arg2",
+        "signature": "Lcom/lgb/canmodule/CanDataInfo$Axela_Cd_Id3;"
+      }
+    ],
+    "source": "abi/media_getters.cpp",
+    "returncode": 0,
+    "error": null,
+    "output": "evidence/typed-media-getters/d9fe4.c",
+    "assertions": "evidence/typed-media-getters/batch.assertions",
+    "assertions_sha256": "a3677b98af6c1c10a4c9592bae6568d8aa7482e835d0777abfb8367ef2880942",
+    "output_sha256": "1a7c14dc59064382be51fe78c4db165e5b4e38736ceddeb473edd6460d2c21f7",
+    "json_output": "evidence/typed-media-getters/batch.json",
+    "json_sha256": "58143af6b81ceb0e268ee82ef594e4024db048bb5227d0817adcaad619dcf921"
+  },
+  {
+    "index": "347",
+    "table_vma": "0x254048",
+    "name": "MzdCx4GetCdPlayInfo",
+    "signature": "(Lcom/lgb/canmodule/CanDataInfo$Cx4_Cd_PlayInfo;)V",
+    "pointer": "0xdeec9",
+    "addr": "0xdeec8",
+    "thumb": "True",
+    "symbols": "MzdCx4GetCdPlayInfo",
+    "dependencies": [
+      "_ZN11CJNIHandler11SetIntFieldEPKci",
+      "_ZN11CJNIHandler13InitDataClassEP7_JNIEnvP8_jobjectPKc"
+    ],
+    "return": "void",
+    "arguments": [
+      {
+        "type": "void*",
+        "jni_type": "jobject",
+        "name": "arg0",
+        "signature": "Lcom/lgb/canmodule/CanDataInfo$Cx4_Cd_PlayInfo;"
+      }
+    ],
+    "source": "abi/media_getters.cpp",
+    "returncode": 0,
+    "error": null,
+    "output": "evidence/typed-media-getters/deec8.c",
+    "assertions": "evidence/typed-media-getters/batch.assertions",
+    "assertions_sha256": "a3677b98af6c1c10a4c9592bae6568d8aa7482e835d0777abfb8367ef2880942",
+    "output_sha256": "0056acf60cbe3a65625e5bdc9fdbd10b400dd1c5c2c09d2d87deb232fa518e79",
+    "json_output": "evidence/typed-media-getters/batch.json",
+    "json_sha256": "58143af6b81ceb0e268ee82ef594e4024db048bb5227d0817adcaad619dcf921"
+  },
+  {
+    "index": "348",
+    "table_vma": "0x254054",
+    "name": "MzdCx4GetCdId3",
+    "signature": "(Lcom/lgb/canmodule/CanDataInfo$Cx4_Cd_Id3;)V",
+    "pointer": "0xdefd1",
+    "addr": "0xdefd0",
+    "thumb": "True",
+    "symbols": "MzdCx4GetCdId3",
+    "dependencies": [
+      "_ZN11CJNIHandler11SetIntFieldEPKci",
+      "_ZN11CJNIHandler13InitDataClassEP7_JNIEnvP8_jobjectPKc",
+      "_ZN11CJNIHandler17SetByteArrayFieldEPKciS1_i"
+    ],
+    "return": "void",
+    "arguments": [
+      {
+        "type": "void*",
+        "jni_type": "jobject",
+        "name": "arg0",
+        "signature": "Lcom/lgb/canmodule/CanDataInfo$Cx4_Cd_Id3;"
+      }
+    ],
+    "source": "abi/media_getters.cpp",
+    "returncode": 0,
+    "error": null,
+    "output": "evidence/typed-media-getters/defd0.c",
+    "assertions": "evidence/typed-media-getters/batch.assertions",
+    "assertions_sha256": "a3677b98af6c1c10a4c9592bae6568d8aa7482e835d0777abfb8367ef2880942",
+    "output_sha256": "f7469f116ab45aadf10d8d7aba1837850a41675e1a89112d5c31c86a49da1f99",
+    "json_output": "evidence/typed-media-getters/batch.json",
+    "json_sha256": "58143af6b81ceb0e268ee82ef594e4024db048bb5227d0817adcaad619dcf921"
+  },
+  {
+    "index": "355",
+    "table_vma": "0x2540a8",
+    "name": "MzdCx4GetCdSta",
+    "signature": "()I",
+    "pointer": "0xdf47d",
+    "addr": "0xdf47c",
+    "thumb": "True",
+    "symbols": "MzdCx4GetCdSta",
+    "dependencies": [],
+    "return": "int",
+    "arguments": [],
+    "source": "abi/media_getters.cpp",
+    "returncode": 0,
+    "error": null,
+    "output": "evidence/typed-media-getters/df47c.c",
+    "assertions": "evidence/typed-media-getters/batch.assertions",
+    "assertions_sha256": "a3677b98af6c1c10a4c9592bae6568d8aa7482e835d0777abfb8367ef2880942",
+    "output_sha256": "c1d24c47152266b19cde70fd95d39cc720b9c3bad6a802119db3f8ac1bfed19d",
+    "json_output": "evidence/typed-media-getters/batch.json",
+    "json_sha256": "58143af6b81ceb0e268ee82ef594e4024db048bb5227d0817adcaad619dcf921"
+  },
+  {
+    "index": "468",
+    "table_vma": "0x2545f4",
+    "name": "TeanOldGetRadSta",
+    "signature": "(Lcom/lgb/canmodule/CanDataInfo$TeanaRadSta;)V",
+    "pointer": "0xe3539",
+    "addr": "0xe3538",
+    "thumb": "True",
+    "symbols": "TeanOldGetRadSta",
+    "dependencies": [
+      "_ZN11CJNIHandler11SetIntFieldEPKci",
+      "_ZN11CJNIHandler13InitDataClassEP7_JNIEnvP8_jobjectPKc"
+    ],
+    "return": "void",
+    "arguments": [
+      {
+        "type": "void*",
+        "jni_type": "jobject",
+        "name": "arg0",
+        "signature": "Lcom/lgb/canmodule/CanDataInfo$TeanaRadSta;"
+      }
+    ],
+    "source": "abi/media_getters.cpp",
+    "returncode": 0,
+    "error": null,
+    "output": "evidence/typed-media-getters/e3538.c",
+    "assertions": "evidence/typed-media-getters/batch.assertions",
+    "assertions_sha256": "a3677b98af6c1c10a4c9592bae6568d8aa7482e835d0777abfb8367ef2880942",
+    "output_sha256": "52b78a14ec3e96d1de6128357263895d5849a6094928a5e9016eca64a21d7de3",
+    "json_output": "evidence/typed-media-getters/batch.json",
+    "json_sha256": "58143af6b81ceb0e268ee82ef594e4024db048bb5227d0817adcaad619dcf921"
+  },
+  {
+    "index": "469",
+    "table_vma": "0x254600",
+    "name": "TeanOldGetRadInfo",
+    "signature": "(Lcom/lgb/canmodule/CanDataInfo$TeanaRadInfo;)V",
+    "pointer": "0xe35f5",
+    "addr": "0xe35f4",
+    "thumb": "True",
+    "symbols": "TeanOldGetRadInfo",
+    "dependencies": [
+      "_ZN11CJNIHandler11SetIntFieldEPKci",
+      "_ZN11CJNIHandler13InitDataClassEP7_JNIEnvP8_jobjectPKc"
+    ],
+    "return": "void",
+    "arguments": [
+      {
+        "type": "void*",
+        "jni_type": "jobject",
+        "name": "arg0",
+        "signature": "Lcom/lgb/canmodule/CanDataInfo$TeanaRadInfo;"
+      }
+    ],
+    "source": "abi/media_getters.cpp",
+    "returncode": 0,
+    "error": null,
+    "output": "evidence/typed-media-getters/e35f4.c",
+    "assertions": "evidence/typed-media-getters/batch.assertions",
+    "assertions_sha256": "a3677b98af6c1c10a4c9592bae6568d8aa7482e835d0777abfb8367ef2880942",
+    "output_sha256": "1d756df600394775b7292ce31309407c5591077e8206aa69aff79b37bc934262",
+    "json_output": "evidence/typed-media-getters/batch.json",
+    "json_sha256": "58143af6b81ceb0e268ee82ef594e4024db048bb5227d0817adcaad619dcf921"
+  },
+  {
+    "index": "470",
+    "table_vma": "0x25460c",
+    "name": "TeanOldGetRadText",
+    "signature": "(Lcom/lgb/canmodule/CanDataInfo$TeanaRadText;)V",
+    "pointer": "0xe36a1",
+    "addr": "0xe36a0",
+    "thumb": "True",
+    "symbols": "TeanOldGetRadText",
+    "dependencies": [
+      "_ZN11CJNIHandler11SetIntFieldEPKci",
+      "_ZN11CJNIHandler13InitDataClassEP7_JNIEnvP8_jobjectPKc",
+      "_ZN11CJNIHandler17SetByteArrayFieldEPKciS1_i"
+    ],
+    "return": "void",
+    "arguments": [
+      {
+        "type": "void*",
+        "jni_type": "jobject",
+        "name": "arg0",
+        "signature": "Lcom/lgb/canmodule/CanDataInfo$TeanaRadText;"
+      }
+    ],
+    "source": "abi/media_getters.cpp",
+    "returncode": 0,
+    "error": null,
+    "output": "evidence/typed-media-getters/e36a0.c",
+    "assertions": "evidence/typed-media-getters/batch.assertions",
+    "assertions_sha256": "a3677b98af6c1c10a4c9592bae6568d8aa7482e835d0777abfb8367ef2880942",
+    "output_sha256": "4ddd6d912a551eb9e1e693e6f117ec74ef41ac84a1cc05c71323357d7ec13feb",
+    "json_output": "evidence/typed-media-getters/batch.json",
+    "json_sha256": "58143af6b81ceb0e268ee82ef594e4024db048bb5227d0817adcaad619dcf921"
+  },
+  {
+    "index": "471",
+    "table_vma": "0x254618",
+    "name": "TeanOldGetCdSta",
+    "signature": "(Lcom/lgb/canmodule/CanDataInfo$TeanaCdSta;)V",
+    "pointer": "0xe371d",
+    "addr": "0xe371c",
+    "thumb": "True",
+    "symbols": "TeanOldGetCdSta",
+    "dependencies": [
+      "_ZN11CJNIHandler11SetIntFieldEPKci",
+      "_ZN11CJNIHandler13InitDataClassEP7_JNIEnvP8_jobjectPKc",
+      "_ZN11CJNIHandler17SetByteArrayFieldEPKciS1_i"
+    ],
+    "return": "void",
+    "arguments": [
+      {
+        "type": "void*",
+        "jni_type": "jobject",
+        "name": "arg0",
+        "signature": "Lcom/lgb/canmodule/CanDataInfo$TeanaCdSta;"
+      }
+    ],
+    "source": "abi/media_getters.cpp",
+    "returncode": 0,
+    "error": null,
+    "output": "evidence/typed-media-getters/e371c.c",
+    "assertions": "evidence/typed-media-getters/batch.assertions",
+    "assertions_sha256": "a3677b98af6c1c10a4c9592bae6568d8aa7482e835d0777abfb8367ef2880942",
+    "output_sha256": "234bc2bd36cfe372eb3a43a419d12ed7bb37f3fd66ac14ee671e30abb504513a",
+    "json_output": "evidence/typed-media-getters/batch.json",
+    "json_sha256": "58143af6b81ceb0e268ee82ef594e4024db048bb5227d0817adcaad619dcf921"
+  },
+  {
+    "index": "472",
+    "table_vma": "0x254624",
+    "name": "TeanOldGetCdInfo",
+    "signature": "(Lcom/lgb/canmodule/CanDataInfo$TeanaCdInfo;)V",
+    "pointer": "0xe37fd",
+    "addr": "0xe37fc",
+    "thumb": "True",
+    "symbols": "TeanOldGetCdInfo",
+    "dependencies": [
+      "_ZN11CJNIHandler11SetIntFieldEPKci",
+      "_ZN11CJNIHandler13InitDataClassEP7_JNIEnvP8_jobjectPKc"
+    ],
+    "return": "void",
+    "arguments": [
+      {
+        "type": "void*",
+        "jni_type": "jobject",
+        "name": "arg0",
+        "signature": "Lcom/lgb/canmodule/CanDataInfo$TeanaCdInfo;"
+      }
+    ],
+    "source": "abi/media_getters.cpp",
+    "returncode": 0,
+    "error": null,
+    "output": "evidence/typed-media-getters/e37fc.c",
+    "assertions": "evidence/typed-media-getters/batch.assertions",
+    "assertions_sha256": "a3677b98af6c1c10a4c9592bae6568d8aa7482e835d0777abfb8367ef2880942",
+    "output_sha256": "5176326075b19a524b10e68d322b7b4245ee9641f548cb1ef4097dd4a468428b",
+    "json_output": "evidence/typed-media-getters/batch.json",
+    "json_sha256": "58143af6b81ceb0e268ee82ef594e4024db048bb5227d0817adcaad619dcf921"
+  },
+  {
+    "index": "473",
+    "table_vma": "0x254630",
+    "name": "TeanOldGetCdText",
+    "signature": "(Lcom/lgb/canmodule/CanDataInfo$TeanaCdText;)V",
+    "pointer": "0xe38b5",
+    "addr": "0xe38b4",
+    "thumb": "True",
+    "symbols": "TeanOldGetCdText",
+    "dependencies": [
+      "_ZN11CJNIHandler11SetIntFieldEPKci",
+      "_ZN11CJNIHandler13InitDataClassEP7_JNIEnvP8_jobjectPKc",
+      "_ZN11CJNIHandler17SetByteArrayFieldEPKciS1_i"
+    ],
+    "return": "void",
+    "arguments": [
+      {
+        "type": "void*",
+        "jni_type": "jobject",
+        "name": "arg0",
+        "signature": "Lcom/lgb/canmodule/CanDataInfo$TeanaCdText;"
+      }
+    ],
+    "source": "abi/media_getters.cpp",
+    "returncode": 0,
+    "error": null,
+    "output": "evidence/typed-media-getters/e38b4.c",
+    "assertions": "evidence/typed-media-getters/batch.assertions",
+    "assertions_sha256": "a3677b98af6c1c10a4c9592bae6568d8aa7482e835d0777abfb8367ef2880942",
+    "output_sha256": "1d111991f6ea89b858e96e284b37575454ae23fbf394c3b201e90c4a125fd051",
+    "json_output": "evidence/typed-media-getters/batch.json",
+    "json_sha256": "58143af6b81ceb0e268ee82ef594e4024db048bb5227d0817adcaad619dcf921"
+  },
+  {
+    "index": "544",
+    "table_vma": "0x254984",
+    "name": "Accord8GetRadioInfo",
+    "signature": "(Lcom/lgb/canmodule/CanDataInfo$Accord8_RadioInfo;)V",
+    "pointer": "0xe66ad",
+    "addr": "0xe66ac",
+    "thumb": "True",
+    "symbols": "Accord8GetRadioInfo",
+    "dependencies": [
+      "_ZN11CJNIHandler11SetIntFieldEPKci",
+      "_ZN11CJNIHandler13InitDataClassEP7_JNIEnvP8_jobjectPKc"
+    ],
+    "return": "void",
+    "arguments": [
+      {
+        "type": "void*",
+        "jni_type": "jobject",
+        "name": "arg0",
+        "signature": "Lcom/lgb/canmodule/CanDataInfo$Accord8_RadioInfo;"
+      }
+    ],
+    "source": "abi/media_getters.cpp",
+    "returncode": 0,
+    "error": null,
+    "output": "evidence/typed-media-getters/e66ac.c",
+    "assertions": "evidence/typed-media-getters/batch.assertions",
+    "assertions_sha256": "a3677b98af6c1c10a4c9592bae6568d8aa7482e835d0777abfb8367ef2880942",
+    "output_sha256": "00458eae16f7502d4bc7eeee8422ebf953de7a5b7410a8171b80aa947820ac8a",
+    "json_output": "evidence/typed-media-getters/batch.json",
+    "json_sha256": "58143af6b81ceb0e268ee82ef594e4024db048bb5227d0817adcaad619dcf921"
+  },
+  {
+    "index": "545",
+    "table_vma": "0x254990",
+    "name": "Accord8GetMediaInfo",
+    "signature": "(Lcom/lgb/canmodule/CanDataInfo$Accord8_MediaInfo;)V",
+    "pointer": "0xe6769",
+    "addr": "0xe6768",
+    "thumb": "True",
+    "symbols": "Accord8GetMediaInfo",
+    "dependencies": [
+      "_ZN11CJNIHandler11SetIntFieldEPKci",
+      "_ZN11CJNIHandler13InitDataClassEP7_JNIEnvP8_jobjectPKc"
+    ],
+    "return": "void",
+    "arguments": [
+      {
+        "type": "void*",
+        "jni_type": "jobject",
+        "name": "arg0",
+        "signature": "Lcom/lgb/canmodule/CanDataInfo$Accord8_MediaInfo;"
+      }
+    ],
+    "source": "abi/media_getters.cpp",
+    "returncode": 0,
+    "error": null,
+    "output": "evidence/typed-media-getters/e6768.c",
+    "assertions": "evidence/typed-media-getters/batch.assertions",
+    "assertions_sha256": "a3677b98af6c1c10a4c9592bae6568d8aa7482e835d0777abfb8367ef2880942",
+    "output_sha256": "d9418b39917caf4f57dae5eacf24301fb43fa8000c4acc1925c0f0e0b223ad12",
+    "json_output": "evidence/typed-media-getters/batch.json",
+    "json_sha256": "58143af6b81ceb0e268ee82ef594e4024db048bb5227d0817adcaad619dcf921"
+  },
+  {
+    "index": "546",
+    "table_vma": "0x25499c",
+    "name": "Accord8GetDiscInfo",
+    "signature": "(Lcom/lgb/canmodule/CanDataInfo$Accord8_DiscInfo;)V",
+    "pointer": "0xe6855",
+    "addr": "0xe6854",
+    "thumb": "True",
+    "symbols": "Accord8GetDiscInfo",
+    "dependencies": [
+      "_ZN11CJNIHandler11SetIntFieldEPKci",
+      "_ZN11CJNIHandler13InitDataClassEP7_JNIEnvP8_jobjectPKc"
+    ],
+    "return": "void",
+    "arguments": [
+      {
+        "type": "void*",
+        "jni_type": "jobject",
+        "name": "arg0",
+        "signature": "Lcom/lgb/canmodule/CanDataInfo$Accord8_DiscInfo;"
+      }
+    ],
+    "source": "abi/media_getters.cpp",
+    "returncode": 0,
+    "error": null,
+    "output": "evidence/typed-media-getters/e6854.c",
+    "assertions": "evidence/typed-media-getters/batch.assertions",
+    "assertions_sha256": "a3677b98af6c1c10a4c9592bae6568d8aa7482e835d0777abfb8367ef2880942",
+    "output_sha256": "407a21f0fa8e7ac294e2d45d6e8b2bc16a1b54d2cfc9d93a59bd6da9492babb2",
+    "json_output": "evidence/typed-media-getters/batch.json",
+    "json_sha256": "58143af6b81ceb0e268ee82ef594e4024db048bb5227d0817adcaad619dcf921"
+  },
+  {
+    "index": "547",
+    "table_vma": "0x2549a8",
+    "name": "Accord8GetCdTextInfo",
+    "signature": "(Lcom/lgb/canmodule/CanDataInfo$Accord8_CdTextInfo;)V",
+    "pointer": "0xe691d",
+    "addr": "0xe691c",
+    "thumb": "True",
+    "symbols": "Accord8GetCdTextInfo",
+    "dependencies": [
+      "_ZN11CJNIHandler11SetIntFieldEPKci",
+      "_ZN11CJNIHandler13InitDataClassEP7_JNIEnvP8_jobjectPKc",
+      "_ZN11CJNIHandler17SetByteArrayFieldEPKciS1_i"
+    ],
+    "return": "void",
+    "arguments": [
+      {
+        "type": "void*",
+        "jni_type": "jobject",
+        "name": "arg0",
+        "signature": "Lcom/lgb/canmodule/CanDataInfo$Accord8_CdTextInfo;"
+      }
+    ],
+    "source": "abi/media_getters.cpp",
+    "returncode": 0,
+    "error": null,
+    "output": "evidence/typed-media-getters/e691c.c",
+    "assertions": "evidence/typed-media-getters/batch.assertions",
+    "assertions_sha256": "a3677b98af6c1c10a4c9592bae6568d8aa7482e835d0777abfb8367ef2880942",
+    "output_sha256": "90b817ff4396925de057061f576e6a5cfcf85b484d39a631fb35d837c6f4de07",
+    "json_output": "evidence/typed-media-getters/batch.json",
+    "json_sha256": "58143af6b81ceb0e268ee82ef594e4024db048bb5227d0817adcaad619dcf921"
+  },
+  {
+    "index": "741",
+    "table_vma": "0x2552c0",
+    "name": "CcHfH9GetCdId3Info",
+    "signature": "(ILcom/lgb/canmodule/CanDataInfo$CcRzcCdText;)V",
+    "pointer": "0xed845",
+    "addr": "0xed844",
+    "thumb": "True",
+    "symbols": "CcHfH9GetCdId3Info",
+    "dependencies": [
+      "_ZN11CJNIHandler11SetIntFieldEPKci",
+      "_ZN11CJNIHandler13InitDataClassEP7_JNIEnvP8_jobjectPKc",
+      "_ZN11CJNIHandler17SetByteArrayFieldEPKciS1_i"
+    ],
+    "return": "void",
+    "arguments": [
+      {
+        "type": "int",
+        "jni_type": "jint",
+        "name": "arg0",
+        "signature": "I"
+      },
+      {
+        "type": "void*",
+        "jni_type": "jobject",
+        "name": "arg1",
+        "signature": "Lcom/lgb/canmodule/CanDataInfo$CcRzcCdText;"
+      }
+    ],
+    "source": "abi/media_getters.cpp",
+    "returncode": 0,
+    "error": null,
+    "output": "evidence/typed-media-getters/ed844.c",
+    "assertions": "evidence/typed-media-getters/batch.assertions",
+    "assertions_sha256": "a3677b98af6c1c10a4c9592bae6568d8aa7482e835d0777abfb8367ef2880942",
+    "output_sha256": "730ca8a349f7072fa938c3144f7d41a2022a00b81cc6df34b30565f6577e994e",
+    "json_output": "evidence/typed-media-getters/batch.json",
+    "json_sha256": "58143af6b81ceb0e268ee82ef594e4024db048bb5227d0817adcaad619dcf921"
+  },
+  {
+    "index": "757",
+    "table_vma": "0x255380",
+    "name": "ToyotaWcGetCdcInfo",
+    "signature": "(Lcom/lgb/canmodule/CanDataInfo$ToyotaWcCdcInfo;)V",
+    "pointer": "0xee0c1",
+    "addr": "0xee0c0",
+    "thumb": "True",
+    "symbols": "ToyotaWcGetCdcInfo",
+    "dependencies": [
+      "_ZN11CJNIHandler11SetIntFieldEPKci",
+      "_ZN11CJNIHandler13InitDataClassEP7_JNIEnvP8_jobjectPKc",
+      "_ZN11CJNIHandler16SetIntArrayFieldEPKcPii"
+    ],
+    "return": "void",
+    "arguments": [
+      {
+        "type": "void*",
+        "jni_type": "jobject",
+        "name": "arg0",
+        "signature": "Lcom/lgb/canmodule/CanDataInfo$ToyotaWcCdcInfo;"
+      }
+    ],
+    "source": "abi/media_getters.cpp",
+    "returncode": 0,
+    "error": null,
+    "output": "evidence/typed-media-getters/ee0c0.c",
+    "assertions": "evidence/typed-media-getters/batch.assertions",
+    "assertions_sha256": "a3677b98af6c1c10a4c9592bae6568d8aa7482e835d0777abfb8367ef2880942",
+    "output_sha256": "dfde1092c6ebaa33005823e2c88befce59d4071fe92b48048fb479e1f50211b2",
+    "json_output": "evidence/typed-media-getters/batch.json",
+    "json_sha256": "58143af6b81ceb0e268ee82ef594e4024db048bb5227d0817adcaad619dcf921"
+  },
+  {
+    "index": "758",
+    "table_vma": "0x25538c",
+    "name": "ToyotaWcGetId3Info",
+    "signature": "(Lcom/lgb/canmodule/CanDataInfo$ToyotaWcId3Info;)V",
+    "pointer": "0xee1d9",
+    "addr": "0xee1d8",
+    "thumb": "True",
+    "symbols": "ToyotaWcGetId3Info",
+    "dependencies": [
+      "_ZN11CJNIHandler11SetIntFieldEPKci",
+      "_ZN11CJNIHandler13InitDataClassEP7_JNIEnvP8_jobjectPKc",
+      "_ZN11CJNIHandler17SetByteArrayFieldEPKciS1_i"
+    ],
+    "return": "void",
+    "arguments": [
+      {
+        "type": "void*",
+        "jni_type": "jobject",
+        "name": "arg0",
+        "signature": "Lcom/lgb/canmodule/CanDataInfo$ToyotaWcId3Info;"
+      }
+    ],
+    "source": "abi/media_getters.cpp",
+    "returncode": 0,
+    "error": null,
+    "output": "evidence/typed-media-getters/ee1d8.c",
+    "assertions": "evidence/typed-media-getters/batch.assertions",
+    "assertions_sha256": "a3677b98af6c1c10a4c9592bae6568d8aa7482e835d0777abfb8367ef2880942",
+    "output_sha256": "568c82c45598868c28b667a9645331cb36a2c6463d8d48df6da174b7d9ea1de0",
+    "json_output": "evidence/typed-media-getters/batch.json",
+    "json_sha256": "58143af6b81ceb0e268ee82ef594e4024db048bb5227d0817adcaad619dcf921"
+  },
+  {
+    "index": "792",
+    "table_vma": "0x255524",
+    "name": "PsaWcGetDiscInfo",
+    "signature": "(Lcom/lgb/canmodule/CanDataInfo$PsaWcDiscInfo;)V",
+    "pointer": "0xef78d",
+    "addr": "0xef78c",
+    "thumb": "True",
+    "symbols": "PsaWcGetDiscInfo",
+    "dependencies": [
+      "_ZN11CJNIHandler11SetIntFieldEPKci",
+      "_ZN11CJNIHandler13InitDataClassEP7_JNIEnvP8_jobjectPKc"
+    ],
+    "return": "void",
+    "arguments": [
+      {
+        "type": "void*",
+        "jni_type": "jobject",
+        "name": "arg0",
+        "signature": "Lcom/lgb/canmodule/CanDataInfo$PsaWcDiscInfo;"
+      }
+    ],
+    "source": "abi/media_getters.cpp",
+    "returncode": 0,
+    "error": null,
+    "output": "evidence/typed-media-getters/ef78c.c",
+    "assertions": "evidence/typed-media-getters/batch.assertions",
+    "assertions_sha256": "a3677b98af6c1c10a4c9592bae6568d8aa7482e835d0777abfb8367ef2880942",
+    "output_sha256": "442eb423b1a6701bb9566867f5cb5e193e6409410387bb7878a95457d2af257f",
+    "json_output": "evidence/typed-media-getters/batch.json",
+    "json_sha256": "58143af6b81ceb0e268ee82ef594e4024db048bb5227d0817adcaad619dcf921"
+  },
+  {
+    "index": "888",
+    "table_vma": "0x2559a4",
+    "name": "HondaWcGetMediaInfo",
+    "signature": "(Lcom/lgb/canmodule/CanDataInfo$HondaWcMedia;)V",
+    "pointer": "0xf23bd",
+    "addr": "0xf23bc",
+    "thumb": "True",
+    "symbols": "HondaWcGetMediaInfo",
+    "dependencies": [
+      "_ZN11CJNIHandler11SetIntFieldEPKci",
+      "_ZN11CJNIHandler13InitDataClassEP7_JNIEnvP8_jobjectPKc"
+    ],
+    "return": "void",
+    "arguments": [
+      {
+        "type": "void*",
+        "jni_type": "jobject",
+        "name": "arg0",
+        "signature": "Lcom/lgb/canmodule/CanDataInfo$HondaWcMedia;"
+      }
+    ],
+    "source": "abi/media_getters.cpp",
+    "returncode": 0,
+    "error": null,
+    "output": "evidence/typed-media-getters/f23bc.c",
+    "assertions": "evidence/typed-media-getters/batch.assertions",
+    "assertions_sha256": "a3677b98af6c1c10a4c9592bae6568d8aa7482e835d0777abfb8367ef2880942",
+    "output_sha256": "b93e3e586fe95024ea41b0315b721f17536d82b685a626da2f2061a9df330fab",
+    "json_output": "evidence/typed-media-getters/batch.json",
+    "json_sha256": "58143af6b81ceb0e268ee82ef594e4024db048bb5227d0817adcaad619dcf921"
+  },
+  {
+    "index": "921",
+    "table_vma": "0x255b30",
+    "name": "FordWcGetRadioListInfo",
+    "signature": "(Lcom/lgb/canmodule/CanDataInfo$FordWcRadioListInfo;)V",
+    "pointer": "0xf303d",
+    "addr": "0xf303c",
+    "thumb": "True",
+    "symbols": "FordWcGetRadioListInfo",
+    "dependencies": [
+      "_ZN11CJNIHandler11SetIntFieldEPKci",
+      "_ZN11CJNIHandler13InitDataClassEP7_JNIEnvP8_jobjectPKc",
+      "_ZN11CJNIHandler16SetIntArrayFieldEPKcPii"
+    ],
+    "return": "void",
+    "arguments": [
+      {
+        "type": "void*",
+        "jni_type": "jobject",
+        "name": "arg0",
+        "signature": "Lcom/lgb/canmodule/CanDataInfo$FordWcRadioListInfo;"
+      }
+    ],
+    "source": "abi/media_getters.cpp",
+    "returncode": 0,
+    "error": null,
+    "output": "evidence/typed-media-getters/f303c.c",
+    "assertions": "evidence/typed-media-getters/batch.assertions",
+    "assertions_sha256": "a3677b98af6c1c10a4c9592bae6568d8aa7482e835d0777abfb8367ef2880942",
+    "output_sha256": "50b3358e2cf089d145c78098fe8b5fb7e199a1c58a7c1a704bc48dc41024d5a0",
+    "json_output": "evidence/typed-media-getters/batch.json",
+    "json_sha256": "58143af6b81ceb0e268ee82ef594e4024db048bb5227d0817adcaad619dcf921"
+  },
+  {
+    "index": "923",
+    "table_vma": "0x255b48",
+    "name": "FordWcGetCdId3Info",
+    "signature": "(Lcom/lgb/canmodule/CanDataInfo$FordWcCdId3Info;)V",
+    "pointer": "0xf3191",
+    "addr": "0xf3190",
+    "thumb": "True",
+    "symbols": "FordWcGetCdId3Info",
+    "dependencies": [
+      "_ZN11CJNIHandler11SetIntFieldEPKci",
+      "_ZN11CJNIHandler13InitDataClassEP7_JNIEnvP8_jobjectPKc",
+      "_ZN11CJNIHandler17SetByteArrayFieldEPKciS1_i"
+    ],
+    "return": "void",
+    "arguments": [
+      {
+        "type": "void*",
+        "jni_type": "jobject",
+        "name": "arg0",
+        "signature": "Lcom/lgb/canmodule/CanDataInfo$FordWcCdId3Info;"
+      }
+    ],
+    "source": "abi/media_getters.cpp",
+    "returncode": 0,
+    "error": null,
+    "output": "evidence/typed-media-getters/f3190.c",
+    "assertions": "evidence/typed-media-getters/batch.assertions",
+    "assertions_sha256": "a3677b98af6c1c10a4c9592bae6568d8aa7482e835d0777abfb8367ef2880942",
+    "output_sha256": "bd8a86428653ab79eff8c5db3b22b8c0d608809976f5878df7c5da9269af09fe",
+    "json_output": "evidence/typed-media-getters/batch.json",
+    "json_sha256": "58143af6b81ceb0e268ee82ef594e4024db048bb5227d0817adcaad619dcf921"
+  },
+  {
+    "index": "962",
+    "table_vma": "0x255d1c",
+    "name": "ChryslerWcGetCDId3",
+    "signature": "(Lcom/lgb/canmodule/CanDataInfo$ChrWcCD_Id3;)V",
+    "pointer": "0xf4379",
+    "addr": "0xf4378",
+    "thumb": "True",
+    "symbols": "ChryslerWcGetCDId3",
+    "dependencies": [
+      "_ZN11CJNIHandler11SetIntFieldEPKci",
+      "_ZN11CJNIHandler13InitDataClassEP7_JNIEnvP8_jobjectPKc",
+      "_ZN11CJNIHandler16SetIntArrayFieldEPKcPii",
+      "_ZN11CJNIHandler17SetByteArrayFieldEPKciS1_i"
+    ],
+    "return": "void",
+    "arguments": [
+      {
+        "type": "void*",
+        "jni_type": "jobject",
+        "name": "arg0",
+        "signature": "Lcom/lgb/canmodule/CanDataInfo$ChrWcCD_Id3;"
+      }
+    ],
+    "source": "abi/media_getters.cpp",
+    "returncode": 0,
+    "error": null,
+    "output": "evidence/typed-media-getters/f4378.c",
+    "assertions": "evidence/typed-media-getters/batch.assertions",
+    "assertions_sha256": "a3677b98af6c1c10a4c9592bae6568d8aa7482e835d0777abfb8367ef2880942",
+    "output_sha256": "a96a60c05a7e4afe17e2b009536ae85e9a4470d1a5886b47f1f117c9498c2add",
+    "json_output": "evidence/typed-media-getters/batch.json",
+    "json_sha256": "58143af6b81ceb0e268ee82ef594e4024db048bb5227d0817adcaad619dcf921"
+  },
+  {
+    "index": "988",
+    "table_vma": "0x255e54",
+    "name": "MzdWcGetCDId3",
+    "signature": "(Lcom/lgb/canmodule/CanDataInfo$MzdWcCD_Id3;)V",
+    "pointer": "0xf5379",
+    "addr": "0xf5378",
+    "thumb": "True",
+    "symbols": "MzdWcGetCDId3",
+    "dependencies": [
+      "_ZN11CJNIHandler11SetIntFieldEPKci",
+      "_ZN11CJNIHandler13InitDataClassEP7_JNIEnvP8_jobjectPKc",
+      "_ZN11CJNIHandler16SetIntArrayFieldEPKcPii",
+      "_ZN11CJNIHandler17SetByteArrayFieldEPKciS1_i"
+    ],
+    "return": "void",
+    "arguments": [
+      {
+        "type": "void*",
+        "jni_type": "jobject",
+        "name": "arg0",
+        "signature": "Lcom/lgb/canmodule/CanDataInfo$MzdWcCD_Id3;"
+      }
+    ],
+    "source": "abi/media_getters.cpp",
+    "returncode": 0,
+    "error": null,
+    "output": "evidence/typed-media-getters/f5378.c",
+    "assertions": "evidence/typed-media-getters/batch.assertions",
+    "assertions_sha256": "a3677b98af6c1c10a4c9592bae6568d8aa7482e835d0777abfb8367ef2880942",
+    "output_sha256": "6a8e59e0596916e16a09e6cef852578af39cbc0d8ca0e40b99fa36653731c355",
+    "json_output": "evidence/typed-media-getters/batch.json",
+    "json_sha256": "58143af6b81ceb0e268ee82ef594e4024db048bb5227d0817adcaad619dcf921"
+  },
+  {
+    "index": "1009",
+    "table_vma": "0x255f50",
+    "name": "CrownWcGetCdInfo",
+    "signature": "(Lcom/lgb/canmodule/CanDataInfo$CrownWcCdInfo;)V",
+    "pointer": "0xf5fed",
+    "addr": "0xf5fec",
+    "thumb": "True",
+    "symbols": "CrownWcGetCdInfo",
+    "dependencies": [
+      "_ZN11CJNIHandler11SetIntFieldEPKci",
+      "_ZN11CJNIHandler13InitDataClassEP7_JNIEnvP8_jobjectPKc"
+    ],
+    "return": "void",
+    "arguments": [
+      {
+        "type": "void*",
+        "jni_type": "jobject",
+        "name": "arg0",
+        "signature": "Lcom/lgb/canmodule/CanDataInfo$CrownWcCdInfo;"
+      }
+    ],
+    "source": "abi/media_getters.cpp",
+    "returncode": 0,
+    "error": null,
+    "output": "evidence/typed-media-getters/f5fec.c",
+    "assertions": "evidence/typed-media-getters/batch.assertions",
+    "assertions_sha256": "a3677b98af6c1c10a4c9592bae6568d8aa7482e835d0777abfb8367ef2880942",
+    "output_sha256": "0da94ddf0ee952cc42cc8e2c3433ef6430000d17c2b58b964dc0ff5eb30a1bcd",
+    "json_output": "evidence/typed-media-getters/batch.json",
+    "json_sha256": "58143af6b81ceb0e268ee82ef594e4024db048bb5227d0817adcaad619dcf921"
+  },
+  {
+    "index": "1073",
+    "table_vma": "0x256250",
+    "name": "TeanaOldWcGetRadioText",
+    "signature": "(Lcom/lgb/canmodule/CanDataInfo$TeanaOldWcRadioText;)V",
+    "pointer": "0xf7b0d",
+    "addr": "0xf7b0c",
+    "thumb": "True",
+    "symbols": "TeanaOldWcGetRadioText",
+    "dependencies": [
+      "_ZN11CJNIHandler11SetIntFieldEPKci",
+      "_ZN11CJNIHandler13InitDataClassEP7_JNIEnvP8_jobjectPKc",
+      "_ZN11CJNIHandler17SetByteArrayFieldEPKciS1_i"
+    ],
+    "return": "void",
+    "arguments": [
+      {
+        "type": "void*",
+        "jni_type": "jobject",
+        "name": "arg0",
+        "signature": "Lcom/lgb/canmodule/CanDataInfo$TeanaOldWcRadioText;"
+      }
+    ],
+    "source": "abi/media_getters.cpp",
+    "returncode": 0,
+    "error": null,
+    "output": "evidence/typed-media-getters/f7b0c.c",
+    "assertions": "evidence/typed-media-getters/batch.assertions",
+    "assertions_sha256": "a3677b98af6c1c10a4c9592bae6568d8aa7482e835d0777abfb8367ef2880942",
+    "output_sha256": "5e2c5931460131bba18ffdf4a42b6e5c5fb04e6a4766d9cef283a81bf92abcb0",
+    "json_output": "evidence/typed-media-getters/batch.json",
+    "json_sha256": "58143af6b81ceb0e268ee82ef594e4024db048bb5227d0817adcaad619dcf921"
+  },
+  {
+    "index": "1074",
+    "table_vma": "0x25625c",
+    "name": "TeanaOldWcGetCdInfo",
+    "signature": "(Lcom/lgb/canmodule/CanDataInfo$TeanaOldWcCdInfo;)V",
+    "pointer": "0xf7b79",
+    "addr": "0xf7b78",
+    "thumb": "True",
+    "symbols": "TeanaOldWcGetCdInfo",
+    "dependencies": [
+      "_ZN11CJNIHandler11SetIntFieldEPKci",
+      "_ZN11CJNIHandler13InitDataClassEP7_JNIEnvP8_jobjectPKc",
+      "_ZN11CJNIHandler16SetIntArrayFieldEPKcPii"
+    ],
+    "return": "void",
+    "arguments": [
+      {
+        "type": "void*",
+        "jni_type": "jobject",
+        "name": "arg0",
+        "signature": "Lcom/lgb/canmodule/CanDataInfo$TeanaOldWcCdInfo;"
+      }
+    ],
+    "source": "abi/media_getters.cpp",
+    "returncode": 0,
+    "error": null,
+    "output": "evidence/typed-media-getters/f7b78.c",
+    "assertions": "evidence/typed-media-getters/batch.assertions",
+    "assertions_sha256": "a3677b98af6c1c10a4c9592bae6568d8aa7482e835d0777abfb8367ef2880942",
+    "output_sha256": "b52bb3832b8bedff965e723b246ea11092a79199c6b211c3e04278a513706029",
+    "json_output": "evidence/typed-media-getters/batch.json",
+    "json_sha256": "58143af6b81ceb0e268ee82ef594e4024db048bb5227d0817adcaad619dcf921"
+  },
+  {
+    "index": "1076",
+    "table_vma": "0x256274",
+    "name": "TeanaOldWcGetCdText",
+    "signature": "(Lcom/lgb/canmodule/CanDataInfo$TeanaOldWcCdText;)V",
+    "pointer": "0xf7d25",
+    "addr": "0xf7d24",
+    "thumb": "True",
+    "symbols": "TeanaOldWcGetCdText",
+    "dependencies": [
+      "_ZN11CJNIHandler11SetIntFieldEPKci",
+      "_ZN11CJNIHandler13InitDataClassEP7_JNIEnvP8_jobjectPKc",
+      "_ZN11CJNIHandler17SetByteArrayFieldEPKciS1_i"
+    ],
+    "return": "void",
+    "arguments": [
+      {
+        "type": "void*",
+        "jni_type": "jobject",
+        "name": "arg0",
+        "signature": "Lcom/lgb/canmodule/CanDataInfo$TeanaOldWcCdText;"
+      }
+    ],
+    "source": "abi/media_getters.cpp",
+    "returncode": 0,
+    "error": null,
+    "output": "evidence/typed-media-getters/f7d24.c",
+    "assertions": "evidence/typed-media-getters/batch.assertions",
+    "assertions_sha256": "a3677b98af6c1c10a4c9592bae6568d8aa7482e835d0777abfb8367ef2880942",
+    "output_sha256": "61ac97501dab30c7c828a74178d83436cdeacc93faecd8849179be091a642cad",
+    "json_output": "evidence/typed-media-getters/batch.json",
+    "json_sha256": "58143af6b81ceb0e268ee82ef594e4024db048bb5227d0817adcaad619dcf921"
+  },
+  {
+    "index": "1162",
+    "table_vma": "0x25667c",
+    "name": "LexusLzGetDiscInfo",
+    "signature": "(Lcom/lgb/canmodule/CanDataInfo$LexusLz_DiscInfo;)V",
+    "pointer": "0xfa3f1",
+    "addr": "0xfa3f0",
+    "thumb": "True",
+    "symbols": "LexusLzGetDiscInfo",
+    "dependencies": [
+      "_ZN11CJNIHandler11SetIntFieldEPKci",
+      "_ZN11CJNIHandler13InitDataClassEP7_JNIEnvP8_jobjectPKc"
+    ],
+    "return": "void",
+    "arguments": [
+      {
+        "type": "void*",
+        "jni_type": "jobject",
+        "name": "arg0",
+        "signature": "Lcom/lgb/canmodule/CanDataInfo$LexusLz_DiscInfo;"
+      }
+    ],
+    "source": "abi/media_getters.cpp",
+    "returncode": 0,
+    "error": null,
+    "output": "evidence/typed-media-getters/fa3f0.c",
+    "assertions": "evidence/typed-media-getters/batch.assertions",
+    "assertions_sha256": "a3677b98af6c1c10a4c9592bae6568d8aa7482e835d0777abfb8367ef2880942",
+    "output_sha256": "11cf8e747fba6da1893b4620b6acc83f945abbc4941b6600189355d5873b6da0",
+    "json_output": "evidence/typed-media-getters/batch.json",
+    "json_sha256": "58143af6b81ceb0e268ee82ef594e4024db048bb5227d0817adcaad619dcf921"
+  },
+  {
+    "index": "1163",
+    "table_vma": "0x256688",
+    "name": "LexusLzGetMediaInfo",
+    "signature": "(Lcom/lgb/canmodule/CanDataInfo$LexusLz_MediaInfo;)V",
+    "pointer": "0xfa481",
+    "addr": "0xfa480",
+    "thumb": "True",
+    "symbols": "LexusLzGetMediaInfo",
+    "dependencies": [
+      "_ZN11CJNIHandler11SetIntFieldEPKci",
+      "_ZN11CJNIHandler13InitDataClassEP7_JNIEnvP8_jobjectPKc",
+      "_ZN11CJNIHandler16SetIntArrayFieldEPKcPii"
+    ],
+    "return": "void",
+    "arguments": [
+      {
+        "type": "void*",
+        "jni_type": "jobject",
+        "name": "arg0",
+        "signature": "Lcom/lgb/canmodule/CanDataInfo$LexusLz_MediaInfo;"
+      }
+    ],
+    "source": "abi/media_getters.cpp",
+    "returncode": 0,
+    "error": null,
+    "output": "evidence/typed-media-getters/fa480.c",
+    "assertions": "evidence/typed-media-getters/batch.assertions",
+    "assertions_sha256": "a3677b98af6c1c10a4c9592bae6568d8aa7482e835d0777abfb8367ef2880942",
+    "output_sha256": "2e6dc84117f34f55758a3c83122d1d0f04a283284f0a39d69d74850ba6b3c607",
+    "json_output": "evidence/typed-media-getters/batch.json",
+    "json_sha256": "58143af6b81ceb0e268ee82ef594e4024db048bb5227d0817adcaad619dcf921"
+  },
+  {
+    "index": "1180",
+    "table_vma": "0x256754",
+    "name": "HondaWcSpiriorGetRadioMenInfo",
+    "signature": "(Lcom/lgb/canmodule/CanDataInfo$HondaWcRadioMenInfo;)V",
+    "pointer": "0xfaf11",
+    "addr": "0xfaf10",
+    "thumb": "True",
+    "symbols": "HondaWcSpiriorGetRadioMenInfo",
+    "dependencies": [
+      "_ZN11CJNIHandler11SetIntFieldEPKci",
+      "_ZN11CJNIHandler13InitDataClassEP7_JNIEnvP8_jobjectPKc",
+      "_ZN11CJNIHandler16SetIntArrayFieldEPKcPii"
+    ],
+    "return": "void",
+    "arguments": [
+      {
+        "type": "void*",
+        "jni_type": "jobject",
+        "name": "arg0",
+        "signature": "Lcom/lgb/canmodule/CanDataInfo$HondaWcRadioMenInfo;"
+      }
+    ],
+    "source": "abi/media_getters.cpp",
+    "returncode": 0,
+    "error": null,
+    "output": "evidence/typed-media-getters/faf10.c",
+    "assertions": "evidence/typed-media-getters/batch.assertions",
+    "assertions_sha256": "a3677b98af6c1c10a4c9592bae6568d8aa7482e835d0777abfb8367ef2880942",
+    "output_sha256": "14ba6fdf30058f7ccc18ffb40827db65b442da76140cddacbb5e9ba49f3d2c85",
+    "json_output": "evidence/typed-media-getters/batch.json",
+    "json_sha256": "58143af6b81ceb0e268ee82ef594e4024db048bb5227d0817adcaad619dcf921"
+  },
+  {
+    "index": "1181",
+    "table_vma": "0x256760",
+    "name": "HondaWcSpiriorGetRadioFmListInfo",
+    "signature": "(Lcom/lgb/canmodule/CanDataInfo$HondaWcRadioFmListInfo;)V",
+    "pointer": "0xfaf8d",
+    "addr": "0xfaf8c",
+    "thumb": "True",
+    "symbols": "HondaWcSpiriorGetRadioFmListInfo",
+    "dependencies": [
+      "_ZN11CJNIHandler11SetIntFieldEPKci",
+      "_ZN11CJNIHandler13InitDataClassEP7_JNIEnvP8_jobjectPKc",
+      "_ZN11CJNIHandler16SetIntArrayFieldEPKcPii"
+    ],
+    "return": "void",
+    "arguments": [
+      {
+        "type": "void*",
+        "jni_type": "jobject",
+        "name": "arg0",
+        "signature": "Lcom/lgb/canmodule/CanDataInfo$HondaWcRadioFmListInfo;"
+      }
+    ],
+    "source": "abi/media_getters.cpp",
+    "returncode": 0,
+    "error": null,
+    "output": "evidence/typed-media-getters/faf8c.c",
+    "assertions": "evidence/typed-media-getters/batch.assertions",
+    "assertions_sha256": "a3677b98af6c1c10a4c9592bae6568d8aa7482e835d0777abfb8367ef2880942",
+    "output_sha256": "9c7c209eb4897bcaa676579b48f42d5212be36ccb06123cd1c11a0bf284bdf3a",
+    "json_output": "evidence/typed-media-getters/batch.json",
+    "json_sha256": "58143af6b81ceb0e268ee82ef594e4024db048bb5227d0817adcaad619dcf921"
+  },
+  {
+    "index": "1182",
+    "table_vma": "0x25676c",
+    "name": "HondaWcSpiriorGetRadioAmListInfo",
+    "signature": "(Lcom/lgb/canmodule/CanDataInfo$HondaWcRadioAmListInfo;)V",
+    "pointer": "0xfaff1",
+    "addr": "0xfaff0",
+    "thumb": "True",
+    "symbols": "HondaWcSpiriorGetRadioAmListInfo",
+    "dependencies": [
+      "_ZN11CJNIHandler11SetIntFieldEPKci",
+      "_ZN11CJNIHandler13InitDataClassEP7_JNIEnvP8_jobjectPKc",
+      "_ZN11CJNIHandler16SetIntArrayFieldEPKcPii"
+    ],
+    "return": "void",
+    "arguments": [
+      {
+        "type": "void*",
+        "jni_type": "jobject",
+        "name": "arg0",
+        "signature": "Lcom/lgb/canmodule/CanDataInfo$HondaWcRadioAmListInfo;"
+      }
+    ],
+    "source": "abi/media_getters.cpp",
+    "returncode": 0,
+    "error": null,
+    "output": "evidence/typed-media-getters/faff0.c",
+    "assertions": "evidence/typed-media-getters/batch.assertions",
+    "assertions_sha256": "a3677b98af6c1c10a4c9592bae6568d8aa7482e835d0777abfb8367ef2880942",
+    "output_sha256": "e54df0f3bcb00739cfcaeef6212afdf58ec9c33c4d62195b24f9dbb2f1634e8f",
+    "json_output": "evidence/typed-media-getters/batch.json",
+    "json_sha256": "58143af6b81ceb0e268ee82ef594e4024db048bb5227d0817adcaad619dcf921"
+  },
+  {
+    "index": "1217",
+    "table_vma": "0x256910",
+    "name": "GmRzcGetCarCdDeviceInfo",
+    "signature": "(Lcom/lgb/canmodule/CanDataInfo$GM_Rzc_CdDevice_Info;)V",
+    "pointer": "0xfbe45",
+    "addr": "0xfbe44",
+    "thumb": "True",
+    "symbols": "GmRzcGetCarCdDeviceInfo",
+    "dependencies": [
+      "_ZN11CJNIHandler11SetIntFieldEPKci",
+      "_ZN11CJNIHandler13InitDataClassEP7_JNIEnvP8_jobjectPKc",
+      "_ZN11CJNIHandler17SetByteArrayFieldEPKciS1_i"
+    ],
+    "return": "void",
+    "arguments": [
+      {
+        "type": "void*",
+        "jni_type": "jobject",
+        "name": "arg0",
+        "signature": "Lcom/lgb/canmodule/CanDataInfo$GM_Rzc_CdDevice_Info;"
+      }
+    ],
+    "source": "abi/media_getters.cpp",
+    "returncode": 0,
+    "error": null,
+    "output": "evidence/typed-media-getters/fbe44.c",
+    "assertions": "evidence/typed-media-getters/batch.assertions",
+    "assertions_sha256": "a3677b98af6c1c10a4c9592bae6568d8aa7482e835d0777abfb8367ef2880942",
+    "output_sha256": "9d0c609dfecb83fd89d90599a3b14def88bef9a31a82799b4f157ace859221a3",
+    "json_output": "evidence/typed-media-getters/batch.json",
+    "json_sha256": "58143af6b81ceb0e268ee82ef594e4024db048bb5227d0817adcaad619dcf921"
+  },
+  {
+    "index": "1312",
+    "table_vma": "0x256d84",
+    "name": "ToyotaRzcGetDiscInfo",
+    "signature": "(Lcom/lgb/canmodule/CanDataInfo$ToyotaRzc_DiscInfo;)V",
+    "pointer": "0xfe4e9",
+    "addr": "0xfe4e8",
+    "thumb": "True",
+    "symbols": "ToyotaRzcGetDiscInfo",
+    "dependencies": [
+      "_ZN11CJNIHandler11SetIntFieldEPKci",
+      "_ZN11CJNIHandler13InitDataClassEP7_JNIEnvP8_jobjectPKc",
+      "_ZN11CJNIHandler16SetIntArrayFieldEPKcPii"
+    ],
+    "return": "void",
+    "arguments": [
+      {
+        "type": "void*",
+        "jni_type": "jobject",
+        "name": "arg0",
+        "signature": "Lcom/lgb/canmodule/CanDataInfo$ToyotaRzc_DiscInfo;"
+      }
+    ],
+    "source": "abi/media_getters.cpp",
+    "returncode": 0,
+    "error": null,
+    "output": "evidence/typed-media-getters/fe4e8.c",
+    "assertions": "evidence/typed-media-getters/batch.assertions",
+    "assertions_sha256": "a3677b98af6c1c10a4c9592bae6568d8aa7482e835d0777abfb8367ef2880942",
+    "output_sha256": "3a51754cd27742da232fcc43705793229d411a445752dd957581b446ab18b3bf",
+    "json_output": "evidence/typed-media-getters/batch.json",
+    "json_sha256": "58143af6b81ceb0e268ee82ef594e4024db048bb5227d0817adcaad619dcf921"
+  },
+  {
+    "index": "1313",
+    "table_vma": "0x256d90",
+    "name": "ToyotaRzcGetMediaInfo",
+    "signature": "(Lcom/lgb/canmodule/CanDataInfo$ToyotaRzc_MediaInfo;)V",
+    "pointer": "0xfe595",
+    "addr": "0xfe594",
+    "thumb": "True",
+    "symbols": "ToyotaRzcGetMediaInfo",
+    "dependencies": [
+      "_ZN11CJNIHandler11SetIntFieldEPKci",
+      "_ZN11CJNIHandler13InitDataClassEP7_JNIEnvP8_jobjectPKc",
+      "_ZN11CJNIHandler16SetIntArrayFieldEPKcPii",
+      "_ZN11CJNIHandler17SetByteArrayFieldEPKciS1_i"
+    ],
+    "return": "void",
+    "arguments": [
+      {
+        "type": "void*",
+        "jni_type": "jobject",
+        "name": "arg0",
+        "signature": "Lcom/lgb/canmodule/CanDataInfo$ToyotaRzc_MediaInfo;"
+      }
+    ],
+    "source": "abi/media_getters.cpp",
+    "returncode": 0,
+    "error": null,
+    "output": "evidence/typed-media-getters/fe594.c",
+    "assertions": "evidence/typed-media-getters/batch.assertions",
+    "assertions_sha256": "a3677b98af6c1c10a4c9592bae6568d8aa7482e835d0777abfb8367ef2880942",
+    "output_sha256": "972a5bce330f909a62e3cc6ba798a2b3fcd68a011d670afc7d16c37e4cf63bf7",
+    "json_output": "evidence/typed-media-getters/batch.json",
+    "json_sha256": "58143af6b81ceb0e268ee82ef594e4024db048bb5227d0817adcaad619dcf921"
+  },
+  {
+    "index": "1418",
+    "table_vma": "0x25727c",
+    "name": "MzdRzcGetCarRadioList",
+    "signature": "(Lcom/lgb/canmodule/CanDataInfo$Mzd_Rzc_RadioList;)V",
+    "pointer": "0x1019d9",
+    "addr": "0x1019d8",
+    "thumb": "True",
+    "symbols": "MzdRzcGetCarRadioList",
+    "dependencies": [
+      "_ZN11CJNIHandler11SetIntFieldEPKci",
+      "_ZN11CJNIHandler13InitDataClassEP7_JNIEnvP8_jobjectPKc",
+      "_ZN11CJNIHandler16SetIntArrayFieldEPKcPii"
+    ],
+    "return": "void",
+    "arguments": [
+      {
+        "type": "void*",
+        "jni_type": "jobject",
+        "name": "arg0",
+        "signature": "Lcom/lgb/canmodule/CanDataInfo$Mzd_Rzc_RadioList;"
+      }
+    ],
+    "source": "abi/media_getters.cpp",
+    "returncode": 0,
+    "error": null,
+    "output": "evidence/typed-media-getters/1019d8.c",
+    "assertions": "evidence/typed-media-getters/batch.assertions",
+    "assertions_sha256": "a3677b98af6c1c10a4c9592bae6568d8aa7482e835d0777abfb8367ef2880942",
+    "output_sha256": "0bcd2fd08b4d11456a3ec228c2a2a8c5932fc3b1c212e042ce1b77190c457fa9",
+    "json_output": "evidence/typed-media-getters/batch.json",
+    "json_sha256": "58143af6b81ceb0e268ee82ef594e4024db048bb5227d0817adcaad619dcf921"
+  },
+  {
+    "index": "1498",
+    "table_vma": "0x25763c",
+    "name": "ToyotaDjGetRadioListInfo",
+    "signature": "(Lcom/lgb/canmodule/CanDataInfo$ToyotaDj_RadioListInfo;)V",
+    "pointer": "0x1048ad",
+    "addr": "0x1048ac",
+    "thumb": "True",
+    "symbols": "ToyotaDjGetRadioListInfo",
+    "dependencies": [
+      "_ZN11CJNIHandler11SetIntFieldEPKci",
+      "_ZN11CJNIHandler13InitDataClassEP7_JNIEnvP8_jobjectPKc",
+      "_ZN11CJNIHandler16SetIntArrayFieldEPKcPii"
+    ],
+    "return": "void",
+    "arguments": [
+      {
+        "type": "void*",
+        "jni_type": "jobject",
+        "name": "arg0",
+        "signature": "Lcom/lgb/canmodule/CanDataInfo$ToyotaDj_RadioListInfo;"
+      }
+    ],
+    "source": "abi/media_getters.cpp",
+    "returncode": 0,
+    "error": null,
+    "output": "evidence/typed-media-getters/1048ac.c",
+    "assertions": "evidence/typed-media-getters/batch.assertions",
+    "assertions_sha256": "a3677b98af6c1c10a4c9592bae6568d8aa7482e835d0777abfb8367ef2880942",
+    "output_sha256": "f60e2f1d49617d75c6ad7a7ddef0ea621e5c7cd01f9d4e6db07e86fa4add3b3c",
+    "json_output": "evidence/typed-media-getters/batch.json",
+    "json_sha256": "58143af6b81ceb0e268ee82ef594e4024db048bb5227d0817adcaad619dcf921"
+  },
+  {
+    "index": "1499",
+    "table_vma": "0x257648",
+    "name": "ToyotaDjGetDiscInfo",
+    "signature": "(Lcom/lgb/canmodule/CanDataInfo$ToyotaDj_DiscInfo;)V",
+    "pointer": "0x104999",
+    "addr": "0x104998",
+    "thumb": "True",
+    "symbols": "ToyotaDjGetDiscInfo",
+    "dependencies": [
+      "_ZN11CJNIHandler11SetIntFieldEPKci",
+      "_ZN11CJNIHandler13InitDataClassEP7_JNIEnvP8_jobjectPKc",
+      "_ZN11CJNIHandler16SetIntArrayFieldEPKcPii"
+    ],
+    "return": "void",
+    "arguments": [
+      {
+        "type": "void*",
+        "jni_type": "jobject",
+        "name": "arg0",
+        "signature": "Lcom/lgb/canmodule/CanDataInfo$ToyotaDj_DiscInfo;"
+      }
+    ],
+    "source": "abi/media_getters.cpp",
+    "returncode": 0,
+    "error": null,
+    "output": "evidence/typed-media-getters/104998.c",
+    "assertions": "evidence/typed-media-getters/batch.assertions",
+    "assertions_sha256": "a3677b98af6c1c10a4c9592bae6568d8aa7482e835d0777abfb8367ef2880942",
+    "output_sha256": "00559af76cdd5db5efee7234024b2becae13d96d7931fd8bfc8042eb480678a2",
+    "json_output": "evidence/typed-media-getters/batch.json",
+    "json_sha256": "58143af6b81ceb0e268ee82ef594e4024db048bb5227d0817adcaad619dcf921"
+  },
+  {
+    "index": "1560",
+    "table_vma": "0x257924",
+    "name": "FordRzcGetRadioListInfo",
+    "signature": "(Lcom/lgb/canmodule/CanDataInfo$FordRzcHostListText;I)V",
+    "pointer": "0x10692d",
+    "addr": "0x10692c",
+    "thumb": "True",
+    "symbols": "FordRzcGetRadioListInfo",
+    "dependencies": [
+      "_ZN11CJNIHandler11SetIntFieldEPKci",
+      "_ZN11CJNIHandler13InitDataClassEP7_JNIEnvP8_jobjectPKc",
+      "_ZN11CJNIHandler17SetByteArrayFieldEPKciS1_i"
+    ],
+    "return": "void",
+    "arguments": [
+      {
+        "type": "void*",
+        "jni_type": "jobject",
+        "name": "arg0",
+        "signature": "Lcom/lgb/canmodule/CanDataInfo$FordRzcHostListText;"
+      },
+      {
+        "type": "int",
+        "jni_type": "jint",
+        "name": "arg1",
+        "signature": "I"
+      }
+    ],
+    "source": "abi/media_getters.cpp",
+    "returncode": 0,
+    "error": null,
+    "output": "evidence/typed-media-getters/10692c.c",
+    "assertions": "evidence/typed-media-getters/batch.assertions",
+    "assertions_sha256": "a3677b98af6c1c10a4c9592bae6568d8aa7482e835d0777abfb8367ef2880942",
+    "output_sha256": "7e40b0125afbe34a09f0f3cf85dc728f3477fa80b48bd27b4ef99fb20d066e4d",
+    "json_output": "evidence/typed-media-getters/batch.json",
+    "json_sha256": "58143af6b81ceb0e268ee82ef594e4024db048bb5227d0817adcaad619dcf921"
+  },
+  {
+    "index": "1561",
+    "table_vma": "0x257930",
+    "name": "FordRzcGetCdId3Info",
+    "signature": "(Lcom/lgb/canmodule/CanDataInfo$FordRzcHostListText;I)V",
+    "pointer": "0x1069bd",
+    "addr": "0x1069bc",
+    "thumb": "True",
+    "symbols": "FordRzcGetCdId3Info",
+    "dependencies": [
+      "_ZN11CJNIHandler11SetIntFieldEPKci",
+      "_ZN11CJNIHandler13InitDataClassEP7_JNIEnvP8_jobjectPKc",
+      "_ZN11CJNIHandler17SetByteArrayFieldEPKciS1_i"
+    ],
+    "return": "void",
+    "arguments": [
+      {
+        "type": "void*",
+        "jni_type": "jobject",
+        "name": "arg0",
+        "signature": "Lcom/lgb/canmodule/CanDataInfo$FordRzcHostListText;"
+      },
+      {
+        "type": "int",
+        "jni_type": "jint",
+        "name": "arg1",
+        "signature": "I"
+      }
+    ],
+    "source": "abi/media_getters.cpp",
+    "returncode": 0,
+    "error": null,
+    "output": "evidence/typed-media-getters/1069bc.c",
+    "assertions": "evidence/typed-media-getters/batch.assertions",
+    "assertions_sha256": "a3677b98af6c1c10a4c9592bae6568d8aa7482e835d0777abfb8367ef2880942",
+    "output_sha256": "6e9cf340ced5abaddde90328e4c0ca56803cab9c7f234389656ee66d17d1efdf",
+    "json_output": "evidence/typed-media-getters/batch.json",
+    "json_sha256": "58143af6b81ceb0e268ee82ef594e4024db048bb5227d0817adcaad619dcf921"
+  },
+  {
+    "index": "1562",
+    "table_vma": "0x25793c",
+    "name": "FordRzcGetCdListInfo",
+    "signature": "(Lcom/lgb/canmodule/CanDataInfo$FordRzcHostListText;I)V",
+    "pointer": "0x106a4d",
+    "addr": "0x106a4c",
+    "thumb": "True",
+    "symbols": "FordRzcGetCdListInfo",
+    "dependencies": [
+      "_ZN11CJNIHandler11SetIntFieldEPKci",
+      "_ZN11CJNIHandler13InitDataClassEP7_JNIEnvP8_jobjectPKc",
+      "_ZN11CJNIHandler17SetByteArrayFieldEPKciS1_i"
+    ],
+    "return": "void",
+    "arguments": [
+      {
+        "type": "void*",
+        "jni_type": "jobject",
+        "name": "arg0",
+        "signature": "Lcom/lgb/canmodule/CanDataInfo$FordRzcHostListText;"
+      },
+      {
+        "type": "int",
+        "jni_type": "jint",
+        "name": "arg1",
+        "signature": "I"
+      }
+    ],
+    "source": "abi/media_getters.cpp",
+    "returncode": 0,
+    "error": null,
+    "output": "evidence/typed-media-getters/106a4c.c",
+    "assertions": "evidence/typed-media-getters/batch.assertions",
+    "assertions_sha256": "a3677b98af6c1c10a4c9592bae6568d8aa7482e835d0777abfb8367ef2880942",
+    "output_sha256": "2f5488dfbba3085aa654b92d8200e98af8cf7697a7ca795966faa318e559bdfa",
+    "json_output": "evidence/typed-media-getters/batch.json",
+    "json_sha256": "58143af6b81ceb0e268ee82ef594e4024db048bb5227d0817adcaad619dcf921"
+  },
+  {
+    "index": "1674",
+    "table_vma": "0x257e7c",
+    "name": "B70DjGetRadioInfo",
+    "signature": "(Lcom/lgb/canmodule/CanDataInfo$B70_Dj_RadioInfo;)V",
+    "pointer": "0x109829",
+    "addr": "0x109828",
+    "thumb": "True",
+    "symbols": "B70DjGetRadioInfo",
+    "dependencies": [
+      "_ZN11CJNIHandler11SetIntFieldEPKci",
+      "_ZN11CJNIHandler13InitDataClassEP7_JNIEnvP8_jobjectPKc",
+      "_ZN11CJNIHandler16SetIntArrayFieldEPKcPii"
+    ],
+    "return": "void",
+    "arguments": [
+      {
+        "type": "void*",
+        "jni_type": "jobject",
+        "name": "arg0",
+        "signature": "Lcom/lgb/canmodule/CanDataInfo$B70_Dj_RadioInfo;"
+      }
+    ],
+    "source": "abi/media_getters.cpp",
+    "returncode": 0,
+    "error": null,
+    "output": "evidence/typed-media-getters/109828.c",
+    "assertions": "evidence/typed-media-getters/batch.assertions",
+    "assertions_sha256": "a3677b98af6c1c10a4c9592bae6568d8aa7482e835d0777abfb8367ef2880942",
+    "output_sha256": "c18cf9029be0a66bf9dd373d4b9400854c27f782d38ffcb00de8a0f635f46367",
+    "json_output": "evidence/typed-media-getters/batch.json",
+    "json_sha256": "58143af6b81ceb0e268ee82ef594e4024db048bb5227d0817adcaad619dcf921"
+  },
+  {
+    "index": "1749",
+    "table_vma": "0x258200",
+    "name": "OpelAntaraOdGetCdInfo",
+    "signature": "(Lcom/lgb/canmodule/CanDataInfo$OpelAntaraOd_CdText;)V",
+    "pointer": "0x10b5e9",
+    "addr": "0x10b5e8",
+    "thumb": "True",
+    "symbols": "OpelAntaraOdGetCdInfo",
+    "dependencies": [
+      "_ZN11CJNIHandler11SetIntFieldEPKci",
+      "_ZN11CJNIHandler13InitDataClassEP7_JNIEnvP8_jobjectPKc",
+      "_ZN11CJNIHandler17SetByteArrayFieldEPKciS1_i"
+    ],
+    "return": "void",
+    "arguments": [
+      {
+        "type": "void*",
+        "jni_type": "jobject",
+        "name": "arg0",
+        "signature": "Lcom/lgb/canmodule/CanDataInfo$OpelAntaraOd_CdText;"
+      }
+    ],
+    "source": "abi/media_getters.cpp",
+    "returncode": 0,
+    "error": null,
+    "output": "evidence/typed-media-getters/10b5e8.c",
+    "assertions": "evidence/typed-media-getters/batch.assertions",
+    "assertions_sha256": "a3677b98af6c1c10a4c9592bae6568d8aa7482e835d0777abfb8367ef2880942",
+    "output_sha256": "30c259b9abbc52b59651c3f3dbe9eb0d8fb082187c9216721bed5dfedea0aa1e",
+    "json_output": "evidence/typed-media-getters/batch.json",
+    "json_sha256": "58143af6b81ceb0e268ee82ef594e4024db048bb5227d0817adcaad619dcf921"
+  },
+  {
+    "index": "1769",
+    "table_vma": "0x2582f0",
+    "name": "TeanaOld5XcGetRadioMen",
+    "signature": "(Lcom/lgb/canmodule/CanDataInfo$TeanaOld5Xc_RadioMen;)V",
+    "pointer": "0x10c1dd",
+    "addr": "0x10c1dc",
+    "thumb": "True",
+    "symbols": "TeanaOld5XcGetRadioMen",
+    "dependencies": [
+      "_ZN11CJNIHandler11SetIntFieldEPKci",
+      "_ZN11CJNIHandler13InitDataClassEP7_JNIEnvP8_jobjectPKc",
+      "_ZN11CJNIHandler16SetIntArrayFieldEPKcPii"
+    ],
+    "return": "void",
+    "arguments": [
+      {
+        "type": "void*",
+        "jni_type": "jobject",
+        "name": "arg0",
+        "signature": "Lcom/lgb/canmodule/CanDataInfo$TeanaOld5Xc_RadioMen;"
+      }
+    ],
+    "source": "abi/media_getters.cpp",
+    "returncode": 0,
+    "error": null,
+    "output": "evidence/typed-media-getters/10c1dc.c",
+    "assertions": "evidence/typed-media-getters/batch.assertions",
+    "assertions_sha256": "a3677b98af6c1c10a4c9592bae6568d8aa7482e835d0777abfb8367ef2880942",
+    "output_sha256": "c8f5c8d7c8ab64d2e8ebcde8fae29d15249aa7f591b5d0649b991211df79e330",
+    "json_output": "evidence/typed-media-getters/batch.json",
+    "json_sha256": "58143af6b81ceb0e268ee82ef594e4024db048bb5227d0817adcaad619dcf921"
+  },
+  {
+    "index": "1770",
+    "table_vma": "0x2582fc",
+    "name": "TeanaOld5XcGetDiscInfo",
+    "signature": "(Lcom/lgb/canmodule/CanDataInfo$TeanaOld5Xc_Disc;)V",
+    "pointer": "0x10c271",
+    "addr": "0x10c270",
+    "thumb": "True",
+    "symbols": "TeanaOld5XcGetDiscInfo",
+    "dependencies": [
+      "_ZN11CJNIHandler11SetIntFieldEPKci",
+      "_ZN11CJNIHandler13InitDataClassEP7_JNIEnvP8_jobjectPKc",
+      "_ZN11CJNIHandler16SetIntArrayFieldEPKcPii"
+    ],
+    "return": "void",
+    "arguments": [
+      {
+        "type": "void*",
+        "jni_type": "jobject",
+        "name": "arg0",
+        "signature": "Lcom/lgb/canmodule/CanDataInfo$TeanaOld5Xc_Disc;"
+      }
+    ],
+    "source": "abi/media_getters.cpp",
+    "returncode": 0,
+    "error": null,
+    "output": "evidence/typed-media-getters/10c270.c",
+    "assertions": "evidence/typed-media-getters/batch.assertions",
+    "assertions_sha256": "a3677b98af6c1c10a4c9592bae6568d8aa7482e835d0777abfb8367ef2880942",
+    "output_sha256": "7213f6145e04ca5b76ea277ba835eedc44940218e9b1adec7b606056446926ee",
+    "json_output": "evidence/typed-media-getters/batch.json",
+    "json_sha256": "58143af6b81ceb0e268ee82ef594e4024db048bb5227d0817adcaad619dcf921"
+  },
+  {
+    "index": "1782",
+    "table_vma": "0x25838c",
+    "name": "FordXcGetRadioMen",
+    "signature": "(Lcom/lgb/canmodule/CanDataInfo$FordXcRadioMen;)V",
+    "pointer": "0x10c58d",
+    "addr": "0x10c58c",
+    "thumb": "True",
+    "symbols": "FordXcGetRadioMen",
+    "dependencies": [
+      "_ZN11CJNIHandler11SetIntFieldEPKci",
+      "_ZN11CJNIHandler13InitDataClassEP7_JNIEnvP8_jobjectPKc",
+      "_ZN11CJNIHandler16SetIntArrayFieldEPKcPii"
+    ],
+    "return": "void",
+    "arguments": [
+      {
+        "type": "void*",
+        "jni_type": "jobject",
+        "name": "arg0",
+        "signature": "Lcom/lgb/canmodule/CanDataInfo$FordXcRadioMen;"
+      }
+    ],
+    "source": "abi/media_getters.cpp",
+    "returncode": 0,
+    "error": null,
+    "output": "evidence/typed-media-getters/10c58c.c",
+    "assertions": "evidence/typed-media-getters/batch.assertions",
+    "assertions_sha256": "a3677b98af6c1c10a4c9592bae6568d8aa7482e835d0777abfb8367ef2880942",
+    "output_sha256": "f22ce0cf8b6a5eef554f8bc550eaa6d842b0e39cf4926cf395c57cb7c227d023",
+    "json_output": "evidence/typed-media-getters/batch.json",
+    "json_sha256": "58143af6b81ceb0e268ee82ef594e4024db048bb5227d0817adcaad619dcf921"
+  },
+  {
+    "index": "1846",
+    "table_vma": "0x25868c",
+    "name": "OpelAntaraLzGetMediaInfo",
+    "signature": "(Lcom/lgb/canmodule/CanDataInfo$OpelAntaraLz_MediaInfo;)V",
+    "pointer": "0x10eb05",
+    "addr": "0x10eb04",
+    "thumb": "True",
+    "symbols": "OpelAntaraLzGetMediaInfo",
+    "dependencies": [
+      "_ZN11CJNIHandler11SetIntFieldEPKci",
+      "_ZN11CJNIHandler13InitDataClassEP7_JNIEnvP8_jobjectPKc",
+      "_ZN11CJNIHandler17SetByteArrayFieldEPKciS1_i"
+    ],
+    "return": "void",
+    "arguments": [
+      {
+        "type": "void*",
+        "jni_type": "jobject",
+        "name": "arg0",
+        "signature": "Lcom/lgb/canmodule/CanDataInfo$OpelAntaraLz_MediaInfo;"
+      }
+    ],
+    "source": "abi/media_getters.cpp",
+    "returncode": 0,
+    "error": null,
+    "output": "evidence/typed-media-getters/10eb04.c",
+    "assertions": "evidence/typed-media-getters/batch.assertions",
+    "assertions_sha256": "a3677b98af6c1c10a4c9592bae6568d8aa7482e835d0777abfb8367ef2880942",
+    "output_sha256": "9e1451317657812eddc8f6c2b2fdd6dee439f7a6c56358761e476254cbd5631d",
+    "json_output": "evidence/typed-media-getters/batch.json",
+    "json_sha256": "58143af6b81ceb0e268ee82ef594e4024db048bb5227d0817adcaad619dcf921"
+  },
+  {
+    "index": "1913",
+    "table_vma": "0x2589b0",
+    "name": "SubuarLzGetMediaInfo",
+    "signature": "(Lcom/lgb/canmodule/CanDataInfo$SubuarLz_MediaInfo;)V",
+    "pointer": "0x111751",
+    "addr": "0x111750",
+    "thumb": "True",
+    "symbols": "SubuarLzGetMediaInfo",
+    "dependencies": [
+      "_ZN11CJNIHandler11SetIntFieldEPKci",
+      "_ZN11CJNIHandler13InitDataClassEP7_JNIEnvP8_jobjectPKc",
+      "_ZN11CJNIHandler16SetIntArrayFieldEPKcPii"
+    ],
+    "return": "void",
+    "arguments": [
+      {
+        "type": "void*",
+        "jni_type": "jobject",
+        "name": "arg0",
+        "signature": "Lcom/lgb/canmodule/CanDataInfo$SubuarLz_MediaInfo;"
+      }
+    ],
+    "source": "abi/media_getters.cpp",
+    "returncode": 0,
+    "error": null,
+    "output": "evidence/typed-media-getters/111750.c",
+    "assertions": "evidence/typed-media-getters/batch.assertions",
+    "assertions_sha256": "a3677b98af6c1c10a4c9592bae6568d8aa7482e835d0777abfb8367ef2880942",
+    "output_sha256": "a18305cce8066215f535f61085847177fae6d5f9429baafd8dce632d44f47136",
+    "json_output": "evidence/typed-media-getters/batch.json",
+    "json_sha256": "58143af6b81ceb0e268ee82ef594e4024db048bb5227d0817adcaad619dcf921"
+  },
+  {
+    "index": "1946",
+    "table_vma": "0x258b3c",
+    "name": "ToyotaLzGetMediaInfo",
+    "signature": "(Lcom/lgb/canmodule/CanDataInfo$ToyotaLz_MediaInfo;)V",
+    "pointer": "0x113819",
+    "addr": "0x113818",
+    "thumb": "True",
+    "symbols": "ToyotaLzGetMediaInfo",
+    "dependencies": [
+      "_ZN11CJNIHandler11SetIntFieldEPKci",
+      "_ZN11CJNIHandler13InitDataClassEP7_JNIEnvP8_jobjectPKc",
+      "_ZN11CJNIHandler16SetIntArrayFieldEPKcPii"
+    ],
+    "return": "void",
+    "arguments": [
+      {
+        "type": "void*",
+        "jni_type": "jobject",
+        "name": "arg0",
+        "signature": "Lcom/lgb/canmodule/CanDataInfo$ToyotaLz_MediaInfo;"
+      }
+    ],
+    "source": "abi/media_getters.cpp",
+    "returncode": 0,
+    "error": null,
+    "output": "evidence/typed-media-getters/113818.c",
+    "assertions": "evidence/typed-media-getters/batch.assertions",
+    "assertions_sha256": "a3677b98af6c1c10a4c9592bae6568d8aa7482e835d0777abfb8367ef2880942",
+    "output_sha256": "5b387af83ca63deb2680091a3c96326b4717a69786b56783d99e309be8030d5d",
+    "json_output": "evidence/typed-media-getters/batch.json",
+    "json_sha256": "58143af6b81ceb0e268ee82ef594e4024db048bb5227d0817adcaad619dcf921"
+  },
+  {
+    "index": "1976",
+    "table_vma": "0x258ca4",
+    "name": "LincolnOdGetRadioMen",
+    "signature": "(Lcom/lgb/canmodule/CanDataInfo$LincolnOdRadioMen;)V",
+    "pointer": "0x115399",
+    "addr": "0x115398",
+    "thumb": "True",
+    "symbols": "LincolnOdGetRadioMen",
+    "dependencies": [
+      "_ZN11CJNIHandler11SetIntFieldEPKci",
+      "_ZN11CJNIHandler13InitDataClassEP7_JNIEnvP8_jobjectPKc",
+      "_ZN11CJNIHandler16SetIntArrayFieldEPKcPii"
+    ],
+    "return": "void",
+    "arguments": [
+      {
+        "type": "void*",
+        "jni_type": "jobject",
+        "name": "arg0",
+        "signature": "Lcom/lgb/canmodule/CanDataInfo$LincolnOdRadioMen;"
+      }
+    ],
+    "source": "abi/media_getters.cpp",
+    "returncode": 0,
+    "error": null,
+    "output": "evidence/typed-media-getters/115398.c",
+    "assertions": "evidence/typed-media-getters/batch.assertions",
+    "assertions_sha256": "a3677b98af6c1c10a4c9592bae6568d8aa7482e835d0777abfb8367ef2880942",
+    "output_sha256": "4e0beb8bd5b6ef51973527781efb053125383f0097b99d292ac80b3160415f6a",
+    "json_output": "evidence/typed-media-getters/batch.json",
+    "json_sha256": "58143af6b81ceb0e268ee82ef594e4024db048bb5227d0817adcaad619dcf921"
+  },
+  {
+    "index": "1987",
+    "table_vma": "0x258d28",
+    "name": "ToyotaLandcruiserLzGetMediaInfo",
+    "signature": "(Lcom/lgb/canmodule/CanDataInfo$ToyotaLandQCruiserLz_MediaInfo;)V",
+    "pointer": "0x115c51",
+    "addr": "0x115c50",
+    "thumb": "True",
+    "symbols": "ToyotaLandcruiserLzGetMediaInfo",
+    "dependencies": [
+      "_ZN11CJNIHandler11SetIntFieldEPKci",
+      "_ZN11CJNIHandler13InitDataClassEP7_JNIEnvP8_jobjectPKc",
+      "_ZN11CJNIHandler16SetIntArrayFieldEPKcPii"
+    ],
+    "return": "void",
+    "arguments": [
+      {
+        "type": "void*",
+        "jni_type": "jobject",
+        "name": "arg0",
+        "signature": "Lcom/lgb/canmodule/CanDataInfo$ToyotaLandQCruiserLz_MediaInfo;"
+      }
+    ],
+    "source": "abi/media_getters.cpp",
+    "returncode": 0,
+    "error": null,
+    "output": "evidence/typed-media-getters/115c50.c",
+    "assertions": "evidence/typed-media-getters/batch.assertions",
+    "assertions_sha256": "a3677b98af6c1c10a4c9592bae6568d8aa7482e835d0777abfb8367ef2880942",
+    "output_sha256": "4cd6cdee4030ff0331b20362e279914d12ebc3dab8b8abd4f185069e4e803d81",
+    "json_output": "evidence/typed-media-getters/batch.json",
+    "json_sha256": "58143af6b81ceb0e268ee82ef594e4024db048bb5227d0817adcaad619dcf921"
+  },
+  {
+    "index": "1990",
+    "table_vma": "0x258d4c",
+    "name": "FordMustangLzGetRadioMenInfo",
+    "signature": "(Lcom/lgb/canmodule/CanDataInfo$FordMustangLz_RadioMen;II)V",
+    "pointer": "0x116115",
+    "addr": "0x116114",
+    "thumb": "True",
+    "symbols": "FordMustangLzGetRadioMenInfo",
+    "dependencies": [
+      "_ZN11CJNIHandler11SetIntFieldEPKci",
+      "_ZN11CJNIHandler13InitDataClassEP7_JNIEnvP8_jobjectPKc",
+      "_ZN11CJNIHandler17SetByteArrayFieldEPKciS1_i"
+    ],
+    "return": "void",
+    "arguments": [
+      {
+        "type": "void*",
+        "jni_type": "jobject",
+        "name": "arg0",
+        "signature": "Lcom/lgb/canmodule/CanDataInfo$FordMustangLz_RadioMen;"
+      },
+      {
+        "type": "int",
+        "jni_type": "jint",
+        "name": "arg1",
+        "signature": "I"
+      },
+      {
+        "type": "int",
+        "jni_type": "jint",
+        "name": "arg2",
+        "signature": "I"
+      }
+    ],
+    "source": "abi/media_getters.cpp",
+    "returncode": 0,
+    "error": null,
+    "output": "evidence/typed-media-getters/116114.c",
+    "assertions": "evidence/typed-media-getters/batch.assertions",
+    "assertions_sha256": "a3677b98af6c1c10a4c9592bae6568d8aa7482e835d0777abfb8367ef2880942",
+    "output_sha256": "ef916c2ab6ab7f2c7a0088b4bc47ee776865ea4b516b8f7387f0b42b315ae5e1",
+    "json_output": "evidence/typed-media-getters/batch.json",
+    "json_sha256": "58143af6b81ceb0e268ee82ef594e4024db048bb5227d0817adcaad619dcf921"
+  },
+  {
+    "index": "2033",
+    "table_vma": "0x258f50",
+    "name": "NissanTeanaLzGetMediaInfo",
+    "signature": "(Lcom/lgb/canmodule/CanDataInfo$TeanaOldLzMediaInfo;)V",
+    "pointer": "0x1188f5",
+    "addr": "0x1188f4",
+    "thumb": "True",
+    "symbols": "NissanTeanaLzGetMediaInfo",
+    "dependencies": [
+      "_ZN11CJNIHandler11SetIntFieldEPKci",
+      "_ZN11CJNIHandler13InitDataClassEP7_JNIEnvP8_jobjectPKc",
+      "_ZN11CJNIHandler16SetIntArrayFieldEPKcPii",
+      "_ZN11CJNIHandler17SetByteArrayFieldEPKciS1_i"
+    ],
+    "return": "void",
+    "arguments": [
+      {
+        "type": "void*",
+        "jni_type": "jobject",
+        "name": "arg0",
+        "signature": "Lcom/lgb/canmodule/CanDataInfo$TeanaOldLzMediaInfo;"
+      }
+    ],
+    "source": "abi/media_getters.cpp",
+    "returncode": 0,
+    "error": null,
+    "output": "evidence/typed-media-getters/1188f4.c",
+    "assertions": "evidence/typed-media-getters/batch.assertions",
+    "assertions_sha256": "a3677b98af6c1c10a4c9592bae6568d8aa7482e835d0777abfb8367ef2880942",
+    "output_sha256": "acb103be425b744505e505da0ebf1ff3a8a694060b32599a4d83fc553f778a04",
+    "json_output": "evidence/typed-media-getters/batch.json",
+    "json_sha256": "58143af6b81ceb0e268ee82ef594e4024db048bb5227d0817adcaad619dcf921"
+  },
+  {
+    "index": "2034",
+    "table_vma": "0x258f5c",
+    "name": "NissanTeanaLzGetTwMediaInfo",
+    "signature": "(Lcom/lgb/canmodule/CanDataInfo$TeanaOldLzTwMediaInfo;)V",
+    "pointer": "0x1189a1",
+    "addr": "0x1189a0",
+    "thumb": "True",
+    "symbols": "NissanTeanaLzGetTwMediaInfo",
+    "dependencies": [
+      "_ZN11CJNIHandler11SetIntFieldEPKci",
+      "_ZN11CJNIHandler13InitDataClassEP7_JNIEnvP8_jobjectPKc",
+      "_ZN11CJNIHandler16SetIntArrayFieldEPKcPii"
+    ],
+    "return": "void",
+    "arguments": [
+      {
+        "type": "void*",
+        "jni_type": "jobject",
+        "name": "arg0",
+        "signature": "Lcom/lgb/canmodule/CanDataInfo$TeanaOldLzTwMediaInfo;"
+      }
+    ],
+    "source": "abi/media_getters.cpp",
+    "returncode": 0,
+    "error": null,
+    "output": "evidence/typed-media-getters/1189a0.c",
+    "assertions": "evidence/typed-media-getters/batch.assertions",
+    "assertions_sha256": "a3677b98af6c1c10a4c9592bae6568d8aa7482e835d0777abfb8367ef2880942",
+    "output_sha256": "942aaedcbc36a0c7ae4b14df2d266b1c21e542e5107c0eecef70a894469b3341",
+    "json_output": "evidence/typed-media-getters/batch.json",
+    "json_sha256": "58143af6b81ceb0e268ee82ef594e4024db048bb5227d0817adcaad619dcf921"
+  }
+]

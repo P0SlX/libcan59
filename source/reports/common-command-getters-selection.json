@@ -1,0 +1,32 @@
+[
+  {
+    "index": "1904",
+    "table_vma": "0x258944",
+    "name": "CanCmdGetRecevieData",
+    "signature": "(Lcom/lgb/canmodule/CanDataInfo$Can_Recevie;)V",
+    "pointer": "0x1110e5",
+    "addr": "0x1110e4",
+    "thumb": "True",
+    "symbols": "CanCmdGetRecevieData"
+  },
+  {
+    "index": "1907",
+    "table_vma": "0x258968",
+    "name": "CanCmdGetAmpInfo",
+    "signature": "(Lcom/lgb/canmodule/CanDataInfo$CanAMPInfo;)V",
+    "pointer": "0x111241",
+    "addr": "0x111240",
+    "thumb": "True",
+    "symbols": "CanCmdGetAmpInfo"
+  },
+  {
+    "index": "1909",
+    "table_vma": "0x258980",
+    "name": "CanCmdGetAvmInfo",
+    "signature": "(Lcom/lgb/canmodule/CanDataInfo$CanAVMInfo;)V",
+    "pointer": "0x11145d",
+    "addr": "0x11145c",
+    "thumb": "True",
+    "symbols": "CanCmdGetAvmInfo"
+  }
+]

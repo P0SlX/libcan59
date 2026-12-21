@@ -1,0 +1,24 @@
+{
+  "executed_test": "tools/test_singleton_profiles_arm.py",
+  "functions": 491,
+  "selected_functions": 123,
+  "shard_count": 4,
+  "shard_index": 1,
+  "trials_per_function": 65536,
+  "start_case": 0,
+  "debug_address": null,
+  "repeats": 3,
+  "comparisons": 24182784,
+  "returncode": 0,
+  "stdout": "PASS: 491 isolated vehicle profile exports match original ARM\n",
+  "stderr": "",
+  "source_sha256": {
+    "../libcan59.so": "2b2b7f57833299ce909706a4e23549bcfe0f1d106ef3204243a0fc4098e45a84",
+    "abi/singleton_profiles.cpp": "d57a4893d0906b900688210ce780b579d763db5388068ac544d253ab9c90bd57",
+    "include/can59/abi/SingletonProfiles.hpp": "a08ccfa157c7fde20cea57593adee73bdb61d19f12721e8f7bc0a4794aa299e3",
+    "reports/singleton-profiles.json": "b25552e76e0c6f546fbee59d840711e8d5ec9617ef992c2acdd143ffc485ab0e",
+    "tools/test_provenance.py": "11814632b36ac473f88b420ebc68b8001ea2bad6f3deed9bd62da6f62c9495cd",
+    "tools/test_singleton_profiles_arm.py": "c72950d22bd0419489f843edf3d93f25f9146284412010f6b6715edd8a848ec6"
+  },
+  "scope": "491 isolated profile exports over all byte pairs and three repeated calls. Compares full objects and packets, pointer aliasing, virtual calls, callback order and mutations, persistent global state, indexed settings, keys and return registers."
+}

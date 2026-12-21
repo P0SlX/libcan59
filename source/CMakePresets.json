@@ -1,0 +1,85 @@
+{
+  "version": 2,
+  "cmakeMinimumRequired": {
+    "major": 3,
+    "minor": 20,
+    "patch": 0
+  },
+  "configurePresets": [
+    {
+      "name": "defaults",
+      "hidden": true,
+      "generator": "Ninja",
+      "cacheVariables": {
+        "CMAKE_BUILD_TYPE": "Release",
+        "CAN59_WARNINGS_AS_ERRORS": "ON"
+      }
+    },
+    {
+      "name": "portable",
+      "displayName": "Portable C++ API, example, and tests",
+      "inherits": "defaults",
+      "binaryDir": "${sourceDir}/build/portable",
+      "cacheVariables": {
+        "CAN59_BUILD_ARM_ABI": "OFF",
+        "CAN59_BUILD_JNI": "OFF",
+        "CAN59_BUILD_SHARED": "OFF",
+        "CAN59_BUILD_EXAMPLES": "ON",
+        "BUILD_TESTING": "ON"
+      }
+    },
+    {
+      "name": "host-jni",
+      "displayName": "Portable API and JNI tests (JDK required)",
+      "inherits": "portable",
+      "binaryDir": "${sourceDir}/build/host-jni",
+      "cacheVariables": {
+        "CAN59_BUILD_JNI": "ON"
+      }
+    },
+    {
+      "name": "android-arm32",
+      "displayName": "Android ARM32 shared library (NDK and hardware library required)",
+      "inherits": "defaults",
+      "binaryDir": "${sourceDir}/build/android-arm32",
+      "cacheVariables": {
+        "CMAKE_TOOLCHAIN_FILE": "$env{ANDROID_NDK_HOME}/build/cmake/android.toolchain.cmake",
+        "ANDROID_ABI": "armeabi-v7a",
+        "ANDROID_PLATFORM": "android-21",
+        "CAN59_BUILD_ARM_ABI": "ON",
+        "CAN59_BUILD_JNI": "ON",
+        "CAN59_BUILD_SHARED": "ON",
+        "CAN59_BUILD_EXAMPLES": "OFF",
+        "CAN59_HW_LIBRARY": "$env{CAN59_HW_LIBRARY}",
+        "BUILD_TESTING": "OFF"
+      }
+    },
+    {
+      "name": "android-arm32-archives",
+      "displayName": "Android ARM32 source archives (NDK only)",
+      "inherits": "android-arm32",
+      "binaryDir": "${sourceDir}/build/android-arm32-archives",
+      "cacheVariables": {
+        "CAN59_BUILD_SHARED": "OFF"
+      }
+    }
+  ],
+  "buildPresets": [
+    { "name": "portable", "configurePreset": "portable" },
+    { "name": "host-jni", "configurePreset": "host-jni" },
+    { "name": "android-arm32", "configurePreset": "android-arm32" },
+    { "name": "android-arm32-archives", "configurePreset": "android-arm32-archives" }
+  ],
+  "testPresets": [
+    {
+      "name": "portable",
+      "configurePreset": "portable",
+      "output": { "outputOnFailure": true }
+    },
+    {
+      "name": "host-jni",
+      "configurePreset": "host-jni",
+      "output": { "outputOnFailure": true }
+    }
+  ]
+}

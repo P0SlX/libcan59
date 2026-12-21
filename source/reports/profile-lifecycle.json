@@ -1,0 +1,3778 @@
+[
+  {
+    "addr": "0x11eaa8",
+    "name": "CCanToyota::Stop",
+    "symbols": [
+      "_ZN10CCanToyota4StopEv"
+    ],
+    "source": "abi/profile_lifecycle.cpp",
+    "dependencies": [
+      "_ZN4CCan10DisconnectEv"
+    ],
+    "virtual_slots": [],
+    "assembly_correction": null
+  },
+  {
+    "addr": "0x120462",
+    "name": "CCanToyota::Start",
+    "symbols": [
+      "_ZN10CCanToyota5StartEv"
+    ],
+    "source": "abi/profile_lifecycle.cpp",
+    "dependencies": [
+      "_Z17Can_SendCan360Msghhhhhhhh",
+      "_Z5Sleepi",
+      "_ZN10CCanHanler10GetFsCanTpEv",
+      "_ZN10CCanToyota10SetCarTypeEv",
+      "_ZN10CCanToyota5QueryEhh",
+      "_ZN10CCanToyota6AmpSetEhh",
+      "_ZN10CCanToyota7GetLangEv",
+      "_ZN4CCan10DisconnectEv",
+      "_ZNK4CCan13GetCanSubTypeEv"
+    ],
+    "virtual_slots": [
+      24
+    ],
+    "assembly_correction": null
+  },
+  {
+    "addr": "0x120560",
+    "name": "CCanHondaOldSys::Stop",
+    "symbols": [
+      "_ZN15CCanHondaOldSys4StopEv"
+    ],
+    "source": "abi/profile_lifecycle.cpp",
+    "dependencies": [
+      "_ZN4CCan10DisconnectEv"
+    ],
+    "virtual_slots": [
+      44
+    ],
+    "assembly_correction": null
+  },
+  {
+    "addr": "0x1258ec",
+    "name": "CCanAccord::Start",
+    "symbols": [
+      "_ZN10CCanAccord5StartEv"
+    ],
+    "source": "abi/profile_lifecycle.cpp",
+    "dependencies": [
+      "_Z10Can_GetVolv",
+      "_Z13Gan_IsVolMutev",
+      "_Z5Sleepi",
+      "_ZN10CCanAccord6CarSetEhh",
+      "_ZN10CCanAccord9QueryDataEhh",
+      "_ZN4CCan10DisconnectEv",
+      "_ZNK4CCan13GetCanSubTypeEv"
+    ],
+    "virtual_slots": [
+      24,
+      44
+    ],
+    "assembly_correction": "LDRB at object+0x11d4, stack volume byte with optional mute bit 7, three ordered queries, explicit zero return. Full disassembly: evidence/profile-lifecycle-remaining.asm, 0x1258ec."
+  },
+  {
+    "addr": "0x12a610",
+    "name": "CCanHyundai::Stop",
+    "symbols": [
+      "_ZN11CCanHyundai4StopEv"
+    ],
+    "source": "abi/profile_lifecycle.cpp",
+    "dependencies": [
+      "_Z5Sleepi",
+      "_ZN11CCanHyundai6SendEQEih",
+      "_ZNK4CCan13GetCanSubTypeEv"
+    ],
+    "virtual_slots": [
+      44
+    ],
+    "assembly_correction": "Two zero words at sp, reused across both sends. MOVS r0,#0 at 0x12a64e. Full disassembly: evidence/profile-lifecycle-remaining.asm, 0x12a610."
+  },
+  {
+    "addr": "0x12a652",
+    "name": "CCanHyundai::Start",
+    "symbols": [
+      "_ZN11CCanHyundai5StartEv"
+    ],
+    "source": "abi/profile_lifecycle.cpp",
+    "dependencies": [
+      "_Z17Can_SendCan360Msghhhhhhhh",
+      "_Z5Sleepi",
+      "_Z7GetCansh",
+      "_ZN11CCanHyundai6SendEQEih",
+      "_ZN4CCan10DisconnectEv",
+      "_ZNK4CCan13GetCanSubTypeEv"
+    ],
+    "virtual_slots": [
+      24,
+      44
+    ],
+    "assembly_correction": "MOVS r0,#0 at 0x12a6b8; unchanged through return"
+  },
+  {
+    "addr": "0x12bc8a",
+    "name": "CCanChrysler::Stop",
+    "symbols": [
+      "_ZN12CCanChrysler4StopEv"
+    ],
+    "source": "abi/profile_lifecycle.cpp",
+    "dependencies": [
+      "_ZN12CCanChrysler10SendAmpStaEh"
+    ],
+    "virtual_slots": [],
+    "assembly_correction": null
+  },
+  {
+    "addr": "0x12bc96",
+    "name": "CCanChrysler::Start",
+    "symbols": [
+      "_ZN12CCanChrysler5StartEv"
+    ],
+    "source": "abi/profile_lifecycle.cpp",
+    "dependencies": [
+      "_Z5Sleepi",
+      "_ZN12CCanChrysler10SendAmpStaEh"
+    ],
+    "virtual_slots": [
+      24
+    ],
+    "assembly_correction": null
+  },
+  {
+    "addr": "0x127c5c",
+    "name": "CCanPSA::Start",
+    "symbols": [
+      "_ZN7CCanPSA5StartEv"
+    ],
+    "source": "abi/profile_lifecycle.cpp",
+    "dependencies": [
+      "_Z5Sleepi",
+      "_ZN4CCan10DisconnectEv",
+      "_ZN4CCan13SendPresetMsgEhhPhhh",
+      "_ZN7CCanPSA15DealSetCarCheckEh",
+      "_ZN7CCanPSA5QueryEhh",
+      "_ZN7CCanPSA7GetLangEv",
+      "_ZNK4CCan13GetCanSubTypeEv"
+    ],
+    "virtual_slots": [
+      24
+    ],
+    "assembly_correction": "Recover contiguous 16-byte preset buffer; both length/option arguments are stacked bytes. Explicit resets before the second call. Compiler stack protection is regenerated. Full disassembly: evidence/profile-lifecycle-remaining.asm, 0x127c5c."
+  },
+  {
+    "addr": "0x121b96",
+    "name": "CCanHondaDA::Start",
+    "symbols": [
+      "_ZN11CCanHondaDA5StartEv"
+    ],
+    "source": "abi/profile_lifecycle.cpp",
+    "dependencies": [
+      "_Z17Can_SendCan360Msghhhhhhhh",
+      "_Z5Sleepi",
+      "_ZN11CCanHondaDA9QueryDataEhh",
+      "_ZN4CCan10DisconnectEv",
+      "_ZNK4CCan13GetCanSubTypeEv"
+    ],
+    "virtual_slots": [
+      24
+    ],
+    "assembly_correction": null
+  },
+  {
+    "addr": "0x122678",
+    "name": "CCanNissan::Start",
+    "symbols": [
+      "_ZN10CCanNissan5StartEv"
+    ],
+    "source": "abi/profile_lifecycle.cpp",
+    "dependencies": [
+      "_Z10Can_GetVolv",
+      "_Z13Gan_IsVolMutev",
+      "_Z5Sleepi",
+      "_ZN4CCan10DisconnectEv",
+      "_ZNK4CCan13GetCanSubTypeEv"
+    ],
+    "virtual_slots": [
+      24,
+      44
+    ],
+    "assembly_correction": "Volume at sp+3 and subtype message at sp+4 are distinct bytes. Preserve short-circuited subtype calls. MOVS r0,#0 at 0x12270c. Full disassembly: evidence/profile-lifecycle-remaining.asm, 0x122678."
+  },
+  {
+    "addr": "0x12e60c",
+    "name": "CCanCrosstour14::Stop",
+    "symbols": [
+      "_ZN15CCanCrosstour144StopEv"
+    ],
+    "source": "abi/profile_lifecycle.cpp",
+    "dependencies": [
+      "_ZN15CCanCrosstour147SendSrcEi",
+      "_ZN4CCan10DisconnectEv"
+    ],
+    "virtual_slots": [],
+    "assembly_correction": null
+  },
+  {
+    "addr": "0x12e7d4",
+    "name": "CCanMZD::Start",
+    "symbols": [
+      "_ZN7CCanMZD5StartEv"
+    ],
+    "source": "abi/profile_lifecycle.cpp",
+    "dependencies": [],
+    "virtual_slots": [
+      44
+    ],
+    "assembly_correction": "STRB constant to exported one-byte g_PowerOff (0x25bbcc), after send; R0=0. Full disassembly: evidence/profile-lifecycle-remaining.asm, 0x12e7d4."
+  },
+  {
+    "addr": "0x12e7f8",
+    "name": "CCanMZD::Stop",
+    "symbols": [
+      "_ZN7CCanMZD4StopEv"
+    ],
+    "source": "abi/profile_lifecycle.cpp",
+    "dependencies": [],
+    "virtual_slots": [
+      44
+    ],
+    "assembly_correction": "STRB constant to exported one-byte g_PowerOff (0x25bbcc), after send; R0=0. Full disassembly: evidence/profile-lifecycle-remaining.asm, 0x12e7f8."
+  },
+  {
+    "addr": "0x12ec0c",
+    "name": "CCanRzB70::Start",
+    "symbols": [
+      "_ZN9CCanRzB705StartEv"
+    ],
+    "source": "abi/profile_lifecycle.cpp",
+    "dependencies": [],
+    "virtual_slots": [
+      44
+    ],
+    "assembly_correction": "Single STRB payload and same constant stored at object+0xf3d; return zero. Full disassembly: evidence/profile-lifecycle-remaining.asm, 0x12ec0c."
+  },
+  {
+    "addr": "0x12ec2a",
+    "name": "CCanRzB70::Stop",
+    "symbols": [
+      "_ZN9CCanRzB704StopEv"
+    ],
+    "source": "abi/profile_lifecycle.cpp",
+    "dependencies": [],
+    "virtual_slots": [
+      44
+    ],
+    "assembly_correction": "Single STRB payload and same constant stored at object+0xf3d; return zero. Full disassembly: evidence/profile-lifecycle-remaining.asm, 0x12ec2a."
+  },
+  {
+    "addr": "0x12f3b4",
+    "name": "CCanB70_14::Stop",
+    "symbols": [
+      "_ZN10CCanB70_144StopEv"
+    ],
+    "source": "abi/profile_lifecycle.cpp",
+    "dependencies": [
+      "_Z5Sleepi",
+      "_ZN10CCanB70_146CarSetEhh"
+    ],
+    "virtual_slots": [],
+    "assembly_correction": null
+  },
+  {
+    "addr": "0x12f3d4",
+    "name": "CCanB70_14::Start",
+    "symbols": [
+      "_ZN10CCanB70_145StartEv"
+    ],
+    "source": "abi/profile_lifecycle.cpp",
+    "dependencies": [
+      "_Z5Sleepi",
+      "_ZN10CCanB70_146CarSetEhh",
+      "_ZN4CCan10DisconnectEv"
+    ],
+    "virtual_slots": [
+      24
+    ],
+    "assembly_correction": null
+  },
+  {
+    "addr": "0x131e9a",
+    "name": "CCanChryslerOther::Start",
+    "symbols": [
+      "_ZN17CCanChryslerOther5StartEv"
+    ],
+    "source": "abi/profile_lifecycle.cpp",
+    "dependencies": [
+      "_Z5Sleepi",
+      "_ZN4CCan10DisconnectEv"
+    ],
+    "virtual_slots": [
+      24,
+      88
+    ],
+    "assembly_correction": null
+  },
+  {
+    "addr": "0x133e34",
+    "name": "CCanHcBZCommon::Stop",
+    "symbols": [
+      "_ZN14CCanHcBZCommon4StopEv"
+    ],
+    "source": "abi/profile_lifecycle.cpp",
+    "dependencies": [
+      "_Z5Sleepi"
+    ],
+    "virtual_slots": [
+      44
+    ],
+    "assembly_correction": "Eleven contiguous initialized stack bytes: 00 followed by ten FF bytes; three transmissions of nine bytes with 50 ms intervals. Compiler stack protection is regenerated by the NDK."
+  },
+  {
+    "addr": "0x1343b4",
+    "name": "CCanFIAT::Stop",
+    "symbols": [
+      "_ZN8CCanFIAT4StopEv"
+    ],
+    "source": "abi/profile_lifecycle.cpp",
+    "dependencies": [
+      "_Z13Can_GetUIModev",
+      "_Z5Sleepi",
+      "_ZN8CCanFIAT10UsbControlEh"
+    ],
+    "virtual_slots": [
+      44
+    ],
+    "assembly_correction": "STR zero word and STRH zero halfword initialize exactly six transmitted bytes. Full disassembly: evidence/profile-lifecycle-remaining.asm, 0x1343b4."
+  },
+  {
+    "addr": "0x134658",
+    "name": "CCanBravo::Stop",
+    "symbols": [
+      "_ZN9CCanBravo4StopEv"
+    ],
+    "source": "abi/profile_lifecycle.cpp",
+    "dependencies": [
+      "_Z13Can_GetUIModev",
+      "_Z5Sleepi",
+      "_ZN9CCanBravo10UsbControlEh"
+    ],
+    "virtual_slots": [],
+    "assembly_correction": null
+  },
+  {
+    "addr": "0x134676",
+    "name": "CCanPg508::Start",
+    "symbols": [
+      "_ZN9CCanPg5085StartEv"
+    ],
+    "source": "abi/profile_lifecycle.cpp",
+    "dependencies": [],
+    "virtual_slots": [
+      44
+    ],
+    "assembly_correction": "STRB initializes the transmitted stack byte; command, length and R0 return are explicit in assembly."
+  },
+  {
+    "addr": "0x12d61c",
+    "name": "CCanRoewe::Start",
+    "symbols": [
+      "_ZN9CCanRoewe5StartEv"
+    ],
+    "source": "abi/profile_lifecycle.cpp",
+    "dependencies": [
+      "_Z5Sleepi",
+      "_ZN4CCan10DisconnectEv"
+    ],
+    "virtual_slots": [
+      24
+    ],
+    "assembly_correction": "Original memset clears eight bytes after Connect; exact object offset recovered from ADD instructions. Full disassembly: evidence/profile-lifecycle-remaining.asm, 0x12d61c."
+  },
+  {
+    "addr": "0x12dd22",
+    "name": "CCanRW550::Start",
+    "symbols": [
+      "_ZN9CCanRW5505StartEv"
+    ],
+    "source": "abi/profile_lifecycle.cpp",
+    "dependencies": [
+      "_Z5Sleepi",
+      "_ZN4CCan10DisconnectEv"
+    ],
+    "virtual_slots": [
+      24
+    ],
+    "assembly_correction": "Original memset clears eight bytes after Connect; exact object offset recovered from ADD instructions. Full disassembly: evidence/profile-lifecycle-remaining.asm, 0x12dd22."
+  },
+  {
+    "addr": "0x130f4c",
+    "name": "CCanMG_GS::Start",
+    "symbols": [
+      "_ZN9CCanMG_GS5StartEv"
+    ],
+    "source": "abi/profile_lifecycle.cpp",
+    "dependencies": [
+      "_Z17Can_SendCan360Msghhhhhhhh",
+      "_Z5Sleepi",
+      "_ZN4CCan10DisconnectEv",
+      "_ZN9CCanMG_GS10CarTypeSetEv",
+      "_ZNK4CCan13GetCanSubTypeEv"
+    ],
+    "virtual_slots": [
+      24
+    ],
+    "assembly_correction": null
+  },
+  {
+    "addr": "0x131112",
+    "name": "CCanJACRefine::Start",
+    "symbols": [
+      "_ZN13CCanJACRefine5StartEv"
+    ],
+    "source": "abi/profile_lifecycle.cpp",
+    "dependencies": [
+      "_Z17Can_SendCan360Msghhhhhhhh",
+      "_Z5Sleepi",
+      "_ZN4CCan10DisconnectEv",
+      "_ZNK4CCan13GetCanSubTypeEv"
+    ],
+    "virtual_slots": [
+      24
+    ],
+    "assembly_correction": null
+  },
+  {
+    "addr": "0x137f44",
+    "name": "CCanCayenne::Stop",
+    "symbols": [
+      "_ZN11CCanCayenne4StopEv"
+    ],
+    "source": "abi/profile_lifecycle.cpp",
+    "dependencies": [
+      "_Z5Sleepi"
+    ],
+    "virtual_slots": [
+      60
+    ],
+    "assembly_correction": null
+  },
+  {
+    "addr": "0x138bc0",
+    "name": "CCanAudiA3::Stop",
+    "symbols": [
+      "_ZN10CCanAudiA34StopEv"
+    ],
+    "source": "abi/profile_lifecycle.cpp",
+    "dependencies": [
+      "_Z10Can_GetVolv",
+      "_Z13Gan_IsVolMutev"
+    ],
+    "virtual_slots": [
+      44
+    ],
+    "assembly_correction": "Original strcpy at sp+7 copies eight spaces plus NUL. Payload at sp+4 is {0,volume,8,eight spaces,0}. Read-only string at 0x2403cf verified. Full disassembly: evidence/profile-lifecycle-remaining.asm, 0x138bc0."
+  },
+  {
+    "addr": "0x14351e",
+    "name": "CCanBZC200::Stop",
+    "symbols": [
+      "_ZN10CCanBZC2004StopEv"
+    ],
+    "source": "abi/profile_lifecycle.cpp",
+    "dependencies": [
+      "_Z5Sleepi"
+    ],
+    "virtual_slots": [
+      44
+    ],
+    "assembly_correction": "Store 1 at this+0xf18, STRB zero at sp+7, transmit three times with 50 ms intervals; R0 restored to zero."
+  },
+  {
+    "addr": "0x144672",
+    "name": "CCanBMW_Mini::Start",
+    "symbols": [
+      "_ZN12CCanBMW_Mini5StartEv"
+    ],
+    "source": "abi/profile_lifecycle.cpp",
+    "dependencies": [
+      "_Z5Sleepi",
+      "_ZN12CCanBMW_Mini7HostSetEhh",
+      "_ZN4CCan10DisconnectEv"
+    ],
+    "virtual_slots": [
+      24
+    ],
+    "assembly_correction": null
+  },
+  {
+    "addr": "0x142136",
+    "name": "CCanZtDMx5::Start",
+    "symbols": [
+      "_ZN10CCanZtDMx55StartEv"
+    ],
+    "source": "abi/profile_lifecycle.cpp",
+    "dependencies": [
+      "_Z17Can_SendCan360Msghhhhhhhh",
+      "_Z5Sleepi",
+      "_ZN4CCan10DisconnectEv",
+      "_ZNK4CCan13GetCanSubTypeEv"
+    ],
+    "virtual_slots": [
+      24
+    ],
+    "assembly_correction": null
+  },
+  {
+    "addr": "0x139724",
+    "name": "CCanBZ::Start",
+    "symbols": [
+      "_ZN6CCanBZ5StartEv"
+    ],
+    "source": "abi/profile_lifecycle.cpp",
+    "dependencies": [
+      "_Z5Sleepi",
+      "_ZN4CCan10DisconnectEv",
+      "_ZN4CCan13SendPresetMsgEhhPhhh",
+      "_ZN6CCanBZ5QueryEhh"
+    ],
+    "virtual_slots": [
+      24
+    ],
+    "assembly_correction": "Recover contiguous 16-byte preset buffer; both length/option arguments are stacked bytes. Explicit resets before the second call. Compiler stack protection is regenerated. Full disassembly: evidence/profile-lifecycle-remaining.asm, 0x139724."
+  },
+  {
+    "addr": "0x13bd8e",
+    "name": "CCanSenova::Start",
+    "symbols": [
+      "_ZN10CCanSenova5StartEv"
+    ],
+    "source": "abi/profile_lifecycle.cpp",
+    "dependencies": [
+      "_Z10Can_SoSynci",
+      "_Z17Can_SendCan360Msghhhhhhhh",
+      "_Z5Sleepi",
+      "_ZN10CCanSenova5QueryEhh",
+      "_ZN4CCan10DisconnectEv",
+      "_ZNK4CCan13GetCanSubTypeEv"
+    ],
+    "virtual_slots": [
+      24
+    ],
+    "assembly_correction": null
+  },
+  {
+    "addr": "0x134d00",
+    "name": "CCanChrOthRZ::Start",
+    "symbols": [
+      "_ZN12CCanChrOthRZ5StartEv"
+    ],
+    "source": "abi/profile_lifecycle.cpp",
+    "dependencies": [
+      "_Z5Sleepi",
+      "_ZN4CCan10DisconnectEv",
+      "_ZNK4CCan13GetCanSubTypeEv"
+    ],
+    "virtual_slots": [
+      24,
+      88,
+      100
+    ],
+    "assembly_correction": "Extended virtual slot 0x64 resolves to AmpCtrl(unsigned char,unsigned char); 0x58 to Query(four unsigned char). Verified original vtable, all registers and stack arguments. Full disassembly: evidence/profile-lifecycle-remaining.asm, 0x134d00."
+  },
+  {
+    "addr": "0x146002",
+    "name": "CCanDfFg580::Start",
+    "symbols": [
+      "_ZN11CCanDfFg5805StartEv"
+    ],
+    "source": "abi/profile_lifecycle.cpp",
+    "dependencies": [
+      "_ZN11CCanDfFg58010CarTypeSetEv"
+    ],
+    "virtual_slots": [],
+    "assembly_correction": null
+  },
+  {
+    "addr": "0x13f8f4",
+    "name": "CCanSLOutLander::Start",
+    "symbols": [
+      "_ZN15CCanSLOutLander5StartEv"
+    ],
+    "source": "abi/profile_lifecycle.cpp",
+    "dependencies": [
+      "_Z17Can_SendCan360Msghhhhhhhh",
+      "_Z5Sleepi",
+      "_ZN4CCan10DisconnectEv"
+    ],
+    "virtual_slots": [
+      24
+    ],
+    "assembly_correction": null
+  },
+  {
+    "addr": "0x14b896",
+    "name": "CCanAccord7::Start",
+    "symbols": [
+      "_ZN11CCanAccord75StartEv"
+    ],
+    "source": "abi/profile_lifecycle.cpp",
+    "dependencies": [
+      "_Z5Sleepi",
+      "_ZN11CCanAccord710CarTypeSetEh",
+      "_ZNK4CCan13GetCanSubTypeEv"
+    ],
+    "virtual_slots": [
+      24
+    ],
+    "assembly_correction": null
+  },
+  {
+    "addr": "0x14be1a",
+    "name": "CCanMZD_CX7::Start",
+    "symbols": [
+      "_ZN11CCanMZD_CX75StartEv"
+    ],
+    "source": "abi/profile_lifecycle.cpp",
+    "dependencies": [
+      "_ZN11CCanMZD_CX76ResumeEv",
+      "_ZN11CCanMZD_CX78InitDataEv",
+      "_ZN7CCanMZD5StartEv"
+    ],
+    "virtual_slots": [],
+    "assembly_correction": null
+  },
+  {
+    "addr": "0x14cd6e",
+    "name": "CCanCcH2::Start",
+    "symbols": [
+      "_ZN8CCanCcH25StartEv"
+    ],
+    "source": "abi/profile_lifecycle.cpp",
+    "dependencies": [
+      "_Z17Can_SendCan360Msghhhhhhhh",
+      "_Z5Sleepi",
+      "_ZN4CCan10DisconnectEv",
+      "_ZN8CCanCcH211DealCarTypeEv",
+      "_ZNK4CCan13GetCanSubTypeEv"
+    ],
+    "virtual_slots": [
+      24
+    ],
+    "assembly_correction": null
+  },
+  {
+    "addr": "0x14da16",
+    "name": "CCanCC_H6::Start",
+    "symbols": [
+      "_ZN9CCanCC_H65StartEv"
+    ],
+    "source": "abi/profile_lifecycle.cpp",
+    "dependencies": [
+      "_Z10Can_GetVolv",
+      "_Z13Gan_IsVolMutev",
+      "_Z5Sleepi",
+      "_ZN4CCan10DisconnectEv",
+      "_ZN9CCanCC_H611SendAudInitEv",
+      "_ZN9CCanCC_H615Car_Message_ReqEhh"
+    ],
+    "virtual_slots": [
+      24,
+      44
+    ],
+    "assembly_correction": "Single-byte volume payload at sp+7, mute sets bit 7; final MOVS r0,#0. Full disassembly: evidence/profile-lifecycle-remaining.asm, 0x14da16."
+  },
+  {
+    "addr": "0x14e5b6",
+    "name": "CCanHM_FML::Start",
+    "symbols": [
+      "_ZN10CCanHM_FML5StartEv"
+    ],
+    "source": "abi/profile_lifecycle.cpp",
+    "dependencies": [
+      "_Z5Sleepi",
+      "_ZN10CCanHM_FML7CarTypeEh",
+      "_ZN4CCan10DisconnectEv",
+      "_ZNK4CCan13GetCanSubTypeEv"
+    ],
+    "virtual_slots": [
+      24
+    ],
+    "assembly_correction": null
+  },
+  {
+    "addr": "0x1535cc",
+    "name": "CCanFawB50::Start",
+    "symbols": [
+      "_ZN10CCanFawB505StartEv"
+    ],
+    "source": "abi/profile_lifecycle.cpp",
+    "dependencies": [],
+    "virtual_slots": [
+      44
+    ],
+    "assembly_correction": null
+  },
+  {
+    "addr": "0x1535e8",
+    "name": "CCanFawB50::Stop",
+    "symbols": [
+      "_ZN10CCanFawB504StopEv"
+    ],
+    "source": "abi/profile_lifecycle.cpp",
+    "dependencies": [],
+    "virtual_slots": [
+      44
+    ],
+    "assembly_correction": null
+  },
+  {
+    "addr": "0x153e9a",
+    "name": "CCanAccordXbs::Start",
+    "symbols": [
+      "_ZN13CCanAccordXbs5StartEv"
+    ],
+    "source": "abi/profile_lifecycle.cpp",
+    "dependencies": [
+      "_Z5Sleepi",
+      "_ZN13CCanAccordXbs9QueryDataEhh",
+      "_ZN4CCan10DisconnectEv"
+    ],
+    "virtual_slots": [
+      24
+    ],
+    "assembly_correction": null
+  },
+  {
+    "addr": "0x151582",
+    "name": "CCanGmSb::Start",
+    "symbols": [
+      "_ZN8CCanGmSb5StartEv"
+    ],
+    "source": "abi/profile_lifecycle.cpp",
+    "dependencies": [
+      "_Z5Sleepi",
+      "_ZN8CCanGmSb7CarTypeEhhhh",
+      "_ZNK4CCan13GetCanSubTypeEv"
+    ],
+    "virtual_slots": [
+      44
+    ],
+    "assembly_correction": "STRB resets the same byte before every send; final R3=1 was missing from Kuna. CarType fifth argument is 2 on stack. Full disassembly: evidence/profile-lifecycle-remaining.asm, 0x151582."
+  },
+  {
+    "addr": "0x14811e",
+    "name": "CCanGeelyEC7::Start",
+    "symbols": [
+      "_ZN12CCanGeelyEC75StartEv"
+    ],
+    "source": "abi/profile_lifecycle.cpp",
+    "dependencies": [
+      "_Z17Can_SendCan360Msghhhhhhhh",
+      "_Z5Sleepi",
+      "_ZN4CCan10DisconnectEv",
+      "_ZNK4CCan13GetCanSubTypeEv"
+    ],
+    "virtual_slots": [
+      24
+    ],
+    "assembly_correction": null
+  },
+  {
+    "addr": "0x14969c",
+    "name": "CCanCS75::Start",
+    "symbols": [
+      "_ZN8CCanCS755StartEv"
+    ],
+    "source": "abi/profile_lifecycle.cpp",
+    "dependencies": [
+      "_Z5Sleepi"
+    ],
+    "virtual_slots": [
+      24,
+      44
+    ],
+    "assembly_correction": "Both sends use sp+4; all four bytes are reassigned before second send. Full disassembly: evidence/profile-lifecycle-remaining.asm, 0x14969c."
+  },
+  {
+    "addr": "0x159686",
+    "name": "CCanJACRefineWc::Start",
+    "symbols": [
+      "_ZN15CCanJACRefineWc5StartEv"
+    ],
+    "source": "abi/profile_lifecycle.cpp",
+    "dependencies": [
+      "_Z17Can_SendCan360Msghhhhhhhh",
+      "_ZNK4CCan13GetCanSubTypeEv"
+    ],
+    "virtual_slots": [],
+    "assembly_correction": null
+  },
+  {
+    "addr": "0x154b3c",
+    "name": "CCanBlsuM3::Start",
+    "symbols": [
+      "_ZN10CCanBlsuM35StartEv"
+    ],
+    "source": "abi/profile_lifecycle.cpp",
+    "dependencies": [
+      "_Z5Sleepi",
+      "_ZN10CCanBlsuM311DealCarTypeEv",
+      "_ZN4CCan10DisconnectEv"
+    ],
+    "virtual_slots": [
+      24
+    ],
+    "assembly_correction": null
+  },
+  {
+    "addr": "0x155e60",
+    "name": "CCanAccordLowXbs::Start",
+    "symbols": [
+      "_ZN16CCanAccordLowXbs5StartEv"
+    ],
+    "source": "abi/profile_lifecycle.cpp",
+    "dependencies": [
+      "_Z5Sleepi",
+      "_ZN16CCanAccordLowXbs9QueryDataEhh",
+      "_ZN4CCan10DisconnectEv"
+    ],
+    "virtual_slots": [
+      24
+    ],
+    "assembly_correction": null
+  },
+  {
+    "addr": "0x1563ae",
+    "name": "CCanPeugeot::Stop",
+    "symbols": [
+      "_ZN11CCanPeugeot4StopEv"
+    ],
+    "source": "abi/profile_lifecycle.cpp",
+    "dependencies": [],
+    "virtual_slots": [
+      44
+    ],
+    "assembly_correction": null
+  },
+  {
+    "addr": "0x1569a0",
+    "name": "CCanKrSeries::Stop",
+    "symbols": [
+      "_ZN12CCanKrSeries4StopEv"
+    ],
+    "source": "abi/profile_lifecycle.cpp",
+    "dependencies": [
+      "_Z5Sleepi"
+    ],
+    "virtual_slots": [
+      44
+    ],
+    "assembly_correction": "First two sends reuse byte 0x80 at sp+4; third sends separate byte 1 at sp+3. Final R3=1, R0=0. Full disassembly: evidence/profile-lifecycle-remaining.asm, 0x1569a0."
+  },
+  {
+    "addr": "0x1569ee",
+    "name": "CCanKrSeries::Start",
+    "symbols": [
+      "_ZN12CCanKrSeries5StartEv"
+    ],
+    "source": "abi/profile_lifecycle.cpp",
+    "dependencies": [
+      "_Z10Can_SoSynci",
+      "_Z17Can_SendCan360Msghhhhhhhh",
+      "_ZNK4CCan13GetCanSubTypeEv"
+    ],
+    "virtual_slots": [
+      44
+    ],
+    "assembly_correction": null
+  },
+  {
+    "addr": "0x158098",
+    "name": "CCanPg2x::Start",
+    "symbols": [
+      "_ZN8CCanPg2x5StartEv"
+    ],
+    "source": "abi/profile_lifecycle.cpp",
+    "dependencies": [],
+    "virtual_slots": [
+      44
+    ],
+    "assembly_correction": "STRB initializes the transmitted stack byte; command, length and R0 return are explicit in assembly."
+  },
+  {
+    "addr": "0x1580ae",
+    "name": "CCanPg2x::Stop",
+    "symbols": [
+      "_ZN8CCanPg2x4StopEv"
+    ],
+    "source": "abi/profile_lifecycle.cpp",
+    "dependencies": [],
+    "virtual_slots": [
+      44
+    ],
+    "assembly_correction": "STRB zero at sp+7, command and length both 1, R0 restored to zero. Full disassembly: evidence/profile-lifecycle-remaining.asm, 0x1580ae."
+  },
+  {
+    "addr": "0x1580ca",
+    "name": "CCanPg2xRZ::Start",
+    "symbols": [
+      "_ZN10CCanPg2xRZ5StartEv"
+    ],
+    "source": "abi/profile_lifecycle.cpp",
+    "dependencies": [],
+    "virtual_slots": [
+      44
+    ],
+    "assembly_correction": "STRB initializes the transmitted stack byte; command, length and R0 return are explicit in assembly."
+  },
+  {
+    "addr": "0x1580e2",
+    "name": "CCanPg2xRZ::Stop",
+    "symbols": [
+      "_ZN10CCanPg2xRZ4StopEv"
+    ],
+    "source": "abi/profile_lifecycle.cpp",
+    "dependencies": [],
+    "virtual_slots": [
+      44
+    ],
+    "assembly_correction": "STRB initializes the transmitted stack byte; command, length and R0 return are explicit in assembly."
+  },
+  {
+    "addr": "0x1580fa",
+    "name": "CCanPg2xXp::Start",
+    "symbols": [
+      "_ZN10CCanPg2xXp5StartEv"
+    ],
+    "source": "abi/profile_lifecycle.cpp",
+    "dependencies": [],
+    "virtual_slots": [
+      44
+    ],
+    "assembly_correction": "STRB initializes the transmitted stack byte; command, length and R0 return are explicit in assembly."
+  },
+  {
+    "addr": "0x158112",
+    "name": "CCanPg2xXp::Stop",
+    "symbols": [
+      "_ZN10CCanPg2xXp4StopEv"
+    ],
+    "source": "abi/profile_lifecycle.cpp",
+    "dependencies": [],
+    "virtual_slots": [
+      44
+    ],
+    "assembly_correction": "STRB initializes the transmitted stack byte; command, length and R0 return are explicit in assembly."
+  },
+  {
+    "addr": "0x158a6c",
+    "name": "CCanWwM20::Start",
+    "symbols": [
+      "_ZN9CCanWwM205StartEv"
+    ],
+    "source": "abi/profile_lifecycle.cpp",
+    "dependencies": [],
+    "virtual_slots": [
+      24
+    ],
+    "assembly_correction": "MOVS r0,#0 at 0x158a76; unchanged through return"
+  },
+  {
+    "addr": "0x158d5c",
+    "name": "CCanWwM20::Stop",
+    "symbols": [
+      "_ZN9CCanWwM204StopEv"
+    ],
+    "source": "abi/profile_lifecycle.cpp",
+    "dependencies": [
+      "_ZN4CCan10DisconnectEv",
+      "_ZN9CCanWwM2010SendPWROffEv"
+    ],
+    "virtual_slots": [],
+    "assembly_correction": null
+  },
+  {
+    "addr": "0x15e462",
+    "name": "CCanCadillacWithCD::Start",
+    "symbols": [
+      "_ZN18CCanCadillacWithCD5StartEv"
+    ],
+    "source": "abi/profile_lifecycle.cpp",
+    "dependencies": [
+      "_Z5Sleepi",
+      "_ZN10CCanHanler10GetFsCanTpEv",
+      "_ZN18CCanCadillacWithCD5QueryEh",
+      "_ZN18CCanCadillacWithCD7SetTypeEh",
+      "_ZN18CCanCadillacWithCD9ChoosTypeEv",
+      "_ZN18CCanCadillacWithCD9ConfigSetEhh"
+    ],
+    "virtual_slots": [
+      24
+    ],
+    "assembly_correction": null
+  },
+  {
+    "addr": "0x15eb5e",
+    "name": "CCanObd::Start",
+    "symbols": [
+      "_ZN7CCanObd5StartEv"
+    ],
+    "source": "abi/profile_lifecycle.cpp",
+    "dependencies": [
+      "_Z5Sleepi",
+      "_ZN7CCanObd5QueryEh"
+    ],
+    "virtual_slots": [
+      24,
+      48
+    ],
+    "assembly_correction": null
+  },
+  {
+    "addr": "0x15d9ce",
+    "name": "CCanRenaul::Start",
+    "symbols": [
+      "_ZN10CCanRenaul5StartEv"
+    ],
+    "source": "abi/profile_lifecycle.cpp",
+    "dependencies": [
+      "_Z17Can_SendCan360Msghhhhhhhh",
+      "_Z5Sleepi",
+      "_ZN10CCanRenaul5QueryEii",
+      "_ZN4CCan10DisconnectEv",
+      "_ZNK4CCan13GetCanSubTypeEv"
+    ],
+    "virtual_slots": [
+      24
+    ],
+    "assembly_correction": null
+  },
+  {
+    "addr": "0x15a46c",
+    "name": "CCanMZD_CX5::Start",
+    "symbols": [
+      "_ZN11CCanMZD_CX55StartEv"
+    ],
+    "source": "abi/profile_lifecycle.cpp",
+    "dependencies": [
+      "_Z5Sleepi",
+      "_ZN11CCanMZD_CX512QueryCarInfoEv"
+    ],
+    "virtual_slots": [
+      24
+    ],
+    "assembly_correction": null
+  },
+  {
+    "addr": "0x15a49e",
+    "name": "CCanToyotaSpy::Stop",
+    "symbols": [
+      "_ZN13CCanToyotaSpy4StopEv"
+    ],
+    "source": "abi/profile_lifecycle.cpp",
+    "dependencies": [],
+    "virtual_slots": [
+      44
+    ],
+    "assembly_correction": null
+  },
+  {
+    "addr": "0x163b72",
+    "name": "CCanPSARzc::Start",
+    "symbols": [
+      "_ZN10CCanPSARzc5StartEv"
+    ],
+    "source": "abi/profile_lifecycle.cpp",
+    "dependencies": [
+      "_Z17Can_SendCan360Msghhhhhhhh",
+      "_Z5Sleepi",
+      "_ZN10CCanPSARzc10CarTypeSetEhh",
+      "_ZN10CCanPSARzc5QueryEhh",
+      "_ZN4CCan10DisconnectEv",
+      "_ZNK4CCan13GetCanSubTypeEv"
+    ],
+    "virtual_slots": [
+      24
+    ],
+    "assembly_correction": null
+  },
+  {
+    "addr": "0x163d24",
+    "name": "CCanToyotaRzc::Stop",
+    "symbols": [
+      "_ZN13CCanToyotaRzc4StopEv"
+    ],
+    "source": "abi/profile_lifecycle.cpp",
+    "dependencies": [
+      "_ZN4CCan10DisconnectEv"
+    ],
+    "virtual_slots": [],
+    "assembly_correction": null
+  },
+  {
+    "addr": "0x168ab4",
+    "name": "CCanRenaulKoleos::Start",
+    "symbols": [
+      "_ZN16CCanRenaulKoleos5StartEv"
+    ],
+    "source": "abi/profile_lifecycle.cpp",
+    "dependencies": [
+      "_Z5Sleepi",
+      "_ZN16CCanRenaulKoleos9AcModeSetEi",
+      "_ZN4CCan10DisconnectEv",
+      "_ZNK4CCan13GetCanSubTypeEv"
+    ],
+    "virtual_slots": [
+      24
+    ],
+    "assembly_correction": null
+  },
+  {
+    "addr": "0x16964c",
+    "name": "CCanBenzHz::Stop",
+    "symbols": [
+      "_ZN10CCanBenzHz4StopEv"
+    ],
+    "source": "abi/profile_lifecycle.cpp",
+    "dependencies": [
+      "_Z5Sleepi"
+    ],
+    "virtual_slots": [
+      44
+    ],
+    "assembly_correction": "Eleven contiguous initialized stack bytes: 00 followed by ten FF bytes; three transmissions of nine bytes with 50 ms intervals. Compiler stack protection is regenerated by the NDK."
+  },
+  {
+    "addr": "0x16a868",
+    "name": "CCanBmwWithCD::Start",
+    "symbols": [
+      "_ZN13CCanBmwWithCD5StartEv"
+    ],
+    "source": "abi/profile_lifecycle.cpp",
+    "dependencies": [
+      "_ZN13CCanBmwWithCD5QueryEhh"
+    ],
+    "virtual_slots": [],
+    "assembly_correction": null
+  },
+  {
+    "addr": "0x165aa8",
+    "name": "CCanToyotaRzc::Start",
+    "symbols": [
+      "_ZN13CCanToyotaRzc5StartEv"
+    ],
+    "source": "abi/profile_lifecycle.cpp",
+    "dependencies": [
+      "_Z11Can_CoreVerv",
+      "_Z17Can_SendCan360Msghhhhhhhh",
+      "_Z5Sleepi",
+      "_Z7GetCansh",
+      "_ZN13CCanToyotaRzc5QueryEhh",
+      "_ZN13CCanToyotaRzc6AmpSetEhh",
+      "_ZN13CCanToyotaRzc6CarSetEhh",
+      "_ZN4CCan10DisconnectEv",
+      "_ZNK4CCan13GetCanSubTypeEv"
+    ],
+    "virtual_slots": [
+      24
+    ],
+    "assembly_correction": null
+  },
+  {
+    "addr": "0x1668a0",
+    "name": "CCanTouaregWc::Start",
+    "symbols": [
+      "_ZN13CCanTouaregWc5StartEv"
+    ],
+    "source": "abi/profile_lifecycle.cpp",
+    "dependencies": [
+      "_ZN13CCanTouaregWc5QueryEhhh"
+    ],
+    "virtual_slots": [],
+    "assembly_correction": null
+  },
+  {
+    "addr": "0x16c1ee",
+    "name": "CCanBC_ZMYT::Start",
+    "symbols": [
+      "_ZN11CCanBC_ZMYT5StartEv"
+    ],
+    "source": "abi/profile_lifecycle.cpp",
+    "dependencies": [
+      "_Z13Can_GetUIModev",
+      "_Z17Can_SendCan360Msghhhhhhhh",
+      "_Z5Sleepi",
+      "_Z6GetYw5v",
+      "_ZN11CCanBC_ZMYT13GeetureRecCmdEhhh",
+      "_ZN11CCanBC_ZMYT5QueryEh",
+      "_ZN11CCanBC_ZMYT9SrcSwitchEhh",
+      "_ZN4CCan10DisconnectEv",
+      "_ZNK4CCan13GetCanSubTypeEv"
+    ],
+    "virtual_slots": [
+      24
+    ],
+    "assembly_correction": null
+  },
+  {
+    "addr": "0x16c4d0",
+    "name": "CCanHyundaiXbs::Stop",
+    "symbols": [
+      "_ZN14CCanHyundaiXbs4StopEv"
+    ],
+    "source": "abi/profile_lifecycle.cpp",
+    "dependencies": [
+      "_Z5Sleepi",
+      "_ZN14CCanHyundaiXbs6SendEQEih"
+    ],
+    "virtual_slots": [
+      44
+    ],
+    "assembly_correction": "STR zero word [sp] at 0x16c4dc plus STRB zero [sp+4] at 0x16c4e2; five-byte payload"
+  },
+  {
+    "addr": "0x16c50a",
+    "name": "CCanHyundaiXbs::Start",
+    "symbols": [
+      "_ZN14CCanHyundaiXbs5StartEv"
+    ],
+    "source": "abi/profile_lifecycle.cpp",
+    "dependencies": [
+      "_Z5Sleepi",
+      "_ZN14CCanHyundaiXbs6SendEQEih",
+      "_ZN4CCan10DisconnectEv"
+    ],
+    "virtual_slots": [
+      24
+    ],
+    "assembly_correction": null
+  },
+  {
+    "addr": "0x170f7c",
+    "name": "CCanToyotaWc::Start",
+    "symbols": [
+      "_ZN12CCanToyotaWc5StartEv"
+    ],
+    "source": "abi/profile_lifecycle.cpp",
+    "dependencies": [
+      "_Z10Can_GetVolv",
+      "_Z13Gan_IsVolMutev",
+      "_Z17Can_SendCan360Msghhhhhhhh",
+      "_ZN12CCanToyotaWc11DealCarTypeEv",
+      "_ZNK4CCan13GetCanSubTypeEv"
+    ],
+    "virtual_slots": [
+      44
+    ],
+    "assembly_correction": "All subtype calls, ordering, 13-byte output and signed decimal formatting preserved. Format literal verified in rodata (0x23ebb3 or 0x240294). Local formatting storage enlarged from 16 to 32 to hold all int values safely; previously out-of-storage inputs excluded from reference tests. Full disassembly: evidence/profile-lifecycle-remaining.asm, 0x170f7c."
+  },
+  {
+    "addr": "0x171958",
+    "name": "CCanFordRzc::Stop",
+    "symbols": [
+      "_ZN11CCanFordRzc4StopEv"
+    ],
+    "source": "abi/profile_lifecycle.cpp",
+    "dependencies": [
+      "_ZN11CCanFordRzc12SendLightStaEi",
+      "_ZN4CCan10DisconnectEv"
+    ],
+    "virtual_slots": [],
+    "assembly_correction": null
+  },
+  {
+    "addr": "0x17a388",
+    "name": "CCanAudi_ZMYT::Start",
+    "symbols": [
+      "_ZN13CCanAudi_ZMYT5StartEv"
+    ],
+    "source": "abi/profile_lifecycle.cpp",
+    "dependencies": [
+      "_Z13Can_GetUIModev",
+      "_Z17Can_SendCan360Msghhhhhhhh",
+      "_Z5Sleepi",
+      "_ZN13CCanAudi_ZMYT5QueryEh",
+      "_ZN13CCanAudi_ZMYT9SrcSwitchEh",
+      "_ZN4CCan10DisconnectEv",
+      "_ZNK4CCan13GetCanSubTypeEv"
+    ],
+    "virtual_slots": [
+      24
+    ],
+    "assembly_correction": null
+  },
+  {
+    "addr": "0x175ac6",
+    "name": "CCanPsaWc::Start",
+    "symbols": [
+      "_ZN9CCanPsaWc5StartEv"
+    ],
+    "source": "abi/profile_lifecycle.cpp",
+    "dependencies": [
+      "_Z5Sleepi",
+      "_ZN9CCanPsaWc7CarTypeEv"
+    ],
+    "virtual_slots": [],
+    "assembly_correction": null
+  },
+  {
+    "addr": "0x177c10",
+    "name": "CCanNissanWc::Start",
+    "symbols": [
+      "_ZN12CCanNissanWc5StartEv"
+    ],
+    "source": "abi/profile_lifecycle.cpp",
+    "dependencies": [
+      "_ZN12CCanNissanWc10CarTypeSetEv"
+    ],
+    "virtual_slots": [],
+    "assembly_correction": null
+  },
+  {
+    "addr": "0x17b1f8",
+    "name": "CCanHyundaiWc::Start",
+    "symbols": [
+      "_ZN13CCanHyundaiWc5StartEv"
+    ],
+    "source": "abi/profile_lifecycle.cpp",
+    "dependencies": [
+      "_Z17Can_SendCan360Msghhhhhhhh",
+      "_Z5Sleepi",
+      "_ZN13CCanHyundaiWc7CarTypeEhh",
+      "_ZNK4CCan13GetCanSubTypeEv"
+    ],
+    "virtual_slots": [],
+    "assembly_correction": null
+  },
+  {
+    "addr": "0x17ba30",
+    "name": "CCanCCWc::Start",
+    "symbols": [
+      "_ZN8CCanCCWc5StartEv"
+    ],
+    "source": "abi/profile_lifecycle.cpp",
+    "dependencies": [
+      "_Z17Can_SendCan360Msghhhhhhhh",
+      "_Z5Sleepi",
+      "_Z7GetLgb5v",
+      "_ZN8CCanCCWc10CarTypeSetEv",
+      "_ZN8CCanCCWc7CarSet2Ehhhh",
+      "_ZNK4CCan13GetCanSubTypeEv"
+    ],
+    "virtual_slots": [],
+    "assembly_correction": null
+  },
+  {
+    "addr": "0x17d6b4",
+    "name": "CCanHondaWc::Start",
+    "symbols": [
+      "_ZN11CCanHondaWc5StartEv"
+    ],
+    "source": "abi/profile_lifecycle.cpp",
+    "dependencies": [
+      "_Z10Can_GetVolv",
+      "_Z13Gan_IsVolMutev",
+      "_Z17Can_SendCan360Msghhhhhhhh",
+      "_ZN11CCanHondaWc11DealCarTypeEv",
+      "_ZNK4CCan13GetCanSubTypeEv"
+    ],
+    "virtual_slots": [
+      44
+    ],
+    "assembly_correction": "All subtype calls, ordering, 13-byte output and signed decimal formatting preserved. Format literal verified in rodata (0x23ebb3 or 0x240294). Local formatting storage enlarged from 16 to 32 to hold all int values safely; previously out-of-storage inputs excluded from reference tests. Full disassembly: evidence/profile-lifecycle-remaining.asm, 0x17d6b4."
+  },
+  {
+    "addr": "0x17f4d0",
+    "name": "CCanFordWc::Start",
+    "symbols": [
+      "_ZN10CCanFordWc5StartEv"
+    ],
+    "source": "abi/profile_lifecycle.cpp",
+    "dependencies": [
+      "_ZN10CCanFordWc10CarTypeSetEh",
+      "_ZNK4CCan13GetCanSubTypeEv"
+    ],
+    "virtual_slots": [],
+    "assembly_correction": null
+  },
+  {
+    "addr": "0x180208",
+    "name": "CCanDFWc::Start",
+    "symbols": [
+      "_ZN8CCanDFWc5StartEv"
+    ],
+    "source": "abi/profile_lifecycle.cpp",
+    "dependencies": [
+      "_Z17Can_SendCan360Msghhhhhhhh",
+      "_ZN8CCanDFWc11DealCarTypeEv",
+      "_ZNK4CCan13GetCanSubTypeEv"
+    ],
+    "virtual_slots": [],
+    "assembly_correction": null
+  },
+  {
+    "addr": "0x180a66",
+    "name": "CCanChanACs75Wc::Start",
+    "symbols": [
+      "_ZN15CCanChanACs75Wc5StartEv"
+    ],
+    "source": "abi/profile_lifecycle.cpp",
+    "dependencies": [
+      "_ZN15CCanChanACs75Wc11DealCarTypeEv"
+    ],
+    "virtual_slots": [],
+    "assembly_correction": null
+  },
+  {
+    "addr": "0x1813da",
+    "name": "CCanTrumpchiWc::Start",
+    "symbols": [
+      "_ZN14CCanTrumpchiWc5StartEv"
+    ],
+    "source": "abi/profile_lifecycle.cpp",
+    "dependencies": [
+      "_Z17Can_SendCan360Msghhhhhhhh",
+      "_Z5Sleepi",
+      "_ZN14CCanTrumpchiWc11DealCarTypeEv",
+      "_ZNK4CCan13GetCanSubTypeEv"
+    ],
+    "virtual_slots": [],
+    "assembly_correction": null
+  },
+  {
+    "addr": "0x173a4c",
+    "name": "CCanFordRzc::Start",
+    "symbols": [
+      "_ZN11CCanFordRzc5StartEv"
+    ],
+    "source": "abi/profile_lifecycle.cpp",
+    "dependencies": [
+      "_Z5Sleepi",
+      "_ZN11CCanFordRzc6CarSetEhh",
+      "_ZN4CCan10DisconnectEv"
+    ],
+    "virtual_slots": [
+      24
+    ],
+    "assembly_correction": null
+  },
+  {
+    "addr": "0x173ff0",
+    "name": "CCanLandWindRzc::Start",
+    "symbols": [
+      "_ZN15CCanLandWindRzc5StartEv"
+    ],
+    "source": "abi/profile_lifecycle.cpp",
+    "dependencies": [
+      "_Z17Can_SendCan360Msghhhhhhhh"
+    ],
+    "virtual_slots": [
+      24
+    ],
+    "assembly_correction": null
+  },
+  {
+    "addr": "0x1827b6",
+    "name": "CCanChryslerWc::Start",
+    "symbols": [
+      "_ZN14CCanChryslerWc5StartEv"
+    ],
+    "source": "abi/profile_lifecycle.cpp",
+    "dependencies": [
+      "_Z5Sleepi",
+      "_ZN14CCanChryslerWc11DealCarTypeEv",
+      "_ZN14CCanChryslerWc5QueryEhh"
+    ],
+    "virtual_slots": [],
+    "assembly_correction": null
+  },
+  {
+    "addr": "0x1830be",
+    "name": "CCanBmwX1Wc::Start",
+    "symbols": [
+      "_ZN11CCanBmwX1Wc5StartEv"
+    ],
+    "source": "abi/profile_lifecycle.cpp",
+    "dependencies": [
+      "_ZN11CCanBmwX1Wc10CarTypeSetEv"
+    ],
+    "virtual_slots": [],
+    "assembly_correction": null
+  },
+  {
+    "addr": "0x183fd0",
+    "name": "CCanMzdWc::Start",
+    "symbols": [
+      "_ZN9CCanMzdWc5StartEv"
+    ],
+    "source": "abi/profile_lifecycle.cpp",
+    "dependencies": [
+      "_Z5Sleepi",
+      "_ZN9CCanMzdWc10CarTypeSetEv"
+    ],
+    "virtual_slots": [],
+    "assembly_correction": null
+  },
+  {
+    "addr": "0x184cb2",
+    "name": "CCanBenzWc::Start",
+    "symbols": [
+      "_ZN10CCanBenzWc5StartEv"
+    ],
+    "source": "abi/profile_lifecycle.cpp",
+    "dependencies": [
+      "_ZN10CCanBenzWc11CarTypeInitEv"
+    ],
+    "virtual_slots": [],
+    "assembly_correction": null
+  },
+  {
+    "addr": "0x1850a0",
+    "name": "CCanVenuciaWc::Start",
+    "symbols": [
+      "_ZN13CCanVenuciaWc5StartEv"
+    ],
+    "source": "abi/profile_lifecycle.cpp",
+    "dependencies": [
+      "_Z5Sleepi",
+      "_ZN13CCanVenuciaWc10CarTypeSetEv"
+    ],
+    "virtual_slots": [],
+    "assembly_correction": null
+  },
+  {
+    "addr": "0x1860ba",
+    "name": "CCanJeepWc::Start",
+    "symbols": [
+      "_ZN10CCanJeepWc5StartEv"
+    ],
+    "source": "abi/profile_lifecycle.cpp",
+    "dependencies": [
+      "_Z10Can_SoSynci"
+    ],
+    "virtual_slots": [],
+    "assembly_correction": null
+  },
+  {
+    "addr": "0x18e4fe",
+    "name": "CCanX40Wc::Start",
+    "symbols": [
+      "_ZN9CCanX40Wc5StartEv"
+    ],
+    "source": "abi/profile_lifecycle.cpp",
+    "dependencies": [
+      "_ZN9CCanX40Wc10CarTypeSetEh"
+    ],
+    "virtual_slots": [],
+    "assembly_correction": null
+  },
+  {
+    "addr": "0x18ea5a",
+    "name": "CCanB502016Wc::Start",
+    "symbols": [
+      "_ZN13CCanB502016Wc5StartEv"
+    ],
+    "source": "abi/profile_lifecycle.cpp",
+    "dependencies": [
+      "_ZN13CCanB502016Wc10CarTypeSetEh"
+    ],
+    "virtual_slots": [],
+    "assembly_correction": null
+  },
+  {
+    "addr": "0x18f03c",
+    "name": "CCanX802017Wc::Start",
+    "symbols": [
+      "_ZN13CCanX802017Wc5StartEv"
+    ],
+    "source": "abi/profile_lifecycle.cpp",
+    "dependencies": [
+      "_ZN13CCanX802017Wc10CarTypeSetEh"
+    ],
+    "virtual_slots": [],
+    "assembly_correction": null
+  },
+  {
+    "addr": "0x18f52a",
+    "name": "CCanZtDmX5Wc::Start",
+    "symbols": [
+      "_ZN12CCanZtDmX5Wc5StartEv"
+    ],
+    "source": "abi/profile_lifecycle.cpp",
+    "dependencies": [
+      "_ZN12CCanZtDmX5Wc10CarTypeSetEh"
+    ],
+    "virtual_slots": [],
+    "assembly_correction": null
+  },
+  {
+    "addr": "0x18d560",
+    "name": "CCanTeanaOldWc::Start",
+    "symbols": [
+      "_ZN14CCanTeanaOldWc5StartEv"
+    ],
+    "source": "abi/profile_lifecycle.cpp",
+    "dependencies": [
+      "_ZN14CCanTeanaOldWc10CarTypeSetEv"
+    ],
+    "virtual_slots": [],
+    "assembly_correction": null
+  },
+  {
+    "addr": "0x18d832",
+    "name": "CCanCcH1Wc::Start",
+    "symbols": [
+      "_ZN10CCanCcH1Wc5StartEv"
+    ],
+    "source": "abi/profile_lifecycle.cpp",
+    "dependencies": [
+      "_ZN10CCanCcH1Wc7CarTypeEh"
+    ],
+    "virtual_slots": [],
+    "assembly_correction": null
+  },
+  {
+    "addr": "0x1871a2",
+    "name": "CCanHondaOldSysWc::Stop",
+    "symbols": [
+      "_ZN17CCanHondaOldSysWc4StopEv"
+    ],
+    "source": "abi/profile_lifecycle.cpp",
+    "dependencies": [
+      "_Z5Sleepi",
+      "_ZN17CCanHondaOldSysWc8MediaCmdEhh"
+    ],
+    "virtual_slots": [],
+    "assembly_correction": null
+  },
+  {
+    "addr": "0x1871c2",
+    "name": "CCanHondaOldSysWc::Start",
+    "symbols": [
+      "_ZN17CCanHondaOldSysWc5StartEv"
+    ],
+    "source": "abi/profile_lifecycle.cpp",
+    "dependencies": [
+      "_Z5Sleepi",
+      "_ZN17CCanHondaOldSysWc8MediaCmdEhh"
+    ],
+    "virtual_slots": [],
+    "assembly_correction": null
+  },
+  {
+    "addr": "0x187c90",
+    "name": "CCanCcH6Wc::Start",
+    "symbols": [
+      "_ZN10CCanCcH6Wc5StartEv"
+    ],
+    "source": "abi/profile_lifecycle.cpp",
+    "dependencies": [
+      "_Z17Can_SendCan360Msghhhhhhhh",
+      "_ZN10CCanCcH6Wc11DealCarTypeEv",
+      "_ZNK4CCan13GetCanSubTypeEv"
+    ],
+    "virtual_slots": [],
+    "assembly_correction": null
+  },
+  {
+    "addr": "0x188e9e",
+    "name": "CCanChryslerCompassWc::Start",
+    "symbols": [
+      "_ZN21CCanChryslerCompassWc5StartEv"
+    ],
+    "source": "abi/profile_lifecycle.cpp",
+    "dependencies": [
+      "_Z5Sleepi",
+      "_ZN21CCanChryslerCompassWc11DealCarTypeEv",
+      "_ZN21CCanChryslerCompassWc5QueryEhh"
+    ],
+    "virtual_slots": [],
+    "assembly_correction": null
+  },
+  {
+    "addr": "0x18f97e",
+    "name": "CCanHmV70Wc::Start",
+    "symbols": [
+      "_ZN11CCanHmV70Wc5StartEv"
+    ],
+    "source": "abi/profile_lifecycle.cpp",
+    "dependencies": [
+      "_ZN11CCanHmV70Wc10CarTypeSetEh"
+    ],
+    "virtual_slots": [],
+    "assembly_correction": null
+  },
+  {
+    "addr": "0x18fc9c",
+    "name": "CCanHmFmlWc::Start",
+    "symbols": [
+      "_ZN11CCanHmFmlWc5StartEv"
+    ],
+    "source": "abi/profile_lifecycle.cpp",
+    "dependencies": [
+      "_ZN11CCanHmFmlWc10CarTypeSetEh"
+    ],
+    "virtual_slots": [],
+    "assembly_correction": null
+  },
+  {
+    "addr": "0x190a70",
+    "name": "CCanFordMondeo2013Wc::Start",
+    "symbols": [
+      "_ZN20CCanFordMondeo2013Wc5StartEv"
+    ],
+    "source": "abi/profile_lifecycle.cpp",
+    "dependencies": [
+      "_Z5Sleepi",
+      "_ZN20CCanFordMondeo2013Wc10CarTypeSetEh",
+      "_ZN20CCanFordMondeo2013Wc5QueryEhh"
+    ],
+    "virtual_slots": [],
+    "assembly_correction": null
+  },
+  {
+    "addr": "0x18a204",
+    "name": "CCanBMW_ZMYT::Start",
+    "symbols": [
+      "_ZN12CCanBMW_ZMYT5StartEv"
+    ],
+    "source": "abi/profile_lifecycle.cpp",
+    "dependencies": [
+      "_Z13Can_GetUIModev",
+      "_Z5Sleepi",
+      "_Z7GetLgb5v",
+      "_ZN12CCanBMW_ZMYT7HostSetEhhhh",
+      "_ZN4CCan10DisconnectEv",
+      "_ZNK4CCan13GetCanSubTypeEv"
+    ],
+    "virtual_slots": [
+      24
+    ],
+    "assembly_correction": "Last HostSet stack argument is zero (STR at 0x18a292); real return is 32-bit zero. Full disassembly: evidence/profile-lifecycle-remaining.asm, 0x18a204."
+  },
+  {
+    "addr": "0x18aab0",
+    "name": "CCanSailRwMgWc::Start",
+    "symbols": [
+      "_ZN14CCanSailRwMgWc5StartEv"
+    ],
+    "source": "abi/profile_lifecycle.cpp",
+    "dependencies": [
+      "_ZN14CCanSailRwMgWc10CarTypeSetEv"
+    ],
+    "virtual_slots": [],
+    "assembly_correction": null
+  },
+  {
+    "addr": "0x18b49e",
+    "name": "CCanBydWc::Start",
+    "symbols": [
+      "_ZN9CCanBydWc5StartEv"
+    ],
+    "source": "abi/profile_lifecycle.cpp",
+    "dependencies": [
+      "_ZN9CCanBydWc10CarTypeSetEv"
+    ],
+    "virtual_slots": [],
+    "assembly_correction": null
+  },
+  {
+    "addr": "0x18c11a",
+    "name": "CCanCheryWc::Start",
+    "symbols": [
+      "_ZN11CCanCheryWc5StartEv"
+    ],
+    "source": "abi/profile_lifecycle.cpp",
+    "dependencies": [
+      "_Z17Can_SendCan360Msghhhhhhhh",
+      "_ZN11CCanCheryWc10CarTypeSetEv",
+      "_ZNK4CCan13GetCanSubTypeEv"
+    ],
+    "virtual_slots": [],
+    "assembly_correction": null
+  },
+  {
+    "addr": "0x18cff8",
+    "name": "CCanBaoJunWc::Start",
+    "symbols": [
+      "_ZN12CCanBaoJunWc5StartEv"
+    ],
+    "source": "abi/profile_lifecycle.cpp",
+    "dependencies": [
+      "_ZN12CCanBaoJunWc7CarTypeEh",
+      "_ZNK4CCan13GetCanSubTypeEv"
+    ],
+    "virtual_slots": [],
+    "assembly_correction": null
+  },
+  {
+    "addr": "0x19511c",
+    "name": "CCanHondaAccord7Cyt::Start",
+    "symbols": [
+      "_ZN19CCanHondaAccord7Cyt5StartEv"
+    ],
+    "source": "abi/profile_lifecycle.cpp",
+    "dependencies": [
+      "_Z5Sleepi",
+      "_ZN19CCanHondaAccord7Cyt6AirKeyEh"
+    ],
+    "virtual_slots": [],
+    "assembly_correction": null
+  },
+  {
+    "addr": "0x196b1c",
+    "name": "CCanLexusLz::Start",
+    "symbols": [
+      "_ZN11CCanLexusLz5StartEv"
+    ],
+    "source": "abi/profile_lifecycle.cpp",
+    "dependencies": [
+      "_Z5Sleepi",
+      "_ZN11CCanLexusLz11DealCarTypeEv",
+      "_ZN11CCanLexusLz6RpmCmdEh",
+      "_ZN11CCanLexusLz8SpeedCmdEh",
+      "_ZN4CCan10DisconnectEv"
+    ],
+    "virtual_slots": [
+      24
+    ],
+    "assembly_correction": null
+  },
+  {
+    "addr": "0x196e0c",
+    "name": "CCanRw550Wc::Start",
+    "symbols": [
+      "_ZN11CCanRw550Wc5StartEv"
+    ],
+    "source": "abi/profile_lifecycle.cpp",
+    "dependencies": [
+      "_ZN11CCanRw550Wc10CarTypeSetEv"
+    ],
+    "virtual_slots": [],
+    "assembly_correction": null
+  },
+  {
+    "addr": "0x1977a0",
+    "name": "CCanLexus_ZMYT::Start",
+    "symbols": [
+      "_ZN14CCanLexus_ZMYT5StartEv"
+    ],
+    "source": "abi/profile_lifecycle.cpp",
+    "dependencies": [
+      "_Z5Sleepi",
+      "_ZN14CCanLexus_ZMYT10CarTypeSetEh",
+      "_ZN4CCan10DisconnectEv",
+      "_ZNK4CCan13GetCanSubTypeEv"
+    ],
+    "virtual_slots": [
+      24
+    ],
+    "assembly_correction": null
+  },
+  {
+    "addr": "0x197c7a",
+    "name": "CCanObdBnr::Start",
+    "symbols": [
+      "_ZN10CCanObdBnr5StartEv"
+    ],
+    "source": "abi/profile_lifecycle.cpp",
+    "dependencies": [
+      "_Z5Sleepi",
+      "_ZN10CCanObdBnr10EpsTimeSetEh",
+      "_ZN10CCanObdBnr10RpmTimeSetEh",
+      "_ZN10CCanObdBnr12SpeedTimeSetEh",
+      "_ZN10CCanObdBnr15WaterTmpTimeSetEh",
+      "_ZN4CCan10DisconnectEv"
+    ],
+    "virtual_slots": [
+      24
+    ],
+    "assembly_correction": null
+  },
+  {
+    "addr": "0x192092",
+    "name": "CCanBaicHsS6Wc::Start",
+    "symbols": [
+      "_ZN14CCanBaicHsS6Wc5StartEv"
+    ],
+    "source": "abi/profile_lifecycle.cpp",
+    "dependencies": [
+      "_ZN14CCanBaicHsS6Wc10CarTypeSetEh"
+    ],
+    "virtual_slots": [],
+    "assembly_correction": null
+  },
+  {
+    "addr": "0x19458c",
+    "name": "CCanNissanRzc::Start",
+    "symbols": [
+      "_ZN13CCanNissanRzc5StartEv"
+    ],
+    "source": "abi/profile_lifecycle.cpp",
+    "dependencies": [
+      "_Z17Can_SendCan360Msghhhhhhhh",
+      "_Z5Sleepi",
+      "_Z7GetCansh",
+      "_ZN13CCanNissanRzc11DealCarTypeEv",
+      "_ZN13CCanNissanRzc5QueryEhh",
+      "_ZN4CCan10DisconnectEv",
+      "_ZNK4CCan13GetCanSubTypeEv"
+    ],
+    "virtual_slots": [
+      24
+    ],
+    "assembly_correction": null
+  },
+  {
+    "addr": "0x194c48",
+    "name": "CCanBydS6Sr::Stop",
+    "symbols": [
+      "_ZN11CCanBydS6Sr4StopEv"
+    ],
+    "source": "abi/profile_lifecycle.cpp",
+    "dependencies": [
+      "_Z5Sleepi",
+      "_ZN11CCanBydS6Sr6AmpSetEhh",
+      "_ZN4CCan10DisconnectEv"
+    ],
+    "virtual_slots": [],
+    "assembly_correction": null
+  },
+  {
+    "addr": "0x19f884",
+    "name": "CCanSenovaOd::Start",
+    "symbols": [
+      "_ZN12CCanSenovaOd5StartEv"
+    ],
+    "source": "abi/profile_lifecycle.cpp",
+    "dependencies": [
+      "_Z5Sleepi",
+      "_ZN12CCanSenovaOd10CarTypeSetEh",
+      "_ZN4CCan10DisconnectEv",
+      "_ZNK4CCan13GetCanSubTypeEv"
+    ],
+    "virtual_slots": [
+      24
+    ],
+    "assembly_correction": null
+  },
+  {
+    "addr": "0x19bee4",
+    "name": "CCanChanAWc::Start",
+    "symbols": [
+      "_ZN11CCanChanAWc5StartEv"
+    ],
+    "source": "abi/profile_lifecycle.cpp",
+    "dependencies": [
+      "_ZN11CCanChanAWc11DealCarTypeEv"
+    ],
+    "virtual_slots": [],
+    "assembly_correction": null
+  },
+  {
+    "addr": "0x19d412",
+    "name": "CCanRenaultWc::Start",
+    "symbols": [
+      "_ZN13CCanRenaultWc5StartEv"
+    ],
+    "source": "abi/profile_lifecycle.cpp",
+    "dependencies": [
+      "_ZN13CCanRenaultWc10CarTypeSetEv"
+    ],
+    "virtual_slots": [],
+    "assembly_correction": null
+  },
+  {
+    "addr": "0x19dd08",
+    "name": "CCanVenuciaM50vWc::Start",
+    "symbols": [
+      "_ZN17CCanVenuciaM50vWc5StartEv"
+    ],
+    "source": "abi/profile_lifecycle.cpp",
+    "dependencies": [
+      "_ZN17CCanVenuciaM50vWc5QueryEhhh"
+    ],
+    "virtual_slots": [],
+    "assembly_correction": null
+  },
+  {
+    "addr": "0x19e376",
+    "name": "CCanVenuciaM50fWc::Start",
+    "symbols": [
+      "_ZN17CCanVenuciaM50fWc5StartEv"
+    ],
+    "source": "abi/profile_lifecycle.cpp",
+    "dependencies": [
+      "_Z5Sleepi",
+      "_ZN17CCanVenuciaM50fWc10CarTypeSetEv"
+    ],
+    "virtual_slots": [],
+    "assembly_correction": null
+  },
+  {
+    "addr": "0x19e9fa",
+    "name": "CCanChanACx70Wc::Start",
+    "symbols": [
+      "_ZN15CCanChanACx70Wc5StartEv"
+    ],
+    "source": "abi/profile_lifecycle.cpp",
+    "dependencies": [
+      "_ZN15CCanChanACx70Wc11DealCarTypeEv"
+    ],
+    "virtual_slots": [],
+    "assembly_correction": null
+  },
+  {
+    "addr": "0x19f116",
+    "name": "CCanPorsCheLz::Start",
+    "symbols": [
+      "_ZN13CCanPorsCheLz5StartEv"
+    ],
+    "source": "abi/profile_lifecycle.cpp",
+    "dependencies": [
+      "_Z17Can_SendCan360Msghhhhhhhh",
+      "_Z5Sleepi",
+      "_ZN13CCanPorsCheLz5QueryEh",
+      "_ZNK4CCan13GetCanSubTypeEv"
+    ],
+    "virtual_slots": [
+      24
+    ],
+    "assembly_correction": null
+  },
+  {
+    "addr": "0x1a29be",
+    "name": "CCan_SGMW_Wc::Start",
+    "symbols": [
+      "_ZN12CCan_SGMW_Wc5StartEv"
+    ],
+    "source": "abi/profile_lifecycle.cpp",
+    "dependencies": [
+      "_Z5Sleepi",
+      "_ZN12CCan_SGMW_Wc10CarTypeSetEv"
+    ],
+    "virtual_slots": [],
+    "assembly_correction": null
+  },
+  {
+    "addr": "0x1a3248",
+    "name": "CCanZHWc::Start",
+    "symbols": [
+      "_ZN8CCanZHWc5StartEv"
+    ],
+    "source": "abi/profile_lifecycle.cpp",
+    "dependencies": [
+      "_ZN8CCanZHWc10CarTypeSetEh"
+    ],
+    "virtual_slots": [],
+    "assembly_correction": null
+  },
+  {
+    "addr": "0x1a3ca0",
+    "name": "CCanNissanRich6Wc::Start",
+    "symbols": [
+      "_ZN17CCanNissanRich6Wc5StartEv"
+    ],
+    "source": "abi/profile_lifecycle.cpp",
+    "dependencies": [
+      "_ZN17CCanNissanRich6Wc11DealCarTypeEv"
+    ],
+    "virtual_slots": [],
+    "assembly_correction": null
+  },
+  {
+    "addr": "0x1a0aac",
+    "name": "CCanTeanaOldDj::Start",
+    "symbols": [
+      "_ZN14CCanTeanaOldDj5StartEv"
+    ],
+    "source": "abi/profile_lifecycle.cpp",
+    "dependencies": [
+      "_Z5Sleepi",
+      "_ZN14CCanTeanaOldDj11DealCarTypeEv",
+      "_ZN4CCan10DisconnectEv"
+    ],
+    "virtual_slots": [
+      24
+    ],
+    "assembly_correction": null
+  },
+  {
+    "addr": "0x1a129c",
+    "name": "CCanVolvoXfy::Start",
+    "symbols": [
+      "_ZN12CCanVolvoXfy5StartEv"
+    ],
+    "source": "abi/profile_lifecycle.cpp",
+    "dependencies": [
+      "_Z5Sleepi",
+      "_ZN12CCanVolvoXfy10CarTypeSetEh",
+      "_ZN4CCan10DisconnectEv"
+    ],
+    "virtual_slots": [
+      24
+    ],
+    "assembly_correction": null
+  },
+  {
+    "addr": "0x1a1cc6",
+    "name": "CCanBYDS6S7::Start",
+    "symbols": [
+      "_ZN11CCanBYDS6S75StartEv"
+    ],
+    "source": "abi/profile_lifecycle.cpp",
+    "dependencies": [
+      "_Z17Can_SendCan360Msghhhhhhhh",
+      "_Z5Sleepi",
+      "_ZN4CCan10DisconnectEv",
+      "_ZNK4CCan13GetCanSubTypeEv"
+    ],
+    "virtual_slots": [
+      24
+    ],
+    "assembly_correction": null
+  },
+  {
+    "addr": "0x1a63f8",
+    "name": "CCanChryslerTxb::Start",
+    "symbols": [
+      "_ZN15CCanChryslerTxb5StartEv"
+    ],
+    "source": "abi/profile_lifecycle.cpp",
+    "dependencies": [
+      "_Z5Sleepi",
+      "_ZN15CCanChryslerTxb10SendAmpStaEh",
+      "_ZN4CCan10DisconnectEv"
+    ],
+    "virtual_slots": [
+      24
+    ],
+    "assembly_correction": null
+  },
+  {
+    "addr": "0x1a63ec",
+    "name": "CCanChryslerTxb::Stop",
+    "symbols": [
+      "_ZN15CCanChryslerTxb4StopEv"
+    ],
+    "source": "abi/profile_lifecycle.cpp",
+    "dependencies": [
+      "_ZN15CCanChryslerTxb10SendAmpStaEh"
+    ],
+    "virtual_slots": [],
+    "assembly_correction": null
+  },
+  {
+    "addr": "0x199cfe",
+    "name": "CCanGM_Rzc::Start",
+    "symbols": [
+      "_ZN10CCanGM_Rzc5StartEv"
+    ],
+    "source": "abi/profile_lifecycle.cpp",
+    "dependencies": [
+      "_Z5Sleepi",
+      "_ZN10CCanGM_Rzc10CarTypeSetEv",
+      "_ZN4CCan10DisconnectEv"
+    ],
+    "virtual_slots": [
+      24
+    ],
+    "assembly_correction": null
+  },
+  {
+    "addr": "0x199dc8",
+    "name": "CCanBydS_Od::Stop",
+    "symbols": [
+      "_ZN11CCanBydS_Od4StopEv"
+    ],
+    "source": "abi/profile_lifecycle.cpp",
+    "dependencies": [
+      "_Z5Sleepi"
+    ],
+    "virtual_slots": [
+      44
+    ],
+    "assembly_correction": "Eleven contiguous initialized stack bytes: 00 followed by ten FF bytes; three transmissions of nine bytes with 50 ms intervals. Compiler stack protection is regenerated by the NDK."
+  },
+  {
+    "addr": "0x1a846c",
+    "name": "CCanMgZsWc::Start",
+    "symbols": [
+      "_ZN10CCanMgZsWc5StartEv"
+    ],
+    "source": "abi/profile_lifecycle.cpp",
+    "dependencies": [
+      "_ZN10CCanMgZsWc6CarSetEhh",
+      "_ZNK4CCan13GetCanSubTypeEv"
+    ],
+    "virtual_slots": [],
+    "assembly_correction": null
+  },
+  {
+    "addr": "0x1a84ac",
+    "name": "CCanFordEscortLy::Start",
+    "symbols": [
+      "_ZN16CCanFordEscortLy5StartEv"
+    ],
+    "source": "abi/profile_lifecycle.cpp",
+    "dependencies": [
+      "_Z18Can_SendConfigDataPhi",
+      "_Z5Sleepi"
+    ],
+    "virtual_slots": [
+      24
+    ],
+    "assembly_correction": null
+  },
+  {
+    "addr": "0x1aa072",
+    "name": "CCanChanACos1Wc::Start",
+    "symbols": [
+      "_ZN15CCanChanACos1Wc5StartEv"
+    ],
+    "source": "abi/profile_lifecycle.cpp",
+    "dependencies": [
+      "_ZN15CCanChanACos1Wc11DealCarTypeEv"
+    ],
+    "virtual_slots": [],
+    "assembly_correction": null
+  },
+  {
+    "addr": "0x1aab74",
+    "name": "CCanMZD3_Cx4_Bnr::Start",
+    "symbols": [
+      "_ZN16CCanMZD3_Cx4_Bnr5StartEv"
+    ],
+    "source": "abi/profile_lifecycle.cpp",
+    "dependencies": [
+      "_Z5Sleepi",
+      "_ZN16CCanMZD3_Cx4_Bnr7RpmInitEh",
+      "_ZN16CCanMZD3_Cx4_Bnr9SpeedInitEh",
+      "_ZN4CCan10DisconnectEv"
+    ],
+    "virtual_slots": [
+      24
+    ],
+    "assembly_correction": null
+  },
+  {
+    "addr": "0x1b07ec",
+    "name": "CCanToyotaDj::Start",
+    "symbols": [
+      "_ZN12CCanToyotaDj5StartEv"
+    ],
+    "source": "abi/profile_lifecycle.cpp",
+    "dependencies": [
+      "_Z5Sleepi",
+      "_ZN12CCanToyotaDj10SetCarTypeEv"
+    ],
+    "virtual_slots": [
+      24
+    ],
+    "assembly_correction": null
+  },
+  {
+    "addr": "0x1ad040",
+    "name": "CCanMZD_Rzc::Start",
+    "symbols": [
+      "_ZN11CCanMZD_Rzc5StartEv"
+    ],
+    "source": "abi/profile_lifecycle.cpp",
+    "dependencies": [
+      "_Z5Sleepi",
+      "_ZN11CCanMZD_Rzc5QueryEh"
+    ],
+    "virtual_slots": [
+      24
+    ],
+    "assembly_correction": null
+  },
+  {
+    "addr": "0x1aeefc",
+    "name": "CCanFiatAllWc::Start",
+    "symbols": [
+      "_ZN13CCanFiatAllWc5StartEv"
+    ],
+    "source": "abi/profile_lifecycle.cpp",
+    "dependencies": [
+      "_Z5Sleepi",
+      "_ZN13CCanFiatAllWc7CarTypeEv"
+    ],
+    "virtual_slots": [],
+    "assembly_correction": null
+  },
+  {
+    "addr": "0x1afc74",
+    "name": "CCanMitSubishiRzc::Start",
+    "symbols": [
+      "_ZN17CCanMitSubishiRzc5StartEv"
+    ],
+    "source": "abi/profile_lifecycle.cpp",
+    "dependencies": [
+      "_Z5Sleepi",
+      "_ZN17CCanMitSubishiRzc11DealCarTypeEv"
+    ],
+    "virtual_slots": [
+      24
+    ],
+    "assembly_correction": null
+  },
+  {
+    "addr": "0x1b65f2",
+    "name": "CCanMahindraWc::Start",
+    "symbols": [
+      "_ZN14CCanMahindraWc5StartEv"
+    ],
+    "source": "abi/profile_lifecycle.cpp",
+    "dependencies": [
+      "_Z5Sleepi",
+      "_ZN14CCanMahindraWc10CarTypeSetEv"
+    ],
+    "virtual_slots": [
+      48
+    ],
+    "assembly_correction": null
+  },
+  {
+    "addr": "0x1b3c96",
+    "name": "CCanBMW_LZ::Start",
+    "symbols": [
+      "_ZN10CCanBMW_LZ5StartEv"
+    ],
+    "source": "abi/profile_lifecycle.cpp",
+    "dependencies": [
+      "_Z5Sleepi",
+      "_ZN10CCanBMW_LZ6CarSetEhhh",
+      "_ZNK4CCan13GetCanSubTypeEv"
+    ],
+    "virtual_slots": [
+      24
+    ],
+    "assembly_correction": null
+  },
+  {
+    "addr": "0x1b4fba",
+    "name": "CCanLexusH_ZMYT::Start",
+    "symbols": [
+      "_ZN15CCanLexusH_ZMYT5StartEv"
+    ],
+    "source": "abi/profile_lifecycle.cpp",
+    "dependencies": [
+      "_Z13Can_GetUIModev",
+      "_Z17Can_SendCan360Msghhhhhhhh",
+      "_Z5Sleepi",
+      "_Z7GetLgb5v",
+      "_ZN15CCanLexusH_ZMYT9ConfigSetEhh"
+    ],
+    "virtual_slots": [
+      24
+    ],
+    "assembly_correction": null
+  },
+  {
+    "addr": "0x1b213c",
+    "name": "CCanAccord_Bnr::Start",
+    "symbols": [
+      "_ZN14CCanAccord_Bnr5StartEv"
+    ],
+    "source": "abi/profile_lifecycle.cpp",
+    "dependencies": [
+      "_Z10Can_GetVolv",
+      "_Z13Gan_IsVolMutev",
+      "_Z5Sleepi",
+      "_ZN14CCanAccord_Bnr6CarSetEhh",
+      "_ZN14CCanAccord_Bnr9QueryDataEhh",
+      "_ZN4CCan10DisconnectEv",
+      "_ZNK4CCan13GetCanSubTypeEv"
+    ],
+    "virtual_slots": [
+      24,
+      44
+    ],
+    "assembly_correction": "LDRB at object+0x11d4, stack volume byte with optional mute bit 7, three ordered queries, explicit zero return. Full disassembly: evidence/profile-lifecycle-remaining.asm, 0x1b213c."
+  },
+  {
+    "addr": "0x1b3260",
+    "name": "CCanMzdHc::Stop",
+    "symbols": [
+      "_ZN9CCanMzdHc4StopEv"
+    ],
+    "source": "abi/profile_lifecycle.cpp",
+    "dependencies": [
+      "_Z5Sleepi"
+    ],
+    "virtual_slots": [
+      44
+    ],
+    "assembly_correction": "Eleven contiguous initialized stack bytes: 00 followed by ten FF bytes; three transmissions of nine bytes with 50 ms intervals. Compiler stack protection is regenerated by the NDK."
+  },
+  {
+    "addr": "0x1b9c84",
+    "name": "CCanHondaDARzc::Start",
+    "symbols": [
+      "_ZN14CCanHondaDARzc5StartEv"
+    ],
+    "source": "abi/profile_lifecycle.cpp",
+    "dependencies": [
+      "_Z17Can_SendCan360Msghhhhhhhh",
+      "_Z5Sleepi",
+      "_ZN14CCanHondaDARzc9QueryDataEhh",
+      "_ZN4CCan10DisconnectEv",
+      "_ZNK4CCan13GetCanSubTypeEv"
+    ],
+    "virtual_slots": [
+      24
+    ],
+    "assembly_correction": null
+  },
+  {
+    "addr": "0x1bc7ec",
+    "name": "CCanFordDj::Stop",
+    "symbols": [
+      "_ZN10CCanFordDj4StopEv"
+    ],
+    "source": "abi/profile_lifecycle.cpp",
+    "dependencies": [
+      "_ZN10CCanFordDj7NaviStaEh"
+    ],
+    "virtual_slots": [],
+    "assembly_correction": null
+  },
+  {
+    "addr": "0x1bc7f8",
+    "name": "CCanFordDj::Start",
+    "symbols": [
+      "_ZN10CCanFordDj5StartEv"
+    ],
+    "source": "abi/profile_lifecycle.cpp",
+    "dependencies": [
+      "_Z5Sleepi",
+      "_ZN10CCanFordDj7NaviStaEh",
+      "_ZN4CCan10DisconnectEv"
+    ],
+    "virtual_slots": [
+      24
+    ],
+    "assembly_correction": null
+  },
+  {
+    "addr": "0x1b6d00",
+    "name": "CCanSwmRzc::Start",
+    "symbols": [
+      "_ZN10CCanSwmRzc5StartEv"
+    ],
+    "source": "abi/profile_lifecycle.cpp",
+    "dependencies": [
+      "_Z17Can_SendCan360Msghhhhhhhh",
+      "_Z5Sleepi",
+      "_ZN4CCan10DisconnectEv"
+    ],
+    "virtual_slots": [
+      24
+    ],
+    "assembly_correction": null
+  },
+  {
+    "addr": "0x1b7f76",
+    "name": "CCanPsaScrRzc::Start",
+    "symbols": [
+      "_ZN13CCanPsaScrRzc5StartEv"
+    ],
+    "source": "abi/profile_lifecycle.cpp",
+    "dependencies": [
+      "_Z5Sleepi",
+      "_ZN13CCanPsaScrRzc11DealCarTypeEv",
+      "_ZN13CCanPsaScrRzc5QueryEh",
+      "_ZN4CCan10DisconnectEv"
+    ],
+    "virtual_slots": [
+      24
+    ],
+    "assembly_correction": null
+  },
+  {
+    "addr": "0x1bba12",
+    "name": "CCanLandRoverZmyt::Start",
+    "symbols": [
+      "_ZN17CCanLandRoverZmyt5StartEv"
+    ],
+    "source": "abi/profile_lifecycle.cpp",
+    "dependencies": [
+      "_Z13Can_GetUIModev",
+      "_Z5Sleepi",
+      "_ZN17CCanLandRoverZmyt5QueryEh",
+      "_ZN17CCanLandRoverZmyt9ReqContrlEhh",
+      "_ZN4CCan10DisconnectEv",
+      "_ZNK4CCan13GetCanSubTypeEv"
+    ],
+    "virtual_slots": [
+      24
+    ],
+    "assembly_correction": null
+  },
+  {
+    "addr": "0x1bc07c",
+    "name": "CCanWeiChaiWc::Start",
+    "symbols": [
+      "_ZN13CCanWeiChaiWc5StartEv"
+    ],
+    "source": "abi/profile_lifecycle.cpp",
+    "dependencies": [
+      "_ZN13CCanWeiChaiWc10CarTypeSetEv"
+    ],
+    "virtual_slots": [],
+    "assembly_correction": null
+  },
+  {
+    "addr": "0x1288f6",
+    "name": "CCanFord::Stop",
+    "symbols": [
+      "_ZN8CCanFord4StopEv"
+    ],
+    "source": "abi/profile_lifecycle.cpp",
+    "dependencies": [
+      "_ZN4CCan10DisconnectEv",
+      "_ZN8CCanFord12SendLightStaEi"
+    ],
+    "virtual_slots": [],
+    "assembly_correction": null
+  },
+  {
+    "addr": "0x12a342",
+    "name": "CCanFord::Start",
+    "symbols": [
+      "_ZN8CCanFord5StartEv"
+    ],
+    "source": "abi/profile_lifecycle.cpp",
+    "dependencies": [
+      "_Z17Can_SendCan360Msghhhhhhhh",
+      "_Z5Sleepi",
+      "_ZN10CCanHanler10GetFsCanTpEv",
+      "_ZN4CCan10DisconnectEv",
+      "_ZN8CCanFord6CarSetEhh"
+    ],
+    "virtual_slots": [
+      24
+    ],
+    "assembly_correction": null
+  },
+  {
+    "addr": "0x146a52",
+    "name": "CCanDffg::Start",
+    "symbols": [
+      "_ZN8CCanDffg5StartEv"
+    ],
+    "source": "abi/profile_lifecycle.cpp",
+    "dependencies": [
+      "_Z17Can_SendCan360Msghhhhhhhh",
+      "_Z5Sleepi",
+      "_ZN4CCan10DisconnectEv",
+      "_ZNK4CCan13GetCanSubTypeEv"
+    ],
+    "virtual_slots": [
+      24
+    ],
+    "assembly_correction": null
+  },
+  {
+    "addr": "0x147674",
+    "name": "CCanB50_2016::Start",
+    "symbols": [
+      "_ZN12CCanB50_20165StartEv"
+    ],
+    "source": "abi/profile_lifecycle.cpp",
+    "dependencies": [
+      "_Z17Can_SendCan360Msghhhhhhhh"
+    ],
+    "virtual_slots": [
+      24
+    ],
+    "assembly_correction": null
+  },
+  {
+    "addr": "0x1becd2",
+    "name": "CCanAudiWithCd_Lz::Start",
+    "symbols": [
+      "_ZN17CCanAudiWithCd_Lz5StartEv"
+    ],
+    "source": "abi/profile_lifecycle.cpp",
+    "dependencies": [
+      "_Z13Can_GetUIModev",
+      "_Z5Sleepi",
+      "_ZN17CCanAudiWithCd_Lz5QueryEh",
+      "_ZN17CCanAudiWithCd_Lz9SrcSwitchEh",
+      "_ZN4CCan10DisconnectEv"
+    ],
+    "virtual_slots": [
+      24
+    ],
+    "assembly_correction": null
+  },
+  {
+    "addr": "0x1bf58c",
+    "name": "CCanT3Fl::Start",
+    "symbols": [
+      "_ZN8CCanT3Fl5StartEv"
+    ],
+    "source": "abi/profile_lifecycle.cpp",
+    "dependencies": [
+      "_Z5Sleepi",
+      "_ZN8CCanT3Fl3CmdEhhhhh",
+      "_ZN8CCanT3Fl5QueryEh",
+      "_ZNK4CCan13GetCanSubTypeEv"
+    ],
+    "virtual_slots": [],
+    "assembly_correction": "MOV r4,#0 at 0x1bf598 and MOV r0,r4 at 0x1bf5b6; no 64-bit result"
+  },
+  {
+    "addr": "0x1c058c",
+    "name": "CCanCheryTiggoXp::Start",
+    "symbols": [
+      "_ZN16CCanCheryTiggoXp5StartEv"
+    ],
+    "source": "abi/profile_lifecycle.cpp",
+    "dependencies": [
+      "_Z11Can_GetLangv",
+      "_Z5Sleepi",
+      "_ZN16CCanCheryTiggoXp6CarSetEhh"
+    ],
+    "virtual_slots": [
+      24
+    ],
+    "assembly_correction": null
+  },
+  {
+    "addr": "0x1c1792",
+    "name": "CCanAudiWithCdXbs::Start",
+    "symbols": [
+      "_ZN17CCanAudiWithCdXbs5StartEv"
+    ],
+    "source": "abi/profile_lifecycle.cpp",
+    "dependencies": [
+      "_Z13Can_GetUIModev",
+      "_Z17Can_SendCan360Msghhhhhhhh",
+      "_Z5Sleepi",
+      "_ZN17CCanAudiWithCdXbs5QueryEh",
+      "_ZN17CCanAudiWithCdXbs9SrcSwitchEh",
+      "_ZN4CCan10DisconnectEv"
+    ],
+    "virtual_slots": [
+      24
+    ],
+    "assembly_correction": null
+  },
+  {
+    "addr": "0x1c225c",
+    "name": "CCanMitSubishiOutLanderWc::Start",
+    "symbols": [
+      "_ZN25CCanMitSubishiOutLanderWc5StartEv"
+    ],
+    "source": "abi/profile_lifecycle.cpp",
+    "dependencies": [
+      "_Z5Sleepi",
+      "_ZN25CCanMitSubishiOutLanderWc10CarTypeSetEv"
+    ],
+    "virtual_slots": [],
+    "assembly_correction": null
+  },
+  {
+    "addr": "0x1c5d4e",
+    "name": "CCan_Iveco_Xbs::Start",
+    "symbols": [
+      "_ZN14CCan_Iveco_Xbs5StartEv"
+    ],
+    "source": "abi/profile_lifecycle.cpp",
+    "dependencies": [
+      "_Z5Sleepi",
+      "_ZN14CCan_Iveco_Xbs5QueryEh"
+    ],
+    "virtual_slots": [
+      24
+    ],
+    "assembly_correction": null
+  },
+  {
+    "addr": "0x1c7236",
+    "name": "CCanSaicAllWc::Start",
+    "symbols": [
+      "_ZN13CCanSaicAllWc5StartEv"
+    ],
+    "source": "abi/profile_lifecycle.cpp",
+    "dependencies": [
+      "_ZN13CCanSaicAllWc10CarTypeSetEv"
+    ],
+    "virtual_slots": [],
+    "assembly_correction": null
+  },
+  {
+    "addr": "0x1c3256",
+    "name": "CCanRenaulKoleosBaogu::Start",
+    "symbols": [
+      "_ZN21CCanRenaulKoleosBaogu5StartEv"
+    ],
+    "source": "abi/profile_lifecycle.cpp",
+    "dependencies": [
+      "_Z5Sleepi",
+      "_ZN21CCanRenaulKoleosBaogu10DealAcModeEv"
+    ],
+    "virtual_slots": [
+      24
+    ],
+    "assembly_correction": null
+  },
+  {
+    "addr": "0x1c785a",
+    "name": "CCanMzdTs::Start",
+    "symbols": [
+      "_ZN9CCanMzdTs5StartEv"
+    ],
+    "source": "abi/profile_lifecycle.cpp",
+    "dependencies": [
+      "_Z13Can_GetUIModev",
+      "_Z5Sleepi",
+      "_ZN9CCanMzdTs6SrcCmdEhh"
+    ],
+    "virtual_slots": [
+      24
+    ],
+    "assembly_correction": null
+  },
+  {
+    "addr": "0x1cd62a",
+    "name": "CCanToyotaXfy::Start",
+    "symbols": [
+      "_ZN13CCanToyotaXfy5StartEv"
+    ],
+    "source": "abi/profile_lifecycle.cpp",
+    "dependencies": [
+      "_Z5Sleepi",
+      "_ZN13CCanToyotaXfy5QueryEhh",
+      "_ZN4CCan10DisconnectEv"
+    ],
+    "virtual_slots": [
+      24
+    ],
+    "assembly_correction": null
+  },
+  {
+    "addr": "0x1ca97c",
+    "name": "CCanNeZaFl::Start",
+    "symbols": [
+      "_ZN10CCanNeZaFl5StartEv"
+    ],
+    "source": "abi/profile_lifecycle.cpp",
+    "dependencies": [
+      "_Z10Can_SoSynci",
+      "_Z5Sleepi",
+      "_ZN10CCanNeZaFl5QueryEii"
+    ],
+    "virtual_slots": [],
+    "assembly_correction": null
+  },
+  {
+    "addr": "0x1ce6e8",
+    "name": "CCanPorsCheDj::Start",
+    "symbols": [
+      "_ZN13CCanPorsCheDj5StartEv"
+    ],
+    "source": "abi/profile_lifecycle.cpp",
+    "dependencies": [
+      "_Z5Sleepi",
+      "_ZN13CCanPorsCheDj10SetCarTypeEv"
+    ],
+    "virtual_slots": [
+      24
+    ],
+    "assembly_correction": null
+  },
+  {
+    "addr": "0x1ce948",
+    "name": "CCanNissanBnr::Start",
+    "symbols": [
+      "_ZN13CCanNissanBnr5StartEv"
+    ],
+    "source": "abi/profile_lifecycle.cpp",
+    "dependencies": [
+      "_Z10Can_GetVolv",
+      "_Z13Gan_IsVolMutev",
+      "_Z5Sleepi",
+      "_ZN4CCan10DisconnectEv",
+      "_ZNK4CCan13GetCanSubTypeEv"
+    ],
+    "virtual_slots": [
+      24,
+      44,
+      48
+    ],
+    "assembly_correction": "LDR r5,[vtable,#0x30] at 0x1ce99c occurs before subtype call at 0x1ce99e; preserve the captured virtual target even if the accessor changes vptr. Full disassembly: evidence/profile-lifecycle-remaining.asm, 0x1ce948."
+  },
+  {
+    "addr": "0x1cbe54",
+    "name": "CCanLexushLz::Start",
+    "symbols": [
+      "_ZN12CCanLexushLz5StartEv"
+    ],
+    "source": "abi/profile_lifecycle.cpp",
+    "dependencies": [
+      "_Z13Can_GetUIModev",
+      "_Z5Sleepi",
+      "_ZN12CCanLexushLz9SwModeSetEh"
+    ],
+    "virtual_slots": [
+      24
+    ],
+    "assembly_correction": null
+  },
+  {
+    "addr": "0x1cc5b4",
+    "name": "CCanOpelWc::Start",
+    "symbols": [
+      "_ZN10CCanOpelWc5StartEv"
+    ],
+    "source": "abi/profile_lifecycle.cpp",
+    "dependencies": [
+      "_ZN10CCanOpelWc10CarTypeSetEv"
+    ],
+    "virtual_slots": [],
+    "assembly_correction": null
+  },
+  {
+    "addr": "0x1d13de",
+    "name": "CCanLandRover_Lz::Start",
+    "symbols": [
+      "_ZN16CCanLandRover_Lz5StartEv"
+    ],
+    "source": "abi/profile_lifecycle.cpp",
+    "dependencies": [
+      "_Z5Sleepi",
+      "_ZN16CCanLandRover_Lz5QueryEh"
+    ],
+    "virtual_slots": [
+      24
+    ],
+    "assembly_correction": null
+  },
+  {
+    "addr": "0x1d0c68",
+    "name": "CCanLexusBnr::Start",
+    "symbols": [
+      "_ZN12CCanLexusBnr5StartEv"
+    ],
+    "source": "abi/profile_lifecycle.cpp",
+    "dependencies": [
+      "_Z5Sleepi",
+      "_ZN12CCanLexusBnr11DealCarTypeEv",
+      "_ZN12CCanLexusBnr6RpmCmdEh",
+      "_ZN12CCanLexusBnr8SpeedCmdEh",
+      "_ZN4CCan10DisconnectEv"
+    ],
+    "virtual_slots": [
+      24
+    ],
+    "assembly_correction": null
+  },
+  {
+    "addr": "0x1d46c0",
+    "name": "CCanJaguarLz::Start",
+    "symbols": [
+      "_ZN12CCanJaguarLz5StartEv"
+    ],
+    "source": "abi/profile_lifecycle.cpp",
+    "dependencies": [
+      "_Z5Sleepi",
+      "_ZN12CCanJaguarLz10CarTypeCmdEv"
+    ],
+    "virtual_slots": [
+      24
+    ],
+    "assembly_correction": null
+  },
+  {
+    "addr": "0x1d689c",
+    "name": "CCanSkyWorthRzc::Start",
+    "symbols": [
+      "_ZN15CCanSkyWorthRzc5StartEv"
+    ],
+    "source": "abi/profile_lifecycle.cpp",
+    "dependencies": [
+      "_Z5Sleepi",
+      "_Z7GetCansh",
+      "_ZN15CCanSkyWorthRzc5QueryEhh",
+      "_ZN15CCanSkyWorthRzc6CarSetEhh",
+      "_ZNK4CCan13GetCanSubTypeEv"
+    ],
+    "virtual_slots": [
+      24
+    ],
+    "assembly_correction": null
+  },
+  {
+    "addr": "0x1d6e3c",
+    "name": "CCanBmwMiniOd::Start",
+    "symbols": [
+      "_ZN13CCanBmwMiniOd5StartEv"
+    ],
+    "source": "abi/profile_lifecycle.cpp",
+    "dependencies": [
+      "_Z5Sleepi",
+      "_ZN13CCanBmwMiniOd9QueryDataEhh"
+    ],
+    "virtual_slots": [
+      24
+    ],
+    "assembly_correction": null
+  },
+  {
+    "addr": "0x1d2a18",
+    "name": "CCanSAABWc::Start",
+    "symbols": [
+      "_ZN10CCanSAABWc5StartEv"
+    ],
+    "source": "abi/profile_lifecycle.cpp",
+    "dependencies": [
+      "_ZN10CCanSAABWc6CarSetEhh"
+    ],
+    "virtual_slots": [],
+    "assembly_correction": null
+  },
+  {
+    "addr": "0x1d7a52",
+    "name": "CCanJiMaiFl::Start",
+    "symbols": [
+      "_ZN11CCanJiMaiFl5StartEv"
+    ],
+    "source": "abi/profile_lifecycle.cpp",
+    "dependencies": [
+      "_Z5Sleepi",
+      "_ZN11CCanJiMaiFl5QueryEh"
+    ],
+    "virtual_slots": [
+      24
+    ],
+    "assembly_correction": null
+  },
+  {
+    "addr": "0x1d8aa8",
+    "name": "CCanJaguar2Lz::Start",
+    "symbols": [
+      "_ZN13CCanJaguar2Lz5StartEv"
+    ],
+    "source": "abi/profile_lifecycle.cpp",
+    "dependencies": [
+      "_Z5Sleepi",
+      "_ZN13CCanJaguar2Lz6CarSetEhh"
+    ],
+    "virtual_slots": [
+      24
+    ],
+    "assembly_correction": null
+  },
+  {
+    "addr": "0x1d8e04",
+    "name": "CCanIvecoOs48vRzc::Start",
+    "symbols": [
+      "_ZN17CCanIvecoOs48vRzc5StartEv"
+    ],
+    "source": "abi/profile_lifecycle.cpp",
+    "dependencies": [
+      "_Z5Sleepi",
+      "_ZN17CCanIvecoOs48vRzc5QueryEhh"
+    ],
+    "virtual_slots": [
+      24
+    ],
+    "assembly_correction": null
+  },
+  {
+    "addr": "0x1d9cd4",
+    "name": "CCanToyotaRdw::Start",
+    "symbols": [
+      "_ZN13CCanToyotaRdw5StartEv"
+    ],
+    "source": "abi/profile_lifecycle.cpp",
+    "dependencies": [
+      "_Z17Can_SendCan360Msghhhhhhhh",
+      "_Z5Sleepi",
+      "_ZN13CCanToyotaRdw5QueryEhh"
+    ],
+    "virtual_slots": [
+      24
+    ],
+    "assembly_correction": null
+  },
+  {
+    "addr": "0x1da58a",
+    "name": "CCan_SGMW_Fl::Start",
+    "symbols": [
+      "_ZN12CCan_SGMW_Fl5StartEv"
+    ],
+    "source": "abi/profile_lifecycle.cpp",
+    "dependencies": [
+      "_Z5Sleepi",
+      "_ZN12CCan_SGMW_Fl5QueryEh"
+    ],
+    "virtual_slots": [],
+    "assembly_correction": null
+  },
+  {
+    "addr": "0x1dad98",
+    "name": "CCanFiatDj::Start",
+    "symbols": [
+      "_ZN10CCanFiatDj5StartEv"
+    ],
+    "source": "abi/profile_lifecycle.cpp",
+    "dependencies": [
+      "_ZN10CCanFiatDj11DealCarTypeEv"
+    ],
+    "virtual_slots": [
+      24
+    ],
+    "assembly_correction": null
+  },
+  {
+    "addr": "0x1db904",
+    "name": "CCanToyotaPriusLz::Start",
+    "symbols": [
+      "_ZN17CCanToyotaPriusLz5StartEv"
+    ],
+    "source": "abi/profile_lifecycle.cpp",
+    "dependencies": [
+      "_Z5Sleepi",
+      "_ZN17CCanToyotaPriusLz11DealCarTypeEv",
+      "_ZN17CCanToyotaPriusLz6RpmCmdEh",
+      "_ZN17CCanToyotaPriusLz8SpeedCmdEh"
+    ],
+    "virtual_slots": [
+      24
+    ],
+    "assembly_correction": null
+  },
+  {
+    "addr": "0x1dc3aa",
+    "name": "CCanToyotaBnr::Stop",
+    "symbols": [
+      "_ZN13CCanToyotaBnr4StopEv"
+    ],
+    "source": "abi/profile_lifecycle.cpp",
+    "dependencies": [
+      "_ZN4CCan10DisconnectEv"
+    ],
+    "virtual_slots": [],
+    "assembly_correction": null
+  },
+  {
+    "addr": "0x1dd0b0",
+    "name": "CCanToyotaBnr::Start",
+    "symbols": [
+      "_ZN13CCanToyotaBnr5StartEv"
+    ],
+    "source": "abi/profile_lifecycle.cpp",
+    "dependencies": [
+      "_Z17Can_SendCan360Msghhhhhhhh",
+      "_Z5Sleepi",
+      "_ZN13CCanToyotaBnr5QueryEhh",
+      "_ZN13CCanToyotaBnr6AmpSetEhh",
+      "_ZN13CCanToyotaBnr7GetLangEv",
+      "_ZN4CCan10DisconnectEv"
+    ],
+    "virtual_slots": [
+      24
+    ],
+    "assembly_correction": null
+  },
+  {
+    "addr": "0x1dde3c",
+    "name": "CCanBzC200Lz::Stop",
+    "symbols": [
+      "_ZN12CCanBzC200Lz4StopEv"
+    ],
+    "source": "abi/profile_lifecycle.cpp",
+    "dependencies": [
+      "_Z5Sleepi"
+    ],
+    "virtual_slots": [
+      44
+    ],
+    "assembly_correction": "Store 1 at this+0xf18, STRB zero at sp+7, transmit three times with 50 ms intervals; R0 restored to zero."
+  },
+  {
+    "addr": "0x1df268",
+    "name": "CCanFordRp3Xp::Start",
+    "symbols": [
+      "_ZN13CCanFordRp3Xp5StartEv"
+    ],
+    "source": "abi/profile_lifecycle.cpp",
+    "dependencies": [
+      "_Z17Can_SendCan360Msghhhhhhhh",
+      "_Z5Sleepi",
+      "_ZN4CCan10DisconnectEv"
+    ],
+    "virtual_slots": [
+      24
+    ],
+    "assembly_correction": null
+  },
+  {
+    "addr": "0x1e66cc",
+    "name": "CCanBenzSpinterMrw::Start",
+    "symbols": [
+      "_ZN18CCanBenzSpinterMrw5StartEv"
+    ],
+    "source": "abi/profile_lifecycle.cpp",
+    "dependencies": [
+      "_ZN18CCanBenzSpinterMrw5QueryEh"
+    ],
+    "virtual_slots": [
+      24
+    ],
+    "assembly_correction": "MOVS r0,#0 at 0x1e66de; unchanged through return"
+  },
+  {
+    "addr": "0x1e66ee",
+    "name": "CCanGeelyBoyOd::Start",
+    "symbols": [
+      "_ZN14CCanGeelyBoyOd5StartEv"
+    ],
+    "source": "abi/profile_lifecycle.cpp",
+    "dependencies": [
+      "_Z17Can_SendCan360Msghhhhhhhh",
+      "_Z5Sleepi"
+    ],
+    "virtual_slots": [
+      24
+    ],
+    "assembly_correction": null
+  },
+  {
+    "addr": "0x1e10ea",
+    "name": "CCanHondaAccord9Dj::Start",
+    "symbols": [
+      "_ZN18CCanHondaAccord9Dj5StartEv"
+    ],
+    "source": "abi/profile_lifecycle.cpp",
+    "dependencies": [
+      "_Z13Can_GetUIModev",
+      "_Z5Sleepi",
+      "_ZN18CCanHondaAccord9Dj8AudioCmdEhhhh"
+    ],
+    "virtual_slots": [
+      24
+    ],
+    "assembly_correction": null
+  },
+  {
+    "addr": "0x1e2288",
+    "name": "CCanToyotaAlphaTy::Start",
+    "symbols": [
+      "_ZN17CCanToyotaAlphaTy5StartEv"
+    ],
+    "source": "abi/profile_lifecycle.cpp",
+    "dependencies": [
+      "_Z5Sleepi",
+      "_ZN17CCanToyotaAlphaTy5QueryEh"
+    ],
+    "virtual_slots": [
+      24
+    ],
+    "assembly_correction": "MOVS r0,#0 at 0x1e22b4; unchanged through return"
+  },
+  {
+    "addr": "0x1e88b0",
+    "name": "CCanOpelOldXp::Stop",
+    "symbols": [
+      "_ZN13CCanOpelOldXp4StopEv"
+    ],
+    "source": "abi/profile_lifecycle.cpp",
+    "dependencies": [
+      "_ZN13CCanOpelOldXp6PowStaEh"
+    ],
+    "virtual_slots": [],
+    "assembly_correction": null
+  },
+  {
+    "addr": "0x1e88bc",
+    "name": "CCanOpelOldXp::Start",
+    "symbols": [
+      "_ZN13CCanOpelOldXp5StartEv"
+    ],
+    "source": "abi/profile_lifecycle.cpp",
+    "dependencies": [
+      "_ZN13CCanOpelOldXp6PowStaEh"
+    ],
+    "virtual_slots": [
+      24
+    ],
+    "assembly_correction": null
+  },
+  {
+    "addr": "0x1e9a18",
+    "name": "CCanPorscheMrw::Start",
+    "symbols": [
+      "_ZN14CCanPorscheMrw5StartEv"
+    ],
+    "source": "abi/profile_lifecycle.cpp",
+    "dependencies": [
+      "_Z5Sleepi",
+      "_ZN14CCanPorscheMrw5QueryEh"
+    ],
+    "virtual_slots": [
+      24
+    ],
+    "assembly_correction": "MOVS r0,#0 at 0x1e9a44; unchanged through return"
+  },
+  {
+    "addr": "0x1e9ab2",
+    "name": "CCanNissanBy::Start",
+    "symbols": [
+      "_ZN12CCanNissanBy5StartEv"
+    ],
+    "source": "abi/profile_lifecycle.cpp",
+    "dependencies": [
+      "_Z17Can_SendCan360Msghhhhhhhh",
+      "_Z5Sleepi",
+      "_ZN4CCan10DisconnectEv"
+    ],
+    "virtual_slots": [
+      24
+    ],
+    "assembly_correction": null
+  },
+  {
+    "addr": "0x1eaf86",
+    "name": "CCanToyotaLandCruiserLz::Start",
+    "symbols": [
+      "_ZN23CCanToyotaLandCruiserLz5StartEv"
+    ],
+    "source": "abi/profile_lifecycle.cpp",
+    "dependencies": [
+      "_Z17Can_SendCan360Msghhhhhhhh",
+      "_Z5Sleepi",
+      "_ZN23CCanToyotaLandCruiserLz11DealCarTypeEv",
+      "_ZN23CCanToyotaLandCruiserLz6RpmCmdEh",
+      "_ZN23CCanToyotaLandCruiserLz8SpeedCmdEh",
+      "_ZN4CCan10DisconnectEv"
+    ],
+    "virtual_slots": [
+      24
+    ],
+    "assembly_correction": null
+  },
+  {
+    "addr": "0x1eb006",
+    "name": "CCanJnzqStcTS::Start",
+    "symbols": [
+      "_ZN13CCanJnzqStcTS5StartEv"
+    ],
+    "source": "abi/profile_lifecycle.cpp",
+    "dependencies": [
+      "_Z5Sleepi",
+      "_ZN4CCan10DisconnectEv",
+      "_ZNK4CCan13GetCanSubTypeEv"
+    ],
+    "virtual_slots": [
+      24,
+      44
+    ],
+    "assembly_correction": "Two subtype reads are preserved. Stack byte is truncated subtype, replaced with 1 for subtype 2. Full disassembly: evidence/profile-lifecycle-remaining.asm, 0x1eb006."
+  },
+  {
+    "addr": "0x1eb1fe",
+    "name": "CCanPeroduaWc::Start",
+    "symbols": [
+      "_ZN13CCanPeroduaWc5StartEv"
+    ],
+    "source": "abi/profile_lifecycle.cpp",
+    "dependencies": [
+      "_Z17Can_SendCan360Msghhhhhhhh"
+    ],
+    "virtual_slots": [],
+    "assembly_correction": null
+  },
+  {
+    "addr": "0x1e03da",
+    "name": "CCanJnzq24VTS::Start",
+    "symbols": [
+      "_ZN13CCanJnzq24VTS5StartEv"
+    ],
+    "source": "abi/profile_lifecycle.cpp",
+    "dependencies": [
+      "_Z17Can_SendCan360Msghhhhhhhh",
+      "_Z5Sleepi"
+    ],
+    "virtual_slots": [
+      24
+    ],
+    "assembly_correction": null
+  },
+  {
+    "addr": "0x1e0aae",
+    "name": "CCanBaicYuanbaoFl::Start",
+    "symbols": [
+      "_ZN17CCanBaicYuanbaoFl5StartEv"
+    ],
+    "source": "abi/profile_lifecycle.cpp",
+    "dependencies": [
+      "_Z5Sleepi",
+      "_ZN17CCanBaicYuanbaoFl5QueryEh"
+    ],
+    "virtual_slots": [
+      24
+    ],
+    "assembly_correction": null
+  },
+  {
+    "addr": "0x1e51dc",
+    "name": "CCanBenzVitoMrw::Start",
+    "symbols": [
+      "_ZN15CCanBenzVitoMrw5StartEv"
+    ],
+    "source": "abi/profile_lifecycle.cpp",
+    "dependencies": [],
+    "virtual_slots": [
+      24
+    ],
+    "assembly_correction": "MOVS r0,#0 at 0x1e51e6; unchanged through return"
+  },
+  {
+    "addr": "0x1e5894",
+    "name": "CCanToyotaMrw::Start",
+    "symbols": [
+      "_ZN13CCanToyotaMrw5StartEv"
+    ],
+    "source": "abi/profile_lifecycle.cpp",
+    "dependencies": [],
+    "virtual_slots": [
+      24
+    ],
+    "assembly_correction": "MOVS r0,#0 at 0x1e589e; unchanged through return"
+  },
+  {
+    "addr": "0x1e2d98",
+    "name": "CCanAudi2Lz::Start",
+    "symbols": [
+      "_ZN11CCanAudi2Lz5StartEv"
+    ],
+    "source": "abi/profile_lifecycle.cpp",
+    "dependencies": [
+      "_Z5Sleepi",
+      "_ZN11CCanAudi2Lz5QueryEh",
+      "_ZN4CCan10DisconnectEv"
+    ],
+    "virtual_slots": [
+      24
+    ],
+    "assembly_correction": null
+  },
+  {
+    "addr": "0x1e3942",
+    "name": "CCanMaserati13_19Lz::Start",
+    "symbols": [
+      "_ZN19CCanMaserati13_19Lz5StartEv"
+    ],
+    "source": "abi/profile_lifecycle.cpp",
+    "dependencies": [
+      "_Z10Can_SoSynci",
+      "_Z5Sleepi",
+      "_ZN19CCanMaserati13_19Lz6CarSetEhh",
+      "_ZNK4CCan13GetCanSubTypeEv"
+    ],
+    "virtual_slots": [
+      24
+    ],
+    "assembly_correction": null
+  },
+  {
+    "addr": "0x1e42c6",
+    "name": "CCanMaserati04_12Lz::Start",
+    "symbols": [
+      "_ZN19CCanMaserati04_12Lz5StartEv"
+    ],
+    "source": "abi/profile_lifecycle.cpp",
+    "dependencies": [
+      "_Z5Sleepi",
+      "_ZN19CCanMaserati04_12Lz5QueryEh"
+    ],
+    "virtual_slots": [
+      24
+    ],
+    "assembly_correction": null
+  },
+  {
+    "addr": "0x1e4310",
+    "name": "CCanBenzVitoLz::Stop",
+    "symbols": [
+      "_ZN14CCanBenzVitoLz4StopEv"
+    ],
+    "source": "abi/profile_lifecycle.cpp",
+    "dependencies": [
+      "_Z5Sleepi"
+    ],
+    "virtual_slots": [
+      44
+    ],
+    "assembly_correction": "Eleven contiguous initialized stack bytes: 00 followed by ten FF bytes; three transmissions of nine bytes with 50 ms intervals. Compiler stack protection is regenerated by the NDK."
+  },
+  {
+    "addr": "0x1ebc98",
+    "name": "CCanNissanPatrolMrw::Start",
+    "symbols": [
+      "_ZN19CCanNissanPatrolMrw5StartEv"
+    ],
+    "source": "abi/profile_lifecycle.cpp",
+    "dependencies": [
+      "_ZN19CCanNissanPatrolMrw5QueryEh"
+    ],
+    "virtual_slots": [
+      24
+    ],
+    "assembly_correction": "MOVS r0,#0 at 0x1ebcaa; unchanged through return"
+  },
+  {
+    "addr": "0x1ec9d6",
+    "name": "CCanFordMustangLz::Start",
+    "symbols": [
+      "_ZN17CCanFordMustangLz5StartEv"
+    ],
+    "source": "abi/profile_lifecycle.cpp",
+    "dependencies": [
+      "_Z17Can_SendCan360Msghhhhhhhh",
+      "_Z5Sleepi",
+      "_ZN17CCanFordMustangLz11DealCarTypeEv",
+      "_ZN4CCan10DisconnectEv"
+    ],
+    "virtual_slots": [
+      24
+    ],
+    "assembly_correction": null
+  },
+  {
+    "addr": "0x1eddc4",
+    "name": "CCan_BaicQd_Fl::Start",
+    "symbols": [
+      "_ZN14CCan_BaicQd_Fl5StartEv"
+    ],
+    "source": "abi/profile_lifecycle.cpp",
+    "dependencies": [
+      "_Z10Can_SoSynci",
+      "_Z5Sleepi",
+      "_ZN14CCan_BaicQd_Fl5QueryEh"
+    ],
+    "virtual_slots": [],
+    "assembly_correction": null
+  },
+  {
+    "addr": "0x1ef452",
+    "name": "CCan_WanXiang_Fl::Start",
+    "symbols": [
+      "_ZN16CCan_WanXiang_Fl5StartEv"
+    ],
+    "source": "abi/profile_lifecycle.cpp",
+    "dependencies": [
+      "_Z5Sleepi",
+      "_ZN16CCan_WanXiang_Fl5QueryEh"
+    ],
+    "virtual_slots": [],
+    "assembly_correction": null
+  },
+  {
+    "addr": "0x1ef480",
+    "name": "CCanNissanInfiniti2Lz::Start",
+    "symbols": [
+      "_ZN21CCanNissanInfiniti2Lz5StartEv"
+    ],
+    "source": "abi/profile_lifecycle.cpp",
+    "dependencies": [
+      "_Z17Can_SendCan360Msghhhhhhhh",
+      "_Z5Sleepi"
+    ],
+    "virtual_slots": [
+      24
+    ],
+    "assembly_correction": null
+  },
+  {
+    "addr": "0x1effe6",
+    "name": "CCanSLOutLanderYs::Start",
+    "symbols": [
+      "_ZN17CCanSLOutLanderYs5StartEv"
+    ],
+    "source": "abi/profile_lifecycle.cpp",
+    "dependencies": [
+      "_Z17Can_SendCan360Msghhhhhhhh",
+      "_Z5Sleepi",
+      "_ZN4CCan10DisconnectEv"
+    ],
+    "virtual_slots": [
+      24
+    ],
+    "assembly_correction": null
+  },
+  {
+    "addr": "0x1f87c2",
+    "name": "CCanToyotaTd::Start",
+    "symbols": [
+      "_ZN12CCanToyotaTd5StartEv"
+    ],
+    "source": "abi/profile_lifecycle.cpp",
+    "dependencies": [
+      "_Z17Can_SendCan360Msghhhhhhhh",
+      "_Z5Sleepi",
+      "_ZN12CCanToyotaTd10SetCarTypeEv",
+      "_ZN12CCanToyotaTd5QueryEhh",
+      "_ZN12CCanToyotaTd7GetLangEv",
+      "_ZN4CCan10DisconnectEv"
+    ],
+    "virtual_slots": [
+      24
+    ],
+    "assembly_correction": null
+  },
+  {
+    "addr": "0x1f388a",
+    "name": "CCanPeroduaRzc::Start",
+    "symbols": [
+      "_ZN14CCanPeroduaRzc5StartEv"
+    ],
+    "source": "abi/profile_lifecycle.cpp",
+    "dependencies": [
+      "_Z5Sleepi",
+      "_ZN14CCanPeroduaRzc6CarSetEhh",
+      "_ZN4CCan10DisconnectEv"
+    ],
+    "virtual_slots": [
+      24
+    ],
+    "assembly_correction": null
+  },
+  {
+    "addr": "0x1f455c",
+    "name": "CCanAudiWc::Start",
+    "symbols": [
+      "_ZN10CCanAudiWc5StartEv"
+    ],
+    "source": "abi/profile_lifecycle.cpp",
+    "dependencies": [
+      "_ZN10CCanAudiWc11DealCarTypeEv"
+    ],
+    "virtual_slots": [],
+    "assembly_correction": null
+  },
+  {
+    "addr": "0x1fb6ec",
+    "name": "CCanNissanCimaLz::Start",
+    "symbols": [
+      "_ZN16CCanNissanCimaLz5StartEv"
+    ],
+    "source": "abi/profile_lifecycle.cpp",
+    "dependencies": [
+      "_Z17Can_SendCan360Msghhhhhhhh",
+      "_Z5Sleepi"
+    ],
+    "virtual_slots": [
+      24
+    ],
+    "assembly_correction": null
+  },
+  {
+    "addr": "0x1f4bc0",
+    "name": "CCan_NewGoNow_Fl::Start",
+    "symbols": [
+      "_ZN16CCan_NewGoNow_Fl5StartEv"
+    ],
+    "source": "abi/profile_lifecycle.cpp",
+    "dependencies": [
+      "_Z5Sleepi",
+      "_ZN16CCan_NewGoNow_Fl5QueryEh"
+    ],
+    "virtual_slots": [],
+    "assembly_correction": null
+  },
+  {
+    "addr": "0x1f5984",
+    "name": "CCanNissanTeanaLz::Start",
+    "symbols": [
+      "_ZN17CCanNissanTeanaLz5StartEv"
+    ],
+    "source": "abi/profile_lifecycle.cpp",
+    "dependencies": [
+      "_Z17Can_SendCan360Msghhhhhhhh",
+      "_Z5Sleepi",
+      "_ZN17CCanNissanTeanaLz6CarSetEhhh",
+      "_ZNK4CCan13GetCanSubTypeEv"
+    ],
+    "virtual_slots": [
+      24
+    ],
+    "assembly_correction": null
+  },
+  {
+    "addr": "0x1f59e8",
+    "name": "CCanCayenneTd::Stop",
+    "symbols": [
+      "_ZN13CCanCayenneTd4StopEv"
+    ],
+    "source": "abi/profile_lifecycle.cpp",
+    "dependencies": [
+      "_Z5Sleepi"
+    ],
+    "virtual_slots": [
+      60
+    ],
+    "assembly_correction": null
+  },
+  {
+    "addr": "0x1f60c2",
+    "name": "CCanSubuarWc::Start",
+    "symbols": [
+      "_ZN12CCanSubuarWc5StartEv"
+    ],
+    "source": "abi/profile_lifecycle.cpp",
+    "dependencies": [
+      "_ZN12CCanSubuarWc10CarTypeSetEv"
+    ],
+    "virtual_slots": [],
+    "assembly_correction": null
+  },
+  {
+    "addr": "0x1f1138",
+    "name": "CCanLandRover2Lz::Start",
+    "symbols": [
+      "_ZN16CCanLandRover2Lz5StartEv"
+    ],
+    "source": "abi/profile_lifecycle.cpp",
+    "dependencies": [
+      "_Z10Can_SoSynci",
+      "_Z13Can_GetUIModev",
+      "_Z5Sleepi",
+      "_ZN16CCanLandRover2Lz6SrcCmdEhhh"
+    ],
+    "virtual_slots": [
+      24
+    ],
+    "assembly_correction": null
+  },
+  {
+    "addr": "0x1f66d0",
+    "name": "CCanHondaCivicLz::Start",
+    "symbols": [
+      "_ZN16CCanHondaCivicLz5StartEv"
+    ],
+    "source": "abi/profile_lifecycle.cpp",
+    "dependencies": [
+      "_Z5Sleepi",
+      "_ZN16CCanHondaCivicLz11DealCarTypeEv"
+    ],
+    "virtual_slots": [
+      24
+    ],
+    "assembly_correction": null
+  },
+  {
+    "addr": "0x1f73ba",
+    "name": "CCanToyotaTd::Stop",
+    "symbols": [
+      "_ZN12CCanToyotaTd4StopEv"
+    ],
+    "source": "abi/profile_lifecycle.cpp",
+    "dependencies": [
+      "_ZN4CCan10DisconnectEv"
+    ],
+    "virtual_slots": [],
+    "assembly_correction": null
+  },
+  {
+    "addr": "0x1fd05e",
+    "name": "CCanBaoTengWc::Start",
+    "symbols": [
+      "_ZN13CCanBaoTengWc5StartEv"
+    ],
+    "source": "abi/profile_lifecycle.cpp",
+    "dependencies": [
+      "_Z17Can_SendCan360Msghhhhhhhh",
+      "_ZN13CCanBaoTengWc7CarTypeEh",
+      "_ZNK4CCan13GetCanSubTypeEv"
+    ],
+    "virtual_slots": [],
+    "assembly_correction": null
+  },
+  {
+    "addr": "0x13d07e",
+    "name": "CCanFengshenAX7::Start",
+    "symbols": [
+      "_ZN15CCanFengshenAX75StartEv"
+    ],
+    "source": "abi/profile_lifecycle.cpp",
+    "dependencies": [
+      "_Z17Can_SendCan360Msghhhhhhhh",
+      "_Z5Sleepi",
+      "_ZN4CCan10DisconnectEv",
+      "_ZNK4CCan13GetCanSubTypeEv"
+    ],
+    "virtual_slots": [
+      24
+    ],
+    "assembly_correction": null
+  },
+  {
+    "addr": "0x13da9c",
+    "name": "CCanOldFiesta::Start",
+    "symbols": [
+      "_ZN13CCanOldFiesta5StartEv"
+    ],
+    "source": "abi/profile_lifecycle.cpp",
+    "dependencies": [
+      "_Z5Sleepi",
+      "_ZN4CCan10DisconnectEv",
+      "_ZN4CCan13SendPresetMsgEhhPhhh"
+    ],
+    "virtual_slots": [
+      24
+    ],
+    "assembly_correction": "Three ordered preset calls reuse the 16-byte buffer; reset first two bytes between calls; then Disconnect/Sleep(1)/Connect. Full disassembly: evidence/profile-lifecycle-remaining.asm, 0x13da9c."
+  },
+  {
+    "addr": "0x13e17c",
+    "name": "CCanOldFiesta::Stop",
+    "symbols": [
+      "_ZN13CCanOldFiesta4StopEv"
+    ],
+    "source": "abi/profile_lifecycle.cpp",
+    "dependencies": [
+      "_ZN13CCanOldFiesta8SaveDataEv"
+    ],
+    "virtual_slots": [],
+    "assembly_correction": null
+  },
+  {
+    "addr": "0x13e8ce",
+    "name": "CCanKadjar::Start",
+    "symbols": [
+      "_ZN10CCanKadjar5StartEv"
+    ],
+    "source": "abi/profile_lifecycle.cpp",
+    "dependencies": [
+      "_Z17Can_SendCan360Msghhhhhhhh",
+      "_Z5Sleepi",
+      "_ZN4CCan10DisconnectEv",
+      "_ZNK4CCan13GetCanSubTypeEv"
+    ],
+    "virtual_slots": [
+      24
+    ],
+    "assembly_correction": null
+  },
+  {
+    "addr": "0xc9d08",
+    "name": "CCanVolkswagen::Stop",
+    "symbols": [
+      "_ZN14CCanVolkswagen4StopEv"
+    ],
+    "source": "abi/profile_lifecycle.cpp",
+    "dependencies": [],
+    "virtual_slots": [
+      44
+    ],
+    "assembly_correction": null
+  }
+]

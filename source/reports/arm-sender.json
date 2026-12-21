@@ -1,0 +1,47 @@
+[
+  {
+    "addr": "0x12f746",
+    "name": "CArmInfo::CArmInfo",
+    "source": "abi/arm_sender.cpp"
+  },
+  {
+    "addr": "0x12f74a",
+    "name": "CArmInfo::~CArmInfo",
+    "source": "abi/arm_sender.cpp"
+  },
+  {
+    "addr": "0x12f74c",
+    "name": "CArmInfo::GetInfo",
+    "source": "abi/arm_sender.cpp"
+  },
+  {
+    "addr": "0x12f8cc",
+    "name": "CArmInfo::SendSourceInfo",
+    "source": "abi/arm_sender.cpp"
+  },
+  {
+    "addr": "0x12f8e0",
+    "name": "CArmInfo::ArmInfoFunc",
+    "source": "abi/arm_sender.cpp"
+  },
+  {
+    "addr": "0x12f934",
+    "name": "CArmSender::CArmSender",
+    "source": "abi/arm_sender.cpp"
+  },
+  {
+    "addr": "0x12f744",
+    "name": "CArmSender::~CArmSender",
+    "source": "abi/arm_sender.cpp"
+  },
+  {
+    "addr": "0x12f936",
+    "name": "CArmSender::Start",
+    "source": "abi/arm_sender.cpp"
+  },
+  {
+    "addr": "0x12f954",
+    "name": "CArmSender::SenderFunc",
+    "source": "abi/arm_sender.cpp"
+  }
+]

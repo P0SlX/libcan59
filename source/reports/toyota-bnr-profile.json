@@ -1,0 +1,255 @@
+[
+  {
+    "addr": "0x1dc772",
+    "name": "CCanToyotaBnr::DealSet",
+    "symbols": [
+      "_ZN13CCanToyotaBnr7DealSetEPh"
+    ],
+    "dependencies": {},
+    "types": [
+      "void*",
+      "unsigned char*"
+    ],
+    "return": "void",
+    "source": "abi/toyota_bnr_profile.cpp",
+    "output": "evidence/typed-toyota-bnr-profile/1dc772.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-toyota-bnr-profile/batch.assertions",
+    "assertions_sha256": "91b4f2b5912627d6d97e584982912b721cefd1631a6470442e7e04bab4ec8b67",
+    "output_sha256": "62a33806f114f1d23fb033b8b97f031857d92ade3a5fb607e0fed99f34ef021d",
+    "json_output": "evidence/typed-toyota-bnr-profile/batch.json",
+    "json_sha256": "5db982a034f07db3250e3312448bf808d6425a493d50b109137f2a32c0d98765",
+    "evidence": "evidence/toyota-bnr-profile.asm",
+    "assembly_corrections": [
+      "Preserve ARM widths, argument narrowing, ordered packet stores/reloads, exact timing and signed counters. Restore SendConfigData log fourth argument from r3=currentpage. Model SetCarType single initialized payload byte exactly."
+    ]
+  },
+  {
+    "addr": "0x1dcfea",
+    "name": "CCanToyotaBnr::SaveLang",
+    "symbols": [
+      "_ZN13CCanToyotaBnr8SaveLangEi"
+    ],
+    "dependencies": {
+      "_Z12Can_SaveLangi": {
+        "addr": "0xc82e0",
+        "name": "Can_SaveLang(int)",
+        "symbol": "_Z12Can_SaveLangi",
+        "types": [
+          "int"
+        ],
+        "return": "unsigned int",
+        "member": false,
+        "inferred_kuna_return": "unsigned int"
+      }
+    },
+    "types": [
+      "void*",
+      "int"
+    ],
+    "return": "void",
+    "source": "abi/toyota_bnr_profile.cpp",
+    "output": "evidence/typed-toyota-bnr-profile/1dcfea.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-toyota-bnr-profile/batch.assertions",
+    "assertions_sha256": "91b4f2b5912627d6d97e584982912b721cefd1631a6470442e7e04bab4ec8b67",
+    "output_sha256": "714ca975fcd2badea5b9369f712b520c1c915eb0f6436830fe3dce02d3553e8a",
+    "json_output": "evidence/typed-toyota-bnr-profile/batch.json",
+    "json_sha256": "5db982a034f07db3250e3312448bf808d6425a493d50b109137f2a32c0d98765",
+    "evidence": "evidence/toyota-bnr-profile.asm",
+    "assembly_corrections": [
+      "Preserve ARM widths, argument narrowing, ordered packet stores/reloads, exact timing and signed counters. Restore SendConfigData log fourth argument from r3=currentpage. Model SetCarType single initialized payload byte exactly."
+    ]
+  },
+  {
+    "addr": "0x1dd01c",
+    "name": "CCanToyotaBnr::GetLang",
+    "symbols": [
+      "_ZN13CCanToyotaBnr7GetLangEv"
+    ],
+    "dependencies": {
+      "_Z11Can_GetLangv": {
+        "addr": "0xc82bc",
+        "name": "Can_GetLang()",
+        "symbol": "_Z11Can_GetLangv",
+        "types": [],
+        "return": "unsigned int",
+        "member": false,
+        "inferred_kuna_return": "unsigned int"
+      },
+      "_ZN13CCanToyotaBnr6CarSetEhh": {
+        "addr": "0x1dcff6",
+        "name": "CCanToyotaBnr::CarSet(unsigned char, unsigned char)",
+        "symbol": "_ZN13CCanToyotaBnr6CarSetEhh",
+        "types": [
+          "void*",
+          "unsigned char",
+          "unsigned char"
+        ],
+        "return": "void",
+        "member": true,
+        "inferred_kuna_return": "void"
+      }
+    },
+    "types": [
+      "void*"
+    ],
+    "return": "void",
+    "source": "abi/toyota_bnr_profile.cpp",
+    "output": "evidence/typed-toyota-bnr-profile/1dd01c.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-toyota-bnr-profile/batch.assertions",
+    "assertions_sha256": "91b4f2b5912627d6d97e584982912b721cefd1631a6470442e7e04bab4ec8b67",
+    "output_sha256": "fd2593729822521424a686b78c8ecf82323bd008d283dc53b8ef080ad5492e40",
+    "json_output": "evidence/typed-toyota-bnr-profile/batch.json",
+    "json_sha256": "5db982a034f07db3250e3312448bf808d6425a493d50b109137f2a32c0d98765",
+    "evidence": "evidence/toyota-bnr-profile.asm",
+    "assembly_corrections": [
+      "Preserve ARM widths, argument narrowing, ordered packet stores/reloads, exact timing and signed counters. Restore SendConfigData log fourth argument from r3=currentpage. Model SetCarType single initialized payload byte exactly."
+    ]
+  },
+  {
+    "addr": "0x1dd088",
+    "name": "CCanToyotaBnr::AmpSend",
+    "symbols": [
+      "_ZN13CCanToyotaBnr7AmpSendEv"
+    ],
+    "dependencies": {
+      "_Z12GetTickCountv": {
+        "addr": "0xc8034",
+        "name": "GetTickCount()",
+        "symbol": "_Z12GetTickCountv",
+        "types": [],
+        "return": "unsigned long long",
+        "member": false,
+        "inferred_kuna_return": "int4"
+      },
+      "_ZN13CCanToyotaBnr6AmpSetEhh": {
+        "addr": "0x1dd06a",
+        "name": "CCanToyotaBnr::AmpSet(unsigned char, unsigned char)",
+        "symbol": "_ZN13CCanToyotaBnr6AmpSetEhh",
+        "types": [
+          "void*",
+          "unsigned char",
+          "unsigned char"
+        ],
+        "return": "void",
+        "member": true,
+        "inferred_kuna_return": "void"
+      }
+    },
+    "types": [
+      "void*"
+    ],
+    "return": "void",
+    "source": "abi/toyota_bnr_profile.cpp",
+    "output": "evidence/typed-toyota-bnr-profile/1dd088.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-toyota-bnr-profile/batch.assertions",
+    "assertions_sha256": "91b4f2b5912627d6d97e584982912b721cefd1631a6470442e7e04bab4ec8b67",
+    "output_sha256": "7a491e52696f99d484ce93e402dfadb9bb39db78dd23afbd5cc26543fddc445c",
+    "json_output": "evidence/typed-toyota-bnr-profile/batch.json",
+    "json_sha256": "5db982a034f07db3250e3312448bf808d6425a493d50b109137f2a32c0d98765",
+    "evidence": "evidence/toyota-bnr-profile.asm",
+    "assembly_corrections": [
+      "Preserve ARM widths, argument narrowing, ordered packet stores/reloads, exact timing and signed counters. Restore SendConfigData log fourth argument from r3=currentpage. Model SetCarType single initialized payload byte exactly."
+    ]
+  },
+  {
+    "addr": "0x1dd148",
+    "name": "CCanToyotaBnr::SendConfigData",
+    "symbols": [
+      "_ZN13CCanToyotaBnr14SendConfigDataEv"
+    ],
+    "dependencies": {
+      "_Z13Can_IsCamModev": {
+        "addr": "0xc8be0",
+        "name": "Can_IsCamMode()",
+        "symbol": "_Z13Can_IsCamModev",
+        "types": [],
+        "return": "unsigned int",
+        "member": false,
+        "inferred_kuna_return": "unsigned int"
+      },
+      "_Z16Can_IsAvmCamModev": {
+        "addr": "0xc8bf8",
+        "name": "Can_IsAvmCamMode()",
+        "symbol": "_Z16Can_IsAvmCamModev",
+        "types": [],
+        "return": "unsigned int",
+        "member": false,
+        "inferred_kuna_return": "unsigned int"
+      },
+      "_Z18Can_SendConfigDataPhi": {
+        "addr": "0xc8c30",
+        "name": "Can_SendConfigData(unsigned char*, int)",
+        "symbol": "_Z18Can_SendConfigDataPhi",
+        "types": [
+          "unsigned char*",
+          "int"
+        ],
+        "return": "void",
+        "member": false,
+        "inferred_kuna_return": "void"
+      }
+    },
+    "types": [
+      "void*"
+    ],
+    "return": "void",
+    "source": "abi/toyota_bnr_profile.cpp",
+    "output": "evidence/typed-toyota-bnr-profile/1dd148.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-toyota-bnr-profile/batch.assertions",
+    "assertions_sha256": "91b4f2b5912627d6d97e584982912b721cefd1631a6470442e7e04bab4ec8b67",
+    "output_sha256": "09ec6657c9bf1220294a7f6c089cbc2f1d85f8cc0d079a35e2375251eb5eadc3",
+    "json_output": "evidence/typed-toyota-bnr-profile/batch.json",
+    "json_sha256": "5db982a034f07db3250e3312448bf808d6425a493d50b109137f2a32c0d98765",
+    "evidence": "evidence/toyota-bnr-profile.asm",
+    "assembly_corrections": [
+      "Preserve ARM widths, argument narrowing, ordered packet stores/reloads, exact timing and signed counters. Restore SendConfigData log fourth argument from r3=currentpage. Model SetCarType single initialized payload byte exactly."
+    ]
+  },
+  {
+    "addr": "0x1dd220",
+    "name": "CCanToyotaBnr::SetCarType",
+    "symbols": [
+      "_ZN13CCanToyotaBnr10SetCarTypeEv"
+    ],
+    "dependencies": {
+      "_ZNK4CCan13GetCanSubTypeEv": {
+        "addr": "0xc48ca",
+        "name": "CCan::GetCanSubType() const",
+        "symbol": "_ZNK4CCan13GetCanSubTypeEv",
+        "types": [
+          "void*"
+        ],
+        "return": "unsigned int",
+        "member": true,
+        "inferred_kuna_return": "unsigned int"
+      }
+    },
+    "types": [
+      "void*"
+    ],
+    "return": "void",
+    "source": "abi/toyota_bnr_profile.cpp",
+    "output": "evidence/typed-toyota-bnr-profile/1dd220.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-toyota-bnr-profile/batch.assertions",
+    "assertions_sha256": "91b4f2b5912627d6d97e584982912b721cefd1631a6470442e7e04bab4ec8b67",
+    "output_sha256": "84c0a0c3244c18ee6126bb6c421db3b9a01e3981e592a2a1601afe7bb648ca05",
+    "json_output": "evidence/typed-toyota-bnr-profile/batch.json",
+    "json_sha256": "5db982a034f07db3250e3312448bf808d6425a493d50b109137f2a32c0d98765",
+    "evidence": "evidence/toyota-bnr-profile.asm",
+    "assembly_corrections": [
+      "Preserve ARM widths, argument narrowing, ordered packet stores/reloads, exact timing and signed counters. Restore SendConfigData log fourth argument from r3=currentpage. Model SetCarType single initialized payload byte exactly."
+    ]
+  }
+]

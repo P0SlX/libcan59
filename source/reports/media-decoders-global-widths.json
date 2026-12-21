@@ -1,0 +1,119 @@
+{
+  "globals": 7,
+  "bytes": 25,
+  "resolved_accesses": {
+    "0x25bc99": [
+      {
+        "function": "0x14c6a8",
+        "instruction": "0x14c6be",
+        "operation": "ldrb",
+        "width": 1,
+        "text": "14c6be: 7851         \tldrb\tr1, [r2, #0x1]"
+      },
+      {
+        "function": "0x14c6a8",
+        "instruction": "0x14c6cc",
+        "operation": "strb",
+        "width": 1,
+        "text": "14c6cc: 7053         \tstrb\tr3, [r2, #0x1]"
+      }
+    ],
+    "0x25bd00": [
+      {
+        "function": "0x164508",
+        "instruction": "0x164526",
+        "operation": "ldr",
+        "width": 4,
+        "text": "164526: 6811         \tldr\tr1, [r2]"
+      },
+      {
+        "function": "0x164508",
+        "instruction": "0x164530",
+        "operation": "str",
+        "width": 4,
+        "text": "164530: 6013         \tstr\tr3, [r2]"
+      }
+    ],
+    "0x25bed4": [
+      {
+        "function": "0x1963d8",
+        "instruction": "0x1963ee",
+        "operation": "ldr",
+        "width": 4,
+        "text": "1963ee: 6811         \tldr\tr1, [r2]"
+      },
+      {
+        "function": "0x1963d8",
+        "instruction": "0x1963f8",
+        "operation": "str",
+        "width": 4,
+        "text": "1963f8: 6013         \tstr\tr3, [r2]"
+      }
+    ],
+    "0x25c050": [
+      {
+        "function": "0x1d0604",
+        "instruction": "0x1d061a",
+        "operation": "ldr",
+        "width": 4,
+        "text": "1d061a: 6811         \tldr\tr1, [r2]"
+      },
+      {
+        "function": "0x1d0604",
+        "instruction": "0x1d0624",
+        "operation": "str",
+        "width": 4,
+        "text": "1d0624: 6013         \tstr\tr3, [r2]"
+      }
+    ],
+    "0x25c078": [
+      {
+        "function": "0x1db1e4",
+        "instruction": "0x1db1fa",
+        "operation": "ldr",
+        "width": 4,
+        "text": "1db1fa: 6811         \tldr\tr1, [r2]"
+      },
+      {
+        "function": "0x1db1e4",
+        "instruction": "0x1db204",
+        "operation": "str",
+        "width": 4,
+        "text": "1db204: 6013         \tstr\tr3, [r2]"
+      }
+    ],
+    "0x25c0e0": [
+      {
+        "function": "0x1ea748",
+        "instruction": "0x1ea75e",
+        "operation": "ldr",
+        "width": 4,
+        "text": "1ea75e: 6811         \tldr\tr1, [r2]"
+      },
+      {
+        "function": "0x1ea748",
+        "instruction": "0x1ea768",
+        "operation": "str",
+        "width": 4,
+        "text": "1ea768: 6013         \tstr\tr3, [r2]"
+      }
+    ],
+    "0x25c128": [
+      {
+        "function": "0x1f7c40",
+        "instruction": "0x1f7c58",
+        "operation": "ldr",
+        "width": 4,
+        "text": "1f7c58: 6811         \tldr\tr1, [r2]"
+      },
+      {
+        "function": "0x1f7c40",
+        "instruction": "0x1f7c62",
+        "operation": "str",
+        "width": 4,
+        "text": "1f7c62: 6013         \tstr\tr3, [r2]"
+      }
+    ]
+  },
+  "scope": "Original PC-relative load/store width evidence in selected function bodies; concrete references, not a whole-program alias analysis."
+}

@@ -1,0 +1,132 @@
+[
+  {
+    "getter": "0xebddc",
+    "name": "GolfWcGetAcData",
+    "decoder": "0x16d5e2",
+    "symbol": "_ZN10CCanGolfWc10DealAcDataEPh",
+    "source": "abi/state_functions.cpp",
+    "cache": "0x25b014",
+    "positive_offset": "0x1128",
+    "nonpositive_offset": "0x112e"
+  },
+  {
+    "getter": "0xebe8c",
+    "name": "GolfWcGetParkingManoeuvring",
+    "decoder": "0x16d84a",
+    "symbol": "_ZN10CCanGolfWc22DealParkingManoeuvringEPh",
+    "source": "abi/state_functions.cpp",
+    "cache": "0x25b014",
+    "positive_offset": "0x1134",
+    "nonpositive_offset": "0x1140"
+  },
+  {
+    "getter": "0xebfa0",
+    "name": "GolfWcGetTyresData",
+    "decoder": "0x16d8fc",
+    "symbol": "_ZN10CCanGolfWc13DealTyresInfoEPh",
+    "source": "abi/state_functions.cpp",
+    "cache": "0x25b014",
+    "positive_offset": "0x114c",
+    "nonpositive_offset": "0x1152"
+  },
+  {
+    "getter": "0xec050",
+    "name": "GolfWcGetAssistData",
+    "decoder": "0x16d938",
+    "symbol": "_ZN10CCanGolfWc14DealAssistInfoEPh",
+    "source": "abi/state_functions.cpp",
+    "cache": "0x25b014",
+    "positive_offset": "0x1158",
+    "nonpositive_offset": "0x1167"
+  },
+  {
+    "getter": "0xec274",
+    "name": "GolfWcGetLight2Data",
+    "decoder": "0x16da94",
+    "symbol": "_ZN10CCanGolfWc14DealLight2InfoEPh",
+    "source": "abi/state_functions.cpp",
+    "cache": "0x25b014",
+    "positive_offset": "0x1176",
+    "nonpositive_offset": "0x117e"
+  },
+  {
+    "getter": "0xec348",
+    "name": "GolfWcGetLightData",
+    "decoder": "0x16db52",
+    "symbol": "_ZN10CCanGolfWc14DealLight1InfoEPh",
+    "source": "abi/state_functions.cpp",
+    "cache": "0x25b014",
+    "positive_offset": "0x1186",
+    "nonpositive_offset": "0x1194"
+  },
+  {
+    "getter": "0xec47c",
+    "name": "GolfWcGetMirrorWipersData",
+    "decoder": "0x16dc16",
+    "symbol": "_ZN10CCanGolfWc16DealMirrorWipersEPh",
+    "source": "abi/state_functions.cpp",
+    "cache": "0x25b014",
+    "positive_offset": "0x11a2",
+    "nonpositive_offset": "0x11ab"
+  },
+  {
+    "getter": "0xec560",
+    "name": "GolfWcGetOpeningAndClosingData",
+    "decoder": "0x16dcd4",
+    "symbol": "_ZN10CCanGolfWc21DealOpeningAndClosingEPh",
+    "source": "abi/state_functions.cpp",
+    "cache": "0x25b014",
+    "positive_offset": "0x11b4",
+    "nonpositive_offset": "0x11be"
+  },
+  {
+    "getter": "0xec654",
+    "name": "GolfWcGetDisplayData",
+    "decoder": "0x16dd74",
+    "symbol": "_ZN10CCanGolfWc15DealDisplayInfoEPh",
+    "source": "abi/state_functions.cpp",
+    "cache": "0x25b014",
+    "positive_offset": "0x11c8",
+    "nonpositive_offset": "0x11d4"
+  },
+  {
+    "getter": "0xec768",
+    "name": "GolfWcGetSportModeInfo",
+    "decoder": "0x16de24",
+    "symbol": "_ZN10CCanGolfWc13DealSportModeEPh",
+    "source": "abi/state_functions.cpp",
+    "cache": "0x25b014",
+    "positive_offset": "0x11e0",
+    "nonpositive_offset": "0x11e4"
+  },
+  {
+    "getter": "0xec7f8",
+    "name": "GolfWcGetDrivingModeSelection",
+    "decoder": "0x16de52",
+    "symbol": "_ZN10CCanGolfWc24DealDrivingModeSelectionEPh",
+    "source": "abi/state_functions.cpp",
+    "cache": "0x25b014",
+    "positive_offset": "0x11e8",
+    "nonpositive_offset": "0x11f8"
+  },
+  {
+    "getter": "0xec94c",
+    "name": "GolfWcGetDrivingMode2Selection",
+    "decoder": "0x16df3a",
+    "symbol": "_ZN10CCanGolfWc25DealDrivingMode2SelectionEPh",
+    "source": "abi/golf_wc_driving.cpp",
+    "cache": "0x25b014",
+    "positive_offset": "0x1208",
+    "nonpositive_offset": "0x1219"
+  },
+  {
+    "getter": "0xecab0",
+    "name": "GolfWcGetDwData",
+    "decoder": "0x16e0a8",
+    "symbol": "_ZN10CCanGolfWc10DealDwInfoEPh",
+    "source": "abi/state_functions.cpp",
+    "cache": "0x25b014",
+    "positive_offset": "0x122a",
+    "nonpositive_offset": "0x1233"
+  }
+]

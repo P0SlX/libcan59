@@ -1,0 +1,30 @@
+{
+  "executed_test": "tools/test_nissan_profile_arm.py",
+  "functions": 9,
+  "cases_per_function": 73728,
+  "repeats": 3,
+  "start_case": 0,
+  "debug_address": null,
+  "comparisons": 1990656,
+  "returncode": 0,
+  "stdout": "PASS: Nissan base, Bnr and Wc methods, bounded state and ordered callbacks match original ARM\n",
+  "stderr": "",
+  "source_sha256": {
+    "../libcan59.so": "2b2b7f57833299ce909706a4e23549bcfe0f1d106ef3204243a0fc4098e45a84",
+    "../reverse-engineering/recovered/index.json": "7852b78f9e76af7d9d7b2dcdf6b82eb92a8d782e9da8106342f30c7caeda02ac",
+    "../reverse-engineering/scripts/inventory.py": "3e0d6f0f5af8b921d15ee902aed0e13ceb7c4ff3965ee3f6407729552b6c0240",
+    "abi/base_control.cpp": "12eba14c10fefe68e4cb23826737e86d6a5e526e4f84f7a9a89a2d0cc087bfb1",
+    "abi/nissan_profile.cpp": "37725fbb7839bea8b3f9e3ce3d6a4b5298667236282f0b266c8bdfca027a2fa6",
+    "include/can59/NativeState.hpp": "b4e66ce0b3147261f7190efa1cd2327bd5590fe60158a540da6153f0664d8ad2",
+    "include/can59/abi/CCan.hpp": "fd6fc65fc413e86b11ca92f407d78328ef0d83a46e555df35c8cfcd0e1fa79b3",
+    "include/can59/abi/NissanProfile.hpp": "a81cd76a0c4bd869982ea01da3833bda9514ed6e2dfb1665ba175c3493198c3a",
+    "include/can59/abi/Runtime.hpp": "719a0450b0e628272a36245d42b4b7172c44432c88837d0c9594e49dff26ac1f",
+    "reports/factory.json": "b763fe0802d2842bb6da0242eb9a3c5c74592360bed5a9edebcffdd6c749f7f0",
+    "reports/nissan-profile.json": "eae42ea56602beb240373b2523cd6dd594312c28404a16b38e339fa311d6cecb",
+    "tests/support/legacy_symbols.hpp": "122fbb4a0acb8908e20ddf59b02134c6052b84bb9962091f1faf5e5e34926f76",
+    "tools/test_nissan_profile_arm.py": "0d75dff8714d1847725f1c98f408e8db74c67c2b577ff27f46150d9fdda2f803",
+    "tools/test_provenance.py": "a3f50e9681685ddcbec00b70afe27d0838b5a59346caf37f287c621e5e9a9ebb",
+    "tools/toolchain.py": "ea525fa4ab4b06c3fc3c2c41c3f3ca70de20e403104288cc658a43c309c50120"
+  },
+  "scope": "Nine Nissan base, Bnr and Wc methods; full state, packet and ordered callbacks over all byte pairs and bounded input aliases. Covers mode maps, Bluetooth post-callback reload, UI command triples, virtual sends, subtype dispatch, unsigned tick thresholds and Sleep50. No JVM or hardware."
+}

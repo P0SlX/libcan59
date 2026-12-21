@@ -1,0 +1,24 @@
+{
+  "executed_test": "tools/test_singleton_profiles_chunk_o_arm.py",
+  "functions": 24,
+  "selected_functions": 6,
+  "shard_count": 4,
+  "shard_index": 1,
+  "trials_per_function": 65536,
+  "start_case": 0,
+  "debug_address": null,
+  "repeats": 3,
+  "comparisons": 1179648,
+  "returncode": 0,
+  "stdout": "PASS: 24 chunk O exports match original ARM\n",
+  "stderr": "",
+  "source_sha256": {
+    "../libcan59.so": "2b2b7f57833299ce909706a4e23549bcfe0f1d106ef3204243a0fc4098e45a84",
+    "abi/singleton_profiles_chunk_o.cpp": "4c33f882e7d159414ad629b36738553a3ace46f2715d0918b43de0984a7ffc44",
+    "include/can59/abi/SingletonProfilesChunkO.hpp": "0b1f3267b6410e2e6c2f1e785d9520e7f62dc0e9a52952137e9407a4bd6805f1",
+    "reports/singleton-profiles-chunk-o.json": "abac25795c90f97dceae81fe375fb392ddc094f50bcd3644866676d7048ed06d",
+    "tools/test_provenance.py": "11814632b36ac473f88b420ebc68b8001ea2bad6f3deed9bd62da6f62c9495cd",
+    "tools/test_singleton_profiles_chunk_o_arm.py": "03ba0145f2cbb280492a57edcb7c473dbd3b11c804d5aa34f15624e72e9585ac"
+  },
+  "scope": "24 global chunk O exports; JNI calls and field names/values/arrays, singleton fallback order, update resets, setter forwarding and byte narrowing."
+}

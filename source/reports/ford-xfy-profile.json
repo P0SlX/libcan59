@@ -1,0 +1,384 @@
+[
+  {
+    "addr": "0x1a5820",
+    "name": "CCanFordMondeoXfy::DealTuneCtrl",
+    "symbols": [
+      "_ZN17CCanFordMondeoXfy12DealTuneCtrlEPh"
+    ],
+    "dependencies": {
+      "_ZN4CCan15HandleKeyDirectEi": {
+        "addr": "0xc500c",
+        "name": "CCan::HandleKeyDirect(int)",
+        "symbol": "_ZN4CCan15HandleKeyDirectEi",
+        "types": [
+          "void*",
+          "int"
+        ],
+        "return": "unsigned int",
+        "member": true,
+        "inferred_kuna_return": "unsigned int"
+      }
+    },
+    "types": [
+      "void*",
+      "unsigned char*"
+    ],
+    "return": "void",
+    "source": "abi/ford_xfy_profile.cpp",
+    "output": "evidence/typed-ford-xfy-profile/1a5820.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-ford-xfy-profile/batch.assertions",
+    "assertions_sha256": "aebcde63fed27b5b647a9a4dfb0a3fe79d163c1afc28d4065426d44a95aab24e",
+    "output_sha256": "0852cbbbf2ae1eef31ba327305c1054cedbbbb4b211242ce68f5e09ca0a892ba",
+    "json_output": "evidence/typed-ford-xfy-profile/batch.json",
+    "json_sha256": "eff20482dab2aab4a4eed0ed436f44bb097557c7033aabc84a2417eb1c6881fc",
+    "evidence": "evidence/ford-xfy-profile.asm",
+    "assembly_corrections": [
+      "Preserve byte widths, packet reads, dispatcher payload offsets, callback effects, uint32 tick wrap and two separate tick queries; explicitly reconstruct completely initialized one-, four- and eleven-byte wire payloads."
+    ]
+  },
+  {
+    "addr": "0x1a585c",
+    "name": "CCanFordMondeoXfy::DealModeCtrl",
+    "symbols": [
+      "_ZN17CCanFordMondeoXfy12DealModeCtrlEPh"
+    ],
+    "dependencies": {
+      "_ZN4CCan15HandleKeyDirectEi": {
+        "addr": "0xc500c",
+        "name": "CCan::HandleKeyDirect(int)",
+        "symbol": "_ZN4CCan15HandleKeyDirectEi",
+        "types": [
+          "void*",
+          "int"
+        ],
+        "return": "unsigned int",
+        "member": true,
+        "inferred_kuna_return": "unsigned int"
+      }
+    },
+    "types": [
+      "void*",
+      "unsigned char*"
+    ],
+    "return": "void",
+    "source": "abi/ford_xfy_profile.cpp",
+    "output": "evidence/typed-ford-xfy-profile/1a585c.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-ford-xfy-profile/batch.assertions",
+    "assertions_sha256": "aebcde63fed27b5b647a9a4dfb0a3fe79d163c1afc28d4065426d44a95aab24e",
+    "output_sha256": "6dca388c082592ad0432fd617ffe28c170bbc5c42308486c55c726637541dc58",
+    "json_output": "evidence/typed-ford-xfy-profile/batch.json",
+    "json_sha256": "eff20482dab2aab4a4eed0ed436f44bb097557c7033aabc84a2417eb1c6881fc",
+    "evidence": "evidence/ford-xfy-profile.asm",
+    "assembly_corrections": [
+      "Preserve byte widths, packet reads, dispatcher payload offsets, callback effects, uint32 tick wrap and two separate tick queries; explicitly reconstruct completely initialized one-, four- and eleven-byte wire payloads."
+    ]
+  },
+  {
+    "addr": "0x1a5888",
+    "name": "CCanFordMondeoXfy::DealTrackCtrl",
+    "symbols": [
+      "_ZN17CCanFordMondeoXfy13DealTrackCtrlEPh"
+    ],
+    "dependencies": {
+      "_ZN4CCan15HandleKeyDirectEi": {
+        "addr": "0xc500c",
+        "name": "CCan::HandleKeyDirect(int)",
+        "symbol": "_ZN4CCan15HandleKeyDirectEi",
+        "types": [
+          "void*",
+          "int"
+        ],
+        "return": "unsigned int",
+        "member": true,
+        "inferred_kuna_return": "unsigned int"
+      }
+    },
+    "types": [
+      "void*",
+      "unsigned char*"
+    ],
+    "return": "void",
+    "source": "abi/ford_xfy_profile.cpp",
+    "output": "evidence/typed-ford-xfy-profile/1a5888.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-ford-xfy-profile/batch.assertions",
+    "assertions_sha256": "aebcde63fed27b5b647a9a4dfb0a3fe79d163c1afc28d4065426d44a95aab24e",
+    "output_sha256": "15c559d99acccd1e6b3637c2a29a4e28f0d741ada76ed6e72df25487b7417ea8",
+    "json_output": "evidence/typed-ford-xfy-profile/batch.json",
+    "json_sha256": "eff20482dab2aab4a4eed0ed436f44bb097557c7033aabc84a2417eb1c6881fc",
+    "evidence": "evidence/ford-xfy-profile.asm",
+    "assembly_corrections": [
+      "Preserve byte widths, packet reads, dispatcher payload offsets, callback effects, uint32 tick wrap and two separate tick queries; explicitly reconstruct completely initialized one-, four- and eleven-byte wire payloads."
+    ]
+  },
+  {
+    "addr": "0x1a5ace",
+    "name": "CCanFordMondeoXfy::HandleCanCmd",
+    "symbols": [
+      "_ZN17CCanFordMondeoXfy12HandleCanCmdEPh"
+    ],
+    "dependencies": {
+      "_ZN17CCanFordMondeoXfy12DealBaseInfoEPh": {
+        "addr": "0x1a57c0",
+        "name": "CCanFordMondeoXfy::DealBaseInfo(unsigned char*)",
+        "symbol": "_ZN17CCanFordMondeoXfy12DealBaseInfoEPh",
+        "types": [
+          "void*",
+          "unsigned char*"
+        ],
+        "return": "void",
+        "member": true,
+        "inferred_kuna_return": "void"
+      },
+      "_ZN17CCanFordMondeoXfy12DealModeCtrlEPh": {
+        "addr": "0x1a585c",
+        "name": "CCanFordMondeoXfy::DealModeCtrl(unsigned char*)",
+        "symbol": "_ZN17CCanFordMondeoXfy12DealModeCtrlEPh",
+        "types": [
+          "void*",
+          "unsigned char*"
+        ],
+        "return": "void",
+        "member": true,
+        "inferred_kuna_return": "void"
+      },
+      "_ZN17CCanFordMondeoXfy12DealTuneCtrlEPh": {
+        "addr": "0x1a5820",
+        "name": "CCanFordMondeoXfy::DealTuneCtrl(unsigned char*)",
+        "symbol": "_ZN17CCanFordMondeoXfy12DealTuneCtrlEPh",
+        "types": [
+          "void*",
+          "unsigned char*"
+        ],
+        "return": "void",
+        "member": true,
+        "inferred_kuna_return": "void"
+      },
+      "_ZN17CCanFordMondeoXfy13DealTrackCtrlEPh": {
+        "addr": "0x1a5888",
+        "name": "CCanFordMondeoXfy::DealTrackCtrl(unsigned char*)",
+        "symbol": "_ZN17CCanFordMondeoXfy13DealTrackCtrlEPh",
+        "types": [
+          "void*",
+          "unsigned char*"
+        ],
+        "return": "void",
+        "member": true,
+        "inferred_kuna_return": "void"
+      },
+      "_ZN17CCanFordMondeoXfy6DealACEPh": {
+        "addr": "0x1a5920",
+        "name": "CCanFordMondeoXfy::DealAC(unsigned char*)",
+        "symbol": "_ZN17CCanFordMondeoXfy6DealACEPh",
+        "types": [
+          "void*",
+          "unsigned char*"
+        ],
+        "return": "void",
+        "member": true,
+        "inferred_kuna_return": "void"
+      },
+      "_ZN17CCanFordMondeoXfy7DealVerEPh": {
+        "addr": "0x1a5a80",
+        "name": "CCanFordMondeoXfy::DealVer(unsigned char*)",
+        "symbol": "_ZN17CCanFordMondeoXfy7DealVerEPh",
+        "types": [
+          "void*",
+          "unsigned char*"
+        ],
+        "return": "void",
+        "member": true,
+        "inferred_kuna_return": "void"
+      },
+      "_ZN17CCanFordMondeoXfy9DealSWKeyEhh": {
+        "addr": "0x1a5748",
+        "name": "CCanFordMondeoXfy::DealSWKey(unsigned char, unsigned char)",
+        "symbol": "_ZN17CCanFordMondeoXfy9DealSWKeyEhh",
+        "types": [
+          "void*",
+          "unsigned char",
+          "unsigned char"
+        ],
+        "return": "void",
+        "member": true,
+        "inferred_kuna_return": "void"
+      }
+    },
+    "types": [
+      "void*",
+      "unsigned char*"
+    ],
+    "return": "void",
+    "source": "abi/ford_xfy_profile.cpp",
+    "output": "evidence/typed-ford-xfy-profile/1a5ace.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-ford-xfy-profile/batch.assertions",
+    "assertions_sha256": "aebcde63fed27b5b647a9a4dfb0a3fe79d163c1afc28d4065426d44a95aab24e",
+    "output_sha256": "6c052386cb024f7a0a595b1453a42c045da6e97d3744dd0fc3d75b153fbc0e99",
+    "json_output": "evidence/typed-ford-xfy-profile/batch.json",
+    "json_sha256": "eff20482dab2aab4a4eed0ed436f44bb097557c7033aabc84a2417eb1c6881fc",
+    "evidence": "evidence/ford-xfy-profile.asm",
+    "assembly_corrections": [
+      "Preserve byte widths, packet reads, dispatcher payload offsets, callback effects, uint32 tick wrap and two separate tick queries; explicitly reconstruct completely initialized one-, four- and eleven-byte wire payloads."
+    ]
+  },
+  {
+    "addr": "0x1a5f52",
+    "name": "CCanFordMondeoXfy::DealBtSta",
+    "symbols": [
+      "_ZN17CCanFordMondeoXfy9DealBtStaEv"
+    ],
+    "dependencies": {
+      "_Z12GetTickCountv": {
+        "addr": "0xc8034",
+        "name": "GetTickCount()",
+        "symbol": "_Z12GetTickCountv",
+        "types": [],
+        "return": "unsigned long long",
+        "member": false,
+        "inferred_kuna_return": "int4"
+      },
+      "_ZN4CCan9GetBtInfoEv": {
+        "addr": "0xc4f9c",
+        "name": "CCan::GetBtInfo()",
+        "symbol": "_ZN4CCan9GetBtInfoEv",
+        "types": [
+          "void*"
+        ],
+        "return": "unsigned int",
+        "member": true,
+        "inferred_kuna_return": "unsigned int"
+      }
+    },
+    "types": [
+      "void*"
+    ],
+    "return": "void",
+    "source": "abi/ford_xfy_profile.cpp",
+    "output": "evidence/typed-ford-xfy-profile/1a5f52.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-ford-xfy-profile/batch.assertions",
+    "assertions_sha256": "aebcde63fed27b5b647a9a4dfb0a3fe79d163c1afc28d4065426d44a95aab24e",
+    "output_sha256": "11551523a050917601f6bd3060962b8f9a46d065a6a6e696a8972edf7f99d10f",
+    "json_output": "evidence/typed-ford-xfy-profile/batch.json",
+    "json_sha256": "eff20482dab2aab4a4eed0ed436f44bb097557c7033aabc84a2417eb1c6881fc",
+    "evidence": "evidence/ford-xfy-profile.asm",
+    "assembly_corrections": [
+      "Preserve byte widths, packet reads, dispatcher payload offsets, callback effects, uint32 tick wrap and two separate tick queries; explicitly reconstruct completely initialized one-, four- and eleven-byte wire payloads."
+    ]
+  },
+  {
+    "addr": "0x1a5fa8",
+    "name": "CCanFordMondeoXfy::DealRadioList",
+    "symbols": [
+      "_ZN17CCanFordMondeoXfy13DealRadioListEv"
+    ],
+    "dependencies": {
+      "_Z12GetTickCountv": {
+        "addr": "0xc8034",
+        "name": "GetTickCount()",
+        "symbol": "_Z12GetTickCountv",
+        "types": [],
+        "return": "unsigned long long",
+        "member": false,
+        "inferred_kuna_return": "int4"
+      },
+      "_Z13Can_GetUIModev": {
+        "addr": "0xc8b08",
+        "name": "Can_GetUIMode()",
+        "symbol": "_Z13Can_GetUIModev",
+        "types": [],
+        "return": "unsigned int",
+        "member": false,
+        "inferred_kuna_return": "unsigned int"
+      },
+      "_ZN4CCan12GetRadioInfoEv": {
+        "addr": "0xc4fb4",
+        "name": "CCan::GetRadioInfo()",
+        "symbol": "_ZN4CCan12GetRadioInfoEv",
+        "types": [
+          "void*"
+        ],
+        "return": "unsigned int",
+        "member": true,
+        "inferred_kuna_return": "void"
+      }
+    },
+    "types": [
+      "void*"
+    ],
+    "return": "void",
+    "source": "abi/ford_xfy_profile.cpp",
+    "output": "evidence/typed-ford-xfy-profile/1a5fa8.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-ford-xfy-profile/batch.assertions",
+    "assertions_sha256": "aebcde63fed27b5b647a9a4dfb0a3fe79d163c1afc28d4065426d44a95aab24e",
+    "output_sha256": "ceefb7d3c72ad8a2c3d3341250cf312c213a9602f14bbb42907aa3d1f3e41047",
+    "json_output": "evidence/typed-ford-xfy-profile/batch.json",
+    "json_sha256": "eff20482dab2aab4a4eed0ed436f44bb097557c7033aabc84a2417eb1c6881fc",
+    "evidence": "evidence/ford-xfy-profile.asm",
+    "assembly_corrections": [
+      "Preserve byte widths, packet reads, dispatcher payload offsets, callback effects, uint32 tick wrap and two separate tick queries; explicitly reconstruct completely initialized one-, four- and eleven-byte wire payloads."
+    ]
+  },
+  {
+    "addr": "0x1a607a",
+    "name": "CCanFordMondeoXfy::AcKey",
+    "symbols": [
+      "_ZN17CCanFordMondeoXfy5AcKeyEh"
+    ],
+    "dependencies": {},
+    "types": [
+      "void*",
+      "unsigned char"
+    ],
+    "return": "void",
+    "source": "abi/ford_xfy_profile.cpp",
+    "output": "evidence/typed-ford-xfy-profile/1a607a.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-ford-xfy-profile/batch.assertions",
+    "assertions_sha256": "aebcde63fed27b5b647a9a4dfb0a3fe79d163c1afc28d4065426d44a95aab24e",
+    "output_sha256": "85cdfa1773031de866cba4d0c61c9f02bb93f14109982764fc907826fba7d2e2",
+    "json_output": "evidence/typed-ford-xfy-profile/batch.json",
+    "json_sha256": "eff20482dab2aab4a4eed0ed436f44bb097557c7033aabc84a2417eb1c6881fc",
+    "evidence": "evidence/ford-xfy-profile.asm",
+    "assembly_corrections": [
+      "Preserve byte widths, packet reads, dispatcher payload offsets, callback effects, uint32 tick wrap and two separate tick queries; explicitly reconstruct completely initialized one-, four- and eleven-byte wire payloads."
+    ]
+  },
+  {
+    "addr": "0x1a6916",
+    "name": "CCanFordEdgeXfy::AcKey",
+    "symbols": [
+      "_ZN15CCanFordEdgeXfy5AcKeyEh"
+    ],
+    "dependencies": {},
+    "types": [
+      "void*",
+      "unsigned char"
+    ],
+    "return": "void",
+    "source": "abi/ford_xfy_profile.cpp",
+    "output": "evidence/typed-ford-xfy-profile/1a6916.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-ford-xfy-profile/batch.assertions",
+    "assertions_sha256": "aebcde63fed27b5b647a9a4dfb0a3fe79d163c1afc28d4065426d44a95aab24e",
+    "output_sha256": "d9c2b97bff843f193b6ee7ea32408f9fa12418845c257ad1a88340d45b71f067",
+    "json_output": "evidence/typed-ford-xfy-profile/batch.json",
+    "json_sha256": "eff20482dab2aab4a4eed0ed436f44bb097557c7033aabc84a2417eb1c6881fc",
+    "evidence": "evidence/ford-xfy-profile.asm",
+    "assembly_corrections": [
+      "Preserve byte widths, packet reads, dispatcher payload offsets, callback effects, uint32 tick wrap and two separate tick queries; explicitly reconstruct completely initialized one-, four- and eleven-byte wire payloads."
+    ]
+  }
+]

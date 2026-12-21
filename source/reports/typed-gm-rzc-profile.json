@@ -1,0 +1,563 @@
+[
+  {
+    "addr": "0x197f90",
+    "name": "CCanGM_Rzc::DealInfoRzcUser",
+    "symbols": [
+      "_ZN10CCanGM_Rzc15DealInfoRzcUserEv"
+    ],
+    "dependencies": {},
+    "types": [
+      "void*"
+    ],
+    "return": "void",
+    "source": "abi/gm_rzc_profile.cpp",
+    "output": "evidence/typed-gm-rzc-profile/197f90.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-gm-rzc-profile/batch.assertions",
+    "assertions_sha256": "61169339d2f81522d3cac7f5aa26c693593a5be1c7fb3461cfdfe299573fd5e9",
+    "output_sha256": "c27ba056170f7ae90bfcea0d039e9f1e498cd3ed82e0279fda351bcf44bc462a",
+    "json_output": "evidence/typed-gm-rzc-profile/batch.json",
+    "json_sha256": "a39cd9c8e7fbbc4f3ff612d14ba92c04958803ea6e0d3e35a63cf69fb17b7cc9"
+  },
+  {
+    "addr": "0x197fb4",
+    "name": "CCanGM_Rzc::DealInfoRzc",
+    "symbols": [
+      "_ZN10CCanGM_Rzc11DealInfoRzcEPh"
+    ],
+    "dependencies": {},
+    "types": [
+      "void*",
+      "unsigned char*"
+    ],
+    "return": "void",
+    "source": "abi/gm_rzc_profile.cpp",
+    "output": "evidence/typed-gm-rzc-profile/197fb4.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-gm-rzc-profile/batch.assertions",
+    "assertions_sha256": "61169339d2f81522d3cac7f5aa26c693593a5be1c7fb3461cfdfe299573fd5e9",
+    "output_sha256": "7d998484c55b9df2b12c597d8f04afe71e5a8195cf49bdca8bcb8363f48710e2",
+    "json_output": "evidence/typed-gm-rzc-profile/batch.json",
+    "json_sha256": "a39cd9c8e7fbbc4f3ff612d14ba92c04958803ea6e0d3e35a63cf69fb17b7cc9"
+  },
+  {
+    "addr": "0x198008",
+    "name": "CCanGM_Rzc::DealTelMuteKey",
+    "symbols": [
+      "_ZN10CCanGM_Rzc14DealTelMuteKeyEv"
+    ],
+    "dependencies": {
+      "_ZN4CCan15HandleKeyDirectEi": {
+        "addr": "0xc500c",
+        "name": "CCan::HandleKeyDirect(int)",
+        "symbol": "_ZN4CCan15HandleKeyDirectEi",
+        "types": [
+          "void*",
+          "int"
+        ],
+        "return": "unsigned int",
+        "member": true,
+        "inferred_kuna_return": "unsigned int"
+      },
+      "_ZN4CCan9GetBtInfoEv": {
+        "addr": "0xc4f9c",
+        "name": "CCan::GetBtInfo()",
+        "symbol": "_ZN4CCan9GetBtInfoEv",
+        "types": [
+          "void*"
+        ],
+        "return": "unsigned int",
+        "member": true,
+        "inferred_kuna_return": "unsigned int"
+      }
+    },
+    "types": [
+      "void*"
+    ],
+    "return": "void",
+    "source": "abi/gm_rzc_profile.cpp",
+    "output": "evidence/typed-gm-rzc-profile/198008.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-gm-rzc-profile/batch.assertions",
+    "assertions_sha256": "61169339d2f81522d3cac7f5aa26c693593a5be1c7fb3461cfdfe299573fd5e9",
+    "output_sha256": "af63b01d902cd9bde9770cb2c1adc38564df09d5d5ff53bd3520067167f5014a",
+    "json_output": "evidence/typed-gm-rzc-profile/batch.json",
+    "json_sha256": "a39cd9c8e7fbbc4f3ff612d14ba92c04958803ea6e0d3e35a63cf69fb17b7cc9"
+  },
+  {
+    "addr": "0x1988b4",
+    "name": "CCanGM_Rzc::DealAirInfo2",
+    "symbols": [
+      "_ZN10CCanGM_Rzc12DealAirInfo2EPh"
+    ],
+    "dependencies": {
+      "_ZN4CCan8HandleACEv": {
+        "addr": "0xc5550",
+        "name": "CCan::HandleAC()",
+        "symbol": "_ZN4CCan8HandleACEv",
+        "types": [
+          "void*"
+        ],
+        "return": "unsigned int",
+        "member": true,
+        "inferred_kuna_return": "unsigned int"
+      }
+    },
+    "types": [
+      "void*",
+      "unsigned char*"
+    ],
+    "return": "void",
+    "source": "abi/gm_rzc_profile.cpp",
+    "output": "evidence/typed-gm-rzc-profile/1988b4.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-gm-rzc-profile/batch.assertions",
+    "assertions_sha256": "61169339d2f81522d3cac7f5aa26c693593a5be1c7fb3461cfdfe299573fd5e9",
+    "output_sha256": "2e7492d64875c51cf9315404167a9234084f09f7d76a7750685ca5cd2006d3cd",
+    "json_output": "evidence/typed-gm-rzc-profile/batch.json",
+    "json_sha256": "a39cd9c8e7fbbc4f3ff612d14ba92c04958803ea6e0d3e35a63cf69fb17b7cc9"
+  },
+  {
+    "addr": "0x1988de",
+    "name": "CCanGM_Rzc::DealCarInfo3",
+    "symbols": [
+      "_ZN10CCanGM_Rzc12DealCarInfo3EPh"
+    ],
+    "dependencies": {},
+    "types": [
+      "void*",
+      "unsigned char*"
+    ],
+    "return": "void",
+    "source": "abi/gm_rzc_profile.cpp",
+    "output": "evidence/typed-gm-rzc-profile/1988de.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-gm-rzc-profile/batch.assertions",
+    "assertions_sha256": "61169339d2f81522d3cac7f5aa26c693593a5be1c7fb3461cfdfe299573fd5e9",
+    "output_sha256": "bd484de8579386b246168cfe9d3981071cb7c1e1f324f69c144cf2fd92368c08",
+    "json_output": "evidence/typed-gm-rzc-profile/batch.json",
+    "json_sha256": "a39cd9c8e7fbbc4f3ff612d14ba92c04958803ea6e0d3e35a63cf69fb17b7cc9"
+  },
+  {
+    "addr": "0x1989c0",
+    "name": "CCanGM_Rzc::DealCarCdDevicInfo",
+    "symbols": [
+      "_ZN10CCanGM_Rzc18DealCarCdDevicInfoEPh"
+    ],
+    "dependencies": {},
+    "types": [
+      "void*",
+      "unsigned char*"
+    ],
+    "return": "void",
+    "source": "abi/gm_rzc_profile.cpp",
+    "output": "evidence/typed-gm-rzc-profile/1989c0.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-gm-rzc-profile/batch.assertions",
+    "assertions_sha256": "61169339d2f81522d3cac7f5aa26c693593a5be1c7fb3461cfdfe299573fd5e9",
+    "output_sha256": "270d8caf8bb865d5b53d9dd4070bb466bbb366765ef80ccbc9ae5a2fd4440eb5",
+    "json_output": "evidence/typed-gm-rzc-profile/batch.json",
+    "json_sha256": "a39cd9c8e7fbbc4f3ff612d14ba92c04958803ea6e0d3e35a63cf69fb17b7cc9"
+  },
+  {
+    "addr": "0x198a1c",
+    "name": "CCanGM_Rzc::DealAuxMute",
+    "symbols": [
+      "_ZN10CCanGM_Rzc11DealAuxMuteEPh"
+    ],
+    "dependencies": {
+      "_Z17Can_ExdPopMuteClrv": {
+        "addr": "0xc8ba4",
+        "name": "Can_ExdPopMuteClr()",
+        "symbol": "_Z17Can_ExdPopMuteClrv",
+        "types": [],
+        "return": "unsigned int",
+        "member": false,
+        "inferred_kuna_return": "unsigned int"
+      },
+      "_Z17Can_ExdPopMuteSetv": {
+        "addr": "0xc8bb0",
+        "name": "Can_ExdPopMuteSet()",
+        "symbol": "_Z17Can_ExdPopMuteSetv",
+        "types": [],
+        "return": "unsigned int",
+        "member": false,
+        "inferred_kuna_return": "unsigned int"
+      },
+      "_ZNK4CCan13GetCanSubTypeEv": {
+        "addr": "0xc48ca",
+        "name": "CCan::GetCanSubType() const",
+        "symbol": "_ZNK4CCan13GetCanSubTypeEv",
+        "types": [
+          "void*"
+        ],
+        "return": "unsigned int",
+        "member": true,
+        "inferred_kuna_return": "unsigned int"
+      }
+    },
+    "types": [
+      "void*",
+      "unsigned char*"
+    ],
+    "return": "void",
+    "source": "abi/gm_rzc_profile.cpp",
+    "output": "evidence/typed-gm-rzc-profile/198a1c.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-gm-rzc-profile/batch.assertions",
+    "assertions_sha256": "61169339d2f81522d3cac7f5aa26c693593a5be1c7fb3461cfdfe299573fd5e9",
+    "output_sha256": "ea935958dac0d887f9e1f86b473db41b0e2ff11d53ed3ea578a2fd075476094d",
+    "json_output": "evidence/typed-gm-rzc-profile/batch.json",
+    "json_sha256": "a39cd9c8e7fbbc4f3ff612d14ba92c04958803ea6e0d3e35a63cf69fb17b7cc9"
+  },
+  {
+    "addr": "0x198ad8",
+    "name": "CCanGM_Rzc::DealOnStarPhone",
+    "symbols": [
+      "_ZN10CCanGM_Rzc15DealOnStarPhoneEPh"
+    ],
+    "dependencies": {},
+    "types": [
+      "void*",
+      "unsigned char*"
+    ],
+    "return": "void",
+    "source": "abi/gm_rzc_profile.cpp",
+    "output": "evidence/typed-gm-rzc-profile/198ad8.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-gm-rzc-profile/batch.assertions",
+    "assertions_sha256": "61169339d2f81522d3cac7f5aa26c693593a5be1c7fb3461cfdfe299573fd5e9",
+    "output_sha256": "b69d80041b672ff7be854a9f0adbfe1f2d4771104359684035386ecb24807f2b",
+    "json_output": "evidence/typed-gm-rzc-profile/batch.json",
+    "json_sha256": "a39cd9c8e7fbbc4f3ff612d14ba92c04958803ea6e0d3e35a63cf69fb17b7cc9"
+  },
+  {
+    "addr": "0x198b7c",
+    "name": "CCanGM_Rzc::DealOnStarSta",
+    "symbols": [
+      "_ZN10CCanGM_Rzc13DealOnStarStaEPh"
+    ],
+    "dependencies": {},
+    "types": [
+      "void*",
+      "unsigned char*"
+    ],
+    "return": "void",
+    "source": "abi/gm_rzc_profile.cpp",
+    "output": "evidence/typed-gm-rzc-profile/198b7c.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-gm-rzc-profile/batch.assertions",
+    "assertions_sha256": "61169339d2f81522d3cac7f5aa26c693593a5be1c7fb3461cfdfe299573fd5e9",
+    "output_sha256": "4ed795ffbf677b04c45a7550211204ef02370c9a948ede60ff7bb4bfd2839aa6",
+    "json_output": "evidence/typed-gm-rzc-profile/batch.json",
+    "json_sha256": "a39cd9c8e7fbbc4f3ff612d14ba92c04958803ea6e0d3e35a63cf69fb17b7cc9"
+  },
+  {
+    "addr": "0x198d62",
+    "name": "CCanGM_Rzc::DealSpeed",
+    "symbols": [
+      "_ZN10CCanGM_Rzc9DealSpeedEPh"
+    ],
+    "dependencies": {
+      "_ZN10CCanHanler10GetFsCanTpEv": {
+        "addr": "0xc7e16",
+        "name": "CCanHanler::GetFsCanTp()",
+        "symbol": "_ZN10CCanHanler10GetFsCanTpEv",
+        "types": [],
+        "return": "unsigned int",
+        "member": false,
+        "inferred_kuna_return": "void"
+      }
+    },
+    "types": [
+      "void*",
+      "unsigned char*"
+    ],
+    "return": "void",
+    "source": "abi/gm_rzc_profile.cpp",
+    "output": "evidence/typed-gm-rzc-profile/198d62.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-gm-rzc-profile/batch.assertions",
+    "assertions_sha256": "61169339d2f81522d3cac7f5aa26c693593a5be1c7fb3461cfdfe299573fd5e9",
+    "output_sha256": "6ed309489b33db21422d502827939f39108f56fd01a0e834dff05f8e51faae3a",
+    "json_output": "evidence/typed-gm-rzc-profile/batch.json",
+    "json_sha256": "a39cd9c8e7fbbc4f3ff612d14ba92c04958803ea6e0d3e35a63cf69fb17b7cc9"
+  },
+  {
+    "addr": "0x198dc0",
+    "name": "CCanGM_Rzc::DealAutoPark",
+    "symbols": [
+      "_ZN10CCanGM_Rzc12DealAutoParkEPh"
+    ],
+    "dependencies": {
+      "_ZN4CCan7GotoWinEi": {
+        "addr": "0xc48d0",
+        "name": "CCan::GotoWin(int)",
+        "symbol": "_ZN4CCan7GotoWinEi",
+        "types": [
+          "void*",
+          "int"
+        ],
+        "return": "unsigned int",
+        "member": true,
+        "inferred_kuna_return": "unsigned int"
+      }
+    },
+    "types": [
+      "void*",
+      "unsigned char*"
+    ],
+    "return": "void",
+    "source": "abi/gm_rzc_profile.cpp",
+    "output": "evidence/typed-gm-rzc-profile/198dc0.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-gm-rzc-profile/batch.assertions",
+    "assertions_sha256": "61169339d2f81522d3cac7f5aa26c693593a5be1c7fb3461cfdfe299573fd5e9",
+    "output_sha256": "533bbebe1f758003f81b23db5fca991afe05485c9f57175e26779fe40a595213",
+    "json_output": "evidence/typed-gm-rzc-profile/batch.json",
+    "json_sha256": "a39cd9c8e7fbbc4f3ff612d14ba92c04958803ea6e0d3e35a63cf69fb17b7cc9"
+  },
+  {
+    "addr": "0x198e14",
+    "name": "CCanGM_Rzc::DealGpsRoad",
+    "symbols": [
+      "_ZN10CCanGM_Rzc11DealGpsRoadEPh"
+    ],
+    "dependencies": {},
+    "types": [
+      "void*",
+      "unsigned char*"
+    ],
+    "return": "void",
+    "source": "abi/gm_rzc_profile.cpp",
+    "output": "evidence/typed-gm-rzc-profile/198e14.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-gm-rzc-profile/batch.assertions",
+    "assertions_sha256": "61169339d2f81522d3cac7f5aa26c693593a5be1c7fb3461cfdfe299573fd5e9",
+    "output_sha256": "2612d138385942de950d6b2d542853bae9dd17ae7efad898b299916755af5bec",
+    "json_output": "evidence/typed-gm-rzc-profile/batch.json",
+    "json_sha256": "a39cd9c8e7fbbc4f3ff612d14ba92c04958803ea6e0d3e35a63cf69fb17b7cc9"
+  },
+  {
+    "addr": "0x198e8a",
+    "name": "CCanGM_Rzc::DealSelfAdapter",
+    "symbols": [
+      "_ZN10CCanGM_Rzc15DealSelfAdapterEPh"
+    ],
+    "dependencies": {},
+    "types": [
+      "void*",
+      "unsigned char*"
+    ],
+    "return": "void",
+    "source": "abi/gm_rzc_profile.cpp",
+    "output": "evidence/typed-gm-rzc-profile/198e8a.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-gm-rzc-profile/batch.assertions",
+    "assertions_sha256": "61169339d2f81522d3cac7f5aa26c693593a5be1c7fb3461cfdfe299573fd5e9",
+    "output_sha256": "c88706b567f9c66505292389850907c8f6c2a65e69ef330584428d13803c8745",
+    "json_output": "evidence/typed-gm-rzc-profile/batch.json",
+    "json_sha256": "a39cd9c8e7fbbc4f3ff612d14ba92c04958803ea6e0d3e35a63cf69fb17b7cc9"
+  },
+  {
+    "addr": "0x19921e",
+    "name": "CCanGM_Rzc::DealCarInfo2",
+    "symbols": [
+      "_ZN10CCanGM_Rzc12DealCarInfo2EPh"
+    ],
+    "dependencies": {
+      "_ZN10CCanHanler10GetFsCanTpEv": {
+        "addr": "0xc7e16",
+        "name": "CCanHanler::GetFsCanTp()",
+        "symbol": "_ZN10CCanHanler10GetFsCanTpEv",
+        "types": [],
+        "return": "unsigned int",
+        "member": false,
+        "inferred_kuna_return": "void"
+      }
+    },
+    "types": [
+      "void*",
+      "unsigned char*"
+    ],
+    "return": "void",
+    "source": "abi/gm_rzc_profile.cpp",
+    "output": "evidence/typed-gm-rzc-profile/19921e.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-gm-rzc-profile/batch.assertions",
+    "assertions_sha256": "61169339d2f81522d3cac7f5aa26c693593a5be1c7fb3461cfdfe299573fd5e9",
+    "output_sha256": "923e598948eefedb3bb535e26e5531c8a01ab4604e373747bb1d368b45ffe46c",
+    "json_output": "evidence/typed-gm-rzc-profile/batch.json",
+    "json_sha256": "a39cd9c8e7fbbc4f3ff612d14ba92c04958803ea6e0d3e35a63cf69fb17b7cc9"
+  },
+  {
+    "addr": "0x19924e",
+    "name": "CCanGM_Rzc::DealOnStarWifiPoint",
+    "symbols": [
+      "_ZN10CCanGM_Rzc19DealOnStarWifiPointEPh"
+    ],
+    "dependencies": {},
+    "types": [
+      "void*",
+      "unsigned char*"
+    ],
+    "return": "void",
+    "source": "abi/gm_rzc_profile.cpp",
+    "output": "evidence/typed-gm-rzc-profile/19924e.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-gm-rzc-profile/batch.assertions",
+    "assertions_sha256": "61169339d2f81522d3cac7f5aa26c693593a5be1c7fb3461cfdfe299573fd5e9",
+    "output_sha256": "07311fd254222ac2ce010001a0f57e196c627c4d8dbba7562f041118fd555095",
+    "json_output": "evidence/typed-gm-rzc-profile/batch.json",
+    "json_sha256": "a39cd9c8e7fbbc4f3ff612d14ba92c04958803ea6e0d3e35a63cf69fb17b7cc9"
+  },
+  {
+    "addr": "0x19926e",
+    "name": "CCanGM_Rzc::DealOnStarWifiPassWord",
+    "symbols": [
+      "_ZN10CCanGM_Rzc22DealOnStarWifiPassWordEPh"
+    ],
+    "dependencies": {},
+    "types": [
+      "void*",
+      "unsigned char*"
+    ],
+    "return": "void",
+    "source": "abi/gm_rzc_profile.cpp",
+    "output": "evidence/typed-gm-rzc-profile/19926e.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-gm-rzc-profile/batch.assertions",
+    "assertions_sha256": "61169339d2f81522d3cac7f5aa26c693593a5be1c7fb3461cfdfe299573fd5e9",
+    "output_sha256": "a3602ababcfc0cf4db19b21650fd19cdafa6cc06112ce404afd95446dc0e167d",
+    "json_output": "evidence/typed-gm-rzc-profile/batch.json",
+    "json_sha256": "a39cd9c8e7fbbc4f3ff612d14ba92c04958803ea6e0d3e35a63cf69fb17b7cc9"
+  },
+  {
+    "addr": "0x199aac",
+    "name": "CCanGM_Rzc::DealSwKey",
+    "symbols": [
+      "_ZN10CCanGM_Rzc9DealSwKeyEv"
+    ],
+    "dependencies": {
+      "_ZN10CCanGM_Rzc7CarCtrlEhh": {
+        "addr": "0x199a9a",
+        "name": "CCanGM_Rzc::CarCtrl(unsigned char, unsigned char)",
+        "symbol": "_ZN10CCanGM_Rzc7CarCtrlEhh",
+        "types": [
+          "void*",
+          "unsigned char",
+          "unsigned char"
+        ],
+        "return": "void",
+        "member": true,
+        "inferred_kuna_return": "void"
+      },
+      "_ZNK4CCan13GetCanSubTypeEv": {
+        "addr": "0xc48ca",
+        "name": "CCan::GetCanSubType() const",
+        "symbol": "_ZNK4CCan13GetCanSubTypeEv",
+        "types": [
+          "void*"
+        ],
+        "return": "unsigned int",
+        "member": true,
+        "inferred_kuna_return": "unsigned int"
+      }
+    },
+    "types": [
+      "void*"
+    ],
+    "return": "void",
+    "source": "abi/gm_rzc_profile.cpp",
+    "output": "evidence/typed-gm-rzc-profile/199aac.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-gm-rzc-profile/batch.assertions",
+    "assertions_sha256": "61169339d2f81522d3cac7f5aa26c693593a5be1c7fb3461cfdfe299573fd5e9",
+    "output_sha256": "76c3e1d8dc6ef6b346fda93f364491c752ce8126bbd62db503d0264da15dbb0e",
+    "json_output": "evidence/typed-gm-rzc-profile/batch.json",
+    "json_sha256": "a39cd9c8e7fbbc4f3ff612d14ba92c04958803ea6e0d3e35a63cf69fb17b7cc9"
+  },
+  {
+    "addr": "0x199acc",
+    "name": "CCanGM_Rzc::RearRadarCtrl",
+    "symbols": [
+      "_ZN10CCanGM_Rzc13RearRadarCtrlEh"
+    ],
+    "dependencies": {},
+    "types": [
+      "void*",
+      "unsigned char"
+    ],
+    "return": "void",
+    "source": "abi/gm_rzc_profile.cpp",
+    "output": "evidence/typed-gm-rzc-profile/199acc.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-gm-rzc-profile/batch.assertions",
+    "assertions_sha256": "61169339d2f81522d3cac7f5aa26c693593a5be1c7fb3461cfdfe299573fd5e9",
+    "output_sha256": "a78d14fa06bccb8bb482132ffdad591eaa0b496f3664c06e8953ba2feabbe79e",
+    "json_output": "evidence/typed-gm-rzc-profile/batch.json",
+    "json_sha256": "a39cd9c8e7fbbc4f3ff612d14ba92c04958803ea6e0d3e35a63cf69fb17b7cc9"
+  },
+  {
+    "addr": "0x199aea",
+    "name": "CCanGM_Rzc::OnStarDial",
+    "symbols": [
+      "_ZN10CCanGM_Rzc10OnStarDialEPKc"
+    ],
+    "dependencies": {},
+    "types": [
+      "void*",
+      "char const*"
+    ],
+    "return": "void",
+    "source": "abi/gm_rzc_profile.cpp",
+    "output": "evidence/typed-gm-rzc-profile/199aea.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-gm-rzc-profile/batch.assertions",
+    "assertions_sha256": "61169339d2f81522d3cac7f5aa26c693593a5be1c7fb3461cfdfe299573fd5e9",
+    "output_sha256": "26fd43dce5a8839fc142bc4441190975b6f55fba5100babab8897d817811b7df",
+    "json_output": "evidence/typed-gm-rzc-profile/batch.json",
+    "json_sha256": "a39cd9c8e7fbbc4f3ff612d14ba92c04958803ea6e0d3e35a63cf69fb17b7cc9"
+  },
+  {
+    "addr": "0x199d24",
+    "name": "CCanGM_Rzc::SetOnStarCallBack",
+    "symbols": [
+      "_ZN10CCanGM_Rzc17SetOnStarCallBackEPFimE"
+    ],
+    "dependencies": {},
+    "types": [
+      "void*",
+      "unsigned int"
+    ],
+    "return": "void",
+    "source": "abi/gm_rzc_profile.cpp",
+    "output": "evidence/typed-gm-rzc-profile/199d24.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-gm-rzc-profile/batch.assertions",
+    "assertions_sha256": "61169339d2f81522d3cac7f5aa26c693593a5be1c7fb3461cfdfe299573fd5e9",
+    "output_sha256": "35ecab74fd7ffd596e1c9240ee066c829d47bd96a1b27c19d117b85b4766128a",
+    "json_output": "evidence/typed-gm-rzc-profile/batch.json",
+    "json_sha256": "a39cd9c8e7fbbc4f3ff612d14ba92c04958803ea6e0d3e35a63cf69fb17b7cc9"
+  }
+]

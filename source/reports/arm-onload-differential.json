@@ -1,0 +1,22 @@
+{
+  "functions": 1,
+  "comparisons": 6,
+  "registry_entries": 2091,
+  "returncode": 0,
+  "stdout": "PASS: JNI_OnLoad branches and all 2091 native registration entries match original ARM\n",
+  "stderr": "",
+  "scope": "Original ARM JNI_OnLoad versus source with same JNI VM/environment doubles. Covers GetEnv failure/null env, missing class, negative/zero/positive RegisterNatives. Compares call order, arguments, logging formats, returns and every method name/signature/relocated target; does not execute registered methods.",
+  "source_sha256": {
+    "../libcan59.so": "2b2b7f57833299ce909706a4e23549bcfe0f1d106ef3204243a0fc4098e45a84",
+    "../reverse-engineering/recovered/index.json": "7852b78f9e76af7d9d7b2dcdf6b82eb92a8d782e9da8106342f30c7caeda02ac",
+    "../reverse-engineering/scripts/inventory.py": "3e0d6f0f5af8b921d15ee902aed0e13ceb7c4ff3965ee3f6407729552b6c0240",
+    "abi/jni_onload.cpp": "49fce91fe20678f31c925695be8b98ef65802c967cfc8313bd7ae1e43adb5575",
+    "abi/jni_registry.cpp": "e8ebfc07abef4bf4ce605bae918397644767fb8ae54af83a616d80742e5d4fe5",
+    "include/can59/abi/JniMethods.hpp": "42386520b6988c5110c9860fd6a3d1c7473f1437de06e022187a23c3f6dd358f",
+    "include/can59/abi/JniRegistry.hpp": "8ce524b8e7dad0cc2bd0c7d8bbd40f4df716915db643b0d0015cf9e635cf081f",
+    "tests/support/legacy_symbols.hpp": "122fbb4a0acb8908e20ddf59b02134c6052b84bb9962091f1faf5e5e34926f76",
+    "tools/test_jni_onload_arm.py": "acdd6cb3a17c82283f14e2e81aab50d8f47fb616963b522478fc91c9abf5dbb2",
+    "tools/test_provenance.py": "a3f50e9681685ddcbec00b70afe27d0838b5a59346caf37f287c621e5e9a9ebb",
+    "tools/toolchain.py": "ea525fa4ab4b06c3fc3c2c41c3f3ca70de20e403104288cc658a43c309c50120"
+  }
+}

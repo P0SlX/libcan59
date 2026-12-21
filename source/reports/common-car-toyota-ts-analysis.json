@@ -1,0 +1,73 @@
+{
+  "status": "Complete, stable and validated",
+  "test": "tools/test_common_car_toyota_ts_integrated_arm.py",
+  "report": "reports/arm-common-car-toyota-ts-integrated-differential.json",
+  "comparisons": 589824,
+  "strict_provenance_matches": true,
+  "new_reconstructed_functions": 0,
+  "purpose": "Independent end-to-end Toyota Ts execution for the three newly reconstructed common JNI dispatchers.",
+  "factory": {
+    "type": 410,
+    "allocation_bytes": 5280,
+    "constructor": "0x1f11ec"
+  },
+  "cache": "0x25b364",
+  "paths": [
+    {
+      "jni": "CanCmdCarSet",
+      "jni_addr": "0x10ffc8",
+      "native": "CCanToyotaTs::CarSet",
+      "native_addr": "0x1f2e8c",
+      "source": "abi/native_commands.cpp",
+      "behavior": "Forward first two Java low bytes to actual CarSet, emit command0x83 with two bytes through slot0x34."
+    },
+    {
+      "jni": "CanCmdCarSet4",
+      "jni_addr": "0x110464",
+      "native": "CCanToyotaTs::CarSet2",
+      "native_addr": "0x1f2e9e",
+      "source": "abi/toyota_ts_profile.cpp",
+      "behavior": "Forward first two Java low bytes, emit command0x84 through slot0x34, then execute actual SaveLang and CommonBridge Can_SaveLang only when first byte is zero. Captured self and original second byte survive cache/state mutation; inert persistence records second byte+1."
+    },
+    {
+      "jni": "CanCmdCarTouchCmd",
+      "jni_addr": "0x110eb0",
+      "native": "CCanToyotaTs::TouchCmd",
+      "native_addr": "0x1f3168",
+      "source": "abi/touch_camera.cpp",
+      "behavior": "Forward all three jint values unchanged to actual TouchCmd, emit command0x86 with five initialized bytes: low16(first) big endian, low16(second) big endian, low8(third). Slot0x2c."
+    }
+  ],
+  "fixture_design": {
+    "trials_per_path": 65536,
+    "calls_per_trial": 3,
+    "initialized_object_banks": 2,
+    "bytes_per_bank": 8192,
+    "domain": "Every combination of first-two-byte inputs on first call;32-bit boundary arguments on second call; third call exercises absent/present cache. Distinct stacked Java arguments and touch coordinates retained.",
+    "callbacks": "Capture complete payload, receiver bank, virtual table selection, log/save order and persisted language. Callbacks mutate initialized state, packet bytes, vtable and cache; original and reconstructed runs compare complete state banks, all common cache slots, persistence and ordered trace.",
+    "other_targets": "All102 non-ToyotaTs dependencies receive generated __wrap_ abort boundaries using common-car-commands-dependencies.json. Linker --wrap redirects their source references; matching original native entries are hooked to these same abort boundaries. None was reached. The three ToyotaTs native targets and SaveLang/CommonBridge remain real, unhooked functions.",
+    "external_boundaries": "Only output slots, c_SetCarLang and Android logging are inert boundary callbacks. No hardware/persistent settings are touched.",
+    "source_compilation": [
+      "abi/common_car_commands.cpp",
+      "abi/native_commands.cpp",
+      "abi/toyota_ts_profile.cpp",
+      "abi/touch_camera.cpp",
+      "abi/common_bridge.cpp",
+      "abi/jni_getters.cpp"
+    ],
+    "provenance": "Full sources, recursive public headers, NativeCommands.hpp explicitly, startup/factory identity, both common manifests, executed test script, helper and original ELF recorded. No AST fixture extraction or imported test template at execution."
+  },
+  "limits": [
+    "Only ToyotaTs native bodies are exercised end-to-end here. Root separately observes routing to all105 native entries.",
+    "Other profiles remain zero/null for the complete run. Their102 boundary stubs provide linking and an assertion against unexpected routing, not their implementation.",
+    "Only initialized payload lengths2 and5 are read. No indeterminate memory is inspected or reproduced."
+  ],
+  "files_modified": [
+    "tools/test_common_car_toyota_ts_integrated_arm.py",
+    "reports/arm-common-car-toyota-ts-integrated-differential.json",
+    "reports/arm-common-car-toyota-ts-integrated-exploratory.json",
+    "reports/common-car-toyota-ts-analysis.json"
+  ],
+  "production_sources_changed": false,
+  "central_files_changed": false
+}

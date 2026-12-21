@@ -1,0 +1,344 @@
+[
+  {
+    "address": "0x25b9f8",
+    "section": ".bss",
+    "section_type": 8,
+    "functions": [
+      "0x11d454"
+    ],
+    "containing_symbols": []
+  },
+  {
+    "address": "0x25b9fa",
+    "section": ".bss",
+    "section_type": 8,
+    "functions": [
+      "0x11d454"
+    ],
+    "containing_symbols": []
+  },
+  {
+    "address": "0x25b9f4",
+    "section": ".bss",
+    "section_type": 8,
+    "functions": [
+      "0x11d454"
+    ],
+    "containing_symbols": []
+  },
+  {
+    "address": "0x25ba09",
+    "section": ".bss",
+    "section_type": 8,
+    "functions": [
+      "0x11d454"
+    ],
+    "containing_symbols": []
+  },
+  {
+    "address": "0x25ba0b",
+    "section": ".bss",
+    "section_type": 8,
+    "functions": [
+      "0x11d454"
+    ],
+    "containing_symbols": []
+  },
+  {
+    "address": "0x25b9f9",
+    "section": ".bss",
+    "section_type": 8,
+    "functions": [
+      "0x11d454"
+    ],
+    "containing_symbols": []
+  },
+  {
+    "address": "0x25bcd4",
+    "section": ".bss",
+    "section_type": 8,
+    "functions": [
+      "0x160314"
+    ],
+    "containing_symbols": []
+  },
+  {
+    "address": "0x25bce9",
+    "section": ".bss",
+    "section_type": 8,
+    "functions": [
+      "0x160314"
+    ],
+    "containing_symbols": []
+  },
+  {
+    "address": "0x25bcd8",
+    "section": ".bss",
+    "section_type": 8,
+    "functions": [
+      "0x160314"
+    ],
+    "containing_symbols": []
+  },
+  {
+    "address": "0x25bceb",
+    "section": ".bss",
+    "section_type": 8,
+    "functions": [
+      "0x160314"
+    ],
+    "containing_symbols": []
+  },
+  {
+    "address": "0x25bcda",
+    "section": ".bss",
+    "section_type": 8,
+    "functions": [
+      "0x160314"
+    ],
+    "containing_symbols": []
+  },
+  {
+    "address": "0x25bcd9",
+    "section": ".bss",
+    "section_type": 8,
+    "functions": [
+      "0x160314"
+    ],
+    "containing_symbols": []
+  },
+  {
+    "address": "0x25bd38",
+    "section": ".bss",
+    "section_type": 8,
+    "functions": [
+      "0x16e684"
+    ],
+    "containing_symbols": []
+  },
+  {
+    "address": "0x242c50",
+    "section": ".rodata",
+    "section_type": 1,
+    "functions": [
+      "0x16f768"
+    ],
+    "containing_symbols": []
+  },
+  {
+    "address": "0x25bd4c",
+    "section": ".bss",
+    "section_type": 8,
+    "functions": [
+      "0x16f768"
+    ],
+    "containing_symbols": []
+  },
+  {
+    "address": "0x25bdf8",
+    "section": ".bss",
+    "section_type": 8,
+    "functions": [
+      "0x1846f0"
+    ],
+    "containing_symbols": []
+  },
+  {
+    "address": "0x2439dc",
+    "section": ".rodata",
+    "section_type": 1,
+    "functions": [
+      "0x1846f0"
+    ],
+    "containing_symbols": []
+  },
+  {
+    "address": "0x25be08",
+    "section": ".bss",
+    "section_type": 8,
+    "functions": [
+      "0x1862d8"
+    ],
+    "containing_symbols": []
+  },
+  {
+    "address": "0x243a90",
+    "section": ".rodata",
+    "section_type": 1,
+    "functions": [
+      "0x1862d8"
+    ],
+    "containing_symbols": []
+  },
+  {
+    "address": "0x243c5c",
+    "section": ".rodata",
+    "section_type": 1,
+    "functions": [
+      "0x186bc0"
+    ],
+    "containing_symbols": []
+  },
+  {
+    "address": "0x2441f8",
+    "section": ".rodata",
+    "section_type": 1,
+    "functions": [
+      "0x18e130"
+    ],
+    "containing_symbols": []
+  },
+  {
+    "address": "0x25be64",
+    "section": ".bss",
+    "section_type": 8,
+    "functions": [
+      "0x18e130"
+    ],
+    "containing_symbols": []
+  },
+  {
+    "address": "0x25beac",
+    "section": ".bss",
+    "section_type": 8,
+    "functions": [
+      "0x1927dc"
+    ],
+    "containing_symbols": []
+  },
+  {
+    "address": "0x25bebd",
+    "section": ".bss",
+    "section_type": 8,
+    "functions": [
+      "0x1927dc"
+    ],
+    "containing_symbols": []
+  },
+  {
+    "address": "0x25bead",
+    "section": ".bss",
+    "section_type": 8,
+    "functions": [
+      "0x1927dc"
+    ],
+    "containing_symbols": []
+  },
+  {
+    "address": "0x25bea8",
+    "section": ".bss",
+    "section_type": 8,
+    "functions": [
+      "0x1927dc"
+    ],
+    "containing_symbols": []
+  },
+  {
+    "address": "0x25beae",
+    "section": ".bss",
+    "section_type": 8,
+    "functions": [
+      "0x1927dc"
+    ],
+    "containing_symbols": []
+  },
+  {
+    "address": "0x25bebf",
+    "section": ".bss",
+    "section_type": 8,
+    "functions": [
+      "0x1927dc"
+    ],
+    "containing_symbols": []
+  },
+  {
+    "address": "0x244900",
+    "section": ".rodata",
+    "section_type": 1,
+    "functions": [
+      "0x19b174"
+    ],
+    "containing_symbols": []
+  },
+  {
+    "address": "0x244ae4",
+    "section": ".rodata",
+    "section_type": 1,
+    "functions": [
+      "0x19e388"
+    ],
+    "containing_symbols": []
+  },
+  {
+    "address": "0x25bf04",
+    "section": ".bss",
+    "section_type": 8,
+    "functions": [
+      "0x19e388"
+    ],
+    "containing_symbols": []
+  },
+  {
+    "address": "0x25bf14",
+    "section": ".bss",
+    "section_type": 8,
+    "functions": [
+      "0x1a2b6c"
+    ],
+    "containing_symbols": []
+  },
+  {
+    "address": "0x244bb0",
+    "section": ".rodata",
+    "section_type": 1,
+    "functions": [
+      "0x1a2b6c"
+    ],
+    "containing_symbols": []
+  },
+  {
+    "address": "0x2455dc",
+    "section": ".rodata",
+    "section_type": 1,
+    "functions": [
+      "0x1bd91c"
+    ],
+    "containing_symbols": []
+  },
+  {
+    "address": "0x2456b8",
+    "section": ".rodata",
+    "section_type": 1,
+    "functions": [
+      "0x1c1e78"
+    ],
+    "containing_symbols": []
+  },
+  {
+    "address": "0x25bfd8",
+    "section": ".bss",
+    "section_type": 8,
+    "functions": [
+      "0x1c56b8"
+    ],
+    "containing_symbols": []
+  },
+  {
+    "address": "0x245b68",
+    "section": ".rodata",
+    "section_type": 1,
+    "functions": [
+      "0x1cc3e8"
+    ],
+    "containing_symbols": []
+  },
+  {
+    "address": "0x25c028",
+    "section": ".bss",
+    "section_type": 8,
+    "functions": [
+      "0x1cc3e8"
+    ],
+    "containing_symbols": []
+  }
+]

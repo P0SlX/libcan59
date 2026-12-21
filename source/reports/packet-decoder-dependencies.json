@@ -1,0 +1,62 @@
+{
+  "_Z12GetTickCountv": {
+    "addr": "0xc8034",
+    "name": "GetTickCount()",
+    "types": [],
+    "member": false,
+    "ident": "dependency_c8034"
+  },
+  "_Z14Can_TurnToModei": {
+    "addr": "0xc8d38",
+    "name": "Can_TurnToMode(int)",
+    "types": [
+      "int"
+    ],
+    "member": false,
+    "ident": "dependency_c8d38"
+  },
+  "_Z7GetCansh": {
+    "addr": "0xc83d4",
+    "name": "GetCans(unsigned char)",
+    "types": [
+      "uint8_t"
+    ],
+    "member": false,
+    "ident": "dependency_c83d4"
+  },
+  "_ZN10CCanHanler10GetFsCanTpEv": {
+    "addr": "0xc7e16",
+    "name": "CCanHanler::GetFsCanTp()",
+    "types": [],
+    "member": false,
+    "ident": "dependency_c7e16"
+  },
+  "_ZN4CCan10HandleDoorEv": {
+    "addr": "0xc553a",
+    "name": "CCan::HandleDoor()",
+    "types": [
+      "uintptr_t"
+    ],
+    "member": true,
+    "ident": "dependency_c553a"
+  },
+  "_ZN4CCan7GotoWinEi": {
+    "addr": "0xc48d0",
+    "name": "CCan::GotoWin(int)",
+    "types": [
+      "uintptr_t",
+      "int"
+    ],
+    "member": true,
+    "ident": "dependency_c48d0"
+  },
+  "_ZNK4CCan13GetCanSubTypeEv": {
+    "addr": "0xc48ca",
+    "name": "CCan::GetCanSubType() const",
+    "types": [
+      "uintptr_t"
+    ],
+    "member": true,
+    "ident": "dependency_c48ca"
+  }
+}

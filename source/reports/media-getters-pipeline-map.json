@@ -1,0 +1,836 @@
+[
+  {
+    "decoder": "0x125b68",
+    "class": "CCanAccord",
+    "cache": "0x25aeac",
+    "getter": "0xd3f0c"
+  },
+  {
+    "decoder": "0x125b68",
+    "class": "CCanAccord",
+    "cache": "0x25aeac",
+    "getter": "0xd3ffc"
+  },
+  {
+    "decoder": "0x125b68",
+    "class": "CCanAccord",
+    "cache": "0x25aeac",
+    "getter": "0xd408c"
+  },
+  {
+    "decoder": "0x125b68",
+    "class": "CCanAccord",
+    "cache": "0x25aeac",
+    "getter": "0xd4120"
+  },
+  {
+    "decoder": "0x125b68",
+    "class": "CCanAccord",
+    "cache": "0x25aeac",
+    "getter": "0xd41c4"
+  },
+  {
+    "decoder": "0x12e1f0",
+    "class": "CCanCrosstour14",
+    "cache": "0x25aec8",
+    "getter": "0xd3f0c"
+  },
+  {
+    "decoder": "0x12e1f0",
+    "class": "CCanCrosstour14",
+    "cache": "0x25aec8",
+    "getter": "0xd3ffc"
+  },
+  {
+    "decoder": "0x12e1f0",
+    "class": "CCanCrosstour14",
+    "cache": "0x25aec8",
+    "getter": "0xd408c"
+  },
+  {
+    "decoder": "0x12e1f0",
+    "class": "CCanCrosstour14",
+    "cache": "0x25aec8",
+    "getter": "0xd4120"
+  },
+  {
+    "decoder": "0x12e1f0",
+    "class": "CCanCrosstour14",
+    "cache": "0x25aec8",
+    "getter": "0xd41c4"
+  },
+  {
+    "decoder": "0x137856",
+    "class": "CCanMZD3_Axela",
+    "cache": "0x25aefc",
+    "getter": "0xd9fd0"
+  },
+  {
+    "decoder": "0x137856",
+    "class": "CCanMZD3_Axela",
+    "cache": "0x25aefc",
+    "getter": "0xd9fe4"
+  },
+  {
+    "decoder": "0x1378c8",
+    "class": "CCanMZD3_Axela",
+    "cache": "0x25aefc",
+    "getter": "0xd9fd0"
+  },
+  {
+    "decoder": "0x1378c8",
+    "class": "CCanMZD3_Axela",
+    "cache": "0x25aefc",
+    "getter": "0xd9fe4"
+  },
+  {
+    "decoder": "0x137924",
+    "class": "CCanMZD3_Axela",
+    "cache": "0x25aefc",
+    "getter": "0xd9fd0"
+  },
+  {
+    "decoder": "0x137924",
+    "class": "CCanMZD3_Axela",
+    "cache": "0x25aefc",
+    "getter": "0xd9fe4"
+  },
+  {
+    "decoder": "0x146444",
+    "class": "CCanMZD3_Cx4",
+    "cache": "0x25af48",
+    "getter": "0xdeec8"
+  },
+  {
+    "decoder": "0x146444",
+    "class": "CCanMZD3_Cx4",
+    "cache": "0x25af48",
+    "getter": "0xdefd0"
+  },
+  {
+    "decoder": "0x146444",
+    "class": "CCanMZD3_Cx4",
+    "cache": "0x25af48",
+    "getter": "0xdf47c"
+  },
+  {
+    "decoder": "0x14648c",
+    "class": "CCanMZD3_Cx4",
+    "cache": "0x25af48",
+    "getter": "0xdeec8"
+  },
+  {
+    "decoder": "0x14648c",
+    "class": "CCanMZD3_Cx4",
+    "cache": "0x25af48",
+    "getter": "0xdefd0"
+  },
+  {
+    "decoder": "0x14648c",
+    "class": "CCanMZD3_Cx4",
+    "cache": "0x25af48",
+    "getter": "0xdf47c"
+  },
+  {
+    "decoder": "0x146530",
+    "class": "CCanMZD3_Cx4",
+    "cache": "0x25af48",
+    "getter": "0xdeec8"
+  },
+  {
+    "decoder": "0x146530",
+    "class": "CCanMZD3_Cx4",
+    "cache": "0x25af48",
+    "getter": "0xdefd0"
+  },
+  {
+    "decoder": "0x146530",
+    "class": "CCanMZD3_Cx4",
+    "cache": "0x25af48",
+    "getter": "0xdf47c"
+  },
+  {
+    "decoder": "0x14c6a8",
+    "class": "CCanCcH2",
+    "cache": "0x25af58",
+    "getter": "0xed844"
+  },
+  {
+    "decoder": "0x159092",
+    "class": "CCanTeanaOld",
+    "cache": "0x25afa8",
+    "getter": "0xe3538"
+  },
+  {
+    "decoder": "0x159092",
+    "class": "CCanTeanaOld",
+    "cache": "0x25afa8",
+    "getter": "0xe35f4"
+  },
+  {
+    "decoder": "0x159092",
+    "class": "CCanTeanaOld",
+    "cache": "0x25afa8",
+    "getter": "0xe36a0"
+  },
+  {
+    "decoder": "0x159092",
+    "class": "CCanTeanaOld",
+    "cache": "0x25afa8",
+    "getter": "0xe371c"
+  },
+  {
+    "decoder": "0x159092",
+    "class": "CCanTeanaOld",
+    "cache": "0x25afa8",
+    "getter": "0xe37fc"
+  },
+  {
+    "decoder": "0x159092",
+    "class": "CCanTeanaOld",
+    "cache": "0x25afa8",
+    "getter": "0xe38b4"
+  },
+  {
+    "decoder": "0x159124",
+    "class": "CCanTeanaOld",
+    "cache": "0x25afa8",
+    "getter": "0xe3538"
+  },
+  {
+    "decoder": "0x159124",
+    "class": "CCanTeanaOld",
+    "cache": "0x25afa8",
+    "getter": "0xe35f4"
+  },
+  {
+    "decoder": "0x159124",
+    "class": "CCanTeanaOld",
+    "cache": "0x25afa8",
+    "getter": "0xe36a0"
+  },
+  {
+    "decoder": "0x159124",
+    "class": "CCanTeanaOld",
+    "cache": "0x25afa8",
+    "getter": "0xe371c"
+  },
+  {
+    "decoder": "0x159124",
+    "class": "CCanTeanaOld",
+    "cache": "0x25afa8",
+    "getter": "0xe37fc"
+  },
+  {
+    "decoder": "0x159124",
+    "class": "CCanTeanaOld",
+    "cache": "0x25afa8",
+    "getter": "0xe38b4"
+  },
+  {
+    "decoder": "0x159238",
+    "class": "CCanTeanaOld",
+    "cache": "0x25afa8",
+    "getter": "0xe3538"
+  },
+  {
+    "decoder": "0x159238",
+    "class": "CCanTeanaOld",
+    "cache": "0x25afa8",
+    "getter": "0xe35f4"
+  },
+  {
+    "decoder": "0x159238",
+    "class": "CCanTeanaOld",
+    "cache": "0x25afa8",
+    "getter": "0xe36a0"
+  },
+  {
+    "decoder": "0x159238",
+    "class": "CCanTeanaOld",
+    "cache": "0x25afa8",
+    "getter": "0xe371c"
+  },
+  {
+    "decoder": "0x159238",
+    "class": "CCanTeanaOld",
+    "cache": "0x25afa8",
+    "getter": "0xe37fc"
+  },
+  {
+    "decoder": "0x159238",
+    "class": "CCanTeanaOld",
+    "cache": "0x25afa8",
+    "getter": "0xe38b4"
+  },
+  {
+    "decoder": "0x15cce2",
+    "class": "CCanAccord8",
+    "cache": "0x25afc0",
+    "getter": "0xe66ac"
+  },
+  {
+    "decoder": "0x15cce2",
+    "class": "CCanAccord8",
+    "cache": "0x25afc0",
+    "getter": "0xe6768"
+  },
+  {
+    "decoder": "0x15cce2",
+    "class": "CCanAccord8",
+    "cache": "0x25afc0",
+    "getter": "0xe6854"
+  },
+  {
+    "decoder": "0x15cce2",
+    "class": "CCanAccord8",
+    "cache": "0x25afc0",
+    "getter": "0xe691c"
+  },
+  {
+    "decoder": "0x15ce1c",
+    "class": "CCanAccord8",
+    "cache": "0x25afc0",
+    "getter": "0xe66ac"
+  },
+  {
+    "decoder": "0x15ce1c",
+    "class": "CCanAccord8",
+    "cache": "0x25afc0",
+    "getter": "0xe6768"
+  },
+  {
+    "decoder": "0x15ce1c",
+    "class": "CCanAccord8",
+    "cache": "0x25afc0",
+    "getter": "0xe6854"
+  },
+  {
+    "decoder": "0x15ce1c",
+    "class": "CCanAccord8",
+    "cache": "0x25afc0",
+    "getter": "0xe691c"
+  },
+  {
+    "decoder": "0x15ce8a",
+    "class": "CCanAccord8",
+    "cache": "0x25afc0",
+    "getter": "0xe66ac"
+  },
+  {
+    "decoder": "0x15ce8a",
+    "class": "CCanAccord8",
+    "cache": "0x25afc0",
+    "getter": "0xe6768"
+  },
+  {
+    "decoder": "0x15ce8a",
+    "class": "CCanAccord8",
+    "cache": "0x25afc0",
+    "getter": "0xe6854"
+  },
+  {
+    "decoder": "0x15ce8a",
+    "class": "CCanAccord8",
+    "cache": "0x25afc0",
+    "getter": "0xe691c"
+  },
+  {
+    "decoder": "0x164508",
+    "class": "CCanToyotaRzc",
+    "cache": "0x25afe4",
+    "getter": "0xfe4e8"
+  },
+  {
+    "decoder": "0x164508",
+    "class": "CCanToyotaRzc",
+    "cache": "0x25afe4",
+    "getter": "0xfe594"
+  },
+  {
+    "decoder": "0x17e6e6",
+    "class": "CCanFordWc",
+    "cache": "0x25b050",
+    "getter": "0xf303c"
+  },
+  {
+    "decoder": "0x17e6e6",
+    "class": "CCanFordWc",
+    "cache": "0x25b050",
+    "getter": "0xf3190"
+  },
+  {
+    "decoder": "0x185c4e",
+    "class": "CCanCrownWc",
+    "cache": "0x25b070",
+    "getter": "0xf5fec"
+  },
+  {
+    "decoder": "0x18d3ca",
+    "class": "CCanTeanaOldWc",
+    "cache": "0x25b0a0",
+    "getter": "0xf7b0c"
+  },
+  {
+    "decoder": "0x18d3ca",
+    "class": "CCanTeanaOldWc",
+    "cache": "0x25b0a0",
+    "getter": "0xf7b78"
+  },
+  {
+    "decoder": "0x18d3ca",
+    "class": "CCanTeanaOldWc",
+    "cache": "0x25b0a0",
+    "getter": "0xf7d24"
+  },
+  {
+    "decoder": "0x193898",
+    "class": "CCanNissanRzc",
+    "cache": "0x25b0cc",
+    "getter": "0xe3538"
+  },
+  {
+    "decoder": "0x193898",
+    "class": "CCanNissanRzc",
+    "cache": "0x25b0cc",
+    "getter": "0xe35f4"
+  },
+  {
+    "decoder": "0x193898",
+    "class": "CCanNissanRzc",
+    "cache": "0x25b0cc",
+    "getter": "0xe36a0"
+  },
+  {
+    "decoder": "0x193898",
+    "class": "CCanNissanRzc",
+    "cache": "0x25b0cc",
+    "getter": "0xe371c"
+  },
+  {
+    "decoder": "0x193898",
+    "class": "CCanNissanRzc",
+    "cache": "0x25b0cc",
+    "getter": "0xe37fc"
+  },
+  {
+    "decoder": "0x193898",
+    "class": "CCanNissanRzc",
+    "cache": "0x25b0cc",
+    "getter": "0xe38b4"
+  },
+  {
+    "decoder": "0x193924",
+    "class": "CCanNissanRzc",
+    "cache": "0x25b0cc",
+    "getter": "0xe3538"
+  },
+  {
+    "decoder": "0x193924",
+    "class": "CCanNissanRzc",
+    "cache": "0x25b0cc",
+    "getter": "0xe35f4"
+  },
+  {
+    "decoder": "0x193924",
+    "class": "CCanNissanRzc",
+    "cache": "0x25b0cc",
+    "getter": "0xe36a0"
+  },
+  {
+    "decoder": "0x193924",
+    "class": "CCanNissanRzc",
+    "cache": "0x25b0cc",
+    "getter": "0xe371c"
+  },
+  {
+    "decoder": "0x193924",
+    "class": "CCanNissanRzc",
+    "cache": "0x25b0cc",
+    "getter": "0xe37fc"
+  },
+  {
+    "decoder": "0x193924",
+    "class": "CCanNissanRzc",
+    "cache": "0x25b0cc",
+    "getter": "0xe38b4"
+  },
+  {
+    "decoder": "0x19395a",
+    "class": "CCanNissanRzc",
+    "cache": "0x25b0cc",
+    "getter": "0xe3538"
+  },
+  {
+    "decoder": "0x19395a",
+    "class": "CCanNissanRzc",
+    "cache": "0x25b0cc",
+    "getter": "0xe35f4"
+  },
+  {
+    "decoder": "0x19395a",
+    "class": "CCanNissanRzc",
+    "cache": "0x25b0cc",
+    "getter": "0xe36a0"
+  },
+  {
+    "decoder": "0x19395a",
+    "class": "CCanNissanRzc",
+    "cache": "0x25b0cc",
+    "getter": "0xe371c"
+  },
+  {
+    "decoder": "0x19395a",
+    "class": "CCanNissanRzc",
+    "cache": "0x25b0cc",
+    "getter": "0xe37fc"
+  },
+  {
+    "decoder": "0x19395a",
+    "class": "CCanNissanRzc",
+    "cache": "0x25b0cc",
+    "getter": "0xe38b4"
+  },
+  {
+    "decoder": "0x1963d8",
+    "class": "CCanLexusLz",
+    "cache": "0x25b0e4",
+    "getter": "0xfa3f0"
+  },
+  {
+    "decoder": "0x1963d8",
+    "class": "CCanLexusLz",
+    "cache": "0x25b0e4",
+    "getter": "0xfa480"
+  },
+  {
+    "decoder": "0x1aa4b2",
+    "class": "CCanMZD3_Cx4_Bnr",
+    "cache": "0x25b168",
+    "getter": "0xdeec8"
+  },
+  {
+    "decoder": "0x1aa4b2",
+    "class": "CCanMZD3_Cx4_Bnr",
+    "cache": "0x25b168",
+    "getter": "0xdefd0"
+  },
+  {
+    "decoder": "0x1aa4b2",
+    "class": "CCanMZD3_Cx4_Bnr",
+    "cache": "0x25b168",
+    "getter": "0xdf47c"
+  },
+  {
+    "decoder": "0x1aa4fa",
+    "class": "CCanMZD3_Cx4_Bnr",
+    "cache": "0x25b168",
+    "getter": "0xdeec8"
+  },
+  {
+    "decoder": "0x1aa4fa",
+    "class": "CCanMZD3_Cx4_Bnr",
+    "cache": "0x25b168",
+    "getter": "0xdefd0"
+  },
+  {
+    "decoder": "0x1aa4fa",
+    "class": "CCanMZD3_Cx4_Bnr",
+    "cache": "0x25b168",
+    "getter": "0xdf47c"
+  },
+  {
+    "decoder": "0x1aa56c",
+    "class": "CCanMZD3_Cx4_Bnr",
+    "cache": "0x25b168",
+    "getter": "0xdeec8"
+  },
+  {
+    "decoder": "0x1aa56c",
+    "class": "CCanMZD3_Cx4_Bnr",
+    "cache": "0x25b168",
+    "getter": "0xdefd0"
+  },
+  {
+    "decoder": "0x1aa56c",
+    "class": "CCanMZD3_Cx4_Bnr",
+    "cache": "0x25b168",
+    "getter": "0xdf47c"
+  },
+  {
+    "decoder": "0x1ac61e",
+    "class": "CCanMZD_Rzc",
+    "cache": "0x25b178",
+    "getter": "0xdeec8"
+  },
+  {
+    "decoder": "0x1ac61e",
+    "class": "CCanMZD_Rzc",
+    "cache": "0x25b178",
+    "getter": "0xdefd0"
+  },
+  {
+    "decoder": "0x1ac61e",
+    "class": "CCanMZD_Rzc",
+    "cache": "0x25b178",
+    "getter": "0xdf47c"
+  },
+  {
+    "decoder": "0x1ac61e",
+    "class": "CCanMZD_Rzc",
+    "cache": "0x25b178",
+    "getter": "0x1019d8"
+  },
+  {
+    "decoder": "0x1ac646",
+    "class": "CCanMZD_Rzc",
+    "cache": "0x25b178",
+    "getter": "0xdeec8"
+  },
+  {
+    "decoder": "0x1ac646",
+    "class": "CCanMZD_Rzc",
+    "cache": "0x25b178",
+    "getter": "0xdefd0"
+  },
+  {
+    "decoder": "0x1ac646",
+    "class": "CCanMZD_Rzc",
+    "cache": "0x25b178",
+    "getter": "0xdf47c"
+  },
+  {
+    "decoder": "0x1ac646",
+    "class": "CCanMZD_Rzc",
+    "cache": "0x25b178",
+    "getter": "0x1019d8"
+  },
+  {
+    "decoder": "0x1ac6de",
+    "class": "CCanMZD_Rzc",
+    "cache": "0x25b178",
+    "getter": "0xdeec8"
+  },
+  {
+    "decoder": "0x1ac6de",
+    "class": "CCanMZD_Rzc",
+    "cache": "0x25b178",
+    "getter": "0xdefd0"
+  },
+  {
+    "decoder": "0x1ac6de",
+    "class": "CCanMZD_Rzc",
+    "cache": "0x25b178",
+    "getter": "0xdf47c"
+  },
+  {
+    "decoder": "0x1ac6de",
+    "class": "CCanMZD_Rzc",
+    "cache": "0x25b178",
+    "getter": "0x1019d8"
+  },
+  {
+    "decoder": "0x1ad9d0",
+    "class": "CCanAccord8_Xbs",
+    "cache": "0x25b17c",
+    "getter": "0xe66ac"
+  },
+  {
+    "decoder": "0x1ad9d0",
+    "class": "CCanAccord8_Xbs",
+    "cache": "0x25b17c",
+    "getter": "0xe6768"
+  },
+  {
+    "decoder": "0x1ad9d0",
+    "class": "CCanAccord8_Xbs",
+    "cache": "0x25b17c",
+    "getter": "0xe6854"
+  },
+  {
+    "decoder": "0x1ad9d0",
+    "class": "CCanAccord8_Xbs",
+    "cache": "0x25b17c",
+    "getter": "0xe691c"
+  },
+  {
+    "decoder": "0x1adb0c",
+    "class": "CCanAccord8_Xbs",
+    "cache": "0x25b17c",
+    "getter": "0xe66ac"
+  },
+  {
+    "decoder": "0x1adb0c",
+    "class": "CCanAccord8_Xbs",
+    "cache": "0x25b17c",
+    "getter": "0xe6768"
+  },
+  {
+    "decoder": "0x1adb0c",
+    "class": "CCanAccord8_Xbs",
+    "cache": "0x25b17c",
+    "getter": "0xe6854"
+  },
+  {
+    "decoder": "0x1adb0c",
+    "class": "CCanAccord8_Xbs",
+    "cache": "0x25b17c",
+    "getter": "0xe691c"
+  },
+  {
+    "decoder": "0x1adb7a",
+    "class": "CCanAccord8_Xbs",
+    "cache": "0x25b17c",
+    "getter": "0xe66ac"
+  },
+  {
+    "decoder": "0x1adb7a",
+    "class": "CCanAccord8_Xbs",
+    "cache": "0x25b17c",
+    "getter": "0xe6768"
+  },
+  {
+    "decoder": "0x1adb7a",
+    "class": "CCanAccord8_Xbs",
+    "cache": "0x25b17c",
+    "getter": "0xe6854"
+  },
+  {
+    "decoder": "0x1adb7a",
+    "class": "CCanAccord8_Xbs",
+    "cache": "0x25b17c",
+    "getter": "0xe691c"
+  },
+  {
+    "decoder": "0x1affdc",
+    "class": "CCanToyotaDj",
+    "cache": "0x25b18c",
+    "getter": "0x1048ac"
+  },
+  {
+    "decoder": "0x1affdc",
+    "class": "CCanToyotaDj",
+    "cache": "0x25b18c",
+    "getter": "0x104998"
+  },
+  {
+    "decoder": "0x1b239c",
+    "class": "CCanAccord_Bnr",
+    "cache": "0x25b1a0",
+    "getter": "0xd3f0c"
+  },
+  {
+    "decoder": "0x1b239c",
+    "class": "CCanAccord_Bnr",
+    "cache": "0x25b1a0",
+    "getter": "0xd3ffc"
+  },
+  {
+    "decoder": "0x1b239c",
+    "class": "CCanAccord_Bnr",
+    "cache": "0x25b1a0",
+    "getter": "0xd408c"
+  },
+  {
+    "decoder": "0x1b239c",
+    "class": "CCanAccord_Bnr",
+    "cache": "0x25b1a0",
+    "getter": "0xd4120"
+  },
+  {
+    "decoder": "0x1b239c",
+    "class": "CCanAccord_Bnr",
+    "cache": "0x25b1a0",
+    "getter": "0xd41c4"
+  },
+  {
+    "decoder": "0x1bc91c",
+    "class": "CCanB70_DJ",
+    "cache": "0x25b1f4",
+    "getter": "0x109828"
+  },
+  {
+    "decoder": "0x1c0b12",
+    "class": "CCanCrownhWc",
+    "cache": "0x25b210",
+    "getter": "0xf5fec"
+  },
+  {
+    "decoder": "0x1c61dc",
+    "class": "CCanOpelAntaraOd",
+    "cache": "0x25b230",
+    "getter": "0x10b5e8"
+  },
+  {
+    "decoder": "0x1c90d4",
+    "class": "CCanFordXc",
+    "cache": "0x25b248",
+    "getter": "0x10c58c"
+  },
+  {
+    "decoder": "0x1d021c",
+    "class": "CCanOpelAntaraLz",
+    "cache": "0x25b274",
+    "getter": "0x10eb04"
+  },
+  {
+    "decoder": "0x1d0604",
+    "class": "CCanLexusBnr",
+    "cache": "0x25b278",
+    "getter": "0xfa3f0"
+  },
+  {
+    "decoder": "0x1d0604",
+    "class": "CCanLexusBnr",
+    "cache": "0x25b278",
+    "getter": "0xfa480"
+  },
+  {
+    "decoder": "0x1d347c",
+    "class": "CCanToyotaXc",
+    "cache": "0x25b290",
+    "getter": "0x1048ac"
+  },
+  {
+    "decoder": "0x1d347c",
+    "class": "CCanToyotaXc",
+    "cache": "0x25b290",
+    "getter": "0x104998"
+  },
+  {
+    "decoder": "0x1d4c74",
+    "class": "CCanSubuarLz",
+    "cache": "0x25b29c",
+    "getter": "0x111750"
+  },
+  {
+    "decoder": "0x1db1e4",
+    "class": "CCanToyotaPriusLz",
+    "cache": "0x25b2c0",
+    "getter": "0x113818"
+  },
+  {
+    "decoder": "0x1e7d9e",
+    "class": "CCanLincolnOd",
+    "cache": "0x25b31c",
+    "getter": "0x115398"
+  },
+  {
+    "decoder": "0x1ea748",
+    "class": "CCanToyotaLandCruiserLz",
+    "cache": "0x25b330",
+    "getter": "0x115c50"
+  },
+  {
+    "decoder": "0x1f7c40",
+    "class": "CCanToyotaTd",
+    "cache": "0x25b394",
+    "getter": "0xfe4e8"
+  },
+  {
+    "decoder": "0x1f7c40",
+    "class": "CCanToyotaTd",
+    "cache": "0x25b394",
+    "getter": "0xfe594"
+  }
+]

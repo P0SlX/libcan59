@@ -1,0 +1,27 @@
+{
+  "functions": 35,
+  "cases_per_function": 106496,
+  "repeats": 3,
+  "comparisons": 11182080,
+  "recording_dependencies": 3,
+  "reference_call_sites": 28,
+  "globals": 4,
+  "returncode": 0,
+  "stdout": "PASS: settings decoders, mutable packets, caches, call ordering and objects match original ARM\n",
+  "stderr": "",
+  "source_sha256": {
+    "../libcan59.so": "2b2b7f57833299ce909706a4e23549bcfe0f1d106ef3204243a0fc4098e45a84",
+    "../reverse-engineering/recovered/index.json": "7852b78f9e76af7d9d7b2dcdf6b82eb92a8d782e9da8106342f30c7caeda02ac",
+    "../reverse-engineering/scripts/inventory.py": "3e0d6f0f5af8b921d15ee902aed0e13ceb7c4ff3965ee3f6407729552b6c0240",
+    "abi/settings_decoders.cpp": "a4980fc3b630d58565d4dab03918eddb45bdc6092a1d77cbb62698b9ce5719c0",
+    "include/can59/abi/SettingsDecoders.hpp": "7f222ad5fd9b130d87fafe19a43010ed3040f3357e4971a57a5252d18c1d9315",
+    "reports/settings-decoders-dependencies.json": "dfac396deccfd0c15aa7df9f6f3b5e31794ba1a4f12dce56dd46dddaa4d7f7f7",
+    "reports/settings-decoders-globals.json": "1cab73c8f3aee7fbadaadbeaa6b25ac95643d8143a7de35451b9cd5d9b7a317f",
+    "reports/settings-decoders.json": "c51ed0d129f4e9ac6117197053feadbb20cb139b88d725551aaaa5e4a11a4cf1",
+    "tests/support/legacy_symbols.hpp": "122fbb4a0acb8908e20ddf59b02134c6052b84bb9962091f1faf5e5e34926f76",
+    "tools/test_provenance.py": "a3f50e9681685ddcbec00b70afe27d0838b5a59346caf37f287c621e5e9a9ebb",
+    "tools/test_settings_decoders_arm.py": "4cf85e2485e974984d5dd4e7281701627bb69e32f278459f3ff773582b3198a2",
+    "tools/toolchain.py": "ea525fa4ab4b06c3fc3c2c41c3f3ca70de20e403104288cc658a43c309c50120"
+  },
+  "scope": "All 65536 packet selector/value pairs, 32768 cases sweeping each of 32 packet bytes through all values in four contexts, and 8192 mixed packets. Sixty-four object-state configurations, duplicate messages and a changed fourth packet byte. Compare full guarded factory-sized objects, 128-byte guarded input buffers including changes, 4 original-width globals, and ordered dependency calls with their global state hash and pointer payloads. Original function instructions run with dependency boundaries recorded and optional object/global/input mutation; libc memory and integer division execute locally. The optional Trumpchi callback at object+0x1000 records the packet after state writes and may mutate input/object state. No hardware effects."
+}

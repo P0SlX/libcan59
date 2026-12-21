@@ -1,0 +1,201 @@
+{
+  "scope": "Reconstruction of the remaining 12 CCanNissanRzc native methods and two NissanRzc JNI exports; original Thumb ELF used only as differential oracle. Source production has no dependency on the original image.",
+  "reference_sha256": "2b2b7f57833299ce909706a4e23549bcfe0f1d106ef3204243a0fc4098e45a84",
+  "inventory": {
+    "native_unique_addresses": 54,
+    "native_elf_symbols_including_constructor_destructor_aliases": 56,
+    "jni_unique_addresses": 4,
+    "new_native_addresses": 12,
+    "new_jni_addresses": 2,
+    "added_unique_addresses": 14,
+    "pending_after_manifest_union": [],
+    "factory_type": 199,
+    "factory_allocation_bytes": 4680,
+    "native_cache": "0x25b0cc",
+    "constructor": "_ZN13CCanNissanRzcC1Ev"
+  },
+  "production_sources": [
+    "abi/nissan_rzc_profile.cpp",
+    "include/can59/abi/NissanRzcProfile.hpp",
+    "abi/nissan_rzc_jni.cpp",
+    "include/can59/abi/NissanRzcJni.hpp"
+  ],
+  "manifests": [
+    "reports/nissan-rzc-profile.json",
+    "reports/nissan-rzc-jni.json"
+  ],
+  "reconstruction_scripts": [
+    "tools/recover_typed_nissan_rzc_profile.py",
+    "tools/reconstruct_nissan_rzc_profile.py",
+    "tools/recover_typed_nissan_rzc_jni.py",
+    "tools/reconstruct_nissan_rzc_jni.py"
+  ],
+  "evidence": [
+    "../reverse-engineering/evidence/typed-nissan-rzc-profile/",
+    "../reverse-engineering/evidence/typed-nissan-rzc-jni/",
+    "../reverse-engineering/evidence/nissan-rzc-profile.asm",
+    "../reverse-engineering/evidence/nissan-rzc-jni.asm"
+  ],
+  "production_dependencies": {
+    "abi/nissan_rzc_profile.cpp": {
+      "abi/native_can.cpp": [
+        "CCan::HandleKeyDirect(int)",
+        "CCan::GotoWin(int)",
+        "CCan::GetCanSubType()const"
+      ],
+      "abi/runtime.cpp": [
+        "GetTickCount() low 32 bits consumed"
+      ],
+      "abi/runtime_sleep.cpp": [
+        "Sleep(int)"
+      ],
+      "abi/ui_bridge.cpp": [
+        "Can_MuteSet(unsigned char)"
+      ],
+      "abi/media_bridge.cpp": [
+        "Can_TurnToMode(int)"
+      ],
+      "abi/bcd_converters.cpp": [
+        "CCanNissanRzc::BcdToDec(unsigned char)"
+      ],
+      "abi/native_commands.cpp": [
+        "CCanNissanRzc::AmpConfig(unsigned char)"
+      ],
+      "virtual": "slot 0x2c sender; fully initialized output bytes"
+    },
+    "abi/nissan_rzc_jni.cpp": {
+      "abi/jni_getters.cpp": [
+        "nativeCache",
+        "dataHandler"
+      ],
+      "abi/nissan_rzc_profile.cpp": [
+        "CCanNissanRzc::AirKey(unsigned char x6)"
+      ]
+    }
+  },
+  "key_contracts": [
+    {
+      "addr": "0x192ec8",
+      "name": "DealInfoRzc",
+      "behavior": "Dispatch selectors 1,3,4,5,6,8,10. Preserve flags-before-input ordering; signed advertised length thresholds4/6/9/12 and 0xffffff unavailable trip values; door and steering gates at6c0/6c4. Door bytes43a..43f; steering reads two bytes, int16 negation including -32768 wrap, clamps +/-540, doubles and writes signed16 at442. Indicator delay word6c8 arms10 only when previously zero. All original ordered reads retained."
+    },
+    {
+      "addr": "0x193578",
+      "name": "DealMode",
+      "behavior": "Save changed mode byte105d before invoking Can_TurnToMode for byte values1..10; equal values suppressed."
+    },
+    {
+      "addr": "0x1935c8",
+      "name": "DealBtKey",
+      "behavior": "Byte1 produces key0x10003; bytes2/3 produce0x10004; other bytes ignored."
+    },
+    {
+      "addr": "0x1937bc",
+      "name": "DealTimeData",
+      "behavior": "Flagsfc0/fc1 and actual BCD converter; hour/minute atfc2/fc3 and two status bits atfc4/fc5. Input reloaded after prior writes."
+    },
+    {
+      "addr": "0x193868",
+      "name": "DealRadioText",
+      "behavior": "Zero34bytes atfd6, set two flag bytes, copy16 independently loaded bytes tofd8. Cleared tail16bytes retained."
+    },
+    {
+      "addr": "0x19399c",
+      "name": "DealVol",
+      "behavior": "Two flags1035/1036, high bit1037, BCD of low6bits at1038."
+    },
+    {
+      "addr": "0x1939c6",
+      "name": "DealCarMode",
+      "behavior": "Suppress if high bit and low3bits unchanged. Set flags and high bit; optional GotoWin0xd1 observes old low mode, low mode saved after callback."
+    },
+    {
+      "addr": "0x193a3a",
+      "name": "DealEraGlonass",
+      "behavior": "Save changed byte10ac before rereading input and calling Can_MuteSet(input==1)."
+    },
+    {
+      "addr": "0x193bc2",
+      "name": "DealInfoRzcUser",
+      "behavior": "Signed countdown6c8 decremented only if >=1; reaching zero clears turn/warning words64/68/88 and sets CAN_Msg flags."
+    },
+    {
+      "addr": "0x193cac",
+      "name": "SendCameraKey",
+      "behavior": "Argument intentionally ignored; vtable slot2c command0xc7, one initialized payload byte1."
+    },
+    {
+      "addr": "0x19425a",
+      "name": "AmpConfigTask",
+      "behavior": "Unsigned counter1244 wraps; values>5 reset and inspect subtype. Subtype11 sends AmpConfig0; otherwise query subtype again and subtype12 sends AmpConfig1. Actual native amplifier helper sends0x83/[0x2f,arg]."
+    },
+    {
+      "addr": "0x1945fa",
+      "name": "AirKey",
+      "behavior": "Vtable slot2c command0xe1, six independent initialized payload bytes, then Sleep50."
+    },
+    {
+      "addr": "0xf9728",
+      "name": "NissanRzcAirKey",
+      "behavior": "Capture cache once, null-return, narrow six independent jint arguments to bytes. Thumb verification corrected typed decompiler aliasing of stacked arguments."
+    },
+    {
+      "addr": "0x11ae38",
+      "name": "NissanRzcGetMeterInfo",
+      "behavior": "Capture native pointer before InitDataClass; ignore its return. Publish Update1040,UpdateOnce1044,Ybdw1048, then clear captured Update word even if callbacks swap cache."
+    }
+  ],
+  "integrated_pipelines": [
+    "NissanRzcAirKey0xf9728 -> actual AirKey0x1945fa -> recorded virtual sender and Sleep",
+    "actual DealMeterInfo0x193a24 -> NissanRzcGetMeterInfo0x11ae38",
+    "DealInfoRzc0x192ec8 -> actual GetCarInfo0xe4a98",
+    "DealInfoRzc0x192ec8 -> actual GetCarInfoAidl",
+    "DealInfoRzcUser0x193bc2 -> actual GetCarInfo0xe4a98",
+    "DealInfoRzcUser0x193bc2 -> actual GetCarInfoAidl"
+  ],
+  "test_dependencies": [
+    "abi/meter_decoders.cpp",
+    "abi/car_info_getters.cpp",
+    "abi/media_bridge.cpp",
+    "abi/jni_getters.cpp",
+    "abi/bcd_converters.cpp",
+    "abi/native_commands.cpp",
+    "tools/test_car_info_getters_arm.py AST fixture; hashed with direct Runtime.hpp and CCan.hpp"
+  ],
+  "validation": {
+    "strict_arm32_syntax": "PASS: clang armv7a-linux-androideabi21 -mthumb -std=c++17 -Wall -Wextra -Wpedantic -Werror -fno-strict-aliasing -fwrapv -fsyntax-only on both production sources",
+    "tests": [
+      {
+        "report": "reports/arm-nissan-rzc-profile-differential.json",
+        "executed_test": "tools/test_nissan_rzc_profile_arm.py",
+        "comparisons": 2654208,
+        "returncode": 0,
+        "strict_provenance_matches": true
+      },
+      {
+        "report": "reports/arm-nissan-rzc-jni-integrated-differential.json",
+        "executed_test": "tools/test_nissan_rzc_jni_integrated_arm.py",
+        "comparisons": 589824,
+        "returncode": 0,
+        "strict_provenance_matches": true
+      },
+      {
+        "report": "reports/arm-nissan-rzc-profile-integrated-differential.json",
+        "executed_test": "tools/test_nissan_rzc_profile_integrated_arm.py",
+        "comparisons": 786432,
+        "returncode": 0,
+        "strict_provenance_matches": true
+      }
+    ],
+    "total_comparisons": 4030464
+  },
+  "domains_and_limits": [
+    "Tests use fully initialized 8192-byte backing stores; real factory object size is4680bytes. Native alias fixtures may access beyond the real allocation but stay within backing storage; this does not establish behavior for insufficiently sized caller storage.",
+    "Packets are at least32readable bytes and separate256-byte buffers or bounded backing aliases. Even metadata advertising short receive lengths has12readable bytes, as the original loads several trip fields before testing length. No malformed-memory or undefined-read test domains.",
+    "Native comparison:73728cases x3repeats x12methods, including65536byte pairs and8192bounded aliases; all state, packet, return and ordered callbacks compared. Actual BcdToDec and AmpConfig execute on both sides.",
+    "JNI/meter comparison:65536cases x3repeats x3paths. Null/present cache, six signed JNI argument edges, changed caches/vtables/payloads, captured pointer and final flag clear are checked against original.",
+    "Common pipeline:65536cases x3repeats x4paths with real GetCarInfo/GetCarInfoAidl and real GetCans. JNI publication, GetCanInfo, UI and ticks are deterministic recording boundaries. State/configuration/array mutations and active pointer swaps are compared.",
+    "Boundary methods are modeled where the task concerns calling behavior; these tests do not establish full hardware, Android VM, scheduling, or all-input equivalence. No binary replacement claim."
+  ],
+  "central_files_modified": false
+}

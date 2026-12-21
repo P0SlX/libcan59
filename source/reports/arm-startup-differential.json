@@ -1,0 +1,25 @@
+{
+  "functions": 1,
+  "startup_ids": 441,
+  "object_states": 2,
+  "fs_variants": 5,
+  "comparisons": 4410,
+  "returncode": 0,
+  "stdout": "PASS: startup routing, callbacks, cache writes, dependency order and returns match original ARM\n",
+  "stderr": "",
+  "scope": "Whole CanStart versus original ARM over types 0..440, five filesystem type values and null/non-null active profile. Same recording external dependencies and cache storage abstraction; compares all 335 cache slots (including stale unchanged slots), callback identities/selectors, dependency arguments/order and return. Does not execute downstream hardware/Java callbacks.",
+  "source_sha256": {
+    "../libcan59.so": "2b2b7f57833299ce909706a4e23549bcfe0f1d106ef3204243a0fc4098e45a84",
+    "../reverse-engineering/recovered/index.json": "7852b78f9e76af7d9d7b2dcdf6b82eb92a8d782e9da8106342f30c7caeda02ac",
+    "../reverse-engineering/scripts/inventory.py": "3e0d6f0f5af8b921d15ee902aed0e13ceb7c4ff3965ee3f6407729552b6c0240",
+    "abi/startup.cpp": "1284cf0ebadb99a1d22e6a639fa2bd4d45def1aa74c2c1625ba460d0afe6040e",
+    "include/can59/abi/CJNIHandler.hpp": "5c9b6bb321f2d66baffd604324d84762da9e855e93782413e56639defcded60a",
+    "include/can59/abi/JniGetters.hpp": "d81b0f2ba63013e3c6622797d73fe091b9dd74b6717e8d16e1d1f0f3daf8ffec",
+    "include/can59/abi/JniMethods.hpp": "42386520b6988c5110c9860fd6a3d1c7473f1437de06e022187a23c3f6dd358f",
+    "reports/startup.json": "5032b544f59f044f7c13e1d9f8c759d24327e04744fe15d36235a36993ee18d9",
+    "tests/support/legacy_symbols.hpp": "122fbb4a0acb8908e20ddf59b02134c6052b84bb9962091f1faf5e5e34926f76",
+    "tools/test_provenance.py": "a3f50e9681685ddcbec00b70afe27d0838b5a59346caf37f287c621e5e9a9ebb",
+    "tools/test_startup_arm.py": "53e6e78240fcd1ba6e612aab3ba4fa789239eb430cb41c211265db00347959f9",
+    "tools/toolchain.py": "ea525fa4ab4b06c3fc3c2c41c3f3ca70de20e403104288cc658a43c309c50120"
+  }
+}

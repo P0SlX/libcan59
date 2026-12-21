@@ -1,0 +1,92 @@
+[
+  {
+    "index": "1213",
+    "table_vma": "0x2568e0",
+    "name": "GmRzcGetOnStarWifiPoint",
+    "signature": "(Lcom/lgb/canmodule/CanDataInfo$GM_OnStar_Wifi_Point;)V",
+    "pointer": "0xfbadd",
+    "addr": "0xfbadc",
+    "thumb": "True",
+    "symbols": "GmRzcGetOnStarWifiPoint",
+    "return": "void",
+    "arguments": [
+      {
+        "type": "void*",
+        "jni_type": "jobject",
+        "name": "arg0",
+        "signature": "Lcom/lgb/canmodule/CanDataInfo$GM_OnStar_Wifi_Point;"
+      }
+    ],
+    "source": "abi/gm_rzc_getters.cpp",
+    "returncode": 0,
+    "error": null,
+    "output": "evidence/typed-gm-rzc-getters/fbadc.c",
+    "assertions": "evidence/typed-gm-rzc-getters/batch.assertions",
+    "assertions_sha256": "d60b0007a5a58ef3f23686c2f00766d2d35b766c8b6e8c205f5763d9a62a7ea7",
+    "output_sha256": "e2ead98e45d3cb9429df2100217deb1fc26cb8184cd471adc23cfdd59982698f",
+    "json_output": "evidence/typed-gm-rzc-getters/batch.json",
+    "json_sha256": "53e4a257aa9e1c6785cc19bdaa9f6ecf1378f79f29ddce42d07fc77687d30189"
+  },
+  {
+    "index": "1214",
+    "table_vma": "0x2568ec",
+    "name": "GmRzcGetOnStarWifiPassWord",
+    "signature": "(Lcom/lgb/canmodule/CanDataInfo$GM_OnStar_Wifi_PassWord;)V",
+    "pointer": "0xfbb49",
+    "addr": "0xfbb48",
+    "thumb": "True",
+    "symbols": "GmRzcGetOnStarWifiPassWord",
+    "return": "void",
+    "arguments": [
+      {
+        "type": "void*",
+        "jni_type": "jobject",
+        "name": "arg0",
+        "signature": "Lcom/lgb/canmodule/CanDataInfo$GM_OnStar_Wifi_PassWord;"
+      }
+    ],
+    "source": "abi/gm_rzc_getters.cpp",
+    "returncode": 0,
+    "error": null,
+    "output": "evidence/typed-gm-rzc-getters/fbb48.c",
+    "assertions": "evidence/typed-gm-rzc-getters/batch.assertions",
+    "assertions_sha256": "d60b0007a5a58ef3f23686c2f00766d2d35b766c8b6e8c205f5763d9a62a7ea7",
+    "output_sha256": "ad5448c2c8f9dec6f38ada3388f5a21aa42ee57ef20daf9825c7a342f3a2a98d",
+    "json_output": "evidence/typed-gm-rzc-getters/batch.json",
+    "json_sha256": "53e4a257aa9e1c6785cc19bdaa9f6ecf1378f79f29ddce42d07fc77687d30189"
+  },
+  {
+    "index": "1216",
+    "table_vma": "0x256904",
+    "name": "GmRzcGetCarInfo3",
+    "signature": "(Lcom/lgb/canmodule/CanDataInfo$GM_CarInfo3;I)V",
+    "pointer": "0xfbc5d",
+    "addr": "0xfbc5c",
+    "thumb": "True",
+    "symbols": "GmRzcGetCarInfo3",
+    "return": "void",
+    "arguments": [
+      {
+        "type": "void*",
+        "jni_type": "jobject",
+        "name": "arg0",
+        "signature": "Lcom/lgb/canmodule/CanDataInfo$GM_CarInfo3;"
+      },
+      {
+        "type": "int",
+        "jni_type": "jint",
+        "name": "arg1",
+        "signature": "I"
+      }
+    ],
+    "source": "abi/gm_rzc_getters.cpp",
+    "returncode": 0,
+    "error": null,
+    "output": "evidence/typed-gm-rzc-getters/fbc5c.c",
+    "assertions": "evidence/typed-gm-rzc-getters/batch.assertions",
+    "assertions_sha256": "d60b0007a5a58ef3f23686c2f00766d2d35b766c8b6e8c205f5763d9a62a7ea7",
+    "output_sha256": "356ceb95201e719beb57626371033825f3bc5853a3fa6fcf3d2d86fad21723cb",
+    "json_output": "evidence/typed-gm-rzc-getters/batch.json",
+    "json_sha256": "53e4a257aa9e1c6785cc19bdaa9f6ecf1378f79f29ddce42d07fc77687d30189"
+  }
+]

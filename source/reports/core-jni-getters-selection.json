@@ -1,0 +1,152 @@
+[
+  {
+    "index": "8",
+    "table_vma": "0x253064",
+    "name": "GetVersion",
+    "signature": "(Lcom/lgb/canmodule/CanDataInfo$CAN_VerInfo;)V",
+    "pointer": "0xccfcd",
+    "addr": "0xccfcc",
+    "thumb": "True",
+    "symbols": "GetVersion"
+  },
+  {
+    "index": "9",
+    "table_vma": "0x253070",
+    "name": "GetFactoryVersion",
+    "signature": "(Lcom/lgb/canmodule/CanDataInfo$CAN_FactoryVerInfo;)V",
+    "pointer": "0xcd075",
+    "addr": "0xcd074",
+    "thumb": "True",
+    "symbols": "GetFactoryVersion"
+  },
+  {
+    "index": "10",
+    "table_vma": "0x25307c",
+    "name": "GetFactoryVersion2",
+    "signature": "(Lcom/lgb/canmodule/CanDataInfo$CAN_FactoryVerInfo;)V",
+    "pointer": "0xcd101",
+    "addr": "0xcd100",
+    "thumb": "True",
+    "symbols": "GetFactoryVersion2"
+  },
+  {
+    "index": "11",
+    "table_vma": "0x253088",
+    "name": "GetACInfo",
+    "signature": "(Lcom/lgb/canmodule/CanDataInfo$CAN_ACInfo;)V",
+    "pointer": "0xcd18d",
+    "addr": "0xcd18c",
+    "thumb": "True",
+    "symbols": "GetACInfo"
+  },
+  {
+    "index": "12",
+    "table_vma": "0x253094",
+    "name": "GetDoorInfo",
+    "signature": "(Lcom/lgb/canmodule/CanDataInfo$CAN_DoorInfo;)V",
+    "pointer": "0xcd7cd",
+    "addr": "0xcd7cc",
+    "thumb": "True",
+    "symbols": "GetDoorInfo"
+  },
+  {
+    "index": "13",
+    "table_vma": "0x2530a0",
+    "name": "GetEpsInfo",
+    "signature": "(Lcom/lgb/canmodule/CanDataInfo$CAN_EpsInfo;)V",
+    "pointer": "0xcd8bd",
+    "addr": "0xcd8bc",
+    "thumb": "True",
+    "symbols": "GetEpsInfo"
+  },
+  {
+    "index": "14",
+    "table_vma": "0x2530ac",
+    "name": "GetRadarInfo",
+    "signature": "(Lcom/lgb/canmodule/CanDataInfo$CAN_RadarInfo;Lcom/lgb/canmodule/CanDataInfo$CAN_RadarInfo;)V",
+    "pointer": "0xcd951",
+    "addr": "0xcd950",
+    "thumb": "True",
+    "symbols": "GetRadarInfo"
+  },
+  {
+    "index": "15",
+    "table_vma": "0x2530b8",
+    "name": "GetSeatBelt",
+    "signature": "(Lcom/lgb/canmodule/CanDataInfo$CanSeatBelt;)V",
+    "pointer": "0xcdaf9",
+    "addr": "0xcdaf8",
+    "thumb": "True",
+    "symbols": "GetSeatBelt"
+  },
+  {
+    "index": "16",
+    "table_vma": "0x2530c4",
+    "name": "IsHaveEps",
+    "signature": "()Z",
+    "pointer": "0xcdb8d",
+    "addr": "0xcdb8c",
+    "thumb": "True",
+    "symbols": "IsHaveEps"
+  },
+  {
+    "index": "17",
+    "table_vma": "0x2530d0",
+    "name": "IsHaveForeRadar",
+    "signature": "()Z",
+    "pointer": "0xcdba5",
+    "addr": "0xcdba4",
+    "thumb": "True",
+    "symbols": "IsHaveForeRadar"
+  },
+  {
+    "index": "18",
+    "table_vma": "0x2530dc",
+    "name": "IsHaveRadar",
+    "signature": "()Z",
+    "pointer": "0xcdbbd",
+    "addr": "0xcdbbc",
+    "thumb": "True",
+    "symbols": "IsHaveRadar"
+  },
+  {
+    "index": "19",
+    "table_vma": "0x2530e8",
+    "name": "IsHaveLrRadar",
+    "signature": "()Z",
+    "pointer": "0xcdbd5",
+    "addr": "0xcdbd4",
+    "thumb": "True",
+    "symbols": "IsHaveLrRadar"
+  },
+  {
+    "index": "20",
+    "table_vma": "0x2530f4",
+    "name": "GetRadarUpdateSta",
+    "signature": "()I",
+    "pointer": "0xcdc05",
+    "addr": "0xcdc04",
+    "thumb": "True",
+    "symbols": "GetRadarUpdateSta"
+  },
+  {
+    "index": "21",
+    "table_vma": "0x253100",
+    "name": "GetOutTemp",
+    "signature": "(Lcom/lgb/canmodule/CanDataInfo$CAN_OutTmp;)V",
+    "pointer": "0xcdc2d",
+    "addr": "0xcdc2c",
+    "thumb": "True",
+    "symbols": "GetOutTemp"
+  },
+  {
+    "index": "22",
+    "table_vma": "0x25310c",
+    "name": "GetSpeed",
+    "signature": "(Lcom/lgb/canmodule/CanDataInfo$CAN_Speed;)V",
+    "pointer": "0xcdcbd",
+    "addr": "0xcdcbc",
+    "thumb": "True",
+    "symbols": "GetSpeed"
+  }
+]

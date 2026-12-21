@@ -1,0 +1,61 @@
+[
+  {
+    "index": "277",
+    "table_vma": "0x253d00",
+    "name": "OldFiestaGetText",
+    "signature": "(ILcom/lgb/canmodule/CanDataInfo$FiestaInfo;)I",
+    "pointer": "0xdb47d",
+    "addr": "0xdb47c",
+    "thumb": "True",
+    "symbols": "OldFiestaGetText",
+    "arguments": [
+      {
+        "jni_type": "jint",
+        "name": "index",
+        "type": "int"
+      },
+      {
+        "jni_type": "jobject",
+        "name": "destination",
+        "type": "void*"
+      }
+    ],
+    "types": [
+      "void*",
+      "void*",
+      "int",
+      "void*"
+    ],
+    "return": "int",
+    "source": "abi/old_fiesta_remaining.cpp",
+    "returncode": 0,
+    "error": null,
+    "output": "evidence/typed-old-fiesta-remaining/db47c.c",
+    "assertions": "evidence/typed-old-fiesta-remaining/batch.assertions",
+    "assertions_sha256": "a82fe306d7b84b95672c4c4682329a9b86fdd1e829ed9c066eb6430776a952e9",
+    "output_sha256": "34267f2f28d3a2fc26b2020fb5098552366db268b8b3a9b8525a9bbc7efe7bcd",
+    "json_output": "evidence/typed-old-fiesta-remaining/batch.json",
+    "json_sha256": "90aa2b51bff09a98e0e850d7c152373d0aed91b393fdd136591810fe326423d6"
+  },
+  {
+    "addr": "0x13e2b4",
+    "name": "CCanOldFiesta::SendHostSta",
+    "symbols": [
+      "_ZN13CCanOldFiesta11SendHostStaEi"
+    ],
+    "types": [
+      "void*",
+      "int"
+    ],
+    "return": "void",
+    "source": "abi/old_fiesta_remaining.cpp",
+    "returncode": 0,
+    "error": null,
+    "output": "evidence/typed-old-fiesta-remaining/13e2b4.c",
+    "assertions": "evidence/typed-old-fiesta-remaining/batch.assertions",
+    "assertions_sha256": "a82fe306d7b84b95672c4c4682329a9b86fdd1e829ed9c066eb6430776a952e9",
+    "output_sha256": "192ebcf967166491230506f221f4118ebf808a52bd55e0a096139d37102f54be",
+    "json_output": "evidence/typed-old-fiesta-remaining/batch.json",
+    "json_sha256": "90aa2b51bff09a98e0e850d7c152373d0aed91b393fdd136591810fe326423d6"
+  }
+]

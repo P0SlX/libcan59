@@ -1,0 +1,68 @@
+[
+  {
+    "addr": "0xc8098",
+    "name": "ucslen(unsigned short const*)",
+    "symbols": [
+      "_Z6ucslenPKt"
+    ],
+    "source": "abi/id3_text.cpp",
+    "types": [
+      "unsigned short const*"
+    ],
+    "return": "unsigned int",
+    "evidence": "evidence/id3-text.asm",
+    "evidence_sha256": "e14573543d5fed26775afd445795bba193dcc4c45df0c00e7bb387050c145a42",
+    "notes": "Copy helpers preserve destination in R0. Unicode conversion encodes individual UTF-16 code units, reverses each encoded unit when requested, and returns -1 for FFFF without appending a terminator."
+  },
+  {
+    "addr": "0xc80aa",
+    "name": "ucsncpy(unsigned short*, unsigned short const*, unsigned int)",
+    "symbols": [
+      "_Z7ucsncpyPtPKtj"
+    ],
+    "source": "abi/id3_text.cpp",
+    "types": [
+      "unsigned short*",
+      "unsigned short const*",
+      "unsigned int"
+    ],
+    "return": "unsigned short*",
+    "evidence": "evidence/id3-text.asm",
+    "evidence_sha256": "e14573543d5fed26775afd445795bba193dcc4c45df0c00e7bb387050c145a42",
+    "notes": "Copy helpers preserve destination in R0. Unicode conversion encodes individual UTF-16 code units, reverses each encoded unit when requested, and returns -1 for FFFF without appending a terminator."
+  },
+  {
+    "addr": "0xc80cc",
+    "name": "ucsncpyh(char*, unsigned short const*, unsigned int)",
+    "symbols": [
+      "_Z8ucsncpyhPcPKtj"
+    ],
+    "source": "abi/id3_text.cpp",
+    "types": [
+      "char*",
+      "unsigned short const*",
+      "unsigned int"
+    ],
+    "return": "char*",
+    "evidence": "evidence/id3-text.asm",
+    "evidence_sha256": "e14573543d5fed26775afd445795bba193dcc4c45df0c00e7bb387050c145a42",
+    "notes": "Copy helpers preserve destination in R0. Unicode conversion encodes individual UTF-16 code units, reverses each encoded unit when requested, and returns -1 for FFFF without appending a terminator."
+  },
+  {
+    "addr": "0xc80e8",
+    "name": "UnicodeToUtf8(char*, char*, unsigned char)",
+    "symbols": [
+      "_Z13UnicodeToUtf8PcS_h"
+    ],
+    "source": "abi/id3_text.cpp",
+    "types": [
+      "char*",
+      "char*",
+      "unsigned char"
+    ],
+    "return": "unsigned int",
+    "evidence": "evidence/id3-text.asm",
+    "evidence_sha256": "e14573543d5fed26775afd445795bba193dcc4c45df0c00e7bb387050c145a42",
+    "notes": "Copy helpers preserve destination in R0. Unicode conversion encodes individual UTF-16 code units, reverses each encoded unit when requested, and returns -1 for FFFF without appending a terminator."
+  }
+]

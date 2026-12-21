@@ -1,0 +1,30 @@
+{
+  "result": "pass",
+  "scope": "Strict direct differential audit of the 14 requested native CCan IAP and runtime exports.",
+  "exports": 14,
+  "trials_per_export": 65536,
+  "comparisons": 917504,
+  "report": "reports/arm-native-completion-c-differential.json",
+  "harness": "tools/test_native_completion_c_arm.py",
+  "prior_evidence_assessment": {
+    "reports/arm-native-differential.json": "Its source hashes are current for native_can_iap.cpp, but it does not directly invoke these four CCan entry points and does not include runtime.cpp in provenance.",
+    "reports/native-abi.json": "Proves ABI symbol and vtable presence rather than behavior.",
+    "decision": "Directly invoke every requested original ARM entry and reconstructed export, comparing returns, mutable state and external-call traces."
+  },
+  "functions": [
+    {"addr":"0xc48a0","name":"CCan::IsRadioWin","symbol":"_ZN4CCan10IsRadioWinEv","source":"abi/native_can_iap.cpp","status":"pass","evidence":"callback null/present path, argument, call count and return"},
+    {"addr":"0xc48b2","name":"CCan::IsDevExist","symbol":"_ZN4CCan10IsDevExistEi","source":"abi/native_can_iap.cpp","status":"pass","evidence":"callback null/present path, device argument, call count and return"},
+    {"addr":"0xc4b2a","name":"CCan::SimuData","symbol":"_ZN4CCan8SimuDataEPvj","source":"abi/native_can_iap.cpp","status":"pass","domain":"valid source buffers and sizes 0..80","evidence":"return, queue bytes, queue count and full object state"},
+    {"addr":"0xc4f34","name":"CCan::SendPresetMsg","symbol":"_ZN4CCan13SendPresetMsgEhhPhhh","source":"abi/native_can_iap.cpp","status":"pass","evidence":"virtual MakeCmd arguments/payload/resulting length and no-op preset-send effect"},
+    {"addr":"0xc8034","name":"GetTickCount","symbol":"_Z12GetTickCountv","source":"abi/runtime.cpp","status":"pass","evidence":"clock_gettime clock id/output trace and wrapped millisecond return"},
+    {"addr":"0xc81a8","name":"Can_IsMsgNumAvalid","symbol":"_Z18Can_IsMsgNumAvalidv","source":"abi/runtime.cpp","status":"pass","evidence":"return across all 256 queue-count byte values"},
+    {"addr":"0xc81c4","name":"Can_GetMsgNum","symbol":"_Z13Can_GetMsgNumv","source":"abi/runtime.cpp","status":"pass","evidence":"return across all queue-count byte values"},
+    {"addr":"0xc81d4","name":"Can_ResetMsgNum","symbol":"_Z15Can_ResetMsgNumv","source":"abi/runtime.cpp","status":"pass","evidence":"complete queue state mutation"},
+    {"addr":"0xc81e4","name":"Can_GetMaxMsgNum","symbol":"_Z16Can_GetMaxMsgNumv","source":"abi/runtime.cpp","status":"pass","evidence":"direct return"},
+    {"addr":"0xc81e8","name":"Can_MsgNumAddOne","symbol":"_Z16Can_MsgNumAddOnev","source":"abi/runtime.cpp","status":"pass","evidence":"return and saturation behavior across all queue-count byte values"},
+    {"addr":"0xc8208","name":"Can_GetMsg","symbol":"_Z10Can_GetMsgi","source":"abi/runtime.cpp","status":"pass","evidence":"exact pointer result for negative, in-range and out-of-range indices without dereference"},
+    {"addr":"0xc821c","name":"Can_SendMsg","symbol":"_Z11Can_SendMsgPhi","source":"abi/runtime.cpp","status":"pass","evidence":"return and c_SendCanMsg size/payload trace"},
+    {"addr":"0xc828c","name":"Can_SendPresetMsg","symbol":"_Z17Can_SendPresetMsghPhhh","source":"abi/runtime.cpp","status":"pass","evidence":"direct no-return/no-state/no-external-effect behavior"},
+    {"addr":"0xc8860","name":"Can_GetIapInfo","symbol":"_Z14Can_GetIapInfoR10CanIapInfo","source":"abi/runtime.cpp","status":"pass","evidence":"return, output structure and CJNIUIHandler constructor/init/field/destructor trace"}
+  ]
+}

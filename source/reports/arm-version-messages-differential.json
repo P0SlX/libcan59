@@ -1,0 +1,21 @@
+{
+  "functions": 282,
+  "trials_per_function": 96,
+  "comparisons": 27072,
+  "returncode": 0,
+  "stdout": "PASS: all version message state effects, length handling and input aliasing match original ARM\n",
+  "stderr": "",
+  "scope": "Whole version-message methods versus original ARM. Sixteen length boundary values and six input-buffer placements, including overlap with fields cleared/copied by the method. Compares every byte of 8 KiB object buffers; void returns excluded. Unbounded size variants use valid backing storage.",
+  "source_sha256": {
+    "../libcan59.so": "2b2b7f57833299ce909706a4e23549bcfe0f1d106ef3204243a0fc4098e45a84",
+    "../reverse-engineering/recovered/index.json": "7852b78f9e76af7d9d7b2dcdf6b82eb92a8d782e9da8106342f30c7caeda02ac",
+    "../reverse-engineering/scripts/inventory.py": "3e0d6f0f5af8b921d15ee902aed0e13ceb7c4ff3965ee3f6407729552b6c0240",
+    "abi/version_messages.cpp": "220f69b5d21ada41cf7598c21f7ef9fdae35444f124921591669bdbbb3064489",
+    "include/can59/abi/VersionMessages.hpp": "5ce467550242e19ecfa42839101e5073e0bee0be5a20c3d00b547cb3eee0722c",
+    "reports/version-messages.json": "7d62e87deaa9e99cb4f0ce7d14c7f6d2dff32b1ffa9b9d437eb737fc8a719024",
+    "tests/support/legacy_symbols.hpp": "122fbb4a0acb8908e20ddf59b02134c6052b84bb9962091f1faf5e5e34926f76",
+    "tools/test_provenance.py": "a3f50e9681685ddcbec00b70afe27d0838b5a59346caf37f287c621e5e9a9ebb",
+    "tools/test_versions_arm.py": "1e0aa79001e6d621ecfc0b43cddfbccf2fdb562faaf5b0c985a4711c91c35ffb",
+    "tools/toolchain.py": "ea525fa4ab4b06c3fc3c2c41c3f3ca70de20e403104288cc658a43c309c50120"
+  }
+}

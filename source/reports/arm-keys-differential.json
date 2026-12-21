@@ -1,0 +1,29 @@
+{
+  "functions": 73,
+  "extra_geely_sequences": 1024,
+  "cases_per_function": 81920,
+  "event_repeats": 5,
+  "periodic_repeats": 20,
+  "comparisons": 36065280,
+  "recording_dependencies": 27,
+  "reference_call_sites": 334,
+  "globals": 3,
+  "returncode": 0,
+  "stdout": "PASS: key handlers, periodic counters, virtual calls, packets and objects match original ARM\n",
+  "stderr": "",
+  "source_sha256": {
+    "../libcan59.so": "2b2b7f57833299ce909706a4e23549bcfe0f1d106ef3204243a0fc4098e45a84",
+    "../reverse-engineering/recovered/index.json": "7852b78f9e76af7d9d7b2dcdf6b82eb92a8d782e9da8106342f30c7caeda02ac",
+    "../reverse-engineering/scripts/inventory.py": "3e0d6f0f5af8b921d15ee902aed0e13ceb7c4ff3965ee3f6407729552b6c0240",
+    "abi/keys.cpp": "fcff576ff242f03f4fb62ab422ecca99452c771a3c10f603c5623dd976d75c72",
+    "include/can59/abi/Keys.hpp": "5e5c590e5fe8ca3cb5c3488c4546b7f7ef40fd6e2ee8797fffee53226c5374d6",
+    "reports/keys-dependencies.json": "23b7f6d360e9c639eb6ea34e618fd969a83e619d1ae816a4b8496c4b962bb628",
+    "reports/keys-globals.json": "9273c2061ce3540bebad4723fa0648fc98613c893e797843ad2196f53b34c60b",
+    "reports/keys.json": "1d9f64ed074caf766f0075da8d9d0d7091a14716dd1d824a843c564fe4e51c08",
+    "tests/support/legacy_symbols.hpp": "122fbb4a0acb8908e20ddf59b02134c6052b84bb9962091f1faf5e5e34926f76",
+    "tools/test_keys_arm.py": "88ad963bed3d8d8ec0e187f0e85b49883cc9249c47feb3dc27c9a35392b5bb2a",
+    "tools/test_provenance.py": "a3f50e9681685ddcbec00b70afe27d0838b5a59346caf37f287c621e5e9a9ebb",
+    "tools/toolchain.py": "ea525fa4ab4b06c3fc3c2c41c3f3ca70de20e403104288cc658a43c309c50120"
+  },
+  "scope": "All byte-valued key/event pairs and every key across 64 subtype/state configurations. Event handlers receive duplicate initial events, repeat 2, release 0 and press 1. Five periodic handlers run 20 calls with state retained; their counters cover every initial byte and word boundaries. Extra Geely sequences cross all 256 cache values with subtypes 0,1,5,10 and 18 hold calls followed by key-0 release and a fresh press. Three byte globals, guarded full objects, the Benz input packet and defined returns are compared. A real vtable entry at offset 0x30 records BYD SendCmd1 with exact byte arguments. Dependency calls record and may mutate object/global state to expose ordering. Original bodies execute unchanged except calls to recording dependencies; no Java, hardware or vehicle effects execute."
+}

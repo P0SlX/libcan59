@@ -1,0 +1,64 @@
+[
+  {
+    "addr": "0x1e6c46",
+    "name": "CCanGeelyBoyOd::AcSet",
+    "symbols": [
+      "_ZN14CCanGeelyBoyOd5AcSetEhhhhhh"
+    ],
+    "types": [
+      "void*",
+      "unsigned char",
+      "unsigned char",
+      "unsigned char",
+      "unsigned char",
+      "unsigned char",
+      "unsigned char"
+    ],
+    "source": "abi/extended_car_aux.cpp",
+    "return_type": "void"
+  },
+  {
+    "addr": "0x1c5bac",
+    "name": "CCanSubuarRzc::AirKey",
+    "symbols": [
+      "_ZN13CCanSubuarRzc6AirKeyEhhhhhh"
+    ],
+    "types": [
+      "void*",
+      "unsigned char",
+      "unsigned char",
+      "unsigned char",
+      "unsigned char",
+      "unsigned char",
+      "unsigned char"
+    ],
+    "source": "abi/extended_car_aux.cpp",
+    "return_type": "void"
+  },
+  {
+    "addr": "0x1ea42e",
+    "name": "CCanNissanBy::CameraSet",
+    "symbols": [
+      "_ZN12CCanNissanBy9CameraSetEh"
+    ],
+    "types": [
+      "void*",
+      "unsigned char"
+    ],
+    "source": "abi/extended_car_aux.cpp",
+    "return_type": "void"
+  },
+  {
+    "addr": "0x158050",
+    "name": "CCanKrSeries::VolSet",
+    "symbols": [
+      "_ZN12CCanKrSeries6VolSetEh"
+    ],
+    "types": [
+      "void*",
+      "unsigned char"
+    ],
+    "source": "abi/extended_car_aux.cpp",
+    "return_type": "void"
+  }
+]

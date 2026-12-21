@@ -1,0 +1,20 @@
+[
+ {"addr":"0x13b7b6","name":"CCanSenova::DealSet2Info","symbols":["_ZN10CCanSenova12DealSet2InfoEPh"],"types":["void*","unsigned char*"],"return":"void","source":"abi/singleton_profiles_chunk_h.cpp"},
+ {"addr":"0x149084","name":"CCanGeelyEC7::SendBT","symbols":["_ZN12CCanGeelyEC76SendBTEv"],"types":["void*"],"return":"void","source":"abi/singleton_profiles_chunk_h.cpp"},
+ {"addr":"0x1ce01c","name":"CCanBenzVitoKx::DealTouchInfo","symbols":["_ZN14CCanBenzVitoKx13DealTouchInfoEPh"],"types":["void*","unsigned char*"],"return":"void","source":"abi/singleton_profiles_chunk_h.cpp"},
+ {"addr":"0x134120","name":"CCanHcBZCommon::SendEQInfo","symbols":["_ZN14CCanHcBZCommon10SendEQInfoEv"],"types":["void*"],"return":"void","source":"abi/singleton_profiles_chunk_h.cpp"},
+ {"addr":"0x169734","name":"CCanBenzHz::DealCmd","symbols":["_ZN10CCanBenzHz7DealCmdEh"],"types":["void*","unsigned char"],"return":"void","source":"abi/singleton_profiles_chunk_h.cpp"},
+ {"addr":"0x169d80","name":"CCanBenzHz::SendEQInfo","symbols":["_ZN10CCanBenzHz10SendEQInfoEv"],"types":["void*"],"return":"void","source":"abi/singleton_profiles_chunk_h.cpp"},
+ {"addr":"0x186fc4","name":"CCanHondaOldSysWc::SendCompassInfo","symbols":["_ZN17CCanHondaOldSysWc15SendCompassInfoEv"],"types":["void*"],"return":"unsigned","source":"abi/singleton_profiles_chunk_h.cpp"},
+ {"addr":"0x133648","name":"CCanZTClound100::DealCarCharge","symbols":["_ZN15CCanZTClound10013DealCarChargeEPh"],"types":["void*","unsigned char*"],"return":"void","source":"abi/singleton_profiles_chunk_h.cpp"},
+ {"addr":"0x14abdc","name":"CCanCS75::SendLcdDisp","symbols":["_ZN8CCanCS7511SendLcdDispEv"],"types":["void*"],"return":"void","source":"abi/singleton_profiles_chunk_h.cpp"},
+ {"addr":"0x121f2a","name":"CCanHondaDA::DealCameraSta","symbols":["_ZN11CCanHondaDA13DealCameraStaEPh"],"types":["void*","unsigned char*"],"return":"void","source":"abi/singleton_profiles_chunk_h.cpp"},
+ {"addr":"0x1fb5de","name":"CCanG2Ts::Timer","symbols":["_ZN8CCanG2Ts5TimerEv"],"types":["void*"],"return":"void","source":"abi/singleton_profiles_chunk_h.cpp"},
+ {"addr":"0x14772c","name":"CCanB50_2016::_DealKey","symbols":["_ZN12CCanB50_20168_DealKeyEhh"],"types":["void*","unsigned char","unsigned char"],"return":"unsigned","source":"abi/singleton_profiles_chunk_h.cpp"},
+ {"addr":"0x1c3b78","name":"CCanBmwRzc::Deal_SWKey","symbols":["_ZN10CCanBmwRzc10Deal_SWKeyEhh"],"types":["void*","unsigned char","unsigned char"],"return":"void","source":"abi/singleton_profiles_chunk_h.cpp"},
+ {"addr":"0x149144","name":"CCanGeelyEC7::SendCarType","symbols":["_ZN12CCanGeelyEC711SendCarTypeEv"],"types":["void*"],"return":"void","source":"abi/singleton_profiles_chunk_h.cpp"},
+ {"addr":"0x1da01a","name":"CCan_SGMW_Fl::DealChargeInfo","symbols":["_ZN12CCan_SGMW_Fl14DealChargeInfoEPh"],"types":["void*","unsigned char*"],"return":"void","source":"abi/singleton_profiles_chunk_h.cpp"},
+ {"addr":"0x1eef1e","name":"CCan_WanXiang_Fl::DealChargeInfo","symbols":["_ZN16CCan_WanXiang_Fl14DealChargeInfoEPh"],"types":["void*","unsigned char*"],"return":"void","source":"abi/singleton_profiles_chunk_h.cpp"},
+ {"addr":"0x1e9668","name":"CCanPorscheMrw::SendListInfo","symbols":["_ZN14CCanPorscheMrw12SendListInfoEv"],"types":["void*"],"return":"unsigned","source":"abi/singleton_profiles_chunk_h.cpp"},
+ {"addr":"0x157e54","name":"CCanKrSeries::CarTypeDeal","symbols":["_ZN12CCanKrSeries11CarTypeDealEv"],"types":["void*"],"return":"void","source":"abi/singleton_profiles_chunk_h.cpp"}
+]

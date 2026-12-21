@@ -1,0 +1,1304 @@
+[
+  {
+    "addr": "0xca4d4",
+    "name": "CCanVolkswagen::CalcLtRadar",
+    "symbols": [
+      "_ZN14CCanVolkswagen11CalcLtRadarEh"
+    ],
+    "assertions": "evidence/typed-radar-aux/ca4d4.assertions",
+    "output": "evidence/typed-radar-aux/ca4d4.c",
+    "dependencies": {
+      "_Z7GetCansh": {
+        "addr": "0xc83d4",
+        "name": "GetCans(unsigned char)",
+        "symbol": "_Z7GetCansh",
+        "types": [
+          "unsigned char"
+        ],
+        "return": "unsigned char",
+        "member": false,
+        "inferred_kuna_return": "char"
+      }
+    },
+    "types": [
+      "void*",
+      "unsigned char"
+    ],
+    "return": "unsigned int",
+    "assertions_sha256": "95baa32f7522ad9ae6b4f3728f33a4bffe4214a3cf47780e790cfe67baa741c3",
+    "source": "abi/radar_aux.cpp",
+    "returncode": 0,
+    "output_sha256": "280def71922f79e7a0422aeea1fb3b065cc6c98f3c85f8cfe9fdcf51d8b98076"
+  },
+  {
+    "addr": "0x12f606",
+    "name": "CCanBX80::_CalcRadarVal",
+    "symbols": [
+      "_ZN8CCanBX8013_CalcRadarValEh"
+    ],
+    "assertions": "evidence/typed-radar-aux/12f606.assertions",
+    "output": "evidence/typed-radar-aux/12f606.c",
+    "dependencies": {},
+    "types": [
+      "void*",
+      "unsigned char"
+    ],
+    "return": "unsigned int",
+    "assertions_sha256": "c4ac07e5e342850bcaee3418c1cafd7e4e811ab99c8a1dc0c00c2af855bdf097",
+    "source": "abi/radar_aux.cpp",
+    "returncode": 0,
+    "output_sha256": "9b9c180e88c108c52a47d0705268c3959f677a0bd5324ee8f8811e2d5cddad61"
+  },
+  {
+    "addr": "0x1329e4",
+    "name": "CCanChryslerOther::CalcRadar",
+    "symbols": [
+      "_ZN17CCanChryslerOther9CalcRadarEhh"
+    ],
+    "assertions": "evidence/typed-radar-aux/1329e4.assertions",
+    "output": "evidence/typed-radar-aux/1329e4.c",
+    "dependencies": {},
+    "types": [
+      "void*",
+      "unsigned char",
+      "unsigned char"
+    ],
+    "return": "unsigned char",
+    "assertions_sha256": "41b1fa80c179a3da399170efa83432be796476823a89b3fa26b7142d53d15cf6",
+    "source": "abi/radar_aux.cpp",
+    "returncode": 0,
+    "output_sha256": "7a59b2085dd0c5f26a2893a6ee129fcd9e70f70abe1f5a76d89d34bf7dc9690b"
+  },
+  {
+    "addr": "0x1377e4",
+    "name": "CCanMZD3_Axela::calcRadar",
+    "symbols": [
+      "_ZN14CCanMZD3_Axela9calcRadarEh"
+    ],
+    "assertions": "evidence/typed-radar-aux/1377e4.assertions",
+    "output": "evidence/typed-radar-aux/1377e4.c",
+    "dependencies": {},
+    "types": [
+      "void*",
+      "unsigned char"
+    ],
+    "return": "unsigned char",
+    "assertions_sha256": "1894b8441dfb53e12f50159b3bda8a949252b2bd5976c61cc25297b1c5d8e1be",
+    "source": "abi/radar_aux.cpp",
+    "returncode": 0,
+    "output_sha256": "7c8e4d57282eabe081e5c5a8146f379b21b9f303765e6103ff073fb13ffd4ba0"
+  },
+  {
+    "addr": "0x13ebc4",
+    "name": "CCanKadjar::CalcLtRadar",
+    "symbols": [
+      "_ZN10CCanKadjar11CalcLtRadarEh"
+    ],
+    "assertions": "evidence/typed-radar-aux/13ebc4.assertions",
+    "output": "evidence/typed-radar-aux/13ebc4.c",
+    "dependencies": {},
+    "types": [
+      "void*",
+      "unsigned char"
+    ],
+    "return": "unsigned char",
+    "assertions_sha256": "0161044bad94ba3997ff21320f38c3990e0c70990efe83c797706213a89434c4",
+    "source": "abi/radar_aux.cpp",
+    "returncode": 0,
+    "output_sha256": "9181cc0d0ba5a81bd0f567a052d0e127b0be364e9b870f9158f00b260f21ef8a"
+  },
+  {
+    "addr": "0x13fb60",
+    "name": "CCanSLOutLander::calcRadar",
+    "symbols": [
+      "_ZN15CCanSLOutLander9calcRadarEh"
+    ],
+    "assertions": "evidence/typed-radar-aux/13fb60.assertions",
+    "output": "evidence/typed-radar-aux/13fb60.c",
+    "dependencies": {},
+    "types": [
+      "void*",
+      "unsigned char"
+    ],
+    "return": "unsigned char",
+    "assertions_sha256": "f98596c6a08c60e6e1bf526b2b54d04e94dd9d191a62fb80247b35b00d363234",
+    "source": "abi/radar_aux.cpp",
+    "returncode": 0,
+    "output_sha256": "43678fe79ebeb7e32be7a937f4569eec24749a29e06442a4b40faafef75c4c87"
+  },
+  {
+    "addr": "0x142a12",
+    "name": "CCanZtDMx5::CalcRadar",
+    "symbols": [
+      "_ZN10CCanZtDMx59CalcRadarEhi"
+    ],
+    "assertions": "evidence/typed-radar-aux/142a12.assertions",
+    "output": "evidence/typed-radar-aux/142a12.c",
+    "dependencies": {
+      "_ZNK4CCan13GetCanSubTypeEv": {
+        "addr": "0xc48ca",
+        "name": "CCan::GetCanSubType() const",
+        "symbol": "_ZNK4CCan13GetCanSubTypeEv",
+        "types": [
+          "void*"
+        ],
+        "return": "unsigned int",
+        "member": true,
+        "inferred_kuna_return": "unsigned int"
+      }
+    },
+    "types": [
+      "void*",
+      "unsigned char",
+      "int"
+    ],
+    "return": "unsigned int",
+    "assertions_sha256": "def3dcc3560d98f70f4fef1bcb4e32894c7227f8337e0828b70456a8d18c18fd",
+    "source": "abi/radar_aux.cpp",
+    "returncode": 0,
+    "output_sha256": "edbd2768c3d4d1c37eb93638436c86d61acf8fccc6f6a09c57609b619718b680"
+  },
+  {
+    "addr": "0x146b78",
+    "name": "CCanDffg::CalcRadar",
+    "symbols": [
+      "_ZN8CCanDffg9CalcRadarEhh"
+    ],
+    "assertions": "evidence/typed-radar-aux/146b78.assertions",
+    "output": "evidence/typed-radar-aux/146b78.c",
+    "dependencies": {},
+    "types": [
+      "void*",
+      "unsigned char",
+      "unsigned char"
+    ],
+    "return": "unsigned int",
+    "assertions_sha256": "1127dba84024d6f6e56a280a525909fa1d63368d20d9e7ccc3ed5b19618e48c7",
+    "source": "abi/radar_aux.cpp",
+    "returncode": 0,
+    "output_sha256": "306395f7a433e7bf522aba51b70494ed799d02fc32aa3099590dab05f56bfe8c"
+  },
+  {
+    "addr": "0x149a2c",
+    "name": "CCanCS75::calcRadar",
+    "symbols": [
+      "_ZN8CCanCS759calcRadarEh"
+    ],
+    "assertions": "evidence/typed-radar-aux/149a2c.assertions",
+    "output": "evidence/typed-radar-aux/149a2c.c",
+    "dependencies": {},
+    "types": [
+      "void*",
+      "unsigned char"
+    ],
+    "return": "unsigned char",
+    "assertions_sha256": "6bd4f9105e45261b650eea2d8d8fe7b51c4aa8e832491f3d9a4c7927d6a61c89",
+    "source": "abi/radar_aux.cpp",
+    "returncode": 0,
+    "output_sha256": "d21b42719c7686ec79984818b863213c276933ce7bf40ca29eedb6c48d648c23"
+  },
+  {
+    "addr": "0x149aa2",
+    "name": "CCanCS75::calcRadar2",
+    "symbols": [
+      "_ZN8CCanCS7510calcRadar2Eh"
+    ],
+    "assertions": "evidence/typed-radar-aux/149aa2.assertions",
+    "output": "evidence/typed-radar-aux/149aa2.c",
+    "dependencies": {},
+    "types": [
+      "void*",
+      "unsigned char"
+    ],
+    "return": "unsigned char",
+    "assertions_sha256": "a6dcc316f2d6b05a18f62cc15253d3203b39640cb5e5359c25986847585bfbce",
+    "source": "abi/radar_aux.cpp",
+    "returncode": 0,
+    "output_sha256": "c62f8c1fb44a83880f87e1487c4481defa0824b9ec635f0c4b0d5991c9b06e55"
+  },
+  {
+    "addr": "0x14c140",
+    "name": "CCanCcH2::CalcRadar",
+    "symbols": [
+      "_ZN8CCanCcH29CalcRadarEh"
+    ],
+    "assertions": "evidence/typed-radar-aux/14c140.assertions",
+    "output": "evidence/typed-radar-aux/14c140.c",
+    "dependencies": {
+      "_ZNK4CCan13GetCanSubTypeEv": {
+        "addr": "0xc48ca",
+        "name": "CCan::GetCanSubType() const",
+        "symbol": "_ZNK4CCan13GetCanSubTypeEv",
+        "types": [
+          "void*"
+        ],
+        "return": "unsigned int",
+        "member": true,
+        "inferred_kuna_return": "unsigned int"
+      }
+    },
+    "types": [
+      "void*",
+      "unsigned char"
+    ],
+    "return": "unsigned int",
+    "assertions_sha256": "69e5fc977cefc3d565db030e7150ced858875428b27e65359f7bbbbb52167859",
+    "source": "abi/radar_aux.cpp",
+    "returncode": 0,
+    "output_sha256": "f9c1ad7897a87720b15b73c0702b1989f766f244754b873746eaa53704e0ae6d"
+  },
+  {
+    "addr": "0x150d5e",
+    "name": "CCanGmSb::CalcRadar",
+    "symbols": [
+      "_ZN8CCanGmSb9CalcRadarEh"
+    ],
+    "assertions": "evidence/typed-radar-aux/150d5e.assertions",
+    "output": "evidence/typed-radar-aux/150d5e.c",
+    "dependencies": {
+      "_ZNK4CCan13GetCanSubTypeEv": {
+        "addr": "0xc48ca",
+        "name": "CCan::GetCanSubType() const",
+        "symbol": "_ZNK4CCan13GetCanSubTypeEv",
+        "types": [
+          "void*"
+        ],
+        "return": "unsigned int",
+        "member": true,
+        "inferred_kuna_return": "unsigned int"
+      }
+    },
+    "types": [
+      "void*",
+      "unsigned char"
+    ],
+    "return": "unsigned int",
+    "assertions_sha256": "6a9e44abc7bb389468fca78e3ad9db1202fbfe0e6c63f08e2550f5fa44c8ac74",
+    "source": "abi/radar_aux.cpp",
+    "returncode": 0,
+    "output_sha256": "71f97c19390bada0b71c13e4d9d9a109a6b240b6fb4faae2ba1635a5cd02cede"
+  },
+  {
+    "addr": "0x1574f4",
+    "name": "CCanKrSeries::CalcRadar",
+    "symbols": [
+      "_ZN12CCanKrSeries9CalcRadarEh"
+    ],
+    "assertions": "evidence/typed-radar-aux/1574f4.assertions",
+    "output": "evidence/typed-radar-aux/1574f4.c",
+    "dependencies": {},
+    "types": [
+      "void*",
+      "unsigned char"
+    ],
+    "return": "unsigned int",
+    "assertions_sha256": "3b5f45a2d264c19a6f4958cafbc5057aec9474a953b50ae9b231ab69e846cdd7",
+    "source": "abi/radar_aux.cpp",
+    "returncode": 0,
+    "output_sha256": "d4165ec1a0013097cd9f411151f2c317e93f588f1f0347dcb2fbb11b0e71c1a4"
+  },
+  {
+    "addr": "0x15a2a8",
+    "name": "CCanMZD_CX5::calcRadar",
+    "symbols": [
+      "_ZN11CCanMZD_CX59calcRadarEh"
+    ],
+    "assertions": "evidence/typed-radar-aux/15a2a8.assertions",
+    "output": "evidence/typed-radar-aux/15a2a8.c",
+    "dependencies": {},
+    "types": [
+      "void*",
+      "unsigned char"
+    ],
+    "return": "unsigned char",
+    "assertions_sha256": "ffba3f36b00b5e16246f112490bb094305ffaceb78e7066a2417970109d4992f",
+    "source": "abi/radar_aux.cpp",
+    "returncode": 0,
+    "output_sha256": "b8b1eeea1cf212af4ad28fbfbd28fc0b9eb3e280a776cb3d56fa74efe1f0ca34"
+  },
+  {
+    "addr": "0x15f20c",
+    "name": "CCanGolfBaseXp::CalcLrRadarValue",
+    "symbols": [
+      "_ZN14CCanGolfBaseXp16CalcLrRadarValueEh"
+    ],
+    "assertions": "evidence/typed-radar-aux/15f20c.assertions",
+    "output": "evidence/typed-radar-aux/15f20c.c",
+    "dependencies": {
+      "_Z7GetCansh": {
+        "addr": "0xc83d4",
+        "name": "GetCans(unsigned char)",
+        "symbol": "_Z7GetCansh",
+        "types": [
+          "unsigned char"
+        ],
+        "return": "unsigned char",
+        "member": false,
+        "inferred_kuna_return": "char"
+      }
+    },
+    "types": [
+      "void*",
+      "unsigned char"
+    ],
+    "return": "unsigned int",
+    "assertions_sha256": "b3bb2567a8f2df7bb1514fb012a3f5aa340cf8ed3b9371cf5ce714bdd44d5c01",
+    "source": "abi/radar_aux.cpp",
+    "returncode": 0,
+    "output_sha256": "427c8f2a9cb424751ba92a7ea4107e557432687b04a9fff7a64f278b500801c8"
+  },
+  {
+    "addr": "0x16226c",
+    "name": "CCanSailDtT60Rzc::CalcRadar",
+    "symbols": [
+      "_ZN16CCanSailDtT60Rzc9CalcRadarEh"
+    ],
+    "assertions": "evidence/typed-radar-aux/16226c.assertions",
+    "output": "evidence/typed-radar-aux/16226c.c",
+    "dependencies": {},
+    "types": [
+      "void*",
+      "unsigned char"
+    ],
+    "return": "unsigned int",
+    "assertions_sha256": "d429bf598e867ada829785051a1d923129f50187eb52020588b9bd7abd0e47d7",
+    "source": "abi/radar_aux.cpp",
+    "returncode": 0,
+    "output_sha256": "3c142fea4d19a04fe43b8d58bdf984e437765783c5ac6818f0471a02b54f950d"
+  },
+  {
+    "addr": "0x16d712",
+    "name": "CCanGolfWc::CalcLtRadar",
+    "symbols": [
+      "_ZN10CCanGolfWc11CalcLtRadarEh"
+    ],
+    "assertions": "evidence/typed-radar-aux/16d712.assertions",
+    "output": "evidence/typed-radar-aux/16d712.c",
+    "dependencies": {
+      "_Z7GetCansh": {
+        "addr": "0xc83d4",
+        "name": "GetCans(unsigned char)",
+        "symbol": "_Z7GetCansh",
+        "types": [
+          "unsigned char"
+        ],
+        "return": "unsigned char",
+        "member": false,
+        "inferred_kuna_return": "char"
+      }
+    },
+    "types": [
+      "void*",
+      "unsigned char"
+    ],
+    "return": "unsigned int",
+    "assertions_sha256": "fa79456a23510a861e4d1161f808422ef7e69cefa7659e85ee3b27a7274d446d",
+    "source": "abi/radar_aux.cpp",
+    "returncode": 0,
+    "output_sha256": "40190cf0d143760766b4fb8f011872a2afbafc3fcbd2f830e446454b9c1e1263"
+  },
+  {
+    "addr": "0x16f074",
+    "name": "CCanVwWc::CalcRadar",
+    "symbols": [
+      "_ZN8CCanVwWc9CalcRadarEh"
+    ],
+    "assertions": "evidence/typed-radar-aux/16f074.assertions",
+    "output": "evidence/typed-radar-aux/16f074.c",
+    "dependencies": {},
+    "types": [
+      "void*",
+      "unsigned char"
+    ],
+    "return": "unsigned char",
+    "assertions_sha256": "d73306f17be3f8c07ac6072b735637e21bfd53e2b1a536649b2177c618fb5deb",
+    "source": "abi/radar_aux.cpp",
+    "returncode": 0,
+    "output_sha256": "0bcfae1a9a983ecdffa44538a820f22397f3006c82417781268cec08bb243a74"
+  },
+  {
+    "addr": "0x16fef4",
+    "name": "CCanToyotaWc::CalcRadar",
+    "symbols": [
+      "_ZN12CCanToyotaWc9CalcRadarEh"
+    ],
+    "assertions": "evidence/typed-radar-aux/16fef4.assertions",
+    "output": "evidence/typed-radar-aux/16fef4.c",
+    "dependencies": {
+      "_ZNK4CCan13GetCanSubTypeEv": {
+        "addr": "0xc48ca",
+        "name": "CCan::GetCanSubType() const",
+        "symbol": "_ZNK4CCan13GetCanSubTypeEv",
+        "types": [
+          "void*"
+        ],
+        "return": "unsigned int",
+        "member": true,
+        "inferred_kuna_return": "unsigned int"
+      }
+    },
+    "types": [
+      "void*",
+      "unsigned char"
+    ],
+    "return": "unsigned char",
+    "assertions_sha256": "e6eb28b825ab1549f1ff20dcfa42536780a6f9eb3a4a281ab94ac36d7d425909",
+    "source": "abi/radar_aux.cpp",
+    "returncode": 0,
+    "output_sha256": "97409be6a32e7e0d87ecb13ecd835578bf68314c64a83eb247b4cb90fb5ab691"
+  },
+  {
+    "addr": "0x1770f0",
+    "name": "CCanNissanWc::CalcRadar",
+    "symbols": [
+      "_ZN12CCanNissanWc9CalcRadarEhh"
+    ],
+    "assertions": "evidence/typed-radar-aux/1770f0.assertions",
+    "output": "evidence/typed-radar-aux/1770f0.c",
+    "dependencies": {},
+    "types": [
+      "void*",
+      "unsigned char",
+      "unsigned char"
+    ],
+    "return": "unsigned char",
+    "assertions_sha256": "d177f93bf19c0b527a8753fc1e9b7d19fcd19f447b75edd984571fc4ae3a1eea",
+    "source": "abi/radar_aux.cpp",
+    "returncode": 0,
+    "output_sha256": "51327f8aae3459c1a7e6690cff05895624946cb9af3472852466c00de8f49f21"
+  },
+  {
+    "addr": "0x17a888",
+    "name": "CCanHyundaiWc::CalcRadar",
+    "symbols": [
+      "_ZN13CCanHyundaiWc9CalcRadarEhh"
+    ],
+    "assertions": "evidence/typed-radar-aux/17a888.assertions",
+    "output": "evidence/typed-radar-aux/17a888.c",
+    "dependencies": {},
+    "types": [
+      "void*",
+      "unsigned char",
+      "unsigned char"
+    ],
+    "return": "unsigned char",
+    "assertions_sha256": "a1418ec0ebd15249bde398fbcec1f057664f602379e8f032d63b3cbe2ca05abb",
+    "source": "abi/radar_aux.cpp",
+    "returncode": 0,
+    "output_sha256": "0e77cf1eb945b206a49cbed595510d4cbc22cda8d843ec9e7caa372fc43a273b"
+  },
+  {
+    "addr": "0x17b594",
+    "name": "CCanCCWc::CalcRadar",
+    "symbols": [
+      "_ZN8CCanCCWc9CalcRadarEhh"
+    ],
+    "assertions": "evidence/typed-radar-aux/17b594.assertions",
+    "output": "evidence/typed-radar-aux/17b594.c",
+    "dependencies": {},
+    "types": [
+      "void*",
+      "unsigned char",
+      "unsigned char"
+    ],
+    "return": "unsigned char",
+    "assertions_sha256": "86f431aedab77bf3f8b2206976561ddaf4a03ce51f257fc48c2d9afa5b61afe0",
+    "source": "abi/radar_aux.cpp",
+    "returncode": 0,
+    "output_sha256": "e90763a890d49e79d0189ed6dfbe0a53caf41df1ce6d7002aef0b6d780aed4e1"
+  },
+  {
+    "addr": "0x17b698",
+    "name": "CCanCCWc::CalcLrRadar",
+    "symbols": [
+      "_ZN8CCanCCWc11CalcLrRadarEh"
+    ],
+    "assertions": "evidence/typed-radar-aux/17b698.assertions",
+    "output": "evidence/typed-radar-aux/17b698.c",
+    "dependencies": {},
+    "types": [
+      "void*",
+      "unsigned char"
+    ],
+    "return": "unsigned char",
+    "assertions_sha256": "1a5fc9db8442541e94656fd0388dfe2473ca6b175c6caf75b2aad1a053f0663b",
+    "source": "abi/radar_aux.cpp",
+    "returncode": 0,
+    "output_sha256": "6f24580b4251c50a492ef9f6e5490af5fef8ed5d4e0471da99b40fce7c1e5e4d"
+  },
+  {
+    "addr": "0x17dcfc",
+    "name": "CCanFordWc::CalcLtRadar",
+    "symbols": [
+      "_ZN10CCanFordWc11CalcLtRadarEh"
+    ],
+    "assertions": "evidence/typed-radar-aux/17dcfc.assertions",
+    "output": "evidence/typed-radar-aux/17dcfc.c",
+    "dependencies": {
+      "_Z7GetCansh": {
+        "addr": "0xc83d4",
+        "name": "GetCans(unsigned char)",
+        "symbol": "_Z7GetCansh",
+        "types": [
+          "unsigned char"
+        ],
+        "return": "unsigned char",
+        "member": false,
+        "inferred_kuna_return": "char"
+      }
+    },
+    "types": [
+      "void*",
+      "unsigned char"
+    ],
+    "return": "unsigned int",
+    "assertions_sha256": "3f5a984fc43fb9a25bce710847c445ba717a2dda871fbba73bfd0a458763ecad",
+    "source": "abi/radar_aux.cpp",
+    "returncode": 0,
+    "output_sha256": "9d561a80a773b0aec374123a4854c339dbefb99278d637d75aaaf63f24dae4ef"
+  },
+  {
+    "addr": "0x17f7f4",
+    "name": "CCanBJ20Wc::CalcRadar",
+    "symbols": [
+      "_ZN10CCanBJ20Wc9CalcRadarEhh"
+    ],
+    "assertions": "evidence/typed-radar-aux/17f7f4.assertions",
+    "output": "evidence/typed-radar-aux/17f7f4.c",
+    "dependencies": {},
+    "types": [
+      "void*",
+      "unsigned char",
+      "unsigned char"
+    ],
+    "return": "unsigned char",
+    "assertions_sha256": "a39baf95a1134e8bf32d8ebc18856a131d6fe620c5c61a90ab841bf48e8bd805",
+    "source": "abi/radar_aux.cpp",
+    "returncode": 0,
+    "output_sha256": "8cbe585cbc6a1f16fd09add6bb299690165b333b8ac3ab73f858b486ea9c52b5"
+  },
+  {
+    "addr": "0x18064c",
+    "name": "CCanChanACs75Wc::CalcRadar",
+    "symbols": [
+      "_ZN15CCanChanACs75Wc9CalcRadarEhh"
+    ],
+    "assertions": "evidence/typed-radar-aux/18064c.assertions",
+    "output": "evidence/typed-radar-aux/18064c.c",
+    "dependencies": {},
+    "types": [
+      "void*",
+      "unsigned char",
+      "unsigned char"
+    ],
+    "return": "unsigned char",
+    "assertions_sha256": "cd49763707f4c42d0181f306162e3fff7eab233b83b2ebd7932f65f7f5210de0",
+    "source": "abi/radar_aux.cpp",
+    "returncode": 0,
+    "output_sha256": "65975c290620f46479c664b0d219d084f13c973723fe7f5c71bfd6b638b3d553"
+  },
+  {
+    "addr": "0x180d6c",
+    "name": "CCanTrumpchiWc::CalcRadar",
+    "symbols": [
+      "_ZN14CCanTrumpchiWc9CalcRadarEh"
+    ],
+    "assertions": "evidence/typed-radar-aux/180d6c.assertions",
+    "output": "evidence/typed-radar-aux/180d6c.c",
+    "dependencies": {},
+    "types": [
+      "void*",
+      "unsigned char"
+    ],
+    "return": "unsigned char",
+    "assertions_sha256": "11d35f42b24a9bd81327fd8caac51ab30f0d8ebeb4db1df04277a966be09dad7",
+    "source": "abi/radar_aux.cpp",
+    "returncode": 0,
+    "output_sha256": "a59eb0667c4f720b61041992299e68c2d8d82c24b97ae13de4c4e1d16b502e60"
+  },
+  {
+    "addr": "0x182a34",
+    "name": "CCanBmwX1Wc::CalcRadar",
+    "symbols": [
+      "_ZN11CCanBmwX1Wc9CalcRadarEh"
+    ],
+    "assertions": "evidence/typed-radar-aux/182a34.assertions",
+    "output": "evidence/typed-radar-aux/182a34.c",
+    "dependencies": {},
+    "types": [
+      "void*",
+      "unsigned char"
+    ],
+    "return": "unsigned char",
+    "assertions_sha256": "c5304f90bac3d7439ba86928617c78fadab6ed525f7dc30594dc9994ac533b02",
+    "source": "abi/radar_aux.cpp",
+    "returncode": 0,
+    "output_sha256": "9e375edbfb2ab132114cad80ed39fc5e969327ba197afb74d2711a4108ec8b39"
+  },
+  {
+    "addr": "0x1874c6",
+    "name": "CCanCcH6Wc::CalcRadar",
+    "symbols": [
+      "_ZN10CCanCcH6Wc9CalcRadarEh"
+    ],
+    "assertions": "evidence/typed-radar-aux/1874c6.assertions",
+    "output": "evidence/typed-radar-aux/1874c6.c",
+    "dependencies": {
+      "_ZNK4CCan13GetCanSubTypeEv": {
+        "addr": "0xc48ca",
+        "name": "CCan::GetCanSubType() const",
+        "symbol": "_ZNK4CCan13GetCanSubTypeEv",
+        "types": [
+          "void*"
+        ],
+        "return": "unsigned int",
+        "member": true,
+        "inferred_kuna_return": "unsigned int"
+      }
+    },
+    "types": [
+      "void*",
+      "unsigned char"
+    ],
+    "return": "unsigned int",
+    "assertions_sha256": "043702a87225112df1c049580a074bdfff839c1431d2902c8e1fa822a1b47fd6",
+    "source": "abi/radar_aux.cpp",
+    "returncode": 0,
+    "output_sha256": "028ab9709d603065d077bbeaeccb1520183c0fa9ef8a22bfda834a6ea1684b67"
+  },
+  {
+    "addr": "0x18dde4",
+    "name": "CCanX802013Wc::CalcRadar",
+    "symbols": [
+      "_ZN13CCanX802013Wc9CalcRadarEh"
+    ],
+    "assertions": "evidence/typed-radar-aux/18dde4.assertions",
+    "output": "evidence/typed-radar-aux/18dde4.c",
+    "dependencies": {},
+    "types": [
+      "void*",
+      "unsigned char"
+    ],
+    "return": "unsigned char",
+    "assertions_sha256": "6effa2efdd6e7a7da03575223d5d9258341aa86faecc5dd69eefaf47663b88b7",
+    "source": "abi/radar_aux.cpp",
+    "returncode": 0,
+    "output_sha256": "b6191adb3e88e2eff29503a3c8ac21c96e2d0771b2b3bb5291c5e85a2eee8f05"
+  },
+  {
+    "addr": "0x19621c",
+    "name": "CCanLexusLz::calcRadar",
+    "symbols": [
+      "_ZN11CCanLexusLz9calcRadarEh"
+    ],
+    "assertions": "evidence/typed-radar-aux/19621c.assertions",
+    "output": "evidence/typed-radar-aux/19621c.c",
+    "dependencies": {},
+    "types": [
+      "void*",
+      "unsigned char"
+    ],
+    "return": "unsigned char",
+    "assertions_sha256": "6ad7bdd0a10f5517425c35fdfcaf46bc115dbf3c0993b51796287eee1cdc6baa",
+    "source": "abi/radar_aux.cpp",
+    "returncode": 0,
+    "output_sha256": "6f1629576a2ca24dcaab62807a055dadee675e6f81bd948dc3a9dffe3380b9b6"
+  },
+  {
+    "addr": "0x199056",
+    "name": "CCanGM_Rzc::CalcRadar",
+    "symbols": [
+      "_ZN10CCanGM_Rzc9CalcRadarEh"
+    ],
+    "assertions": "evidence/typed-radar-aux/199056.assertions",
+    "output": "evidence/typed-radar-aux/199056.c",
+    "dependencies": {},
+    "types": [
+      "void*",
+      "unsigned char"
+    ],
+    "return": "unsigned int",
+    "assertions_sha256": "84d89dc16f3da45a4d53ac9278c3b9cafaabdc39ec2badd7d21b77736c876075",
+    "source": "abi/radar_aux.cpp",
+    "returncode": 0,
+    "output_sha256": "e6391650ee937a8057fa4f9382309679a16a96fc0d89705fb2cbcd04611847ee"
+  },
+  {
+    "addr": "0x19c12c",
+    "name": "CCanDffg_Od::CalcRadar",
+    "symbols": [
+      "_ZN11CCanDffg_Od9CalcRadarEhh"
+    ],
+    "assertions": "evidence/typed-radar-aux/19c12c.assertions",
+    "output": "evidence/typed-radar-aux/19c12c.c",
+    "dependencies": {},
+    "types": [
+      "void*",
+      "unsigned char",
+      "unsigned char"
+    ],
+    "return": "unsigned int",
+    "assertions_sha256": "60933e722b6f970f261481014c25a09742ca049d94f3077c519231b91557da68",
+    "source": "abi/radar_aux.cpp",
+    "returncode": 0,
+    "output_sha256": "5b9aa66407bee31d624d49f9ae01d7243795dc9edb2055e8cf0f77259aacf6ae"
+  },
+  {
+    "addr": "0x19d79c",
+    "name": "CCanLuxgen_Od::CalcRadar",
+    "symbols": [
+      "_ZN13CCanLuxgen_Od9CalcRadarEh"
+    ],
+    "assertions": "evidence/typed-radar-aux/19d79c.assertions",
+    "output": "evidence/typed-radar-aux/19d79c.c",
+    "dependencies": {},
+    "types": [
+      "void*",
+      "unsigned char"
+    ],
+    "return": "unsigned char",
+    "assertions_sha256": "caec17e2253a5a6a010feb26e463ab6d89011f924f570c12af4f09808cbb42d1",
+    "source": "abi/radar_aux.cpp",
+    "returncode": 0,
+    "output_sha256": "9b09607a61eab7525c295526c158c872b2843d28e2adcd04b90f1aa3d2ec00e1"
+  },
+  {
+    "addr": "0x1a217e",
+    "name": "CCanBYDS6S7::CalcRadar",
+    "symbols": [
+      "_ZN11CCanBYDS6S79CalcRadarEi"
+    ],
+    "assertions": "evidence/typed-radar-aux/1a217e.assertions",
+    "output": "evidence/typed-radar-aux/1a217e.c",
+    "dependencies": {},
+    "types": [
+      "void*",
+      "int"
+    ],
+    "return": "unsigned int",
+    "assertions_sha256": "46254a610f8c748ae7256e17f0e79fa76bf8dd4e2d93287ff57206bfaaefe2ad",
+    "source": "abi/radar_aux.cpp",
+    "returncode": 0,
+    "output_sha256": "6556c0fc3317fe82e0b6fb39abd13c3117e2edb8610e031a2faeec9b5e72c325"
+  },
+  {
+    "addr": "0x1a2a50",
+    "name": "CCanLieBaoWc::CalcRadar",
+    "symbols": [
+      "_ZN12CCanLieBaoWc9CalcRadarEh"
+    ],
+    "assertions": "evidence/typed-radar-aux/1a2a50.assertions",
+    "output": "evidence/typed-radar-aux/1a2a50.c",
+    "dependencies": {},
+    "types": [
+      "void*",
+      "unsigned char"
+    ],
+    "return": "unsigned char",
+    "assertions_sha256": "fdc3162961ddd588963084b4aff0561f0d04e79d74f60f401b7de74c47298d45",
+    "source": "abi/radar_aux.cpp",
+    "returncode": 0,
+    "output_sha256": "5554afadb88a10fa54eb8f7c0340f7b337106711a57067cd7a8869cb97a20b2d"
+  },
+  {
+    "addr": "0x1a6824",
+    "name": "CCanFordEdgeXfy::calcRadar",
+    "symbols": [
+      "_ZN15CCanFordEdgeXfy9calcRadarEh"
+    ],
+    "assertions": "evidence/typed-radar-aux/1a6824.assertions",
+    "output": "evidence/typed-radar-aux/1a6824.c",
+    "dependencies": {},
+    "types": [
+      "void*",
+      "unsigned char"
+    ],
+    "return": "unsigned char",
+    "assertions_sha256": "4eb35f9b422996d7aef7a84386246c2a3b5afa2d372a810a2d971acc07efe502",
+    "source": "abi/radar_aux.cpp",
+    "returncode": 0,
+    "output_sha256": "2266d0338dec4ba319c79afb36a13d808ae7941b7bbb9fd346221609ace2653f"
+  },
+  {
+    "addr": "0x1a6d94",
+    "name": "CCanRenaulKoleosXfy::calcRadar",
+    "symbols": [
+      "_ZN19CCanRenaulKoleosXfy9calcRadarEh"
+    ],
+    "assertions": "evidence/typed-radar-aux/1a6d94.assertions",
+    "output": "evidence/typed-radar-aux/1a6d94.c",
+    "dependencies": {},
+    "types": [
+      "void*",
+      "unsigned char"
+    ],
+    "return": "unsigned char",
+    "assertions_sha256": "29f0b163f23653c9705726063a2f1403a8ab6c960cd1838f0ab1bb368a9e1358",
+    "source": "abi/radar_aux.cpp",
+    "returncode": 0,
+    "output_sha256": "bbdb95e14466bcb14e7665ad5eedd2d962afb4f03f7419573752ad474c4eb966"
+  },
+  {
+    "addr": "0x1a7acc",
+    "name": "CCanNissanXfy::calcRadar",
+    "symbols": [
+      "_ZN13CCanNissanXfy9calcRadarEh"
+    ],
+    "assertions": "evidence/typed-radar-aux/1a7acc.assertions",
+    "output": "evidence/typed-radar-aux/1a7acc.c",
+    "dependencies": {},
+    "types": [
+      "void*",
+      "unsigned char"
+    ],
+    "return": "unsigned int",
+    "assertions_sha256": "4c46d9d56cfc21aa421a141fb934bcc80b7cce63d04a75cd78fcaee317e28fd2",
+    "source": "abi/radar_aux.cpp",
+    "returncode": 0,
+    "output_sha256": "5807a62a6039526ce6a6d8492fe4ab2b46493262d2e81dad971c86497aadc7e8"
+  },
+  {
+    "addr": "0x1b170c",
+    "name": "CCanChanAOd::calcRadar",
+    "symbols": [
+      "_ZN11CCanChanAOd9calcRadarEh"
+    ],
+    "assertions": "evidence/typed-radar-aux/1b170c.assertions",
+    "output": "evidence/typed-radar-aux/1b170c.c",
+    "dependencies": {},
+    "types": [
+      "void*",
+      "unsigned char"
+    ],
+    "return": "unsigned char",
+    "assertions_sha256": "59e15b3a3a1438e50dca45b37e40515b3a84bb205407ffc42f866021fd85e3f4",
+    "source": "abi/radar_aux.cpp",
+    "returncode": 0,
+    "output_sha256": "e84ec2bc8e77cd548eedeed4aa8d1802bdd6707c7dc66d7acbe1265e7c9edc93"
+  },
+  {
+    "addr": "0x1bc690",
+    "name": "CCanFordDj::calcRadar",
+    "symbols": [
+      "_ZN10CCanFordDj9calcRadarEh"
+    ],
+    "assertions": "evidence/typed-radar-aux/1bc690.assertions",
+    "output": "evidence/typed-radar-aux/1bc690.c",
+    "dependencies": {},
+    "types": [
+      "void*",
+      "unsigned char"
+    ],
+    "return": "unsigned char",
+    "assertions_sha256": "da0293d96ee8fd6e1d16837dc23b312d1f6d557265e89ff971e4be5cf7611359",
+    "source": "abi/radar_aux.cpp",
+    "returncode": 0,
+    "output_sha256": "c15cee6f63720ce4fdb0c894bd1fa0bc1cd3883ffce77bf55606c22449c14b3a"
+  },
+  {
+    "addr": "0x1c2dd0",
+    "name": "CCanRenaulKoleosBaogu::calcRadar",
+    "symbols": [
+      "_ZN21CCanRenaulKoleosBaogu9calcRadarEh"
+    ],
+    "assertions": "evidence/typed-radar-aux/1c2dd0.assertions",
+    "output": "evidence/typed-radar-aux/1c2dd0.c",
+    "dependencies": {},
+    "types": [
+      "void*",
+      "unsigned char"
+    ],
+    "return": "unsigned char",
+    "assertions_sha256": "0061971ad959364cc3fb84f2ffd6fd5a048e41c811dc569de03229b7e3cd7217",
+    "source": "abi/radar_aux.cpp",
+    "returncode": 0,
+    "output_sha256": "e08f9747aace311448a5d4748544e2f2bed1745d23335bdc0b6603c8311b88ed"
+  },
+  {
+    "addr": "0x1c338c",
+    "name": "CCanTaTaLz::calcRadar",
+    "symbols": [
+      "_ZN10CCanTaTaLz9calcRadarEh"
+    ],
+    "assertions": "evidence/typed-radar-aux/1c338c.assertions",
+    "output": "evidence/typed-radar-aux/1c338c.c",
+    "dependencies": {},
+    "types": [
+      "void*",
+      "unsigned char"
+    ],
+    "return": "unsigned char",
+    "assertions_sha256": "96a33fef21365b539b9299291cb3f0a791894829cc16cd291b104aa3282ce1e5",
+    "source": "abi/radar_aux.cpp",
+    "returncode": 0,
+    "output_sha256": "7222fe19b99cb26740a090db6eb57f28652167dbce1c20829d213dfbacc8a6b9"
+  },
+  {
+    "addr": "0x1c91ec",
+    "name": "CCanFordXc::CalcLtRadar",
+    "symbols": [
+      "_ZN10CCanFordXc11CalcLtRadarEh"
+    ],
+    "assertions": "evidence/typed-radar-aux/1c91ec.assertions",
+    "output": "evidence/typed-radar-aux/1c91ec.c",
+    "dependencies": {
+      "_Z7GetCansh": {
+        "addr": "0xc83d4",
+        "name": "GetCans(unsigned char)",
+        "symbol": "_Z7GetCansh",
+        "types": [
+          "unsigned char"
+        ],
+        "return": "unsigned char",
+        "member": false,
+        "inferred_kuna_return": "char"
+      }
+    },
+    "types": [
+      "void*",
+      "unsigned char"
+    ],
+    "return": "unsigned int",
+    "assertions_sha256": "c99310b9c71b352dd28d2d9479a6ff8bfc73a159ec20bd40c84586ce261f0747",
+    "source": "abi/radar_aux.cpp",
+    "returncode": 0,
+    "output_sha256": "9236aa709f5baa5dc12d67019189795eb1db2f04367fc2fc323afc229f8be822"
+  },
+  {
+    "addr": "0x1cb1fc",
+    "name": "CCanLexushLz::calcRadar",
+    "symbols": [
+      "_ZN12CCanLexushLz9calcRadarEh"
+    ],
+    "assertions": "evidence/typed-radar-aux/1cb1fc.assertions",
+    "output": "evidence/typed-radar-aux/1cb1fc.c",
+    "dependencies": {},
+    "types": [
+      "void*",
+      "unsigned char"
+    ],
+    "return": "unsigned char",
+    "assertions_sha256": "a6ef3f657025402eeb04fd79272afdef7d58dac4dd399e41d93181e1fd2adde6",
+    "source": "abi/radar_aux.cpp",
+    "returncode": 0,
+    "output_sha256": "7ebe19e1b6a10c3a5855d1ae83e50e217511810dacabd44e9576081c36d5c3b1"
+  },
+  {
+    "addr": "0x1d0448",
+    "name": "CCanLexusBnr::calcRadar",
+    "symbols": [
+      "_ZN12CCanLexusBnr9calcRadarEh"
+    ],
+    "assertions": "evidence/typed-radar-aux/1d0448.assertions",
+    "output": "evidence/typed-radar-aux/1d0448.c",
+    "dependencies": {},
+    "types": [
+      "void*",
+      "unsigned char"
+    ],
+    "return": "unsigned char",
+    "assertions_sha256": "c08561766c5efd14fd9b6ea164ff688be915b49eaa03acd140fb955c11257137",
+    "source": "abi/radar_aux.cpp",
+    "returncode": 0,
+    "output_sha256": "3dfb7195f7e099518c6552b52cb8e29e293386d2f6b3dd4f14cc67b6cc81ea97"
+  },
+  {
+    "addr": "0x1d2af0",
+    "name": "CCanBwmMiniLz::CalcRadar",
+    "symbols": [
+      "_ZN13CCanBwmMiniLz9CalcRadarEh"
+    ],
+    "assertions": "evidence/typed-radar-aux/1d2af0.assertions",
+    "output": "evidence/typed-radar-aux/1d2af0.c",
+    "dependencies": {},
+    "types": [
+      "void*",
+      "unsigned char"
+    ],
+    "return": "unsigned int",
+    "assertions_sha256": "626e545f7495f074c7086f0d146f6b99b73ef95020396f81a729aef38a2d4878",
+    "source": "abi/radar_aux.cpp",
+    "returncode": 0,
+    "output_sha256": "c223db260a1cdbd2c5f2cb0b478b94bc281b33a1d4bc1a21328bc74c5e0967b6"
+  },
+  {
+    "addr": "0x1d481c",
+    "name": "CCanSubuarLz::calcRadar",
+    "symbols": [
+      "_ZN12CCanSubuarLz9calcRadarEh"
+    ],
+    "assertions": "evidence/typed-radar-aux/1d481c.assertions",
+    "output": "evidence/typed-radar-aux/1d481c.c",
+    "dependencies": {},
+    "types": [
+      "void*",
+      "unsigned char"
+    ],
+    "return": "unsigned char",
+    "assertions_sha256": "783e2352279ebb91a2e298f4eb7f97ccac28d29ddcfffd05f0db19b71d786ae4",
+    "source": "abi/radar_aux.cpp",
+    "returncode": 0,
+    "output_sha256": "bb262980db2e22fa424de43a689804433fef2a2ae2b9982e1672d395d2141042"
+  },
+  {
+    "addr": "0x1d5146",
+    "name": "CCanUazWc::CalcRadar",
+    "symbols": [
+      "_ZN9CCanUazWc9CalcRadarEhh"
+    ],
+    "assertions": "evidence/typed-radar-aux/1d5146.assertions",
+    "output": "evidence/typed-radar-aux/1d5146.c",
+    "dependencies": {},
+    "types": [
+      "void*",
+      "unsigned char",
+      "unsigned char"
+    ],
+    "return": "unsigned char",
+    "assertions_sha256": "838a542f6baf1faa23df29a73cb3e9656968d00760b6fc022288f462d9bfcfbe",
+    "source": "abi/radar_aux.cpp",
+    "returncode": 0,
+    "output_sha256": "e3bb486f64d4a28f826690f2a8ca579dd3c75085e7203f69c96bbdc2c20dd31d"
+  },
+  {
+    "addr": "0x1d8438",
+    "name": "CCanJaguar2Lz::calcRadar",
+    "symbols": [
+      "_ZN13CCanJaguar2Lz9calcRadarEh"
+    ],
+    "assertions": "evidence/typed-radar-aux/1d8438.assertions",
+    "output": "evidence/typed-radar-aux/1d8438.c",
+    "dependencies": {},
+    "types": [
+      "void*",
+      "unsigned char"
+    ],
+    "return": "unsigned char",
+    "assertions_sha256": "43e97275f4c94be098c0f6e423529e124b446b88d326399ee5f562c359fe51fd",
+    "source": "abi/radar_aux.cpp",
+    "returncode": 0,
+    "output_sha256": "b11dd60e5193d19f9835daaaaa87c898f043e6e6b93b5dbdd6899fe764c89439"
+  },
+  {
+    "addr": "0x1db010",
+    "name": "CCanToyotaPriusLz::calcRadar",
+    "symbols": [
+      "_ZN17CCanToyotaPriusLz9calcRadarEh"
+    ],
+    "assertions": "evidence/typed-radar-aux/1db010.assertions",
+    "output": "evidence/typed-radar-aux/1db010.c",
+    "dependencies": {},
+    "types": [
+      "void*",
+      "unsigned char"
+    ],
+    "return": "unsigned char",
+    "assertions_sha256": "265f9355270157ce728ea36c525e7222bb675ae79ab73677192dc7fcd006213a",
+    "source": "abi/radar_aux.cpp",
+    "returncode": 0,
+    "output_sha256": "0e65ebaa6ad2902bec79cd39aa20be63d61c297951a36ba5de2f1c3d9fde6606"
+  },
+  {
+    "addr": "0x1dd864",
+    "name": "CCanLandRover_Rzc::calcRadar",
+    "symbols": [
+      "_ZN17CCanLandRover_Rzc9calcRadarEh"
+    ],
+    "assertions": "evidence/typed-radar-aux/1dd864.assertions",
+    "output": "evidence/typed-radar-aux/1dd864.c",
+    "dependencies": {},
+    "types": [
+      "void*",
+      "unsigned char"
+    ],
+    "return": "unsigned int",
+    "assertions_sha256": "d604484dbf241bc24ea176f8594ef67f342e735afc53fea4480bd01132fc37de",
+    "source": "abi/radar_aux.cpp",
+    "returncode": 0,
+    "output_sha256": "ade95681be9a54b3145fe5f1fd6cd57db3c9dafc63be34c8515b28ac0d55a6d8"
+  },
+  {
+    "addr": "0x1e12c8",
+    "name": "CCanLandRoverFreelander_Lz::calcRadar",
+    "symbols": [
+      "_ZN26CCanLandRoverFreelander_Lz9calcRadarEh"
+    ],
+    "assertions": "evidence/typed-radar-aux/1e12c8.assertions",
+    "output": "evidence/typed-radar-aux/1e12c8.c",
+    "dependencies": {},
+    "types": [
+      "void*",
+      "unsigned char"
+    ],
+    "return": "unsigned int",
+    "assertions_sha256": "df06d8b49c5d728062c4b19426e66bc2da07bb3cb3dfc7654cb39165663c4c5a",
+    "source": "abi/radar_aux.cpp",
+    "returncode": 0,
+    "output_sha256": "6fd8b638996558920c8215baddf8a4c6f730e1abd08cb71cf3d2ff6ddde76233"
+  },
+  {
+    "addr": "0x1e7ebc",
+    "name": "CCanLincolnOd::CalcLtRadar",
+    "symbols": [
+      "_ZN13CCanLincolnOd11CalcLtRadarEh"
+    ],
+    "assertions": "evidence/typed-radar-aux/1e7ebc.assertions",
+    "output": "evidence/typed-radar-aux/1e7ebc.c",
+    "dependencies": {
+      "_Z7GetCansh": {
+        "addr": "0xc83d4",
+        "name": "GetCans(unsigned char)",
+        "symbol": "_Z7GetCansh",
+        "types": [
+          "unsigned char"
+        ],
+        "return": "unsigned char",
+        "member": false,
+        "inferred_kuna_return": "char"
+      }
+    },
+    "types": [
+      "void*",
+      "unsigned char"
+    ],
+    "return": "unsigned int",
+    "assertions_sha256": "7a09977589e846b7b71f59edca42f11c719df0d55394916205186723d6b3b5d8",
+    "source": "abi/radar_aux.cpp",
+    "returncode": 0,
+    "output_sha256": "45a6777034bf14dac45114b7803ebcbdf174690a2abd78eaecefea21230dc4a7"
+  },
+  {
+    "addr": "0x1ea4f0",
+    "name": "CCanToyotaLandCruiserLz::calcRadar",
+    "symbols": [
+      "_ZN23CCanToyotaLandCruiserLz9calcRadarEh"
+    ],
+    "assertions": "evidence/typed-radar-aux/1ea4f0.assertions",
+    "output": "evidence/typed-radar-aux/1ea4f0.c",
+    "dependencies": {},
+    "types": [
+      "void*",
+      "unsigned char"
+    ],
+    "return": "unsigned char",
+    "assertions_sha256": "3b05e28c794b1770ad089e4063346ebe8ed61336a4371450dd9f7799cddbab8c",
+    "source": "abi/radar_aux.cpp",
+    "returncode": 0,
+    "output_sha256": "0552db28b0f452ec85aca9761e2c92ecf6456fa20ab48e2d5c2c23ff44cb7a07"
+  },
+  {
+    "addr": "0x1ee1d8",
+    "name": "CCanAlfaRomeoLz::calcRadar",
+    "symbols": [
+      "_ZN15CCanAlfaRomeoLz9calcRadarEh"
+    ],
+    "assertions": "evidence/typed-radar-aux/1ee1d8.assertions",
+    "output": "evidence/typed-radar-aux/1ee1d8.c",
+    "dependencies": {},
+    "types": [
+      "void*",
+      "unsigned char"
+    ],
+    "return": "unsigned int",
+    "assertions_sha256": "00a3f3985211fceafc4c85aeaa3a21316148e5eff7db3d756e59365d73d7d911",
+    "source": "abi/radar_aux.cpp",
+    "returncode": 0,
+    "output_sha256": "556002901948edf8da5d2e112235ed66aba20a9744373c5ea4641e955784901c"
+  },
+  {
+    "addr": "0x1f01e8",
+    "name": "CCanSLOutLanderYs::calcRadar",
+    "symbols": [
+      "_ZN17CCanSLOutLanderYs9calcRadarEh"
+    ],
+    "assertions": "evidence/typed-radar-aux/1f01e8.assertions",
+    "output": "evidence/typed-radar-aux/1f01e8.c",
+    "dependencies": {},
+    "types": [
+      "void*",
+      "unsigned char"
+    ],
+    "return": "unsigned char",
+    "assertions_sha256": "fecbad83b028f0cf1c0330a152d63688fd1c04eb693fd5e1e2200b27e9605179",
+    "source": "abi/radar_aux.cpp",
+    "returncode": 0,
+    "output_sha256": "0441fdc5a9fb769425005d857ca4df86955f4e0155733cf424960046277f93f5"
+  },
+  {
+    "addr": "0x1f0cca",
+    "name": "CCanLandRover2Lz::calcRadar",
+    "symbols": [
+      "_ZN16CCanLandRover2Lz9calcRadarEh"
+    ],
+    "assertions": "evidence/typed-radar-aux/1f0cca.assertions",
+    "output": "evidence/typed-radar-aux/1f0cca.c",
+    "dependencies": {},
+    "types": [
+      "void*",
+      "unsigned char"
+    ],
+    "return": "unsigned char",
+    "assertions_sha256": "b480c1c36c1ef6caf403b3496c421481ef9a6ccaf7186828c7f2ba838548c752",
+    "source": "abi/radar_aux.cpp",
+    "returncode": 0,
+    "output_sha256": "e67eb3c65c79ff991f018a058826528839f7e13b9205c9bbca792b1613208aac"
+  },
+  {
+    "addr": "0x1f405c",
+    "name": "CCanAudiWc::CalcRadar",
+    "symbols": [
+      "_ZN10CCanAudiWc9CalcRadarEh"
+    ],
+    "assertions": "evidence/typed-radar-aux/1f405c.assertions",
+    "output": "evidence/typed-radar-aux/1f405c.c",
+    "dependencies": {},
+    "types": [
+      "void*",
+      "unsigned char"
+    ],
+    "return": "unsigned char",
+    "assertions_sha256": "74911463d505ac32b87e9ecdcd57df19fc8067342ba96d7b88c756037dd3d4b1",
+    "source": "abi/radar_aux.cpp",
+    "returncode": 0,
+    "output_sha256": "f76ad7e4ef2ebecc89d60c28fb45db2ad3237a8455cbd1ad3746c843a73f6945"
+  },
+  {
+    "addr": "0x1f61a4",
+    "name": "CCanHondaCivicLz::calcRadar",
+    "symbols": [
+      "_ZN16CCanHondaCivicLz9calcRadarEh"
+    ],
+    "assertions": "evidence/typed-radar-aux/1f61a4.assertions",
+    "output": "evidence/typed-radar-aux/1f61a4.c",
+    "dependencies": {},
+    "types": [
+      "void*",
+      "unsigned char"
+    ],
+    "return": "unsigned char",
+    "assertions_sha256": "ac26bc79d97847de7af29691ac57dfd5e30858c1dc048716a5b6e49b74f5a7e6",
+    "source": "abi/radar_aux.cpp",
+    "returncode": 0,
+    "output_sha256": "6c095672d14bc8c36bc5513cdcb8e4b220edbd9bea37c96fc47f418fceef07c2"
+  },
+  {
+    "addr": "0x1fc874",
+    "name": "CCanBaoTengWc::CalcRadar",
+    "symbols": [
+      "_ZN13CCanBaoTengWc9CalcRadarEhh"
+    ],
+    "assertions": "evidence/typed-radar-aux/1fc874.assertions",
+    "output": "evidence/typed-radar-aux/1fc874.c",
+    "dependencies": {},
+    "types": [
+      "void*",
+      "unsigned char",
+      "unsigned char"
+    ],
+    "return": "unsigned char",
+    "assertions_sha256": "179233d0bae53ead2a18b06ac392c1be84eb7d24d3000635f06b9c99b9165813",
+    "source": "abi/radar_aux.cpp",
+    "returncode": 0,
+    "output_sha256": "47808334de610264c3cd48e4da972f4cdfcd3aa5d5f80ed66b3fb6fcaa126ede"
+  }
+]

@@ -1,0 +1,102 @@
+{
+  "0xc8034": {
+    "addr": "0xc8034",
+    "name": "GetTickCount()",
+    "symbol": "_Z12GetTickCountv",
+    "types": [],
+    "return": "unsigned int",
+    "member": false,
+    "inferred_kuna_return": "int4"
+  },
+  "0xc8418": {
+    "addr": "0xc8418",
+    "name": "Can_GetBtInfo(CanBTInfo&)",
+    "symbol": "_Z13Can_GetBtInfoR9CanBTInfo",
+    "types": [
+      "void*"
+    ],
+    "return": "unsigned int",
+    "member": false,
+    "inferred_kuna_return": "unsigned int"
+  },
+  "0xc8ca8": {
+    "addr": "0xc8ca8",
+    "name": "Sleep(int)",
+    "symbol": "_Z5Sleepi",
+    "types": [
+      "int"
+    ],
+    "return": "unsigned int",
+    "member": false,
+    "inferred_kuna_return": "cxa_finalize(void)"
+  },
+  "0xc8098": {
+    "addr": "0xc8098",
+    "name": "ucslen(unsigned short const*)",
+    "symbol": "_Z6ucslenPKt",
+    "types": [
+      "unsigned short const*"
+    ],
+    "return": "unsigned int",
+    "member": false,
+    "inferred_kuna_return": "int4"
+  },
+  "0xc80cc": {
+    "addr": "0xc80cc",
+    "name": "ucsncpyh(char*, unsigned short const*, unsigned int)",
+    "symbol": "_Z8ucsncpyhPcPKtj",
+    "types": [
+      "char*",
+      "unsigned short const*",
+      "unsigned int"
+    ],
+    "return": "void",
+    "member": false,
+    "inferred_kuna_return": "void"
+  },
+  "0x1c57d0": {
+    "addr": "0x1c57d0",
+    "name": "CCanSubuarRzc::SendPhoneName()",
+    "symbol": "_ZN13CCanSubuarRzc13SendPhoneNameEv",
+    "types": [
+      "void*"
+    ],
+    "return": "void",
+    "member": true,
+    "inferred_kuna_return": "void"
+  },
+  "0xc48b2": {
+    "addr": "0xc48b2",
+    "name": "CCan::IsDevExist(int)",
+    "symbol": "_ZN4CCan10IsDevExistEi",
+    "types": [
+      "void*",
+      "int"
+    ],
+    "return": "unsigned int",
+    "member": true,
+    "inferred_kuna_return": "unsigned int"
+  },
+  "0xc4f9c": {
+    "addr": "0xc4f9c",
+    "name": "CCan::GetBtInfo()",
+    "symbol": "_ZN4CCan9GetBtInfoEv",
+    "types": [
+      "void*"
+    ],
+    "return": "unsigned int",
+    "member": true,
+    "inferred_kuna_return": "unsigned int"
+  },
+  "0xc48ca": {
+    "addr": "0xc48ca",
+    "name": "CCan::GetCanSubType() const",
+    "symbol": "_ZNK4CCan13GetCanSubTypeEv",
+    "types": [
+      "void*"
+    ],
+    "return": "unsigned int",
+    "member": true,
+    "inferred_kuna_return": "unsigned int"
+  }
+}

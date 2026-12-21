@@ -1,0 +1,58 @@
+[
+  {
+    "index": "1310",
+    "table_vma": "0x256d6c",
+    "name": "ToyotaRzcGetXdpData",
+    "signature": "(Lcom/lgb/canmodule/CanDataInfo$ToyotaRzc_Xdp;)V",
+    "pointer": "0xfe2fd",
+    "addr": "0xfe2fc",
+    "thumb": "True",
+    "symbols": "ToyotaRzcGetXdpData",
+    "return": "void",
+    "arguments": [
+      {
+        "type": "void*",
+        "jni_type": "jobject",
+        "name": "arg0",
+        "signature": "Lcom/lgb/canmodule/CanDataInfo$ToyotaRzc_Xdp;"
+      }
+    ],
+    "source": "abi/toyota_rzc_getters.cpp",
+    "returncode": 0,
+    "error": null,
+    "output": "evidence/typed-toyota-rzc-getters/fe2fc.c",
+    "assertions": "evidence/typed-toyota-rzc-getters/batch.assertions",
+    "assertions_sha256": "02bcfa190d0ccd337206acc3b019eec8211d2710d138c6332eb5c447d7e7e05c",
+    "output_sha256": "cdbf68f78d06db716cef0eeaf32b1e0f6c854107c00710b6bb2e3f04b1479dd9",
+    "json_output": "evidence/typed-toyota-rzc-getters/batch.json",
+    "json_sha256": "9e4a438d7b45869053bc73803409139cb7284d08edd527fd5418fc153102fe8b"
+  },
+  {
+    "index": "1311",
+    "table_vma": "0x256d78",
+    "name": "ToyotaRzcGetSetData3",
+    "signature": "(Lcom/lgb/canmodule/CanDataInfo$ToyotaRzc_Set3;)V",
+    "pointer": "0xfe3bd",
+    "addr": "0xfe3bc",
+    "thumb": "True",
+    "symbols": "ToyotaRzcGetSetData3",
+    "return": "void",
+    "arguments": [
+      {
+        "type": "void*",
+        "jni_type": "jobject",
+        "name": "arg0",
+        "signature": "Lcom/lgb/canmodule/CanDataInfo$ToyotaRzc_Set3;"
+      }
+    ],
+    "source": "abi/toyota_rzc_getters.cpp",
+    "returncode": 0,
+    "error": null,
+    "output": "evidence/typed-toyota-rzc-getters/fe3bc.c",
+    "assertions": "evidence/typed-toyota-rzc-getters/batch.assertions",
+    "assertions_sha256": "02bcfa190d0ccd337206acc3b019eec8211d2710d138c6332eb5c447d7e7e05c",
+    "output_sha256": "9f4d8b9cc66ad3e87bf1be4d48762fd9371c904d0d2b1ac5ff4e92a6ec57e30b",
+    "json_output": "evidence/typed-toyota-rzc-getters/batch.json",
+    "json_sha256": "9e4a438d7b45869053bc73803409139cb7284d08edd527fd5418fc153102fe8b"
+  }
+]

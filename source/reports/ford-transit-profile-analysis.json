@@ -1,0 +1,62 @@
+{
+  "module": "Ford Transit Od remaining key and VIN profile",
+  "sources": [
+    "abi/ford_transit_profile.cpp"
+  ],
+  "new_native_methods": 2,
+  "class_inventory": {
+    "class": "CCanFordTransitOd",
+    "addresses": 26,
+    "symbols_including_aliases": 28
+  },
+  "FordTransitOd_JNI_exports": 3,
+  "factory": {
+    "type": 372,
+    "allocation": 4000,
+    "cache": "0x25b2d4"
+  },
+  "factory_proof": [
+    "reports/factory.json",
+    "abi/startup.cpp"
+  ],
+  "evidence": [
+    "../reverse-engineering/evidence/ford-transit-profile.asm",
+    "../reverse-engineering/evidence/typed-ford-transit-profile/batch.json"
+  ],
+  "native_contracts": {
+    "_DealKey": "Returns0 on every path. Event1 maps keys1/2/6/8 to0x10001/0x10002/0x10000/0x10055. Keys3/4 call GetBtInfo then read byte0xbd0; states>=2 select0x10004/0x10003, otherwise0x10044/0x10043. Key7 first queries subtype: subtype1 refreshes Bluetooth and selects0x10003 or0x10054; other subtypes set zero latch byte0xf99 to1 and leave nonzero values unchanged. Event0 sends0x10054 only when latch1..254, then clears latch after callback. All events other than1 invoke actual DealVolKey(1,2,key,event==2). Unknown pressed keys return without volume handling.",
+    "DealVinInfo": "Set32-bit Update/UpdateOnce at0x14/0x18, then17 ordered byte loads from packet widened into32-bit words at0xc8..0x108. No terminator operation. Ordered semantics preserved for valid aliases."
+  },
+  "dependencies": {
+    "abi/base_control.cpp": [
+      "CCan::DealVolKey at0xc531c",
+      "CCan::GetBtInfo at0xc4f9c"
+    ],
+    "abi/native_can.cpp": [
+      "CCan::HandleKeyDirect at0xc500c",
+      "CCan::GetCanSubType at0xc48ca"
+    ]
+  },
+  "validation": {
+    "native_and_helper_integration": {
+      "report": "reports/arm-ford-transit-profile-differential.json",
+      "comparisons": 1769472,
+      "returncode": 0,
+      "actual_helpers": [
+        "CCan::DealVolKey",
+        "CCan::GetBtInfo"
+      ],
+      "simulated_boundaries": [
+        "CCan::HandleKeyDirect",
+        "CCan::GetCanSubType",
+        "Can_GetBtInfo(CanBTInfo&)"
+      ]
+    },
+    "strict_ARM_compile": "Passed -Wall -Wextra -Wpedantic -Werror -fno-strict-aliasing -fwrapv"
+  },
+  "domain_limits": [
+    "Valid factory-sized4000-byte object backing and17-readable-byte VIN inputs. Aliases remain within backing storage. No hardware or vehicle execution.",
+    "Three dedicated Transit JNI getters were already reconstructed; VIN is part of common CAN_Msg. GetCarInfo0xe4a98 and GetCarInfoAidl0xe4fa8 remain pending, so no VIN-to-JNI equivalence is claimed.",
+    "Class export coverage does not establish the complete replacement shared library."
+  ]
+}

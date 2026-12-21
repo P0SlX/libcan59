@@ -1,0 +1,88 @@
+{
+  "executed_test": "tools/test_bmw_mini_profile_integrated_arm.py",
+  "pipelines": 9,
+  "decoder_functions": 9,
+  "getter_functions": 9,
+  "cases_per_pipeline": 8192,
+  "repeats": 3,
+  "comparisons": 221184,
+  "returncode": 0,
+  "stdout": "PASS: complete BmwMini JNI signatures, fields, arrays, return values, cache priorities/reloads and update clears match original ARM\n",
+  "stderr": "",
+  "source_sha256": {
+    "../libcan59.so": "2b2b7f57833299ce909706a4e23549bcfe0f1d106ef3204243a0fc4098e45a84",
+    "../reverse-engineering/recovered/index.json": "7852b78f9e76af7d9d7b2dcdf6b82eb92a8d782e9da8106342f30c7caeda02ac",
+    "../reverse-engineering/scripts/inventory.py": "3e0d6f0f5af8b921d15ee902aed0e13ceb7c4ff3965ee3f6407729552b6c0240",
+    "abi/bmw_mini_getters.cpp": "69bab552fada0086933d78d2ebcdd7053553092b3973a7718316d69d647556be",
+    "abi/bmw_mini_profile.cpp": "ea7ec50527659e4340d17bf2e491aeda18d2d68d5a0c1bad9fdf97b36ae3fa81",
+    "abi/jni_getters.cpp": "6e134e1f0cde98d0fa1bc9f7d367a5caafe1bd2acb210ce406d4c28bffc5a8c6",
+    "abi/settings_decoders.cpp": "a4980fc3b630d58565d4dab03918eddb45bdc6092a1d77cbb62698b9ce5719c0",
+    "abi/startup.cpp": "1284cf0ebadb99a1d22e6a639fa2bd4d45def1aa74c2c1625ba460d0afe6040e",
+    "include/can59/abi/BmwMiniGetters.hpp": "cd290a9df71d72378787c49eff83284942756ea48af855754b9e7de27fdd5e80",
+    "include/can59/abi/BmwMiniProfile.hpp": "70fad7f9b57812478be2806ba8f2b2b012a40e441688218e324bf62f9c1c51a0",
+    "include/can59/abi/CJNIHandler.hpp": "5c9b6bb321f2d66baffd604324d84762da9e855e93782413e56639defcded60a",
+    "include/can59/abi/CommonBridge.hpp": "d12e715231b90b258fa784e54ef4e1c766f26b89b061b52b1db9160ddfc35a3c",
+    "include/can59/abi/JniGetters.hpp": "d81b0f2ba63013e3c6622797d73fe091b9dd74b6717e8d16e1d1f0f3daf8ffec",
+    "include/can59/abi/JniMethods.hpp": "42386520b6988c5110c9860fd6a3d1c7473f1437de06e022187a23c3f6dd358f",
+    "include/can59/abi/Runtime.hpp": "719a0450b0e628272a36245d42b4b7172c44432c88837d0c9594e49dff26ac1f",
+    "include/can59/abi/SettingsDecoders.hpp": "7f222ad5fd9b130d87fafe19a43010ed3040f3357e4971a57a5252d18c1d9315",
+    "reports/bmw-mini-getters.json": "ae4f5345b8f94ed9c9bfcda0a7ffa34e45c0d9224c66b9a5784b1f2d46d38edc",
+    "reports/bmw-mini-profile.json": "55dba09733e27f6cac9ce383b2885307179d3c5b14ff94fa0c8360232721d022",
+    "reports/factory.json": "b763fe0802d2842bb6da0242eb9a3c5c74592360bed5a9edebcffdd6c749f7f0",
+    "reports/jni-getters.json": "6c7f6d3f539bcba82aed47151adb345fa6bb3c3afdb97e631dd7395d6cefbe6d",
+    "reports/settings-decoders.json": "c51ed0d129f4e9ac6117197053feadbb20cb139b88d725551aaaa5e4a11a4cf1",
+    "tests/support/legacy_symbols.hpp": "122fbb4a0acb8908e20ddf59b02134c6052b84bb9962091f1faf5e5e34926f76",
+    "tools/test_bmw_mini_getters_arm.py": "5e31f357a4bba9c422ed43b20b7f2d6af1cd54344bd778ec231d5295fb87ffc1",
+    "tools/test_bmw_mini_profile_integrated_arm.py": "769ace2ae05b7598b884c992acd4f88e782388c8f4e492e313ce18143a844404",
+    "tools/test_provenance.py": "a3f50e9681685ddcbec00b70afe27d0838b5a59346caf37f287c621e5e9a9ebb",
+    "tools/toolchain.py": "ea525fa4ab4b06c3fc3c2c41c3f3ca70de20e403104288cc658a43c309c50120"
+  },
+  "links": [
+    {
+      "decoder": "0x144e18",
+      "getter": "0xdda6c",
+      "cache": "0x25af3c"
+    },
+    {
+      "decoder": "0x144e5a",
+      "getter": "0xddaf4",
+      "cache": "0x25af3c"
+    },
+    {
+      "decoder": "0x144f22",
+      "getter": "0xddcc4",
+      "cache": "0x25af3c"
+    },
+    {
+      "decoder": "0x144f56",
+      "getter": "0xddd58",
+      "cache": "0x25af3c"
+    },
+    {
+      "decoder": "0x145060",
+      "getter": "0xdde84",
+      "cache": "0x25af3c"
+    },
+    {
+      "decoder": "0x144cfc",
+      "getter": "0xddf10",
+      "cache": "0x25af3c"
+    },
+    {
+      "decoder": "0x144570",
+      "getter": "0xde104",
+      "cache": "0x25af3c"
+    },
+    {
+      "decoder": "0x14459e",
+      "getter": "0xde188",
+      "cache": "0x25af3c"
+    },
+    {
+      "decoder": "0x1444c4",
+      "getter": "0xde1f8",
+      "cache": "0x25af3c"
+    }
+  ],
+  "scope": "All nine MiniGetCar readers after actual source packet decoders, including previously reconstructed DealCarSet. Exact 267808-byte object banks, present/absent cache, callback state/cache/array mutations, all byte check indices with service count boundary cases and zero-based edge, both RPA payload branches, lighting acknowledgment, date and time widths. Three repeated calls compare complete arrays, ordered JNI events, input and memory. Factory type 65/size and startup cache assignment checked statically. Shared libc/JNI fixture boundaries, no VM or hardware."
+}

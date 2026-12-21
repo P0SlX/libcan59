@@ -1,0 +1,27 @@
+{
+  "functions": 182,
+  "cases_per_function": 73728,
+  "repeats": 3,
+  "comparisons": 40255488,
+  "recording_dependencies": 31,
+  "reference_call_sites": 665,
+  "globals": 8,
+  "returncode": 0,
+  "stdout": "PASS: steering key handlers, objects, shared state and ordered calls match original ARM\n",
+  "stderr": "",
+  "source_sha256": {
+    "../libcan59.so": "2b2b7f57833299ce909706a4e23549bcfe0f1d106ef3204243a0fc4098e45a84",
+    "../reverse-engineering/recovered/index.json": "7852b78f9e76af7d9d7b2dcdf6b82eb92a8d782e9da8106342f30c7caeda02ac",
+    "../reverse-engineering/scripts/inventory.py": "3e0d6f0f5af8b921d15ee902aed0e13ceb7c4ff3965ee3f6407729552b6c0240",
+    "abi/sw_keys.cpp": "8d702af517827c62b15e469ec88f99713f50a85d2c67ada0626016d617d1d458",
+    "include/can59/abi/SWKeys.hpp": "a93736b194e7faee80be47e632144cb8a69f16da114238d9cc8ca61ccb84fec0",
+    "reports/sw-keys-dependencies.json": "9fcec7489e7ab98bb9960e5399a2d6f5441d3954b6748f72432d2296564f8952",
+    "reports/sw-keys-globals.json": "0c0e7d83c8bf2587d6e3df628a3b8e88cb273dfc8a0ff67ac0d572b7d68ec703",
+    "reports/sw-keys.json": "d6cabef5130b82ec463d08daaca3451527fce65eb117b1e940628bc67fbb80d3",
+    "tests/support/legacy_symbols.hpp": "122fbb4a0acb8908e20ddf59b02134c6052b84bb9962091f1faf5e5e34926f76",
+    "tools/test_provenance.py": "a3f50e9681685ddcbec00b70afe27d0838b5a59346caf37f287c621e5e9a9ebb",
+    "tools/test_sw_keys_arm.py": "242ae3c855d39a92daf101d24f4ae446cec20eaa3f1d12962be600aefcc5b352",
+    "tools/toolchain.py": "ea525fa4ab4b06c3fc3c2c41c3f3ca70de20e403104288cc658a43c309c50120"
+  },
+  "scope": "Every pair of byte-valued key/event inputs, plus all 256 keys across 32 profile-state configurations with press event 1; each followed by repeat event 2 and release 0 with retained state. Subtypes include 0..24,31,63,79,127,255,256 and UINT_MAX; BT, power, UI, camera and callback states vary. Compare full allocated objects plus guards, all eight shared globals, defined returns and ordered dependency calls with exact integer arguments including stack arguments. Constants tables execute as reconstructed arrays and original ELF data. Recording dependencies supply observable values and can mutate objects. Original handler instructions run unchanged except calls to recording dependencies; no Java, input device or vehicle effects are executed."
+}

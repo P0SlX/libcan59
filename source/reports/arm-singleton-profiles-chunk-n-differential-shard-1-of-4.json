@@ -1,0 +1,27 @@
+{
+  "executed_test": "tools/test_singleton_profiles_chunk_n_arm.py",
+  "functions": 20,
+  "selected_functions": 5,
+  "shard_count": 4,
+  "shard_index": 1,
+  "trials_per_function": 65536,
+  "start_case": 0,
+  "repeats": 3,
+  "comparisons": 983040,
+  "returncode": 0,
+  "stdout": "PASS: 20 chunk N exports match original ARM\n",
+  "stderr": "",
+  "source_sha256": {
+    "../libcan59.so": "2b2b7f57833299ce909706a4e23549bcfe0f1d106ef3204243a0fc4098e45a84",
+    "abi/singleton_profiles_chunk_n.cpp": "de79df4dd9c1c7235703b7a2659232b9c82044d6a3781b95b0f79145e22a441c",
+    "include/can59/NativeState.hpp": "eb6e408c17e8d23449d322003e350864324a3dbf02faa16f9a734c3d445f02b7",
+    "include/can59/abi/CCan.hpp": "aff13b6d0ac72955a458bc0db67df91d6c196049d5d8f25f91ae4847e50d878b",
+    "include/can59/abi/CommonBridge.hpp": "c7cead4cf81985db99ef06f771fc8707c8e248567542050494f1d9c437254441",
+    "include/can59/abi/Runtime.hpp": "98db7ad056ea4692733c01b0a5b546d587da381e2d37847b65687ea611c2481c",
+    "include/can59/abi/SingletonProfilesChunkN.hpp": "71a2b78c3024c99149f3cf1f313aaf78bbfaa7c26bc28101fefc24f17ef365aa",
+    "reports/singleton-profiles-chunk-n.json": "b37c7a2e05895d43e4f4b60a03ab42f4e4d66c4be85b3c5fd9a254b37a92dacd",
+    "tools/test_provenance.py": "11814632b36ac473f88b420ebc68b8001ea2bad6f3deed9bd62da6f62c9495cd",
+    "tools/test_singleton_profiles_chunk_n_arm.py": "67639f4b1a28dd1b0e08c865e1119e7c1b252fb8d41f2b506f2a3c11af43654b"
+  },
+  "scope": "20 support/JNI exports; return values, call order, arguments, null profile paths, persistent setting storage and update clearing."
+}

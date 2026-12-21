@@ -1,0 +1,79 @@
+{
+  "functions": 45,
+  "native_cache_slots": [
+    "0x25ae8c",
+    "0x25ae90",
+    "0x25ae98",
+    "0x25aea8",
+    "0x25aed8",
+    "0x25aedc",
+    "0x25af1c",
+    "0x25af38",
+    "0x25af4c",
+    "0x25af8c",
+    "0x25afb0",
+    "0x25afc8",
+    "0x25afe4",
+    "0x25aff8",
+    "0x25b014",
+    "0x25b01c",
+    "0x25b028",
+    "0x25b034",
+    "0x25b038",
+    "0x25b0ac",
+    "0x25b0b8",
+    "0x25b0c8",
+    "0x25b0ec",
+    "0x25b130",
+    "0x25b134",
+    "0x25b13c",
+    "0x25b164",
+    "0x25b184",
+    "0x25b1ac",
+    "0x25b1c0",
+    "0x25b1d4",
+    "0x25b230",
+    "0x25b238",
+    "0x25b260",
+    "0x25b26c",
+    "0x25b280",
+    "0x25b294",
+    "0x25b2a8",
+    "0x25b2b4",
+    "0x25b2c8",
+    "0x25b340",
+    "0x25b348",
+    "0x25b364",
+    "0x25b390",
+    "0x25b394",
+    "0x25b3a4"
+  ],
+  "handler_identity": "can59::abi::dataHandler (original 0x25b4c8)",
+  "native_cache_registry": "abi/jni_getters.cpp",
+  "jni_registry": "abi/jni_registry.cpp",
+  "special_cases": [
+    {
+      "function": "ToyotaGetTpms",
+      "address": "0xd0a80",
+      "behavior": "Native cache selection order 25ae98,25afe4,25b260,25b2b4,25b2c8,25b394; subtype-dependent structure base; initialization success gate."
+    },
+    {
+      "function": "ZtDmX5GetTpms",
+      "address": "0xe3ac8",
+      "behavior": "Four wheel groups, each update flag cleared immediately after its fields rather than at the end."
+    },
+    {
+      "function": "SitechDevCwGetTpmsData",
+      "address": "0xfef34",
+      "jni_signature": "(Lcom/lgb/canmodule/CanDataInfo$SitechDev_Tpms;I)V",
+      "behavior": "Fourth ARM argument is the wheel index; indices outside 0..3 cause an early return."
+    },
+    {
+      "function": "CanCmdGetTpmsInfo",
+      "address": "0x1113a4",
+      "behavior": "Obtain active profile through Can.GetCanInfo, not a cached per-profile slot."
+    }
+  ],
+  "validation": "reports/arm-tpms-getters-differential.json",
+  "scope": "Full reconstructed getter bodies compared with original ARM instructions at JNI helper boundaries; does not establish complete library linking or Android runtime equivalence."
+}

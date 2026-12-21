@@ -1,0 +1,26 @@
+[
+  {
+    "decoder": "0x163992",
+    "getter": "PSAGetPage"
+  },
+  {
+    "decoder": "0x1630d2",
+    "getter": "PSAGetFunc"
+  },
+  {
+    "decoder": "0x163256",
+    "getter": "PSAGetMemTab"
+  },
+  {
+    "decoder": "0x1632aa",
+    "getter": "PSAGetCruiseSpeed"
+  },
+  {
+    "decoder": "0x1632aa",
+    "getter": "PSAGetSpeedLimit"
+  },
+  {
+    "decoder": "0x16336c",
+    "getter": "PSAGetCheck"
+  }
+]

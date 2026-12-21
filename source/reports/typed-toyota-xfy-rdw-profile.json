@@ -1,0 +1,222 @@
+[
+  {
+    "addr": "0x1cce56",
+    "name": "CCanToyotaXfy::DealSet",
+    "symbols": [
+      "_ZN13CCanToyotaXfy7DealSetEPh"
+    ],
+    "dependencies": {},
+    "types": [
+      "void*",
+      "unsigned char*"
+    ],
+    "return": "void",
+    "source": "abi/toyota_xfy_rdw_profile.cpp",
+    "output": "evidence/typed-toyota-xfy-rdw-profile/1cce56.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-toyota-xfy-rdw-profile/batch.assertions",
+    "assertions_sha256": "cebbeb509a607740f19f35b9bd669740117d6e77a8a05034960b2a49b263a4f1",
+    "output_sha256": "29aeb8fb196ae4758292093b8fb2821f2162cef587ba14094325f871c13b711e",
+    "json_output": "evidence/typed-toyota-xfy-rdw-profile/batch.json",
+    "json_sha256": "4b258d955072955122c86b4e6a4f8fadde84e6b46f74457aa86106c18ec2a604"
+  },
+  {
+    "addr": "0x1cd130",
+    "name": "CCanToyotaXfy::DealMediaCrl",
+    "symbols": [
+      "_ZN13CCanToyotaXfy12DealMediaCrlEPh"
+    ],
+    "dependencies": {
+      "_ZN4CCan15HandleKeyDirectEi": {
+        "addr": "0xc500c",
+        "name": "CCan::HandleKeyDirect(int)",
+        "symbol": "_ZN4CCan15HandleKeyDirectEi",
+        "types": [
+          "void*",
+          "int"
+        ],
+        "return": "unsigned int",
+        "member": true,
+        "inferred_kuna_return": "unsigned int"
+      }
+    },
+    "types": [
+      "void*",
+      "unsigned char*"
+    ],
+    "return": "void",
+    "source": "abi/toyota_xfy_rdw_profile.cpp",
+    "output": "evidence/typed-toyota-xfy-rdw-profile/1cd130.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-toyota-xfy-rdw-profile/batch.assertions",
+    "assertions_sha256": "cebbeb509a607740f19f35b9bd669740117d6e77a8a05034960b2a49b263a4f1",
+    "output_sha256": "df3af1e7979580dcccb13fb64c3f3cb0703993d2a781d901813878c7259944c4",
+    "json_output": "evidence/typed-toyota-xfy-rdw-profile/batch.json",
+    "json_sha256": "4b258d955072955122c86b4e6a4f8fadde84e6b46f74457aa86106c18ec2a604"
+  },
+  {
+    "addr": "0x1cd562",
+    "name": "CCanToyotaXfy::AirKey",
+    "symbols": [
+      "_ZN13CCanToyotaXfy6AirKeyEhhhh"
+    ],
+    "dependencies": {},
+    "types": [
+      "void*",
+      "unsigned char",
+      "unsigned char",
+      "unsigned char",
+      "unsigned char"
+    ],
+    "return": "void",
+    "source": "abi/toyota_xfy_rdw_profile.cpp",
+    "output": "evidence/typed-toyota-xfy-rdw-profile/1cd562.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-toyota-xfy-rdw-profile/batch.assertions",
+    "assertions_sha256": "cebbeb509a607740f19f35b9bd669740117d6e77a8a05034960b2a49b263a4f1",
+    "output_sha256": "b93fcc65a7719006e7e7625300bf02df7cbd5bdc29a93e822c9012256520c6cc",
+    "json_output": "evidence/typed-toyota-xfy-rdw-profile/batch.json",
+    "json_sha256": "4b258d955072955122c86b4e6a4f8fadde84e6b46f74457aa86106c18ec2a604"
+  },
+  {
+    "addr": "0x1cd590",
+    "name": "CCanToyotaXfy::Timer",
+    "symbols": [
+      "_ZN13CCanToyotaXfy5TimerEv"
+    ],
+    "dependencies": {
+      "_ZN13CCanToyotaXfy5QueryEhh": {
+        "addr": "0x1cd57e",
+        "name": "CCanToyotaXfy::Query(unsigned char, unsigned char)",
+        "symbol": "_ZN13CCanToyotaXfy5QueryEhh",
+        "types": [
+          "void*",
+          "unsigned char",
+          "unsigned char"
+        ],
+        "return": "void",
+        "member": true,
+        "inferred_kuna_return": "void"
+      }
+    },
+    "types": [
+      "void*"
+    ],
+    "return": "void",
+    "source": "abi/toyota_xfy_rdw_profile.cpp",
+    "output": "evidence/typed-toyota-xfy-rdw-profile/1cd590.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-toyota-xfy-rdw-profile/batch.assertions",
+    "assertions_sha256": "cebbeb509a607740f19f35b9bd669740117d6e77a8a05034960b2a49b263a4f1",
+    "output_sha256": "0ee6b6c22faade423688c2992b06f744451e6cd62a78b40046048cfb3e7db505",
+    "json_output": "evidence/typed-toyota-xfy-rdw-profile/batch.json",
+    "json_sha256": "4b258d955072955122c86b4e6a4f8fadde84e6b46f74457aa86106c18ec2a604"
+  },
+  {
+    "addr": "0x1d91d4",
+    "name": "CCanToyotaRdw::DealSet",
+    "symbols": [
+      "_ZN13CCanToyotaRdw7DealSetEPh"
+    ],
+    "dependencies": {},
+    "types": [
+      "void*",
+      "unsigned char*"
+    ],
+    "return": "void",
+    "source": "abi/toyota_xfy_rdw_profile.cpp",
+    "output": "evidence/typed-toyota-xfy-rdw-profile/1d91d4.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-toyota-xfy-rdw-profile/batch.assertions",
+    "assertions_sha256": "cebbeb509a607740f19f35b9bd669740117d6e77a8a05034960b2a49b263a4f1",
+    "output_sha256": "39f2728d2669d8c5bc06fbd289be10b3121a59fb8db89b4a8121e7619bffdb30",
+    "json_output": "evidence/typed-toyota-xfy-rdw-profile/batch.json",
+    "json_sha256": "4b258d955072955122c86b4e6a4f8fadde84e6b46f74457aa86106c18ec2a604"
+  },
+  {
+    "addr": "0x1d9b90",
+    "name": "CCanToyotaRdw::DealInfoUser",
+    "symbols": [
+      "_ZN13CCanToyotaRdw12DealInfoUserEv"
+    ],
+    "dependencies": {},
+    "types": [
+      "void*"
+    ],
+    "return": "void",
+    "source": "abi/toyota_xfy_rdw_profile.cpp",
+    "output": "evidence/typed-toyota-xfy-rdw-profile/1d9b90.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-toyota-xfy-rdw-profile/batch.assertions",
+    "assertions_sha256": "cebbeb509a607740f19f35b9bd669740117d6e77a8a05034960b2a49b263a4f1",
+    "output_sha256": "a3f891bd7ef8a2040894fb057bce8b5243158fef3909c5e5103c0bf832d448fe",
+    "json_output": "evidence/typed-toyota-xfy-rdw-profile/batch.json",
+    "json_sha256": "4b258d955072955122c86b4e6a4f8fadde84e6b46f74457aa86106c18ec2a604"
+  },
+  {
+    "addr": "0x1d9bc0",
+    "name": "CCanToyotaRdw::AirKey",
+    "symbols": [
+      "_ZN13CCanToyotaRdw6AirKeyEhhhh"
+    ],
+    "dependencies": {},
+    "types": [
+      "void*",
+      "unsigned char",
+      "unsigned char",
+      "unsigned char",
+      "unsigned char"
+    ],
+    "return": "void",
+    "source": "abi/toyota_xfy_rdw_profile.cpp",
+    "output": "evidence/typed-toyota-xfy-rdw-profile/1d9bc0.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-toyota-xfy-rdw-profile/batch.assertions",
+    "assertions_sha256": "cebbeb509a607740f19f35b9bd669740117d6e77a8a05034960b2a49b263a4f1",
+    "output_sha256": "aaccd0a8ea0fc3a5171822b8996e81b1505d29c3319e5f5f139b889101f837a5",
+    "json_output": "evidence/typed-toyota-xfy-rdw-profile/batch.json",
+    "json_sha256": "4b258d955072955122c86b4e6a4f8fadde84e6b46f74457aa86106c18ec2a604"
+  },
+  {
+    "addr": "0x1d9c28",
+    "name": "CCanToyotaRdw::Timer",
+    "symbols": [
+      "_ZN13CCanToyotaRdw5TimerEv"
+    ],
+    "dependencies": {
+      "_ZN13CCanToyotaRdw5QueryEhh": {
+        "addr": "0x1d9bdc",
+        "name": "CCanToyotaRdw::Query(unsigned char, unsigned char)",
+        "symbol": "_ZN13CCanToyotaRdw5QueryEhh",
+        "types": [
+          "void*",
+          "unsigned char",
+          "unsigned char"
+        ],
+        "return": "void",
+        "member": true,
+        "inferred_kuna_return": "void"
+      }
+    },
+    "types": [
+      "void*"
+    ],
+    "return": "void",
+    "source": "abi/toyota_xfy_rdw_profile.cpp",
+    "output": "evidence/typed-toyota-xfy-rdw-profile/1d9c28.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-toyota-xfy-rdw-profile/batch.assertions",
+    "assertions_sha256": "cebbeb509a607740f19f35b9bd669740117d6e77a8a05034960b2a49b263a4f1",
+    "output_sha256": "1af4438da388f2416c339d087fe60e8affc64aa70b65c52acbc8cd0ff4d7cbcf",
+    "json_output": "evidence/typed-toyota-xfy-rdw-profile/batch.json",
+    "json_sha256": "4b258d955072955122c86b4e6a4f8fadde84e6b46f74457aa86106c18ec2a604"
+  }
+]

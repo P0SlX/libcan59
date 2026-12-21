@@ -1,0 +1,32 @@
+[
+  {
+    "index": "151",
+    "table_vma": "0x253718",
+    "name": "PSAMemTabSet",
+    "signature": "(Lcom/lgb/canmodule/CanDataInfo$PeugMemTab;I)V",
+    "pointer": "0xd51ad",
+    "addr": "0xd51ac",
+    "thumb": "True",
+    "symbols": "PSAMemTabSet"
+  },
+  {
+    "index": "152",
+    "table_vma": "0x253724",
+    "name": "PSACruiseSpeedSet",
+    "signature": "(Lcom/lgb/canmodule/CanDataInfo$PeugMemTab;I)V",
+    "pointer": "0xd5251",
+    "addr": "0xd5250",
+    "thumb": "True",
+    "symbols": "PSACruiseSpeedSet"
+  },
+  {
+    "index": "153",
+    "table_vma": "0x253730",
+    "name": "PSASpeedLimitSet",
+    "signature": "(Lcom/lgb/canmodule/CanDataInfo$PeugMemTab;I)V",
+    "pointer": "0xd52f5",
+    "addr": "0xd52f4",
+    "thumb": "True",
+    "symbols": "PSASpeedLimitSet"
+  }
+]

@@ -1,0 +1,1751 @@
+[
+  {
+    "addr": "0x242204",
+    "name": "baseInfoTable_242204",
+    "type": "int32_t",
+    "count": 23,
+    "values": [
+      65537,
+      65538,
+      65536,
+      0,
+      65539,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      65541,
+      65603,
+      65604,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      65563
+    ],
+    "bytes_sha256": "e3674da15cbc7bbb857f2d8fdb4d9cfd4611464f8568291f16043655882a1b78",
+    "guard_evidence": [
+      {
+        "function": "0x145b18",
+        "context": "  param1_00 = 0;\n  v2 = (uint4)param1[2] - 1 & 0xff;\n  if (v2 <= 0x16)\n    param1_00 = *(int4 *)(v2 * 4 + 0x242204);\n  v2 = param1[3];"
+      }
+    ]
+  },
+  {
+    "addr": "0x2422a4",
+    "name": "baseInfoTable_2422a4",
+    "type": "int32_t",
+    "count": 11,
+    "values": [
+      65537,
+      65538,
+      65536,
+      65620,
+      65539,
+      0,
+      0,
+      65603,
+      65604,
+      65607,
+      65541
+    ],
+    "bytes_sha256": "b3c4438f9d319d39802a1f1636b5866eb0825b5992f3437fce7feb7d5781b1fc",
+    "guard_evidence": [
+      {
+        "function": "0x14eb14",
+        "context": "  int2 v4;\n  \n  v2 = (uint4)param1[2] - 1 & 0xff;\n  if (((v2 <= 10) && (param1_00 = *(int4 *)(v2 * 4 + 0x2422a4), param1_00)) && (param1[3] == 1))\n    _ZN4CCan15HandleKeyDirectEi(self,param1_00);"
+      }
+    ]
+  },
+  {
+    "addr": "0x2425c8",
+    "name": "baseInfoTable_2425c8",
+    "type": "int32_t",
+    "count": 12,
+    "values": [
+      65537,
+      65538,
+      65536,
+      65620,
+      65539,
+      65540,
+      0,
+      65603,
+      65604,
+      0,
+      65607,
+      65541
+    ],
+    "bytes_sha256": "c9b537458bdf80344aa385c595ca74e192f5dc574ebc5714837e745caa19487a",
+    "guard_evidence": [
+      {
+        "function": "0x159854",
+        "context": "  param1_00 = 0;\n  v2 = (uint4)param1[2] - 1 & 0xff;\n  if (v2 <= 0xb)\n    param1_00 = *(int4 *)(v2 * 4 + 0x2425c8);\n  v2 = param1[3];"
+      }
+    ]
+  },
+  {
+    "addr": "0x2427f0",
+    "name": "baseInfoTable_2427f0",
+    "type": "int32_t",
+    "count": 12,
+    "values": [
+      65537,
+      65538,
+      65536,
+      65620,
+      65539,
+      65540,
+      0,
+      65603,
+      65604,
+      65607,
+      0,
+      65541
+    ],
+    "bytes_sha256": "696396fab628ad649f6fb8623e864d02f39a00ee468a75ae6c5c6e0cde0db83d",
+    "guard_evidence": [
+      {
+        "function": "0x166000",
+        "context": "  v3 = 0;\n  v4 = (uint4)param1[2] - 1 & 0xff;\n  if (v4 <= 0xb)\n    v3 = *(int4 *)(v4 * 4 + 0x2427f0);\n  if ((dat_25bd18 != v3) && (dat_25bd18 = v3, v3))"
+      }
+    ]
+  },
+  {
+    "addr": "0x242a5c",
+    "name": "baseInfoTable_242a5c",
+    "type": "int32_t",
+    "count": 11,
+    "values": [
+      65537,
+      65538,
+      65536,
+      65620,
+      65539,
+      65540,
+      0,
+      65604,
+      65603,
+      65607,
+      65541
+    ],
+    "bytes_sha256": "aabeed6f30d98f6cd2305e62b487629b17f7460f11ca3fc7cfb1e425f8b205c3",
+    "guard_evidence": [
+      {
+        "function": "0x16cd00",
+        "context": "  v1 = param1[2];\n  v2 = 0;\n  if ((uint1)(v1 - 1) <= 10)\n    v2 = *(int4 *)((uint4)(uint1)(v1 - 1) * 4 + 0x242a5c);\n  v5 = param1[3];"
+      }
+    ]
+  },
+  {
+    "addr": "0x242a88",
+    "name": "baseInfoTable_242a88",
+    "type": "int32_t",
+    "count": 15,
+    "values": [
+      65537,
+      65538,
+      65536,
+      0,
+      65539,
+      65540,
+      0,
+      65603,
+      65604,
+      65607,
+      0,
+      0,
+      0,
+      0,
+      65620
+    ],
+    "bytes_sha256": "cba236e25e1da836a4384733b8de38473ad3d795ea6b816041c745fa32fcb9f7",
+    "guard_evidence": [
+      {
+        "function": "0x16f094",
+        "context": "  if (0xf <= v3) // branch-flip\n    v4 = 0;\n  else {\n    v4 = *(int4 *)((uint4)v3 * 4 + 0x242a88);\n  }"
+      }
+    ]
+  },
+  {
+    "addr": "0x242e0c",
+    "name": "baseInfoTable_242e0c",
+    "type": "int32_t",
+    "count": 64,
+    "values": [
+      65537,
+      65538,
+      65536,
+      65620,
+      65539,
+      65540,
+      0,
+      65604,
+      65603,
+      65607,
+      65541,
+      0,
+      65599,
+      65598,
+      65580,
+      65571,
+      65603,
+      65604,
+      65563,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      65539
+    ],
+    "bytes_sha256": "be2ba1b2db8e2a1b2d6fb524062975f931348bc80c38476d9aafb1b677974348",
+    "guard_evidence": [
+      {
+        "function": "0x174610",
+        "context": "  if (0x40 <= v3) // branch-flip\n    v4 = 0;\n  else {\n    v4 = *(int4 *)((uint4)v3 * 4 + 0x242e0c);\n  }"
+      }
+    ]
+  },
+  {
+    "addr": "0x24305c",
+    "name": "baseInfoTable_24305c",
+    "type": "int32_t",
+    "count": 71,
+    "values": [
+      65537,
+      65538,
+      65536,
+      65620,
+      65539,
+      65540,
+      0,
+      65603,
+      65604,
+      65541,
+      65541,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      65599,
+      65598,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      65620,
+      65563,
+      65539
+    ],
+    "bytes_sha256": "0f009d73a8d3ec474b03d30b12e76b3dfec45112784e1bad38642f702edda890",
+    "guard_evidence": [
+      {
+        "function": "0x17a620",
+        "context": "  param1_00 = 0;\n  v2 = (uint4)param1[2] - 1 & 0xff;\n  if (v2 <= 0x46)\n    param1_00 = *(int4 *)(v2 * 4 + 0x24305c);\n  v2 = param1[3];"
+      }
+    ]
+  },
+  {
+    "addr": "0x24339c",
+    "name": "baseInfoTable_24339c",
+    "type": "int32_t",
+    "count": 10,
+    "values": [
+      65537,
+      65538,
+      65536,
+      65620,
+      65539,
+      65540,
+      0,
+      65603,
+      65604,
+      65541
+    ],
+    "bytes_sha256": "89cf1bfe9cdc2ff5825231912df0bfd376108160844f112cedd27176ab98fe25",
+    "guard_evidence": [
+      {
+        "function": "0x17f694",
+        "context": "  param1_00 = 0;\n  v2 = (uint4)param1[2] - 1 & 0xff;\n  if (v2 <= 9)\n    param1_00 = *(int4 *)(v2 * 4 + 0x24339c);\n  v2 = param1[3];"
+      }
+    ]
+  },
+  {
+    "addr": "0x2433cc",
+    "name": "baseInfoTable_2433cc",
+    "type": "int32_t",
+    "count": 16,
+    "values": [
+      65537,
+      65538,
+      65536,
+      65620,
+      65539,
+      65540,
+      0,
+      65599,
+      65598,
+      0,
+      0,
+      65541,
+      65604,
+      65603,
+      65580,
+      65571
+    ],
+    "bytes_sha256": "2ac24d7c0889ff8fc8c49dc0d3c6d769a18085d5cbdb7970abef5172a14a481d",
+    "guard_evidence": [
+      {
+        "function": "0x1803bc",
+        "context": "  param1_00 = 0;\n  v2 = (uint4)param1[2] - 1 & 0xff;\n  if (v2 <= 0xf)\n    param1_00 = *(int4 *)(v2 * 4 + 0x2433cc);\n  v2 = param1[3];"
+      }
+    ]
+  },
+  {
+    "addr": "0x24369c",
+    "name": "baseInfoTable_24369c",
+    "type": "int32_t",
+    "count": 10,
+    "values": [
+      65537,
+      65538,
+      65536,
+      65620,
+      65539,
+      65540,
+      0,
+      65603,
+      65604,
+      65541
+    ],
+    "bytes_sha256": "89cf1bfe9cdc2ff5825231912df0bfd376108160844f112cedd27176ab98fe25",
+    "guard_evidence": [
+      {
+        "function": "0x182a54",
+        "context": "  if (10 <= v3) // branch-flip\n    param1_00 = 0;\n  else {\n    param1_00 = *(int4 *)((uint4)v3 * 4 + 0x24369c);\n  }"
+      }
+    ]
+  },
+  {
+    "addr": "0x2436cc",
+    "name": "baseInfoTable_2436cc",
+    "type": "int32_t",
+    "count": 10,
+    "values": [
+      65537,
+      65538,
+      65536,
+      65620,
+      65539,
+      65540,
+      0,
+      65603,
+      65604,
+      65541
+    ],
+    "bytes_sha256": "89cf1bfe9cdc2ff5825231912df0bfd376108160844f112cedd27176ab98fe25",
+    "guard_evidence": [
+      {
+        "function": "0x183218",
+        "context": "  param1_00 = 0;\n  v2 = (uint4)param1[2] - 1 & 0xff;\n  if (v2 <= 9)\n    param1_00 = *(int4 *)(v2 * 4 + 0x2436cc);\n  v2 = param1[3];"
+      }
+    ]
+  },
+  {
+    "addr": "0x24383c",
+    "name": "baseInfoTable_24383c",
+    "type": "int32_t",
+    "count": 34,
+    "values": [
+      65537,
+      65538,
+      65536,
+      65620,
+      65539,
+      65540,
+      0,
+      65603,
+      65604,
+      0,
+      0,
+      0,
+      65599,
+      65598,
+      65580,
+      65571,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      65581,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      65607
+    ],
+    "bytes_sha256": "f841e39e578ed7bea4419d5e8290e86954252dc532e49da5f82692265a9ad299",
+    "guard_evidence": [
+      {
+        "function": "0x1840d0",
+        "context": "  v2 = 0;\n  v3 = (uint4)param1[2] - 1 & 0xff;\n  if (v3 <= 0x21)\n    v2 = *(int4 *)(v3 * 4 + 0x24383c);\n  v3 = param1[3];"
+      }
+    ]
+  },
+  {
+    "addr": "0x2439e4",
+    "name": "baseInfoTable_2439e4",
+    "type": "int32_t",
+    "count": 32,
+    "values": [
+      65537,
+      65538,
+      65536,
+      65620,
+      65539,
+      65540,
+      0,
+      65603,
+      65604,
+      0,
+      0,
+      65541,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      32
+    ],
+    "bytes_sha256": "04e77c226ee5c886294ad8e7a36ddb4d074c57cf74c73803f4eff8493b377501",
+    "guard_evidence": [
+      {
+        "function": "0x185864",
+        "context": "  if (0x20 <= v2) // branch-flip\n    param1_00 = 0;\n  else {\n    param1_00 = *(int4 *)((uint4)v2 * 4 + 0x2439e4);\n  }"
+      }
+    ]
+  },
+  {
+    "addr": "0x243a64",
+    "name": "baseInfoTable_243a64",
+    "type": "int32_t",
+    "count": 11,
+    "values": [
+      65537,
+      65538,
+      65536,
+      0,
+      65539,
+      65540,
+      65620,
+      65604,
+      65603,
+      0,
+      65541
+    ],
+    "bytes_sha256": "3be9f75f4e1ac714cf01a46025ae6582c74f810dc1e7c3a1655646e82f6cbf58",
+    "guard_evidence": [
+      {
+        "function": "0x186148",
+        "context": "  if (0xb <= v2) // branch-flip\n    param1_00 = 0;\n  else {\n    param1_00 = *(int4 *)((uint4)v2 * 4 + 0x243a64);\n  }"
+      }
+    ]
+  },
+  {
+    "addr": "0x243a98",
+    "name": "baseInfoTable_243a98",
+    "type": "int32_t",
+    "count": 16,
+    "values": [
+      65537,
+      65538,
+      0,
+      65620,
+      65539,
+      65540,
+      0,
+      65603,
+      65604,
+      65541,
+      0,
+      0,
+      0,
+      0,
+      0,
+      65571
+    ],
+    "bytes_sha256": "401b8abcb487d7416bb73ec4f8b4182338eba10ec713c091d27d952db470d0d4",
+    "guard_evidence": [
+      {
+        "function": "0x186558",
+        "context": "  param1_00 = 0;\n  v1 = (uint4)param1[2] - 1 & 0xff;\n  if (v1 <= 0xf)\n    param1_00 = *(int4 *)(v1 * 4 + 0x243a98);\n  v1 = param1[3];"
+      }
+    ]
+  },
+  {
+    "addr": "0x243c64",
+    "name": "baseInfoTable_243c64",
+    "type": "int32_t",
+    "count": 11,
+    "values": [
+      65537,
+      65538,
+      65536,
+      0,
+      65539,
+      65540,
+      0,
+      65604,
+      65603,
+      65541,
+      65620
+    ],
+    "bytes_sha256": "1c683106ee2491b72248718b43e2a5d46cd5411e3bf51e3dfb03f68f79c8b63c",
+    "guard_evidence": [
+      {
+        "function": "0x1870d0",
+        "context": "  if (0xb <= v3) // branch-flip\n    param1_00 = 0;\n  else {\n    param1_00 = *(int4 *)((uint4)v3 * 4 + 0x243c64);\n  }"
+      }
+    ]
+  },
+  {
+    "addr": "0x243e1c",
+    "name": "baseInfoTable_243e1c",
+    "type": "int32_t",
+    "count": 12,
+    "values": [
+      65537,
+      65538,
+      65536,
+      65620,
+      65539,
+      65540,
+      0,
+      65603,
+      65604,
+      0,
+      0,
+      65541
+    ],
+    "bytes_sha256": "d6222003aff7973b51a47eff1a6ab1b022d5613912859ca3d8fde185f2d1c80c",
+    "guard_evidence": [
+      {
+        "function": "0x1884d4",
+        "context": "  param1_00 = 0;\n  v2 = (uint4)param1[2] - 1 & 0xff;\n  if (v2 <= 0xb)\n    param1_00 = *(int4 *)(v2 * 4 + 0x243e1c);\n  v2 = param1[3];"
+      }
+    ]
+  },
+  {
+    "addr": "0x243f08",
+    "name": "baseInfoTable_243f08",
+    "type": "int32_t",
+    "count": 10,
+    "values": [
+      65537,
+      65538,
+      65536,
+      0,
+      0,
+      0,
+      0,
+      65603,
+      65604,
+      65541
+    ],
+    "bytes_sha256": "81734f174aa666fcaed25023d1fe6a357c4896edc24baf948f30a536e7015a3a",
+    "guard_evidence": [
+      {
+        "function": "0x18ab84",
+        "context": "  if (10 <= v2) // branch-flip\n    param1_00 = 0;\n  else {\n    param1_00 = *(int4 *)((uint4)v2 * 4 + 0x243f08);\n  }"
+      }
+    ]
+  },
+  {
+    "addr": "0x243f30",
+    "name": "baseInfoTable_243f30",
+    "type": "int32_t",
+    "count": 10,
+    "values": [
+      65537,
+      65538,
+      0,
+      65620,
+      65539,
+      65540,
+      0,
+      65603,
+      65604,
+      65607
+    ],
+    "bytes_sha256": "d531653d04e592b26a0470cdab6c012c094bb9bda9089300d15c05b8e4d97cd7",
+    "guard_evidence": [
+      {
+        "function": "0x18b2bc",
+        "context": "  param1_00 = 0;\n  v2 = (uint1)(param1[2] - 1);\n  if (v2 <= 9)\n    param1_00 = *(int4 *)(v2 * 4 + 0x243f30);\n  v2 = param1[3];"
+      }
+    ]
+  },
+  {
+    "addr": "0x243f58",
+    "name": "baseInfoTable_243f58",
+    "type": "int32_t",
+    "count": 12,
+    "values": [
+      65537,
+      65538,
+      65536,
+      65620,
+      65539,
+      65540,
+      0,
+      65603,
+      65604,
+      0,
+      0,
+      65541
+    ],
+    "bytes_sha256": "d6222003aff7973b51a47eff1a6ab1b022d5613912859ca3d8fde185f2d1c80c",
+    "guard_evidence": [
+      {
+        "function": "0x18b510",
+        "context": "  param1_00 = 0;\n  v3 = (uint4)param1[2] - 1 & 0xff;\n  if (v3 <= 0xb)\n    param1_00 = *(int4 *)(v3 * 4 + 0x243f58);\n  v3 = param1[3];"
+      }
+    ]
+  },
+  {
+    "addr": "0x244120",
+    "name": "baseInfoTable_244120",
+    "type": "int32_t",
+    "count": 12,
+    "values": [
+      65537,
+      65538,
+      0,
+      0,
+      0,
+      0,
+      0,
+      65603,
+      65604,
+      0,
+      65607,
+      65541
+    ],
+    "bytes_sha256": "648f825feaf992003f098070767717f304bdbb30f6dd2f91010ae0b85bd94542",
+    "guard_evidence": [
+      {
+        "function": "0x18d124",
+        "context": "  param1_00 = 0;\n  v1 = (uint4)param1[2] - 1 & 0xff;\n  if (v1 <= 0xb)\n    param1_00 = *(int4 *)(v1 * 4 + 0x244120);\n  v1 = param1[3];"
+      }
+    ]
+  },
+  {
+    "addr": "0x244150",
+    "name": "baseInfoTable_244150",
+    "type": "int32_t",
+    "count": 14,
+    "values": [
+      65537,
+      65538,
+      65536,
+      0,
+      65539,
+      65540,
+      0,
+      0,
+      0,
+      0,
+      0,
+      65541,
+      65603,
+      65604
+    ],
+    "bytes_sha256": "ba86f216989278075cd8227a1f5eea3d7fef429061a6f00a14dcff642c51ae01",
+    "guard_evidence": [
+      {
+        "function": "0x18d788",
+        "context": "  param1_00 = 0;\n  v1 = (uint1)(param1[2] - 1);\n  if (v1 <= 0xd)\n    param1_00 = *(int4 *)(v1 * 4 + 0x244150);\n  v1 = param1[3];"
+      }
+    ]
+  },
+  {
+    "addr": "0x244188",
+    "name": "baseInfoTable_244188",
+    "type": "int32_t",
+    "count": 14,
+    "values": [
+      65537,
+      65538,
+      65536,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      65541,
+      0,
+      0,
+      65603,
+      65604
+    ],
+    "bytes_sha256": "91d22c6c6d25fd30d1903c0bb32a162ba1c9b3dfaa766dc205ee01bdb825ea67",
+    "guard_evidence": [
+      {
+        "function": "0x18db5c",
+        "context": "  if (0xe <= v2) // branch-flip\n    param1_00 = 0;\n  else {\n    param1_00 = *(int4 *)((uint4)v2 * 4 + 0x244188);\n  }"
+      }
+    ]
+  },
+  {
+    "addr": "0x2441c0",
+    "name": "baseInfoTable_2441c0",
+    "type": "int32_t",
+    "count": 14,
+    "values": [
+      65537,
+      65538,
+      65536,
+      0,
+      65539,
+      65540,
+      0,
+      0,
+      0,
+      65541,
+      0,
+      0,
+      65603,
+      65604
+    ],
+    "bytes_sha256": "a0cb7bf198d6e465283f4b1e7a27c03ece67b6d27e787e3ad6790e9a0e95b352",
+    "guard_evidence": [
+      {
+        "function": "0x18de04",
+        "context": "  if (0xe <= v3) // branch-flip\n    param1_00 = 0;\n  else {\n    param1_00 = *(int4 *)((uint4)v3 * 4 + 0x2441c0);\n  }"
+      }
+    ]
+  },
+  {
+    "addr": "0x244200",
+    "name": "baseInfoTable_244200",
+    "type": "int32_t",
+    "count": 14,
+    "values": [
+      65537,
+      65538,
+      65536,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      65541,
+      65603,
+      65604
+    ],
+    "bytes_sha256": "622029ec020744bd903314dea0d4fd25841fc1ba0b5230e4cbc36a0aae7c06d4",
+    "guard_evidence": [
+      {
+        "function": "0x18e380",
+        "context": "  param1_00 = 0;\n  v1 = (uint4)param1[2] - 1 & 0xff;\n  if (v1 <= 0xd)\n    param1_00 = *(int4 *)(v1 * 4 + 0x244200);\n  v1 = param1[3];"
+      }
+    ]
+  },
+  {
+    "addr": "0x244330",
+    "name": "baseInfoTable_244330",
+    "type": "int32_t",
+    "count": 10,
+    "values": [
+      65537,
+      65538,
+      65536,
+      0,
+      0,
+      0,
+      0,
+      65603,
+      65604,
+      65541
+    ],
+    "bytes_sha256": "81734f174aa666fcaed25023d1fe6a357c4896edc24baf948f30a536e7015a3a",
+    "guard_evidence": [
+      {
+        "function": "0x18e58c",
+        "context": "  param1_00 = 0;\n  v3 = (uint4)param1[2] - 1 & 0xff;\n  if (v3 <= 9)\n    param1_00 = *(int4 *)(v3 * 4 + 0x244330);\n  v3 = param1[3];"
+      }
+    ]
+  },
+  {
+    "addr": "0x244358",
+    "name": "baseInfoTable_244358",
+    "type": "int32_t",
+    "count": 14,
+    "values": [
+      65537,
+      65538,
+      65536,
+      0,
+      65539,
+      65540,
+      0,
+      65603,
+      65604,
+      65607,
+      0,
+      65541,
+      65599,
+      65598
+    ],
+    "bytes_sha256": "6c145f95e6ab3d60ad718d53cfb33cde4a8688fcbf4a4e5f47fbf945c7d85858",
+    "guard_evidence": [
+      {
+        "function": "0x18eaf8",
+        "context": "  param1_00 = 0;\n  v2 = (uint4)param1[2] - 1 & 0xff;\n  if (v2 <= 0xd)\n    param1_00 = *(int4 *)(v2 * 4 + 0x244358);\n  v2 = param1[3];"
+      }
+    ]
+  },
+  {
+    "addr": "0x244390",
+    "name": "baseInfoTable_244390",
+    "type": "int32_t",
+    "count": 12,
+    "values": [
+      65537,
+      65538,
+      65536,
+      0,
+      65539,
+      65540,
+      0,
+      65603,
+      65604,
+      0,
+      0,
+      65541
+    ],
+    "bytes_sha256": "478d58e49ad775c839945123100c76148a57401701b6ce1541651173fe4c519f",
+    "guard_evidence": [
+      {
+        "function": "0x18f0ec",
+        "context": "  param1_00 = 0;\n  v2 = (uint4)param1[2] - 1 & 0xff;\n  if (v2 <= 0xb)\n    param1_00 = *(int4 *)(v2 * 4 + 0x244390);\n  if (param1[3] != 1) { // branch-flip"
+      }
+    ]
+  },
+  {
+    "addr": "0x2443c0",
+    "name": "baseInfoTable_2443c0",
+    "type": "int32_t",
+    "count": 10,
+    "values": [
+      65537,
+      65538,
+      65536,
+      0,
+      65539,
+      0,
+      0,
+      65603,
+      65604,
+      65607
+    ],
+    "bytes_sha256": "fbd174aa17359b9d76b4c5f323902e19fa304bd54528a1c7f115a7411dce7fb6",
+    "guard_evidence": [
+      {
+        "function": "0x18f618",
+        "context": "  param1_00 = 0;\n  v3 = (uint4)param1[2] - 1 & 0xff;\n  if (v3 <= 9)\n    param1_00 = *(int4 *)(v3 * 4 + 0x2443c0);\n  v3 = param1[3];"
+      }
+    ]
+  },
+  {
+    "addr": "0x24441c",
+    "name": "baseInfoTable_24441c",
+    "type": "int32_t",
+    "count": 33,
+    "values": [
+      65537,
+      65538,
+      65536,
+      0,
+      65539,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      65541,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      65604,
+      65603
+    ],
+    "bytes_sha256": "ab2c120ab6b0c66f44ccbb14f9b6111b15121afe56f0b97056b4c279a7b5d07a",
+    "guard_evidence": [
+      {
+        "function": "0x18fa1c",
+        "context": "  param1_00 = 0;\n  v1 = (uint4)param1[2] - 1 & 0xff;\n  if (v1 <= 0x20)\n    param1_00 = *(int4 *)(v1 * 4 + 0x24441c);\n  v1 = param1[3];"
+      }
+    ]
+  },
+  {
+    "addr": "0x2445a8",
+    "name": "baseInfoTable_2445a8",
+    "type": "int32_t",
+    "count": 12,
+    "values": [
+      65537,
+      65538,
+      0,
+      0,
+      0,
+      0,
+      0,
+      65603,
+      65604,
+      65541,
+      0,
+      65593
+    ],
+    "bytes_sha256": "324c6c5d8f41edbaa7bfe1ff9b7e92b6d8c2d9f130594f3aac397ac7635e0c30",
+    "guard_evidence": [
+      {
+        "function": "0x190dc0",
+        "context": "  param1_00 = 0;\n  v3 = (uint4)param1[2] - 1 & 0xff;\n  if (v3 <= 0xb)\n    param1_00 = *(int4 *)(v3 * 4 + 0x2445a8);\n  v3 = param1[3];"
+      }
+    ]
+  },
+  {
+    "addr": "0x2445dc",
+    "name": "baseInfoTable_2445dc",
+    "type": "int32_t",
+    "count": 101,
+    "values": [
+      65537,
+      65538,
+      65536,
+      65620,
+      65539,
+      65540,
+      0,
+      65603,
+      65604,
+      65607,
+      65541,
+      65541,
+      65599,
+      65598,
+      65580,
+      65571,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      65621
+    ],
+    "bytes_sha256": "faab339392cf2c9b06281b72fbb6ca309dbc4f55a8664de4d30fe847b34d20e4",
+    "guard_evidence": [
+      {
+        "function": "0x1915ac",
+        "context": "  param1_00 = 0;\n  v2 = (uint4)param1[2] - 1 & 0xff;\n  if (v2 <= 100)\n    param1_00 = *(int4 *)(v2 * 4 + 0x2445dc);\n  v2 = param1[3];"
+      }
+    ]
+  },
+  {
+    "addr": "0x2447d0",
+    "name": "baseInfoTable_2447d0",
+    "type": "int32_t",
+    "count": 23,
+    "values": [
+      65537,
+      65538,
+      65536,
+      0,
+      65539,
+      65540,
+      0,
+      65603,
+      65604,
+      65541,
+      0,
+      0,
+      0,
+      0,
+      65620,
+      65571,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      65563
+    ],
+    "bytes_sha256": "f9c950a0a2307b31387b84aaaea46b4aa342ab64a79705f12f88073e34ecf59e",
+    "guard_evidence": [
+      {
+        "function": "0x196bc0",
+        "context": "  if (0x17 <= v1) // branch-flip\n    param1_00 = 0;\n  else {\n    param1_00 = *(int4 *)(v1 * 4 + 0x2447d0);\n  }"
+      }
+    ]
+  },
+  {
+    "addr": "0x24490c",
+    "name": "baseInfoTable_24490c",
+    "type": "int32_t",
+    "count": 14,
+    "values": [
+      65537,
+      65538,
+      65536,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      65541,
+      65603,
+      65604
+    ],
+    "bytes_sha256": "622029ec020744bd903314dea0d4fd25841fc1ba0b5230e4cbc36a0aae7c06d4",
+    "guard_evidence": [
+      {
+        "function": "0x19b948",
+        "context": "  param1_00 = 0;\n  v2 = (uint4)param1[2] - 1 & 0xff;\n  if (v2 <= 0xd)\n    param1_00 = *(int4 *)(v2 * 4 + 0x24490c);\n  v2 = param1[3];"
+      }
+    ]
+  },
+  {
+    "addr": "0x244aec",
+    "name": "baseInfoTable_244aec",
+    "type": "int32_t",
+    "count": 14,
+    "values": [
+      65537,
+      65538,
+      65536,
+      0,
+      65539,
+      65540,
+      0,
+      0,
+      0,
+      0,
+      0,
+      65541,
+      65603,
+      65604
+    ],
+    "bytes_sha256": "ba86f216989278075cd8227a1f5eea3d7fef429061a6f00a14dcff642c51ae01",
+    "guard_evidence": [
+      {
+        "function": "0x19e5d8",
+        "context": "  param1_00 = 0;\n  v2 = (uint4)param1[2] - 1 & 0xff;\n  if (v2 <= 0xd)\n    param1_00 = *(int4 *)(v2 * 4 + 0x244aec);\n  v2 = param1[3];"
+      }
+    ]
+  },
+  {
+    "addr": "0x244b58",
+    "name": "baseInfoTable_244b58",
+    "type": "int32_t",
+    "count": 10,
+    "values": [
+      65537,
+      65538,
+      65536,
+      0,
+      65539,
+      65540,
+      0,
+      65603,
+      65604,
+      65541
+    ],
+    "bytes_sha256": "0f442e78e28b84fa88dda7b0a8becf3c75d21e13a8e9a4fdd5fb9be11c5f1671",
+    "guard_evidence": [
+      {
+        "function": "0x1a26b4",
+        "context": "  if (10 <= v2) // branch-flip\n    param1_00 = 0;\n  else {\n    param1_00 = *(int4 *)((uint4)v2 * 4 + 0x244b58);\n  }"
+      }
+    ]
+  },
+  {
+    "addr": "0x244b80",
+    "name": "baseInfoTable_244b80",
+    "type": "int32_t",
+    "count": 12,
+    "values": [
+      65537,
+      65538,
+      65536,
+      0,
+      0,
+      0,
+      0,
+      65603,
+      65604,
+      0,
+      0,
+      65541
+    ],
+    "bytes_sha256": "17e3e4b36cba61a0d75d1044dc9d8037d9ff4297e144dead019a28b9c9b1bd01",
+    "guard_evidence": [
+      {
+        "function": "0x1a2774",
+        "context": "  param1_00 = 0;\n  v1 = (uint4)param1[2] - 1 & 0xff;\n  if (v1 <= 0xb)\n    param1_00 = *(int4 *)(v1 * 4 + 0x244b80);\n  v1 = param1[3];"
+      }
+    ]
+  },
+  {
+    "addr": "0x244c9c",
+    "name": "baseInfoTable_244c9c",
+    "type": "int32_t",
+    "count": 12,
+    "values": [
+      65537,
+      65538,
+      65536,
+      65620,
+      65539,
+      65540,
+      0,
+      65603,
+      65604,
+      0,
+      0,
+      65541
+    ],
+    "bytes_sha256": "d6222003aff7973b51a47eff1a6ab1b022d5613912859ca3d8fde185f2d1c80c",
+    "guard_evidence": [
+      {
+        "function": "0x1a3820",
+        "context": "  param1_00 = 0;\n  v1 = (uint4)param1[2] - 1 & 0xff;\n  if (v1 <= 0xb)\n    param1_00 = *(int4 *)(v1 * 4 + 0x244c9c);\n  v1 = param1[3];"
+      }
+    ]
+  },
+  {
+    "addr": "0x244cdc",
+    "name": "baseInfoTable_244cdc",
+    "type": "int32_t",
+    "count": 11,
+    "values": [
+      65537,
+      65538,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      65541
+    ],
+    "bytes_sha256": "b58f36832960858a40c1b4251b9f2b58056f6f9315d1b2c00e63f669f6c9d71d",
+    "guard_evidence": [
+      {
+        "function": "0x1a72f0",
+        "context": "  param1_00 = 0;\n  v1 = (uint4)param1[2] - 1 & 0xff;\n  if (v1 <= 10)\n    param1_00 = *(int4 *)(v1 * 4 + 0x244cdc);\n  v1 = param1[3];"
+      }
+    ]
+  },
+  {
+    "addr": "0x244e48",
+    "name": "baseInfoTable_244e48",
+    "type": "int32_t",
+    "count": 24,
+    "values": [
+      65537,
+      65538,
+      65536,
+      65620,
+      65539,
+      0,
+      0,
+      65603,
+      65604,
+      0,
+      65541,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      65563
+    ],
+    "bytes_sha256": "1aebc6e131112beb42eed93ac89498f1c61b3640a27bb5e30dad8da0e5181937",
+    "guard_evidence": [
+      {
+        "function": "0x1a7e0c",
+        "context": "  param1_00 = 0;\n  v2 = (uint4)param1[2] - 1 & 0xff;\n  if (v2 <= 0x17)\n    param1_00 = *(int4 *)(v2 * 4 + 0x244e48);\n  v2 = param1[3];"
+      }
+    ]
+  },
+  {
+    "addr": "0x244f44",
+    "name": "baseInfoTable_244f44",
+    "type": "int32_t",
+    "count": 9,
+    "values": [
+      65537,
+      65538,
+      0,
+      65620,
+      65539,
+      0,
+      0,
+      65603,
+      65604
+    ],
+    "bytes_sha256": "2a80f421c84d195be8ad501fc042f9b9e9b5b7ef2e384d5d3f785e5a1f3c52f3",
+    "guard_evidence": [
+      {
+        "function": "0x1ab524",
+        "context": "  param1_00 = 0;\n  v2 = (uint4)param1[2] - 1 & 0xff;\n  if (v2 <= 8)\n    param1_00 = *(int4 *)(v2 * 4 + 0x244f44);\n  v2 = param1[3];"
+      }
+    ]
+  },
+  {
+    "addr": "0x244f9c",
+    "name": "baseInfoTable_244f9c",
+    "type": "int32_t",
+    "count": 11,
+    "values": [
+      65537,
+      65538,
+      65536,
+      65620,
+      65539,
+      65540,
+      0,
+      65604,
+      65603,
+      0,
+      65541
+    ],
+    "bytes_sha256": "464b414b0fa7e3ea7d599510e5da2e4a216f44b3806616e97f5e2082d774d0e4",
+    "guard_evidence": [
+      {
+        "function": "0x1ae43c",
+        "context": "  param1_00 = 0;\n  v2 = (uint4)param1[2] - 1 & 0xff;\n  if (v2 <= 10)\n    param1_00 = *(int4 *)(v2 * 4 + 0x244f9c);\n  v2 = param1[3];"
+      }
+    ]
+  },
+  {
+    "addr": "0x245354",
+    "name": "baseInfoTable_245354",
+    "type": "int32_t",
+    "count": 12,
+    "values": [
+      65537,
+      65538,
+      65536,
+      0,
+      65539,
+      65540,
+      0,
+      65603,
+      65604,
+      0,
+      0,
+      65541
+    ],
+    "bytes_sha256": "478d58e49ad775c839945123100c76148a57401701b6ce1541651173fe4c519f",
+    "guard_evidence": [
+      {
+        "function": "0x1b8e7c",
+        "context": "  param1_00 = 0;\n  v1 = (uint4)param1[2] - 1 & 0xff;\n  if (v1 <= 0xb)\n    param1_00 = *(int4 *)(v1 * 4 + 0x245354);\n  v1 = param1[3];"
+      }
+    ]
+  },
+  {
+    "addr": "0x2454c0",
+    "name": "baseInfoTable_2454c0",
+    "type": "int32_t",
+    "count": 12,
+    "values": [
+      65537,
+      65538,
+      65536,
+      65620,
+      65539,
+      65540,
+      0,
+      65603,
+      65604,
+      0,
+      0,
+      65541
+    ],
+    "bytes_sha256": "d6222003aff7973b51a47eff1a6ab1b022d5613912859ca3d8fde185f2d1c80c",
+    "guard_evidence": [
+      {
+        "function": "0x1bbbe0",
+        "context": "  param1_00 = 0;\n  v1 = (uint4)param1[2] - 1 & 0xff;\n  if (v1 <= 0xb)\n    param1_00 = *(int4 *)(v1 * 4 + 0x2454c0);\n  v1 = param1[3];"
+      }
+    ]
+  },
+  {
+    "addr": "0x245608",
+    "name": "baseInfoTable_245608",
+    "type": "int32_t",
+    "count": 32,
+    "values": [
+      65537,
+      65538,
+      65536,
+      65620,
+      65539,
+      65540,
+      0,
+      65603,
+      65604,
+      0,
+      0,
+      65541,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      32
+    ],
+    "bytes_sha256": "04e77c226ee5c886294ad8e7a36ddb4d074c57cf74c73803f4eff8493b377501",
+    "guard_evidence": [
+      {
+        "function": "0x1c0894",
+        "context": "  if (0x20 <= v2) // branch-flip\n    param1_00 = 0;\n  else {\n    param1_00 = *(int4 *)((uint4)v2 * 4 + 0x245608);\n  }"
+      }
+    ]
+  },
+  {
+    "addr": "0x245688",
+    "name": "baseInfoTable_245688",
+    "type": "int32_t",
+    "count": 12,
+    "values": [
+      65537,
+      65538,
+      65536,
+      65620,
+      65539,
+      65540,
+      0,
+      65603,
+      65604,
+      0,
+      0,
+      65541
+    ],
+    "bytes_sha256": "d6222003aff7973b51a47eff1a6ab1b022d5613912859ca3d8fde185f2d1c80c",
+    "guard_evidence": [
+      {
+        "function": "0x1c19bc",
+        "context": "  param1_00 = 0;\n  v2 = (uint4)param1[2] - 1 & 0xff;\n  if (v2 <= 0xb)\n    param1_00 = *(int4 *)(v2 * 4 + 0x245688);\n  v2 = param1[3];"
+      }
+    ]
+  },
+  {
+    "addr": "0x245868",
+    "name": "baseInfoTable_245868",
+    "type": "int32_t",
+    "count": 24,
+    "values": [
+      65537,
+      65538,
+      65536,
+      65620,
+      65539,
+      65540,
+      0,
+      65603,
+      65604,
+      65607,
+      65541,
+      0,
+      65599,
+      65598,
+      65580,
+      65571,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      65563
+    ],
+    "bytes_sha256": "54f84a9c27322be459e196e64db72ba4e617ad2d486b27a4301da1c4c388f6e9",
+    "guard_evidence": [
+      {
+        "function": "0x1c6708",
+        "context": "  param1_00 = 0;\n  v2 = (uint4)param1[2] - 1 & 0xff;\n  if (v2 <= 0x17)\n    param1_00 = *(int4 *)(v2 * 4 + 0x245868);\n  v2 = param1[3];"
+      }
+    ]
+  },
+  {
+    "addr": "0x245b2c",
+    "name": "baseInfoTable_245b2c",
+    "type": "int32_t",
+    "count": 15,
+    "values": [
+      65537,
+      65538,
+      65536,
+      65620,
+      65539,
+      65540,
+      0,
+      65604,
+      65603,
+      65607,
+      65541,
+      0,
+      0,
+      65626,
+      65625
+    ],
+    "bytes_sha256": "6af7176e842778f0212ee150ba763c0eb6b58534005668950ee4df37ce7edd8a",
+    "guard_evidence": [
+      {
+        "function": "0x1cbf90",
+        "context": "  if (0xf <= v2) // branch-flip\n    v3 = 0;\n  else {\n    v3 = *(int4 *)((uint4)v2 * 4 + 0x245b2c);\n  }"
+      }
+    ]
+  },
+  {
+    "addr": "0x245b70",
+    "name": "baseInfoTable_245b70",
+    "type": "int32_t",
+    "count": 23,
+    "values": [
+      65537,
+      65538,
+      65536,
+      65620,
+      65539,
+      0,
+      0,
+      65604,
+      65603,
+      0,
+      65541,
+      0,
+      65599,
+      65598,
+      65580,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      65603,
+      65604
+    ],
+    "bytes_sha256": "3e41b43a9d43d95abe9072ca9416be215622ad94fa2df35f2feafc76f39d456b",
+    "guard_evidence": [
+      {
+        "function": "0x1cc658",
+        "context": "  param1_00 = 0;\n  v2 = (uint4)param1[2] - 1 & 0xff;\n  if (v2 <= 0x16)\n    param1_00 = *(int4 *)(v2 * 4 + 0x245b70);\n  v2 = param1[3];"
+      }
+    ]
+  },
+  {
+    "addr": "0x245d3c",
+    "name": "baseInfoTable_245d3c",
+    "type": "int32_t",
+    "count": 11,
+    "values": [
+      65537,
+      65538,
+      65536,
+      65620,
+      65539,
+      0,
+      0,
+      65604,
+      65603,
+      65607,
+      65541
+    ],
+    "bytes_sha256": "4be284fd2aad8bab3b1b8d7df0ef8e83d9bca922aae28e6c329bd0c0cb10222b",
+    "guard_evidence": [
+      {
+        "function": "0x1d2884",
+        "context": "  param1_00 = 0;\n  v2 = (uint4)param1[2] - 1 & 0xff;\n  if (v2 <= 10)\n    param1_00 = *(int4 *)(v2 * 4 + 0x245d3c);\n  v2 = param1[3];"
+      }
+    ]
+  },
+  {
+    "addr": "0x2461bc",
+    "name": "baseInfoTable_2461bc",
+    "type": "int32_t",
+    "count": 15,
+    "values": [
+      65537,
+      65538,
+      65536,
+      65620,
+      65539,
+      65540,
+      0,
+      65604,
+      65603,
+      65541,
+      0,
+      0,
+      0,
+      0,
+      65577
+    ],
+    "bytes_sha256": "579c4d87c73bf87439b6953b3cac180f8cd45c4ffc586e8e551a629f3bbc8f21",
+    "guard_evidence": [
+      {
+        "function": "0x1f407c",
+        "context": "  if (0xf <= v3) // branch-flip\n    param1_00 = 0;\n  else {\n    param1_00 = *(int4 *)(v3 * 4 + 0x2461bc);\n  }"
+      }
+    ]
+  }
+]

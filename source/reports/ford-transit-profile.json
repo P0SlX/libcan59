@@ -1,0 +1,108 @@
+[
+  {
+    "addr": "0x1de744",
+    "name": "CCanFordTransitOd::_DealKey",
+    "symbols": [
+      "_ZN17CCanFordTransitOd8_DealKeyEhh"
+    ],
+    "dependencies": {
+      "_ZN4CCan10DealVolKeyEiiii": {
+        "addr": "0xc531c",
+        "name": "CCan::DealVolKey(int, int, int, int)",
+        "symbol": "_ZN4CCan10DealVolKeyEiiii",
+        "types": [
+          "void*",
+          "int",
+          "int",
+          "int",
+          "int"
+        ],
+        "return": "void",
+        "member": true,
+        "inferred_kuna_return": "void"
+      },
+      "_ZN4CCan15HandleKeyDirectEi": {
+        "addr": "0xc500c",
+        "name": "CCan::HandleKeyDirect(int)",
+        "symbol": "_ZN4CCan15HandleKeyDirectEi",
+        "types": [
+          "void*",
+          "int"
+        ],
+        "return": "unsigned int",
+        "member": true,
+        "inferred_kuna_return": "unsigned int"
+      },
+      "_ZN4CCan9GetBtInfoEv": {
+        "addr": "0xc4f9c",
+        "name": "CCan::GetBtInfo()",
+        "symbol": "_ZN4CCan9GetBtInfoEv",
+        "types": [
+          "void*"
+        ],
+        "return": "unsigned int",
+        "member": true,
+        "inferred_kuna_return": "unsigned int"
+      },
+      "_ZNK4CCan13GetCanSubTypeEv": {
+        "addr": "0xc48ca",
+        "name": "CCan::GetCanSubType() const",
+        "symbol": "_ZNK4CCan13GetCanSubTypeEv",
+        "types": [
+          "void*"
+        ],
+        "return": "unsigned int",
+        "member": true,
+        "inferred_kuna_return": "unsigned int"
+      }
+    },
+    "types": [
+      "void*",
+      "unsigned char",
+      "unsigned char"
+    ],
+    "return": "unsigned int",
+    "source": "abi/ford_transit_profile.cpp",
+    "output": "evidence/typed-ford-transit-profile/1de744.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-ford-transit-profile/batch.assertions",
+    "assertions_sha256": "8c69dac9bdee1fb7ae0df602f5c1dd65248fe4de656857bb06d4d0f751fefc69",
+    "output_sha256": "127c082ae1ba506101d6205c44fecb373ff4444e1faba298d40439943d7d52fb",
+    "json_output": "evidence/typed-ford-transit-profile/batch.json",
+    "json_sha256": "a76bca39f59a9fb22c67e0cd44c0578b9e0422aa36ba6eecd42460a80e09cabb",
+    "evidence": "evidence/ford-transit-profile.asm",
+    "assembly_corrections": [
+      "Exact byte arguments, zero key return, captured receiver, post-Bluetooth-call state read and release-latch clear order verified against Thumb. VIN uses17 ordered byte-to-word writes after32-bit flags."
+    ]
+  },
+  {
+    "addr": "0x1dec98",
+    "name": "CCanFordTransitOd::DealVinInfo",
+    "symbols": [
+      "_ZN17CCanFordTransitOd11DealVinInfoEPh"
+    ],
+    "dependencies": {},
+    "types": [
+      "void*",
+      "unsigned char*"
+    ],
+    "return": "void",
+    "source": "abi/ford_transit_profile.cpp",
+    "output": "evidence/typed-ford-transit-profile/1dec98.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-ford-transit-profile/batch.assertions",
+    "assertions_sha256": "8c69dac9bdee1fb7ae0df602f5c1dd65248fe4de656857bb06d4d0f751fefc69",
+    "output_sha256": "a28da17be94f83d610fa4ff57578569109380c7eb94d84cc6f6b400175e39dc3",
+    "json_output": "evidence/typed-ford-transit-profile/batch.json",
+    "json_sha256": "a76bca39f59a9fb22c67e0cd44c0578b9e0422aa36ba6eecd42460a80e09cabb",
+    "evidence": "evidence/ford-transit-profile.asm",
+    "assembly_corrections": [
+      "Exact byte arguments, zero key return, captured receiver, post-Bluetooth-call state read and release-latch clear order verified against Thumb. VIN uses17 ordered byte-to-word writes after32-bit flags."
+    ],
+    "domain_preconditions": [
+      "At least17 readable packet bytes; object backing storage covers0x10c. Valid overlap preserves original ordered byte loads."
+    ]
+  }
+]

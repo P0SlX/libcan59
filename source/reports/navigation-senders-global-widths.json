@@ -1,0 +1,368 @@
+{
+  "globals": 23,
+  "bytes": 92,
+  "resolved_accesses": {
+    "0x25ba1c": [
+      {
+        "function": "0x120128",
+        "instruction": "0x120148",
+        "operation": "ldr",
+        "width": 4,
+        "text": "120148: 681a         \tldr\tr2, [r3]"
+      },
+      {
+        "function": "0x120128",
+        "instruction": "0x120156",
+        "operation": "str",
+        "width": 4,
+        "text": "120156: 6018         \tstr\tr0, [r3]"
+      }
+    ],
+    "0x25ba20": [
+      {
+        "function": "0x120310",
+        "instruction": "0x120328",
+        "operation": "ldr",
+        "width": 4,
+        "text": "120328: 685a         \tldr\tr2, [r3, #0x4]"
+      },
+      {
+        "function": "0x120310",
+        "instruction": "0x120336",
+        "operation": "str",
+        "width": 4,
+        "text": "120336: 6058         \tstr\tr0, [r3, #0x4]"
+      }
+    ],
+    "0x25bbe8": [
+      {
+        "function": "0x136aa8",
+        "instruction": "0x136ac4",
+        "operation": "ldr",
+        "width": 4,
+        "text": "136ac4: 685a         \tldr\tr2, [r3, #0x4]"
+      },
+      {
+        "function": "0x136aa8",
+        "instruction": "0x136ad2",
+        "operation": "str",
+        "width": 4,
+        "text": "136ad2: 6058         \tstr\tr0, [r3, #0x4]"
+      }
+    ],
+    "0x25bbec": [
+      {
+        "function": "0x136d18",
+        "instruction": "0x136d32",
+        "operation": "ldr",
+        "width": 4,
+        "text": "136d32: 689a         \tldr\tr2, [r3, #0x8]"
+      },
+      {
+        "function": "0x136d18",
+        "instruction": "0x136d44",
+        "operation": "str",
+        "width": 4,
+        "text": "136d44: 6098         \tstr\tr0, [r3, #0x8]"
+      }
+    ],
+    "0x25bc7c": [
+      {
+        "function": "0x148f00",
+        "instruction": "0x148f18",
+        "operation": "ldr",
+        "width": 4,
+        "text": "148f18: 689a         \tldr\tr2, [r3, #0x8]"
+      },
+      {
+        "function": "0x148f00",
+        "instruction": "0x148f26",
+        "operation": "str",
+        "width": 4,
+        "text": "148f26: 6098         \tstr\tr0, [r3, #0x8]"
+      }
+    ],
+    "0x25bc94": [
+      {
+        "function": "0x14aa94",
+        "instruction": "0x14abb8",
+        "operation": "ldr",
+        "width": 4,
+        "text": "14abb8: 685a         \tldr\tr2, [r3, #0x4]"
+      }
+    ],
+    "0x25bd14": [
+      {
+        "function": "0x165810",
+        "instruction": "0x165828",
+        "operation": "ldr",
+        "width": 4,
+        "text": "165828: 695a         \tldr\tr2, [r3, #0x14]"
+      },
+      {
+        "function": "0x165810",
+        "instruction": "0x165836",
+        "operation": "str",
+        "width": 4,
+        "text": "165836: 6158         \tstr\tr0, [r3, #0x14]"
+      }
+    ],
+    "0x25bd3c": [
+      {
+        "function": "0x16eaf4",
+        "instruction": "0x16eb0c",
+        "operation": "ldr",
+        "width": 4,
+        "text": "16eb0c: 689a         \tldr\tr2, [r3, #0x8]"
+      },
+      {
+        "function": "0x16eaf4",
+        "instruction": "0x16eb1a",
+        "operation": "str",
+        "width": 4,
+        "text": "16eb1a: 6098         \tstr\tr0, [r3, #0x8]"
+      }
+    ],
+    "0x25bd40": [
+      {
+        "function": "0x16ecf4",
+        "instruction": "0x16ed0c",
+        "operation": "ldr",
+        "width": 4,
+        "text": "16ed0c: 68da         \tldr\tr2, [r3, #0xc]"
+      },
+      {
+        "function": "0x16ecf4",
+        "instruction": "0x16ed1a",
+        "operation": "str",
+        "width": 4,
+        "text": "16ed1a: 60d8         \tstr\tr0, [r3, #0xc]"
+      }
+    ],
+    "0x25bd74": [
+      {
+        "function": "0x1778f8",
+        "instruction": "0x17791a",
+        "operation": "ldr",
+        "width": 4,
+        "text": "17791a: 685a         \tldr\tr2, [r3, #0x4]"
+      },
+      {
+        "function": "0x1778f8",
+        "instruction": "0x177926",
+        "operation": "str",
+        "width": 4,
+        "text": "177926: 6058         \tstr\tr0, [r3, #0x4]"
+      }
+    ],
+    "0x25bd78": [
+      {
+        "function": "0x177a9c",
+        "instruction": "0x177ab0",
+        "operation": "ldr",
+        "width": 4,
+        "text": "177ab0: 689a         \tldr\tr2, [r3, #0x8]"
+      },
+      {
+        "function": "0x177a9c",
+        "instruction": "0x177ac4",
+        "operation": "str",
+        "width": 4,
+        "text": "177ac4: 6098         \tstr\tr0, [r3, #0x8]"
+      }
+    ],
+    "0x25bd7c": [
+      {
+        "function": "0x177b04",
+        "instruction": "0x177b18",
+        "operation": "ldr",
+        "width": 4,
+        "text": "177b18: 68da         \tldr\tr2, [r3, #0xc]"
+      },
+      {
+        "function": "0x177b04",
+        "instruction": "0x177b2e",
+        "operation": "str",
+        "width": 4,
+        "text": "177b2e: 60d8         \tstr\tr0, [r3, #0xc]"
+      }
+    ],
+    "0x25bd98": [
+      {
+        "function": "0x17af8c",
+        "instruction": "0x17afa4",
+        "operation": "ldr",
+        "width": 4,
+        "text": "17afa4: 689a         \tldr\tr2, [r3, #0x8]"
+      },
+      {
+        "function": "0x17af8c",
+        "instruction": "0x17afb2",
+        "operation": "str",
+        "width": 4,
+        "text": "17afb2: 6098         \tstr\tr0, [r3, #0x8]"
+      }
+    ],
+    "0x25bdb0": [
+      {
+        "function": "0x17ed0c",
+        "instruction": "0x17ed24",
+        "operation": "ldr",
+        "width": 4,
+        "text": "17ed24: 685a         \tldr\tr2, [r3, #0x4]"
+      },
+      {
+        "function": "0x17ed0c",
+        "instruction": "0x17ed32",
+        "operation": "str",
+        "width": 4,
+        "text": "17ed32: 6058         \tstr\tr0, [r3, #0x4]"
+      }
+    ],
+    "0x25be20": [
+      {
+        "function": "0x1880a0",
+        "instruction": "0x1880b8",
+        "operation": "ldr",
+        "width": 4,
+        "text": "1880b8: 689a         \tldr\tr2, [r3, #0x8]"
+      },
+      {
+        "function": "0x1880a0",
+        "instruction": "0x1880c6",
+        "operation": "str",
+        "width": 4,
+        "text": "1880c6: 6098         \tstr\tr0, [r3, #0x8]"
+      }
+    ],
+    "0x25be24": [
+      {
+        "function": "0x1882a0",
+        "instruction": "0x1882b8",
+        "operation": "ldr",
+        "width": 4,
+        "text": "1882b8: 68da         \tldr\tr2, [r3, #0xc]"
+      },
+      {
+        "function": "0x1882a0",
+        "instruction": "0x1882ca",
+        "operation": "str",
+        "width": 4,
+        "text": "1882ca: 60d8         \tstr\tr0, [r3, #0xc]"
+      }
+    ],
+    "0x25bf28": [
+      {
+        "function": "0x1a423c",
+        "instruction": "0x1a4254",
+        "operation": "ldr",
+        "width": 4,
+        "text": "1a4254: 681a         \tldr\tr2, [r3]"
+      },
+      {
+        "function": "0x1a423c",
+        "instruction": "0x1a4262",
+        "operation": "str",
+        "width": 4,
+        "text": "1a4262: 6018         \tstr\tr0, [r3]"
+      }
+    ],
+    "0x25bf48": [
+      {
+        "function": "0x1a9b74",
+        "instruction": "0x1a9b8c",
+        "operation": "ldr",
+        "width": 4,
+        "text": "1a9b8c: 689a         \tldr\tr2, [r3, #0x8]"
+      },
+      {
+        "function": "0x1a9b74",
+        "instruction": "0x1a9b9a",
+        "operation": "str",
+        "width": 4,
+        "text": "1a9b9a: 6098         \tstr\tr0, [r3, #0x8]"
+      }
+    ],
+    "0x25bf94": [
+      {
+        "function": "0x1b754c",
+        "instruction": "0x1b7564",
+        "operation": "ldr",
+        "width": 4,
+        "text": "1b7564: 685a         \tldr\tr2, [r3, #0x4]"
+      },
+      {
+        "function": "0x1b754c",
+        "instruction": "0x1b7572",
+        "operation": "str",
+        "width": 4,
+        "text": "1b7572: 6058         \tstr\tr0, [r3, #0x4]"
+      }
+    ],
+    "0x25bf9c": [
+      {
+        "function": "0x1ba60c",
+        "instruction": "0x1ba62c",
+        "operation": "ldr",
+        "width": 4,
+        "text": "1ba62c: 681a         \tldr\tr2, [r3]"
+      },
+      {
+        "function": "0x1ba60c",
+        "instruction": "0x1ba636",
+        "operation": "str",
+        "width": 4,
+        "text": "1ba636: 6018         \tstr\tr0, [r3]"
+      }
+    ],
+    "0x25bfec": [
+      {
+        "function": "0x1c70e8",
+        "instruction": "0x1c7100",
+        "operation": "ldr",
+        "width": 4,
+        "text": "1c7100: 689a         \tldr\tr2, [r3, #0x8]"
+      },
+      {
+        "function": "0x1c70e8",
+        "instruction": "0x1c710e",
+        "operation": "str",
+        "width": 4,
+        "text": "1c710e: 6098         \tstr\tr0, [r3, #0x8]"
+      }
+    ],
+    "0x25bff0": [
+      {
+        "function": "0x1c84f8",
+        "instruction": "0x1c8518",
+        "operation": "ldr",
+        "width": 4,
+        "text": "1c8518: 681a         \tldr\tr2, [r3]"
+      },
+      {
+        "function": "0x1c84f8",
+        "instruction": "0x1c8526",
+        "operation": "str",
+        "width": 4,
+        "text": "1c8526: 6018         \tstr\tr0, [r3]"
+      }
+    ],
+    "0x25bff4": [
+      {
+        "function": "0x1c86e0",
+        "instruction": "0x1c86f8",
+        "operation": "ldr",
+        "width": 4,
+        "text": "1c86f8: 685a         \tldr\tr2, [r3, #0x4]"
+      },
+      {
+        "function": "0x1c86e0",
+        "instruction": "0x1c870a",
+        "operation": "str",
+        "width": 4,
+        "text": "1c870a: 6058         \tstr\tr0, [r3, #0x4]"
+      }
+    ]
+  },
+  "scope": "Original PC-relative load/store width evidence in selected function bodies; concrete references, not a whole-program alias analysis."
+}

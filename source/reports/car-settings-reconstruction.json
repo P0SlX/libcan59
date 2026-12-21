@@ -1,0 +1,60 @@
+{
+  "functions": 78,
+  "source": "abi/car_settings.cpp",
+  "header": "include/can59/abi/CarSettings.hpp",
+  "signatures": "Original ARM32 symbol names, argument register/stack positions and byte truncations. BMW_Settings& is an address; byte offsets/masks follow the original method.",
+  "virtual_slots": {
+    "0x2c": "SendCanData(this,unsigned,void*,unsigned)",
+    "0x30": "SendCmd1(this,unsigned,unsigned char)",
+    "0x34": "SendCmd2(this,unsigned,unsigned char,unsigned char)",
+    "0x38": "SendCmd3(this,unsigned,unsigned char,unsigned char,unsigned char)",
+    "0x3c": "SendCmd4(this,unsigned,unsigned char,unsigned char,unsigned char,unsigned char)"
+  },
+  "two_byte_packet_corrections": [
+    "0x18309a",
+    "0x183fae",
+    "0x185076",
+    "0x18b47a",
+    "0x18d536",
+    "0x196de2",
+    "0x19d3e6",
+    "0x19e352",
+    "0x1b65ce",
+    "0x1c223a",
+    "0x1c7212",
+    "0x1cc592"
+  ],
+  "bmw_settings": {
+    "method": "0x138658",
+    "read_offsets": [
+      2,
+      3,
+      4,
+      5,
+      6
+    ],
+    "masks": [
+      1,
+      7,
+      3,
+      1,
+      1
+    ],
+    "payload_length": 5,
+    "command": "0x82",
+    "overload": "0x13869a reads cached 7-byte state and changes one field before calling the actual reference overload."
+  },
+  "return_correction": {
+    "function": "0x145fe4",
+    "description": "Propagate the tail callee CarType R0 result; its existing native reconstruction at 145fd2 already returns the SendCmd2 virtual result. The raw Kuna void callee prototype dropped it.",
+    "existing_source": "abi/native_commands.cpp",
+    "assertion": "unsigned int _ZN11CCanDfFg5807CarTypeEhh(void*,unsigned char,unsigned char)"
+  },
+  "validation_scope": "Reference ELF executes offline with five existing native dependency implementations and reconstructed Sleep; record virtual sends and external persistence operations, including payload mutation, vtable replacement, object writes, input buffers and defined return values.",
+  "limitations": [
+    "The subtype getter is stable across its successive reads, as in the original simple object-field getter. No concurrent data race model.",
+    "No replacement-library completeness claim; unresolved other profiles remain in source-summary.json."
+  ],
+  "scratch_storage": "Local scratch arrays are initialized so partial word operations have defined padding bits; transmitted bytes follow original stores. Final full comparison uses this initialized version.",
+  "differential_comparisons": 25559040
+}

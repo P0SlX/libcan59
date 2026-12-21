@@ -1,0 +1,28 @@
+{
+  "functions": 44,
+  "trials_per_function": 16384,
+  "start_case": 0,
+  "debug_address": null,
+  "repeats": 3,
+  "comparisons": 2162688,
+  "returncode": 0,
+  "stdout": "PASS: complete Golf JNI signatures, fields, arrays, return values, cache priorities/reloads and update clears match original ARM\n",
+  "stderr": "",
+  "source_sha256": {
+    "../libcan59.so": "2b2b7f57833299ce909706a4e23549bcfe0f1d106ef3204243a0fc4098e45a84",
+    "../reverse-engineering/recovered/index.json": "7852b78f9e76af7d9d7b2dcdf6b82eb92a8d782e9da8106342f30c7caeda02ac",
+    "../reverse-engineering/scripts/inventory.py": "3e0d6f0f5af8b921d15ee902aed0e13ceb7c4ff3965ee3f6407729552b6c0240",
+    "abi/golf_getters.cpp": "979e0b243553a0db67fde96a417974fe9a9b6be0e47b2285bf90be6c85abcd77",
+    "abi/jni_getters.cpp": "6e134e1f0cde98d0fa1bc9f7d367a5caafe1bd2acb210ce406d4c28bffc5a8c6",
+    "include/can59/abi/CJNIHandler.hpp": "5c9b6bb321f2d66baffd604324d84762da9e855e93782413e56639defcded60a",
+    "include/can59/abi/GolfGetters.hpp": "61f327ac1a98ddef5a8fac27e07087e11a5f264c54f6f04e2b686c74f8bac083",
+    "include/can59/abi/JniGetters.hpp": "d81b0f2ba63013e3c6622797d73fe091b9dd74b6717e8d16e1d1f0f3daf8ffec",
+    "include/can59/abi/Runtime.hpp": "719a0450b0e628272a36245d42b4b7172c44432c88837d0c9594e49dff26ac1f",
+    "reports/golf-getters.json": "33b9a39fee8c9591b66132e34d268a5ec63da4b2eee373cb74bca1f0c2718d41",
+    "tests/support/legacy_symbols.hpp": "122fbb4a0acb8908e20ddf59b02134c6052b84bb9962091f1faf5e5e34926f76",
+    "tools/test_golf_getters_arm.py": "119a0e0ecd917c01bcf88fb840c73083429696e48c3a90896878725fe31fb2d7",
+    "tools/test_provenance.py": "a3f50e9681685ddcbec00b70afe27d0838b5a59346caf37f287c621e5e9a9ebb",
+    "tools/toolchain.py": "ea525fa4ab4b06c3fc3c2c41c3f3ca70de20e403104288cc658a43c309c50120"
+  },
+  "scope": "44 complete GolfGet JNI getters. Exact signatures up to five Java destinations, both integer selector branches including negative words, all combinations of three native caches, two distinct 8-KiB banks per cache, ordered JNI fields/full arrays, cache/state/array mutation and three repeated calls. Explicit floating-point edges including NaN/infinities and arbitrary patterns are compared against original VCVT.S32.F64. Golf service strings are NUL-terminated within 64 bytes; callback native-state mutation preserves their terminator. JNI helpers are recording boundaries; original strlen uses the same actual libc implementation. No vehicle hardware or Android VM."
+}

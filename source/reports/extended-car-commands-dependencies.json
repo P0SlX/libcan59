@@ -1,0 +1,520 @@
+[
+  {
+    "symbol": "_ZN14CCanGeelyBoyOd5AcSetEhhhhhh",
+    "addr": "0x1e6c46",
+    "types": [
+      "void*",
+      "unsigned char",
+      "unsigned char",
+      "unsigned char",
+      "unsigned char",
+      "unsigned char",
+      "unsigned char"
+    ],
+    "source": null,
+    "status": "pending"
+  },
+  {
+    "symbol": "_ZN13CCanBaicEleOd6AirKeyEhhhhh",
+    "addr": "0x1e76c6",
+    "types": [
+      "void*",
+      "unsigned char",
+      "unsigned char",
+      "unsigned char",
+      "unsigned char",
+      "unsigned char"
+    ],
+    "source": "abi/native_commands.cpp",
+    "status": "reconstructed_export"
+  },
+  {
+    "symbol": "_ZN13CCanSubuarRzc6AirKeyEhhhhhh",
+    "addr": "0x1c5bac",
+    "types": [
+      "void*",
+      "unsigned char",
+      "unsigned char",
+      "unsigned char",
+      "unsigned char",
+      "unsigned char",
+      "unsigned char"
+    ],
+    "source": null,
+    "status": "pending"
+  },
+  {
+    "symbol": "_ZN14CCanShacManRzc6AirKeyEhhhhh",
+    "addr": "0x1f8e1a",
+    "types": [
+      "void*",
+      "unsigned char",
+      "unsigned char",
+      "unsigned char",
+      "unsigned char",
+      "unsigned char"
+    ],
+    "source": "abi/native_commands.cpp",
+    "status": "reconstructed_export"
+  },
+  {
+    "symbol": "_ZN15CCanInfinitiRzc6AirKeyEhhhhh",
+    "addr": "0x1f9a2a",
+    "types": [
+      "void*",
+      "unsigned char",
+      "unsigned char",
+      "unsigned char",
+      "unsigned char",
+      "unsigned char"
+    ],
+    "source": "abi/native_commands.cpp",
+    "status": "reconstructed_export"
+  },
+  {
+    "symbol": "_ZN13CCanBmwMiniOd9SystemSetEhhhhh",
+    "addr": "0x1d6f98",
+    "types": [
+      "void*",
+      "unsigned char",
+      "unsigned char",
+      "unsigned char",
+      "unsigned char",
+      "unsigned char"
+    ],
+    "source": "abi/native_commands.cpp",
+    "status": "reconstructed_export"
+  },
+  {
+    "symbol": "_ZN10CCanFiatDj6CarSetEhhhhh",
+    "addr": "0x1dae28",
+    "types": [
+      "void*",
+      "unsigned char",
+      "unsigned char",
+      "unsigned char",
+      "unsigned char",
+      "unsigned char"
+    ],
+    "source": "abi/native_commands.cpp",
+    "status": "reconstructed_export"
+  },
+  {
+    "symbol": "_ZN17CCanToyotaPriusLz8SpeedCmdEh",
+    "addr": "0x1db8e8",
+    "types": [
+      "void*",
+      "unsigned char"
+    ],
+    "source": "abi/native_commands.cpp",
+    "status": "reconstructed_export"
+  },
+  {
+    "symbol": "_ZN17CCanToyotaPriusLz6RpmCmdEh",
+    "addr": "0x1db8f6",
+    "types": [
+      "void*",
+      "unsigned char"
+    ],
+    "source": "abi/native_commands.cpp",
+    "status": "reconstructed_export"
+  },
+  {
+    "symbol": "_ZN12CCanKrSeries9BlanceSetEhh",
+    "addr": "0x158064",
+    "types": [
+      "void*",
+      "unsigned char",
+      "unsigned char"
+    ],
+    "source": "abi/native_commands.cpp",
+    "status": "reconstructed_export"
+  },
+  {
+    "symbol": "_ZN12CCanNissanBy7CarSet3Ehh",
+    "addr": "0x1ea416",
+    "types": [
+      "void*",
+      "unsigned char",
+      "unsigned char"
+    ],
+    "source": "abi/native_commands.cpp",
+    "status": "reconstructed_export"
+  },
+  {
+    "symbol": "_ZN17CCanFordMustangLz11PassWordCmdEhhhhhh",
+    "addr": "0x1ed190",
+    "types": [
+      "void*",
+      "unsigned char",
+      "unsigned char",
+      "unsigned char",
+      "unsigned char",
+      "unsigned char",
+      "unsigned char"
+    ],
+    "source": "abi/native_commands.cpp",
+    "status": "reconstructed_export"
+  },
+  {
+    "symbol": "_ZN13CCanBwmMiniLz7CarSet6Ehhhhhh",
+    "addr": "0x1d3054",
+    "types": [
+      "void*",
+      "unsigned char",
+      "unsigned char",
+      "unsigned char",
+      "unsigned char",
+      "unsigned char",
+      "unsigned char"
+    ],
+    "source": "abi/native_commands.cpp",
+    "status": "reconstructed_export"
+  },
+  {
+    "symbol": "_ZN12CCanKrSeries5EqSetEhhh",
+    "addr": "0x15807c",
+    "types": [
+      "void*",
+      "unsigned char",
+      "unsigned char",
+      "unsigned char"
+    ],
+    "source": "abi/native_commands.cpp",
+    "status": "reconstructed_export"
+  },
+  {
+    "symbol": "_ZN12CCanNissanBy9CameraSetEh",
+    "addr": "0x1ea42e",
+    "types": [
+      "void*",
+      "unsigned char"
+    ],
+    "source": null,
+    "status": "pending"
+  },
+  {
+    "symbol": "_ZN18CCan_Shudu_8686_Ts6CarSetEhhhhhhhhh",
+    "addr": "0x1fdeb0",
+    "types": [
+      "void*",
+      "unsigned char",
+      "unsigned char",
+      "unsigned char",
+      "unsigned char",
+      "unsigned char",
+      "unsigned char",
+      "unsigned char",
+      "unsigned char",
+      "unsigned char"
+    ],
+    "source": "abi/car_settings.cpp",
+    "status": "reconstructed_export"
+  },
+  {
+    "symbol": "_ZN12CCanJaguarLz7TimeSetEhhhhhh",
+    "addr": "0x1d46e2",
+    "types": [
+      "void*",
+      "unsigned char",
+      "unsigned char",
+      "unsigned char",
+      "unsigned char",
+      "unsigned char",
+      "unsigned char"
+    ],
+    "source": "abi/native_commands.cpp",
+    "status": "reconstructed_export"
+  },
+  {
+    "symbol": "_ZN12CCanLexushLz7TimeSetEhhhhhh",
+    "addr": "0x1cbec8",
+    "types": [
+      "void*",
+      "unsigned char",
+      "unsigned char",
+      "unsigned char",
+      "unsigned char",
+      "unsigned char",
+      "unsigned char"
+    ],
+    "source": "abi/native_commands.cpp",
+    "status": "reconstructed_export"
+  },
+  {
+    "symbol": "_ZN15CCanSkyWorthRzc7TimeSetEhhhhhhh",
+    "addr": "0x1d6830",
+    "types": [
+      "void*",
+      "unsigned char",
+      "unsigned char",
+      "unsigned char",
+      "unsigned char",
+      "unsigned char",
+      "unsigned char",
+      "unsigned char"
+    ],
+    "source": "abi/native_commands.cpp",
+    "status": "reconstructed_export"
+  },
+  {
+    "symbol": "_ZN13CCanBmwMiniOd7TimeSetEhhhhh",
+    "addr": "0x1d6fc4",
+    "types": [
+      "void*",
+      "unsigned char",
+      "unsigned char",
+      "unsigned char",
+      "unsigned char",
+      "unsigned char"
+    ],
+    "source": "abi/native_commands.cpp",
+    "status": "reconstructed_export"
+  },
+  {
+    "symbol": "_ZN13CCanJaguar2Lz7TimeSetEhhhhhh",
+    "addr": "0x1d8a26",
+    "types": [
+      "void*",
+      "unsigned char",
+      "unsigned char",
+      "unsigned char",
+      "unsigned char",
+      "unsigned char",
+      "unsigned char"
+    ],
+    "source": "abi/native_commands.cpp",
+    "status": "reconstructed_export"
+  },
+  {
+    "symbol": "_ZN12CCanBzC200Lz7TimeSetEhhhhhh",
+    "addr": "0x1de34e",
+    "types": [
+      "void*",
+      "unsigned char",
+      "unsigned char",
+      "unsigned char",
+      "unsigned char",
+      "unsigned char",
+      "unsigned char"
+    ],
+    "source": "abi/native_commands.cpp",
+    "status": "reconstructed_export"
+  },
+  {
+    "symbol": "_ZN10CCanSenova7TimeSetEhhhhhhh",
+    "addr": "0x13be2a",
+    "types": [
+      "void*",
+      "unsigned char",
+      "unsigned char",
+      "unsigned char",
+      "unsigned char",
+      "unsigned char",
+      "unsigned char",
+      "unsigned char"
+    ],
+    "source": "abi/native_commands.cpp",
+    "status": "reconstructed_export"
+  },
+  {
+    "symbol": "_ZN13CCanBenzSmart7TimeSetEhhhhhh",
+    "addr": "0x137f10",
+    "types": [
+      "void*",
+      "unsigned char",
+      "unsigned char",
+      "unsigned char",
+      "unsigned char",
+      "unsigned char",
+      "unsigned char"
+    ],
+    "source": "abi/native_commands.cpp",
+    "status": "reconstructed_export"
+  },
+  {
+    "symbol": "_ZN26CCanLandRoverFreelander_Lz7TimeSetEhhhhhh",
+    "addr": "0x1e15f6",
+    "types": [
+      "void*",
+      "unsigned char",
+      "unsigned char",
+      "unsigned char",
+      "unsigned char",
+      "unsigned char",
+      "unsigned char"
+    ],
+    "source": "abi/native_commands.cpp",
+    "status": "reconstructed_export"
+  },
+  {
+    "symbol": "_ZN11CCanAudi2Lz7TimeSetEhhhhhh",
+    "addr": "0x1e2dc0",
+    "types": [
+      "void*",
+      "unsigned char",
+      "unsigned char",
+      "unsigned char",
+      "unsigned char",
+      "unsigned char",
+      "unsigned char"
+    ],
+    "source": "abi/native_commands.cpp",
+    "status": "reconstructed_export"
+  },
+  {
+    "symbol": "_ZN19CCanMaserati13_19Lz7TimeSetEhhhhhh",
+    "addr": "0x1e3814",
+    "types": [
+      "void*",
+      "unsigned char",
+      "unsigned char",
+      "unsigned char",
+      "unsigned char",
+      "unsigned char",
+      "unsigned char"
+    ],
+    "source": "abi/native_commands.cpp",
+    "status": "reconstructed_export"
+  },
+  {
+    "symbol": "_ZN14CCanBenzVitoLz7TimeSetEhhhhhh",
+    "addr": "0x1e4bec",
+    "types": [
+      "void*",
+      "unsigned char",
+      "unsigned char",
+      "unsigned char",
+      "unsigned char",
+      "unsigned char",
+      "unsigned char"
+    ],
+    "source": "abi/native_commands.cpp",
+    "status": "reconstructed_export"
+  },
+  {
+    "symbol": "_ZN13CCanCayenneTd7TimeSetEhhhhhh",
+    "addr": "0x1f5e3a",
+    "types": [
+      "void*",
+      "unsigned char",
+      "unsigned char",
+      "unsigned char",
+      "unsigned char",
+      "unsigned char",
+      "unsigned char"
+    ],
+    "source": "abi/native_commands.cpp",
+    "status": "reconstructed_export"
+  },
+  {
+    "symbol": "_ZN13CCanJaguar2Lz6AmpSetEhhhhhhh",
+    "addr": "0x1d8a5a",
+    "types": [
+      "void*",
+      "unsigned char",
+      "unsigned char",
+      "unsigned char",
+      "unsigned char",
+      "unsigned char",
+      "unsigned char",
+      "unsigned char"
+    ],
+    "source": "abi/native_commands.cpp",
+    "status": "reconstructed_export"
+  },
+  {
+    "symbol": "_ZN19CCanMaserati13_19Lz6AmpSetEhhhhhhh",
+    "addr": "0x1e3848",
+    "types": [
+      "void*",
+      "unsigned char",
+      "unsigned char",
+      "unsigned char",
+      "unsigned char",
+      "unsigned char",
+      "unsigned char",
+      "unsigned char"
+    ],
+    "source": "abi/native_commands.cpp",
+    "status": "reconstructed_export"
+  },
+  {
+    "symbol": "_ZN12CCanKrSeries6VolSetEh",
+    "addr": "0x158050",
+    "types": [
+      "void*",
+      "unsigned char"
+    ],
+    "source": null,
+    "status": "pending"
+  },
+  {
+    "symbol": "_ZN10CCanRenaul6AmpSetEii",
+    "addr": "0x15da2e",
+    "types": [
+      "void*",
+      "int",
+      "int"
+    ],
+    "source": "abi/native_commands.cpp",
+    "status": "reconstructed_export"
+  },
+  {
+    "symbol": "_ZN10CCanGM_Rzc6AmpCmdEhh",
+    "addr": "0x199da4",
+    "types": [
+      "void*",
+      "unsigned char",
+      "unsigned char"
+    ],
+    "source": "abi/native_commands.cpp",
+    "status": "reconstructed_export"
+  },
+  {
+    "symbol": "_ZN17CCanNissanTeanaLz6AmpSetEhh",
+    "addr": "0x1f59c8",
+    "types": [
+      "void*",
+      "unsigned char",
+      "unsigned char"
+    ],
+    "source": "abi/native_commands.cpp",
+    "status": "reconstructed_export"
+  },
+  {
+    "symbol": "_ZN13CCanSubuarRzc6AmpCmdEhh",
+    "addr": "0x1c5b9a",
+    "types": [
+      "void*",
+      "unsigned char",
+      "unsigned char"
+    ],
+    "source": "abi/native_commands.cpp",
+    "status": "reconstructed_export"
+  },
+  {
+    "symbol": "_ZN16CCanNissanCimaLz6AmpSetEhh",
+    "addr": "0x1fc154",
+    "types": [
+      "void*",
+      "unsigned char",
+      "unsigned char"
+    ],
+    "source": "abi/native_commands.cpp",
+    "status": "reconstructed_export"
+  },
+  {
+    "symbol": "_ZN13CCanAudi_ZMYT8TouchCmdEhhii",
+    "addr": "0x17a3f6",
+    "types": [
+      "void*",
+      "unsigned char",
+      "unsigned char",
+      "int",
+      "int"
+    ],
+    "source": "abi/touch_camera.cpp",
+    "status": "reconstructed_export"
+  }
+]

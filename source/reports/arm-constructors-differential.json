@@ -1,0 +1,23 @@
+{
+  "functions": 394,
+  "trials_per_function": 8,
+  "comparisons": 3152,
+  "returncode": 0,
+  "stdout": "PASS: constructor dependency order, object memory, vtables and returns match original ARM\n",
+  "stderr": "",
+  "scope": "Whole constructor functions versus original ARM, with recording base constructor and type setters as identical dependencies. Compare all 128 KiB object buffer bytes, relocated vtable identity, ordered calls and r0. Eight initial memory patterns. Base constructor and vtable entries validated separately.",
+  "source_sha256": {
+    "../libcan59.so": "2b2b7f57833299ce909706a4e23549bcfe0f1d106ef3204243a0fc4098e45a84",
+    "../reverse-engineering/recovered/index.json": "7852b78f9e76af7d9d7b2dcdf6b82eb92a8d782e9da8106342f30c7caeda02ac",
+    "../reverse-engineering/scripts/inventory.py": "3e0d6f0f5af8b921d15ee902aed0e13ceb7c4ff3965ee3f6407729552b6c0240",
+    "abi/constructors.cpp": "779eaf674a04815bcce15fa07012b8bb6d608693cac707fd645ca1f894f34ff1",
+    "include/can59/abi/Constructors.hpp": "e45652e30300f73cd4ed67f18f4465f8be4899a84d512fb6c5e1b4c326d602bf",
+    "include/can59/abi/Vtables.hpp": "b11f86c87fc3d9361b18055565aba4f567c09119d045eb7f8156b5f62b19c66e",
+    "reports/constructors.json": "d9f644d4289bc72d97e4a5eb12154b28a40549c5e297bd5ce6f4c4f6216b4af7",
+    "reports/vtables.json": "0e310fb0bab79a58cbf4bf8da1b2c94efc1e3f94cf9c83b51630d0aad6442afa",
+    "tests/support/legacy_symbols.hpp": "122fbb4a0acb8908e20ddf59b02134c6052b84bb9962091f1faf5e5e34926f76",
+    "tools/test_constructors_arm.py": "5db161684881a1a60c2ecc9fca1c7391721455fcbce530a7d4970208a4d36ad0",
+    "tools/test_provenance.py": "a3f50e9681685ddcbec00b70afe27d0838b5a59346caf37f287c621e5e9a9ebb",
+    "tools/toolchain.py": "ea525fa4ab4b06c3fc3c2c41c3f3ca70de20e403104288cc658a43c309c50120"
+  }
+}

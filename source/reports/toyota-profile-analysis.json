@@ -1,0 +1,265 @@
+{
+  "new_functions": 11,
+  "class": {
+    "name": "CCanToyota",
+    "addresses": 52,
+    "symbols": 54,
+    "all_addresses": [
+      "0x11eaa8",
+      "0x11eac0",
+      "0x11eadc",
+      "0x11eaf0",
+      "0x11ec94",
+      "0x11edb4",
+      "0x11edea",
+      "0x11ee08",
+      "0x11ee44",
+      "0x11eed6",
+      "0x11ef4e",
+      "0x11f072",
+      "0x11f0be",
+      "0x11f14a",
+      "0x11f182",
+      "0x11f1d8",
+      "0x11f218",
+      "0x11f27c",
+      "0x11f340",
+      "0x11f38e",
+      "0x11f3bc",
+      "0x11f460",
+      "0x11f478",
+      "0x11f528",
+      "0x11f6d4",
+      "0x11f938",
+      "0x11f9f6",
+      "0x11fa0e",
+      "0x11fb14",
+      "0x11fb9c",
+      "0x11fc9c",
+      "0x11fd10",
+      "0x11fd98",
+      "0x11fe4c",
+      "0x11fe80",
+      "0x11fea6",
+      "0x11feda",
+      "0x11fefe",
+      "0x11ff00",
+      "0x11ff12",
+      "0x11ff46",
+      "0x11ffe0",
+      "0x11fffe",
+      "0x12003c",
+      "0x12006e",
+      "0x120078",
+      "0x120128",
+      "0x120310",
+      "0x1203dc",
+      "0x12043c",
+      "0x120462",
+      "0x12052a"
+    ],
+    "aliases": "C1/C2 constructor and D1/D2 destructor share addresses."
+  },
+  "factory": {
+    "types": [
+      3,
+      7,
+      121,
+      252,
+      364
+    ],
+    "allocation_bytes": 5472,
+    "constructor": "0x11eaf0",
+    "primary_cache": "0x25ae98"
+  },
+  "jni_exports": [
+    {
+      "name": "ToyotaCarSet",
+      "addr": "0xd065c",
+      "source": "abi/jni_commands.cpp",
+      "status": "reconstructed_export"
+    },
+    {
+      "name": "ToyotaAmpSet",
+      "addr": "0xd06c8",
+      "source": "abi/jni_commands.cpp",
+      "status": "reconstructed_export"
+    },
+    {
+      "name": "ToyotaQuery",
+      "addr": "0xd0740",
+      "source": "abi/jni_commands.cpp",
+      "status": "reconstructed_export"
+    },
+    {
+      "name": "ToyotaGetTripPerMin",
+      "addr": "0xd07b8",
+      "source": "abi/trip_warning_getters.cpp",
+      "status": "reconstructed_export"
+    },
+    {
+      "name": "ToyotaGetTripHistory",
+      "addr": "0xd09ac",
+      "source": "abi/trip_warning_getters.cpp",
+      "status": "reconstructed_export"
+    },
+    {
+      "name": "ToyotaGetTpms",
+      "addr": "0xd0a80",
+      "source": "abi/tpms_getters.cpp",
+      "status": "reconstructed_export"
+    },
+    {
+      "name": "ToyotaGetSetup",
+      "addr": "0xd0ba8",
+      "source": "abi/toyota_honda_gm_getters.cpp",
+      "status": "reconstructed_export"
+    },
+    {
+      "name": "ToyotaGetAmp",
+      "addr": "0xd0e44",
+      "source": "abi/toyota_honda_gm_getters.cpp",
+      "status": "reconstructed_export"
+    },
+    {
+      "name": "ToyotaGetSysInfo",
+      "addr": "0xd0f58",
+      "source": "abi/toyota_honda_gm_getters.cpp",
+      "status": "reconstructed_export"
+    },
+    {
+      "name": "ToyotaGetCtrlInfo",
+      "addr": "0xd1044",
+      "source": "abi/toyota_honda_gm_getters.cpp",
+      "status": "reconstructed_export"
+    },
+    {
+      "name": "ToyotaGetAdaptive",
+      "addr": "0xd1174",
+      "source": "abi/toyota_honda_gm_getters.cpp",
+      "status": "reconstructed_export"
+    },
+    {
+      "name": "ToyotaGetHybrid",
+      "addr": "0xd1374",
+      "source": "abi/toyota_honda_gm_getters.cpp",
+      "status": "reconstructed_export"
+    },
+    {
+      "name": "ToyotaSetCurPage",
+      "addr": "0xd14a0",
+      "source": "abi/jni_commands.cpp",
+      "status": "reconstructed_export"
+    },
+    {
+      "name": "ToyotaGetGear",
+      "addr": "0xd14c8",
+      "source": "abi/toyota_honda_gm_getters.cpp",
+      "status": "reconstructed_export"
+    }
+  ],
+  "source": "abi/toyota_profile.cpp",
+  "header": "include/can59/abi/ToyotaProfile.hpp",
+  "manifest": "reports/toyota-profile.json",
+  "dependencies": {
+    "_Z14Can_GetFsCanTpv": {
+      "addr": "0xc82b0",
+      "source": "abi/media_bridge.cpp"
+    },
+    "_ZNK4CCan13GetCanSubTypeEv": {
+      "addr": "0xc48ca",
+      "source": "abi/native_can.cpp"
+    },
+    "_ZN4CCan15HandleKeyDirectEi": {
+      "addr": "0xc500c",
+      "source": "abi/native_can.cpp"
+    },
+    "_ZN4CCan9GetBtInfoEv": {
+      "addr": "0xc4f9c",
+      "source": "abi/base_control.cpp"
+    },
+    "_Z12Can_SaveLangi": {
+      "addr": "0xc82e0",
+      "source": "abi/common_bridge.cpp"
+    },
+    "_Z11Can_GetLangv": {
+      "addr": "0xc82bc",
+      "source": "abi/common_bridge.cpp"
+    },
+    "_ZN10CCanToyota6CarSetEhh": {
+      "addr": "0x11fe80",
+      "source": "abi/car_settings.cpp"
+    },
+    "_ZN10CCanToyota5QueryEhh": {
+      "addr": "0x11ff00",
+      "source": "abi/native_commands.cpp"
+    },
+    "_ZN10CCanToyota6AmpSetEhh": {
+      "addr": "0x11ffe0",
+      "source": "abi/amplifier.cpp"
+    },
+    "_Z12GetTickCountv": {
+      "addr": "0xc8034",
+      "source": "abi/runtime.cpp"
+    },
+    "_Z13Can_IsCamModev": {
+      "addr": "0xc8be0",
+      "source": "abi/ui_bridge.cpp"
+    },
+    "_Z16Can_IsAvmCamModev": {
+      "addr": "0xc8bf8",
+      "source": "abi/ui_bridge.cpp"
+    },
+    "_Z18Can_SendConfigDataPhi": {
+      "addr": "0xc8c30",
+      "source": "abi/common_bridge.cpp"
+    }
+  },
+  "contracts": {
+    "DealSet": "Six input bytes decoded into word fields0xfdc..0x1054. Sets Update/UpdateOnce at0xfdc/0xfe0; stores the current input cursor at0x918 and leaves it atpacket+4. Retains ordered input rereads for bounded aliases.",
+    "DealAdaptive": "Two-byte bitmask becomes16separate words0x10dc..0x1118; flags0x10d4/0x10d8=1. Subtype2 forcesfive fields0x111c..0x112c=1. If first subtype!=2, queryfactory; factory252 can query subtype again. Callback mutation between these calls can change the result.",
+    "DealMediaCrl": "Maps packet0 to the exact original media keys. Commands11hex/16hex require refreshed BTstate2 to answer;12hex/15hex require BTstate>1 to hang up; the CCan GetBtInfo bridge is real in tests.",
+    "SaveLang": "Only when byte133c!=0: store full int parameter at1340 then external Can_SaveLang(parameter+1), preserving32-bit wrap under required-fwrapv.",
+    "GetLang": "Only when byte133c!=0: query language, store result at1340; unsigned result\u22121<2 selects0/1 and actual CarSet(24hex,value); other values becomeff. CarSet transmits command83 then calls this reconstructed SaveLang, so a send callback can alter its enable flag before persistence.",
+    "AirKey": "Factory252 uses command82hex; allothers e0hex. Both byte parameters forwarded via virtualslot34 after factory callback.",
+    "Timer": "State at12fc drives query1a/1f/26hex for states0/1/2 when respective UpdateOnce word10d8/1144/fe0 iszero. Increment retry counter12f8 after Query callback. Advance the potentially callback-mutated state and resetcount when update received or unsignedretrycount>3. Otherstates return.",
+    "AmpDetect": "Inspect words1068/106c/1070/1074/1078 in order, firstnot7\u2192AmpSet command1/2/4/5/6 withvalue7. No send when allfive are7.",
+    "AmpSend": "Factory7 only; capture ticklow32 then compare strict now>previous12f0+3000 unsignedwrap. Actual AmpSet(7,32hex) executes before savedtimestamp is overwritten with capturedtick.",
+    "SendConfigData": "Camera mode shortcircuits AVM query; eitheractive forcescurrentpage1300=3, otherwisecopyrequested1304. Onchange against1308 logcapturedpage thenreloadcurrentpageaftercallback,resetcount1334andstoreprevious. Signedcount>=3 returns; otherwiseincrementandfillten [command,value]pairs at130c. Commands21..2ahex default5, selectedslotsdisabled thenre-enabledby page1/2/3. Deliverpaircount10,20bytes. All bytes explicitly initialized.",
+    "SetCarType": "Factory252 only; querysubtype,narrowtoonebyteandsendcommandcahex,length1 throughslot2c. Original stack upperbytes are unused and are not copied."
+  },
+  "assembly_corrections": [
+    "SendConfigData log format uses fourth argument inr3=currentpage; raw/typedKuna omitted this variadic argument. Recovered from120096..1200a8 and validated against original callback arguments.",
+    "AirKey and SetCarType virtualcall signatures reconstructed from registers; no unusedstack bytes exposed."
+  ],
+  "literal_strings": [
+    {
+      "vma": "0x213550",
+      "string": "[lgb]CanNative"
+    },
+    {
+      "vma": "0x23eb8f",
+      "string": "SendConfigData update, curpage = %d"
+    }
+  ],
+  "validation": {
+    "native_report": "reports/arm-toyota-profile-differential.json",
+    "native_comparisons": 2433024,
+    "pipeline_report": "reports/arm-toyota-profile-integrated-differential.json",
+    "real_dependencies": [
+      "CCan::GetBtInfo",
+      "CCanToyota::CarSet\u2192SaveLang",
+      "CCanToyota::Query",
+      "CCanToyota::AmpSet",
+      "existingToyotaGetSetup",
+      "existingToyotaGetAdaptive"
+    ],
+    "recorded_boundaries": [
+      "externalfactory/subtype/UI/language/configuration/time/key services",
+      "virtualpacket output",
+      "JNIsettercallbacks"
+    ],
+    "domain": "All input accesses and aliases lie within bounded allocatedstorage; nohardwareorVM. Pipelines isolateprimaryToyota cache25ae98 andclearfallbackcaches includingToyotaRzc; they do not claim integration ofotherToyota classes.",
+    "pipeline_comparisons": 393216
+  }
+}

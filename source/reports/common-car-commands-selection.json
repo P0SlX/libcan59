@@ -1,0 +1,32 @@
+[
+  {
+    "index": "1892",
+    "table_vma": "0x2588b4",
+    "name": "CanCmdCarSet",
+    "signature": "(III)V",
+    "pointer": "0x10ffc9",
+    "addr": "0x10ffc8",
+    "thumb": "True",
+    "symbols": "CanCmdCarSet"
+  },
+  {
+    "index": "1893",
+    "table_vma": "0x2588c0",
+    "name": "CanCmdCarSet4",
+    "signature": "(IIII)V",
+    "pointer": "0x110465",
+    "addr": "0x110464",
+    "thumb": "True",
+    "symbols": "CanCmdCarSet4"
+  },
+  {
+    "index": "1901",
+    "table_vma": "0x258920",
+    "name": "CanCmdCarTouchCmd",
+    "signature": "(III)V",
+    "pointer": "0x110eb1",
+    "addr": "0x110eb0",
+    "thumb": "True",
+    "symbols": "CanCmdCarTouchCmd"
+  }
+]

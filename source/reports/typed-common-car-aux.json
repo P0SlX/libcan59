@@ -1,0 +1,69 @@
+[
+  {
+    "addr": "0x141754",
+    "name": "CCanCheryAiRuize::CarSet2",
+    "symbols": [
+      "_ZN16CCanCheryAiRuize7CarSet2Ehh"
+    ],
+    "types": [
+      "void*",
+      "unsigned char",
+      "unsigned char"
+    ],
+    "source": "abi/common_car_aux.cpp",
+    "return_type": "void",
+    "returncode": 0,
+    "evidence": "evidence/common-car-aux.asm",
+    "output": "evidence/typed-common-car-aux/141754.c",
+    "output_sha256": "8ff13be30e6f1a9b7ba9de800bd717081b89e6452ba1f360b5bbe29a53298294",
+    "assertions": "evidence/typed-common-car-aux/batch.assertions",
+    "assertions_sha256": "77f7013641de5d701430f1b02ebb4e840f376e89969fdfea4724af3636fe08ae",
+    "json_output": "evidence/typed-common-car-aux/batch.json",
+    "json_sha256": "97886b760c61b4adf2e033485e391d0813913b9fdd176b7d793abd1da132133d"
+  },
+  {
+    "addr": "0x1de640",
+    "name": "CCanBzC200Lz::LangSet",
+    "symbols": [
+      "_ZN12CCanBzC200Lz7LangSetEh"
+    ],
+    "types": [
+      "void*",
+      "unsigned char"
+    ],
+    "source": "abi/common_car_aux.cpp",
+    "return_type": "void",
+    "returncode": 0,
+    "evidence": "evidence/common-car-aux.asm",
+    "output": "evidence/typed-common-car-aux/1de640.c",
+    "output_sha256": "924c82cdac580924a418076ad358d55c5d1592e2312702182ff6aaef2203a55c",
+    "assertions": "evidence/typed-common-car-aux/batch.assertions",
+    "assertions_sha256": "77f7013641de5d701430f1b02ebb4e840f376e89969fdfea4724af3636fe08ae",
+    "json_output": "evidence/typed-common-car-aux/batch.json",
+    "json_sha256": "97886b760c61b4adf2e033485e391d0813913b9fdd176b7d793abd1da132133d"
+  },
+  {
+    "addr": "0x18d036",
+    "name": "CCanBaoJunWc::CarSet2",
+    "symbols": [
+      "_ZN12CCanBaoJunWc7CarSet2Ehhhh"
+    ],
+    "types": [
+      "void*",
+      "unsigned char",
+      "unsigned char",
+      "unsigned char",
+      "unsigned char"
+    ],
+    "source": "abi/common_car_aux.cpp",
+    "return_type": "void",
+    "returncode": 0,
+    "evidence": "evidence/common-car-aux.asm",
+    "output": "evidence/typed-common-car-aux/18d036.c",
+    "output_sha256": "6dabf18787b1515f42cc9a54c8d45337d2da60a92ae22227ca48dd1a04075c70",
+    "assertions": "evidence/typed-common-car-aux/batch.assertions",
+    "assertions_sha256": "77f7013641de5d701430f1b02ebb4e840f376e89969fdfea4724af3636fe08ae",
+    "json_output": "evidence/typed-common-car-aux/batch.json",
+    "json_sha256": "97886b760c61b4adf2e033485e391d0813913b9fdd176b7d793abd1da132133d"
+  }
+]

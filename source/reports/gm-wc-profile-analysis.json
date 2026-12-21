@@ -1,0 +1,111 @@
+{
+  "module": "GM Wc and Enclave native profiles, settings JNI and textual OnStar dialing",
+  "sources": [
+    "abi/gm_wc_profile.cpp",
+    "abi/gm_wc_getters.cpp",
+    "abi/gm_wc_jni.cpp"
+  ],
+  "new_native_functions": 6,
+  "new_jni_functions": 9,
+  "class_inventory": [
+    {
+      "class": "CCanGmWc",
+      "addresses": 50,
+      "symbols_including_aliases": 52
+    },
+    {
+      "class": "CCanGmEnclaveWc",
+      "addresses": 22,
+      "symbols_including_aliases": 24
+    }
+  ],
+  "dedicated_GmWc_JNI_exports": 38,
+  "factory": [
+    {
+      "class": "CCanGmWc",
+      "type": 151,
+      "allocation": 4804,
+      "cache": "0x25b038"
+    },
+    {
+      "class": "CCanGmEnclaveWc",
+      "type": 300,
+      "allocation": 4124,
+      "cache": "0x25b208"
+    }
+  ],
+  "factory_proof": [
+    "reports/factory.json",
+    "abi/startup.cpp"
+  ],
+  "evidence": [
+    "../reverse-engineering/evidence/gm-wc-profile.asm",
+    "../reverse-engineering/evidence/typed-gm-wc-profile/batch.json",
+    "../reverse-engineering/evidence/gm-wc-getters.asm",
+    "../reverse-engineering/evidence/typed-gm-wc-getters/batch.json",
+    "../reverse-engineering/evidence/gm-wc-jni.asm",
+    "../reverse-engineering/evidence/typed-gm-wc-jni/batch.json"
+  ],
+  "layouts": {
+    "Wc": "Status record0x1264: update/updateOnce/state words; phone record0x1270: update/updateOnce/incoming words then32 raw text bytes; callback word0x12b4.",
+    "Enclave": "Status record0xf20: update/updateOnce/state words; phone record0xfb4: update/updateOnce/incoming words then32 raw text bytes; callback word0x1004.",
+    "Phone": "Both use the44-byte phone layout shared with GmRzcPhone, but received and transmitted digits are textual bytes rather than packed nibbles.",
+    "WcClimate": "Two68-byte records at0xf58 and0xf9c. Each contains update/updateOnce plus15 setting words.",
+    "EnclaveClimate": "Same reader-visible68-byte layout at0xf2c and0xf70. Original Enclave decoder leaves some fields unchanged; reader still returns all fields.",
+    "OtherSettings": "Wc-only records: check0x1000, check2 adaptation0x1020, convenience2 adaptation0x10a0, door-lock adaptation0x10b0/value0x10d0, remote adaptation0x10f0. Field identities/order recovered from original strings and typed JNI calls."
+  },
+  "native_contracts": {
+    "DealOnStarSta": "Set status updateOnce then update. Map input1->2,2->3,3->4,4->1, all other byte values->0. Return if mapped state unchanged. If next<2 or next==2 with incoming flag0, clear first phone character and set both phone flags. Invoke selected32-bit callback with oldState OR(next<<8), then commit captured mapped state even if callback changed object/input/callback slot. Wc and Enclave use distinct offsets.",
+    "DealOnStarPhone": "Wc clears44-byte phone record, sets two flags and sequentially copies input bytes until NUL or32 bytes, then marks incoming1. A full32-byte input yields a fixed record without appended NUL; no extra terminator is invented.",
+    "OnStarDial": "Wc null input returns. Signed strlen result capped32. Clear32-byte payload0xa1c to zero. Signed phone state<=1 clears32-byte display buffer, copies bounded text, sets phone flags and incoming0. Sequentially copy up to32 text bytes into payload and transmit command0xbb with fixed length32 through virtual slot0x2c. Noncanonical bytes remain raw bytes.",
+    "SetOnStarCallBack": "Store callback pointer word at the corresponding Wc/Enclave offset; do not invoke during registration."
+  },
+  "jni_contracts": {
+    "new_getters": [
+      "GmWcGetCarAcSetAdt",
+      "GmWcGetCarAcSet",
+      "GmWcGetCarCheckSet",
+      "GmWcGetCarCheckSet2Adt",
+      "GmWcGetCarConvenSet2Adt",
+      "GmWcGetCarDoorLockSetAdt",
+      "GmWcGetCarDoorLockSet",
+      "GmWcGetCarRemoteSetAdt"
+    ],
+    "ClimatePriority": "Climate adaptation/value getters select Wc cache first, otherwise Enclave. Capture selected record pointer before JNI calls. Other six getters require Wc; they do not redirect to Enclave.",
+    "FieldsAndUpdates": "Ignore InitDataClass return as the original does, then emit update/updateOnce and exact named fields in original order. Clear only captured record update after all field callbacks, even when callbacks changed caches.",
+    "GmWcCarOnStarDial": "Signature(Ljava/lang/String;)V, address0xf108c. Require Wc cache and nonnull Java string before GetStringUTFChars(slot0x2a4), null isCopy. Failed acquisition returns. Reload cache for actual native dial call; the original assumes it remains nonnull. Release acquired text once through freshly reloaded JNI slot0x2a8 after native call.",
+    "AcquisitionDomain": "Differential tests exercise valid cache replacement during acquisition; they do not clear that cache before a successful native call. Cache changes during later transmission and null/failed acquisition paths are covered."
+  },
+  "validation": {
+    "native": {
+      "report": "reports/arm-gm-wc-profile-differential.json",
+      "comparisons": 1327104,
+      "scope": "Six GM Wc/Enclave OnStar methods. All65536 incoming-byte/old-state byte pairs plus full32-bit signed state edges. Map raw1/2/3/4 to2/3/4/1, others0. Different status, phone and callback offsets for Wc and Enclave. Callback records old status and complete44-byte phone record, then mutates memory/input/callback before captured new state commits. Raw phone copies with32-byte limit and termination positions0..32; full32-byte nonterminated records are compared as fixed storage only. Dial null or terminated input length0..63, signed state edges,32-byte textual command0xbb, zero padding and input narrowing. Full16-KiB object, packet and ordered traces over three calls; bounded aliases. Dial string copies do not overlap. No VM or hardware."
+    },
+    "getters": {
+      "report": "reports/arm-gm-wc-getters-differential.json",
+      "comparisons": 393216,
+      "scope": "Eight remaining GM Wc JNI settings/capability getters: climate, checking, convenience, door locks and remote settings. Both Wc/Enclave caches where supported and original priority, two8-KiB banks per cache, absent/present combinations, scalar field order and complete32-bit values, callback state mutations/cache swaps, ignored InitDataClass return values0/1/-1/2 and captured-pointer update clears over three calls. JNI recorded, no VM or hardware."
+    },
+    "dial_jni": {
+      "report": "reports/arm-gm-wc-jni-differential.json",
+      "comparisons": 196608,
+      "scope": "GmWcCarOnStarDial with actual CCanGmWc::OnStarDial. Absent/present cache0x25b038, null Java string, failed UTF acquisition, post-acquisition cache replacement with a valid second object, later cache changes during transmission. Original precondition: nonnull cached object after successful acquisition; no crash or null-dereference cases. JNI function-table replacement during acquisition/native callback verifies release table reload. Exact one-time release, null isCopy, original Java string identity, command0xbb with all32 raw/padded text bytes, signed state boundaries, two8-KiB banks and64-byte string compared over three calls. NUL-terminated input length0..63. Factory151/allocation4804/startup cache checked. JNI and virtual transmission recorded, no VM or hardware."
+    },
+    "settings_to_jni": {
+      "report": "reports/arm-gm-wc-settings-integrated-differential.json",
+      "comparisons": 1966080,
+      "scope": "Ten actual settings decoder-to-JNI paths, eight Wc plus two Enclave climate paths, covering all eight new getter exports. Seven existing state decoders are executed with original ABI word arguments. All65536 byte-pair input patterns, additional packet byte permutations, three repeated calls. Factory types151/300, allocations4804/4124 and caches0x25b038/0x25b208 checked statically. Selected cache present/absent with alternative profile absent; two8-KiB banks, exact field order, full32-bit values, state/packet effects, JNI callback mutations/cache swaps and update clears. Standalone getter tests cover both-profile priority combinations. JNI recorded, no VM or hardware."
+    },
+    "settings_mapping": "reports/gm-wc-settings-pipeline-map.json"
+  },
+  "limitations": [
+    "Finite tests do not prove universal equivalence.",
+    "Native fixed32-byte phone records are compared as fixed storage even when no NUL remains. Tests do not pass such records to a strlen-based reader; that is outside the initialized string domain.",
+    "Dial inputs are terminated and bounded0..63 bytes in tests; copied display/text buffers do not overlap input. Original signed strlen assumption is retained.",
+    "GmWcCarOnStarDial requires a valid reloaded cache after successful JNI acquisition; tests cover valid replacement objects without inducing a null dereference.",
+    "Native tests use16-KiB backing storage for bounded aliases; actual factory allocations remain4804/4124 bytes.",
+    "Ten settings integration paths run existing native state decoders and new JNI getters. Native OnStar callbacks and virtual transmission/JNI are recorded boundaries; no Android VM, CAN bus or vehicle is used.",
+    "All exports in these profiles being present does not establish a complete replacement shared library."
+  ]
+}

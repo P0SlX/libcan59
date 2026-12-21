@@ -1,0 +1,135 @@
+[
+  {
+    "index": "1616",
+    "table_vma": "0x257bc4",
+    "name": "PsaSrcRzcUsbEnter",
+    "signature": "()V",
+    "pointer": "0x107d95",
+    "addr": "0x107d94",
+    "thumb": "True",
+    "symbols": [
+      "PsaSrcRzcUsbEnter"
+    ],
+    "return": "void",
+    "arguments": [],
+    "source": "abi/psa_source_jni.cpp",
+    "returncode": 0,
+    "error": null,
+    "output": "evidence/typed-psa-source-jni/107d94.c",
+    "assertions": "evidence/typed-psa-source-jni/batch.assertions",
+    "assertions_sha256": "98c014ffcbdd10009e9a60a4e0eedd4417743fda9ec54a3fcc76879358d31519",
+    "output_sha256": "c06623953ebae1392c32a61be9376a6f098104199d946001524dde55fe38790b",
+    "json_output": "evidence/typed-psa-source-jni/batch.json",
+    "json_sha256": "925bbf0ea4a86cd2d2e1cd303d7cc6a507d81b5f0c4f848f3b5822bf053f66a7",
+    "caches": [
+      "0x25b1c8"
+    ],
+    "native_target": "0x1b7ee6",
+    "evidence": "evidence/psa-source-jni.asm",
+    "assembly_corrections": [
+      "Use the original shared cache and actual reconstructed native methods.",
+      "For ArmCtrl retain all six distinct jint low bytes: four stacked JNI values become one register and three native stack arguments."
+    ]
+  },
+  {
+    "index": "1617",
+    "table_vma": "0x257bd0",
+    "name": "PsaSrcRzcUsbExit",
+    "signature": "()V",
+    "pointer": "0x107da9",
+    "addr": "0x107da8",
+    "thumb": "True",
+    "symbols": [
+      "PsaSrcRzcUsbExit"
+    ],
+    "return": "void",
+    "arguments": [],
+    "source": "abi/psa_source_jni.cpp",
+    "returncode": 0,
+    "error": null,
+    "output": "evidence/typed-psa-source-jni/107da8.c",
+    "assertions": "evidence/typed-psa-source-jni/batch.assertions",
+    "assertions_sha256": "98c014ffcbdd10009e9a60a4e0eedd4417743fda9ec54a3fcc76879358d31519",
+    "output_sha256": "63d0313929e285c5486f442f1adcf0b86b2ee37b237168aa41e02e5231b9c220",
+    "json_output": "evidence/typed-psa-source-jni/batch.json",
+    "json_sha256": "925bbf0ea4a86cd2d2e1cd303d7cc6a507d81b5f0c4f848f3b5822bf053f66a7",
+    "caches": [
+      "0x25b1c8"
+    ],
+    "native_target": "0x1b7eec",
+    "evidence": "evidence/psa-source-jni.asm",
+    "assembly_corrections": [
+      "Use the original shared cache and actual reconstructed native methods.",
+      "For ArmCtrl retain all six distinct jint low bytes: four stacked JNI values become one register and three native stack arguments."
+    ]
+  },
+  {
+    "index": "1618",
+    "table_vma": "0x257bdc",
+    "name": "PsaSrcRzcArmCtrl",
+    "signature": "(IIIIII)V",
+    "pointer": "0x107dbd",
+    "addr": "0x107dbc",
+    "thumb": "True",
+    "symbols": [
+      "PsaSrcRzcArmCtrl"
+    ],
+    "return": "void",
+    "arguments": [
+      {
+        "type": "int",
+        "jni_type": "jint",
+        "name": "arg0",
+        "signature": "I"
+      },
+      {
+        "type": "int",
+        "jni_type": "jint",
+        "name": "arg1",
+        "signature": "I"
+      },
+      {
+        "type": "int",
+        "jni_type": "jint",
+        "name": "arg2",
+        "signature": "I"
+      },
+      {
+        "type": "int",
+        "jni_type": "jint",
+        "name": "arg3",
+        "signature": "I"
+      },
+      {
+        "type": "int",
+        "jni_type": "jint",
+        "name": "arg4",
+        "signature": "I"
+      },
+      {
+        "type": "int",
+        "jni_type": "jint",
+        "name": "arg5",
+        "signature": "I"
+      }
+    ],
+    "source": "abi/psa_source_jni.cpp",
+    "returncode": 0,
+    "error": null,
+    "output": "evidence/typed-psa-source-jni/107dbc.c",
+    "assertions": "evidence/typed-psa-source-jni/batch.assertions",
+    "assertions_sha256": "98c014ffcbdd10009e9a60a4e0eedd4417743fda9ec54a3fcc76879358d31519",
+    "output_sha256": "e860b8a5efa7b427b8dd8cd7a680fbebfdee263b844f6abeab0861eef6a0d180",
+    "json_output": "evidence/typed-psa-source-jni/batch.json",
+    "json_sha256": "925bbf0ea4a86cd2d2e1cd303d7cc6a507d81b5f0c4f848f3b5822bf053f66a7",
+    "caches": [
+      "0x25b1c8"
+    ],
+    "native_target": "0x1b7ef2",
+    "evidence": "evidence/psa-source-jni.asm",
+    "assembly_corrections": [
+      "Use the original shared cache and actual reconstructed native methods.",
+      "For ArmCtrl retain all six distinct jint low bytes: four stacked JNI values become one register and three native stack arguments."
+    ]
+  }
+]

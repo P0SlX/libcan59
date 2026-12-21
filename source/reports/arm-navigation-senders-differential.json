@@ -1,0 +1,32 @@
+{
+  "functions": 23,
+  "cases_per_function": 73728,
+  "repeats": 6,
+  "comparisons": 10174464,
+  "runtime_sleep_comparisons": 112,
+  "recording_dependencies": 2,
+  "reference_call_sites": 30,
+  "returncode": 0,
+  "stdout": "PASS: navigation senders with actual navigation acquisition, packet bytes, virtual dispatch, return values and object state match original ARM\n",
+  "stderr": "",
+  "scope": "23 navigation senders with actual Can_GetNaviInfo and Sleep; all 16-bit primary distances/durations, byte state/icon combinations, signed/unsigned word edges, timer boundaries and six consecutive calls. Text lengths 0..64 selected at cache boundaries; later calls retain or alter road and destination text. Complete packets, objects, globals, return values and ordered calls are compared. JNI fields, subtype, clock, formatting and transmission are recording boundaries; floating formatting uses a deterministic double.",
+  "source_sha256": {
+    "../libcan59.so": "2b2b7f57833299ce909706a4e23549bcfe0f1d106ef3204243a0fc4098e45a84",
+    "../reverse-engineering/recovered/index.json": "7852b78f9e76af7d9d7b2dcdf6b82eb92a8d782e9da8106342f30c7caeda02ac",
+    "../reverse-engineering/scripts/inventory.py": "3e0d6f0f5af8b921d15ee902aed0e13ceb7c4ff3965ee3f6407729552b6c0240",
+    "abi/navigation_bridge.cpp": "ad0f3e509d1d49bf1f54fcbb2486e15d449850f385f14c13e8732b51a9ecce9f",
+    "abi/navigation_senders.cpp": "7c0d3d015c956b42dfb7043eb43bed050aa2991bd0185b6b6cc09b06f1866a9e",
+    "abi/runtime_sleep.cpp": "5b034c77ef28f323f02df1ae42641855f780d03c197f22bffe51b647f34d682b",
+    "include/can59/abi/CJNIUIHandler.hpp": "680fbdfe5cb3ddb3e54276cc37603424f00079b75b0b32ce7b0c7d0dc6e06ba2",
+    "include/can59/abi/MediaBridge.hpp": "24f9a2f5b43a84d9626ee2aeb2807d92ed6b8119832dda477e0f97ce75fc86a6",
+    "include/can59/abi/NavigationSenders.hpp": "fa9c16533fea2588cb41d43c49c26a054569c9e0fb197dfffd8fca2b9d6a1cd1",
+    "include/can59/abi/Runtime.hpp": "719a0450b0e628272a36245d42b4b7172c44432c88837d0c9594e49dff26ac1f",
+    "reports/navigation-senders-dependencies.json": "82e564c6f6098c2dfdc6a6af6a111d2314b309e322b5358962975dfebbe71c41",
+    "reports/navigation-senders-globals.json": "ad615634c5e249df06917f32a29511e1327f166f2fee3df98ed79d59777c62e0",
+    "reports/navigation-senders.json": "5f79d55b447a60a26246fde30ee65887ea942620a1e15428de8136f3f1c5ce24",
+    "tests/support/legacy_symbols.hpp": "122fbb4a0acb8908e20ddf59b02134c6052b84bb9962091f1faf5e5e34926f76",
+    "tools/test_navigation_senders_arm.py": "ff8037dd355ce09eaa6dbc7b0f80407881639616f63a13dc2f38f992842ca943",
+    "tools/test_provenance.py": "a3f50e9681685ddcbec00b70afe27d0838b5a59346caf37f287c621e5e9a9ebb",
+    "tools/toolchain.py": "ea525fa4ab4b06c3fc3c2c41c3f3ca70de20e403104288cc658a43c309c50120"
+  }
+}

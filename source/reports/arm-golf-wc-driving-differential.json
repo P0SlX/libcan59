@@ -1,0 +1,24 @@
+{
+  "functions": 1,
+  "cases_per_function": 73728,
+  "repeats": 3,
+  "start_case": 0,
+  "debug_address": null,
+  "comparisons": 221184,
+  "returncode": 0,
+  "stdout": "PASS: GolfWc driving mode 2, callback order, byte reloads, aliases and full memory effects match original ARM\n",
+  "stderr": "",
+  "source_sha256": {
+    "../libcan59.so": "2b2b7f57833299ce909706a4e23549bcfe0f1d106ef3204243a0fc4098e45a84",
+    "../reverse-engineering/recovered/index.json": "7852b78f9e76af7d9d7b2dcdf6b82eb92a8d782e9da8106342f30c7caeda02ac",
+    "../reverse-engineering/scripts/inventory.py": "3e0d6f0f5af8b921d15ee902aed0e13ceb7c4ff3965ee3f6407729552b6c0240",
+    "abi/golf_wc_driving.cpp": "494ebd0abeea7e4be0c2449a684433a15fbafd44e5305b51a51c6c1d38cb8874",
+    "include/can59/abi/GolfWcDriving.hpp": "3bb0e3ddb07d0e7e06569b7b98826240c5627f61cfdc119b44ebe3010eb4ad88",
+    "reports/golf-wc-driving.json": "87245c6ac2fd85b937cd2852fb06d4bb1e84912656138f74af80abdd8b55f9ed",
+    "tests/support/legacy_symbols.hpp": "122fbb4a0acb8908e20ddf59b02134c6052b84bb9962091f1faf5e5e34926f76",
+    "tools/test_golf_wc_driving_arm.py": "3b639268a42af8f416a339d03fdff1943ac04c36f28083d744dbdb17445daed4",
+    "tools/test_provenance.py": "a3f50e9681685ddcbec00b70afe27d0838b5a59346caf37f287c621e5e9a9ebb",
+    "tools/toolchain.py": "ea525fa4ab4b06c3fc3c2c41c3f3ca70de20e403104288cc658a43c309c50120"
+  },
+  "scope": "Complete GolfWc DealDrivingMode2Selection. Exhaustive pairs for packet bytes 2/3 and 4/5, every first/sixth byte value, window bit off/on over three calls, callback input and object mutation, bounded packet/object aliases and full guarded memory comparisons. GotoWin is a recording boundary, no hardware."
+}

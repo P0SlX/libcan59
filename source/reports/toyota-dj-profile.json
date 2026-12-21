@@ -1,0 +1,229 @@
+[
+  {
+    "addr": "0x1aff40",
+    "name": "CCanToyotaDj::DealSourceInfo",
+    "symbols": [
+      "_ZN12CCanToyotaDj14DealSourceInfoEPh"
+    ],
+    "dependencies": {},
+    "types": [
+      "void*",
+      "unsigned char*"
+    ],
+    "return": "void",
+    "source": "abi/toyota_dj_profile.cpp",
+    "output": "evidence/typed-toyota-dj-profile/1aff40.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-toyota-dj-profile/batch.assertions",
+    "assertions_sha256": "12db1eba4bae839c7c684d7eead6cdc47cb26d7cf575db43ef9642213a9944da",
+    "output_sha256": "ce065cba15a4900a50de6a7f7ba9f8aac577556f1b48f9080ffab24407be7c0b",
+    "json_output": "evidence/typed-toyota-dj-profile/batch.json",
+    "json_sha256": "e01ec981ffc77d64cc1d4e57b97f29da9153cdb96d8b5007aeda7361e7c846ea",
+    "evidence": "evidence/toyota-dj-profile.asm",
+    "assembly_corrections": [
+      "Preserve ARM loads, ordering and signedtemperature. SetCarType derives fallback bytes1/2 from originalself bits8..23 saved by PUSHr0; all9sentbytes are accounted for, including shifted complements. Preserve each subtype query and postcallback vtable reload. Media previous-state byte is shared and initiallyzero. Void SetCarType contract ignores incidental poppedr0/r1 values."
+    ]
+  },
+  {
+    "addr": "0x1b0056",
+    "name": "CCanToyotaDj::DealDiscInfo",
+    "symbols": [
+      "_ZN12CCanToyotaDj12DealDiscInfoEPh"
+    ],
+    "dependencies": {},
+    "types": [
+      "void*",
+      "unsigned char*"
+    ],
+    "return": "void",
+    "source": "abi/toyota_dj_profile.cpp",
+    "output": "evidence/typed-toyota-dj-profile/1b0056.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-toyota-dj-profile/batch.assertions",
+    "assertions_sha256": "12db1eba4bae839c7c684d7eead6cdc47cb26d7cf575db43ef9642213a9944da",
+    "output_sha256": "0c5c459e50122ab9d08115fba5406c75cc919ac3701c91e452d8920d8f6e64f8",
+    "json_output": "evidence/typed-toyota-dj-profile/batch.json",
+    "json_sha256": "e01ec981ffc77d64cc1d4e57b97f29da9153cdb96d8b5007aeda7361e7c846ea",
+    "evidence": "evidence/toyota-dj-profile.asm",
+    "assembly_corrections": [
+      "Preserve ARM loads, ordering and signedtemperature. SetCarType derives fallback bytes1/2 from originalself bits8..23 saved by PUSHr0; all9sentbytes are accounted for, including shifted complements. Preserve each subtype query and postcallback vtable reload. Media previous-state byte is shared and initiallyzero. Void SetCarType contract ignores incidental poppedr0/r1 values."
+    ]
+  },
+  {
+    "addr": "0x1b00ac",
+    "name": "CCanToyotaDj::DealAirAssit",
+    "symbols": [
+      "_ZN12CCanToyotaDj12DealAirAssitEPh"
+    ],
+    "dependencies": {
+      "_ZN4CCan8HandleACEv": {
+        "addr": "0xc5550",
+        "name": "CCan::HandleAC()",
+        "symbol": "_ZN4CCan8HandleACEv",
+        "types": [
+          "void*"
+        ],
+        "return": "unsigned int",
+        "member": true,
+        "inferred_kuna_return": "unsigned int"
+      }
+    },
+    "types": [
+      "void*",
+      "unsigned char*"
+    ],
+    "return": "void",
+    "source": "abi/toyota_dj_profile.cpp",
+    "output": "evidence/typed-toyota-dj-profile/1b00ac.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-toyota-dj-profile/batch.assertions",
+    "assertions_sha256": "12db1eba4bae839c7c684d7eead6cdc47cb26d7cf575db43ef9642213a9944da",
+    "output_sha256": "ad14b7fbd5a013257c817b62cfb2ce26498f6284df72fa6b30424e5ed3c11f97",
+    "json_output": "evidence/typed-toyota-dj-profile/batch.json",
+    "json_sha256": "e01ec981ffc77d64cc1d4e57b97f29da9153cdb96d8b5007aeda7361e7c846ea",
+    "evidence": "evidence/toyota-dj-profile.asm",
+    "assembly_corrections": [
+      "Preserve ARM loads, ordering and signedtemperature. SetCarType derives fallback bytes1/2 from originalself bits8..23 saved by PUSHr0; all9sentbytes are accounted for, including shifted complements. Preserve each subtype query and postcallback vtable reload. Media previous-state byte is shared and initiallyzero. Void SetCarType contract ignores incidental poppedr0/r1 values."
+    ]
+  },
+  {
+    "addr": "0x1b0510",
+    "name": "CCanToyotaDj::AudioSet",
+    "symbols": [
+      "_ZN12CCanToyotaDj8AudioSetEh"
+    ],
+    "dependencies": {},
+    "types": [
+      "void*",
+      "unsigned char"
+    ],
+    "return": "void",
+    "source": "abi/toyota_dj_profile.cpp",
+    "output": "evidence/typed-toyota-dj-profile/1b0510.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-toyota-dj-profile/batch.assertions",
+    "assertions_sha256": "12db1eba4bae839c7c684d7eead6cdc47cb26d7cf575db43ef9642213a9944da",
+    "output_sha256": "c98234b4fb012a749d93d20cf7503bfacfcaaa554b99441186cebd713267e476",
+    "json_output": "evidence/typed-toyota-dj-profile/batch.json",
+    "json_sha256": "e01ec981ffc77d64cc1d4e57b97f29da9153cdb96d8b5007aeda7361e7c846ea",
+    "evidence": "evidence/toyota-dj-profile.asm",
+    "assembly_corrections": [
+      "Preserve ARM loads, ordering and signedtemperature. SetCarType derives fallback bytes1/2 from originalself bits8..23 saved by PUSHr0; all9sentbytes are accounted for, including shifted complements. Preserve each subtype query and postcallback vtable reload. Media previous-state byte is shared and initiallyzero. Void SetCarType contract ignores incidental poppedr0/r1 values."
+    ]
+  },
+  {
+    "addr": "0x1b0584",
+    "name": "CCanToyotaDj::DealMediaKey",
+    "symbols": [
+      "_ZN12CCanToyotaDj12DealMediaKeyEhh"
+    ],
+    "dependencies": {
+      "_Z13Can_GetUIModev": {
+        "addr": "0xc8b08",
+        "name": "Can_GetUIMode()",
+        "symbol": "_Z13Can_GetUIModev",
+        "types": [],
+        "return": "unsigned int",
+        "member": false,
+        "inferred_kuna_return": "unsigned int"
+      },
+      "_ZN12CCanToyotaDj7MKeySetEhh": {
+        "addr": "0x1b0572",
+        "name": "CCanToyotaDj::MKeySet(unsigned char, unsigned char)",
+        "symbol": "_ZN12CCanToyotaDj7MKeySetEhh",
+        "types": [
+          "void*",
+          "unsigned char",
+          "unsigned char"
+        ],
+        "return": "void",
+        "member": true,
+        "inferred_kuna_return": "void"
+      },
+      "_ZN4CCan15HandleKeyDirectEi": {
+        "addr": "0xc500c",
+        "name": "CCan::HandleKeyDirect(int)",
+        "symbol": "_ZN4CCan15HandleKeyDirectEi",
+        "types": [
+          "void*",
+          "int"
+        ],
+        "return": "unsigned int",
+        "member": true,
+        "inferred_kuna_return": "unsigned int"
+      },
+      "_ZN4CCan7GotoWinEi": {
+        "addr": "0xc48d0",
+        "name": "CCan::GotoWin(int)",
+        "symbol": "_ZN4CCan7GotoWinEi",
+        "types": [
+          "void*",
+          "int"
+        ],
+        "return": "unsigned int",
+        "member": true,
+        "inferred_kuna_return": "unsigned int"
+      }
+    },
+    "types": [
+      "void*",
+      "unsigned char",
+      "unsigned char"
+    ],
+    "return": "void",
+    "source": "abi/toyota_dj_profile.cpp",
+    "output": "evidence/typed-toyota-dj-profile/1b0584.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-toyota-dj-profile/batch.assertions",
+    "assertions_sha256": "12db1eba4bae839c7c684d7eead6cdc47cb26d7cf575db43ef9642213a9944da",
+    "output_sha256": "a035b61b1580fc0bfa50c98fa93b83a17defc94972ab8c297bafa4687a1baed6",
+    "json_output": "evidence/typed-toyota-dj-profile/batch.json",
+    "json_sha256": "e01ec981ffc77d64cc1d4e57b97f29da9153cdb96d8b5007aeda7361e7c846ea",
+    "evidence": "evidence/toyota-dj-profile.asm",
+    "assembly_corrections": [
+      "Preserve ARM loads, ordering and signedtemperature. SetCarType derives fallback bytes1/2 from originalself bits8..23 saved by PUSHr0; all9sentbytes are accounted for, including shifted complements. Preserve each subtype query and postcallback vtable reload. Media previous-state byte is shared and initiallyzero. Void SetCarType contract ignores incidental poppedr0/r1 values."
+    ]
+  },
+  {
+    "addr": "0x1b074c",
+    "name": "CCanToyotaDj::SetCarType",
+    "symbols": [
+      "_ZN12CCanToyotaDj10SetCarTypeEv"
+    ],
+    "dependencies": {
+      "_ZNK4CCan13GetCanSubTypeEv": {
+        "addr": "0xc48ca",
+        "name": "CCan::GetCanSubType() const",
+        "symbol": "_ZNK4CCan13GetCanSubTypeEv",
+        "types": [
+          "void*"
+        ],
+        "return": "unsigned int",
+        "member": true,
+        "inferred_kuna_return": "unsigned int"
+      }
+    },
+    "types": [
+      "void*"
+    ],
+    "return": "void",
+    "source": "abi/toyota_dj_profile.cpp",
+    "output": "evidence/typed-toyota-dj-profile/1b074c.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-toyota-dj-profile/batch.assertions",
+    "assertions_sha256": "12db1eba4bae839c7c684d7eead6cdc47cb26d7cf575db43ef9642213a9944da",
+    "output_sha256": "99eb9b7808e933c1091184d56bd9d442772ad5e2987a746a8ea2e60ea47ecaa1",
+    "json_output": "evidence/typed-toyota-dj-profile/batch.json",
+    "json_sha256": "e01ec981ffc77d64cc1d4e57b97f29da9153cdb96d8b5007aeda7361e7c846ea",
+    "evidence": "evidence/toyota-dj-profile.asm",
+    "assembly_corrections": [
+      "Preserve ARM loads, ordering and signedtemperature. SetCarType derives fallback bytes1/2 from originalself bits8..23 saved by PUSHr0; all9sentbytes are accounted for, including shifted complements. Preserve each subtype query and postcallback vtable reload. Media previous-state byte is shared and initiallyzero. Void SetCarType contract ignores incidental poppedr0/r1 values."
+    ]
+  }
+]

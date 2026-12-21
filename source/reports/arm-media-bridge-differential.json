@@ -1,0 +1,25 @@
+{
+  "functions": 19,
+  "trials_per_function": 512,
+  "comparisons": 9728,
+  "returncode": 0,
+  "stdout": "PASS: media bridge, settings, type selection, table and parameter writes match original ARM\n",
+  "stderr": "",
+  "scope": "Nineteen runtime/media/navigation functions versus original ARM. Checks JNI helper order, field names, truncation and zero padding, persistence flush, settings/type state, device-icon configuration and header parameter effects. All 441 configuration rows compared exactly. Recording Java and persistence dependencies replace external effects; void returns excluded.",
+  "executed_test": "tools/test_media_bridge_arm.py",
+  "source_sha256": {
+    "../libcan59.so": "2b2b7f57833299ce909706a4e23549bcfe0f1d106ef3204243a0fc4098e45a84",
+    "../reverse-engineering/recovered/index.json": "7852b78f9e76af7d9d7b2dcdf6b82eb92a8d782e9da8106342f30c7caeda02ac",
+    "../reverse-engineering/scripts/inventory.py": "3e0d6f0f5af8b921d15ee902aed0e13ceb7c4ff3965ee3f6407729552b6c0240",
+    "abi/media_bridge.cpp": "c511740e79ce7c8dc33f5c8996a1061ef4548134b471f494734f8e095da073d4",
+    "abi/navigation_bridge.cpp": "ad0f3e509d1d49bf1f54fcbb2486e15d449850f385f14c13e8732b51a9ecce9f",
+    "abi/type_table.cpp": "c6619e2f7fa246cb030cd0af1247dd25a8e54722edc58fdeb1aa09b617c872aa",
+    "include/can59/abi/CJNIUIHandler.hpp": "680fbdfe5cb3ddb3e54276cc37603424f00079b75b0b32ce7b0c7d0dc6e06ba2",
+    "include/can59/abi/MediaBridge.hpp": "24f9a2f5b43a84d9626ee2aeb2807d92ed6b8119832dda477e0f97ce75fc86a6",
+    "reports/media-bridge.json": "77e571644ae32d1292e29fbdc9da0f8c2c24d3f49cc0695fd0506450922e0502",
+    "tests/support/legacy_symbols.hpp": "122fbb4a0acb8908e20ddf59b02134c6052b84bb9962091f1faf5e5e34926f76",
+    "tools/test_media_bridge_arm.py": "293c160b9c310b49518cf5b08d6caac9b13bd2c1cd31e950653274f1c2680ab4",
+    "tools/test_provenance.py": "a3f50e9681685ddcbec00b70afe27d0838b5a59346caf37f287c621e5e9a9ebb",
+    "tools/toolchain.py": "ea525fa4ab4b06c3fc3c2c41c3f3ca70de20e403104288cc658a43c309c50120"
+  }
+}

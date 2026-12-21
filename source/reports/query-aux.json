@@ -1,0 +1,1168 @@
+[
+  {
+    "addr": "0xc9d24",
+    "name": "CCanVolkswagen::QuerySpeed",
+    "symbols": [
+      "_ZN14CCanVolkswagen10QuerySpeedEv"
+    ],
+    "source": "abi/query_aux.cpp",
+    "return": "void",
+    "types": [
+      "void*"
+    ],
+    "output": "evidence/typed-query-aux/c9d24.c",
+    "output_sha256": "dc48996a8f08cd7277130b04d6346392927d9004dff614ee93ad8a1bdb8e7935",
+    "assertions": "evidence/typed-query-aux/c9d24.assertions",
+    "assertions_sha256": "19a079d84ba5b4b65f3ed3f066002e285c3bf369c0af99de29edd11cbe0a23a5",
+    "json_evidence": "evidence/typed-query-aux-json/c9d24.json",
+    "json_evidence_sha256": "0d9ffce8059b32f12b1243d341f95f24cf3b7a1bdafa0ef21fb38b64fbb984cf",
+    "evidence": "evidence/query-aux.asm",
+    "assembly_corrections": [],
+    "dependencies": [
+      "_Z12GetTickCountv"
+    ]
+  },
+  {
+    "addr": "0xca158",
+    "name": "CCanVolkswagen::QueryCarInfo",
+    "symbols": [
+      "_ZN14CCanVolkswagen12QueryCarInfoEv"
+    ],
+    "source": "abi/query_aux.cpp",
+    "return": "void",
+    "types": [
+      "void*"
+    ],
+    "output": "evidence/typed-query-aux/ca158.c",
+    "output_sha256": "189b0c4b613e6bab5c2240fd10243667a16320762deb70d1f698558ab731af3d",
+    "assertions": "evidence/typed-query-aux/ca158.assertions",
+    "assertions_sha256": "b3377c6b6b1c9e816053886622f91990f1c892b1cffe57eeed4fcaade607afe7",
+    "json_evidence": "evidence/typed-query-aux-json/ca158.json",
+    "json_evidence_sha256": "560f02a69dbaf5ffbe28ba33f88d60a8a7e4410d4d8126aac01e1146e70931d1",
+    "evidence": "evidence/query-aux.asm",
+    "assembly_corrections": [
+      "The two-byte packet starts with 0x41, optionally sends subcommand 1 then sleeps 50 ms, and finally sends subcommand 2. Saved R1 bytes above the transmitted length are not inputs; preserve any mutation of the first payload byte between calls.",
+      "Recreate contiguous scratch storage using the original stack offsets; preserve adjacent bytes during copies.",
+      "Use int8_t for recovered signed-byte arithmetic/branches (LDRSB/SXTB); byte stores retain the same low eight bits."
+    ],
+    "dependencies": [
+      "_Z5Sleepi"
+    ]
+  },
+  {
+    "addr": "0x11e2b8",
+    "name": "CCanGolfBase::QueryService",
+    "symbols": [
+      "_ZN12CCanGolfBase12QueryServiceEv"
+    ],
+    "source": "abi/query_aux.cpp",
+    "return": "void",
+    "types": [
+      "void*"
+    ],
+    "output": "evidence/typed-query-aux/11e2b8.c",
+    "output_sha256": "6eb9ba2581099c941eb4150840e31246aee2fb8e4e9e92cc6f96b3ebdb581743",
+    "assertions": "evidence/typed-query-aux/11e2b8.assertions",
+    "assertions_sha256": "9a42e960bd37d7764121ab45001fa88a8f01d7be89caeee19cdfbdc86d0deb57",
+    "json_evidence": "evidence/typed-query-aux-json/11e2b8.json",
+    "json_evidence_sha256": "479c540b8ed6c64ed4bbfaeb92cd388f18e33e77ce1c45c8d9466c72cf154fdd",
+    "evidence": "evidence/query-aux.asm",
+    "assembly_corrections": [],
+    "dependencies": [
+      "_Z5Sleepi",
+      "_ZN12CCanGolfBase9QueryDataEhh"
+    ]
+  },
+  {
+    "addr": "0x11e33e",
+    "name": "CCanGolfBase::QueryConvConsumers",
+    "symbols": [
+      "_ZN12CCanGolfBase18QueryConvConsumersEv"
+    ],
+    "source": "abi/query_aux.cpp",
+    "return": "void",
+    "types": [
+      "void*"
+    ],
+    "output": "evidence/typed-query-aux/11e33e.c",
+    "output_sha256": "a2e94cf3bff6c08c99f70abfef1bd26e42524a8102c5fc4fda84195438a098d7",
+    "assertions": "evidence/typed-query-aux/11e33e.assertions",
+    "assertions_sha256": "8f7264e0ef62da74a39ad2d6fbf16693f0452ad0460654082477cedbc85f8997",
+    "json_evidence": "evidence/typed-query-aux-json/11e33e.json",
+    "json_evidence_sha256": "7cc38a8da9700de09257b61cfc30b4bf6c942b52d3dc99364e82a1f4a954d317",
+    "evidence": "evidence/query-aux.asm",
+    "assembly_corrections": [],
+    "dependencies": [
+      "_Z5Sleepi",
+      "_ZN12CCanGolfBase9QueryDataEhh"
+    ]
+  },
+  {
+    "addr": "0x11e374",
+    "name": "CCanGolfBase::QueryVehicleStatus",
+    "symbols": [
+      "_ZN12CCanGolfBase18QueryVehicleStatusEv"
+    ],
+    "source": "abi/query_aux.cpp",
+    "return": "void",
+    "types": [
+      "void*"
+    ],
+    "output": "evidence/typed-query-aux/11e374.c",
+    "output_sha256": "d7832eecd7e5e207ae5078f7f95d8cf0a17bc05a73e7676fad7e796f0a67ad98",
+    "assertions": "evidence/typed-query-aux/11e374.assertions",
+    "assertions_sha256": "81f332fc36a98f06314319109f2c8e0f5e88f3bce7952187071b7222737d00a3",
+    "json_evidence": "evidence/typed-query-aux-json/11e374.json",
+    "json_evidence_sha256": "d75933a5096c98d7a012083cad86d7bbc67ae84c9d78c15899a803ea3c32932b",
+    "evidence": "evidence/query-aux.asm",
+    "assembly_corrections": [],
+    "dependencies": [
+      "_Z5Sleepi",
+      "_ZN12CCanGolfBase9QueryDataEhh"
+    ]
+  },
+  {
+    "addr": "0x11e430",
+    "name": "CCanGolfBase::QuerySetInfo",
+    "symbols": [
+      "_ZN12CCanGolfBase12QuerySetInfoEh"
+    ],
+    "source": "abi/query_aux.cpp",
+    "return": "void",
+    "types": [
+      "void*",
+      "unsigned char"
+    ],
+    "output": "evidence/typed-query-aux/11e430.c",
+    "output_sha256": "704f81c1fec7bfc5c1e058b2b74136621ea79c00ebfc440c6e716b4ffcb450f9",
+    "assertions": "evidence/typed-query-aux/11e430.assertions",
+    "assertions_sha256": "560b0a23cf600550ac394ca71f5adc3dcc3ff1fe4bbd7433f034826e7250ed49",
+    "json_evidence": "evidence/typed-query-aux-json/11e430.json",
+    "json_evidence_sha256": "f173a36c3ab59c5fc56ff17e3e9a18116dbbc14bcbe6be173bb6e2f87d400d09",
+    "evidence": "evidence/query-aux.asm",
+    "assembly_corrections": [],
+    "dependencies": [
+      "_ZN12CCanGolfBase9QueryDataEhh"
+    ]
+  },
+  {
+    "addr": "0x11e4c2",
+    "name": "CCanGolfBase::QueryLang",
+    "symbols": [
+      "_ZN12CCanGolfBase9QueryLangEv"
+    ],
+    "source": "abi/query_aux.cpp",
+    "return": "void",
+    "types": [
+      "void*"
+    ],
+    "output": "evidence/typed-query-aux/11e4c2.c",
+    "output_sha256": "fecab4c51c5144d20c4f54a232f57789bf35b65f393e4af2c9b7a6c646d60205",
+    "assertions": "evidence/typed-query-aux/11e4c2.assertions",
+    "assertions_sha256": "f6d0e76c43f91390803333de4878746e88c5f873f97446cddad8c0933bd328a6",
+    "json_evidence": "evidence/typed-query-aux-json/11e4c2.json",
+    "json_evidence_sha256": "3ac17d642378f66dd69d380acc9732403dc9ab0b9affde87a360a0efb56c17e2",
+    "evidence": "evidence/query-aux.asm",
+    "assembly_corrections": [],
+    "dependencies": [
+      "_ZN12CCanGolfBase9QueryDataEhh"
+    ]
+  },
+  {
+    "addr": "0x11e4d0",
+    "name": "CCanGolfBase::QueryDrivingData",
+    "symbols": [
+      "_ZN12CCanGolfBase16QueryDrivingDataEh"
+    ],
+    "source": "abi/query_aux.cpp",
+    "return": "void",
+    "types": [
+      "void*",
+      "unsigned char"
+    ],
+    "output": "evidence/typed-query-aux/11e4d0.c",
+    "output_sha256": "a905d743a3169f8c22333fed91827b39ce1c4e19719c75409249a1a41ccc404a",
+    "assertions": "evidence/typed-query-aux/11e4d0.assertions",
+    "assertions_sha256": "d27dad720b8b3f8a62b8833fe9ba209c0b39b8e5967b334afad4e9d0a6cef0bc",
+    "json_evidence": "evidence/typed-query-aux-json/11e4d0.json",
+    "json_evidence_sha256": "846d71c081c4cd48b900bfb62722cea19796f92b3494b01ec7f805b8754e7bd9",
+    "evidence": "evidence/query-aux.asm",
+    "assembly_corrections": [],
+    "dependencies": [
+      "_Z5Sleepi",
+      "_ZN12CCanGolfBase9QueryDataEhh"
+    ]
+  },
+  {
+    "addr": "0x11ff12",
+    "name": "CCanToyota::QueryGear",
+    "symbols": [
+      "_ZN10CCanToyota9QueryGearEv"
+    ],
+    "source": "abi/query_aux.cpp",
+    "return": "void",
+    "types": [
+      "void*"
+    ],
+    "output": "evidence/typed-query-aux/11ff12.c",
+    "output_sha256": "8d18b5dcfbe457bc6eeb7fbf36c3f58721a4273494b7f2cd3e143140b320477f",
+    "assertions": "evidence/typed-query-aux/11ff12.assertions",
+    "assertions_sha256": "6d16ba32f91713bfbd09bfc82c1e4519647e07c60be89a35418ed58975d81e97",
+    "json_evidence": "evidence/typed-query-aux-json/11ff12.json",
+    "json_evidence_sha256": "bec03e1a07cb7d33d61808c6ce3cae1986cae65af95dc957fe690ed255eb8bb1",
+    "evidence": "evidence/query-aux.asm",
+    "assembly_corrections": [],
+    "dependencies": [
+      "_Z12GetTickCountv",
+      "_ZN10CCanToyota5QueryEhh",
+      "_ZNK4CCan13GetCanSubTypeEv"
+    ]
+  },
+  {
+    "addr": "0x12330c",
+    "name": "CCanNissan::SendQuery",
+    "symbols": [
+      "_ZN10CCanNissan9SendQueryEv"
+    ],
+    "source": "abi/query_aux.cpp",
+    "return": "void",
+    "types": [
+      "void*"
+    ],
+    "output": "evidence/typed-query-aux/12330c.c",
+    "output_sha256": "52be584dd47c116e1601db5020d8fc0957b0f234256ea0f4bb742eaa6fd2fd9e",
+    "assertions": "evidence/typed-query-aux/12330c.assertions",
+    "assertions_sha256": "8609fcf4548562090cb49693c24959ae4300a673bd60927b9ea0e1e4100a5007",
+    "json_evidence": "evidence/typed-query-aux-json/12330c.json",
+    "json_evidence_sha256": "2cb6af99d3eee45a079af3d28f909dfc27d66df7c4c4aae2fceb72abb1510826",
+    "evidence": "evidence/query-aux.asm",
+    "assembly_corrections": [],
+    "dependencies": [
+      "_Z12GetTickCountv",
+      "_ZN10CCanNissan5QueryEhh",
+      "_ZNK4CCan13GetCanSubTypeEv"
+    ]
+  },
+  {
+    "addr": "0x1398fc",
+    "name": "CCanBZ::QueryWarn",
+    "symbols": [
+      "_ZN6CCanBZ9QueryWarnEh"
+    ],
+    "source": "abi/query_aux.cpp",
+    "return": "void",
+    "types": [
+      "void*",
+      "unsigned char"
+    ],
+    "output": "evidence/typed-query-aux/1398fc.c",
+    "output_sha256": "33ed03070bf13776ffd0173192833dbd430aeb78f91eecb8483e257f2d3687c7",
+    "assertions": "evidence/typed-query-aux/1398fc.assertions",
+    "assertions_sha256": "b7fe9290ce58beb182c0ed65c4583aede04bcb897e890d9f06c2c7d360585170",
+    "json_evidence": "evidence/typed-query-aux-json/1398fc.json",
+    "json_evidence_sha256": "c76f29b70089771cb4363d0b03e881d545b0b391be1e5d49b421b6eeb1d02f87",
+    "evidence": "evidence/query-aux.asm",
+    "assembly_corrections": [],
+    "dependencies": []
+  },
+  {
+    "addr": "0x139912",
+    "name": "CCanBZ::QueryFunc",
+    "symbols": [
+      "_ZN6CCanBZ9QueryFuncEh"
+    ],
+    "source": "abi/query_aux.cpp",
+    "return": "void",
+    "types": [
+      "void*",
+      "unsigned char"
+    ],
+    "output": "evidence/typed-query-aux/139912.c",
+    "output_sha256": "44618730c4f312aab4fa47d8cd04d3d5d5ab4dcc95af599f84a32da73b2c2024",
+    "assertions": "evidence/typed-query-aux/139912.assertions",
+    "assertions_sha256": "06dc9821f43897f8e24fa11fe2094846af63ea7416c2efc3b3b400c4997c388a",
+    "json_evidence": "evidence/typed-query-aux-json/139912.json",
+    "json_evidence_sha256": "116829ca9c30348f41d526dfaf756d0f9109b59dc61681eb64191b72e27105d0",
+    "evidence": "evidence/query-aux.asm",
+    "assembly_corrections": [],
+    "dependencies": []
+  },
+  {
+    "addr": "0x139928",
+    "name": "CCanBZ::QueryCheck",
+    "symbols": [
+      "_ZN6CCanBZ10QueryCheckEh"
+    ],
+    "source": "abi/query_aux.cpp",
+    "return": "void",
+    "types": [
+      "void*",
+      "unsigned char"
+    ],
+    "output": "evidence/typed-query-aux/139928.c",
+    "output_sha256": "d72353626d5b89ae3dffbc9b45ecdf4ad68cb9f2acddf61d3fe307a03d230e2c",
+    "assertions": "evidence/typed-query-aux/139928.assertions",
+    "assertions_sha256": "84c2299a1cea06664ea193349b71227149395b90cdda05c59cfffd8b992ecc9b",
+    "json_evidence": "evidence/typed-query-aux-json/139928.json",
+    "json_evidence_sha256": "6df36d384b673f2ae067d8e5d775ba2e4f61941ad3e0d08d1f5bccd028a97a97",
+    "evidence": "evidence/query-aux.asm",
+    "assembly_corrections": [],
+    "dependencies": []
+  },
+  {
+    "addr": "0x13993e",
+    "name": "CCanBZ::QueryLog",
+    "symbols": [
+      "_ZN6CCanBZ8QueryLogEhhh"
+    ],
+    "source": "abi/query_aux.cpp",
+    "return": "void",
+    "types": [
+      "void*",
+      "unsigned char",
+      "unsigned char",
+      "unsigned char"
+    ],
+    "output": "evidence/typed-query-aux/13993e.c",
+    "output_sha256": "5eb8b4e010bef3cea87ecc35ef1c2dadd0b18266969e52413eaee672509aeb94",
+    "assertions": "evidence/typed-query-aux/13993e.assertions",
+    "assertions_sha256": "677f43bc0f1c7c34484fe5f1a569208d5a3e8dbaa44ed132c6827789a919c809",
+    "json_evidence": "evidence/typed-query-aux-json/13993e.json",
+    "json_evidence_sha256": "a9e0aee497ef46175cd8403d4ea54eff656a18d6f9b45c8dd00b70a39ea793b7",
+    "evidence": "evidence/query-aux.asm",
+    "assembly_corrections": [],
+    "dependencies": [
+      "_ZN6CCanBZ10QueryCheckEh",
+      "_ZN6CCanBZ9QueryFuncEh",
+      "_ZN6CCanBZ9QueryWarnEh"
+    ]
+  },
+  {
+    "addr": "0x139974",
+    "name": "CCanBZ::StopQueryLog",
+    "symbols": [
+      "_ZN6CCanBZ12StopQueryLogEh"
+    ],
+    "source": "abi/query_aux.cpp",
+    "return": "void",
+    "types": [
+      "void*",
+      "unsigned char"
+    ],
+    "output": "evidence/typed-query-aux/139974.c",
+    "output_sha256": "5994a42b43b28abd364692a6d461445ceecb60caf2c696b69f86a640d3bfe36d",
+    "assertions": "evidence/typed-query-aux/139974.assertions",
+    "assertions_sha256": "a910f2155606405dd197fd8ff90dd62b0677fca33e36ac2884aac2e7efe7ee5a",
+    "json_evidence": "evidence/typed-query-aux-json/139974.json",
+    "json_evidence_sha256": "a9a028206164c3d63323ce5b0f791a0731637b05ae87b161bc521c3e135cf092",
+    "evidence": "evidence/query-aux.asm",
+    "assembly_corrections": [],
+    "dependencies": [
+      "_ZN6CCanBZ10QueryCheckEh",
+      "_ZN6CCanBZ9QueryWarnEh"
+    ]
+  },
+  {
+    "addr": "0x1399a6",
+    "name": "CCanBZ::StartQueryLog",
+    "symbols": [
+      "_ZN6CCanBZ13StartQueryLogEhh"
+    ],
+    "source": "abi/query_aux.cpp",
+    "return": "void",
+    "types": [
+      "void*",
+      "unsigned char",
+      "unsigned char"
+    ],
+    "output": "evidence/typed-query-aux/1399a6.c",
+    "output_sha256": "53fd4420b25632a84c1553516341e409735f1c55748c3582709a0c3c8b003b1d",
+    "assertions": "evidence/typed-query-aux/1399a6.assertions",
+    "assertions_sha256": "ae56ed9502a3accb698afb0c5fb543b595a264c5caad39b8c4f3a0612187378b",
+    "json_evidence": "evidence/typed-query-aux-json/1399a6.json",
+    "json_evidence_sha256": "67d41e1046e23b1983c2e5a2941fc4b9e34edbafecb20e70ed10715ebd6466b2",
+    "evidence": "evidence/query-aux.asm",
+    "assembly_corrections": [],
+    "dependencies": [
+      "_ZN6CCanBZ10QueryCheckEh",
+      "_ZN6CCanBZ9QueryFuncEh",
+      "_ZN6CCanBZ9QueryWarnEh"
+    ]
+  },
+  {
+    "addr": "0x139a28",
+    "name": "CCanBZ::QueryLogTimer",
+    "symbols": [
+      "_ZN6CCanBZ13QueryLogTimerEv"
+    ],
+    "source": "abi/query_aux.cpp",
+    "return": "void",
+    "types": [
+      "void*"
+    ],
+    "output": "evidence/typed-query-aux/139a28.c",
+    "output_sha256": "2e8c840c60cc13bd3c173927fe5dfbda2818d3f43d3b35e1291f4d7ab0ceff4b",
+    "assertions": "evidence/typed-query-aux/139a28.assertions",
+    "assertions_sha256": "198afb0ff31ce048138c17dfd1a83a787109360eeaf8417e4c617c30511b6a96",
+    "json_evidence": "evidence/typed-query-aux-json/139a28.json",
+    "json_evidence_sha256": "b6ef8228e439fb2548a4bb1f3a4e74c8f8a1f67196fa6bdd8c4a3c0a5d334668",
+    "evidence": "evidence/query-aux.asm",
+    "assembly_corrections": [],
+    "dependencies": [
+      "_ZN6CCanBZ10QueryCheckEh",
+      "_ZN6CCanBZ9QueryFuncEh",
+      "_ZN6CCanBZ9QueryWarnEh"
+    ]
+  },
+  {
+    "addr": "0x144646",
+    "name": "CCanBMW_Mini::QueryInfo",
+    "symbols": [
+      "_ZN12CCanBMW_Mini9QueryInfoEh"
+    ],
+    "source": "abi/query_aux.cpp",
+    "return": "void",
+    "types": [
+      "void*",
+      "unsigned char"
+    ],
+    "output": "evidence/typed-query-aux/144646.c",
+    "output_sha256": "e939cb3439d5389a51fa1d36ef6f016d3e97b3c66c81a830242235446f0001b1",
+    "assertions": "evidence/typed-query-aux/144646.assertions",
+    "assertions_sha256": "ddd12fafe4b0b91bf8021d4bde2ccc8088816479b278eda6a593026461e77e28",
+    "json_evidence": "evidence/typed-query-aux-json/144646.json",
+    "json_evidence_sha256": "05f4ccc2121ce47f1a08348f5fb00f9abfcf387b4e732c897b83927e5457c23e",
+    "evidence": "evidence/query-aux.asm",
+    "assembly_corrections": [
+      "Predecrement STRB writes param1 at SP+7, and SendCanData receives that single byte; reconstruct the escaped scalar explicitly."
+    ],
+    "dependencies": []
+  },
+  {
+    "addr": "0x15a466",
+    "name": "CCanMZD_CX5::QueryCarInfo",
+    "symbols": [
+      "_ZN11CCanMZD_CX512QueryCarInfoEv"
+    ],
+    "source": "abi/query_aux.cpp",
+    "return": "void",
+    "types": [
+      "void*"
+    ],
+    "output": "evidence/typed-query-aux/15a466.c",
+    "output_sha256": "7760864ab8637ca2f1f887e545dec2eac4e19ad939090a34d5b20ea39f93a06c",
+    "assertions": "evidence/typed-query-aux/15a466.assertions",
+    "assertions_sha256": "f7e03b88f03e2a4a99865526c2bcf65d6e617c785cebeebaf606e618564c396e",
+    "json_evidence": "evidence/typed-query-aux-json/15a466.json",
+    "json_evidence_sha256": "75c3d40b540e7a5f28c5d32f927ccb235807e83e919ceabeb690a19682634945",
+    "evidence": "evidence/query-aux.asm",
+    "assembly_corrections": [],
+    "dependencies": [
+      "_ZN11CCanMZD_CX55QueryEh"
+    ]
+  },
+  {
+    "addr": "0x15a4ba",
+    "name": "CCanToyotaSpy::QuerySpeed",
+    "symbols": [
+      "_ZN13CCanToyotaSpy10QuerySpeedEv"
+    ],
+    "source": "abi/query_aux.cpp",
+    "return": "void",
+    "types": [
+      "void*"
+    ],
+    "output": "evidence/typed-query-aux/15a4ba.c",
+    "output_sha256": "4084bbb09d5a792634cb2ce4990b7ed36d69e5c6073f9e161b8e07e6dd8d714f",
+    "assertions": "evidence/typed-query-aux/15a4ba.assertions",
+    "assertions_sha256": "14cf6b1b25fb3a3b2b9acabc79c213d21c9f58deaeb973640eb41ea18be525fd",
+    "json_evidence": "evidence/typed-query-aux-json/15a4ba.json",
+    "json_evidence_sha256": "3137bef0371e50aa8458eb48f589558b21b79b5e442dfd97acb11fefb5c2f86d",
+    "evidence": "evidence/query-aux.asm",
+    "assembly_corrections": [],
+    "dependencies": [
+      "_Z12GetTickCountv"
+    ]
+  },
+  {
+    "addr": "0x15a9d8",
+    "name": "CCanToyotaSpy::QueryCarInfo",
+    "symbols": [
+      "_ZN13CCanToyotaSpy12QueryCarInfoEv"
+    ],
+    "source": "abi/query_aux.cpp",
+    "return": "void",
+    "types": [
+      "void*"
+    ],
+    "output": "evidence/typed-query-aux/15a9d8.c",
+    "output_sha256": "3bceae1edc9960276d9cc0a43a0530c0a067e12ac7248ab97a769afb7fd9ae7f",
+    "assertions": "evidence/typed-query-aux/15a9d8.assertions",
+    "assertions_sha256": "f1cdd8e725788682ff4a4d2aa1e0ea79218cfdd4176130e02cf4c255db805c82",
+    "json_evidence": "evidence/typed-query-aux-json/15a9d8.json",
+    "json_evidence_sha256": "00449369fde98cc5abba6027a375aba93fe15e20a4c9d52e73a68d4c32d02945",
+    "evidence": "evidence/query-aux.asm",
+    "assembly_corrections": [
+      "The two-byte packet starts with 0x41, optionally sends subcommand 1 then sleeps 50 ms, and finally sends subcommand 2. Saved R1 bytes above the transmitted length are not inputs; preserve any mutation of the first payload byte between calls.",
+      "Recreate contiguous scratch storage using the original stack offsets; preserve adjacent bytes during copies.",
+      "Use int8_t for recovered signed-byte arithmetic/branches (LDRSB/SXTB); byte stores retain the same low eight bits."
+    ],
+    "dependencies": [
+      "_Z5Sleepi"
+    ]
+  },
+  {
+    "addr": "0x15d99c",
+    "name": "CCanRenaul::QueryInfo",
+    "symbols": [
+      "_ZN10CCanRenaul9QueryInfoEv"
+    ],
+    "source": "abi/query_aux.cpp",
+    "return": "unsigned int",
+    "types": [
+      "void*"
+    ],
+    "output": "evidence/typed-query-aux/15d99c.c",
+    "output_sha256": "92f7534ed1fbe6903864bd39610a3c9403bb91854aef855860526cfd471e09fb",
+    "assertions": "evidence/typed-query-aux/15d99c.assertions",
+    "assertions_sha256": "d7a20f61d776f8aa91775d1bd5532a5d50f9086922472374ba8da92aea79431c",
+    "json_evidence": "evidence/typed-query-aux-json/15d99c.json",
+    "json_evidence_sha256": "ea8febc786092969283afe6541662e1f2c859a24a3d19e8be0bc0f7fabe9ef8d",
+    "evidence": "evidence/query-aux.asm",
+    "assembly_corrections": [
+      "The success path returns the direct Query callee R0 unchanged; assert its unsigned return instead of losing the value through a void prototype."
+    ],
+    "dependencies": [
+      "_Z12GetTickCountv",
+      "_ZN10CCanRenaul5QueryEii"
+    ]
+  },
+  {
+    "addr": "0x160bd0",
+    "name": "CCanGolfBaseXp::QueryService",
+    "symbols": [
+      "_ZN14CCanGolfBaseXp12QueryServiceEv"
+    ],
+    "source": "abi/query_aux.cpp",
+    "return": "void",
+    "types": [
+      "void*"
+    ],
+    "output": "evidence/typed-query-aux/160bd0.c",
+    "output_sha256": "a2480250eb6ab69c3967de34d7b34b0ecd70b3c361359742ea95ab1d59e9dcc2",
+    "assertions": "evidence/typed-query-aux/160bd0.assertions",
+    "assertions_sha256": "eb30ccc968a3f1758aa6761ffc26bf527f978360d408849937492c6d2c70a77b",
+    "json_evidence": "evidence/typed-query-aux-json/160bd0.json",
+    "json_evidence_sha256": "8a12fddd0f3a4bfb9c6f5d7b4333c2e23849396eb100e783e38594a86084d76e",
+    "evidence": "evidence/query-aux.asm",
+    "assembly_corrections": [],
+    "dependencies": [
+      "_Z5Sleepi",
+      "_ZN14CCanGolfBaseXp9QueryDataEhh"
+    ]
+  },
+  {
+    "addr": "0x160c56",
+    "name": "CCanGolfBaseXp::QueryConvConsumers",
+    "symbols": [
+      "_ZN14CCanGolfBaseXp18QueryConvConsumersEv"
+    ],
+    "source": "abi/query_aux.cpp",
+    "return": "void",
+    "types": [
+      "void*"
+    ],
+    "output": "evidence/typed-query-aux/160c56.c",
+    "output_sha256": "e373b58e9e17e088f3784c2c7a5bd362d55d9103dbbf1fc536b093fa97f70b08",
+    "assertions": "evidence/typed-query-aux/160c56.assertions",
+    "assertions_sha256": "e9d5c24bba0e00330d428017a214d6218defedf1ad81952637264659fd330959",
+    "json_evidence": "evidence/typed-query-aux-json/160c56.json",
+    "json_evidence_sha256": "79d1ae72426630750a492437cdd73837b46600746ae33adc3d0c042213381bf2",
+    "evidence": "evidence/query-aux.asm",
+    "assembly_corrections": [],
+    "dependencies": [
+      "_Z5Sleepi",
+      "_ZN14CCanGolfBaseXp9QueryDataEhh"
+    ]
+  },
+  {
+    "addr": "0x160c8c",
+    "name": "CCanGolfBaseXp::QueryVehicleStatus",
+    "symbols": [
+      "_ZN14CCanGolfBaseXp18QueryVehicleStatusEv"
+    ],
+    "source": "abi/query_aux.cpp",
+    "return": "void",
+    "types": [
+      "void*"
+    ],
+    "output": "evidence/typed-query-aux/160c8c.c",
+    "output_sha256": "da6319f537e7eca466c293912ee940911be2a6c14bc72fbe7b4cc5070e00e241",
+    "assertions": "evidence/typed-query-aux/160c8c.assertions",
+    "assertions_sha256": "d16af97cceda21673972ec064dbf8d52c2bc3786230797123eb036750d5b535d",
+    "json_evidence": "evidence/typed-query-aux-json/160c8c.json",
+    "json_evidence_sha256": "dd50bd7dc523efc10558745e3b7dedae3db669c21f623cba50c36503a8607b80",
+    "evidence": "evidence/query-aux.asm",
+    "assembly_corrections": [],
+    "dependencies": [
+      "_Z5Sleepi",
+      "_ZN14CCanGolfBaseXp9QueryDataEhh"
+    ]
+  },
+  {
+    "addr": "0x160cbc",
+    "name": "CCanGolfBaseXp::QuerySetInfo",
+    "symbols": [
+      "_ZN14CCanGolfBaseXp12QuerySetInfoEh"
+    ],
+    "source": "abi/query_aux.cpp",
+    "return": "void",
+    "types": [
+      "void*",
+      "unsigned char"
+    ],
+    "output": "evidence/typed-query-aux/160cbc.c",
+    "output_sha256": "42d29445e10522c5f79920876f81a458c8b3957b4cf58f3a56452477416c783d",
+    "assertions": "evidence/typed-query-aux/160cbc.assertions",
+    "assertions_sha256": "59b8e8841f79c6387ee3baab79400f9a3478685007f3a461044571c5919b9635",
+    "json_evidence": "evidence/typed-query-aux-json/160cbc.json",
+    "json_evidence_sha256": "205809c91cd270eacabe870b7e08a088ff11a76d6a157ec0c54859749968e098",
+    "evidence": "evidence/query-aux.asm",
+    "assembly_corrections": [],
+    "dependencies": [
+      "_ZN14CCanGolfBaseXp9QueryDataEhh"
+    ]
+  },
+  {
+    "addr": "0x160d42",
+    "name": "CCanGolfBaseXp::QueryLang",
+    "symbols": [
+      "_ZN14CCanGolfBaseXp9QueryLangEv"
+    ],
+    "source": "abi/query_aux.cpp",
+    "return": "void",
+    "types": [
+      "void*"
+    ],
+    "output": "evidence/typed-query-aux/160d42.c",
+    "output_sha256": "bdb67d5293f0616721929348f8eabf9ad3ca1c3ebee6f91672c52a9b4b6aad83",
+    "assertions": "evidence/typed-query-aux/160d42.assertions",
+    "assertions_sha256": "8376c37062a2fa942db2bbca9ad614f26e466f571b29a9022713fb2c0d24eefa",
+    "json_evidence": "evidence/typed-query-aux-json/160d42.json",
+    "json_evidence_sha256": "b5501e3342e49374849e1148ed304af24702fb4152e1fe72e8bd04fe4f6bf33d",
+    "evidence": "evidence/query-aux.asm",
+    "assembly_corrections": [],
+    "dependencies": [
+      "_ZN14CCanGolfBaseXp9QueryDataEhh"
+    ]
+  },
+  {
+    "addr": "0x160d50",
+    "name": "CCanGolfBaseXp::QueryDrivingData",
+    "symbols": [
+      "_ZN14CCanGolfBaseXp16QueryDrivingDataEh"
+    ],
+    "source": "abi/query_aux.cpp",
+    "return": "void",
+    "types": [
+      "void*",
+      "unsigned char"
+    ],
+    "output": "evidence/typed-query-aux/160d50.c",
+    "output_sha256": "9c3ef1c8519fb8ee67ba2579921a596569bcdeedfd57ee2e32b4e89d4320c5e8",
+    "assertions": "evidence/typed-query-aux/160d50.assertions",
+    "assertions_sha256": "6fd5372b5d697bb77939cda0905067513dfe3224ac73dd61e2c1cef4db32983d",
+    "json_evidence": "evidence/typed-query-aux-json/160d50.json",
+    "json_evidence_sha256": "1203de0d15c8d6e8ecd6a9c5b3e94f8ccdf5ad7472c465a9b5c5f7f6265b4aa1",
+    "evidence": "evidence/query-aux.asm",
+    "assembly_corrections": [],
+    "dependencies": [
+      "_Z5Sleepi",
+      "_ZN14CCanGolfBaseXp9QueryDataEhh"
+    ]
+  },
+  {
+    "addr": "0x163b1c",
+    "name": "CCanPSARzc::QueryCheck",
+    "symbols": [
+      "_ZN10CCanPSARzc10QueryCheckEv"
+    ],
+    "source": "abi/query_aux.cpp",
+    "return": "void",
+    "types": [
+      "void*"
+    ],
+    "output": "evidence/typed-query-aux/163b1c.c",
+    "output_sha256": "32bd0f4ebf044bd4d01b7d4a979068b7297c14dfeee2bffa037bb11ccc12bde1",
+    "assertions": "evidence/typed-query-aux/163b1c.assertions",
+    "assertions_sha256": "d6d4e5c8cf3447e4ee6e465c054f7122ce060f9b3f9246b97847eacefe97a47f",
+    "json_evidence": "evidence/typed-query-aux-json/163b1c.json",
+    "json_evidence_sha256": "4b79ac48e047ed9d66f285f769fc1781d83a1ac1af5576e1a25c415f1c47d946",
+    "evidence": "evidence/query-aux.asm",
+    "assembly_corrections": [],
+    "dependencies": [
+      "_ZN10CCanPSARzc5QueryEhh"
+    ]
+  },
+  {
+    "addr": "0x16bdf6",
+    "name": "CCanBC_ZMYT::DealDevQuery",
+    "symbols": [
+      "_ZN11CCanBC_ZMYT12DealDevQueryEPh"
+    ],
+    "source": "abi/query_aux.cpp",
+    "return": "void",
+    "types": [
+      "void*",
+      "unsigned char*"
+    ],
+    "output": "evidence/typed-query-aux/16bdf6.c",
+    "output_sha256": "3e4ac738b547074a7f72a767cda58e79267deea3ee276ec5b5f823e171d19fd5",
+    "assertions": "evidence/typed-query-aux/16bdf6.assertions",
+    "assertions_sha256": "192d8da6f8d8f21c636f76083ce4e57bd96fc676138ed518744160346bc96587",
+    "json_evidence": "evidence/typed-query-aux-json/16bdf6.json",
+    "json_evidence_sha256": "34b9b71d14040a0037c4be9c4f2fe20ded0034262807710149e8ee20481ab8d2",
+    "evidence": "evidence/query-aux.asm",
+    "assembly_corrections": [],
+    "dependencies": [
+      "_Z10Can_SoSynci"
+    ]
+  },
+  {
+    "addr": "0x16c04c",
+    "name": "CCanBC_ZMYT::SyncQuery",
+    "symbols": [
+      "_ZN11CCanBC_ZMYT9SyncQueryEv"
+    ],
+    "source": "abi/query_aux.cpp",
+    "return": "void",
+    "types": [
+      "void*"
+    ],
+    "output": "evidence/typed-query-aux/16c04c.c",
+    "output_sha256": "0cc8dc6dccc6dcc9bac45e890e4c818c333429f354cc88cd50b9e109547c586a",
+    "assertions": "evidence/typed-query-aux/16c04c.assertions",
+    "assertions_sha256": "a4767528c7c2b7ab82ac6f678a1e560280f47a5a0425ddafd26928b0ffc79fbb",
+    "json_evidence": "evidence/typed-query-aux-json/16c04c.json",
+    "json_evidence_sha256": "7f1b8549109e9a12b7d2c9139de121ba7550614d4ceb1f7003ed387df2da7151",
+    "evidence": "evidence/query-aux.asm",
+    "assembly_corrections": [],
+    "dependencies": [
+      "_Z12GetTickCountv",
+      "_ZN11CCanBC_ZMYT5QueryEh"
+    ]
+  },
+  {
+    "addr": "0x17a458",
+    "name": "CCanAudi_ZMYT::SyncQuery",
+    "symbols": [
+      "_ZN13CCanAudi_ZMYT9SyncQueryEv"
+    ],
+    "source": "abi/query_aux.cpp",
+    "return": "void",
+    "types": [
+      "void*"
+    ],
+    "output": "evidence/typed-query-aux/17a458.c",
+    "output_sha256": "d315e2a78d1c1ae2d783c91b806fb70cdb9a6f2432ef25d3db31d5cb7dbe1d83",
+    "assertions": "evidence/typed-query-aux/17a458.assertions",
+    "assertions_sha256": "c01b745cc14e0021e0bda89daa27e83ca3fbdf01a97c33290f7560b0e1eba402",
+    "json_evidence": "evidence/typed-query-aux-json/17a458.json",
+    "json_evidence_sha256": "5b44a75c513d06739256a83a51a2acc20e02d3446572c67934633c2409380d33",
+    "evidence": "evidence/query-aux.asm",
+    "assembly_corrections": [],
+    "dependencies": [
+      "_Z12GetTickCountv",
+      "_ZN13CCanAudi_ZMYT5QueryEh"
+    ]
+  },
+  {
+    "addr": "0x17f45e",
+    "name": "CCanFordWc::SyncQuery",
+    "symbols": [
+      "_ZN10CCanFordWc9SyncQueryEhhh"
+    ],
+    "source": "abi/query_aux.cpp",
+    "return": "void",
+    "types": [
+      "void*",
+      "unsigned char",
+      "unsigned char",
+      "unsigned char"
+    ],
+    "output": "evidence/typed-query-aux/17f45e.c",
+    "output_sha256": "92fb7d808eafd4ed74819b4ec010fa07e5831b8651e297deadd09496a8fdbed6",
+    "assertions": "evidence/typed-query-aux/17f45e.assertions",
+    "assertions_sha256": "9c82a9d16d2d5d5515ecafcb37f8679277cefc672ac854361c04b2bf470fc495",
+    "json_evidence": "evidence/typed-query-aux-json/17f45e.json",
+    "json_evidence_sha256": "7d721609eaa06abe1c850908ded21655bf7379be7b562723b3c02dc68d269806",
+    "evidence": "evidence/query-aux.asm",
+    "assembly_corrections": [],
+    "dependencies": []
+  },
+  {
+    "addr": "0x18a16a",
+    "name": "CCanBMW_ZMYT::SyncQuery",
+    "symbols": [
+      "_ZN12CCanBMW_ZMYT9SyncQueryEv"
+    ],
+    "source": "abi/query_aux.cpp",
+    "return": "void",
+    "types": [
+      "void*"
+    ],
+    "output": "evidence/typed-query-aux/18a16a.c",
+    "output_sha256": "573ca70e8f99937c46425a3f8b778d5b43acbf6712516037d3c74ede272a046f",
+    "assertions": "evidence/typed-query-aux/18a16a.assertions",
+    "assertions_sha256": "05cbf254af887bf8b780b4985d264397c461429a7ff7019c1a028ab1e37b931d",
+    "json_evidence": "evidence/typed-query-aux-json/18a16a.json",
+    "json_evidence_sha256": "d4da14ee0dc3a94511d231a97bb5cd2ec200401de36f7723e2aa1153400a3305",
+    "evidence": "evidence/query-aux.asm",
+    "assembly_corrections": [
+      "Use int8_t for recovered signed-byte arithmetic/branches (LDRSB/SXTB); byte stores retain the same low eight bits."
+    ],
+    "dependencies": [
+      "_Z12GetTickCountv",
+      "_ZN12CCanBMW_ZMYT5QueryEh",
+      "_ZN12CCanBMW_ZMYT7HostSetEhhhh",
+      "_ZNK4CCan13GetCanSubTypeEv"
+    ]
+  },
+  {
+    "addr": "0x190a14",
+    "name": "CCanFordMondeo2013Wc::QueryCarInfo",
+    "symbols": [
+      "_ZN20CCanFordMondeo2013Wc12QueryCarInfoEv"
+    ],
+    "source": "abi/query_aux.cpp",
+    "return": "unsigned int",
+    "types": [
+      "void*"
+    ],
+    "output": "evidence/typed-query-aux/190a14.c",
+    "output_sha256": "fc49d4fe62e4d44267aa1b1c47ded668a976fc81cd4bded9024124b61ac620ec",
+    "assertions": "evidence/typed-query-aux/190a14.assertions",
+    "assertions_sha256": "4938f7c7c029fe30858d18e446d5fc6a36d90be4c589f66de9a8254770c36b71",
+    "json_evidence": "evidence/typed-query-aux-json/190a14.json",
+    "json_evidence_sha256": "6e2115ef1c6596d80436dc01543648f408245a24a29bbb1a0063a829cbd298d2",
+    "evidence": "evidence/query-aux.asm",
+    "assembly_corrections": [
+      "The success path returns the direct Query callee R0 unchanged; assert its unsigned return instead of losing the value through a void prototype."
+    ],
+    "dependencies": [
+      "_Z12GetTickCountv",
+      "_ZN20CCanFordMondeo2013Wc5QueryEhh"
+    ]
+  },
+  {
+    "addr": "0x1942b2",
+    "name": "CCanNissanRzc::SendQuery",
+    "symbols": [
+      "_ZN13CCanNissanRzc9SendQueryEv"
+    ],
+    "source": "abi/query_aux.cpp",
+    "return": "void",
+    "types": [
+      "void*"
+    ],
+    "output": "evidence/typed-query-aux/1942b2.c",
+    "output_sha256": "fbefab8e308e936e63532820eb69db0a43168ec5d50c3aea0389eb4e85a6745a",
+    "assertions": "evidence/typed-query-aux/1942b2.assertions",
+    "assertions_sha256": "a8b0f84d0263502f17c390fdf90ac4057bb8f95ca701b64f67d5a74ccfb1f2b2",
+    "json_evidence": "evidence/typed-query-aux-json/1942b2.json",
+    "json_evidence_sha256": "e0a11e3b33b6b1359bce713b3f7ecdf5dc7427f7c772f3717976ebdea6e865cd",
+    "evidence": "evidence/query-aux.asm",
+    "assembly_corrections": [],
+    "dependencies": [
+      "_Z12GetTickCountv",
+      "_ZN13CCanNissanRzc5QueryEhh"
+    ]
+  },
+  {
+    "addr": "0x1b50be",
+    "name": "CCanLexusH_ZMYT::SyncQuery",
+    "symbols": [
+      "_ZN15CCanLexusH_ZMYT9SyncQueryEv"
+    ],
+    "source": "abi/query_aux.cpp",
+    "return": "void",
+    "types": [
+      "void*"
+    ],
+    "output": "evidence/typed-query-aux/1b50be.c",
+    "output_sha256": "7c6f4acade3cc1f15bb8d87370aa1878b4ab3e179319f1cf4743c1b6cdda3531",
+    "assertions": "evidence/typed-query-aux/1b50be.assertions",
+    "assertions_sha256": "8eee51afef0ad9f323ffdca109f6eaeb43acb5908bb9e9f9c7b595483b042055",
+    "json_evidence": "evidence/typed-query-aux-json/1b50be.json",
+    "json_evidence_sha256": "79d6aa99593515f7a4b52c94fb72e909a622bf3881bfd5b4f87d9d6586242839",
+    "evidence": "evidence/query-aux.asm",
+    "assembly_corrections": [],
+    "dependencies": [
+      "_Z12GetTickCountv",
+      "_ZN15CCanLexusH_ZMYT5QueryEh"
+    ]
+  },
+  {
+    "addr": "0x1c182c",
+    "name": "CCanAudiWithCdXbs::SyncQuery",
+    "symbols": [
+      "_ZN17CCanAudiWithCdXbs9SyncQueryEv"
+    ],
+    "source": "abi/query_aux.cpp",
+    "return": "void",
+    "types": [
+      "void*"
+    ],
+    "output": "evidence/typed-query-aux/1c182c.c",
+    "output_sha256": "107a90e918d7356b09b84ce5d6947b87f510d5b5e53912b6cde886e0e1c40959",
+    "assertions": "evidence/typed-query-aux/1c182c.assertions",
+    "assertions_sha256": "461c13c1a8b6b812d8521c43893d384296ad80bb25c8caba74b83009e2dfed1a",
+    "json_evidence": "evidence/typed-query-aux-json/1c182c.json",
+    "json_evidence_sha256": "b151dc8442b69badcb081f19da273dd7c04161b2e9d27da5a697c3cac91d013b",
+    "evidence": "evidence/query-aux.asm",
+    "assembly_corrections": [],
+    "dependencies": [
+      "_Z12GetTickCountv",
+      "_ZN17CCanAudiWithCdXbs5QueryEh"
+    ]
+  },
+  {
+    "addr": "0x1e111c",
+    "name": "CCanHondaAccord9Dj::QueryData",
+    "symbols": [
+      "_ZN18CCanHondaAccord9Dj9QueryDataEh"
+    ],
+    "source": "abi/query_aux.cpp",
+    "return": "void",
+    "types": [
+      "void*",
+      "unsigned char"
+    ],
+    "output": "evidence/typed-query-aux/1e111c.c",
+    "output_sha256": "79ebabdd4c7f95b3edbd791a674851df46085fa71ca4d0fe8ce3360f5ec47f05",
+    "assertions": "evidence/typed-query-aux/1e111c.assertions",
+    "assertions_sha256": "f76b3a644ce894aba2abb88297f61886afc16afd4c80a0f7bc793088b0049bf4",
+    "json_evidence": "evidence/typed-query-aux-json/1e111c.json",
+    "json_evidence_sha256": "d947b2aa6dcb6a7e3ed360417f956d37d47185695b3cde9c7972d041516ae89c",
+    "evidence": "evidence/query-aux.asm",
+    "assembly_corrections": [
+      "Recreate contiguous scratch storage using the original stack offsets; preserve adjacent bytes during copies."
+    ],
+    "dependencies": []
+  },
+  {
+    "addr": "0x1e21e8",
+    "name": "CCanToyotaAlphaTy::QueryVer",
+    "symbols": [
+      "_ZN17CCanToyotaAlphaTy8QueryVerEv"
+    ],
+    "source": "abi/query_aux.cpp",
+    "return": "void",
+    "types": [
+      "void*"
+    ],
+    "output": "evidence/typed-query-aux/1e21e8.c",
+    "output_sha256": "1290d04daf327e8eeaa78622765613859bd754f7ac6f9e3e3f7267bf3019bab6",
+    "assertions": "evidence/typed-query-aux/1e21e8.assertions",
+    "assertions_sha256": "25fb8780d3f86c11c8eddbd878a33430f7d03d208bc15ef7970a03916d35749d",
+    "json_evidence": "evidence/typed-query-aux-json/1e21e8.json",
+    "json_evidence_sha256": "e4eb4aaf7ac2fbece23f92ae9c5d56366aa9045e3be78fd3d1545face0d3d984",
+    "evidence": "evidence/query-aux.asm",
+    "assembly_corrections": [],
+    "dependencies": [
+      "_Z12GetTickCountv",
+      "_ZN17CCanToyotaAlphaTy5QueryEh"
+    ]
+  },
+  {
+    "addr": "0x1e2216",
+    "name": "CCanToyotaAlphaTy::QueryOutTemp",
+    "symbols": [
+      "_ZN17CCanToyotaAlphaTy12QueryOutTempEv"
+    ],
+    "source": "abi/query_aux.cpp",
+    "return": "void",
+    "types": [
+      "void*"
+    ],
+    "output": "evidence/typed-query-aux/1e2216.c",
+    "output_sha256": "e74c095c28a53cba2e466a8f938aa7016fb80ccbf128b8fdfddecf1da56285cd",
+    "assertions": "evidence/typed-query-aux/1e2216.assertions",
+    "assertions_sha256": "b8fac6d83218509eaeddf943dc9585daee41e2ec6cff5c9e38603b2e95cd0f3d",
+    "json_evidence": "evidence/typed-query-aux-json/1e2216.json",
+    "json_evidence_sha256": "f345b5f6d02755a9edc5ad7b4d17692fdd1f2e4f8e693d6c4dc896ee16364402",
+    "evidence": "evidence/query-aux.asm",
+    "assembly_corrections": [],
+    "dependencies": [
+      "_Z12GetTickCountv",
+      "_ZN17CCanToyotaAlphaTy5QueryEh"
+    ]
+  },
+  {
+    "addr": "0x1e581c",
+    "name": "CCanBenzVitoMrw::QueryVer",
+    "symbols": [
+      "_ZN15CCanBenzVitoMrw8QueryVerEv"
+    ],
+    "source": "abi/query_aux.cpp",
+    "return": "void",
+    "types": [
+      "void*"
+    ],
+    "output": "evidence/typed-query-aux/1e581c.c",
+    "output_sha256": "a6be160a9ad7bbf0e62667bc479a0b3f78803de503df7c822aabfdc3339e738b",
+    "assertions": "evidence/typed-query-aux/1e581c.assertions",
+    "assertions_sha256": "f66d00024bc3eec674acc9c2c9a3c3dee063d51e7f3b20f68aa16dd77b0d3b67",
+    "json_evidence": "evidence/typed-query-aux-json/1e581c.json",
+    "json_evidence_sha256": "2568b579d11baa81101bf2c5662bb036f8f056107f31c4a61925b90fe56eb1e4",
+    "evidence": "evidence/query-aux.asm",
+    "assembly_corrections": [],
+    "dependencies": [
+      "_Z12GetTickCountv",
+      "_ZN15CCanBenzVitoMrw5QueryEh"
+    ]
+  },
+  {
+    "addr": "0x1e5f5e",
+    "name": "CCanToyotaMrw::QueryVer",
+    "symbols": [
+      "_ZN13CCanToyotaMrw8QueryVerEv"
+    ],
+    "source": "abi/query_aux.cpp",
+    "return": "void",
+    "types": [
+      "void*"
+    ],
+    "output": "evidence/typed-query-aux/1e5f5e.c",
+    "output_sha256": "32448e10fdced09f480eed6c1d8f13b2a65142f137204628c19416b8547afa13",
+    "assertions": "evidence/typed-query-aux/1e5f5e.assertions",
+    "assertions_sha256": "4c8ff5330a99ea268f9b94d3e13e4f2488cd18603a2292907c67a7a3b2a8f86d",
+    "json_evidence": "evidence/typed-query-aux-json/1e5f5e.json",
+    "json_evidence_sha256": "a7c628c184ec2ddfc48b6da824e62433acf6c4eed4210e16bb660b05b787c4a8",
+    "evidence": "evidence/query-aux.asm",
+    "assembly_corrections": [],
+    "dependencies": [
+      "_Z12GetTickCountv",
+      "_ZN13CCanToyotaMrw5QueryEh"
+    ]
+  },
+  {
+    "addr": "0x1e6654",
+    "name": "CCanBenzSpinterMrw::QueryVer",
+    "symbols": [
+      "_ZN18CCanBenzSpinterMrw8QueryVerEv"
+    ],
+    "source": "abi/query_aux.cpp",
+    "return": "void",
+    "types": [
+      "void*"
+    ],
+    "output": "evidence/typed-query-aux/1e6654.c",
+    "output_sha256": "0fd65ddba1f02d46b91b1b2724a25a168c0ccb9770f91b2e0ea38487ea6a54aa",
+    "assertions": "evidence/typed-query-aux/1e6654.assertions",
+    "assertions_sha256": "bee36bd9661eb5c1b433f18c0c933bbb6c6b5b7a1fa194254c872b92bd4b753a",
+    "json_evidence": "evidence/typed-query-aux-json/1e6654.json",
+    "json_evidence_sha256": "ed8e7f09c3ebb421cd73b04a9bc7464bd266330e2e9edd99654fc5a48a2f553b",
+    "evidence": "evidence/query-aux.asm",
+    "assembly_corrections": [],
+    "dependencies": [
+      "_Z12GetTickCountv",
+      "_ZN18CCanBenzSpinterMrw5QueryEh"
+    ]
+  },
+  {
+    "addr": "0x1e9960",
+    "name": "CCanPorscheMrw::QueryVer",
+    "symbols": [
+      "_ZN14CCanPorscheMrw8QueryVerEv"
+    ],
+    "source": "abi/query_aux.cpp",
+    "return": "void",
+    "types": [
+      "void*"
+    ],
+    "output": "evidence/typed-query-aux/1e9960.c",
+    "output_sha256": "8801e5cc18f7f434fe9d86cc08c0de528432654750f285d73459c45060759a28",
+    "assertions": "evidence/typed-query-aux/1e9960.assertions",
+    "assertions_sha256": "7a78a5566b22e4356f3340ed74a209ae758ee8b5f4de6455482d75601c0c8374",
+    "json_evidence": "evidence/typed-query-aux-json/1e9960.json",
+    "json_evidence_sha256": "3565e596890bc5fb590cf25c4088293e949c2369b6c0537b2b8299855299038e",
+    "evidence": "evidence/query-aux.asm",
+    "assembly_corrections": [],
+    "dependencies": [
+      "_Z12GetTickCountv",
+      "_ZN14CCanPorscheMrw5QueryEh"
+    ]
+  },
+  {
+    "addr": "0x1e998e",
+    "name": "CCanPorscheMrw::QueryOutTemp",
+    "symbols": [
+      "_ZN14CCanPorscheMrw12QueryOutTempEv"
+    ],
+    "source": "abi/query_aux.cpp",
+    "return": "void",
+    "types": [
+      "void*"
+    ],
+    "output": "evidence/typed-query-aux/1e998e.c",
+    "output_sha256": "2a4174eac5092dd62dd7ab620f083f0cdc7fc17d731261ce1fbd708cd3b5355c",
+    "assertions": "evidence/typed-query-aux/1e998e.assertions",
+    "assertions_sha256": "70bb21157113d06ebaa32de1446e42e9145777ad28cf05699f6c38be9e944889",
+    "json_evidence": "evidence/typed-query-aux-json/1e998e.json",
+    "json_evidence_sha256": "bb734cb3239aa3162eab351519f3fa9b78fa1e1a6c21b973c7c36dd038a6c61d",
+    "evidence": "evidence/query-aux.asm",
+    "assembly_corrections": [],
+    "dependencies": [
+      "_Z12GetTickCountv",
+      "_ZN14CCanPorscheMrw5QueryEh"
+    ]
+  },
+  {
+    "addr": "0x1ebc60",
+    "name": "CCanNissanPatrolMrw::QueryVer",
+    "symbols": [
+      "_ZN19CCanNissanPatrolMrw8QueryVerEv"
+    ],
+    "source": "abi/query_aux.cpp",
+    "return": "void",
+    "types": [
+      "void*"
+    ],
+    "output": "evidence/typed-query-aux/1ebc60.c",
+    "output_sha256": "99b42745ae76d6dd99783659dd463500d0a1897e85afdc92e195f2355d502c7f",
+    "assertions": "evidence/typed-query-aux/1ebc60.assertions",
+    "assertions_sha256": "04ec937f267aecd717e6ed40e6fdeae0693976a72443cf34dbae96e52f51984f",
+    "json_evidence": "evidence/typed-query-aux-json/1ebc60.json",
+    "json_evidence_sha256": "8a1d88f0141b46f0e3060f42c1fc8bedc33cee5490e6a2cb4156a810eb8d413f",
+    "evidence": "evidence/query-aux.asm",
+    "assembly_corrections": [],
+    "dependencies": [
+      "_Z12GetTickCountv",
+      "_ZN19CCanNissanPatrolMrw5QueryEh"
+    ]
+  },
+  {
+    "addr": "0x1edd9e",
+    "name": "CCan_BaicQd_Fl::DealQuery",
+    "symbols": [
+      "_ZN14CCan_BaicQd_Fl9DealQueryEv"
+    ],
+    "source": "abi/query_aux.cpp",
+    "return": "void",
+    "types": [
+      "void*"
+    ],
+    "output": "evidence/typed-query-aux/1edd9e.c",
+    "output_sha256": "78fcb2f5e8497e058f77c3f8079820b297a1a294b07b8c1481f115b3ce8a3a13",
+    "assertions": "evidence/typed-query-aux/1edd9e.assertions",
+    "assertions_sha256": "d1edecc9bcff758f99c232804f3d86cb96eb889bcdefa77758f7a272535d66f9",
+    "json_evidence": "evidence/typed-query-aux-json/1edd9e.json",
+    "json_evidence_sha256": "134b3cff2b4bf0ad3c2d4db6e50de5bc38d591056fa1c00a898505d154d3b3f8",
+    "evidence": "evidence/query-aux.asm",
+    "assembly_corrections": [],
+    "dependencies": [
+      "_ZN14CCan_BaicQd_Fl5QueryEh"
+    ]
+  }
+]

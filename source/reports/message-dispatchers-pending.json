@@ -1,0 +1,17 @@
+[
+  {
+    "addr": "0x13c6ea",
+    "name": "CCan_Jiangling::HandleCanCmd",
+    "reason": "R0 is propagated from decoder calls or self; resolve the decoder return contracts before translating (evidence/message-dispatcher-return-contracts.asm)"
+  },
+  {
+    "addr": "0x1a5094",
+    "name": "CCanSitechDevCw::HandleCanCmd",
+    "reason": "R0 is propagated from decoder calls or self; resolve the decoder return contracts before translating (evidence/message-dispatcher-return-contracts.asm)"
+  },
+  {
+    "addr": "0x1a5ace",
+    "name": "CCanFordMondeoXfy::HandleCanCmd",
+    "reason": "R0 is propagated from decoder calls or self; resolve the decoder return contracts before translating (evidence/message-dispatcher-return-contracts.asm)"
+  }
+]

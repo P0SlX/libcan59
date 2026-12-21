@@ -1,0 +1,98 @@
+[
+  {
+    "index": "1139",
+    "table_vma": "0x256568",
+    "name": "NissanRzcAirKey",
+    "signature": "(IIIIII)V",
+    "pointer": "0xf9729",
+    "addr": "0xf9728",
+    "thumb": "True",
+    "symbols": [
+      "NissanRzcAirKey"
+    ],
+    "arguments": [
+      {
+        "type": "int",
+        "jni_type": "jint",
+        "name": "arg0",
+        "signature": "I"
+      },
+      {
+        "type": "int",
+        "jni_type": "jint",
+        "name": "arg1",
+        "signature": "I"
+      },
+      {
+        "type": "int",
+        "jni_type": "jint",
+        "name": "arg2",
+        "signature": "I"
+      },
+      {
+        "type": "int",
+        "jni_type": "jint",
+        "name": "arg3",
+        "signature": "I"
+      },
+      {
+        "type": "int",
+        "jni_type": "jint",
+        "name": "arg4",
+        "signature": "I"
+      },
+      {
+        "type": "int",
+        "jni_type": "jint",
+        "name": "arg5",
+        "signature": "I"
+      }
+    ],
+    "caches": [
+      "0x25b0cc"
+    ],
+    "return": "void",
+    "source": "abi/nissan_rzc_jni.cpp",
+    "returncode": 0,
+    "error": null,
+    "output": "evidence/typed-nissan-rzc-jni/f9728.c",
+    "assertions": "evidence/typed-nissan-rzc-jni/batch.assertions",
+    "assertions_sha256": "2d6cfae6a3c99b328ced004b5c6992aa09d197acbe9cbcd4991a5b35f125386b",
+    "output_sha256": "62e98148730fa64f28d4a0bc3c1a1fba190a380978f38a4a54e52e79aa1bf695",
+    "json_output": "evidence/typed-nissan-rzc-jni/batch.json",
+    "json_sha256": "bda17743358c8b40656441996deed346d0ed3b59e1f118c24180e24e80c361fb"
+  },
+  {
+    "index": "2074",
+    "table_vma": "0x25913c",
+    "name": "NissanRzcGetMeterInfo",
+    "signature": "(Lcom/lgb/canmodule/CanDataInfo$NissanRzcMeterInfo;)V",
+    "pointer": "0x11ae39",
+    "addr": "0x11ae38",
+    "thumb": "True",
+    "symbols": [
+      "NissanRzcGetMeterInfo"
+    ],
+    "arguments": [
+      {
+        "type": "void*",
+        "jni_type": "jobject",
+        "name": "arg0",
+        "signature": "Lcom/lgb/canmodule/CanDataInfo$NissanRzcMeterInfo;"
+      }
+    ],
+    "caches": [
+      "0x25b0cc"
+    ],
+    "return": "void",
+    "source": "abi/nissan_rzc_jni.cpp",
+    "returncode": 0,
+    "error": null,
+    "output": "evidence/typed-nissan-rzc-jni/11ae38.c",
+    "assertions": "evidence/typed-nissan-rzc-jni/batch.assertions",
+    "assertions_sha256": "2d6cfae6a3c99b328ced004b5c6992aa09d197acbe9cbcd4991a5b35f125386b",
+    "output_sha256": "f5264ced519bbe308dc61ca404c766094acd0f907911b1dff7c8814525f54d11",
+    "json_output": "evidence/typed-nissan-rzc-jni/batch.json",
+    "json_sha256": "bda17743358c8b40656441996deed346d0ed3b59e1f118c24180e24e80c361fb"
+  }
+]

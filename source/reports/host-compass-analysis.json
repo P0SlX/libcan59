@@ -1,0 +1,748 @@
+{
+  "phase": "reconstructed-and-differentially-tested",
+  "functions": 67,
+  "errors": 0,
+  "signatures": {
+    "void*": 67
+  },
+  "globals": {
+    "dat_252818": [
+      "0xca198",
+      "0x11fd98",
+      "0x122cac",
+      "0x12e99c",
+      "0x12ed6c",
+      "0x133258",
+      "0x13732c",
+      "0x142d3c",
+      "0x147ee0",
+      "0x15aa18",
+      "0x161620",
+      "0x165750",
+      "0x167e48",
+      "0x16e684",
+      "0x16f768",
+      "0x18128c",
+      "0x182540",
+      "0x1846f0",
+      "0x1862d8",
+      "0x186bc0",
+      "0x188c74",
+      "0x18e130",
+      "0x1997e4",
+      "0x19b174",
+      "0x19e388",
+      "0x1a1ad8",
+      "0x1a2b6c",
+      "0x1a4184",
+      "0x1b885c",
+      "0x1bd91c",
+      "0x1c1e78",
+      "0x1c5a9c",
+      "0x1cc3e8",
+      "0x1d3d90",
+      "0x1d9ae0",
+      "0x1df0f4",
+      "0x1df400",
+      "0x1e17a0",
+      "0x1e8598",
+      "0x1f2d20"
+    ],
+    "dat_25b9f8": [
+      "0x11d454"
+    ],
+    "dat_25b9fa": [
+      "0x11d454"
+    ],
+    "dat_25b9f4": [
+      "0x11d454"
+    ],
+    "dat_25ba09": [
+      "0x11d454"
+    ],
+    "dat_25ba0b": [
+      "0x11d454"
+    ],
+    "dat_25b9f9": [
+      "0x11d454"
+    ],
+    "dat_25bcd4": [
+      "0x160314"
+    ],
+    "dat_25bce9": [
+      "0x160314"
+    ],
+    "dat_25bcd8": [
+      "0x160314"
+    ],
+    "dat_25bceb": [
+      "0x160314"
+    ],
+    "dat_25bcda": [
+      "0x160314"
+    ],
+    "dat_25bcd9": [
+      "0x160314"
+    ],
+    "dat_25bd38": [
+      "0x16e684"
+    ],
+    "dat_242c50": [
+      "0x16f768"
+    ],
+    "dat_25bd4c": [
+      "0x16f768"
+    ],
+    "dat_25bdf8": [
+      "0x1846f0"
+    ],
+    "dat_2439dc": [
+      "0x1846f0"
+    ],
+    "dat_25be08": [
+      "0x1862d8"
+    ],
+    "dat_243a90": [
+      "0x1862d8"
+    ],
+    "dat_243c5c": [
+      "0x186bc0"
+    ],
+    "dat_2441f8": [
+      "0x18e130"
+    ],
+    "dat_25be64": [
+      "0x18e130"
+    ],
+    "dat_25beac": [
+      "0x1927dc"
+    ],
+    "dat_25bebd": [
+      "0x1927dc"
+    ],
+    "dat_25bead": [
+      "0x1927dc"
+    ],
+    "dat_25bea8": [
+      "0x1927dc"
+    ],
+    "dat_25beae": [
+      "0x1927dc"
+    ],
+    "dat_25bebf": [
+      "0x1927dc"
+    ],
+    "dat_244900": [
+      "0x19b174"
+    ],
+    "dat_244ae4": [
+      "0x19e388"
+    ],
+    "dat_25bf04": [
+      "0x19e388"
+    ],
+    "dat_25bf14": [
+      "0x1a2b6c"
+    ],
+    "dat_244bb0": [
+      "0x1a2b6c"
+    ],
+    "dat_2455dc": [
+      "0x1bd91c"
+    ],
+    "dat_2456b8": [
+      "0x1c1e78"
+    ],
+    "dat_25bfd8": [
+      "0x1c56b8"
+    ],
+    "dat_245b68": [
+      "0x1cc3e8"
+    ],
+    "dat_25c028": [
+      "0x1cc3e8"
+    ]
+  },
+  "special": {
+    "__aeabi": [
+      "0xca198",
+      "0x11d454",
+      "0x122cac",
+      "0x12d478",
+      "0x12e99c",
+      "0x12ed6c",
+      "0x15aa18",
+      "0x161620",
+      "0x16e684",
+      "0x186bc0",
+      "0x1997e4",
+      "0x1baacc",
+      "0x1cc3e8",
+      "0x1df400",
+      "0x1e8598"
+    ],
+    "code": [
+      "0xca198",
+      "0x11d454",
+      "0x11e1bc",
+      "0x11fd98",
+      "0x122cac",
+      "0x12d478",
+      "0x12e99c",
+      "0x12ed6c",
+      "0x133258",
+      "0x13732c",
+      "0x14036c",
+      "0x142d3c",
+      "0x147ee0",
+      "0x155298",
+      "0x156e06",
+      "0x15aa18",
+      "0x160314",
+      "0x161620",
+      "0x165750",
+      "0x167e48",
+      "0x16e684",
+      "0x16f768",
+      "0x172de0",
+      "0x18128c",
+      "0x182540",
+      "0x1846f0",
+      "0x1862d8",
+      "0x186bc0",
+      "0x188c74",
+      "0x18e130",
+      "0x1927dc",
+      "0x1997e4",
+      "0x19b174",
+      "0x19e388",
+      "0x1a1ad8",
+      "0x1a2b6c",
+      "0x1a4184",
+      "0x1a8e88",
+      "0x1b885c",
+      "0x1baacc",
+      "0x1bd91c",
+      "0x1c1e78",
+      "0x1c415a",
+      "0x1c56b8",
+      "0x1c5a9c",
+      "0x1c95e0",
+      "0x1cc3e8",
+      "0x1d24fe",
+      "0x1d3d90",
+      "0x1d9ae0",
+      "0x1df0f4",
+      "0x1df400",
+      "0x1dff04",
+      "0x1e17a0",
+      "0x1e744c",
+      "0x1e82a6",
+      "0x1e8598",
+      "0x1e98b8",
+      "0x1eca0c",
+      "0x1f2d20"
+    ],
+    "CONCAT": [
+      "0x11d454",
+      "0x11e1bc",
+      "0x122cac",
+      "0x14036c",
+      "0x142d3c",
+      "0x147ee0",
+      "0x155298",
+      "0x15aa18",
+      "0x160314",
+      "0x165750",
+      "0x18128c",
+      "0x182540",
+      "0x188c74",
+      "0x1927dc",
+      "0x19b174",
+      "0x1a4184",
+      "0x1a8e88",
+      "0x1baacc",
+      "0x1bd91c",
+      "0x1c56b8",
+      "0x1d3d90",
+      "0x1df0f4",
+      "0x1df400",
+      "0x1dff04",
+      "0x1e744c",
+      "0x1e98b8"
+    ],
+    "memcpy": [
+      "0x11d454",
+      "0x14036c",
+      "0x160314",
+      "0x16f768",
+      "0x1846f0",
+      "0x1862d8",
+      "0x186bc0",
+      "0x18e130",
+      "0x1927dc",
+      "0x19b174",
+      "0x19e388",
+      "0x1a2b6c",
+      "0x1bd91c",
+      "0x1c1e78",
+      "0x1cc3e8"
+    ],
+    "__aeabi_uidivmod": [
+      "0x12e99c",
+      "0x12ed6c",
+      "0x161620",
+      "0x16e684",
+      "0x1997e4",
+      "0x1cc3e8",
+      "0x1e8598"
+    ],
+    "sprintf": [
+      "0x12e99c",
+      "0x12ed6c",
+      "0x147ee0",
+      "0x161620",
+      "0x16e684",
+      "0x16f768",
+      "0x1846f0",
+      "0x1862d8",
+      "0x186bc0",
+      "0x18e130",
+      "0x1997e4",
+      "0x19e388",
+      "0x1c1e78",
+      "0x1cc3e8",
+      "0x1e8598"
+    ],
+    "__aeabi_idivmod": [
+      "0x186bc0",
+      "0x1df400"
+    ],
+    "Stack": [
+      "0x186bc0"
+    ]
+  },
+  "largest": [
+    {
+      "addr": "0x11d454",
+      "name": "CCanGolfBase::SendHostInfo",
+      "lines": 152
+    },
+    {
+      "addr": "0x1927dc",
+      "name": "CCanProscheOd::SendHostInfo",
+      "lines": 132
+    },
+    {
+      "addr": "0x160314",
+      "name": "CCanGolfBaseXp::SendHostInfo",
+      "lines": 130
+    },
+    {
+      "addr": "0x1e8598",
+      "name": "CCanOpelOldXp::SendHostInfo",
+      "lines": 118
+    },
+    {
+      "addr": "0x1997e4",
+      "name": "CCanGM_Rzc::SendHostInfo",
+      "lines": 107
+    },
+    {
+      "addr": "0x16f768",
+      "name": "CCanVwWc::SendHostInfo",
+      "lines": 105
+    },
+    {
+      "addr": "0x18e130",
+      "name": "CCanX802013Wc::SendHostInfo",
+      "lines": 105
+    },
+    {
+      "addr": "0x12e99c",
+      "name": "CCanMZD::SendHostInfo",
+      "lines": 104
+    },
+    {
+      "addr": "0x161620",
+      "name": "CCanMZD6_Xbs::SendHostInfo",
+      "lines": 104
+    },
+    {
+      "addr": "0x16e684",
+      "name": "CCanGolfWc::SendHostInfo",
+      "lines": 104
+    },
+    {
+      "addr": "0x12ed6c",
+      "name": "CCanRzB70::SendHostInfo",
+      "lines": 102
+    },
+    {
+      "addr": "0x1862d8",
+      "name": "CCanJeepWc::SendHostInfo",
+      "lines": 99
+    }
+  ],
+  "dependencies": [
+    {
+      "addr": "0xc8034",
+      "name": "GetTickCount()",
+      "symbol": "_Z12GetTickCountv",
+      "types": [],
+      "return": "unsigned int",
+      "member": false,
+      "inferred_kuna_return": "int4"
+    },
+    {
+      "addr": "0xc8904",
+      "name": "Can_GetNaviInfo(Can_NaviInfo&)",
+      "symbol": "_Z15Can_GetNaviInfoR12Can_NaviInfo",
+      "types": [
+        "void*"
+      ],
+      "return": "unsigned int",
+      "member": false,
+      "inferred_kuna_return": "unsigned int"
+    },
+    {
+      "addr": "0xc8b14",
+      "name": "Can_GetVol()",
+      "symbol": "_Z10Can_GetVolv",
+      "types": [],
+      "return": "unsigned int",
+      "member": false,
+      "inferred_kuna_return": "unsigned int"
+    },
+    {
+      "addr": "0xc8b08",
+      "name": "Can_GetUIMode()",
+      "symbol": "_Z13Can_GetUIModev",
+      "types": [],
+      "return": "unsigned int",
+      "member": false,
+      "inferred_kuna_return": "unsigned int"
+    },
+    {
+      "addr": "0xc8b2c",
+      "name": "Gan_IsVolMute()",
+      "symbol": "_Z13Gan_IsVolMutev",
+      "types": [],
+      "return": "unsigned int",
+      "member": false,
+      "inferred_kuna_return": "unsigned int"
+    },
+    {
+      "addr": "0xc8ca8",
+      "name": "Sleep(int)",
+      "symbol": "_Z5Sleepi",
+      "types": [
+        "int"
+      ],
+      "return": "unsigned int",
+      "member": false,
+      "inferred_kuna_return": "cxa_finalize(void)"
+    },
+    {
+      "addr": "0xc4fbe",
+      "name": "CCan::GetMediaInfo()",
+      "symbol": "_ZN4CCan12GetMediaInfoEv",
+      "types": [
+        "void*"
+      ],
+      "return": "unsigned int",
+      "member": true,
+      "inferred_kuna_return": "unsigned int"
+    },
+    {
+      "addr": "0xc4fb4",
+      "name": "CCan::GetRadioInfo()",
+      "symbol": "_ZN4CCan12GetRadioInfoEv",
+      "types": [
+        "void*"
+      ],
+      "return": "void",
+      "member": true,
+      "inferred_kuna_return": "void"
+    },
+    {
+      "addr": "0xc4f9c",
+      "name": "CCan::GetBtInfo()",
+      "symbol": "_ZN4CCan9GetBtInfoEv",
+      "types": [
+        "void*"
+      ],
+      "return": "unsigned int",
+      "member": true,
+      "inferred_kuna_return": "unsigned int"
+    },
+    {
+      "addr": "0xc48ca",
+      "name": "CCan::GetCanSubType() const",
+      "symbol": "_ZNK4CCan13GetCanSubTypeEv",
+      "types": [
+        "void*"
+      ],
+      "return": "unsigned int",
+      "member": true,
+      "inferred_kuna_return": "unsigned int"
+    },
+    {
+      "addr": "0x12611a",
+      "name": "CCanAccord::SendID3Info()",
+      "symbol": "_ZN10CCanAccord11SendID3InfoEv",
+      "types": [
+        "void*"
+      ],
+      "return": "unsigned int",
+      "member": true,
+      "inferred_kuna_return": "unsigned int"
+    },
+    {
+      "addr": "0x125e98",
+      "name": "CCanAccord::SendPhoneNo()",
+      "symbol": "_ZN10CCanAccord11SendPhoneNoEv",
+      "types": [
+        "void*"
+      ],
+      "return": "void",
+      "member": true,
+      "inferred_kuna_return": "void"
+    },
+    {
+      "addr": "0x125d82",
+      "name": "CCanAccord::SendSrcInfo()",
+      "symbol": "_ZN10CCanAccord11SendSrcInfoEv",
+      "types": [
+        "void*"
+      ],
+      "return": "void",
+      "member": true,
+      "inferred_kuna_return": "void"
+    },
+    {
+      "addr": "0x125c86",
+      "name": "CCanAccord::SendVolInfo()",
+      "symbol": "_ZN10CCanAccord11SendVolInfoEv",
+      "types": [
+        "void*"
+      ],
+      "return": "void",
+      "member": true,
+      "inferred_kuna_return": "void"
+    },
+    {
+      "addr": "0x125cc8",
+      "name": "CCanAccord::SendPhoneInfo()",
+      "symbol": "_ZN10CCanAccord13SendPhoneInfoEv",
+      "types": [
+        "void*"
+      ],
+      "return": "unsigned int",
+      "member": true,
+      "inferred_kuna_return": "bool"
+    },
+    {
+      "addr": "0xc8b20",
+      "name": "Can_IsVolShow()",
+      "symbol": "_Z13Can_IsVolShowv",
+      "types": [],
+      "return": "unsigned int",
+      "member": false,
+      "inferred_kuna_return": "unsigned int"
+    },
+    {
+      "addr": "0xc86bc",
+      "name": "Can_GetMediaInfo(Can_MediaInfo&)",
+      "symbol": "_Z16Can_GetMediaInfoR13Can_MediaInfo",
+      "types": [
+        "void*"
+      ],
+      "return": "unsigned int",
+      "member": false,
+      "inferred_kuna_return": "unsigned int"
+    },
+    {
+      "addr": "0xc85a0",
+      "name": "Can_GetRadioCurFreqStr(char*)",
+      "symbol": "_Z22Can_GetRadioCurFreqStrPc",
+      "types": [
+        "char*"
+      ],
+      "return": "unsigned int",
+      "member": false,
+      "inferred_kuna_return": "unsigned int"
+    },
+    {
+      "addr": "0x14026c",
+      "name": "CCanSLOutLander::SendPhoneNo()",
+      "symbol": "_ZN15CCanSLOutLander11SendPhoneNoEv",
+      "types": [
+        "void*"
+      ],
+      "return": "void",
+      "member": true,
+      "inferred_kuna_return": "void"
+    },
+    {
+      "addr": "0x1402e0",
+      "name": "CCanSLOutLander::SendPhoneName()",
+      "symbol": "_ZN15CCanSLOutLander13SendPhoneNameEv",
+      "types": [
+        "void*"
+      ],
+      "return": "void",
+      "member": true,
+      "inferred_kuna_return": "void"
+    },
+    {
+      "addr": "0x15421a",
+      "name": "CCanAccordXbs::SendSrcInfo()",
+      "symbol": "_ZN13CCanAccordXbs11SendSrcInfoEv",
+      "types": [
+        "void*"
+      ],
+      "return": "void",
+      "member": true,
+      "inferred_kuna_return": "void"
+    },
+    {
+      "addr": "0x15610e",
+      "name": "CCanAccordLowXbs::SendSrcInfo()",
+      "symbol": "_ZN16CCanAccordLowXbs11SendSrcInfoEv",
+      "types": [
+        "void*"
+      ],
+      "return": "void",
+      "member": true,
+      "inferred_kuna_return": "void"
+    },
+    {
+      "addr": "0xc8374",
+      "name": "GetYw2()",
+      "symbol": "_Z6GetYw2v",
+      "types": [],
+      "return": "unsigned int",
+      "member": false,
+      "inferred_kuna_return": "unsigned int"
+    },
+    {
+      "addr": "0xc8418",
+      "name": "Can_GetBtInfo(CanBTInfo&)",
+      "symbol": "_Z13Can_GetBtInfoR9CanBTInfo",
+      "types": [
+        "void*"
+      ],
+      "return": "unsigned int",
+      "member": false,
+      "inferred_kuna_return": "unsigned int"
+    },
+    {
+      "addr": "0x192a34",
+      "name": "CCanProscheOd::SendCmd(unsigned char, unsigned char)",
+      "symbol": "_ZN13CCanProscheOd7SendCmdEhh",
+      "types": [
+        "void*",
+        "unsigned char",
+        "unsigned char"
+      ],
+      "return": "void",
+      "member": true,
+      "inferred_kuna_return": "void"
+    },
+    {
+      "addr": "0x19f166",
+      "name": "CCanPorsCheLz::CompassSet(unsigned char)",
+      "symbol": "_ZN13CCanPorsCheLz10CompassSetEh",
+      "types": [
+        "void*",
+        "unsigned char"
+      ],
+      "return": "void",
+      "member": true,
+      "inferred_kuna_return": "void"
+    },
+    {
+      "addr": "0x1b2956",
+      "name": "CCanAccord_Bnr::SendID3Info()",
+      "symbol": "_ZN14CCanAccord_Bnr11SendID3InfoEv",
+      "types": [
+        "void*"
+      ],
+      "return": "unsigned int",
+      "member": true,
+      "inferred_kuna_return": "unsigned int"
+    },
+    {
+      "addr": "0x1b26cc",
+      "name": "CCanAccord_Bnr::SendPhoneNo()",
+      "symbol": "_ZN14CCanAccord_Bnr11SendPhoneNoEv",
+      "types": [
+        "void*"
+      ],
+      "return": "void",
+      "member": true,
+      "inferred_kuna_return": "void"
+    },
+    {
+      "addr": "0x1b25b6",
+      "name": "CCanAccord_Bnr::SendSrcInfo()",
+      "symbol": "_ZN14CCanAccord_Bnr11SendSrcInfoEv",
+      "types": [
+        "void*"
+      ],
+      "return": "void",
+      "member": true,
+      "inferred_kuna_return": "void"
+    },
+    {
+      "addr": "0x1b24ba",
+      "name": "CCanAccord_Bnr::SendVolInfo()",
+      "symbol": "_ZN14CCanAccord_Bnr11SendVolInfoEv",
+      "types": [
+        "void*"
+      ],
+      "return": "void",
+      "member": true,
+      "inferred_kuna_return": "void"
+    },
+    {
+      "addr": "0x1b24fc",
+      "name": "CCanAccord_Bnr::SendPhoneInfo()",
+      "symbol": "_ZN14CCanAccord_Bnr13SendPhoneInfoEv",
+      "types": [
+        "void*"
+      ],
+      "return": "unsigned int",
+      "member": true,
+      "inferred_kuna_return": "bool"
+    },
+    {
+      "addr": "0x1e175c",
+      "name": "CCanSubaruForesterXbs::HexToBcd(unsigned long)",
+      "symbol": "_ZN21CCanSubaruForesterXbs8HexToBcdEm",
+      "types": [
+        "void*",
+        "unsigned long"
+      ],
+      "return": "unsigned int",
+      "member": true,
+      "inferred_kuna_return": "int4"
+    },
+    {
+      "addr": "0x1e3884",
+      "name": "CCanMaserati13_19Lz::CarSet(unsigned char, unsigned char)",
+      "symbol": "_ZN19CCanMaserati13_19Lz6CarSetEhh",
+      "types": [
+        "void*",
+        "unsigned char",
+        "unsigned char"
+      ],
+      "return": "void",
+      "member": true,
+      "inferred_kuna_return": "void"
+    }
+  ],
+  "source_manifest": "reports/host-compass.json",
+  "validation": "reports/arm-host-compass-differential.json"
+}

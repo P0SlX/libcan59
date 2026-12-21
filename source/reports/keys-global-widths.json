@@ -1,0 +1,95 @@
+{
+  "globals": 3,
+  "bytes": 3,
+  "initial_values": {
+    "0x25adbc": 255,
+    "0x25bc8c": 0,
+    "0x25c04d": 0
+  },
+  "resolved_accesses": {
+    "0x25adbc": [
+      {
+        "function": "0x122d7c",
+        "instruction": "0x122dd2",
+        "operation": "ldrb",
+        "width": 1,
+        "text": "122dd2: 781a         \tldrb\tr2, [r3]"
+      },
+      {
+        "function": "0x122d7c",
+        "instruction": "0x122dda",
+        "operation": "strb",
+        "width": 1,
+        "text": "122dda: 701e         \tstrb\tr6, [r3]"
+      }
+    ],
+    "0x25bc8c": [
+      {
+        "function": "0x1492cc",
+        "instruction": "0x1492fc",
+        "operation": "strb",
+        "width": 1,
+        "text": "1492fc: 761e         \tstrb\tr6, [r3, #0x18]"
+      },
+      {
+        "function": "0x1492cc",
+        "instruction": "0x14930a",
+        "operation": "ldrb",
+        "width": 1,
+        "text": "14930a: 7e1a         \tldrb\tr2, [r3, #0x18]"
+      },
+      {
+        "function": "0x1492cc",
+        "instruction": "0x149312",
+        "operation": "strb",
+        "width": 1,
+        "text": "149312: 761a         \tstrb\tr2, [r3, #0x18]"
+      },
+      {
+        "function": "0x1492cc",
+        "instruction": "0x149318",
+        "operation": "ldrb",
+        "width": 1,
+        "text": "149318: 7e1a         \tldrb\tr2, [r3, #0x18]"
+      },
+      {
+        "function": "0x1492cc",
+        "instruction": "0x149326",
+        "operation": "strb",
+        "width": 1,
+        "text": "149326: 761a         \tstrb\tr2, [r3, #0x18]"
+      },
+      {
+        "function": "0x1492cc",
+        "instruction": "0x149348",
+        "operation": "ldrb",
+        "width": 1,
+        "text": "149348: 7e1a         \tldrb\tr2, [r3, #0x18]"
+      },
+      {
+        "function": "0x1492cc",
+        "instruction": "0x14934a",
+        "operation": "strb",
+        "width": 1,
+        "text": "14934a: 761e         \tstrb\tr6, [r3, #0x18]"
+      }
+    ],
+    "0x25c04d": [
+      {
+        "function": "0x1cf928",
+        "instruction": "0x1cf932",
+        "operation": "ldrb",
+        "width": 1,
+        "text": "1cf932: 781a         \tldrb\tr2, [r3]"
+      },
+      {
+        "function": "0x1cf928",
+        "instruction": "0x1cf93a",
+        "operation": "strb",
+        "width": 1,
+        "text": "1cf93a: 7019         \tstrb\tr1, [r3]"
+      }
+    ]
+  },
+  "scope": "Resolve the shown PC-relative literal loads and ADD PC addresses, then match each shown original access width to its source declaration. This bounded inspection does not claim control-flow analysis of all accesses elsewhere in the complete library."
+}

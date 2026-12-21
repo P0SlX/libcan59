@@ -1,0 +1,23 @@
+{
+  "functions": 25,
+  "trials_per_function": 4096,
+  "comparisons": 102400,
+  "returncode": 0,
+  "stdout": "PASS: 25 UI bridges, 102400 original/source comparisons\n",
+  "stderr": "",
+  "source_sha256": {
+    "../libcan59.so": "2b2b7f57833299ce909706a4e23549bcfe0f1d106ef3204243a0fc4098e45a84",
+    "../reverse-engineering/recovered/index.json": "7852b78f9e76af7d9d7b2dcdf6b82eb92a8d782e9da8106342f30c7caeda02ac",
+    "../reverse-engineering/scripts/inventory.py": "3e0d6f0f5af8b921d15ee902aed0e13ceb7c4ff3965ee3f6407729552b6c0240",
+    "abi/ui_bridge.cpp": "9caa0a8d57c730fe5b3ad0dfbff4a62205e83b756df1f163f05fe4bc4df8ae08",
+    "include/can59/abi/CJNIUIHandler.hpp": "680fbdfe5cb3ddb3e54276cc37603424f00079b75b0b32ce7b0c7d0dc6e06ba2",
+    "include/can59/abi/MediaBridge.hpp": "24f9a2f5b43a84d9626ee2aeb2807d92ed6b8119832dda477e0f97ce75fc86a6",
+    "include/can59/abi/UIBridge.hpp": "febdb60ff7ff74d1f37eec31ba2f9756353a02c277707276378200ed7703329b",
+    "reports/ui-bridge.json": "c859a035abdd588e84c2661e185ce61db0b4f6e53360a82c19f70cf0a1450994",
+    "tests/support/legacy_symbols.hpp": "122fbb4a0acb8908e20ddf59b02134c6052b84bb9962091f1faf5e5e34926f76",
+    "tools/test_provenance.py": "a3f50e9681685ddcbec00b70afe27d0838b5a59346caf37f287c621e5e9a9ebb",
+    "tools/test_ui_bridge_arm.py": "c16f80c1744d29656d37f6bb989131a924fc0ed56b6e5082bb39779664004810",
+    "tools/toolchain.py": "ea525fa4ab4b06c3fc3c2c41c3f3ca70de20e403104288cc658a43c309c50120"
+  },
+  "scope": "All 25 original UI wrapper bodies compared against rebuilt ARM32 sources. Recording JNI dependencies check exact method/field/class strings, nested constructor/destructor order, six independent integer arguments including ARM stack arguments, low-byte flags, R0 preservation across destructors, byte-array identity and contents (lengths 0..256), seven-byte version output with guards and three string-write outcomes. TestCallBack compares all 204 bytes of its Bluetooth structure as visible to each string helper. Java execution and device effects are outside this test; helper implementations have separate JNI tests."
+}

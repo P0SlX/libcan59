@@ -1,0 +1,52 @@
+[
+  {
+    "addr": "0xc7e28",
+    "name": "CCanEQ::CCanEQ",
+    "source": "abi/equalizer.cpp"
+  },
+  {
+    "addr": "0xc7e90",
+    "name": "CCanEQ::~CCanEQ",
+    "source": "abi/equalizer.cpp"
+  },
+  {
+    "addr": "0xc46d8",
+    "name": "CCanEQ::EQInc",
+    "source": "abi/equalizer.cpp"
+  },
+  {
+    "addr": "0xc470a",
+    "name": "CCanEQ::EQDec",
+    "source": "abi/equalizer.cpp"
+  },
+  {
+    "addr": "0xc4734",
+    "name": "CCanEQ::MakeCmd",
+    "source": "abi/equalizer.cpp"
+  },
+  {
+    "addr": "0xc7ea0",
+    "name": "CCanEQ::Attach",
+    "source": "abi/equalizer.cpp"
+  },
+  {
+    "addr": "0xc7eb0",
+    "name": "CCanEQ::GetInistance",
+    "source": "abi/equalizer.cpp"
+  },
+  {
+    "addr": "0xc7ec0",
+    "name": "CCanEQ::Release",
+    "source": "abi/equalizer.cpp"
+  },
+  {
+    "addr": "0xc7f14",
+    "name": "CCanEQ::HandleCmd",
+    "source": "abi/equalizer.cpp"
+  },
+  {
+    "addr": "0xc7f38",
+    "name": "CCanEQ::SendCanData",
+    "source": "abi/equalizer.cpp"
+  }
+]

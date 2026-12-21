@@ -1,0 +1,22 @@
+{
+  "functions": 65,
+  "cases_per_function": 139264,
+  "repeats": 4,
+  "comparisons": 36208640,
+  "returncode": 0,
+  "stdout": "PASS: touch packets, virtual dispatch, camera callbacks and setter/caller composition match original ARM\n",
+  "stderr": "",
+  "source_sha256": {
+    "../libcan59.so": "2b2b7f57833299ce909706a4e23549bcfe0f1d106ef3204243a0fc4098e45a84",
+    "../reverse-engineering/recovered/index.json": "7852b78f9e76af7d9d7b2dcdf6b82eb92a8d782e9da8106342f30c7caeda02ac",
+    "../reverse-engineering/scripts/inventory.py": "3e0d6f0f5af8b921d15ee902aed0e13ceb7c4ff3965ee3f6407729552b6c0240",
+    "abi/touch_camera.cpp": "cc7d5f812670cd77c5106ab29594133ac4efb712a11079755aa7446ca419cbbe",
+    "include/can59/abi/TouchCamera.hpp": "f9c43c02f36b951ff3e816b81c8396cfa2e0d5593db65ba3e088f82b1126ad62",
+    "reports/touch-camera.json": "745679180dd837f502242f9680f9bb9a85f3e210e5206039659b1462200e7589",
+    "tests/support/legacy_symbols.hpp": "122fbb4a0acb8908e20ddf59b02134c6052b84bb9962091f1faf5e5e34926f76",
+    "tools/test_provenance.py": "a3f50e9681685ddcbec00b70afe27d0838b5a59346caf37f287c621e5e9a9ebb",
+    "tools/test_touch_camera_arm.py": "ff2ba87589264906c8624400ef3a67848934f17cb6d09583ab2717b6f71dfd57",
+    "tools/toolchain.py": "ea525fa4ab4b06c3fc3c2c41c3f3ca70de20e403104288cc658a43c309c50120"
+  },
+  "scope": "35 touch packet methods, 11 callback setters and 19 camera callback invocations. Two complete 16-bit coordinate sweeps with varied byte commands and 8192 signed/word edge cases; four repeated calls compare full packets, guarded factory-sized objects, virtual dispatch and null/alternate/self-changing callbacks. Available setter/caller pairs execute actual reconstructed and original counterparts. Recording transmission and callback boundaries; no hardware access."
+}

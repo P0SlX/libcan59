@@ -1,0 +1,26 @@
+{
+  "functions": 12,
+  "cases_per_function": 73728,
+  "repeats": 3,
+  "start_case": 0,
+  "debug_address": null,
+  "comparisons": 2654208,
+  "returncode": 0,
+  "stdout": "PASS: twelve Ford Mustang native methods, SYNC, radio presets, source BSS, commands and complete memory match original ARM\n",
+  "stderr": "",
+  "source_sha256": {
+    "../libcan59.so": "2b2b7f57833299ce909706a4e23549bcfe0f1d106ef3204243a0fc4098e45a84",
+    "../reverse-engineering/recovered/index.json": "7852b78f9e76af7d9d7b2dcdf6b82eb92a8d782e9da8106342f30c7caeda02ac",
+    "../reverse-engineering/scripts/inventory.py": "3e0d6f0f5af8b921d15ee902aed0e13ceb7c4ff3965ee3f6407729552b6c0240",
+    "abi/ford_mustang_profile.cpp": "bf9c5c90691e62d151380b40a23feb027510583859cc8e9906e2194e4821859d",
+    "abi/native_commands.cpp": "c52d7479a460abd1330a9f73d64aedb9e425c69064dbf5899ae081fb1e7cd468",
+    "include/can59/abi/FordMustangProfile.hpp": "dbe919722eecda6a69f44cad7924b08e39eb74061e4b27058a579194edc719c3",
+    "include/can59/abi/MediaBridge.hpp": "24f9a2f5b43a84d9626ee2aeb2807d92ed6b8119832dda477e0f97ce75fc86a6",
+    "reports/ford-mustang-profile.json": "e69e312a40579aadf0399e6714e813bb243d457eac4757fc079a3c98b63b86b7",
+    "tests/support/legacy_symbols.hpp": "122fbb4a0acb8908e20ddf59b02134c6052b84bb9962091f1faf5e5e34926f76",
+    "tools/test_ford_mustang_profile_arm.py": "6f51873c664116fae4af038368bf80afca2abb114cddac9f6c24c9e0c78932ff",
+    "tools/test_provenance.py": "a3f50e9681685ddcbec00b70afe27d0838b5a59346caf37f287c621e5e9a9ebb",
+    "tools/toolchain.py": "ea525fa4ab4b06c3fc3c2c41c3f3ca70de20e403104288cc658a43c309c50120"
+  },
+  "scope": "Twelve Ford Mustang native methods, full bounded state/input/shared source BSS and ordered UI/time/log/virtual-output traces over three calls. All65536 byte-pair combinations plus8192 bounded scalar/preset aliases;18-item SYNC menus, original radio-preset band/index/length checks, partial copies and unchanged tails, signed source-status gate, actual SendCmd emitter, byte selectors, post-callback input and vtable reloads. No VM or hardware."
+}

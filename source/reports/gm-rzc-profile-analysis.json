@@ -1,0 +1,102 @@
+{
+  "module": "GM Rzc native profile, dedicated JNI exports and decoder-to-reader integration",
+  "sources": [
+    "abi/gm_rzc_profile.cpp",
+    "abi/gm_rzc_getters.cpp",
+    "abi/gm_rzc_jni.cpp"
+  ],
+  "new_native_functions": 20,
+  "new_jni_functions": 4,
+  "class_inventory": {
+    "class": "CCanGM_Rzc",
+    "addresses": 71,
+    "symbols_including_aliases": 73,
+    "dedicated_jni_exports": 9
+  },
+  "factory": {
+    "types": [
+      210,
+      263
+    ],
+    "native_allocation_bytes": 5248,
+    "cache": "0x25b0ec",
+    "proof": [
+      "reports/factory.json",
+      "abi/startup.cpp"
+    ]
+  },
+  "evidence": [
+    "../reverse-engineering/evidence/typed-gm-rzc-profile/batch.json",
+    "../reverse-engineering/evidence/gm-rzc-profile.asm",
+    "../reverse-engineering/evidence/typed-gm-rzc-getters/batch.json",
+    "../reverse-engineering/evidence/gm-rzc-getters.asm",
+    "../reverse-engineering/evidence/typed-gm-rzc-jni/batch.json",
+    "../reverse-engineering/evidence/gm-rzc-jni.asm"
+  ],
+  "layouts": {
+    "GmRzcText24": "32 bytes: update/updateOnce words followed by exactly24 bytes. Wi-Fi point at0x1348, password at0x1368. No NUL terminator added or required.",
+    "GmRzcPhone": "44 bytes at0x1084: update/updateOnce/incoming words,32-byte number atoffset12. Header asserts size and number offset.",
+    "CarInfo3": "Selector1 tire record0x13a4: flags, unit, four values. Selector2 consumption record0x13c0: flags and three BE16 values. Selector3 trip record0x13d4: flags, five capability fields, two sets of BE24 distance/byte speed/BE16 fuel/BE16 average.",
+    "Callback": "ARM32 function-pointer word0x146c, int(*)(unsigned long). ABI setter receives one32-bit word; invocation uses the original callback signature.",
+    "SharedParking": "Original BSS byte0x25bedd is shared across instances; reconstructed as can59::abi::gmRzcAutoParkShown."
+  },
+  "native_contracts": {
+    "DealInfoRzc_and_User": "Only selector1 changes state. Byte countdown0x147c begins at10 when both relevant bits are clear and no countdown is active. User callback decrements; transition1->0 clears three fields and sets two update flags. Input bit3/bit4 combinations update words0x64/0x68; both active select word0x88 and clear individual fields.",
+    "DealAirInfo2": "Split high/low nibbles into words0x26c/0x270. Compare previous byte0x1470; invoke HandleAC only on change, after saving current byte.",
+    "DealTelMuteKey": "Actual CCan::GetBtInfo populates object state. Byte0xbd0>=2 selects key0x10003; otherwise0x10000. Call HandleKeyDirect.",
+    "DealCarCdDevicInfo": "Flags and three bitfields from input0. Signed length word0xefc<=1 returns; otherwise clear40 bytes at0x1424, reload length, sequentially copy length-1 input bytes. Test domain caps copied data at40 bytes.",
+    "DealAuxMute": "Subtype18 only. Re-read first packet byte after GetCanSubType. Value1 invokes Can_ExdPopMuteSet, value2 invokes Can_ExdPopMuteClr; other values do nothing.",
+    "DealOnStarPhone": "Clear44-byte phone record, set flags, decode ten BCD-like bytes high nibble then low nibble. F terminates;0..9 digits,A star,B hash,C/D/E space. Reload low nibble after high-character store for defined packet/object aliases. Mark incoming after decoding.",
+    "DealOnStarSta": "Set status update flags. If state unchanged return. Conditional phone reset depends on captured next state and incoming flag. Callback receives old state OR next state shifted8; no old-state mask. Store captured next state after callback, even if callback mutates state, packet or callback slot.",
+    "DealSpeed_and_DealCarInfo2": "Speed BE16>>4 with base flags, word0xc=0. Actual factory type0x107 enables extra BE16>>5 value after helper input reload. CarInfo2 requires type0x107 and writes BE16*4 plus another BE16.",
+    "DealAutoPark": "Decode input0 bits7/6/5, with update flags. Compare shared byte to bit5; save before GotoWin(43), called only on transition to enabled. Reload packet1/2 after UI callback.",
+    "DealGpsRoad": "Signed length>=34 returns. Valid nonnegative length inserts a NUL at packet[length]. Selector0 selects record0x1100, selector1 record0x10d0; set two flags and copy terminated text from packet+1. Tests use text that fits the original record and no overlapping strcpy. Negative length is outside the defined source contract.",
+    "DealSelfAdapter": "Selectors0..5 update six capability subrecords and common flags/summary masks. Preserve exact ordering, including selector4 swapped destination fields.",
+    "Wifi": "Both setters flag the record and copy exactly24 sequential input bytes, including NUL and arbitrary high bytes. Bounded packet/object aliases retain original read/write order.",
+    "DealSwKey_and_RearRadarCtrl": "Subtype13 selects CarCtrl(0x81,1), other types select0. Actual existing CarCtrl sends command0x83 via virtual slot0x34. RearRadarCtrl invokes slot0x30 with command0x84 and byte&1.",
+    "OnStarDial": "Null pointer returns. strlen capped20, clear10-byte payload0xa1c to0xff. Signed old state<=1 resets32-byte displayed phone, copies bounded input and sets phone flags/incoming0. Pack star/hash as10/11, otherwise uint8(character-minus-zero), even/odd nibble AND masks. Preserve noncanonical byte behavior. Command0x86 with exactly10 bytes via virtual slot0x2c."
+  },
+  "jni_contracts": {
+    "new_exports": [
+      "GmRzcGetOnStarWifiPoint",
+      "GmRzcGetOnStarWifiPassWord",
+      "GmRzcGetCarInfo3",
+      "GmRzcCameraCmd"
+    ],
+    "getter_cache": "Capture original shared cache0x25b0ec; absent returns. All three getters ignore InitDataClass return and continue; JNI callback cache swaps do not change the captured record pointer.",
+    "Wifi": "Write Update, UpdateOnce, then szData with capacity24 and count24. Clear only original record Update after array callback.",
+    "CarInfo3": "Reader selectors0/1/2 correspond to decoder selectors1/2/3. Exact fields/array order and final selected update clear. Other selector values still initialize class but write no fields.",
+    "CameraCmd": "Signature(IIIIII)V. Six distinct Java ints narrowed to low bytes; four stacked JNI args become native r3 plus three stack args. Original loads/stores verified in assembly. Calls actual reconstructed native_command_199d62; command0x99, local six-byte payload.",
+    "shared_GMOnStarDial": "The separate shared GMOnStarDial JNI export is now reconstructed in abi/gm_onstar_jni.cpp and verified through both actual native dialers. See reports/gm-profile-analysis.json."
+  },
+  "validation": {
+    "native": {
+      "report": "reports/arm-gm-rzc-profile-differential.json",
+      "comparisons": 4423680,
+      "scope": "Twenty GM Rzc native methods: all two-byte input patterns and three CarInfo3 selectors, signed state/type boundaries, byte countdowns, all parking input/previous-byte combinations, phone nibbles and terminators, fixed24-byte texts, bounded CD/GPS strings and null or terminated dial input. Actual CCan::GetBtInfo and GM CarCtrl; subtype/factory type/UI/mute/Bluetooth providers and virtual transmission are recording boundaries. OnStar callback records previous state and mutates state/input/callback fields before captured next state is committed. Full16-KiB state, input, shared byte and ordered trace compared over three calls. CD copy length2..41 (<=1 early return); GPS nonnegative lengths0..35, terminated source fits record; dial input<=33 bytes, no overlapping string copies. Bounded aliases for byte decoders. No VM or hardware."
+    },
+    "getters": {
+      "report": "reports/arm-gm-rzc-getters-differential.json",
+      "comparisons": 147456,
+      "scope": "Three GM Rzc JNI getters: fixed 24-byte OnStar Wi-Fi point/password and CarInfo3 tire/consumption/trip selections. Shared GM Rzc cache, two banks per cache, unsigned byte-to-Java-int fields, callback mutations/cache swaps, init results 0/1/-1/2, ordered fields and captured-block update clears over three calls. JNI recording boundaries, no VM or hardware."
+    },
+    "camera_jni": {
+      "report": "reports/arm-gm-rzc-jni-differential.json",
+      "comparisons": 196608,
+      "scope": "GM Rzc CameraCmd JNI and actual native sender0x199d62. Six distinct signed Java words narrowed to bytes, including four stacked JNI arguments. Compare command153 and all six transmitted bytes, local payload identity, callback payload/state/vtable mutations, present/absent shared cache and callback cache swaps/disappearance. Two8-KiB banks and three repeated calls. Factory types210/263, allocation5248 and startup cache0x25b0ec checked statically. Virtual transmission recorded, no VM or hardware."
+    },
+    "decoder_to_jni": {
+      "report": "reports/arm-gm-rzc-profile-integrated-differential.json",
+      "comparisons": 589824,
+      "scope": "Actual GM Rzc Wi-Fi point/password and CarInfo3 decoders followed by actual JNI readers. All 65536 byte-pair patterns; three repeated calls cover tire, consumption and trip records with selector1/2/3 mapped to reader0/1/2. Two8-KiB state banks, exact ordered JNI fields/arrays, fixed24-byte data including embedded NUL, callback field/array mutations and cache swaps, init results0/1/-1/2, captured-pointer update clears. Present/absent original cache0x25b0ec. Factory types210/263, allocation5248 and startup cache verified statically. Full state and packet comparison. JNI recording boundaries, no VM or hardware."
+    },
+    "pipeline_mapping": "reports/gm-rzc-pipeline-map.json"
+  },
+  "limitations": [
+    "Finite differential comparisons do not prove universal equivalence.",
+    "CD/GPS/dial tests stay within original initialized storage; no out-of-bounds or overlapping libc string-copy cases. GPS negative length is explicitly outside the source contract.",
+    "Native tests use16-KiB backing objects and bounded alias locations; factory allocation remains5248 bytes. Callback and UI providers/virtual transmission are recording boundaries. Actual CCan::GetBtInfo and native CarCtrl bodies are exercised.",
+    "JNI fixtures record handler operations; command fixture executes actual native camera sender. Decoder-to-JNI fixture executes actual decoders and getters. No Android VM, vehicle or CAN bus involved.",
+    "All exports in this class being supplied does not establish completion of the whole replacement shared library."
+  ]
+}

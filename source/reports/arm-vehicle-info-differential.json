@@ -1,0 +1,25 @@
+{
+  "functions": 24,
+  "cases_per_function": 172032,
+  "repeats": 3,
+  "comparisons": 12386304,
+  "returncode": 0,
+  "stdout": "PASS: vehicle information decoders, readonly tables, Fiesta text helper, numeric conversions and state effects match original ARM\n",
+  "stderr": "",
+  "source_sha256": {
+    "../libcan59.so": "2b2b7f57833299ce909706a4e23549bcfe0f1d106ef3204243a0fc4098e45a84",
+    "../reverse-engineering/recovered/index.json": "7852b78f9e76af7d9d7b2dcdf6b82eb92a8d782e9da8106342f30c7caeda02ac",
+    "../reverse-engineering/scripts/inventory.py": "3e0d6f0f5af8b921d15ee902aed0e13ceb7c4ff3965ee3f6407729552b6c0240",
+    "abi/vehicle_info.cpp": "29e8780e74854ac9a0d2b7aa1f2485560f07fe7fb7c5c16744171104b15aaf49",
+    "include/can59/abi/VehicleInfo.hpp": "6f9a3d20a1bcebe384b6ae836ebf77e40ca31cd8e505e55225bde2a2babc5272",
+    "reports/vehicle-info-data.json": "5f2c6bc11192638f7c8ce58d342c4726d9ac9a581a734f734e827e6a047bf7f9",
+    "reports/vehicle-info-dependencies.json": "7542e5018ba95867a0573c9df5993128e77b1a43f96437977da9f462ef06d71b",
+    "reports/vehicle-info-globals.json": "2651ae228a9b5a70cf95c5ea03bac14a25ee90ee26c5a851e6c13653ff9b43b6",
+    "reports/vehicle-info.json": "0305f9df195419e0a88aaa5571ed760c621b8d4d35c9edcdd36dbd8500687646",
+    "tests/support/legacy_symbols.hpp": "122fbb4a0acb8908e20ddf59b02134c6052b84bb9962091f1faf5e5e34926f76",
+    "tools/test_provenance.py": "a3f50e9681685ddcbec00b70afe27d0838b5a59346caf37f287c621e5e9a9ebb",
+    "tools/test_vehicle_info_arm.py": "f28229cdcda772a4b308be708f398949331516c396d31efbc4913eb7f70fe15c",
+    "tools/toolchain.py": "ea525fa4ab4b06c3fc3c2c41c3f3ca70de20e403104288cc658a43c309c50120"
+  },
+  "scope": "23 vehicle information decoders and the actual OldFiesta GetInfoText helper. Compare complete guarded objects, input buffers, three byte caches, readonly tables, text pointer offsets, returns, optional camera callbacks, and ordered recorded boundaries over three calls. Exercise byte selectors and values, per-byte sweeps, packet lengths, configuration values, signed word edges, exhaustive 16-bit floating/angle/temperature input fields and valid intra-object aliases. Fiesta aliases exclude the pointer-output area whose numeric address bytes vary after relocation. CS75 subtype 2 and BAIC enabled/disabled subtypes are exercised explicitly on repeated calls. Volkswagen includes type 1 and the original special type IDs. Runtime helpers and SailWc key handling are recording boundaries; no hardware access."
+}

@@ -1,0 +1,104 @@
+{
+  "functions": 62,
+  "shared_cache_slots": [
+    "0x25ae9c",
+    "0x25aeac",
+    "0x25aec8",
+    "0x25aee0",
+    "0x25aefc",
+    "0x25af48",
+    "0x25af58",
+    "0x25af84",
+    "0x25afa8",
+    "0x25afc0",
+    "0x25afe4",
+    "0x25b01c",
+    "0x25b024",
+    "0x25b02c",
+    "0x25b04c",
+    "0x25b050",
+    "0x25b05c",
+    "0x25b064",
+    "0x25b070",
+    "0x25b0a0",
+    "0x25b0cc",
+    "0x25b0e4",
+    "0x25b0ec",
+    "0x25b168",
+    "0x25b178",
+    "0x25b17c",
+    "0x25b18c",
+    "0x25b1a0",
+    "0x25b1f4",
+    "0x25b210",
+    "0x25b230",
+    "0x25b240",
+    "0x25b248",
+    "0x25b274",
+    "0x25b278",
+    "0x25b290",
+    "0x25b29c",
+    "0x25b2c0",
+    "0x25b31c",
+    "0x25b330",
+    "0x25b33c",
+    "0x25b378",
+    "0x25b394"
+  ],
+  "return_types": {
+    "void": 60,
+    "int": 2
+  },
+  "argument_shapes": {
+    "jobject": 53,
+    "jobject,jobject,jobject": 2,
+    "(none)": 2,
+    "jint,jobject": 1,
+    "jobject,jint": 3,
+    "jobject,jint,jint": 1
+  },
+  "jni_helper_call_sites": {
+    "InitDataClass": 64,
+    "SetIntField": 476,
+    "SetIntArrayField": 72,
+    "SetByteArrayField": 39
+  },
+  "domain_preconditions": [
+    {
+      "functions": [
+        "FordRzcGetRadioListInfo",
+        "FordRzcGetCdId3Info",
+        "FordRzcGetCdListInfo"
+      ],
+      "argument": "arg1",
+      "domain": "Nonnegative list index. Original signed upper-bound guards reject >=6, >=3, >=80 respectively, but contain no lower bound. Tests cover 0..255 and large nonnegative signed word values. Negative indices are outside the list API domain; source retains original branch behavior.",
+      "evidence": "Original 0x106940 signed cmp/it gt and analogous list getters."
+    },
+    {
+      "functions": [
+        "FordMustangLzGetRadioMenInfo"
+      ],
+      "argument": "arg2",
+      "domain": "Preset index 0..5. The actual decoder accepts packet indices 1..6, subtracts one, and selects one of five six-record banks. Bank arg1 includes invalid signed/word values in tests and is rejected by the getter.",
+      "evidence": "CCanFordMustangLz::DealRadioMenInfo @ 0x1ec2d8 and getter @ 0x116114."
+    }
+  ],
+  "reconstruction_notes": [
+    "JNI registration signatures define exact ARM32 calling shapes. ChrOthGetID3 and AxelaGetCdInfo accept three Java destinations; the last destination is on the stack. Mustang has two integer selectors, with the second on the stack.",
+    "AxelaGetCdSta and MzdCx4GetCdSta return integer values without invoking the JNI handler. MzdCx4 checks the original three-cache priority order.",
+    "All 43 cache slots refer to the existing nativeCache registry initialized by CanStart. dataHandler is the existing shared CJNIHandler instance.",
+    "Text helpers preserve both destination array capacity and copied byte count: Mazda may specify capacity 80 but copy 31 bytes. All bytes, including embedded zeros and high bytes, are compared.",
+    "Field names, including original spellings such as DiscAirst and AristText, retain byte-for-byte correspondence to the original.",
+    "Comparison uses distinct memory banks for simultaneously populated caches and non-null cache swaps during JNI callbacks. Cached local pointers and explicit reloads are distinguished, including across multi-destination functions.",
+    "InitDataClass return values 0,1,-1,2 and state/array mutations are exercised without adding source guards absent from the original.",
+    "The component test records JNI helper boundaries; it does not require an Android VM or vehicle hardware."
+  ],
+  "pipeline_test": {
+    "map": "reports/media-getters-pipeline-map.json",
+    "mapping_tool": "tools/inspect_media_getters_pipeline.py",
+    "pipelines": 139,
+    "decoders": 46,
+    "getters": 42,
+    "scope": "Same-profile links from factory type to CanStart cache to getter. A pipeline includes complete decoder and getter bodies; some getters inspect other fields of that same profile, whose preservation is also compared."
+  }
+}

@@ -1,0 +1,226 @@
+[
+  {
+    "index": "815",
+    "table_vma": "0x255638",
+    "name": "GmWcGetCarAcSetAdt",
+    "signature": "(Lcom/lgb/canmodule/CanDataInfo$GmWc_ACData;)V",
+    "pointer": "0xefef9",
+    "addr": "0xefef8",
+    "thumb": "True",
+    "symbols": "GmWcGetCarAcSetAdt",
+    "return": "void",
+    "arguments": [
+      {
+        "type": "void*",
+        "jni_type": "jobject",
+        "name": "arg0",
+        "signature": "Lcom/lgb/canmodule/CanDataInfo$GmWc_ACData;"
+      }
+    ],
+    "source": "abi/gm_wc_getters.cpp",
+    "returncode": 0,
+    "error": null,
+    "output": "evidence/typed-gm-wc-getters/efef8.c",
+    "assertions": "evidence/typed-gm-wc-getters/batch.assertions",
+    "assertions_sha256": "b68bd1b31b76039e8850c1850675d29655bf9d8a3c4957000512e99a49c51470",
+    "output_sha256": "2fb5aa3042b81ddc58378a87c75b56bda73000f2fc5f996e7774fb9207a7c850",
+    "json_output": "evidence/typed-gm-wc-getters/batch.json",
+    "json_sha256": "e78bed949737583bdd61394d90d88342aefd1eec0a0d409974753e4d9f293272"
+  },
+  {
+    "index": "816",
+    "table_vma": "0x255644",
+    "name": "GmWcGetCarAcSet",
+    "signature": "(Lcom/lgb/canmodule/CanDataInfo$GmWc_ACData;)V",
+    "pointer": "0xf0055",
+    "addr": "0xf0054",
+    "thumb": "True",
+    "symbols": "GmWcGetCarAcSet",
+    "return": "void",
+    "arguments": [
+      {
+        "type": "void*",
+        "jni_type": "jobject",
+        "name": "arg0",
+        "signature": "Lcom/lgb/canmodule/CanDataInfo$GmWc_ACData;"
+      }
+    ],
+    "source": "abi/gm_wc_getters.cpp",
+    "returncode": 0,
+    "error": null,
+    "output": "evidence/typed-gm-wc-getters/f0054.c",
+    "assertions": "evidence/typed-gm-wc-getters/batch.assertions",
+    "assertions_sha256": "b68bd1b31b76039e8850c1850675d29655bf9d8a3c4957000512e99a49c51470",
+    "output_sha256": "8d4457ed1c46b1d4c4c3bd51032975a0de1065ebf472878a40c039602b898551",
+    "json_output": "evidence/typed-gm-wc-getters/batch.json",
+    "json_sha256": "e78bed949737583bdd61394d90d88342aefd1eec0a0d409974753e4d9f293272"
+  },
+  {
+    "index": "818",
+    "table_vma": "0x25565c",
+    "name": "GmWcGetCarCheckSet",
+    "signature": "(Lcom/lgb/canmodule/CanDataInfo$GmWc_CheckData;)V",
+    "pointer": "0xf026d",
+    "addr": "0xf026c",
+    "thumb": "True",
+    "symbols": "GmWcGetCarCheckSet",
+    "return": "void",
+    "arguments": [
+      {
+        "type": "void*",
+        "jni_type": "jobject",
+        "name": "arg0",
+        "signature": "Lcom/lgb/canmodule/CanDataInfo$GmWc_CheckData;"
+      }
+    ],
+    "source": "abi/gm_wc_getters.cpp",
+    "returncode": 0,
+    "error": null,
+    "output": "evidence/typed-gm-wc-getters/f026c.c",
+    "assertions": "evidence/typed-gm-wc-getters/batch.assertions",
+    "assertions_sha256": "b68bd1b31b76039e8850c1850675d29655bf9d8a3c4957000512e99a49c51470",
+    "output_sha256": "ab70245cfe0390be0f4facd8170b80231c72d967a1edbe8123b7b19690c8575b",
+    "json_output": "evidence/typed-gm-wc-getters/batch.json",
+    "json_sha256": "e78bed949737583bdd61394d90d88342aefd1eec0a0d409974753e4d9f293272"
+  },
+  {
+    "index": "819",
+    "table_vma": "0x255668",
+    "name": "GmWcGetCarCheckSet2Adt",
+    "signature": "(Lcom/lgb/canmodule/CanDataInfo$GmWc_CheckData2;)V",
+    "pointer": "0xf0321",
+    "addr": "0xf0320",
+    "thumb": "True",
+    "symbols": "GmWcGetCarCheckSet2Adt",
+    "return": "void",
+    "arguments": [
+      {
+        "type": "void*",
+        "jni_type": "jobject",
+        "name": "arg0",
+        "signature": "Lcom/lgb/canmodule/CanDataInfo$GmWc_CheckData2;"
+      }
+    ],
+    "source": "abi/gm_wc_getters.cpp",
+    "returncode": 0,
+    "error": null,
+    "output": "evidence/typed-gm-wc-getters/f0320.c",
+    "assertions": "evidence/typed-gm-wc-getters/batch.assertions",
+    "assertions_sha256": "b68bd1b31b76039e8850c1850675d29655bf9d8a3c4957000512e99a49c51470",
+    "output_sha256": "c239baa8108fa845f263b8bb580f3d0255ac8110b76cbad0d2dc814741331fe3",
+    "json_output": "evidence/typed-gm-wc-getters/batch.json",
+    "json_sha256": "e78bed949737583bdd61394d90d88342aefd1eec0a0d409974753e4d9f293272"
+  },
+  {
+    "index": "823",
+    "table_vma": "0x255698",
+    "name": "GmWcGetCarConvenSet2Adt",
+    "signature": "(Lcom/lgb/canmodule/CanDataInfo$GmWc_ConvenData2;)V",
+    "pointer": "0xf05fd",
+    "addr": "0xf05fc",
+    "thumb": "True",
+    "symbols": "GmWcGetCarConvenSet2Adt",
+    "return": "void",
+    "arguments": [
+      {
+        "type": "void*",
+        "jni_type": "jobject",
+        "name": "arg0",
+        "signature": "Lcom/lgb/canmodule/CanDataInfo$GmWc_ConvenData2;"
+      }
+    ],
+    "source": "abi/gm_wc_getters.cpp",
+    "returncode": 0,
+    "error": null,
+    "output": "evidence/typed-gm-wc-getters/f05fc.c",
+    "assertions": "evidence/typed-gm-wc-getters/batch.assertions",
+    "assertions_sha256": "b68bd1b31b76039e8850c1850675d29655bf9d8a3c4957000512e99a49c51470",
+    "output_sha256": "54ad1b5f4b956b135ea4ef79318e69f38e3708b6375b192825ccedaec2004d3c",
+    "json_output": "evidence/typed-gm-wc-getters/batch.json",
+    "json_sha256": "e78bed949737583bdd61394d90d88342aefd1eec0a0d409974753e4d9f293272"
+  },
+  {
+    "index": "825",
+    "table_vma": "0x2556b0",
+    "name": "GmWcGetCarDoorLockSetAdt",
+    "signature": "(Lcom/lgb/canmodule/CanDataInfo$GmWc_DoorLock;)V",
+    "pointer": "0xf06e1",
+    "addr": "0xf06e0",
+    "thumb": "True",
+    "symbols": "GmWcGetCarDoorLockSetAdt",
+    "return": "void",
+    "arguments": [
+      {
+        "type": "void*",
+        "jni_type": "jobject",
+        "name": "arg0",
+        "signature": "Lcom/lgb/canmodule/CanDataInfo$GmWc_DoorLock;"
+      }
+    ],
+    "source": "abi/gm_wc_getters.cpp",
+    "returncode": 0,
+    "error": null,
+    "output": "evidence/typed-gm-wc-getters/f06e0.c",
+    "assertions": "evidence/typed-gm-wc-getters/batch.assertions",
+    "assertions_sha256": "b68bd1b31b76039e8850c1850675d29655bf9d8a3c4957000512e99a49c51470",
+    "output_sha256": "d5bbdc6b79744283ef33710cb04bf5ed561270236bd725508eedbfc3c0c7f4bb",
+    "json_output": "evidence/typed-gm-wc-getters/batch.json",
+    "json_sha256": "e78bed949737583bdd61394d90d88342aefd1eec0a0d409974753e4d9f293272"
+  },
+  {
+    "index": "826",
+    "table_vma": "0x2556bc",
+    "name": "GmWcGetCarDoorLockSet",
+    "signature": "(Lcom/lgb/canmodule/CanDataInfo$GmWc_DoorLock;)V",
+    "pointer": "0xf0795",
+    "addr": "0xf0794",
+    "thumb": "True",
+    "symbols": "GmWcGetCarDoorLockSet",
+    "return": "void",
+    "arguments": [
+      {
+        "type": "void*",
+        "jni_type": "jobject",
+        "name": "arg0",
+        "signature": "Lcom/lgb/canmodule/CanDataInfo$GmWc_DoorLock;"
+      }
+    ],
+    "source": "abi/gm_wc_getters.cpp",
+    "returncode": 0,
+    "error": null,
+    "output": "evidence/typed-gm-wc-getters/f0794.c",
+    "assertions": "evidence/typed-gm-wc-getters/batch.assertions",
+    "assertions_sha256": "b68bd1b31b76039e8850c1850675d29655bf9d8a3c4957000512e99a49c51470",
+    "output_sha256": "6db9a6592121efb891fc65e10bf3d02d04eb7d514b4915478cdfbe46dba018c8",
+    "json_output": "evidence/typed-gm-wc-getters/batch.json",
+    "json_sha256": "e78bed949737583bdd61394d90d88342aefd1eec0a0d409974753e4d9f293272"
+  },
+  {
+    "index": "827",
+    "table_vma": "0x2556c8",
+    "name": "GmWcGetCarRemoteSetAdt",
+    "signature": "(Lcom/lgb/canmodule/CanDataInfo$GmWc_RemoteData;)V",
+    "pointer": "0xf0849",
+    "addr": "0xf0848",
+    "thumb": "True",
+    "symbols": "GmWcGetCarRemoteSetAdt",
+    "return": "void",
+    "arguments": [
+      {
+        "type": "void*",
+        "jni_type": "jobject",
+        "name": "arg0",
+        "signature": "Lcom/lgb/canmodule/CanDataInfo$GmWc_RemoteData;"
+      }
+    ],
+    "source": "abi/gm_wc_getters.cpp",
+    "returncode": 0,
+    "error": null,
+    "output": "evidence/typed-gm-wc-getters/f0848.c",
+    "assertions": "evidence/typed-gm-wc-getters/batch.assertions",
+    "assertions_sha256": "b68bd1b31b76039e8850c1850675d29655bf9d8a3c4957000512e99a49c51470",
+    "output_sha256": "58467d8b5615055d0212179fd6c5f240d3f81e8d2df956723a8911e404ed6980",
+    "json_output": "evidence/typed-gm-wc-getters/batch.json",
+    "json_sha256": "e78bed949737583bdd61394d90d88342aefd1eec0a0d409974753e4d9f293272"
+  }
+]

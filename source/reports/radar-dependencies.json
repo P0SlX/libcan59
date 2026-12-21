@@ -1,0 +1,3164 @@
+{
+  "0xc8034": {
+    "addr": "0xc8034",
+    "name": "GetTickCount()",
+    "symbol": "_Z12GetTickCountv",
+    "types": [],
+    "return": "unsigned int",
+    "member": false,
+    "inferred_kuna_return": "int4"
+  },
+  "0xc8d38": {
+    "addr": "0xc8d38",
+    "name": "Can_TurnToMode(int)",
+    "symbol": "_Z14Can_TurnToModei",
+    "types": [
+      "int"
+    ],
+    "return": "unsigned int",
+    "member": false,
+    "inferred_kuna_return": "unsigned int"
+  },
+  "0xc83d4": {
+    "addr": "0xc83d4",
+    "name": "GetCans(unsigned char)",
+    "symbol": "_Z7GetCansh",
+    "types": [
+      "unsigned char"
+    ],
+    "return": "unsigned char",
+    "member": false,
+    "inferred_kuna_return": "char"
+  },
+  "0x125ae0": {
+    "addr": "0x125ae0",
+    "name": "CCanAccord::CalcRadar(unsigned char)",
+    "symbol": "_ZN10CCanAccord9CalcRadarEh",
+    "types": [
+      "void*",
+      "unsigned char"
+    ],
+    "return": "unsigned char",
+    "member": true,
+    "inferred_kuna_return": "char"
+  },
+  "0x17f7f4": {
+    "addr": "0x17f7f4",
+    "name": "CCanBJ20Wc::CalcRadar(unsigned char, unsigned char)",
+    "symbol": "_ZN10CCanBJ20Wc9CalcRadarEhh",
+    "types": [
+      "void*",
+      "unsigned char",
+      "unsigned char"
+    ],
+    "return": "unsigned char",
+    "member": true,
+    "inferred_kuna_return": "char"
+  },
+  "0x143ae2": {
+    "addr": "0x143ae2",
+    "name": "CCanBZC200::CalcRadar(unsigned char)",
+    "symbol": "_ZN10CCanBZC2009CalcRadarEh",
+    "types": [
+      "void*",
+      "unsigned char"
+    ],
+    "return": "unsigned char",
+    "member": true,
+    "inferred_kuna_return": "char"
+  },
+  "0x12bfc4": {
+    "addr": "0x12bfc4",
+    "name": "CCanBaojun::CalcRadar(unsigned char)",
+    "symbol": "_ZN10CCanBaojun9CalcRadarEh",
+    "types": [
+      "void*",
+      "unsigned char"
+    ],
+    "return": "unsigned char",
+    "member": true,
+    "inferred_kuna_return": "char"
+  },
+  "0x169a18": {
+    "addr": "0x169a18",
+    "name": "CCanBenzHz::CalcRadar(unsigned char)",
+    "symbol": "_ZN10CCanBenzHz9CalcRadarEh",
+    "types": [
+      "void*",
+      "unsigned char"
+    ],
+    "return": "unsigned char",
+    "member": true,
+    "inferred_kuna_return": "char"
+  },
+  "0x1843f8": {
+    "addr": "0x1843f8",
+    "name": "CCanBenzWc::CalcRadar(unsigned char)",
+    "symbol": "_ZN10CCanBenzWc9CalcRadarEh",
+    "types": [
+      "void*",
+      "unsigned char"
+    ],
+    "return": "unsigned char",
+    "member": true,
+    "inferred_kuna_return": "char"
+  },
+  "0x15474c": {
+    "addr": "0x15474c",
+    "name": "CCanBlsuM3::CalcRadar(unsigned char)",
+    "symbol": "_ZN10CCanBlsuM39CalcRadarEh",
+    "types": [
+      "void*",
+      "unsigned char"
+    ],
+    "return": "unsigned int",
+    "member": true,
+    "inferred_kuna_return": "unsigned int"
+  },
+  "0x1ac17a": {
+    "addr": "0x1ac17a",
+    "name": "CCanBlsuOd::CalcRadar(unsigned char)",
+    "symbol": "_ZN10CCanBlsuOd9CalcRadarEh",
+    "types": [
+      "void*",
+      "unsigned char"
+    ],
+    "return": "unsigned int",
+    "member": true,
+    "inferred_kuna_return": "unsigned int"
+  },
+  "0x1c3dda": {
+    "addr": "0x1c3dda",
+    "name": "CCanBmwRzc::CalcRadarValue(unsigned char)",
+    "symbol": "_ZN10CCanBmwRzc14CalcRadarValueEh",
+    "types": [
+      "void*",
+      "unsigned char"
+    ],
+    "return": "unsigned int",
+    "member": true,
+    "inferred_kuna_return": "unsigned int"
+  },
+  "0x1b10c8": {
+    "addr": "0x1b10c8",
+    "name": "CCanBydRsw::CalcRadar(unsigned char)",
+    "symbol": "_ZN10CCanBydRsw9CalcRadarEh",
+    "types": [
+      "void*",
+      "unsigned char"
+    ],
+    "return": "unsigned char",
+    "member": true,
+    "inferred_kuna_return": "char"
+  },
+  "0x1891d2": {
+    "addr": "0x1891d2",
+    "name": "CCanCcH2Wc::CalcRadar(unsigned char)",
+    "symbol": "_ZN10CCanCcH2Wc9CalcRadarEh",
+    "types": [
+      "void*",
+      "unsigned char"
+    ],
+    "return": "unsigned char",
+    "member": true,
+    "inferred_kuna_return": "char"
+  },
+  "0x1874c6": {
+    "addr": "0x1874c6",
+    "name": "CCanCcH6Wc::CalcRadar(unsigned char)",
+    "symbol": "_ZN10CCanCcH6Wc9CalcRadarEh",
+    "types": [
+      "void*",
+      "unsigned char"
+    ],
+    "return": "unsigned int",
+    "member": true,
+    "inferred_kuna_return": "uint4"
+  },
+  "0x1a162c": {
+    "addr": "0x1a162c",
+    "name": "CCanCcHfDj::CalcRadar(unsigned char)",
+    "symbol": "_ZN10CCanCcHfDj9CalcRadarEh",
+    "types": [
+      "void*",
+      "unsigned char"
+    ],
+    "return": "unsigned int",
+    "member": true,
+    "inferred_kuna_return": "unsigned int"
+  },
+  "0x1fc24c": {
+    "addr": "0x1fc24c",
+    "name": "CCanDaFaWc::CalcRadar(unsigned char)",
+    "symbol": "_ZN10CCanDaFaWc9CalcRadarEh",
+    "types": [
+      "void*",
+      "unsigned char"
+    ],
+    "return": "unsigned int",
+    "member": true,
+    "inferred_kuna_return": "uint4"
+  },
+  "0x152bdc": {
+    "addr": "0x152bdc",
+    "name": "CCanDfJyX5::CalcRadar(unsigned char)",
+    "symbol": "_ZN10CCanDfJyX59CalcRadarEh",
+    "types": [
+      "void*",
+      "unsigned char"
+    ],
+    "return": "unsigned int",
+    "member": true,
+    "inferred_kuna_return": "uint4"
+  },
+  "0x1bc690": {
+    "addr": "0x1bc690",
+    "name": "CCanFordDj::calcRadar(unsigned char)",
+    "symbol": "_ZN10CCanFordDj9calcRadarEh",
+    "types": [
+      "void*",
+      "unsigned char"
+    ],
+    "return": "unsigned char",
+    "member": true,
+    "inferred_kuna_return": "char"
+  },
+  "0x17dcfc": {
+    "addr": "0x17dcfc",
+    "name": "CCanFordWc::CalcLtRadar(unsigned char)",
+    "symbol": "_ZN10CCanFordWc11CalcLtRadarEh",
+    "types": [
+      "void*",
+      "unsigned char"
+    ],
+    "return": "unsigned int",
+    "member": true,
+    "inferred_kuna_return": "unsigned int"
+  },
+  "0x17de18": {
+    "addr": "0x17de18",
+    "name": "CCanFordWc::CalcRadar(unsigned char)",
+    "symbol": "_ZN10CCanFordWc9CalcRadarEh",
+    "types": [
+      "void*",
+      "unsigned char"
+    ],
+    "return": "unsigned char",
+    "member": true,
+    "inferred_kuna_return": "char"
+  },
+  "0x1c91ec": {
+    "addr": "0x1c91ec",
+    "name": "CCanFordXc::CalcLtRadar(unsigned char)",
+    "symbol": "_ZN10CCanFordXc11CalcLtRadarEh",
+    "types": [
+      "void*",
+      "unsigned char"
+    ],
+    "return": "unsigned int",
+    "member": true,
+    "inferred_kuna_return": "int4"
+  },
+  "0x1c91d6": {
+    "addr": "0x1c91d6",
+    "name": "CCanFordXc::CalcRadar(unsigned char)",
+    "symbol": "_ZN10CCanFordXc9CalcRadarEh",
+    "types": [
+      "void*",
+      "unsigned char"
+    ],
+    "return": "unsigned int",
+    "member": true,
+    "inferred_kuna_return": "unsigned int"
+  },
+  "0x199056": {
+    "addr": "0x199056",
+    "name": "CCanGM_Rzc::CalcRadar(unsigned char)",
+    "symbol": "_ZN10CCanGM_Rzc9CalcRadarEh",
+    "types": [
+      "void*",
+      "unsigned char"
+    ],
+    "return": "unsigned int",
+    "member": true,
+    "inferred_kuna_return": "int4"
+  },
+  "0x16d712": {
+    "addr": "0x16d712",
+    "name": "CCanGolfWc::CalcLtRadar(unsigned char)",
+    "symbol": "_ZN10CCanGolfWc11CalcLtRadarEh",
+    "types": [
+      "void*",
+      "unsigned char"
+    ],
+    "return": "unsigned int",
+    "member": true,
+    "inferred_kuna_return": "unsigned int"
+  },
+  "0x16d646": {
+    "addr": "0x16d646",
+    "name": "CCanGolfWc::CalcRadar(unsigned char)",
+    "symbol": "_ZN10CCanGolfWc9CalcRadarEh",
+    "types": [
+      "void*",
+      "unsigned char"
+    ],
+    "return": "unsigned char",
+    "member": true,
+    "inferred_kuna_return": "char"
+  },
+  "0xc7e16": {
+    "addr": "0xc7e16",
+    "name": "CCanHanler::GetFsCanTp()",
+    "symbol": "_ZN10CCanHanler10GetFsCanTpEv",
+    "types": [],
+    "return": "unsigned int",
+    "member": false,
+    "inferred_kuna_return": "void"
+  },
+  "0x13ebc4": {
+    "addr": "0x13ebc4",
+    "name": "CCanKadjar::CalcLtRadar(unsigned char)",
+    "symbol": "_ZN10CCanKadjar11CalcLtRadarEh",
+    "types": [
+      "void*",
+      "unsigned char"
+    ],
+    "return": "unsigned char",
+    "member": true,
+    "inferred_kuna_return": "char"
+  },
+  "0x13f878": {
+    "addr": "0x13f878",
+    "name": "CCanKadjar::RadarVol(int, int)",
+    "symbol": "_ZN10CCanKadjar8RadarVolEii",
+    "types": [
+      "void*",
+      "int",
+      "int"
+    ],
+    "return": "void",
+    "member": true,
+    "inferred_kuna_return": "void"
+  },
+  "0x13f434": {
+    "addr": "0x13f434",
+    "name": "CCanKadjar::CalcRadar(unsigned char)",
+    "symbol": "_ZN10CCanKadjar9CalcRadarEh",
+    "types": [
+      "void*",
+      "unsigned char"
+    ],
+    "return": "unsigned char",
+    "member": true,
+    "inferred_kuna_return": "char"
+  },
+  "0x1a7f66": {
+    "addr": "0x1a7f66",
+    "name": "CCanMgZsWc::CalcRadar(unsigned char)",
+    "symbol": "_ZN10CCanMgZsWc9CalcRadarEh",
+    "types": [
+      "void*",
+      "unsigned char"
+    ],
+    "return": "unsigned char",
+    "member": true,
+    "inferred_kuna_return": "char"
+  },
+  "0x1228f4": {
+    "addr": "0x1228f4",
+    "name": "CCanNissan::CalcRadar(unsigned char)",
+    "symbol": "_ZN10CCanNissan9CalcRadarEh",
+    "types": [
+      "void*",
+      "unsigned char"
+    ],
+    "return": "unsigned char",
+    "member": true,
+    "inferred_kuna_return": "char"
+  },
+  "0x162cdc": {
+    "addr": "0x162cdc",
+    "name": "CCanPSARzc::CalcRadar(unsigned char)",
+    "symbol": "_ZN10CCanPSARzc9CalcRadarEh",
+    "types": [
+      "void*",
+      "unsigned char"
+    ],
+    "return": "unsigned int",
+    "member": true,
+    "inferred_kuna_return": "uint4"
+  },
+  "0x15d838": {
+    "addr": "0x15d838",
+    "name": "CCanRenaul::CalcRadar(unsigned char)",
+    "symbol": "_ZN10CCanRenaul9CalcRadarEh",
+    "types": [
+      "void*",
+      "unsigned char"
+    ],
+    "return": "unsigned char",
+    "member": true,
+    "inferred_kuna_return": "char"
+  },
+  "0x12661c": {
+    "addr": "0x12661c",
+    "name": "CCanSailWc::CalcRadar(unsigned char)",
+    "symbol": "_ZN10CCanSailWc9CalcRadarEh",
+    "types": [
+      "void*",
+      "unsigned char"
+    ],
+    "return": "unsigned char",
+    "member": true,
+    "inferred_kuna_return": "char"
+  },
+  "0x195680": {
+    "addr": "0x195680",
+    "name": "CCanSciDst::CalcRadar(unsigned char)",
+    "symbol": "_ZN10CCanSciDst9CalcRadarEh",
+    "types": [
+      "void*",
+      "unsigned char"
+    ],
+    "return": "unsigned int",
+    "member": true,
+    "inferred_kuna_return": "unsigned int"
+  },
+  "0x1715e8": {
+    "addr": "0x1715e8",
+    "name": "CCanSciRzc::CalcRadar(unsigned char, unsigned char)",
+    "symbol": "_ZN10CCanSciRzc9CalcRadarEhh",
+    "types": [
+      "void*",
+      "unsigned char",
+      "unsigned char"
+    ],
+    "return": "unsigned char",
+    "member": true,
+    "inferred_kuna_return": "char"
+  },
+  "0x13b350": {
+    "addr": "0x13b350",
+    "name": "CCanSenova::CalcRadar(unsigned char)",
+    "symbol": "_ZN10CCanSenova9CalcRadarEh",
+    "types": [
+      "void*",
+      "unsigned char"
+    ],
+    "return": "unsigned char",
+    "member": true,
+    "inferred_kuna_return": "char"
+  },
+  "0x1b72be": {
+    "addr": "0x1b72be",
+    "name": "CCanSwmRzc::CalcRadar(unsigned char, unsigned char)",
+    "symbol": "_ZN10CCanSwmRzc9CalcRadarEhh",
+    "types": [
+      "void*",
+      "unsigned char",
+      "unsigned char"
+    ],
+    "return": "unsigned char",
+    "member": true,
+    "inferred_kuna_return": "char"
+  },
+  "0x1c338c": {
+    "addr": "0x1c338c",
+    "name": "CCanTaTaLz::calcRadar(unsigned char)",
+    "symbol": "_ZN10CCanTaTaLz9calcRadarEh",
+    "types": [
+      "void*",
+      "unsigned char"
+    ],
+    "return": "unsigned char",
+    "member": true,
+    "inferred_kuna_return": "char"
+  },
+  "0x1b5a58": {
+    "addr": "0x1b5a58",
+    "name": "CCanTaTaWc::CalcRadar(unsigned char)",
+    "symbol": "_ZN10CCanTaTaWc9CalcRadarEh",
+    "types": [
+      "void*",
+      "unsigned char"
+    ],
+    "return": "unsigned char",
+    "member": true,
+    "inferred_kuna_return": "char"
+  },
+  "0x11f460": {
+    "addr": "0x11f460",
+    "name": "CCanToyota::CalcRadar(unsigned char)",
+    "symbol": "_ZN10CCanToyota9CalcRadarEh",
+    "types": [
+      "void*",
+      "unsigned char"
+    ],
+    "return": "unsigned char",
+    "member": true,
+    "inferred_kuna_return": "char"
+  },
+  "0x19fbc4": {
+    "addr": "0x19fbc4",
+    "name": "CCanX80Rzc::CalcRadar(unsigned char, unsigned char)",
+    "symbol": "_ZN10CCanX80Rzc9CalcRadarEhh",
+    "types": [
+      "void*",
+      "unsigned char",
+      "unsigned char"
+    ],
+    "return": "unsigned char",
+    "member": true,
+    "inferred_kuna_return": "char"
+  },
+  "0x142ad8": {
+    "addr": "0x142ad8",
+    "name": "CCanZtDMx5::CalcRadar2(unsigned char)",
+    "symbol": "_ZN10CCanZtDMx510CalcRadar2Eh",
+    "types": [
+      "void*",
+      "unsigned char"
+    ],
+    "return": "unsigned int",
+    "member": true,
+    "inferred_kuna_return": "uint4"
+  },
+  "0x142a12": {
+    "addr": "0x142a12",
+    "name": "CCanZtDMx5::CalcRadar(unsigned char, int)",
+    "symbol": "_ZN10CCanZtDMx59CalcRadarEhi",
+    "types": [
+      "void*",
+      "unsigned char",
+      "int"
+    ],
+    "return": "unsigned int",
+    "member": true,
+    "inferred_kuna_return": "uint4"
+  },
+  "0x15c9d0": {
+    "addr": "0x15c9d0",
+    "name": "CCanAccord8::CalcRadar(unsigned char)",
+    "symbol": "_ZN11CCanAccord89CalcRadarEh",
+    "types": [
+      "void*",
+      "unsigned char"
+    ],
+    "return": "unsigned char",
+    "member": true,
+    "inferred_kuna_return": "char"
+  },
+  "0x1e27e8": {
+    "addr": "0x1e27e8",
+    "name": "CCanAudi2Lz::CalcRadar(unsigned char)",
+    "symbol": "_ZN11CCanAudi2Lz9CalcRadarEh",
+    "types": [
+      "void*",
+      "unsigned char"
+    ],
+    "return": "unsigned int",
+    "member": true,
+    "inferred_kuna_return": "uint4"
+  },
+  "0x14dd4e": {
+    "addr": "0x14dd4e",
+    "name": "CCanBC_VITO::CalcRadar(unsigned char)",
+    "symbol": "_ZN11CCanBC_VITO9CalcRadarEh",
+    "types": [
+      "void*",
+      "unsigned char"
+    ],
+    "return": "unsigned int",
+    "member": true,
+    "inferred_kuna_return": "uint4"
+  },
+  "0x16b928": {
+    "addr": "0x16b928",
+    "name": "CCanBC_ZMYT::CalcRadar(unsigned char, int)",
+    "symbol": "_ZN11CCanBC_ZMYT9CalcRadarEhi",
+    "types": [
+      "void*",
+      "unsigned char",
+      "int"
+    ],
+    "return": "unsigned int",
+    "member": true,
+    "inferred_kuna_return": "uint4"
+  },
+  "0x1a217e": {
+    "addr": "0x1a217e",
+    "name": "CCanBYDS6S7::CalcRadar(int)",
+    "symbol": "_ZN11CCanBYDS6S79CalcRadarEi",
+    "types": [
+      "void*",
+      "int"
+    ],
+    "return": "unsigned int",
+    "member": true,
+    "inferred_kuna_return": "int4"
+  },
+  "0x19ab4c": {
+    "addr": "0x19ab4c",
+    "name": "CCanBencRzc::CalcRadar(unsigned char)",
+    "symbol": "_ZN11CCanBencRzc9CalcRadarEh",
+    "types": [
+      "void*",
+      "unsigned char"
+    ],
+    "return": "unsigned char",
+    "member": true,
+    "inferred_kuna_return": "char"
+  },
+  "0x1cfb0c": {
+    "addr": "0x1cfb0c",
+    "name": "CCanBenzLht::CalcRadar(unsigned char)",
+    "symbol": "_ZN11CCanBenzLht9CalcRadarEh",
+    "types": [
+      "void*",
+      "unsigned char"
+    ],
+    "return": "unsigned int",
+    "member": true,
+    "inferred_kuna_return": "unsigned int"
+  },
+  "0x1b53f2": {
+    "addr": "0x1b53f2",
+    "name": "CCanBmw2_Lz::CalcRadar(unsigned char)",
+    "symbol": "_ZN11CCanBmw2_Lz9CalcRadarEh",
+    "types": [
+      "void*",
+      "unsigned char"
+    ],
+    "return": "unsigned int",
+    "member": true,
+    "inferred_kuna_return": "uint4"
+  },
+  "0x1a53d8": {
+    "addr": "0x1a53d8",
+    "name": "CCanBydM6Dj::CalcRadar(unsigned char)",
+    "symbol": "_ZN11CCanBydM6Dj9CalcRadarEh",
+    "types": [
+      "void*",
+      "unsigned char"
+    ],
+    "return": "unsigned char",
+    "member": true,
+    "inferred_kuna_return": "char"
+  },
+  "0x194904": {
+    "addr": "0x194904",
+    "name": "CCanBydS6Sr::CalcRadar(unsigned char)",
+    "symbol": "_ZN11CCanBydS6Sr9CalcRadarEh",
+    "types": [
+      "void*",
+      "unsigned char"
+    ],
+    "return": "unsigned char",
+    "member": true,
+    "inferred_kuna_return": "char"
+  },
+  "0x19a0e0": {
+    "addr": "0x19a0e0",
+    "name": "CCanBydS_Od::CalcRadar(unsigned char)",
+    "symbol": "_ZN11CCanBydS_Od9CalcRadarEh",
+    "types": [
+      "void*",
+      "unsigned char"
+    ],
+    "return": "unsigned int",
+    "member": true,
+    "inferred_kuna_return": "unsigned int"
+  },
+  "0x1b170c": {
+    "addr": "0x1b170c",
+    "name": "CCanChanAOd::calcRadar(unsigned char)",
+    "symbol": "_ZN11CCanChanAOd9calcRadarEh",
+    "types": [
+      "void*",
+      "unsigned char"
+    ],
+    "return": "unsigned char",
+    "member": true,
+    "inferred_kuna_return": "char"
+  },
+  "0x19bbd8": {
+    "addr": "0x19bbd8",
+    "name": "CCanChanAWc::CalcRadar(unsigned char)",
+    "symbol": "_ZN11CCanChanAWc9CalcRadarEh",
+    "types": [
+      "void*",
+      "unsigned char"
+    ],
+    "return": "unsigned char",
+    "member": true,
+    "inferred_kuna_return": "char"
+  },
+  "0x18b94a": {
+    "addr": "0x18b94a",
+    "name": "CCanCheryWc::CalcRadar(unsigned char)",
+    "symbol": "_ZN11CCanCheryWc9CalcRadarEh",
+    "types": [
+      "void*",
+      "unsigned char"
+    ],
+    "return": "unsigned char",
+    "member": true,
+    "inferred_kuna_return": "char"
+  },
+  "0x185e34": {
+    "addr": "0x185e34",
+    "name": "CCanCrownWc::CalcRadar(unsigned char)",
+    "symbol": "_ZN11CCanCrownWc9CalcRadarEh",
+    "types": [
+      "void*",
+      "unsigned char"
+    ],
+    "return": "unsigned int",
+    "member": true,
+    "inferred_kuna_return": "uint4"
+  },
+  "0x145e74": {
+    "addr": "0x145e74",
+    "name": "CCanDfFg580::CalcRadar(unsigned char, unsigned char)",
+    "symbol": "_ZN11CCanDfFg5809CalcRadarEhh",
+    "types": [
+      "void*",
+      "unsigned char",
+      "unsigned char"
+    ],
+    "return": "unsigned char",
+    "member": true,
+    "inferred_kuna_return": "char"
+  },
+  "0x19c12c": {
+    "addr": "0x19c12c",
+    "name": "CCanDffg_Od::CalcRadar(unsigned char, unsigned char)",
+    "symbol": "_ZN11CCanDffg_Od9CalcRadarEhh",
+    "types": [
+      "void*",
+      "unsigned char",
+      "unsigned char"
+    ],
+    "return": "unsigned int",
+    "member": true,
+    "inferred_kuna_return": "uint4"
+  },
+  "0x1fd488": {
+    "addr": "0x1fd488",
+    "name": "CCanFotonOd::CalcRadar(unsigned char)",
+    "symbol": "_ZN11CCanFotonOd9CalcRadarEh",
+    "types": [
+      "void*",
+      "unsigned char"
+    ],
+    "return": "unsigned char",
+    "member": true,
+    "inferred_kuna_return": "char"
+  },
+  "0x168e84": {
+    "addr": "0x168e84",
+    "name": "CCanHanT_OD::CalcRadar(unsigned char)",
+    "symbol": "_ZN11CCanHanT_OD9CalcRadarEh",
+    "types": [
+      "void*",
+      "unsigned char"
+    ],
+    "return": "unsigned char",
+    "member": true,
+    "inferred_kuna_return": "char"
+  },
+  "0x121d54": {
+    "addr": "0x121d54",
+    "name": "CCanHondaDA::CalcRadar(unsigned char)",
+    "symbol": "_ZN11CCanHondaDA9CalcRadarEh",
+    "types": [
+      "void*",
+      "unsigned char"
+    ],
+    "return": "unsigned char",
+    "member": true,
+    "inferred_kuna_return": "char"
+  },
+  "0x17c4e8": {
+    "addr": "0x17c4e8",
+    "name": "CCanHondaWc::CalcRadar(unsigned char)",
+    "symbol": "_ZN11CCanHondaWc9CalcRadarEh",
+    "types": [
+      "void*",
+      "unsigned char"
+    ],
+    "return": "unsigned char",
+    "member": true,
+    "inferred_kuna_return": "char"
+  },
+  "0x12af84": {
+    "addr": "0x12af84",
+    "name": "CCanHyundai::CalcRadar(unsigned char)",
+    "symbol": "_ZN11CCanHyundai9CalcRadarEh",
+    "types": [
+      "void*",
+      "unsigned char"
+    ],
+    "return": "unsigned int",
+    "member": true,
+    "inferred_kuna_return": "int4"
+  },
+  "0x1b90d8": {
+    "addr": "0x1b90d8",
+    "name": "CCanKaWeiWc::CalcRadar(unsigned char)",
+    "symbol": "_ZN11CCanKaWeiWc9CalcRadarEh",
+    "types": [
+      "void*",
+      "unsigned char"
+    ],
+    "return": "unsigned char",
+    "member": true,
+    "inferred_kuna_return": "char"
+  },
+  "0x19621c": {
+    "addr": "0x19621c",
+    "name": "CCanLexusLz::calcRadar(unsigned char)",
+    "symbol": "_ZN11CCanLexusLz9calcRadarEh",
+    "types": [
+      "void*",
+      "unsigned char"
+    ],
+    "return": "unsigned char",
+    "member": true,
+    "inferred_kuna_return": "char"
+  },
+  "0x15a2a8": {
+    "addr": "0x15a2a8",
+    "name": "CCanMZD_CX5::calcRadar(unsigned char)",
+    "symbol": "_ZN11CCanMZD_CX59calcRadarEh",
+    "types": [
+      "void*",
+      "unsigned char"
+    ],
+    "return": "unsigned char",
+    "member": true,
+    "inferred_kuna_return": "char"
+  },
+  "0x1ac7b4": {
+    "addr": "0x1ac7b4",
+    "name": "CCanMZD_Rzc::CalcRadar(unsigned char)",
+    "symbol": "_ZN11CCanMZD_Rzc9CalcRadarEh",
+    "types": [
+      "void*",
+      "unsigned char"
+    ],
+    "return": "unsigned char",
+    "member": true,
+    "inferred_kuna_return": "char"
+  },
+  "0x1c9bd4": {
+    "addr": "0x1c9bd4",
+    "name": "CCanVolvoOd::CalcRadar(unsigned char)",
+    "symbol": "_ZN11CCanVolvoOd9CalcRadarEh",
+    "types": [
+      "void*",
+      "unsigned char"
+    ],
+    "return": "unsigned char",
+    "member": true,
+    "inferred_kuna_return": "char"
+  },
+  "0x1479a4": {
+    "addr": "0x1479a4",
+    "name": "CCanB50_2016::CalcRadar(unsigned char)",
+    "symbol": "_ZN12CCanB50_20169CalcRadarEh",
+    "types": [
+      "void*",
+      "unsigned char"
+    ],
+    "return": "unsigned char",
+    "member": true,
+    "inferred_kuna_return": "char"
+  },
+  "0x144226": {
+    "addr": "0x144226",
+    "name": "CCanBMW_Mini::CalcRadar(unsigned char, int)",
+    "symbol": "_ZN12CCanBMW_Mini9CalcRadarEhi",
+    "types": [
+      "void*",
+      "unsigned char",
+      "int"
+    ],
+    "return": "unsigned char",
+    "member": true,
+    "inferred_kuna_return": "char"
+  },
+  "0x189d7c": {
+    "addr": "0x189d7c",
+    "name": "CCanBMW_ZMYT::CalcRadar(unsigned char, int)",
+    "symbol": "_ZN12CCanBMW_ZMYT9CalcRadarEhi",
+    "types": [
+      "void*",
+      "unsigned char",
+      "int"
+    ],
+    "return": "unsigned int",
+    "member": true,
+    "inferred_kuna_return": "uint4"
+  },
+  "0x18c9b0": {
+    "addr": "0x18c9b0",
+    "name": "CCanBaoJunWc::CalcRadar(unsigned char)",
+    "symbol": "_ZN12CCanBaoJunWc9CalcRadarEh",
+    "types": [
+      "void*",
+      "unsigned char"
+    ],
+    "return": "unsigned char",
+    "member": true,
+    "inferred_kuna_return": "char"
+  },
+  "0x1de206": {
+    "addr": "0x1de206",
+    "name": "CCanBzC200Lz::CalcRadar(unsigned char)",
+    "symbol": "_ZN12CCanBzC200Lz9CalcRadarEh",
+    "types": [
+      "void*",
+      "unsigned char"
+    ],
+    "return": "unsigned char",
+    "member": true,
+    "inferred_kuna_return": "char"
+  },
+  "0x1365a0": {
+    "addr": "0x1365a0",
+    "name": "CCanChrOthRZ::CalcRadar(unsigned char)",
+    "symbol": "_ZN12CCanChrOthRZ9CalcRadarEh",
+    "types": [
+      "void*",
+      "unsigned char"
+    ],
+    "return": "unsigned char",
+    "member": true,
+    "inferred_kuna_return": "char"
+  },
+  "0x1ab7f4": {
+    "addr": "0x1ab7f4",
+    "name": "CCanDfJyX5Wc::CalcRadar(unsigned char)",
+    "symbol": "_ZN12CCanDfJyX5Wc9CalcRadarEh",
+    "types": [
+      "void*",
+      "unsigned char"
+    ],
+    "return": "unsigned char",
+    "member": true,
+    "inferred_kuna_return": "char"
+  },
+  "0x17bb28": {
+    "addr": "0x17bb28",
+    "name": "CCanDffgS560::CalcRadar(unsigned char)",
+    "symbol": "_ZN12CCanDffgS5609CalcRadarEh",
+    "types": [
+      "void*",
+      "unsigned char"
+    ],
+    "return": "unsigned int",
+    "member": true,
+    "inferred_kuna_return": "uint4"
+  },
+  "0x1521cc": {
+    "addr": "0x1521cc",
+    "name": "CCanGeelyBoy::CalcRadar(unsigned char)",
+    "symbol": "_ZN12CCanGeelyBoy9CalcRadarEh",
+    "types": [
+      "void*",
+      "unsigned char"
+    ],
+    "return": "unsigned char",
+    "member": true,
+    "inferred_kuna_return": "char"
+  },
+  "0x148626": {
+    "addr": "0x148626",
+    "name": "CCanGeelyEC7::CalcRadar(unsigned char)",
+    "symbol": "_ZN12CCanGeelyEC79CalcRadarEh",
+    "types": [
+      "void*",
+      "unsigned char"
+    ],
+    "return": "unsigned char",
+    "member": true,
+    "inferred_kuna_return": "char"
+  },
+  "0x11bda6": {
+    "addr": "0x11bda6",
+    "name": "CCanGolfBase::CalcRadarValue(unsigned char, unsigned char)",
+    "symbol": "_ZN12CCanGolfBase14CalcRadarValueEhh",
+    "types": [
+      "void*",
+      "unsigned char",
+      "unsigned char"
+    ],
+    "return": "unsigned char",
+    "member": true,
+    "inferred_kuna_return": "char"
+  },
+  "0x1d42c6": {
+    "addr": "0x1d42c6",
+    "name": "CCanJaguarLz::calcRadar(unsigned char)",
+    "symbol": "_ZN12CCanJaguarLz9calcRadarEh",
+    "types": [
+      "void*",
+      "unsigned char"
+    ],
+    "return": "unsigned int",
+    "member": true,
+    "inferred_kuna_return": "uint4"
+  },
+  "0x1574f4": {
+    "addr": "0x1574f4",
+    "name": "CCanKrSeries::CalcRadar(unsigned char)",
+    "symbol": "_ZN12CCanKrSeries9CalcRadarEh",
+    "types": [
+      "void*",
+      "unsigned char"
+    ],
+    "return": "unsigned int",
+    "member": true,
+    "inferred_kuna_return": "bool"
+  },
+  "0x1d0448": {
+    "addr": "0x1d0448",
+    "name": "CCanLexusBnr::calcRadar(unsigned char)",
+    "symbol": "_ZN12CCanLexusBnr9calcRadarEh",
+    "types": [
+      "void*",
+      "unsigned char"
+    ],
+    "return": "unsigned char",
+    "member": true,
+    "inferred_kuna_return": "char"
+  },
+  "0x1cb1fc": {
+    "addr": "0x1cb1fc",
+    "name": "CCanLexushLz::calcRadar(unsigned char)",
+    "symbol": "_ZN12CCanLexushLz9calcRadarEh",
+    "types": [
+      "void*",
+      "unsigned char"
+    ],
+    "return": "unsigned char",
+    "member": true,
+    "inferred_kuna_return": "char"
+  },
+  "0x14b450": {
+    "addr": "0x14b450",
+    "name": "CCanLifanAll::CalcRadar(unsigned char)",
+    "symbol": "_ZN12CCanLifanAll9CalcRadarEh",
+    "types": [
+      "void*",
+      "unsigned char"
+    ],
+    "return": "unsigned char",
+    "member": true,
+    "inferred_kuna_return": "char"
+  },
+  "0x146610": {
+    "addr": "0x146610",
+    "name": "CCanMZD3_Cx4::CalcRadar(unsigned char)",
+    "symbol": "_ZN12CCanMZD3_Cx49CalcRadarEh",
+    "types": [
+      "void*",
+      "unsigned char"
+    ],
+    "return": "unsigned char",
+    "member": true,
+    "inferred_kuna_return": "char"
+  },
+  "0x1e9cc8": {
+    "addr": "0x1e9cc8",
+    "name": "CCanNissanBy::CalcRadar(unsigned char)",
+    "symbol": "_ZN12CCanNissanBy9CalcRadarEh",
+    "types": [
+      "void*",
+      "unsigned char"
+    ],
+    "return": "unsigned char",
+    "member": true,
+    "inferred_kuna_return": "char"
+  },
+  "0x1770f0": {
+    "addr": "0x1770f0",
+    "name": "CCanNissanWc::CalcRadar(unsigned char, unsigned char)",
+    "symbol": "_ZN12CCanNissanWc9CalcRadarEhh",
+    "types": [
+      "void*",
+      "unsigned char",
+      "unsigned char"
+    ],
+    "return": "unsigned char",
+    "member": true,
+    "inferred_kuna_return": "char"
+  },
+  "0x167678": {
+    "addr": "0x167678",
+    "name": "CCanQorosBnr::CalcRadar(unsigned char)",
+    "symbol": "_ZN12CCanQorosBnr9CalcRadarEh",
+    "types": [
+      "void*",
+      "unsigned char"
+    ],
+    "return": "unsigned char",
+    "member": true,
+    "inferred_kuna_return": "char"
+  },
+  "0x12fea2": {
+    "addr": "0x12fea2",
+    "name": "CCanRoewe950::CalcRadar(unsigned char)",
+    "symbol": "_ZN12CCanRoewe9509CalcRadarEh",
+    "types": [
+      "void*",
+      "unsigned char"
+    ],
+    "return": "unsigned char",
+    "member": true,
+    "inferred_kuna_return": "char"
+  },
+  "0x1a3eac": {
+    "addr": "0x1a3eac",
+    "name": "CCanSeDx7Rzc::CalcRadar(unsigned char)",
+    "symbol": "_ZN12CCanSeDx7Rzc9CalcRadarEh",
+    "types": [
+      "void*",
+      "unsigned char"
+    ],
+    "return": "unsigned char",
+    "member": true,
+    "inferred_kuna_return": "char"
+  },
+  "0x19f4d0": {
+    "addr": "0x19f4d0",
+    "name": "CCanSenovaOd::CalcRadar(unsigned char)",
+    "symbol": "_ZN12CCanSenovaOd9CalcRadarEh",
+    "types": [
+      "void*",
+      "unsigned char"
+    ],
+    "return": "unsigned char",
+    "member": true,
+    "inferred_kuna_return": "char"
+  },
+  "0x1d481c": {
+    "addr": "0x1d481c",
+    "name": "CCanSubuarLz::calcRadar(unsigned char)",
+    "symbol": "_ZN12CCanSubuarLz9calcRadarEh",
+    "types": [
+      "void*",
+      "unsigned char"
+    ],
+    "return": "unsigned char",
+    "member": true,
+    "inferred_kuna_return": "char"
+  },
+  "0x1b81b0": {
+    "addr": "0x1b81b0",
+    "name": "CCanSubuarXp::CalcRadar(unsigned char)",
+    "symbol": "_ZN12CCanSubuarXp9CalcRadarEh",
+    "types": [
+      "void*",
+      "unsigned char"
+    ],
+    "return": "unsigned char",
+    "member": true,
+    "inferred_kuna_return": "char"
+  },
+  "0x1b02b0": {
+    "addr": "0x1b02b0",
+    "name": "CCanToyotaDj::CalcRadar(unsigned char)",
+    "symbol": "_ZN12CCanToyotaDj9CalcRadarEh",
+    "types": [
+      "void*",
+      "unsigned char"
+    ],
+    "return": "unsigned char",
+    "member": true,
+    "inferred_kuna_return": "char"
+  },
+  "0x1f7eec": {
+    "addr": "0x1f7eec",
+    "name": "CCanToyotaTd::CalcRadar(unsigned char)",
+    "symbol": "_ZN12CCanToyotaTd9CalcRadarEh",
+    "types": [
+      "void*",
+      "unsigned char"
+    ],
+    "return": "unsigned char",
+    "member": true,
+    "inferred_kuna_return": "char"
+  },
+  "0x1f23d8": {
+    "addr": "0x1f23d8",
+    "name": "CCanToyotaTs::CalcRadar(unsigned char)",
+    "symbol": "_ZN12CCanToyotaTs9CalcRadarEh",
+    "types": [
+      "void*",
+      "unsigned char"
+    ],
+    "return": "unsigned char",
+    "member": true,
+    "inferred_kuna_return": "char"
+  },
+  "0x16fef4": {
+    "addr": "0x16fef4",
+    "name": "CCanToyotaWc::CalcRadar(unsigned char)",
+    "symbol": "_ZN12CCanToyotaWc9CalcRadarEh",
+    "types": [
+      "void*",
+      "unsigned char"
+    ],
+    "return": "unsigned char",
+    "member": true,
+    "inferred_kuna_return": "char"
+  },
+  "0x1d3798": {
+    "addr": "0x1d3798",
+    "name": "CCanToyotaXc::CalcRadar(unsigned char)",
+    "symbol": "_ZN12CCanToyotaXc9CalcRadarEh",
+    "types": [
+      "void*",
+      "unsigned char"
+    ],
+    "return": "unsigned char",
+    "member": true,
+    "inferred_kuna_return": "char"
+  },
+  "0x12cb78": {
+    "addr": "0x12cb78",
+    "name": "CCanTrumpchi::CalcRadar(unsigned char, unsigned char)",
+    "symbol": "_ZN12CCanTrumpchi9CalcRadarEhh",
+    "types": [
+      "void*",
+      "unsigned char",
+      "unsigned char"
+    ],
+    "return": "unsigned char",
+    "member": true,
+    "inferred_kuna_return": "char"
+  },
+  "0x1c2420": {
+    "addr": "0x1c2420",
+    "name": "CCanVolvoRzc::CalcRadar(unsigned char)",
+    "symbol": "_ZN12CCanVolvoRzc9CalcRadarEh",
+    "types": [
+      "void*",
+      "unsigned char"
+    ],
+    "return": "unsigned char",
+    "member": true,
+    "inferred_kuna_return": "char"
+  },
+  "0x1a0ef0": {
+    "addr": "0x1a0ef0",
+    "name": "CCanVolvoXfy::CalcRadar(unsigned char)",
+    "symbol": "_ZN12CCanVolvoXfy9CalcRadarEh",
+    "types": [
+      "void*",
+      "unsigned char"
+    ],
+    "return": "unsigned char",
+    "member": true,
+    "inferred_kuna_return": "char"
+  },
+  "0x1fa688": {
+    "addr": "0x1fa688",
+    "name": "CCanZxAutoOD::CalcRadar(unsigned char)",
+    "symbol": "_ZN12CCanZxAutoOD9CalcRadarEh",
+    "types": [
+      "void*",
+      "unsigned char"
+    ],
+    "return": "unsigned char",
+    "member": true,
+    "inferred_kuna_return": "char"
+  },
+  "0x154088": {
+    "addr": "0x154088",
+    "name": "CCanAccordXbs::CalcRadar(unsigned char)",
+    "symbol": "_ZN13CCanAccordXbs9CalcRadarEh",
+    "types": [
+      "void*",
+      "unsigned char"
+    ],
+    "return": "unsigned char",
+    "member": true,
+    "inferred_kuna_return": "char"
+  },
+  "0x179e34": {
+    "addr": "0x179e34",
+    "name": "CCanAudi_ZMYT::CalcRadar(unsigned char)",
+    "symbol": "_ZN13CCanAudi_ZMYT9CalcRadarEh",
+    "types": [
+      "void*",
+      "unsigned char"
+    ],
+    "return": "unsigned int",
+    "member": true,
+    "inferred_kuna_return": "uint4"
+  },
+  "0x18e782": {
+    "addr": "0x18e782",
+    "name": "CCanB502016Wc::CalcRadar(unsigned char)",
+    "symbol": "_ZN13CCanB502016Wc9CalcRadarEh",
+    "types": [
+      "void*",
+      "unsigned char"
+    ],
+    "return": "unsigned char",
+    "member": true,
+    "inferred_kuna_return": "char"
+  },
+  "0x154ed2": {
+    "addr": "0x154ed2",
+    "name": "CCanBaicEC180::CalcRadar(unsigned char)",
+    "symbol": "_ZN13CCanBaicEC1809CalcRadarEh",
+    "types": [
+      "void*",
+      "unsigned char"
+    ],
+    "return": "unsigned int",
+    "member": true,
+    "inferred_kuna_return": "unsigned int"
+  },
+  "0x1e70b8": {
+    "addr": "0x1e70b8",
+    "name": "CCanBaicEleOd::CalcRadar(unsigned char)",
+    "symbol": "_ZN13CCanBaicEleOd9CalcRadarEh",
+    "types": [
+      "void*",
+      "unsigned char"
+    ],
+    "return": "unsigned char",
+    "member": true,
+    "inferred_kuna_return": "char"
+  },
+  "0x1fc874": {
+    "addr": "0x1fc874",
+    "name": "CCanBaoTengWc::CalcRadar(unsigned char, unsigned char)",
+    "symbol": "_ZN13CCanBaoTengWc9CalcRadarEhh",
+    "types": [
+      "void*",
+      "unsigned char",
+      "unsigned char"
+    ],
+    "return": "unsigned char",
+    "member": true,
+    "inferred_kuna_return": "char"
+  },
+  "0x1d6ad4": {
+    "addr": "0x1d6ad4",
+    "name": "CCanBmwMiniOd::CalcRadarValue(unsigned char)",
+    "symbol": "_ZN13CCanBmwMiniOd14CalcRadarValueEh",
+    "types": [
+      "void*",
+      "unsigned char"
+    ],
+    "return": "unsigned int",
+    "member": true,
+    "inferred_kuna_return": "uint4"
+  },
+  "0x16a6fe": {
+    "addr": "0x16a6fe",
+    "name": "CCanBmwWithCD::CalcRadar(unsigned char)",
+    "symbol": "_ZN13CCanBmwWithCD9CalcRadarEh",
+    "types": [
+      "void*",
+      "unsigned char"
+    ],
+    "return": "unsigned int",
+    "member": true,
+    "inferred_kuna_return": "uint4"
+  },
+  "0x1d2af0": {
+    "addr": "0x1d2af0",
+    "name": "CCanBwmMiniLz::CalcRadar(unsigned char)",
+    "symbol": "_ZN13CCanBwmMiniLz9CalcRadarEh",
+    "types": [
+      "void*",
+      "unsigned char"
+    ],
+    "return": "unsigned int",
+    "member": true,
+    "inferred_kuna_return": "bool"
+  },
+  "0x15ba60": {
+    "addr": "0x15ba60",
+    "name": "CCanChrOthXbs::CalcRadar(unsigned char, unsigned char)",
+    "symbol": "_ZN13CCanChrOthXbs9CalcRadarEhh",
+    "types": [
+      "void*",
+      "unsigned char",
+      "unsigned char"
+    ],
+    "return": "unsigned char",
+    "member": true,
+    "inferred_kuna_return": "char"
+  },
+  "0x186694": {
+    "addr": "0x186694",
+    "name": "CCanElysionWc::CalcRadar(unsigned char)",
+    "symbol": "_ZN13CCanElysionWc9CalcRadarEh",
+    "types": [
+      "void*",
+      "unsigned char"
+    ],
+    "return": "unsigned int",
+    "member": true,
+    "inferred_kuna_return": "uint4"
+  },
+  "0x1ae5fc": {
+    "addr": "0x1ae5fc",
+    "name": "CCanFiatAllWc::CalcRadar(unsigned char)",
+    "symbol": "_ZN13CCanFiatAllWc9CalcRadarEh",
+    "types": [
+      "void*",
+      "unsigned char"
+    ],
+    "return": "unsigned char",
+    "member": true,
+    "inferred_kuna_return": "char"
+  },
+  "0x17a888": {
+    "addr": "0x17a888",
+    "name": "CCanHyundaiWc::CalcRadar(unsigned char, unsigned char)",
+    "symbol": "_ZN13CCanHyundaiWc9CalcRadarEhh",
+    "types": [
+      "void*",
+      "unsigned char",
+      "unsigned char"
+    ],
+    "return": "unsigned char",
+    "member": true,
+    "inferred_kuna_return": "char"
+  },
+  "0x131484": {
+    "addr": "0x131484",
+    "name": "CCanJACRefine::CalcRadar(unsigned char)",
+    "symbol": "_ZN13CCanJACRefine9CalcRadarEh",
+    "types": [
+      "void*",
+      "unsigned char"
+    ],
+    "return": "unsigned char",
+    "member": true,
+    "inferred_kuna_return": "char"
+  },
+  "0x1d8438": {
+    "addr": "0x1d8438",
+    "name": "CCanJaguar2Lz::calcRadar(unsigned char)",
+    "symbol": "_ZN13CCanJaguar2Lz9calcRadarEh",
+    "types": [
+      "void*",
+      "unsigned char"
+    ],
+    "return": "unsigned char",
+    "member": true,
+    "inferred_kuna_return": "char"
+  },
+  "0x1e7ebc": {
+    "addr": "0x1e7ebc",
+    "name": "CCanLincolnOd::CalcLtRadar(unsigned char)",
+    "symbol": "_ZN13CCanLincolnOd11CalcLtRadarEh",
+    "types": [
+      "void*",
+      "unsigned char"
+    ],
+    "return": "unsigned int",
+    "member": true,
+    "inferred_kuna_return": "int4"
+  },
+  "0x1e7ea6": {
+    "addr": "0x1e7ea6",
+    "name": "CCanLincolnOd::CalcRadar(unsigned char)",
+    "symbol": "_ZN13CCanLincolnOd9CalcRadarEh",
+    "types": [
+      "void*",
+      "unsigned char"
+    ],
+    "return": "unsigned int",
+    "member": true,
+    "inferred_kuna_return": "unsigned int"
+  },
+  "0x19d79c": {
+    "addr": "0x19d79c",
+    "name": "CCanLuxgen_Od::CalcRadar(unsigned char)",
+    "symbol": "_ZN13CCanLuxgen_Od9CalcRadarEh",
+    "types": [
+      "void*",
+      "unsigned char"
+    ],
+    "return": "unsigned char",
+    "member": true,
+    "inferred_kuna_return": "char"
+  },
+  "0x1cedd0": {
+    "addr": "0x1cedd0",
+    "name": "CCanNissanBnr::CalcRadar(unsigned char)",
+    "symbol": "_ZN13CCanNissanBnr9CalcRadarEh",
+    "types": [
+      "void*",
+      "unsigned char"
+    ],
+    "return": "unsigned char",
+    "member": true,
+    "inferred_kuna_return": "char"
+  },
+  "0x1933fc": {
+    "addr": "0x1933fc",
+    "name": "CCanNissanRzc::CalcRadar(unsigned char)",
+    "symbol": "_ZN13CCanNissanRzc9CalcRadarEh",
+    "types": [
+      "void*",
+      "unsigned char"
+    ],
+    "return": "unsigned char",
+    "member": true,
+    "inferred_kuna_return": "char"
+  },
+  "0x1a7acc": {
+    "addr": "0x1a7acc",
+    "name": "CCanNissanXfy::calcRadar(unsigned char)",
+    "symbol": "_ZN13CCanNissanXfy9calcRadarEh",
+    "types": [
+      "void*",
+      "unsigned char"
+    ],
+    "return": "unsigned int",
+    "member": true,
+    "inferred_kuna_return": "uint4"
+  },
+  "0x1eb3d0": {
+    "addr": "0x1eb3d0",
+    "name": "CCanPeroduaWc::CalcRadar(unsigned char)",
+    "symbol": "_ZN13CCanPeroduaWc9CalcRadarEh",
+    "types": [
+      "void*",
+      "unsigned char"
+    ],
+    "return": "unsigned char",
+    "member": true,
+    "inferred_kuna_return": "char"
+  },
+  "0x19eb70": {
+    "addr": "0x19eb70",
+    "name": "CCanPorsCheLz::CalcRadar(unsigned char)",
+    "symbol": "_ZN13CCanPorsCheLz9CalcRadarEh",
+    "types": [
+      "void*",
+      "unsigned char"
+    ],
+    "return": "unsigned char",
+    "member": true,
+    "inferred_kuna_return": "char"
+  },
+  "0x192298": {
+    "addr": "0x192298",
+    "name": "CCanProscheOd::CalcRadarValue(unsigned char, unsigned char)",
+    "symbol": "_ZN13CCanProscheOd14CalcRadarValueEhh",
+    "types": [
+      "void*",
+      "unsigned char",
+      "unsigned char"
+    ],
+    "return": "unsigned char",
+    "member": true,
+    "inferred_kuna_return": "char"
+  },
+  "0x1b7a6c": {
+    "addr": "0x1b7a6c",
+    "name": "CCanPsaScrRzc::CalcRadar(unsigned char)",
+    "symbol": "_ZN13CCanPsaScrRzc9CalcRadarEh",
+    "types": [
+      "void*",
+      "unsigned char"
+    ],
+    "return": "unsigned char",
+    "member": true,
+    "inferred_kuna_return": "char"
+  },
+  "0x19cc28": {
+    "addr": "0x19cc28",
+    "name": "CCanRenaultWc::CalcRadar(unsigned char)",
+    "symbol": "_ZN13CCanRenaultWc9CalcRadarEh",
+    "types": [
+      "void*",
+      "unsigned char"
+    ],
+    "return": "unsigned char",
+    "member": true,
+    "inferred_kuna_return": "char"
+  },
+  "0x1c6890": {
+    "addr": "0x1c6890",
+    "name": "CCanSaicAllWc::CalcRadar(unsigned char)",
+    "symbol": "_ZN13CCanSaicAllWc9CalcRadarEh",
+    "types": [
+      "void*",
+      "unsigned char"
+    ],
+    "return": "unsigned char",
+    "member": true,
+    "inferred_kuna_return": "char"
+  },
+  "0x1594e2": {
+    "addr": "0x1594e2",
+    "name": "CCanSailDtT60::CalcRadar(unsigned char)",
+    "symbol": "_ZN13CCanSailDtT609CalcRadarEh",
+    "types": [
+      "void*",
+      "unsigned char"
+    ],
+    "return": "unsigned char",
+    "member": true,
+    "inferred_kuna_return": "char"
+  },
+  "0x1c54e8": {
+    "addr": "0x1c54e8",
+    "name": "CCanSubuarRzc::CalcRadar(unsigned char)",
+    "symbol": "_ZN13CCanSubuarRzc9CalcRadarEh",
+    "types": [
+      "void*",
+      "unsigned char"
+    ],
+    "return": "unsigned char",
+    "member": true,
+    "inferred_kuna_return": "char"
+  },
+  "0x1662b4": {
+    "addr": "0x1662b4",
+    "name": "CCanTouaregWc::CalcRadar(unsigned char)",
+    "symbol": "_ZN13CCanTouaregWc9CalcRadarEh",
+    "types": [
+      "void*",
+      "unsigned char"
+    ],
+    "return": "unsigned char",
+    "member": true,
+    "inferred_kuna_return": "char"
+  },
+  "0x1dcaa4": {
+    "addr": "0x1dcaa4",
+    "name": "CCanToyotaBnr::CalcRadar(unsigned char)",
+    "symbol": "_ZN13CCanToyotaBnr9CalcRadarEh",
+    "types": [
+      "void*",
+      "unsigned char"
+    ],
+    "return": "unsigned char",
+    "member": true,
+    "inferred_kuna_return": "char"
+  },
+  "0x1e5d68": {
+    "addr": "0x1e5d68",
+    "name": "CCanToyotaMrw::CalcRadar(unsigned char)",
+    "symbol": "_ZN13CCanToyotaMrw9CalcRadarEh",
+    "types": [
+      "void*",
+      "unsigned char"
+    ],
+    "return": "unsigned char",
+    "member": true,
+    "inferred_kuna_return": "char"
+  },
+  "0x1d9564": {
+    "addr": "0x1d9564",
+    "name": "CCanToyotaRdw::CalcRadar(unsigned char)",
+    "symbol": "_ZN13CCanToyotaRdw9CalcRadarEh",
+    "types": [
+      "void*",
+      "unsigned char"
+    ],
+    "return": "unsigned char",
+    "member": true,
+    "inferred_kuna_return": "char"
+  },
+  "0x164d20": {
+    "addr": "0x164d20",
+    "name": "CCanToyotaRzc::CalcRadar(unsigned char)",
+    "symbol": "_ZN13CCanToyotaRzc9CalcRadarEh",
+    "types": [
+      "void*",
+      "unsigned char"
+    ],
+    "return": "unsigned char",
+    "member": true,
+    "inferred_kuna_return": "char"
+  },
+  "0x1cd14c": {
+    "addr": "0x1cd14c",
+    "name": "CCanToyotaXfy::CalcRadar(unsigned char)",
+    "symbol": "_ZN13CCanToyotaXfy9CalcRadarEh",
+    "types": [
+      "void*",
+      "unsigned char"
+    ],
+    "return": "unsigned char",
+    "member": true,
+    "inferred_kuna_return": "char"
+  },
+  "0x1bbcf8": {
+    "addr": "0x1bbcf8",
+    "name": "CCanWeiChaiWc::CalcRadar(unsigned char)",
+    "symbol": "_ZN13CCanWeiChaiWc9CalcRadarEh",
+    "types": [
+      "void*",
+      "unsigned char"
+    ],
+    "return": "unsigned char",
+    "member": true,
+    "inferred_kuna_return": "char"
+  },
+  "0x18ecd0": {
+    "addr": "0x18ecd0",
+    "name": "CCanX802017Wc::CalcRadar(unsigned char)",
+    "symbol": "_ZN13CCanX802017Wc9CalcRadarEh",
+    "types": [
+      "void*",
+      "unsigned char"
+    ],
+    "return": "unsigned char",
+    "member": true,
+    "inferred_kuna_return": "char"
+  },
+  "0x1b2330": {
+    "addr": "0x1b2330",
+    "name": "CCanAccord_Bnr::CalcRadar(unsigned char)",
+    "symbol": "_ZN14CCanAccord_Bnr9CalcRadarEh",
+    "types": [
+      "void*",
+      "unsigned char"
+    ],
+    "return": "unsigned char",
+    "member": true,
+    "inferred_kuna_return": "char"
+  },
+  "0x1916ac": {
+    "addr": "0x1916ac",
+    "name": "CCanBaicHsS6Wc::CalcRadar(unsigned char)",
+    "symbol": "_ZN14CCanBaicHsS6Wc9CalcRadarEh",
+    "types": [
+      "void*",
+      "unsigned char"
+    ],
+    "return": "unsigned char",
+    "member": true,
+    "inferred_kuna_return": "char"
+  },
+  "0x1ce0dc": {
+    "addr": "0x1ce0dc",
+    "name": "CCanBenzVitoKx::CalcRadar(unsigned char, int)",
+    "symbol": "_ZN14CCanBenzVitoKx9CalcRadarEhi",
+    "types": [
+      "void*",
+      "unsigned char",
+      "int"
+    ],
+    "return": "unsigned char",
+    "member": true,
+    "inferred_kuna_return": "char"
+  },
+  "0x1e47c0": {
+    "addr": "0x1e47c0",
+    "name": "CCanBenzVitoLz::CalcRadar(unsigned char)",
+    "symbol": "_ZN14CCanBenzVitoLz9CalcRadarEh",
+    "types": [
+      "void*",
+      "unsigned char"
+    ],
+    "return": "unsigned char",
+    "member": true,
+    "inferred_kuna_return": "char"
+  },
+  "0x13e44c": {
+    "addr": "0x13e44c",
+    "name": "CCanCheryTiggo::CalcRadar(unsigned char)",
+    "symbol": "_ZN14CCanCheryTiggo9CalcRadarEh",
+    "types": [
+      "void*",
+      "unsigned char"
+    ],
+    "return": "unsigned char",
+    "member": true,
+    "inferred_kuna_return": "char"
+  },
+  "0x1818a8": {
+    "addr": "0x1818a8",
+    "name": "CCanChryslerWc::CalcRadar(unsigned char)",
+    "symbol": "_ZN14CCanChryslerWc9CalcRadarEh",
+    "types": [
+      "void*",
+      "unsigned char"
+    ],
+    "return": "unsigned char",
+    "member": true,
+    "inferred_kuna_return": "char"
+  },
+  "0x1fac24": {
+    "addr": "0x1fac24",
+    "name": "CCanDffgSx5Xzc::CalcRadar(unsigned char)",
+    "symbol": "_ZN14CCanDffgSx5Xzc9CalcRadarEh",
+    "types": [
+      "void*",
+      "unsigned char"
+    ],
+    "return": "unsigned int",
+    "member": true,
+    "inferred_kuna_return": "int4"
+  },
+  "0x15f148": {
+    "addr": "0x15f148",
+    "name": "CCanGolfBaseXp::CalcRadarValue(unsigned char, unsigned char)",
+    "symbol": "_ZN14CCanGolfBaseXp14CalcRadarValueEhh",
+    "types": [
+      "void*",
+      "unsigned char",
+      "unsigned char"
+    ],
+    "return": "unsigned char",
+    "member": true,
+    "inferred_kuna_return": "char"
+  },
+  "0x15f20c": {
+    "addr": "0x15f20c",
+    "name": "CCanGolfBaseXp::CalcLrRadarValue(unsigned char)",
+    "symbol": "_ZN14CCanGolfBaseXp16CalcLrRadarValueEh",
+    "types": [
+      "void*",
+      "unsigned char"
+    ],
+    "return": "unsigned int",
+    "member": true,
+    "inferred_kuna_return": "unsigned int"
+  },
+  "0x1b9e84": {
+    "addr": "0x1b9e84",
+    "name": "CCanHondaDARzc::CalcRadar(unsigned char)",
+    "symbol": "_ZN14CCanHondaDARzc9CalcRadarEh",
+    "types": [
+      "void*",
+      "unsigned char"
+    ],
+    "return": "unsigned char",
+    "member": true,
+    "inferred_kuna_return": "char"
+  },
+  "0x16c790": {
+    "addr": "0x16c790",
+    "name": "CCanHyundaiXbs::CalcRadar(unsigned char)",
+    "symbol": "_ZN14CCanHyundaiXbs9CalcRadarEh",
+    "types": [
+      "void*",
+      "unsigned char"
+    ],
+    "return": "unsigned int",
+    "member": true,
+    "inferred_kuna_return": "int4"
+  },
+  "0x1c48e8": {
+    "addr": "0x1c48e8",
+    "name": "CCanInfinitiWc::CalcRadar(unsigned char)",
+    "symbol": "_ZN14CCanInfinitiWc9CalcRadarEh",
+    "types": [
+      "void*",
+      "unsigned char"
+    ],
+    "return": "unsigned char",
+    "member": true,
+    "inferred_kuna_return": "char"
+  },
+  "0x196ed4": {
+    "addr": "0x196ed4",
+    "name": "CCanLexus_ZMYT::CalcRadar(unsigned char)",
+    "symbol": "_ZN14CCanLexus_ZMYT9CalcRadarEh",
+    "types": [
+      "void*",
+      "unsigned char"
+    ],
+    "return": "unsigned int",
+    "member": true,
+    "inferred_kuna_return": "uint4"
+  },
+  "0x1377e4": {
+    "addr": "0x1377e4",
+    "name": "CCanMZD3_Axela::calcRadar(unsigned char)",
+    "symbol": "_ZN14CCanMZD3_Axela9calcRadarEh",
+    "types": [
+      "void*",
+      "unsigned char"
+    ],
+    "return": "unsigned char",
+    "member": true,
+    "inferred_kuna_return": "char"
+  },
+  "0x1b6394": {
+    "addr": "0x1b6394",
+    "name": "CCanMahindraWc::CalcRadar(unsigned char)",
+    "symbol": "_ZN14CCanMahindraWc9CalcRadarEh",
+    "types": [
+      "void*",
+      "unsigned char"
+    ],
+    "return": "unsigned int",
+    "member": true,
+    "inferred_kuna_return": "uint4"
+  },
+  "0x1f37b0": {
+    "addr": "0x1f37b0",
+    "name": "CCanPeroduaRzc::CalcRadar(unsigned char)",
+    "symbol": "_ZN14CCanPeroduaRzc9CalcRadarEh",
+    "types": [
+      "void*",
+      "unsigned char"
+    ],
+    "return": "unsigned char",
+    "member": true,
+    "inferred_kuna_return": "char"
+  },
+  "0x1e9240": {
+    "addr": "0x1e9240",
+    "name": "CCanPorscheMrw::CalcRadar(unsigned char)",
+    "symbol": "_ZN14CCanPorscheMrw9CalcRadarEh",
+    "types": [
+      "void*",
+      "unsigned char"
+    ],
+    "return": "unsigned int",
+    "member": true,
+    "inferred_kuna_return": "uint4"
+  },
+  "0x18a5ca": {
+    "addr": "0x18a5ca",
+    "name": "CCanSailRwMgWc::CalcRadar(unsigned char)",
+    "symbol": "_ZN14CCanSailRwMgWc9CalcRadarEh",
+    "types": [
+      "void*",
+      "unsigned char"
+    ],
+    "return": "unsigned char",
+    "member": true,
+    "inferred_kuna_return": "char"
+  },
+  "0x180d6c": {
+    "addr": "0x180d6c",
+    "name": "CCanTrumpchiWc::CalcRadar(unsigned char)",
+    "symbol": "_ZN14CCanTrumpchiWc9CalcRadarEh",
+    "types": [
+      "void*",
+      "unsigned char"
+    ],
+    "return": "unsigned char",
+    "member": true,
+    "inferred_kuna_return": "char"
+  },
+  "0xca4d4": {
+    "addr": "0xca4d4",
+    "name": "CCanVolkswagen::CalcLtRadar(unsigned char)",
+    "symbol": "_ZN14CCanVolkswagen11CalcLtRadarEh",
+    "types": [
+      "void*",
+      "unsigned char"
+    ],
+    "return": "unsigned int",
+    "member": true,
+    "inferred_kuna_return": "unsigned int"
+  },
+  "0x1d1b34": {
+    "addr": "0x1d1b34",
+    "name": "CCanWingle6_Od::CalcRadar(unsigned char)",
+    "symbol": "_ZN14CCanWingle6_Od9CalcRadarEh",
+    "types": [
+      "void*",
+      "unsigned char"
+    ],
+    "return": "unsigned int",
+    "member": true,
+    "inferred_kuna_return": "unsigned int"
+  },
+  "0x1ed90a": {
+    "addr": "0x1ed90a",
+    "name": "CCan_BaicQd_Fl::CalcRadar(unsigned char)",
+    "symbol": "_ZN14CCan_BaicQd_Fl9CalcRadarEh",
+    "types": [
+      "void*",
+      "unsigned char"
+    ],
+    "return": "unsigned int",
+    "member": true,
+    "inferred_kuna_return": "unsigned int"
+  },
+  "0x1d5cac": {
+    "addr": "0x1d5cac",
+    "name": "CCan_CCPoer_Lz::CalcRadar(unsigned char)",
+    "symbol": "_ZN14CCan_CCPoer_Lz9CalcRadarEh",
+    "types": [
+      "void*",
+      "unsigned char"
+    ],
+    "return": "unsigned int",
+    "member": true,
+    "inferred_kuna_return": "uint4"
+  },
+  "0x1f6c96": {
+    "addr": "0x1f6c96",
+    "name": "CCan_Naveco_Ts::CalcRadar(unsigned char)",
+    "symbol": "_ZN14CCan_Naveco_Ts9CalcRadarEh",
+    "types": [
+      "void*",
+      "unsigned char"
+    ],
+    "return": "unsigned int",
+    "member": true,
+    "inferred_kuna_return": "uint4"
+  },
+  "0x1ee1d8": {
+    "addr": "0x1ee1d8",
+    "name": "CCanAlfaRomeoLz::calcRadar(unsigned char)",
+    "symbol": "_ZN15CCanAlfaRomeoLz9calcRadarEh",
+    "types": [
+      "void*",
+      "unsigned char"
+    ],
+    "return": "unsigned int",
+    "member": true,
+    "inferred_kuna_return": "int4"
+  },
+  "0x1e56cc": {
+    "addr": "0x1e56cc",
+    "name": "CCanBenzVitoMrw::CalcRadar(unsigned char)",
+    "symbol": "_ZN15CCanBenzVitoMrw9CalcRadarEh",
+    "types": [
+      "void*",
+      "unsigned char"
+    ],
+    "return": "unsigned char",
+    "member": true,
+    "inferred_kuna_return": "char"
+  },
+  "0x1a9848": {
+    "addr": "0x1a9848",
+    "name": "CCanChanACos1Wc::CalcRadar(unsigned char)",
+    "symbol": "_ZN15CCanChanACos1Wc9CalcRadarEh",
+    "types": [
+      "void*",
+      "unsigned char"
+    ],
+    "return": "unsigned char",
+    "member": true,
+    "inferred_kuna_return": "char"
+  },
+  "0x18064c": {
+    "addr": "0x18064c",
+    "name": "CCanChanACs75Wc::CalcRadar(unsigned char, unsigned char)",
+    "symbol": "_ZN15CCanChanACs75Wc9CalcRadarEhh",
+    "types": [
+      "void*",
+      "unsigned char",
+      "unsigned char"
+    ],
+    "return": "unsigned char",
+    "member": true,
+    "inferred_kuna_return": "char"
+  },
+  "0x19e6d0": {
+    "addr": "0x19e6d0",
+    "name": "CCanChanACx70Wc::CalcRadar(unsigned char)",
+    "symbol": "_ZN15CCanChanACx70Wc9CalcRadarEh",
+    "types": [
+      "void*",
+      "unsigned char"
+    ],
+    "return": "unsigned char",
+    "member": true,
+    "inferred_kuna_return": "char"
+  },
+  "0x12e308": {
+    "addr": "0x12e308",
+    "name": "CCanCrosstour14::CalcRadar(unsigned char)",
+    "symbol": "_ZN15CCanCrosstour149CalcRadarEh",
+    "types": [
+      "void*",
+      "unsigned char"
+    ],
+    "return": "unsigned char",
+    "member": true,
+    "inferred_kuna_return": "char"
+  },
+  "0x13d554": {
+    "addr": "0x13d554",
+    "name": "CCanFengshenAX7::CalcRadar2(unsigned char)",
+    "symbol": "_ZN15CCanFengshenAX710CalcRadar2Eh",
+    "types": [
+      "void*",
+      "unsigned char"
+    ],
+    "return": "unsigned char",
+    "member": true,
+    "inferred_kuna_return": "char"
+  },
+  "0x13d4e8": {
+    "addr": "0x13d4e8",
+    "name": "CCanFengshenAX7::CalcRadar(unsigned char)",
+    "symbol": "_ZN15CCanFengshenAX79CalcRadarEh",
+    "types": [
+      "void*",
+      "unsigned char"
+    ],
+    "return": "unsigned char",
+    "member": true,
+    "inferred_kuna_return": "char"
+  },
+  "0x1a6824": {
+    "addr": "0x1a6824",
+    "name": "CCanFordEdgeXfy::calcRadar(unsigned char)",
+    "symbol": "_ZN15CCanFordEdgeXfy9calcRadarEh",
+    "types": [
+      "void*",
+      "unsigned char"
+    ],
+    "return": "unsigned char",
+    "member": true,
+    "inferred_kuna_return": "char"
+  },
+  "0x1bf9d8": {
+    "addr": "0x1bf9d8",
+    "name": "CCanGmEnclaveWc::CalcRadar(unsigned char)",
+    "symbol": "_ZN15CCanGmEnclaveWc9CalcRadarEh",
+    "types": [
+      "void*",
+      "unsigned char"
+    ],
+    "return": "unsigned char",
+    "member": true,
+    "inferred_kuna_return": "char"
+  },
+  "0x1f922e": {
+    "addr": "0x1f922e",
+    "name": "CCanInfinitiRzc::CalcRadar(unsigned char)",
+    "symbol": "_ZN15CCanInfinitiRzc9CalcRadarEh",
+    "types": [
+      "void*",
+      "unsigned char"
+    ],
+    "return": "unsigned int",
+    "member": true,
+    "inferred_kuna_return": "unsigned int"
+  },
+  "0x177fbc": {
+    "addr": "0x177fbc",
+    "name": "CCanJACRefineOd::CalcRadar(unsigned char)",
+    "symbol": "_ZN15CCanJACRefineOd9CalcRadarEh",
+    "types": [
+      "void*",
+      "unsigned char"
+    ],
+    "return": "unsigned char",
+    "member": true,
+    "inferred_kuna_return": "char"
+  },
+  "0x159be6": {
+    "addr": "0x159be6",
+    "name": "CCanJACRefineWc::CalcRadar(unsigned char, unsigned char)",
+    "symbol": "_ZN15CCanJACRefineWc9CalcRadarEhh",
+    "types": [
+      "void*",
+      "unsigned char",
+      "unsigned char"
+    ],
+    "return": "unsigned int",
+    "member": true,
+    "inferred_kuna_return": "uint4"
+  },
+  "0x1b4050": {
+    "addr": "0x1b4050",
+    "name": "CCanLandWind_OD::CalcRadar(unsigned char)",
+    "symbol": "_ZN15CCanLandWind_OD9CalcRadarEh",
+    "types": [
+      "void*",
+      "unsigned char"
+    ],
+    "return": "unsigned char",
+    "member": true,
+    "inferred_kuna_return": "char"
+  },
+  "0x1b4bce": {
+    "addr": "0x1b4bce",
+    "name": "CCanLexusH_ZMYT::CalcRadar(unsigned char)",
+    "symbol": "_ZN15CCanLexusH_ZMYT9CalcRadarEh",
+    "types": [
+      "void*",
+      "unsigned char"
+    ],
+    "return": "unsigned int",
+    "member": true,
+    "inferred_kuna_return": "uint4"
+  },
+  "0x13fb60": {
+    "addr": "0x13fb60",
+    "name": "CCanSLOutLander::calcRadar(unsigned char)",
+    "symbol": "_ZN15CCanSLOutLander9calcRadarEh",
+    "types": [
+      "void*",
+      "unsigned char"
+    ],
+    "return": "unsigned char",
+    "member": true,
+    "inferred_kuna_return": "char"
+  },
+  "0x1a4e10": {
+    "addr": "0x1a4e10",
+    "name": "CCanSitechDevCw::CalcRadar(unsigned char)",
+    "symbol": "_ZN15CCanSitechDevCw9CalcRadarEh",
+    "types": [
+      "void*",
+      "unsigned char"
+    ],
+    "return": "unsigned int",
+    "member": true,
+    "inferred_kuna_return": "unsigned int"
+  },
+  "0x1d61b0": {
+    "addr": "0x1d61b0",
+    "name": "CCanSkyWorthRzc::CalcRadar(unsigned char)",
+    "symbol": "_ZN15CCanSkyWorthRzc9CalcRadarEh",
+    "types": [
+      "void*",
+      "unsigned char"
+    ],
+    "return": "unsigned int",
+    "member": true,
+    "inferred_kuna_return": "unsigned int"
+  },
+  "0x1aade8": {
+    "addr": "0x1aade8",
+    "name": "CCanVolvoXc60Lz::CalcRadar(unsigned char)",
+    "symbol": "_ZN15CCanVolvoXc60Lz9CalcRadarEh",
+    "types": [
+      "void*",
+      "unsigned char"
+    ],
+    "return": "unsigned char",
+    "member": true,
+    "inferred_kuna_return": "char"
+  },
+  "0x156050": {
+    "addr": "0x156050",
+    "name": "CCanAccordLowXbs::CalcRadar(unsigned char)",
+    "symbol": "_ZN16CCanAccordLowXbs9CalcRadarEh",
+    "types": [
+      "void*",
+      "unsigned char"
+    ],
+    "return": "unsigned char",
+    "member": true,
+    "inferred_kuna_return": "char"
+  },
+  "0x141094": {
+    "addr": "0x141094",
+    "name": "CCanCheryAiRuize::CalcRadar(unsigned char)",
+    "symbol": "_ZN16CCanCheryAiRuize9CalcRadarEh",
+    "types": [
+      "void*",
+      "unsigned char"
+    ],
+    "return": "unsigned int",
+    "member": true,
+    "inferred_kuna_return": "uint4"
+  },
+  "0x1c0148": {
+    "addr": "0x1c0148",
+    "name": "CCanCheryTiggoXp::CalcRadar(unsigned char)",
+    "symbol": "_ZN16CCanCheryTiggoXp9CalcRadarEh",
+    "types": [
+      "void*",
+      "unsigned char"
+    ],
+    "return": "unsigned int",
+    "member": true,
+    "inferred_kuna_return": "unsigned int"
+  },
+  "0x1f61a4": {
+    "addr": "0x1f61a4",
+    "name": "CCanHondaCivicLz::calcRadar(unsigned char)",
+    "symbol": "_ZN16CCanHondaCivicLz9calcRadarEh",
+    "types": [
+      "void*",
+      "unsigned char"
+    ],
+    "return": "unsigned char",
+    "member": true,
+    "inferred_kuna_return": "char"
+  },
+  "0x1f0cca": {
+    "addr": "0x1f0cca",
+    "name": "CCanLandRover2Lz::calcRadar(unsigned char)",
+    "symbol": "_ZN16CCanLandRover2Lz9calcRadarEh",
+    "types": [
+      "void*",
+      "unsigned char"
+    ],
+    "return": "unsigned char",
+    "member": true,
+    "inferred_kuna_return": "char"
+  },
+  "0x1d0e48": {
+    "addr": "0x1d0e48",
+    "name": "CCanLandRover_Lz::calcRadar(unsigned char)",
+    "symbol": "_ZN16CCanLandRover_Lz9calcRadarEh",
+    "types": [
+      "void*",
+      "unsigned char"
+    ],
+    "return": "unsigned int",
+    "member": true,
+    "inferred_kuna_return": "unsigned int"
+  },
+  "0x1aa64c": {
+    "addr": "0x1aa64c",
+    "name": "CCanMZD3_Cx4_Bnr::CalcRadar(unsigned char)",
+    "symbol": "_ZN16CCanMZD3_Cx4_Bnr9CalcRadarEh",
+    "types": [
+      "void*",
+      "unsigned char"
+    ],
+    "return": "unsigned char",
+    "member": true,
+    "inferred_kuna_return": "char"
+  },
+  "0x1fbcec": {
+    "addr": "0x1fbcec",
+    "name": "CCanNissanCimaLz::CalcRadar(unsigned char)",
+    "symbol": "_ZN16CCanNissanCimaLz9CalcRadarEh",
+    "types": [
+      "void*",
+      "unsigned char"
+    ],
+    "return": "unsigned char",
+    "member": true,
+    "inferred_kuna_return": "char"
+  },
+  "0x16864c": {
+    "addr": "0x16864c",
+    "name": "CCanRenaulKoleos::CalcRadar(unsigned char)",
+    "symbol": "_ZN16CCanRenaulKoleos9CalcRadarEh",
+    "types": [
+      "void*",
+      "unsigned char"
+    ],
+    "return": "unsigned char",
+    "member": true,
+    "inferred_kuna_return": "char"
+  },
+  "0x16226c": {
+    "addr": "0x16226c",
+    "name": "CCanSailDtT60Rzc::CalcRadar(unsigned char)",
+    "symbol": "_ZN16CCanSailDtT60Rzc9CalcRadarEh",
+    "types": [
+      "void*",
+      "unsigned char"
+    ],
+    "return": "unsigned int",
+    "member": true,
+    "inferred_kuna_return": "bool"
+  },
+  "0x1c12e0": {
+    "addr": "0x1c12e0",
+    "name": "CCanAudiWithCdXbs::CalcRadar(unsigned char)",
+    "symbol": "_ZN17CCanAudiWithCdXbs9CalcRadarEh",
+    "types": [
+      "void*",
+      "unsigned char"
+    ],
+    "return": "unsigned int",
+    "member": true,
+    "inferred_kuna_return": "uint4"
+  },
+  "0x1be88c": {
+    "addr": "0x1be88c",
+    "name": "CCanAudiWithCd_Lz::CalcRadar(unsigned char)",
+    "symbol": "_ZN17CCanAudiWithCd_Lz9CalcRadarEh",
+    "types": [
+      "void*",
+      "unsigned char"
+    ],
+    "return": "unsigned int",
+    "member": true,
+    "inferred_kuna_return": "uint4"
+  },
+  "0x1329e4": {
+    "addr": "0x1329e4",
+    "name": "CCanChryslerOther::CalcRadar(unsigned char, unsigned char)",
+    "symbol": "_ZN17CCanChryslerOther9CalcRadarEhh",
+    "types": [
+      "void*",
+      "unsigned char",
+      "unsigned char"
+    ],
+    "return": "unsigned char",
+    "member": true,
+    "inferred_kuna_return": "char"
+  },
+  "0x1de9b4": {
+    "addr": "0x1de9b4",
+    "name": "CCanFordTransitOd::CalcRadar(unsigned char)",
+    "symbol": "_ZN17CCanFordTransitOd9CalcRadarEh",
+    "types": [
+      "void*",
+      "unsigned char"
+    ],
+    "return": "unsigned char",
+    "member": true,
+    "inferred_kuna_return": "char"
+  },
+  "0x1bb4fe": {
+    "addr": "0x1bb4fe",
+    "name": "CCanLandRoverZmyt::CalcRadar(unsigned char)",
+    "symbol": "_ZN17CCanLandRoverZmyt9CalcRadarEh",
+    "types": [
+      "void*",
+      "unsigned char"
+    ],
+    "return": "unsigned int",
+    "member": true,
+    "inferred_kuna_return": "uint4"
+  },
+  "0x1dd864": {
+    "addr": "0x1dd864",
+    "name": "CCanLandRover_Rzc::calcRadar(unsigned char)",
+    "symbol": "_ZN17CCanLandRover_Rzc9calcRadarEh",
+    "types": [
+      "void*",
+      "unsigned char"
+    ],
+    "return": "unsigned int",
+    "member": true,
+    "inferred_kuna_return": "unsigned int"
+  },
+  "0x1af7a0": {
+    "addr": "0x1af7a0",
+    "name": "CCanMitSubishiRzc::CalcRadar(unsigned char)",
+    "symbol": "_ZN17CCanMitSubishiRzc9CalcRadarEh",
+    "types": [
+      "void*",
+      "unsigned char"
+    ],
+    "return": "unsigned int",
+    "member": true,
+    "inferred_kuna_return": "int4"
+  },
+  "0x1cae3c": {
+    "addr": "0x1cae3c",
+    "name": "CCanNissanQuestOd::CalcRadar(unsigned char)",
+    "symbol": "_ZN17CCanNissanQuestOd9CalcRadarEh",
+    "types": [
+      "void*",
+      "unsigned char"
+    ],
+    "return": "unsigned char",
+    "member": true,
+    "inferred_kuna_return": "char"
+  },
+  "0x1f53c4": {
+    "addr": "0x1f53c4",
+    "name": "CCanNissanTeanaLz::CalcRadar(unsigned char)",
+    "symbol": "_ZN17CCanNissanTeanaLz9CalcRadarEh",
+    "types": [
+      "void*",
+      "unsigned char"
+    ],
+    "return": "unsigned char",
+    "member": true,
+    "inferred_kuna_return": "char"
+  },
+  "0x1f01e8": {
+    "addr": "0x1f01e8",
+    "name": "CCanSLOutLanderYs::calcRadar(unsigned char)",
+    "symbol": "_ZN17CCanSLOutLanderYs9calcRadarEh",
+    "types": [
+      "void*",
+      "unsigned char"
+    ],
+    "return": "unsigned char",
+    "member": true,
+    "inferred_kuna_return": "char"
+  },
+  "0x1e1e68": {
+    "addr": "0x1e1e68",
+    "name": "CCanToyotaAlphaTy::CalcRadar(unsigned char)",
+    "symbol": "_ZN17CCanToyotaAlphaTy9CalcRadarEh",
+    "types": [
+      "void*",
+      "unsigned char"
+    ],
+    "return": "unsigned int",
+    "member": true,
+    "inferred_kuna_return": "uint4"
+  },
+  "0x1db010": {
+    "addr": "0x1db010",
+    "name": "CCanToyotaPriusLz::calcRadar(unsigned char)",
+    "symbol": "_ZN17CCanToyotaPriusLz9calcRadarEh",
+    "types": [
+      "void*",
+      "unsigned char"
+    ],
+    "return": "unsigned char",
+    "member": true,
+    "inferred_kuna_return": "char"
+  },
+  "0x19e0dc": {
+    "addr": "0x19e0dc",
+    "name": "CCanVenuciaM50fWc::CalcRadar(unsigned char)",
+    "symbol": "_ZN17CCanVenuciaM50fWc9CalcRadarEh",
+    "types": [
+      "void*",
+      "unsigned char"
+    ],
+    "return": "unsigned char",
+    "member": true,
+    "inferred_kuna_return": "char"
+  },
+  "0x1e64a0": {
+    "addr": "0x1e64a0",
+    "name": "CCanBenzSpinterMrw::CalcRadar(unsigned char)",
+    "symbol": "_ZN18CCanBenzSpinterMrw9CalcRadarEh",
+    "types": [
+      "void*",
+      "unsigned char"
+    ],
+    "return": "unsigned char",
+    "member": true,
+    "inferred_kuna_return": "char"
+  },
+  "0x15dfa0": {
+    "addr": "0x15dfa0",
+    "name": "CCanCadillacWithCD::CalcRadar(unsigned char)",
+    "symbol": "_ZN18CCanCadillacWithCD9CalcRadarEh",
+    "types": [
+      "void*",
+      "unsigned char"
+    ],
+    "return": "unsigned int",
+    "member": true,
+    "inferred_kuna_return": "uint4"
+  },
+  "0x1b0b40": {
+    "addr": "0x1b0b40",
+    "name": "CCanFengshenAX7_Od::CalcRadar(unsigned char)",
+    "symbol": "_ZN18CCanFengshenAX7_Od9CalcRadarEh",
+    "types": [
+      "void*",
+      "unsigned char"
+    ],
+    "return": "unsigned char",
+    "member": true,
+    "inferred_kuna_return": "char"
+  },
+  "0x1e4ff8": {
+    "addr": "0x1e4ff8",
+    "name": "CCanHondaAccord7Wc::CalcRadar(unsigned char)",
+    "symbol": "_ZN18CCanHondaAccord7Wc9CalcRadarEh",
+    "types": [
+      "void*",
+      "unsigned char"
+    ],
+    "return": "unsigned char",
+    "member": true,
+    "inferred_kuna_return": "char"
+  },
+  "0x1e0f20": {
+    "addr": "0x1e0f20",
+    "name": "CCanHondaAccord9Dj::CalcRadar(unsigned char)",
+    "symbol": "_ZN18CCanHondaAccord9Dj9CalcRadarEh",
+    "types": [
+      "void*",
+      "unsigned char"
+    ],
+    "return": "unsigned char",
+    "member": true,
+    "inferred_kuna_return": "char"
+  },
+  "0x190fa8": {
+    "addr": "0x190fa8",
+    "name": "CCanHondaAccord9Wc::CalcRadar(unsigned char)",
+    "symbol": "_ZN18CCanHondaAccord9Wc9CalcRadarEh",
+    "types": [
+      "void*",
+      "unsigned char"
+    ],
+    "return": "unsigned char",
+    "member": true,
+    "inferred_kuna_return": "char"
+  },
+  "0x1dc010": {
+    "addr": "0x1dc010",
+    "name": "CCanHondaSpiriorLz::CalcRadar(unsigned char)",
+    "symbol": "_ZN18CCanHondaSpiriorLz9CalcRadarEh",
+    "types": [
+      "void*",
+      "unsigned char"
+    ],
+    "return": "unsigned char",
+    "member": true,
+    "inferred_kuna_return": "char"
+  },
+  "0x1fa2c2": {
+    "addr": "0x1fa2c2",
+    "name": "CCan_Zlzk_Yjy01_Ts::CalcRadar(unsigned char)",
+    "symbol": "_ZN18CCan_Zlzk_Yjy01_Ts9CalcRadarEh",
+    "types": [
+      "void*",
+      "unsigned char"
+    ],
+    "return": "unsigned int",
+    "member": true,
+    "inferred_kuna_return": "unsigned int"
+  },
+  "0x194f98": {
+    "addr": "0x194f98",
+    "name": "CCanHondaAccord7Cyt::CalcRadar(unsigned char)",
+    "symbol": "_ZN19CCanHondaAccord7Cyt9CalcRadarEh",
+    "types": [
+      "void*",
+      "unsigned char"
+    ],
+    "return": "unsigned char",
+    "member": true,
+    "inferred_kuna_return": "char"
+  },
+  "0x1e3d08": {
+    "addr": "0x1e3d08",
+    "name": "CCanMaserati04_12Lz::CalcRadar(unsigned char)",
+    "symbol": "_ZN19CCanMaserati04_12Lz9CalcRadarEh",
+    "types": [
+      "void*",
+      "unsigned char"
+    ],
+    "return": "unsigned char",
+    "member": true,
+    "inferred_kuna_return": "char"
+  },
+  "0x1ebb10": {
+    "addr": "0x1ebb10",
+    "name": "CCanNissanPatrolMrw::CalcRadar(unsigned char)",
+    "symbol": "_ZN19CCanNissanPatrolMrw9CalcRadarEh",
+    "types": [
+      "void*",
+      "unsigned char"
+    ],
+    "return": "unsigned char",
+    "member": true,
+    "inferred_kuna_return": "char"
+  },
+  "0x1a6d94": {
+    "addr": "0x1a6d94",
+    "name": "CCanRenaulKoleosXfy::calcRadar(unsigned char)",
+    "symbol": "_ZN19CCanRenaulKoleosXfy9calcRadarEh",
+    "types": [
+      "void*",
+      "unsigned char"
+    ],
+    "return": "unsigned char",
+    "member": true,
+    "inferred_kuna_return": "char"
+  },
+  "0x18ffe0": {
+    "addr": "0x18ffe0",
+    "name": "CCanFordMondeo2013Wc::CalcRadar(unsigned char)",
+    "symbol": "_ZN20CCanFordMondeo2013Wc9CalcRadarEh",
+    "types": [
+      "void*",
+      "unsigned char"
+    ],
+    "return": "unsigned char",
+    "member": true,
+    "inferred_kuna_return": "char"
+  },
+  "0x1886a0": {
+    "addr": "0x1886a0",
+    "name": "CCanChryslerCompassWc::CalcRadar(unsigned char)",
+    "symbol": "_ZN21CCanChryslerCompassWc9CalcRadarEh",
+    "types": [
+      "void*",
+      "unsigned char"
+    ],
+    "return": "unsigned char",
+    "member": true,
+    "inferred_kuna_return": "char"
+  },
+  "0x1efb34": {
+    "addr": "0x1efb34",
+    "name": "CCanNissanInfiniti2Lz::CalcRadar(unsigned char)",
+    "symbol": "_ZN21CCanNissanInfiniti2Lz9CalcRadarEh",
+    "types": [
+      "void*",
+      "unsigned char"
+    ],
+    "return": "unsigned char",
+    "member": true,
+    "inferred_kuna_return": "char"
+  },
+  "0x1c2dd0": {
+    "addr": "0x1c2dd0",
+    "name": "CCanRenaulKoleosBaogu::calcRadar(unsigned char)",
+    "symbol": "_ZN21CCanRenaulKoleosBaogu9calcRadarEh",
+    "types": [
+      "void*",
+      "unsigned char"
+    ],
+    "return": "unsigned char",
+    "member": true,
+    "inferred_kuna_return": "char"
+  },
+  "0x1d56ec": {
+    "addr": "0x1d56ec",
+    "name": "CCanCadillacEscaladeOd::CalcRadar(unsigned char)",
+    "symbol": "_ZN22CCanCadillacEscaladeOd9CalcRadarEh",
+    "types": [
+      "void*",
+      "unsigned char"
+    ],
+    "return": "unsigned int",
+    "member": true,
+    "inferred_kuna_return": "unsigned int"
+  },
+  "0x1cc730": {
+    "addr": "0x1cc730",
+    "name": "CCanFordEdgeExplorerWc::CalcRadar(unsigned char)",
+    "symbol": "_ZN22CCanFordEdgeExplorerWc9CalcRadarEh",
+    "types": [
+      "void*",
+      "unsigned char"
+    ],
+    "return": "unsigned char",
+    "member": true,
+    "inferred_kuna_return": "char"
+  },
+  "0x1ea4f0": {
+    "addr": "0x1ea4f0",
+    "name": "CCanToyotaLandCruiserLz::calcRadar(unsigned char)",
+    "symbol": "_ZN23CCanToyotaLandCruiserLz9calcRadarEh",
+    "types": [
+      "void*",
+      "unsigned char"
+    ],
+    "return": "unsigned char",
+    "member": true,
+    "inferred_kuna_return": "char"
+  },
+  "0x1c1ca6": {
+    "addr": "0x1c1ca6",
+    "name": "CCanMitSubishiOutLanderWc::CalcRadar(unsigned char)",
+    "symbol": "_ZN25CCanMitSubishiOutLanderWc9CalcRadarEh",
+    "types": [
+      "void*",
+      "unsigned char"
+    ],
+    "return": "unsigned char",
+    "member": true,
+    "inferred_kuna_return": "char"
+  },
+  "0x1e12c8": {
+    "addr": "0x1e12c8",
+    "name": "CCanLandRoverFreelander_Lz::calcRadar(unsigned char)",
+    "symbol": "_ZN26CCanLandRoverFreelander_Lz9calcRadarEh",
+    "types": [
+      "void*",
+      "unsigned char"
+    ],
+    "return": "unsigned int",
+    "member": true,
+    "inferred_kuna_return": "unsigned int"
+  },
+  "0xc48e4": {
+    "addr": "0xc48e4",
+    "name": "CCan::HandleRadar(int)",
+    "symbol": "_ZN4CCan11HandleRadarEi",
+    "types": [
+      "void*",
+      "int"
+    ],
+    "return": "unsigned int",
+    "member": true,
+    "inferred_kuna_return": "unsigned int"
+  },
+  "0xc48d0": {
+    "addr": "0xc48d0",
+    "name": "CCan::GotoWin(int)",
+    "symbol": "_ZN4CCan7GotoWinEi",
+    "types": [
+      "void*",
+      "int"
+    ],
+    "return": "unsigned int",
+    "member": true,
+    "inferred_kuna_return": "unsigned int"
+  },
+  "0x139098": {
+    "addr": "0x139098",
+    "name": "CCanBZ::CalcRadar(unsigned char)",
+    "symbol": "_ZN6CCanBZ9CalcRadarEh",
+    "types": [
+      "void*",
+      "unsigned char"
+    ],
+    "return": "unsigned int",
+    "member": true,
+    "inferred_kuna_return": "uint4"
+  },
+  "0x124302": {
+    "addr": "0x124302",
+    "name": "CCanGM::CalcRadar(unsigned char)",
+    "symbol": "_ZN6CCanGM9CalcRadarEh",
+    "types": [
+      "void*",
+      "unsigned char"
+    ],
+    "return": "unsigned int",
+    "member": true,
+    "inferred_kuna_return": "unsigned int"
+  },
+  "0x126dac": {
+    "addr": "0x126dac",
+    "name": "CCanPSA::CalcRadar(unsigned char)",
+    "symbol": "_ZN7CCanPSA9CalcRadarEh",
+    "types": [
+      "void*",
+      "unsigned char"
+    ],
+    "return": "unsigned int",
+    "member": true,
+    "inferred_kuna_return": "uint4"
+  },
+  "0x12f606": {
+    "addr": "0x12f606",
+    "name": "CCanBX80::_CalcRadarVal(unsigned char)",
+    "symbol": "_ZN8CCanBX8013_CalcRadarValEh",
+    "types": [
+      "void*",
+      "unsigned char"
+    ],
+    "return": "unsigned int",
+    "member": true,
+    "inferred_kuna_return": "int4"
+  },
+  "0x153374": {
+    "addr": "0x153374",
+    "name": "CCanBlsu::CalcRadar(unsigned char)",
+    "symbol": "_ZN8CCanBlsu9CalcRadarEh",
+    "types": [
+      "void*",
+      "unsigned char"
+    ],
+    "return": "unsigned int",
+    "member": true,
+    "inferred_kuna_return": "unsigned int"
+  },
+  "0x17b698": {
+    "addr": "0x17b698",
+    "name": "CCanCCWc::CalcLrRadar(unsigned char)",
+    "symbol": "_ZN8CCanCCWc11CalcLrRadarEh",
+    "types": [
+      "void*",
+      "unsigned char"
+    ],
+    "return": "unsigned char",
+    "member": true,
+    "inferred_kuna_return": "char"
+  },
+  "0x17b594": {
+    "addr": "0x17b594",
+    "name": "CCanCCWc::CalcRadar(unsigned char, unsigned char)",
+    "symbol": "_ZN8CCanCCWc9CalcRadarEhh",
+    "types": [
+      "void*",
+      "unsigned char",
+      "unsigned char"
+    ],
+    "return": "unsigned char",
+    "member": true,
+    "inferred_kuna_return": "char"
+  },
+  "0x149aa2": {
+    "addr": "0x149aa2",
+    "name": "CCanCS75::calcRadar2(unsigned char)",
+    "symbol": "_ZN8CCanCS7510calcRadar2Eh",
+    "types": [
+      "void*",
+      "unsigned char"
+    ],
+    "return": "unsigned char",
+    "member": true,
+    "inferred_kuna_return": "char"
+  },
+  "0x149a2c": {
+    "addr": "0x149a2c",
+    "name": "CCanCS75::calcRadar(unsigned char)",
+    "symbol": "_ZN8CCanCS759calcRadarEh",
+    "types": [
+      "void*",
+      "unsigned char"
+    ],
+    "return": "unsigned char",
+    "member": true,
+    "inferred_kuna_return": "char"
+  },
+  "0x14c140": {
+    "addr": "0x14c140",
+    "name": "CCanCcH2::CalcRadar(unsigned char)",
+    "symbol": "_ZN8CCanCcH29CalcRadarEh",
+    "types": [
+      "void*",
+      "unsigned char"
+    ],
+    "return": "unsigned int",
+    "member": true,
+    "inferred_kuna_return": "bool"
+  },
+  "0x17fdf0": {
+    "addr": "0x17fdf0",
+    "name": "CCanDFWc::CalcRadar(unsigned char)",
+    "symbol": "_ZN8CCanDFWc9CalcRadarEh",
+    "types": [
+      "void*",
+      "unsigned char"
+    ],
+    "return": "unsigned char",
+    "member": true,
+    "inferred_kuna_return": "char"
+  },
+  "0x146b78": {
+    "addr": "0x146b78",
+    "name": "CCanDffg::CalcRadar(unsigned char, unsigned char)",
+    "symbol": "_ZN8CCanDffg9CalcRadarEhh",
+    "types": [
+      "void*",
+      "unsigned char",
+      "unsigned char"
+    ],
+    "return": "unsigned int",
+    "member": true,
+    "inferred_kuna_return": "uint4"
+  },
+  "0x150d5e": {
+    "addr": "0x150d5e",
+    "name": "CCanGmSb::CalcRadar(unsigned char)",
+    "symbol": "_ZN8CCanGmSb9CalcRadarEh",
+    "types": [
+      "void*",
+      "unsigned char"
+    ],
+    "return": "unsigned int",
+    "member": true,
+    "inferred_kuna_return": "uint4"
+  },
+  "0x178f2c": {
+    "addr": "0x178f2c",
+    "name": "CCanGmWc::CalcRadar(unsigned char)",
+    "symbol": "_ZN8CCanGmWc9CalcRadarEh",
+    "types": [
+      "void*",
+      "unsigned char"
+    ],
+    "return": "unsigned char",
+    "member": true,
+    "inferred_kuna_return": "char"
+  },
+  "0x16f074": {
+    "addr": "0x16f074",
+    "name": "CCanVwWc::CalcRadar(unsigned char)",
+    "symbol": "_ZN8CCanVwWc9CalcRadarEh",
+    "types": [
+      "void*",
+      "unsigned char"
+    ],
+    "return": "unsigned char",
+    "member": true,
+    "inferred_kuna_return": "char"
+  },
+  "0x141a04": {
+    "addr": "0x141a04",
+    "name": "CCanZHV3::CalcRadar(unsigned char)",
+    "symbol": "_ZN8CCanZHV39CalcRadarEh",
+    "types": [
+      "void*",
+      "unsigned char"
+    ],
+    "return": "unsigned int",
+    "member": true,
+    "inferred_kuna_return": "unsigned int"
+  },
+  "0x138580": {
+    "addr": "0x138580",
+    "name": "CCanBMWHc::CalcRadar(unsigned char)",
+    "symbol": "_ZN9CCanBMWHc9CalcRadarEh",
+    "types": [
+      "void*",
+      "unsigned char"
+    ],
+    "return": "unsigned char",
+    "member": true,
+    "inferred_kuna_return": "char"
+  },
+  "0x14bada": {
+    "addr": "0x14bada",
+    "name": "CCanBydAs::CalcRadar(unsigned char)",
+    "symbol": "_ZN9CCanBydAs9CalcRadarEh",
+    "types": [
+      "void*",
+      "unsigned char"
+    ],
+    "return": "unsigned int",
+    "member": true,
+    "inferred_kuna_return": "unsigned int"
+  },
+  "0x18ae34": {
+    "addr": "0x18ae34",
+    "name": "CCanBydWc::CalcRadar(unsigned char)",
+    "symbol": "_ZN9CCanBydWc9CalcRadarEh",
+    "types": [
+      "void*",
+      "unsigned char"
+    ],
+    "return": "unsigned char",
+    "member": true,
+    "inferred_kuna_return": "char"
+  },
+  "0x14d780": {
+    "addr": "0x14d780",
+    "name": "CCanCC_H6::CalcRadar(unsigned char)",
+    "symbol": "_ZN9CCanCC_H69CalcRadarEh",
+    "types": [
+      "void*",
+      "unsigned char"
+    ],
+    "return": "unsigned char",
+    "member": true,
+    "inferred_kuna_return": "char"
+  },
+  "0x13cd3c": {
+    "addr": "0x13cd3c",
+    "name": "CCanHM_M5::CalcRadar(unsigned char)",
+    "symbol": "_ZN9CCanHM_M59CalcRadarEh",
+    "types": [
+      "void*",
+      "unsigned char"
+    ],
+    "return": "unsigned char",
+    "member": true,
+    "inferred_kuna_return": "char"
+  },
+  "0x14f740": {
+    "addr": "0x14f740",
+    "name": "CCanHT_X7::CalcRadar(unsigned char)",
+    "symbol": "_ZN9CCanHT_X79CalcRadarEh",
+    "types": [
+      "void*",
+      "unsigned char"
+    ],
+    "return": "unsigned char",
+    "member": true,
+    "inferred_kuna_return": "char"
+  },
+  "0x1304d0": {
+    "addr": "0x1304d0",
+    "name": "CCanMG_GS::CalcRadar(unsigned char)",
+    "symbol": "_ZN9CCanMG_GS9CalcRadarEh",
+    "types": [
+      "void*",
+      "unsigned char"
+    ],
+    "return": "unsigned int",
+    "member": true,
+    "inferred_kuna_return": "int4"
+  },
+  "0x1c7678": {
+    "addr": "0x1c7678",
+    "name": "CCanMzdTs::CalcRadar(unsigned char)",
+    "symbol": "_ZN9CCanMzdTs9CalcRadarEh",
+    "types": [
+      "void*",
+      "unsigned char"
+    ],
+    "return": "unsigned char",
+    "member": true,
+    "inferred_kuna_return": "char"
+  },
+  "0x183424": {
+    "addr": "0x183424",
+    "name": "CCanMzdWc::CalcRadar(unsigned char)",
+    "symbol": "_ZN9CCanMzdWc9CalcRadarEh",
+    "types": [
+      "void*",
+      "unsigned char"
+    ],
+    "return": "unsigned char",
+    "member": true,
+    "inferred_kuna_return": "char"
+  },
+  "0x174938": {
+    "addr": "0x174938",
+    "name": "CCanPsaWc::CalcRadar(unsigned char)",
+    "symbol": "_ZN9CCanPsaWc9CalcRadarEh",
+    "types": [
+      "void*",
+      "unsigned char"
+    ],
+    "return": "unsigned char",
+    "member": true,
+    "inferred_kuna_return": "char"
+  },
+  "0x14ee2a": {
+    "addr": "0x14ee2a",
+    "name": "CCanRwRx5::CalcRadar(unsigned char)",
+    "symbol": "_ZN9CCanRwRx59CalcRadarEh",
+    "types": [
+      "void*",
+      "unsigned char"
+    ],
+    "return": "unsigned char",
+    "member": true,
+    "inferred_kuna_return": "char"
+  },
+  "0x195ea0": {
+    "addr": "0x195ea0",
+    "name": "CCanSciLz::CalcRadar(unsigned char, unsigned char)",
+    "symbol": "_ZN9CCanSciLz9CalcRadarEhh",
+    "types": [
+      "void*",
+      "unsigned char",
+      "unsigned char"
+    ],
+    "return": "unsigned char",
+    "member": true,
+    "inferred_kuna_return": "char"
+  },
+  "0x1d5146": {
+    "addr": "0x1d5146",
+    "name": "CCanUazWc::CalcRadar(unsigned char, unsigned char)",
+    "symbol": "_ZN9CCanUazWc9CalcRadarEhh",
+    "types": [
+      "void*",
+      "unsigned char",
+      "unsigned char"
+    ],
+    "return": "unsigned char",
+    "member": true,
+    "inferred_kuna_return": "char"
+  },
+  "0xc48ca": {
+    "addr": "0xc48ca",
+    "name": "CCan::GetCanSubType() const",
+    "symbol": "_ZNK4CCan13GetCanSubTypeEv",
+    "types": [
+      "void*"
+    ],
+    "return": "unsigned int",
+    "member": true,
+    "inferred_kuna_return": "unsigned int"
+  }
+}

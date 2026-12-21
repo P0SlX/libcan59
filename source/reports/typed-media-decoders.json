@@ -1,0 +1,1345 @@
+[
+  {
+    "addr": "0x125b68",
+    "name": "CCanAccord::DealRadioInfo",
+    "symbols": [
+      "_ZN10CCanAccord13DealRadioInfoEPh"
+    ],
+    "dependencies": {},
+    "types": [
+      "void*",
+      "unsigned char*"
+    ],
+    "return": "void",
+    "source": "abi/media_decoders.cpp",
+    "output": "evidence/typed-media-decoders/125b68.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-media-decoders/batch.assertions",
+    "assertions_sha256": "89f9a5153d48cf03548c5e1f5364918542317513df187ecc065e7e4da2a8d613",
+    "output_sha256": "f95a722c45d401eb50c08e26e8cf7a63393284189bf55ad02ade25a0cfbd1be6",
+    "json_output": "evidence/typed-media-decoders/batch.json",
+    "json_sha256": "7e7bd5bd64d77b788cb796f284ef9ced03193aa8d7f83a9b75402cf294c16b56"
+  },
+  {
+    "addr": "0x12e1f0",
+    "name": "CCanCrosstour14::DealRadioInfo",
+    "symbols": [
+      "_ZN15CCanCrosstour1413DealRadioInfoEPh"
+    ],
+    "dependencies": {},
+    "types": [
+      "void*",
+      "unsigned char*"
+    ],
+    "return": "void",
+    "source": "abi/media_decoders.cpp",
+    "output": "evidence/typed-media-decoders/12e1f0.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-media-decoders/batch.assertions",
+    "assertions_sha256": "89f9a5153d48cf03548c5e1f5364918542317513df187ecc065e7e4da2a8d613",
+    "output_sha256": "e118ff242c0e059c36bd79164cf52239e10913d74004f7dc04b356c23eee597a",
+    "json_output": "evidence/typed-media-decoders/batch.json",
+    "json_sha256": "7e7bd5bd64d77b788cb796f284ef9ced03193aa8d7f83a9b75402cf294c16b56"
+  },
+  {
+    "addr": "0x137856",
+    "name": "CCanMZD3_Axela::DealCdSta",
+    "symbols": [
+      "_ZN14CCanMZD3_Axela9DealCdStaEPh"
+    ],
+    "dependencies": {
+      "_ZN4CCan7GotoWinEi": {
+        "addr": "0xc48d0",
+        "name": "CCan::GotoWin(int)",
+        "symbol": "_ZN4CCan7GotoWinEi",
+        "types": [
+          "void*",
+          "int"
+        ],
+        "return": "unsigned int",
+        "member": true,
+        "inferred_kuna_return": "unsigned int"
+      }
+    },
+    "types": [
+      "void*",
+      "unsigned char*"
+    ],
+    "return": "void",
+    "source": "abi/media_decoders.cpp",
+    "output": "evidence/typed-media-decoders/137856.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-media-decoders/batch.assertions",
+    "assertions_sha256": "89f9a5153d48cf03548c5e1f5364918542317513df187ecc065e7e4da2a8d613",
+    "output_sha256": "cf408bfc4ef2e303663e20a8d998fffa5038eb2b70e8188a539dd69b7caf6226",
+    "json_output": "evidence/typed-media-decoders/batch.json",
+    "json_sha256": "7e7bd5bd64d77b788cb796f284ef9ced03193aa8d7f83a9b75402cf294c16b56"
+  },
+  {
+    "addr": "0x1378c8",
+    "name": "CCanMZD3_Axela::DealCdPlayInfo",
+    "symbols": [
+      "_ZN14CCanMZD3_Axela14DealCdPlayInfoEPh"
+    ],
+    "dependencies": {},
+    "types": [
+      "void*",
+      "unsigned char*"
+    ],
+    "return": "void",
+    "source": "abi/media_decoders.cpp",
+    "output": "evidence/typed-media-decoders/1378c8.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-media-decoders/batch.assertions",
+    "assertions_sha256": "89f9a5153d48cf03548c5e1f5364918542317513df187ecc065e7e4da2a8d613",
+    "output_sha256": "62a0d373e6ad1ae20e9147702ffe77eb8e8ca69e1bf83671fd152f217ee872e1",
+    "json_output": "evidence/typed-media-decoders/batch.json",
+    "json_sha256": "7e7bd5bd64d77b788cb796f284ef9ced03193aa8d7f83a9b75402cf294c16b56"
+  },
+  {
+    "addr": "0x137924",
+    "name": "CCanMZD3_Axela::DealCdID3",
+    "symbols": [
+      "_ZN14CCanMZD3_Axela9DealCdID3EPhh"
+    ],
+    "dependencies": {},
+    "types": [
+      "void*",
+      "unsigned char*",
+      "unsigned char"
+    ],
+    "return": "void",
+    "source": "abi/media_decoders.cpp",
+    "output": "evidence/typed-media-decoders/137924.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-media-decoders/batch.assertions",
+    "assertions_sha256": "89f9a5153d48cf03548c5e1f5364918542317513df187ecc065e7e4da2a8d613",
+    "output_sha256": "a4af723458d7adb092573b71ce43efd1f224420e533812a4df3e82fbf87d9343",
+    "json_output": "evidence/typed-media-decoders/batch.json",
+    "json_sha256": "7e7bd5bd64d77b788cb796f284ef9ced03193aa8d7f83a9b75402cf294c16b56"
+  },
+  {
+    "addr": "0x146444",
+    "name": "CCanMZD3_Cx4::DealCdSta",
+    "symbols": [
+      "_ZN12CCanMZD3_Cx49DealCdStaEPh"
+    ],
+    "dependencies": {
+      "_ZN4CCan7GotoWinEi": {
+        "addr": "0xc48d0",
+        "name": "CCan::GotoWin(int)",
+        "symbol": "_ZN4CCan7GotoWinEi",
+        "types": [
+          "void*",
+          "int"
+        ],
+        "return": "unsigned int",
+        "member": true,
+        "inferred_kuna_return": "unsigned int"
+      }
+    },
+    "types": [
+      "void*",
+      "unsigned char*"
+    ],
+    "return": "void",
+    "source": "abi/media_decoders.cpp",
+    "output": "evidence/typed-media-decoders/146444.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-media-decoders/batch.assertions",
+    "assertions_sha256": "89f9a5153d48cf03548c5e1f5364918542317513df187ecc065e7e4da2a8d613",
+    "output_sha256": "d8b0daab12ccc294d93856d4932a9b0ed0923ca198c0ed9f3942b0333de383b1",
+    "json_output": "evidence/typed-media-decoders/batch.json",
+    "json_sha256": "7e7bd5bd64d77b788cb796f284ef9ced03193aa8d7f83a9b75402cf294c16b56"
+  },
+  {
+    "addr": "0x14648c",
+    "name": "CCanMZD3_Cx4::DealCdPlayInfo",
+    "symbols": [
+      "_ZN12CCanMZD3_Cx414DealCdPlayInfoEPh"
+    ],
+    "dependencies": {
+      "_ZN10CCanHanler10GetFsCanTpEv": {
+        "addr": "0xc7e16",
+        "name": "CCanHanler::GetFsCanTp()",
+        "symbol": "_ZN10CCanHanler10GetFsCanTpEv",
+        "types": [],
+        "return": "unsigned int",
+        "member": false,
+        "inferred_kuna_return": "void"
+      },
+      "_ZN4CCan7GotoWinEi": {
+        "addr": "0xc48d0",
+        "name": "CCan::GotoWin(int)",
+        "symbol": "_ZN4CCan7GotoWinEi",
+        "types": [
+          "void*",
+          "int"
+        ],
+        "return": "unsigned int",
+        "member": true,
+        "inferred_kuna_return": "unsigned int"
+      }
+    },
+    "types": [
+      "void*",
+      "unsigned char*"
+    ],
+    "return": "void",
+    "source": "abi/media_decoders.cpp",
+    "output": "evidence/typed-media-decoders/14648c.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-media-decoders/batch.assertions",
+    "assertions_sha256": "89f9a5153d48cf03548c5e1f5364918542317513df187ecc065e7e4da2a8d613",
+    "output_sha256": "f4a56179bb6c4d4b499585daf15f7f58187882a83143083d31377134f09619ab",
+    "json_output": "evidence/typed-media-decoders/batch.json",
+    "json_sha256": "7e7bd5bd64d77b788cb796f284ef9ced03193aa8d7f83a9b75402cf294c16b56"
+  },
+  {
+    "addr": "0x146530",
+    "name": "CCanMZD3_Cx4::DealCdID3",
+    "symbols": [
+      "_ZN12CCanMZD3_Cx49DealCdID3EPhh"
+    ],
+    "dependencies": {},
+    "types": [
+      "void*",
+      "unsigned char*",
+      "unsigned char"
+    ],
+    "return": "unsigned int",
+    "source": "abi/media_decoders.cpp",
+    "output": "evidence/typed-media-decoders/146530.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-media-decoders/batch.assertions",
+    "assertions_sha256": "89f9a5153d48cf03548c5e1f5364918542317513df187ecc065e7e4da2a8d613",
+    "output_sha256": "2bd10cc3b2fb71eb2c8190afdde045725cad74036952203d46c449a68ee0fb53",
+    "json_output": "evidence/typed-media-decoders/batch.json",
+    "json_sha256": "7e7bd5bd64d77b788cb796f284ef9ced03193aa8d7f83a9b75402cf294c16b56"
+  },
+  {
+    "addr": "0x14c6a8",
+    "name": "CCanCcH2::DealCdInfo",
+    "symbols": [
+      "_ZN8CCanCcH210DealCdInfoEPh"
+    ],
+    "dependencies": {
+      "_ZN4CCan7GotoWinEi": {
+        "addr": "0xc48d0",
+        "name": "CCan::GotoWin(int)",
+        "symbol": "_ZN4CCan7GotoWinEi",
+        "types": [
+          "void*",
+          "int"
+        ],
+        "return": "unsigned int",
+        "member": true,
+        "inferred_kuna_return": "unsigned int"
+      }
+    },
+    "types": [
+      "void*",
+      "unsigned char*"
+    ],
+    "return": "void",
+    "source": "abi/media_decoders.cpp",
+    "output": "evidence/typed-media-decoders/14c6a8.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-media-decoders/batch.assertions",
+    "assertions_sha256": "89f9a5153d48cf03548c5e1f5364918542317513df187ecc065e7e4da2a8d613",
+    "output_sha256": "507a77415d6edc3dd65bd74539127c59364856f98e3b91533ab2f14c8708aef5",
+    "json_output": "evidence/typed-media-decoders/batch.json",
+    "json_sha256": "7e7bd5bd64d77b788cb796f284ef9ced03193aa8d7f83a9b75402cf294c16b56"
+  },
+  {
+    "addr": "0x159092",
+    "name": "CCanTeanaOld::DealCdSta",
+    "symbols": [
+      "_ZN12CCanTeanaOld9DealCdStaEPh"
+    ],
+    "dependencies": {},
+    "types": [
+      "void*",
+      "unsigned char*"
+    ],
+    "return": "void",
+    "source": "abi/media_decoders.cpp",
+    "output": "evidence/typed-media-decoders/159092.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-media-decoders/batch.assertions",
+    "assertions_sha256": "89f9a5153d48cf03548c5e1f5364918542317513df187ecc065e7e4da2a8d613",
+    "output_sha256": "95e46e2d80ed5e53532110c19d7e44b85e1f232f156bec71f87b838cc4b7538c",
+    "json_output": "evidence/typed-media-decoders/batch.json",
+    "json_sha256": "7e7bd5bd64d77b788cb796f284ef9ced03193aa8d7f83a9b75402cf294c16b56"
+  },
+  {
+    "addr": "0x159124",
+    "name": "CCanTeanaOld::DealCdText",
+    "symbols": [
+      "_ZN12CCanTeanaOld10DealCdTextEPh"
+    ],
+    "dependencies": {},
+    "types": [
+      "void*",
+      "unsigned char*"
+    ],
+    "return": "void",
+    "source": "abi/media_decoders.cpp",
+    "output": "evidence/typed-media-decoders/159124.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-media-decoders/batch.assertions",
+    "assertions_sha256": "89f9a5153d48cf03548c5e1f5364918542317513df187ecc065e7e4da2a8d613",
+    "output_sha256": "b22b2529bad4e06de8dbd52d2b37339718b4690f0ca6b63b5e0e13d092862b13",
+    "json_output": "evidence/typed-media-decoders/batch.json",
+    "json_sha256": "7e7bd5bd64d77b788cb796f284ef9ced03193aa8d7f83a9b75402cf294c16b56"
+  },
+  {
+    "addr": "0x159238",
+    "name": "CCanTeanaOld::DealCdInfo",
+    "symbols": [
+      "_ZN12CCanTeanaOld10DealCdInfoEPh"
+    ],
+    "dependencies": {
+      "_ZN12CCanTeanaOld8BcdToDecEh": {
+        "addr": "0x1591e8",
+        "name": "CCanTeanaOld::BcdToDec(unsigned char)",
+        "symbol": "_ZN12CCanTeanaOld8BcdToDecEh",
+        "types": [
+          "void*",
+          "unsigned char"
+        ],
+        "return": "unsigned int",
+        "member": true,
+        "inferred_kuna_return": "uint4"
+      }
+    },
+    "types": [
+      "void*",
+      "unsigned char*"
+    ],
+    "return": "void",
+    "source": "abi/media_decoders.cpp",
+    "output": "evidence/typed-media-decoders/159238.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-media-decoders/batch.assertions",
+    "assertions_sha256": "89f9a5153d48cf03548c5e1f5364918542317513df187ecc065e7e4da2a8d613",
+    "output_sha256": "43ae3c3a90bece0a21013f2a0775ea88d3d473ddcc69208079d8ee0b40134850",
+    "json_output": "evidence/typed-media-decoders/batch.json",
+    "json_sha256": "7e7bd5bd64d77b788cb796f284ef9ced03193aa8d7f83a9b75402cf294c16b56"
+  },
+  {
+    "addr": "0x15cce2",
+    "name": "CCanAccord8::DealCdInfo",
+    "symbols": [
+      "_ZN11CCanAccord810DealCdInfoEPh"
+    ],
+    "dependencies": {},
+    "types": [
+      "void*",
+      "unsigned char*"
+    ],
+    "return": "void",
+    "source": "abi/media_decoders.cpp",
+    "output": "evidence/typed-media-decoders/15cce2.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-media-decoders/batch.assertions",
+    "assertions_sha256": "89f9a5153d48cf03548c5e1f5364918542317513df187ecc065e7e4da2a8d613",
+    "output_sha256": "661e5ae175c52c58ba2668e402eeef69905d69a6c4f27975ec7b45101d64b7b3",
+    "json_output": "evidence/typed-media-decoders/batch.json",
+    "json_sha256": "7e7bd5bd64d77b788cb796f284ef9ced03193aa8d7f83a9b75402cf294c16b56"
+  },
+  {
+    "addr": "0x15ce1c",
+    "name": "CCanAccord8::DealMediaInfo",
+    "symbols": [
+      "_ZN11CCanAccord813DealMediaInfoEPh"
+    ],
+    "dependencies": {
+      "_ZN11CCanAccord88BcdToDecEh": {
+        "addr": "0x15cb5a",
+        "name": "CCanAccord8::BcdToDec(unsigned char)",
+        "symbol": "_ZN11CCanAccord88BcdToDecEh",
+        "types": [
+          "void*",
+          "unsigned char"
+        ],
+        "return": "unsigned int",
+        "member": true,
+        "inferred_kuna_return": "uint4"
+      }
+    },
+    "types": [
+      "void*",
+      "unsigned char*"
+    ],
+    "return": "void",
+    "source": "abi/media_decoders.cpp",
+    "output": "evidence/typed-media-decoders/15ce1c.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-media-decoders/batch.assertions",
+    "assertions_sha256": "89f9a5153d48cf03548c5e1f5364918542317513df187ecc065e7e4da2a8d613",
+    "output_sha256": "d86a239a88948b7f856626167150962e49742a5e2ae459eb58cd84dcc0d971bb",
+    "json_output": "evidence/typed-media-decoders/batch.json",
+    "json_sha256": "7e7bd5bd64d77b788cb796f284ef9ced03193aa8d7f83a9b75402cf294c16b56"
+  },
+  {
+    "addr": "0x15ce8a",
+    "name": "CCanAccord8::DealRadioInfo",
+    "symbols": [
+      "_ZN11CCanAccord813DealRadioInfoEPh"
+    ],
+    "dependencies": {},
+    "types": [
+      "void*",
+      "unsigned char*"
+    ],
+    "return": "void",
+    "source": "abi/media_decoders.cpp",
+    "output": "evidence/typed-media-decoders/15ce8a.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-media-decoders/batch.assertions",
+    "assertions_sha256": "89f9a5153d48cf03548c5e1f5364918542317513df187ecc065e7e4da2a8d613",
+    "output_sha256": "b0f3e15dfdc4cc3875938780c67a60af2cc01f66e11fe7d9644bf420d236c6d6",
+    "json_output": "evidence/typed-media-decoders/batch.json",
+    "json_sha256": "7e7bd5bd64d77b788cb796f284ef9ced03193aa8d7f83a9b75402cf294c16b56"
+  },
+  {
+    "addr": "0x164508",
+    "name": "CCanToyotaRzc::DealMediaInfo",
+    "symbols": [
+      "_ZN13CCanToyotaRzc13DealMediaInfoEPh"
+    ],
+    "dependencies": {
+      "_ZN4CCan7GotoWinEi": {
+        "addr": "0xc48d0",
+        "name": "CCan::GotoWin(int)",
+        "symbol": "_ZN4CCan7GotoWinEi",
+        "types": [
+          "void*",
+          "int"
+        ],
+        "return": "unsigned int",
+        "member": true,
+        "inferred_kuna_return": "unsigned int"
+      }
+    },
+    "types": [
+      "void*",
+      "unsigned char*"
+    ],
+    "return": "void",
+    "source": "abi/media_decoders.cpp",
+    "output": "evidence/typed-media-decoders/164508.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-media-decoders/batch.assertions",
+    "assertions_sha256": "89f9a5153d48cf03548c5e1f5364918542317513df187ecc065e7e4da2a8d613",
+    "output_sha256": "bdc2af1e77b7f27afb8328a884a79d45ffe96ceee7941291e4f292d3bb220674",
+    "json_output": "evidence/typed-media-decoders/batch.json",
+    "json_sha256": "7e7bd5bd64d77b788cb796f284ef9ced03193aa8d7f83a9b75402cf294c16b56"
+  },
+  {
+    "addr": "0x17e6e6",
+    "name": "CCanFordWc::DealRadioInfo",
+    "symbols": [
+      "_ZN10CCanFordWc13DealRadioInfoEPh"
+    ],
+    "dependencies": {},
+    "types": [
+      "void*",
+      "unsigned char*"
+    ],
+    "return": "void",
+    "source": "abi/media_decoders.cpp",
+    "output": "evidence/typed-media-decoders/17e6e6.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-media-decoders/batch.assertions",
+    "assertions_sha256": "89f9a5153d48cf03548c5e1f5364918542317513df187ecc065e7e4da2a8d613",
+    "output_sha256": "472443e794db432e8bd5e412a68b820cc54694f3c8376a4e819a454863c9f3b4",
+    "json_output": "evidence/typed-media-decoders/batch.json",
+    "json_sha256": "7e7bd5bd64d77b788cb796f284ef9ced03193aa8d7f83a9b75402cf294c16b56"
+  },
+  {
+    "addr": "0x185c4e",
+    "name": "CCanCrownWc::DealCdInfo",
+    "symbols": [
+      "_ZN11CCanCrownWc10DealCdInfoEPh"
+    ],
+    "dependencies": {
+      "_ZN11CCanCrownWc8BcdToDecEh": {
+        "addr": "0x185c34",
+        "name": "CCanCrownWc::BcdToDec(unsigned char)",
+        "symbol": "_ZN11CCanCrownWc8BcdToDecEh",
+        "types": [
+          "void*",
+          "unsigned char"
+        ],
+        "return": "unsigned int",
+        "member": true,
+        "inferred_kuna_return": "uint4"
+      }
+    },
+    "types": [
+      "void*",
+      "unsigned char*"
+    ],
+    "return": "void",
+    "source": "abi/media_decoders.cpp",
+    "output": "evidence/typed-media-decoders/185c4e.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-media-decoders/batch.assertions",
+    "assertions_sha256": "89f9a5153d48cf03548c5e1f5364918542317513df187ecc065e7e4da2a8d613",
+    "output_sha256": "28500bedd87cb8aad5be2451d278e10c90330ed7ebe182a48285b4ce3c08ae39",
+    "json_output": "evidence/typed-media-decoders/batch.json",
+    "json_sha256": "7e7bd5bd64d77b788cb796f284ef9ced03193aa8d7f83a9b75402cf294c16b56"
+  },
+  {
+    "addr": "0x18d3ca",
+    "name": "CCanTeanaOldWc::DealCdText",
+    "symbols": [
+      "_ZN14CCanTeanaOldWc10DealCdTextEPh"
+    ],
+    "dependencies": {},
+    "types": [
+      "void*",
+      "unsigned char*"
+    ],
+    "return": "void",
+    "source": "abi/media_decoders.cpp",
+    "output": "evidence/typed-media-decoders/18d3ca.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-media-decoders/batch.assertions",
+    "assertions_sha256": "89f9a5153d48cf03548c5e1f5364918542317513df187ecc065e7e4da2a8d613",
+    "output_sha256": "400204431bba9edc097147f81d1fc3743550bd9b7de5588c77eace9dd3ebf730",
+    "json_output": "evidence/typed-media-decoders/batch.json",
+    "json_sha256": "7e7bd5bd64d77b788cb796f284ef9ced03193aa8d7f83a9b75402cf294c16b56"
+  },
+  {
+    "addr": "0x193898",
+    "name": "CCanNissanRzc::DealCdSta",
+    "symbols": [
+      "_ZN13CCanNissanRzc9DealCdStaEPh"
+    ],
+    "dependencies": {},
+    "types": [
+      "void*",
+      "unsigned char*"
+    ],
+    "return": "void",
+    "source": "abi/media_decoders.cpp",
+    "output": "evidence/typed-media-decoders/193898.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-media-decoders/batch.assertions",
+    "assertions_sha256": "89f9a5153d48cf03548c5e1f5364918542317513df187ecc065e7e4da2a8d613",
+    "output_sha256": "35f7271893f18dedd85d1aa25aa55ebeb3730f86cbb80bb7c36dd83330e1d1e4",
+    "json_output": "evidence/typed-media-decoders/batch.json",
+    "json_sha256": "7e7bd5bd64d77b788cb796f284ef9ced03193aa8d7f83a9b75402cf294c16b56"
+  },
+  {
+    "addr": "0x193924",
+    "name": "CCanNissanRzc::DealCdInfo",
+    "symbols": [
+      "_ZN13CCanNissanRzc10DealCdInfoEPh"
+    ],
+    "dependencies": {
+      "_ZN13CCanNissanRzc8BcdToDecEh": {
+        "addr": "0x1937a2",
+        "name": "CCanNissanRzc::BcdToDec(unsigned char)",
+        "symbol": "_ZN13CCanNissanRzc8BcdToDecEh",
+        "types": [
+          "void*",
+          "unsigned char"
+        ],
+        "return": "unsigned int",
+        "member": true,
+        "inferred_kuna_return": "uint4"
+      }
+    },
+    "types": [
+      "void*",
+      "unsigned char*"
+    ],
+    "return": "void",
+    "source": "abi/media_decoders.cpp",
+    "output": "evidence/typed-media-decoders/193924.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-media-decoders/batch.assertions",
+    "assertions_sha256": "89f9a5153d48cf03548c5e1f5364918542317513df187ecc065e7e4da2a8d613",
+    "output_sha256": "493e06e4d223d98e9af62640d7c21400473ce10f8197bb4e68a1882188de6629",
+    "json_output": "evidence/typed-media-decoders/batch.json",
+    "json_sha256": "7e7bd5bd64d77b788cb796f284ef9ced03193aa8d7f83a9b75402cf294c16b56"
+  },
+  {
+    "addr": "0x19395a",
+    "name": "CCanNissanRzc::DealCdText",
+    "symbols": [
+      "_ZN13CCanNissanRzc10DealCdTextEPh"
+    ],
+    "dependencies": {},
+    "types": [
+      "void*",
+      "unsigned char*"
+    ],
+    "return": "void",
+    "source": "abi/media_decoders.cpp",
+    "output": "evidence/typed-media-decoders/19395a.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-media-decoders/batch.assertions",
+    "assertions_sha256": "89f9a5153d48cf03548c5e1f5364918542317513df187ecc065e7e4da2a8d613",
+    "output_sha256": "a109352c9e63c3a3184a36d79463f1bdc342b5c77eac726b1e78d92fde7a71cf",
+    "json_output": "evidence/typed-media-decoders/batch.json",
+    "json_sha256": "7e7bd5bd64d77b788cb796f284ef9ced03193aa8d7f83a9b75402cf294c16b56"
+  },
+  {
+    "addr": "0x1963d8",
+    "name": "CCanLexusLz::DealMediaInfo",
+    "symbols": [
+      "_ZN11CCanLexusLz13DealMediaInfoEPh"
+    ],
+    "dependencies": {
+      "_ZN4CCan7GotoWinEi": {
+        "addr": "0xc48d0",
+        "name": "CCan::GotoWin(int)",
+        "symbol": "_ZN4CCan7GotoWinEi",
+        "types": [
+          "void*",
+          "int"
+        ],
+        "return": "unsigned int",
+        "member": true,
+        "inferred_kuna_return": "unsigned int"
+      }
+    },
+    "types": [
+      "void*",
+      "unsigned char*"
+    ],
+    "return": "void",
+    "source": "abi/media_decoders.cpp",
+    "output": "evidence/typed-media-decoders/1963d8.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-media-decoders/batch.assertions",
+    "assertions_sha256": "89f9a5153d48cf03548c5e1f5364918542317513df187ecc065e7e4da2a8d613",
+    "output_sha256": "29c841dface17201917c4a63b251ca00a870940ee127293f796a731e494fcfc3",
+    "json_output": "evidence/typed-media-decoders/batch.json",
+    "json_sha256": "7e7bd5bd64d77b788cb796f284ef9ced03193aa8d7f83a9b75402cf294c16b56"
+  },
+  {
+    "addr": "0x1a071c",
+    "name": "CCanTeanaOldDj::DealMediaInfo",
+    "symbols": [
+      "_ZN14CCanTeanaOldDj13DealMediaInfoEPh"
+    ],
+    "dependencies": {},
+    "types": [
+      "void*",
+      "unsigned char*"
+    ],
+    "return": "void",
+    "source": "abi/media_decoders.cpp",
+    "output": "evidence/typed-media-decoders/1a071c.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-media-decoders/batch.assertions",
+    "assertions_sha256": "89f9a5153d48cf03548c5e1f5364918542317513df187ecc065e7e4da2a8d613",
+    "output_sha256": "4e9d5f009980b07cd92bc8ccc7d86586fb05612c6a1ecb5e13b5152d29a437b2",
+    "json_output": "evidence/typed-media-decoders/batch.json",
+    "json_sha256": "7e7bd5bd64d77b788cb796f284ef9ced03193aa8d7f83a9b75402cf294c16b56"
+  },
+  {
+    "addr": "0x1aa4b2",
+    "name": "CCanMZD3_Cx4_Bnr::DealCdSta",
+    "symbols": [
+      "_ZN16CCanMZD3_Cx4_Bnr9DealCdStaEPh"
+    ],
+    "dependencies": {
+      "_ZN4CCan7GotoWinEi": {
+        "addr": "0xc48d0",
+        "name": "CCan::GotoWin(int)",
+        "symbol": "_ZN4CCan7GotoWinEi",
+        "types": [
+          "void*",
+          "int"
+        ],
+        "return": "unsigned int",
+        "member": true,
+        "inferred_kuna_return": "unsigned int"
+      }
+    },
+    "types": [
+      "void*",
+      "unsigned char*"
+    ],
+    "return": "void",
+    "source": "abi/media_decoders.cpp",
+    "output": "evidence/typed-media-decoders/1aa4b2.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-media-decoders/batch.assertions",
+    "assertions_sha256": "89f9a5153d48cf03548c5e1f5364918542317513df187ecc065e7e4da2a8d613",
+    "output_sha256": "3d35698bb28864164c6df843e2809536349c300c3183cfb87e837368d9186fe8",
+    "json_output": "evidence/typed-media-decoders/batch.json",
+    "json_sha256": "7e7bd5bd64d77b788cb796f284ef9ced03193aa8d7f83a9b75402cf294c16b56"
+  },
+  {
+    "addr": "0x1aa4fa",
+    "name": "CCanMZD3_Cx4_Bnr::DealCdPlayInfo",
+    "symbols": [
+      "_ZN16CCanMZD3_Cx4_Bnr14DealCdPlayInfoEPh"
+    ],
+    "dependencies": {
+      "_ZN4CCan7GotoWinEi": {
+        "addr": "0xc48d0",
+        "name": "CCan::GotoWin(int)",
+        "symbol": "_ZN4CCan7GotoWinEi",
+        "types": [
+          "void*",
+          "int"
+        ],
+        "return": "unsigned int",
+        "member": true,
+        "inferred_kuna_return": "unsigned int"
+      }
+    },
+    "types": [
+      "void*",
+      "unsigned char*"
+    ],
+    "return": "void",
+    "source": "abi/media_decoders.cpp",
+    "output": "evidence/typed-media-decoders/1aa4fa.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-media-decoders/batch.assertions",
+    "assertions_sha256": "89f9a5153d48cf03548c5e1f5364918542317513df187ecc065e7e4da2a8d613",
+    "output_sha256": "1ea10f0e7592e7eaf07d9069c1e6b5aea9f5bdfbd5da6b9cd37150a18eb169b8",
+    "json_output": "evidence/typed-media-decoders/batch.json",
+    "json_sha256": "7e7bd5bd64d77b788cb796f284ef9ced03193aa8d7f83a9b75402cf294c16b56"
+  },
+  {
+    "addr": "0x1aa56c",
+    "name": "CCanMZD3_Cx4_Bnr::DealCdID3",
+    "symbols": [
+      "_ZN16CCanMZD3_Cx4_Bnr9DealCdID3EPhh"
+    ],
+    "dependencies": {},
+    "types": [
+      "void*",
+      "unsigned char*",
+      "unsigned char"
+    ],
+    "return": "void",
+    "source": "abi/media_decoders.cpp",
+    "output": "evidence/typed-media-decoders/1aa56c.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-media-decoders/batch.assertions",
+    "assertions_sha256": "89f9a5153d48cf03548c5e1f5364918542317513df187ecc065e7e4da2a8d613",
+    "output_sha256": "8ac7c7eb9008d1b98142e1897df45f2768285ce587c7413da16cadebaf0dfc5b",
+    "json_output": "evidence/typed-media-decoders/batch.json",
+    "json_sha256": "7e7bd5bd64d77b788cb796f284ef9ced03193aa8d7f83a9b75402cf294c16b56"
+  },
+  {
+    "addr": "0x1ac61e",
+    "name": "CCanMZD_Rzc::DealCdSta",
+    "symbols": [
+      "_ZN11CCanMZD_Rzc9DealCdStaEPh"
+    ],
+    "dependencies": {},
+    "types": [
+      "void*",
+      "unsigned char*"
+    ],
+    "return": "void",
+    "source": "abi/media_decoders.cpp",
+    "output": "evidence/typed-media-decoders/1ac61e.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-media-decoders/batch.assertions",
+    "assertions_sha256": "89f9a5153d48cf03548c5e1f5364918542317513df187ecc065e7e4da2a8d613",
+    "output_sha256": "e918cc0b5d0f7b9bac6f3b9a2dd93ac803debfa5bbfffc44a565439d1d27dfa0",
+    "json_output": "evidence/typed-media-decoders/batch.json",
+    "json_sha256": "7e7bd5bd64d77b788cb796f284ef9ced03193aa8d7f83a9b75402cf294c16b56"
+  },
+  {
+    "addr": "0x1ac646",
+    "name": "CCanMZD_Rzc::DealCdPlayInfo",
+    "symbols": [
+      "_ZN11CCanMZD_Rzc14DealCdPlayInfoEPh"
+    ],
+    "dependencies": {
+      "_ZN4CCan7GotoWinEi": {
+        "addr": "0xc48d0",
+        "name": "CCan::GotoWin(int)",
+        "symbol": "_ZN4CCan7GotoWinEi",
+        "types": [
+          "void*",
+          "int"
+        ],
+        "return": "unsigned int",
+        "member": true,
+        "inferred_kuna_return": "unsigned int"
+      }
+    },
+    "types": [
+      "void*",
+      "unsigned char*"
+    ],
+    "return": "void",
+    "source": "abi/media_decoders.cpp",
+    "output": "evidence/typed-media-decoders/1ac646.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-media-decoders/batch.assertions",
+    "assertions_sha256": "89f9a5153d48cf03548c5e1f5364918542317513df187ecc065e7e4da2a8d613",
+    "output_sha256": "c85df8b196a3ced8b3cfa49dd95c12d77805b283cd435093d18ac6a1b17fc279",
+    "json_output": "evidence/typed-media-decoders/batch.json",
+    "json_sha256": "7e7bd5bd64d77b788cb796f284ef9ced03193aa8d7f83a9b75402cf294c16b56"
+  },
+  {
+    "addr": "0x1ac6de",
+    "name": "CCanMZD_Rzc::DealCdID3",
+    "symbols": [
+      "_ZN11CCanMZD_Rzc9DealCdID3EPhh"
+    ],
+    "dependencies": {},
+    "types": [
+      "void*",
+      "unsigned char*",
+      "unsigned char"
+    ],
+    "return": "void",
+    "source": "abi/media_decoders.cpp",
+    "output": "evidence/typed-media-decoders/1ac6de.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-media-decoders/batch.assertions",
+    "assertions_sha256": "89f9a5153d48cf03548c5e1f5364918542317513df187ecc065e7e4da2a8d613",
+    "output_sha256": "e2d2195e5fdfa6970b0fb66ed6eaca75b194569240929f6e1f23ed3c10680c60",
+    "json_output": "evidence/typed-media-decoders/batch.json",
+    "json_sha256": "7e7bd5bd64d77b788cb796f284ef9ced03193aa8d7f83a9b75402cf294c16b56"
+  },
+  {
+    "addr": "0x1ad9d0",
+    "name": "CCanAccord8_Xbs::DealCdInfo",
+    "symbols": [
+      "_ZN15CCanAccord8_Xbs10DealCdInfoEPh"
+    ],
+    "dependencies": {},
+    "types": [
+      "void*",
+      "unsigned char*"
+    ],
+    "return": "void",
+    "source": "abi/media_decoders.cpp",
+    "output": "evidence/typed-media-decoders/1ad9d0.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-media-decoders/batch.assertions",
+    "assertions_sha256": "89f9a5153d48cf03548c5e1f5364918542317513df187ecc065e7e4da2a8d613",
+    "output_sha256": "f7bf030fa60f85aeb88dd4e611fd81eb540689f40ce8ee7b925f2d85a430e784",
+    "json_output": "evidence/typed-media-decoders/batch.json",
+    "json_sha256": "7e7bd5bd64d77b788cb796f284ef9ced03193aa8d7f83a9b75402cf294c16b56"
+  },
+  {
+    "addr": "0x1adb0c",
+    "name": "CCanAccord8_Xbs::DealMediaInfo",
+    "symbols": [
+      "_ZN15CCanAccord8_Xbs13DealMediaInfoEPh"
+    ],
+    "dependencies": {
+      "_ZN15CCanAccord8_Xbs8BcdToDecEh": {
+        "addr": "0x1ad89c",
+        "name": "CCanAccord8_Xbs::BcdToDec(unsigned char)",
+        "symbol": "_ZN15CCanAccord8_Xbs8BcdToDecEh",
+        "types": [
+          "void*",
+          "unsigned char"
+        ],
+        "return": "unsigned int",
+        "member": true,
+        "inferred_kuna_return": "uint4"
+      }
+    },
+    "types": [
+      "void*",
+      "unsigned char*"
+    ],
+    "return": "void",
+    "source": "abi/media_decoders.cpp",
+    "output": "evidence/typed-media-decoders/1adb0c.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-media-decoders/batch.assertions",
+    "assertions_sha256": "89f9a5153d48cf03548c5e1f5364918542317513df187ecc065e7e4da2a8d613",
+    "output_sha256": "c8a973644bc57608ecce2061c4caac334869d2353a2e3fcd55fe7c13f475a749",
+    "json_output": "evidence/typed-media-decoders/batch.json",
+    "json_sha256": "7e7bd5bd64d77b788cb796f284ef9ced03193aa8d7f83a9b75402cf294c16b56"
+  },
+  {
+    "addr": "0x1adb7a",
+    "name": "CCanAccord8_Xbs::DealRadioInfo",
+    "symbols": [
+      "_ZN15CCanAccord8_Xbs13DealRadioInfoEPh"
+    ],
+    "dependencies": {},
+    "types": [
+      "void*",
+      "unsigned char*"
+    ],
+    "return": "void",
+    "source": "abi/media_decoders.cpp",
+    "output": "evidence/typed-media-decoders/1adb7a.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-media-decoders/batch.assertions",
+    "assertions_sha256": "89f9a5153d48cf03548c5e1f5364918542317513df187ecc065e7e4da2a8d613",
+    "output_sha256": "61224a75f39fb963c43683083c27ef47dfec364c0c5e52cd8cc6f763f7fcbe5e",
+    "json_output": "evidence/typed-media-decoders/batch.json",
+    "json_sha256": "7e7bd5bd64d77b788cb796f284ef9ced03193aa8d7f83a9b75402cf294c16b56"
+  },
+  {
+    "addr": "0x1affdc",
+    "name": "CCanToyotaDj::DealRadioInfo",
+    "symbols": [
+      "_ZN12CCanToyotaDj13DealRadioInfoEPh"
+    ],
+    "dependencies": {},
+    "types": [
+      "void*",
+      "unsigned char*"
+    ],
+    "return": "void",
+    "source": "abi/media_decoders.cpp",
+    "output": "evidence/typed-media-decoders/1affdc.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-media-decoders/batch.assertions",
+    "assertions_sha256": "89f9a5153d48cf03548c5e1f5364918542317513df187ecc065e7e4da2a8d613",
+    "output_sha256": "5844ce1bd87bcf25bb969fe4ae26a682383bc656a1b778b3c77a250a3462b144",
+    "json_output": "evidence/typed-media-decoders/batch.json",
+    "json_sha256": "7e7bd5bd64d77b788cb796f284ef9ced03193aa8d7f83a9b75402cf294c16b56"
+  },
+  {
+    "addr": "0x1b239c",
+    "name": "CCanAccord_Bnr::DealRadioInfo",
+    "symbols": [
+      "_ZN14CCanAccord_Bnr13DealRadioInfoEPh"
+    ],
+    "dependencies": {},
+    "types": [
+      "void*",
+      "unsigned char*"
+    ],
+    "return": "void",
+    "source": "abi/media_decoders.cpp",
+    "output": "evidence/typed-media-decoders/1b239c.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-media-decoders/batch.assertions",
+    "assertions_sha256": "89f9a5153d48cf03548c5e1f5364918542317513df187ecc065e7e4da2a8d613",
+    "output_sha256": "7e48a5c89a1d8636e883e9f2e7422707de608190cf95169e3020e0e71af58309",
+    "json_output": "evidence/typed-media-decoders/batch.json",
+    "json_sha256": "7e7bd5bd64d77b788cb796f284ef9ced03193aa8d7f83a9b75402cf294c16b56"
+  },
+  {
+    "addr": "0x1bc91c",
+    "name": "CCanB70_DJ::DealRadioInfo",
+    "symbols": [
+      "_ZN10CCanB70_DJ13DealRadioInfoEPh"
+    ],
+    "dependencies": {},
+    "types": [
+      "void*",
+      "unsigned char*"
+    ],
+    "return": "void",
+    "source": "abi/media_decoders.cpp",
+    "output": "evidence/typed-media-decoders/1bc91c.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-media-decoders/batch.assertions",
+    "assertions_sha256": "89f9a5153d48cf03548c5e1f5364918542317513df187ecc065e7e4da2a8d613",
+    "output_sha256": "b538cd5191460e132081ff9530f86a2f8884bfaecb89f4fbdd023870480ecf5e",
+    "json_output": "evidence/typed-media-decoders/batch.json",
+    "json_sha256": "7e7bd5bd64d77b788cb796f284ef9ced03193aa8d7f83a9b75402cf294c16b56"
+  },
+  {
+    "addr": "0x1c0b12",
+    "name": "CCanCrownhWc::DealCdInfo",
+    "symbols": [
+      "_ZN12CCanCrownhWc10DealCdInfoEPh"
+    ],
+    "dependencies": {
+      "_ZN12CCanCrownhWc8BcdToDecEh": {
+        "addr": "0x1c0af8",
+        "name": "CCanCrownhWc::BcdToDec(unsigned char)",
+        "symbol": "_ZN12CCanCrownhWc8BcdToDecEh",
+        "types": [
+          "void*",
+          "unsigned char"
+        ],
+        "return": "unsigned int",
+        "member": true,
+        "inferred_kuna_return": "uint4"
+      }
+    },
+    "types": [
+      "void*",
+      "unsigned char*"
+    ],
+    "return": "void",
+    "source": "abi/media_decoders.cpp",
+    "output": "evidence/typed-media-decoders/1c0b12.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-media-decoders/batch.assertions",
+    "assertions_sha256": "89f9a5153d48cf03548c5e1f5364918542317513df187ecc065e7e4da2a8d613",
+    "output_sha256": "fcd90eb2566684a2dddedeb55c606beb553d5f90dade1c8963f338c401608814",
+    "json_output": "evidence/typed-media-decoders/batch.json",
+    "json_sha256": "7e7bd5bd64d77b788cb796f284ef9ced03193aa8d7f83a9b75402cf294c16b56"
+  },
+  {
+    "addr": "0x1c61dc",
+    "name": "CCanOpelAntaraOd::DealCdText",
+    "symbols": [
+      "_ZN16CCanOpelAntaraOd10DealCdTextEPh"
+    ],
+    "dependencies": {},
+    "types": [
+      "void*",
+      "unsigned char*"
+    ],
+    "return": "void",
+    "source": "abi/media_decoders.cpp",
+    "output": "evidence/typed-media-decoders/1c61dc.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-media-decoders/batch.assertions",
+    "assertions_sha256": "89f9a5153d48cf03548c5e1f5364918542317513df187ecc065e7e4da2a8d613",
+    "output_sha256": "e1056fcef9b30f22bca034288d98151e24c50ae6fffa2855701539591295f3f1",
+    "json_output": "evidence/typed-media-decoders/batch.json",
+    "json_sha256": "7e7bd5bd64d77b788cb796f284ef9ced03193aa8d7f83a9b75402cf294c16b56"
+  },
+  {
+    "addr": "0x1c90d4",
+    "name": "CCanFordXc::DealRadioInfo",
+    "symbols": [
+      "_ZN10CCanFordXc13DealRadioInfoEPh"
+    ],
+    "dependencies": {
+      "_Z7SetCanshh": {
+        "addr": "0xc83e8",
+        "name": "SetCans(unsigned char, unsigned char)",
+        "symbol": "_Z7SetCanshh",
+        "types": [
+          "unsigned char",
+          "unsigned char"
+        ],
+        "return": "void",
+        "member": false,
+        "inferred_kuna_return": "void"
+      }
+    },
+    "types": [
+      "void*",
+      "unsigned char*"
+    ],
+    "return": "void",
+    "source": "abi/media_decoders.cpp",
+    "output": "evidence/typed-media-decoders/1c90d4.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-media-decoders/batch.assertions",
+    "assertions_sha256": "89f9a5153d48cf03548c5e1f5364918542317513df187ecc065e7e4da2a8d613",
+    "output_sha256": "4ab1e9ecbb843239aa38d1cc549ab5ee7b729da0e262a42ab68f61b45803f4ee",
+    "json_output": "evidence/typed-media-decoders/batch.json",
+    "json_sha256": "7e7bd5bd64d77b788cb796f284ef9ced03193aa8d7f83a9b75402cf294c16b56"
+  },
+  {
+    "addr": "0x1cc320",
+    "name": "CCanOpelWc::DealMediaInfo",
+    "symbols": [
+      "_ZN10CCanOpelWc13DealMediaInfoEPhh"
+    ],
+    "dependencies": {},
+    "types": [
+      "void*",
+      "unsigned char*",
+      "unsigned char"
+    ],
+    "return": "void",
+    "source": "abi/media_decoders.cpp",
+    "output": "evidence/typed-media-decoders/1cc320.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-media-decoders/batch.assertions",
+    "assertions_sha256": "89f9a5153d48cf03548c5e1f5364918542317513df187ecc065e7e4da2a8d613",
+    "output_sha256": "4c630a35da17127f98a079610a59d53cf8bbcbd27d297042787f2b5d54597e3c",
+    "json_output": "evidence/typed-media-decoders/batch.json",
+    "json_sha256": "7e7bd5bd64d77b788cb796f284ef9ced03193aa8d7f83a9b75402cf294c16b56"
+  },
+  {
+    "addr": "0x1d021c",
+    "name": "CCanOpelAntaraLz::DealMediaInfo",
+    "symbols": [
+      "_ZN16CCanOpelAntaraLz13DealMediaInfoEPh"
+    ],
+    "dependencies": {},
+    "types": [
+      "void*",
+      "unsigned char*"
+    ],
+    "return": "void",
+    "source": "abi/media_decoders.cpp",
+    "output": "evidence/typed-media-decoders/1d021c.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-media-decoders/batch.assertions",
+    "assertions_sha256": "89f9a5153d48cf03548c5e1f5364918542317513df187ecc065e7e4da2a8d613",
+    "output_sha256": "84b6f892ff462ba5b1aef230b1a5414f23e771cd6fbb013f335797a61a0125b5",
+    "json_output": "evidence/typed-media-decoders/batch.json",
+    "json_sha256": "7e7bd5bd64d77b788cb796f284ef9ced03193aa8d7f83a9b75402cf294c16b56"
+  },
+  {
+    "addr": "0x1d0604",
+    "name": "CCanLexusBnr::DealMediaInfo",
+    "symbols": [
+      "_ZN12CCanLexusBnr13DealMediaInfoEPh"
+    ],
+    "dependencies": {
+      "_ZN4CCan7GotoWinEi": {
+        "addr": "0xc48d0",
+        "name": "CCan::GotoWin(int)",
+        "symbol": "_ZN4CCan7GotoWinEi",
+        "types": [
+          "void*",
+          "int"
+        ],
+        "return": "unsigned int",
+        "member": true,
+        "inferred_kuna_return": "unsigned int"
+      }
+    },
+    "types": [
+      "void*",
+      "unsigned char*"
+    ],
+    "return": "void",
+    "source": "abi/media_decoders.cpp",
+    "output": "evidence/typed-media-decoders/1d0604.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-media-decoders/batch.assertions",
+    "assertions_sha256": "89f9a5153d48cf03548c5e1f5364918542317513df187ecc065e7e4da2a8d613",
+    "output_sha256": "17d05224a0d3ebf2049fe6044e00b8b9b7b954d9cd27cb297d474abab4a2662a",
+    "json_output": "evidence/typed-media-decoders/batch.json",
+    "json_sha256": "7e7bd5bd64d77b788cb796f284ef9ced03193aa8d7f83a9b75402cf294c16b56"
+  },
+  {
+    "addr": "0x1d347c",
+    "name": "CCanToyotaXc::DealRadioInfo",
+    "symbols": [
+      "_ZN12CCanToyotaXc13DealRadioInfoEPh"
+    ],
+    "dependencies": {},
+    "types": [
+      "void*",
+      "unsigned char*"
+    ],
+    "return": "void",
+    "source": "abi/media_decoders.cpp",
+    "output": "evidence/typed-media-decoders/1d347c.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-media-decoders/batch.assertions",
+    "assertions_sha256": "89f9a5153d48cf03548c5e1f5364918542317513df187ecc065e7e4da2a8d613",
+    "output_sha256": "c09d61161c4fb1c878dc8791d55e91584f32c2155f6b78449988641b7e4c1757",
+    "json_output": "evidence/typed-media-decoders/batch.json",
+    "json_sha256": "7e7bd5bd64d77b788cb796f284ef9ced03193aa8d7f83a9b75402cf294c16b56"
+  },
+  {
+    "addr": "0x1d4c74",
+    "name": "CCanSubuarLz::DealMediaInfo",
+    "symbols": [
+      "_ZN12CCanSubuarLz13DealMediaInfoEPh"
+    ],
+    "dependencies": {},
+    "types": [
+      "void*",
+      "unsigned char*"
+    ],
+    "return": "void",
+    "source": "abi/media_decoders.cpp",
+    "output": "evidence/typed-media-decoders/1d4c74.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-media-decoders/batch.assertions",
+    "assertions_sha256": "89f9a5153d48cf03548c5e1f5364918542317513df187ecc065e7e4da2a8d613",
+    "output_sha256": "2dee4ee6b353fc78a1a40d6f858be50a691c4f95f60657fee9ad1bd138df1510",
+    "json_output": "evidence/typed-media-decoders/batch.json",
+    "json_sha256": "7e7bd5bd64d77b788cb796f284ef9ced03193aa8d7f83a9b75402cf294c16b56"
+  },
+  {
+    "addr": "0x1db1e4",
+    "name": "CCanToyotaPriusLz::DealMediaInfo",
+    "symbols": [
+      "_ZN17CCanToyotaPriusLz13DealMediaInfoEPh"
+    ],
+    "dependencies": {
+      "_ZN4CCan7GotoWinEi": {
+        "addr": "0xc48d0",
+        "name": "CCan::GotoWin(int)",
+        "symbol": "_ZN4CCan7GotoWinEi",
+        "types": [
+          "void*",
+          "int"
+        ],
+        "return": "unsigned int",
+        "member": true,
+        "inferred_kuna_return": "unsigned int"
+      }
+    },
+    "types": [
+      "void*",
+      "unsigned char*"
+    ],
+    "return": "void",
+    "source": "abi/media_decoders.cpp",
+    "output": "evidence/typed-media-decoders/1db1e4.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-media-decoders/batch.assertions",
+    "assertions_sha256": "89f9a5153d48cf03548c5e1f5364918542317513df187ecc065e7e4da2a8d613",
+    "output_sha256": "63e4a7c18786228c1b3a48329f26436585a16db8d02ae87012f5627c2272affd",
+    "json_output": "evidence/typed-media-decoders/batch.json",
+    "json_sha256": "7e7bd5bd64d77b788cb796f284ef9ced03193aa8d7f83a9b75402cf294c16b56"
+  },
+  {
+    "addr": "0x1e7d9e",
+    "name": "CCanLincolnOd::DealRadioInfo",
+    "symbols": [
+      "_ZN13CCanLincolnOd13DealRadioInfoEPh"
+    ],
+    "dependencies": {
+      "_Z7SetCanshh": {
+        "addr": "0xc83e8",
+        "name": "SetCans(unsigned char, unsigned char)",
+        "symbol": "_Z7SetCanshh",
+        "types": [
+          "unsigned char",
+          "unsigned char"
+        ],
+        "return": "void",
+        "member": false,
+        "inferred_kuna_return": "void"
+      }
+    },
+    "types": [
+      "void*",
+      "unsigned char*"
+    ],
+    "return": "void",
+    "source": "abi/media_decoders.cpp",
+    "output": "evidence/typed-media-decoders/1e7d9e.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-media-decoders/batch.assertions",
+    "assertions_sha256": "89f9a5153d48cf03548c5e1f5364918542317513df187ecc065e7e4da2a8d613",
+    "output_sha256": "d31889b133e84919061621d5dc0a28ab44249bf07f6dbf9a6a7ea93edfc28f72",
+    "json_output": "evidence/typed-media-decoders/batch.json",
+    "json_sha256": "7e7bd5bd64d77b788cb796f284ef9ced03193aa8d7f83a9b75402cf294c16b56"
+  },
+  {
+    "addr": "0x1ea748",
+    "name": "CCanToyotaLandCruiserLz::DealMediaInfo",
+    "symbols": [
+      "_ZN23CCanToyotaLandCruiserLz13DealMediaInfoEPh"
+    ],
+    "dependencies": {
+      "_ZN4CCan7GotoWinEi": {
+        "addr": "0xc48d0",
+        "name": "CCan::GotoWin(int)",
+        "symbol": "_ZN4CCan7GotoWinEi",
+        "types": [
+          "void*",
+          "int"
+        ],
+        "return": "unsigned int",
+        "member": true,
+        "inferred_kuna_return": "unsigned int"
+      }
+    },
+    "types": [
+      "void*",
+      "unsigned char*"
+    ],
+    "return": "void",
+    "source": "abi/media_decoders.cpp",
+    "output": "evidence/typed-media-decoders/1ea748.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-media-decoders/batch.assertions",
+    "assertions_sha256": "89f9a5153d48cf03548c5e1f5364918542317513df187ecc065e7e4da2a8d613",
+    "output_sha256": "6e98cbc3feda768e9ccb4d72d50e02aa1589ff36eaa3eac525dd30ff7cc50674",
+    "json_output": "evidence/typed-media-decoders/batch.json",
+    "json_sha256": "7e7bd5bd64d77b788cb796f284ef9ced03193aa8d7f83a9b75402cf294c16b56"
+  },
+  {
+    "addr": "0x1f7c40",
+    "name": "CCanToyotaTd::DealMediaInfo",
+    "symbols": [
+      "_ZN12CCanToyotaTd13DealMediaInfoEPh"
+    ],
+    "dependencies": {
+      "_ZN4CCan7GotoWinEi": {
+        "addr": "0xc48d0",
+        "name": "CCan::GotoWin(int)",
+        "symbol": "_ZN4CCan7GotoWinEi",
+        "types": [
+          "void*",
+          "int"
+        ],
+        "return": "unsigned int",
+        "member": true,
+        "inferred_kuna_return": "unsigned int"
+      }
+    },
+    "types": [
+      "void*",
+      "unsigned char*"
+    ],
+    "return": "void",
+    "source": "abi/media_decoders.cpp",
+    "output": "evidence/typed-media-decoders/1f7c40.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-media-decoders/batch.assertions",
+    "assertions_sha256": "89f9a5153d48cf03548c5e1f5364918542317513df187ecc065e7e4da2a8d613",
+    "output_sha256": "1d2015ab04ced3ebe69c2e553a037da243fb045434f99bb3b848598ec62d8456",
+    "json_output": "evidence/typed-media-decoders/batch.json",
+    "json_sha256": "7e7bd5bd64d77b788cb796f284ef9ced03193aa8d7f83a9b75402cf294c16b56"
+  }
+]

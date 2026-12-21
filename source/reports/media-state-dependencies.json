@@ -1,0 +1,615 @@
+{
+  "0xc8b44": {
+    "addr": "0xc8b44",
+    "name": "Can_GetBal()",
+    "symbol": "_Z10Can_GetBalv",
+    "types": [],
+    "return": "unsigned int",
+    "member": false,
+    "inferred_kuna_return": "unsigned int"
+  },
+  "0xc8b38": {
+    "addr": "0xc8b38",
+    "name": "Can_GetFad()",
+    "symbol": "_Z10Can_GetFadv",
+    "types": [],
+    "return": "unsigned int",
+    "member": false,
+    "inferred_kuna_return": "unsigned int"
+  },
+  "0xc8b50": {
+    "addr": "0xc8b50",
+    "name": "Can_GetTre()",
+    "symbol": "_Z10Can_GetTrev",
+    "types": [],
+    "return": "unsigned int",
+    "member": false,
+    "inferred_kuna_return": "unsigned int"
+  },
+  "0xc8b14": {
+    "addr": "0xc8b14",
+    "name": "Can_GetVol()",
+    "symbol": "_Z10Can_GetVolv",
+    "types": [],
+    "return": "unsigned int",
+    "member": false,
+    "inferred_kuna_return": "unsigned int"
+  },
+  "0xc8b68": {
+    "addr": "0xc8b68",
+    "name": "Can_GetBass()",
+    "symbol": "_Z11Can_GetBassv",
+    "types": [],
+    "return": "unsigned int",
+    "member": false,
+    "inferred_kuna_return": "unsigned int"
+  },
+  "0xc8058": {
+    "addr": "0xc8058",
+    "name": "GetLocalTime(_SYSTEMTIME*)",
+    "symbol": "_Z12GetLocalTimeP11_SYSTEMTIME",
+    "types": [
+      "void*"
+    ],
+    "return": "void",
+    "member": false,
+    "inferred_kuna_return": "void"
+  },
+  "0xc8034": {
+    "addr": "0xc8034",
+    "name": "GetTickCount()",
+    "symbol": "_Z12GetTickCountv",
+    "types": [],
+    "return": "unsigned int",
+    "member": false,
+    "inferred_kuna_return": "int4"
+  },
+  "0xc8b08": {
+    "addr": "0xc8b08",
+    "name": "Can_GetUIMode()",
+    "symbol": "_Z13Can_GetUIModev",
+    "types": [],
+    "return": "unsigned int",
+    "member": false,
+    "inferred_kuna_return": "unsigned int"
+  },
+  "0xc8be0": {
+    "addr": "0xc8be0",
+    "name": "Can_IsCamMode()",
+    "symbol": "_Z13Can_IsCamModev",
+    "types": [],
+    "return": "unsigned int",
+    "member": false,
+    "inferred_kuna_return": "unsigned int"
+  },
+  "0xc8b20": {
+    "addr": "0xc8b20",
+    "name": "Can_IsVolShow()",
+    "symbol": "_Z13Can_IsVolShowv",
+    "types": [],
+    "return": "unsigned int",
+    "member": false,
+    "inferred_kuna_return": "unsigned int"
+  },
+  "0xc8b2c": {
+    "addr": "0xc8b2c",
+    "name": "Gan_IsVolMute()",
+    "symbol": "_Z13Gan_IsVolMutev",
+    "types": [],
+    "return": "unsigned int",
+    "member": false,
+    "inferred_kuna_return": "unsigned int"
+  },
+  "0xc8bbc": {
+    "addr": "0xc8bbc",
+    "name": "Can_GetDiscSta()",
+    "symbol": "_Z14Can_GetDiscStav",
+    "types": [],
+    "return": "unsigned int",
+    "member": false,
+    "inferred_kuna_return": "unsigned int"
+  },
+  "0xc8900": {
+    "addr": "0xc8900",
+    "name": "Can_GetIpodInfo(CanIpodInfo&)",
+    "symbol": "_Z15Can_GetIpodInfoR11CanIpodInfo",
+    "types": [
+      "void*"
+    ],
+    "return": "unsigned int",
+    "member": false,
+    "inferred_kuna_return": "unsigned int"
+  },
+  "0xc86bc": {
+    "addr": "0xc86bc",
+    "name": "Can_GetMediaInfo(Can_MediaInfo&)",
+    "symbol": "_Z16Can_GetMediaInfoR13Can_MediaInfo",
+    "types": [
+      "void*"
+    ],
+    "return": "unsigned int",
+    "member": false,
+    "inferred_kuna_return": "unsigned int"
+  },
+  "0xc8bf8": {
+    "addr": "0xc8bf8",
+    "name": "Can_IsAvmCamMode()",
+    "symbol": "_Z16Can_IsAvmCamModev",
+    "types": [],
+    "return": "unsigned int",
+    "member": false,
+    "inferred_kuna_return": "unsigned int"
+  },
+  "0xc8ca8": {
+    "addr": "0xc8ca8",
+    "name": "Sleep(int)",
+    "symbol": "_Z5Sleepi",
+    "types": [
+      "int"
+    ],
+    "return": "unsigned int",
+    "member": false,
+    "inferred_kuna_return": "cxa_finalize(void)"
+  },
+  "0xc83d4": {
+    "addr": "0xc83d4",
+    "name": "GetCans(unsigned char)",
+    "symbol": "_Z7GetCansh",
+    "types": [
+      "unsigned char"
+    ],
+    "return": "unsigned char",
+    "member": false,
+    "inferred_kuna_return": "char"
+  },
+  "0x1231b0": {
+    "addr": "0x1231b0",
+    "name": "CCanNissan::CalcKeyCnt()",
+    "symbol": "_ZN10CCanNissan10CalcKeyCntEv",
+    "types": [
+      "void*"
+    ],
+    "return": "void",
+    "member": true,
+    "inferred_kuna_return": "void"
+  },
+  "0x122cac": {
+    "addr": "0x122cac",
+    "name": "CCanNissan::SendCompass()",
+    "symbol": "_ZN10CCanNissan11SendCompassEv",
+    "types": [
+      "void*"
+    ],
+    "return": "unsigned int",
+    "member": true,
+    "inferred_kuna_return": "unsigned int"
+  },
+  "0x123364": {
+    "addr": "0x123364",
+    "name": "CCanNissan::SendPowMode()",
+    "symbol": "_ZN10CCanNissan11SendPowModeEv",
+    "types": [
+      "void*"
+    ],
+    "return": "void",
+    "member": true,
+    "inferred_kuna_return": "void"
+  },
+  "0x122bb2": {
+    "addr": "0x122bb2",
+    "name": "CCanNissan::SendTime()",
+    "symbol": "_ZN10CCanNissan8SendTimeEv",
+    "types": [
+      "void*"
+    ],
+    "return": "unsigned int",
+    "member": true,
+    "inferred_kuna_return": "unsigned int"
+  },
+  "0x12330c": {
+    "addr": "0x12330c",
+    "name": "CCanNissan::SendQuery()",
+    "symbol": "_ZN10CCanNissan9SendQueryEv",
+    "types": [
+      "void*"
+    ],
+    "return": "void",
+    "member": true,
+    "inferred_kuna_return": "void"
+  },
+  "0x18c4e6": {
+    "addr": "0x18c4e6",
+    "name": "CCanHondaOd::AudioSet(unsigned char)",
+    "symbol": "_ZN11CCanHondaOd8AudioSetEh",
+    "types": [
+      "void*",
+      "unsigned char"
+    ],
+    "return": "void",
+    "member": true,
+    "inferred_kuna_return": "void"
+  },
+  "0x12b2a8": {
+    "addr": "0x12b2a8",
+    "name": "CCanHyundai::CalcKeyCnt()",
+    "symbol": "_ZN11CCanHyundai10CalcKeyCntEv",
+    "types": [
+      "void*"
+    ],
+    "return": "void",
+    "member": true,
+    "inferred_kuna_return": "void"
+  },
+  "0x12b602": {
+    "addr": "0x12b602",
+    "name": "CCanHyundai::SendPowMode()",
+    "symbol": "_ZN11CCanHyundai11SendPowModeEv",
+    "types": [
+      "void*"
+    ],
+    "return": "void",
+    "member": true,
+    "inferred_kuna_return": "void"
+  },
+  "0x12b308": {
+    "addr": "0x12b308",
+    "name": "CCanHyundai::SendListInfo()",
+    "symbol": "_ZN11CCanHyundai12SendListInfoEv",
+    "types": [
+      "void*"
+    ],
+    "return": "unsigned int",
+    "member": true,
+    "inferred_kuna_return": "bool"
+  },
+  "0x12b560": {
+    "addr": "0x12b560",
+    "name": "CCanHyundai::SendTime()",
+    "symbol": "_ZN11CCanHyundai8SendTimeEv",
+    "types": [
+      "void*"
+    ],
+    "return": "void",
+    "member": true,
+    "inferred_kuna_return": "void"
+  },
+  "0x15657c": {
+    "addr": "0x15657c",
+    "name": "CCanPeugeot::SendSta()",
+    "symbol": "_ZN11CCanPeugeot7SendStaEv",
+    "types": [
+      "void*"
+    ],
+    "return": "unsigned int",
+    "member": true,
+    "inferred_kuna_return": "unsigned int"
+  },
+  "0x156500": {
+    "addr": "0x156500",
+    "name": "CCanPeugeot::GetArmSta(PgArmSta*)",
+    "symbol": "_ZN11CCanPeugeot9GetArmStaEP8PgArmSta",
+    "types": [
+      "void*",
+      "void*"
+    ],
+    "return": "unsigned int",
+    "member": true,
+    "inferred_kuna_return": "unsigned int"
+  },
+  "0x1de39a": {
+    "addr": "0x1de39a",
+    "name": "CCanBzC200Lz::QueryEps()",
+    "symbol": "_ZN12CCanBzC200Lz8QueryEpsEv",
+    "types": [
+      "void*"
+    ],
+    "return": "void",
+    "member": true,
+    "inferred_kuna_return": "void"
+  },
+  "0x1cf14c": {
+    "addr": "0x1cf14c",
+    "name": "CCanNissanBnr::CalcKeyCnt()",
+    "symbol": "_ZN13CCanNissanBnr10CalcKeyCntEv",
+    "types": [
+      "void*"
+    ],
+    "return": "void",
+    "member": true,
+    "inferred_kuna_return": "void"
+  },
+  "0x1cf1aa": {
+    "addr": "0x1cf1aa",
+    "name": "CCanNissanBnr::QueryEPS()",
+    "symbol": "_ZN13CCanNissanBnr8QueryEPSEv",
+    "types": [
+      "void*"
+    ],
+    "return": "void",
+    "member": true,
+    "inferred_kuna_return": "void"
+  },
+  "0x1cf0e0": {
+    "addr": "0x1cf0e0",
+    "name": "CCanNissanBnr::SendTime()",
+    "symbol": "_ZN13CCanNissanBnr8SendTimeEv",
+    "types": [
+      "void*"
+    ],
+    "return": "unsigned int",
+    "member": true,
+    "inferred_kuna_return": "bool"
+  },
+  "0x193cc0": {
+    "addr": "0x193cc0",
+    "name": "CCanNissanRzc::CalcKeyCnt()",
+    "symbol": "_ZN13CCanNissanRzc10CalcKeyCntEv",
+    "types": [
+      "void*"
+    ],
+    "return": "void",
+    "member": true,
+    "inferred_kuna_return": "void"
+  },
+  "0x193ad0": {
+    "addr": "0x193ad0",
+    "name": "CCanNissanRzc::SendID3Info()",
+    "symbol": "_ZN13CCanNissanRzc11SendID3InfoEv",
+    "types": [
+      "void*"
+    ],
+    "return": "unsigned int",
+    "member": true,
+    "inferred_kuna_return": "unsigned int"
+  },
+  "0x19425a": {
+    "addr": "0x19425a",
+    "name": "CCanNissanRzc::AmpConfigTask()",
+    "symbol": "_ZN13CCanNissanRzc13AmpConfigTaskEv",
+    "types": [
+      "void*"
+    ],
+    "return": "void",
+    "member": true,
+    "inferred_kuna_return": "void"
+  },
+  "0x193bc2": {
+    "addr": "0x193bc2",
+    "name": "CCanNissanRzc::DealInfoRzcUser()",
+    "symbol": "_ZN13CCanNissanRzc15DealInfoRzcUserEv",
+    "types": [
+      "void*"
+    ],
+    "return": "void",
+    "member": true,
+    "inferred_kuna_return": "void"
+  },
+  "0x1942da": {
+    "addr": "0x1942da",
+    "name": "CCanNissanRzc::QueryEps()",
+    "symbol": "_ZN13CCanNissanRzc8QueryEpsEv",
+    "types": [
+      "void*"
+    ],
+    "return": "void",
+    "member": true,
+    "inferred_kuna_return": "void"
+  },
+  "0x193be2": {
+    "addr": "0x193be2",
+    "name": "CCanNissanRzc::SendTime()",
+    "symbol": "_ZN13CCanNissanRzc8SendTimeEv",
+    "types": [
+      "void*"
+    ],
+    "return": "unsigned int",
+    "member": true,
+    "inferred_kuna_return": "unsigned int"
+  },
+  "0x1942b2": {
+    "addr": "0x1942b2",
+    "name": "CCanNissanRzc::SendQuery()",
+    "symbol": "_ZN13CCanNissanRzc9SendQueryEv",
+    "types": [
+      "void*"
+    ],
+    "return": "void",
+    "member": true,
+    "inferred_kuna_return": "void"
+  },
+  "0x15aa18": {
+    "addr": "0x15aa18",
+    "name": "CCanToyotaSpy::SendCompass()",
+    "symbol": "_ZN13CCanToyotaSpy11SendCompassEv",
+    "types": [
+      "void*"
+    ],
+    "return": "unsigned int",
+    "member": true,
+    "inferred_kuna_return": "unsigned int"
+  },
+  "0x15a990": {
+    "addr": "0x15a990",
+    "name": "CCanToyotaSpy::QueryEPS()",
+    "symbol": "_ZN13CCanToyotaSpy8QueryEPSEv",
+    "types": [
+      "void*"
+    ],
+    "return": "void",
+    "member": true,
+    "inferred_kuna_return": "void"
+  },
+  "0x15c644": {
+    "addr": "0x15c644",
+    "name": "CCanLexusIs250::AudioSet(unsigned char)",
+    "symbol": "_ZN14CCanLexusIs2508AudioSetEh",
+    "types": [
+      "void*",
+      "unsigned char"
+    ],
+    "return": "void",
+    "member": true,
+    "inferred_kuna_return": "void"
+  },
+  "0xca198": {
+    "addr": "0xca198",
+    "name": "CCanVolkswagen::SendCompass()",
+    "symbol": "_ZN14CCanVolkswagen11SendCompassEv",
+    "types": [
+      "void*"
+    ],
+    "return": "unsigned int",
+    "member": true,
+    "inferred_kuna_return": "unsigned int"
+  },
+  "0xca110": {
+    "addr": "0xca110",
+    "name": "CCanVolkswagen::QueryEPS()",
+    "symbol": "_ZN14CCanVolkswagen8QueryEPSEv",
+    "types": [
+      "void*"
+    ],
+    "return": "void",
+    "member": true,
+    "inferred_kuna_return": "void"
+  },
+  "0x12062c": {
+    "addr": "0x12062c",
+    "name": "CCanHondaOldSys::PlayControl(unsigned char)",
+    "symbol": "_ZN15CCanHondaOldSys11PlayControlEh",
+    "types": [
+      "void*",
+      "unsigned char"
+    ],
+    "return": "void",
+    "member": true,
+    "inferred_kuna_return": "void"
+  },
+  "0x12064c": {
+    "addr": "0x12064c",
+    "name": "CCanHondaOldSys::SendID3(unsigned char, unsigned short const*)",
+    "symbol": "_ZN15CCanHondaOldSys7SendID3EhPKt",
+    "types": [
+      "void*",
+      "unsigned char",
+      "const unsigned short*"
+    ],
+    "return": "unsigned int",
+    "member": true,
+    "inferred_kuna_return": "unsigned int"
+  },
+  "0x1209d8": {
+    "addr": "0x1209d8",
+    "name": "CCanHondaOldSys::QueryEPS()",
+    "symbol": "_ZN15CCanHondaOldSys8QueryEPSEv",
+    "types": [
+      "void*"
+    ],
+    "return": "void",
+    "member": true,
+    "inferred_kuna_return": "void"
+  },
+  "0x1206b0": {
+    "addr": "0x1206b0",
+    "name": "CCanHondaOldSys::TimeCtrl(unsigned char, unsigned char, unsigned char, unsigned char)",
+    "symbol": "_ZN15CCanHondaOldSys8TimeCtrlEhhhh",
+    "types": [
+      "void*",
+      "unsigned char",
+      "unsigned char",
+      "unsigned char",
+      "unsigned char"
+    ],
+    "return": "void",
+    "member": true,
+    "inferred_kuna_return": "void"
+  },
+  "0xc5384": {
+    "addr": "0xc5384",
+    "name": "CCan::CurrenPower()",
+    "symbol": "_ZN4CCan11CurrenPowerEv",
+    "types": [
+      "void*"
+    ],
+    "return": "unsigned int",
+    "member": true,
+    "inferred_kuna_return": "unsigned int"
+  },
+  "0xc4fbe": {
+    "addr": "0xc4fbe",
+    "name": "CCan::GetMediaInfo()",
+    "symbol": "_ZN4CCan12GetMediaInfoEv",
+    "types": [
+      "void*"
+    ],
+    "return": "unsigned int",
+    "member": true,
+    "inferred_kuna_return": "unsigned int"
+  },
+  "0xc4fb4": {
+    "addr": "0xc4fb4",
+    "name": "CCan::GetRadioInfo()",
+    "symbol": "_ZN4CCan12GetRadioInfoEv",
+    "types": [
+      "void*"
+    ],
+    "return": "void",
+    "member": true,
+    "inferred_kuna_return": "void"
+  },
+  "0xc4faa": {
+    "addr": "0xc4faa",
+    "name": "CCan::GetMediaStatus()",
+    "symbol": "_ZN4CCan14GetMediaStatusEv",
+    "types": [
+      "void*"
+    ],
+    "return": "void",
+    "member": true,
+    "inferred_kuna_return": "void"
+  },
+  "0xc4f9c": {
+    "addr": "0xc4f9c",
+    "name": "CCan::GetBtInfo()",
+    "symbol": "_ZN4CCan9GetBtInfoEv",
+    "types": [
+      "void*"
+    ],
+    "return": "unsigned int",
+    "member": true,
+    "inferred_kuna_return": "unsigned int"
+  },
+  "0x12e99c": {
+    "addr": "0x12e99c",
+    "name": "CCanMZD::SendHostInfo()",
+    "symbol": "_ZN7CCanMZD12SendHostInfoEv",
+    "types": [
+      "void*"
+    ],
+    "return": "unsigned int",
+    "member": true,
+    "inferred_kuna_return": "unsigned int"
+  },
+  "0x12ed6c": {
+    "addr": "0x12ed6c",
+    "name": "CCanRzB70::SendHostInfo()",
+    "symbol": "_ZN9CCanRzB7012SendHostInfoEv",
+    "types": [
+      "void*"
+    ],
+    "return": "unsigned int",
+    "member": true,
+    "inferred_kuna_return": "unsigned int"
+  },
+  "0xc48ca": {
+    "addr": "0xc48ca",
+    "name": "CCan::GetCanSubType() const",
+    "symbol": "_ZNK4CCan13GetCanSubTypeEv",
+    "types": [
+      "void*"
+    ],
+    "return": "unsigned int",
+    "member": true,
+    "inferred_kuna_return": "unsigned int"
+  }
+}

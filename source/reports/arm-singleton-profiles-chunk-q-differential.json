@@ -1,0 +1,28 @@
+{
+  "executed_test": "tools/test_singleton_profiles_chunk_q_arm.py",
+  "functions": 24,
+  "selected_functions": 24,
+  "shard_count": 1,
+  "shard_index": 0,
+  "trials_per_function": 65536,
+  "start_case": 0,
+  "debug_address": null,
+  "repeats": 3,
+  "comparisons": 4718592,
+  "returncode": 0,
+  "stdout": "PASS: 24 chunk Q exports match original ARM\n",
+  "stderr": "",
+  "source_sha256": {
+    "../libcan59.so": "2b2b7f57833299ce909706a4e23549bcfe0f1d106ef3204243a0fc4098e45a84",
+    "../reverse-engineering/recovered/index.json": "7852b78f9e76af7d9d7b2dcdf6b82eb92a8d782e9da8106342f30c7caeda02ac",
+    "../reverse-engineering/scripts/inventory.py": "3e0d6f0f5af8b921d15ee902aed0e13ceb7c4ff3965ee3f6407729552b6c0240",
+    "abi/singleton_profiles_chunk_q.cpp": "a61666032c896efd8b5df6319a8555ad20d534036df99eb2700ceb2baa245c81",
+    "include/can59/abi/SingletonProfilesChunkQ.hpp": "84ec628466f17a0ebc51b4f5880881e541b9111ba719c6f555be006abf0e1a1a",
+    "reports/singleton-profiles-chunk-q.json": "84fc8c0c8842a37cfd9079e1f3e8f1230772ecde63c1462480fa486d29e561f8",
+    "tests/support/legacy_symbols.hpp": "122fbb4a0acb8908e20ddf59b02134c6052b84bb9962091f1faf5e5e34926f76",
+    "tools/test_provenance.py": "a3f50e9681685ddcbec00b70afe27d0838b5a59346caf37f287c621e5e9a9ebb",
+    "tools/test_singleton_profiles_chunk_q_arm.py": "90839d12a021687fe8da5186dc222d429bfd7734ec866e87f1ce90cafce2d436",
+    "tools/toolchain.py": "ea525fa4ab4b06c3fc3c2c41c3f3ca70de20e403104288cc658a43c309c50120"
+  },
+  "scope": "24 global JNI exports; singleton priority, page selection, object mutations, all JNI values/arrays, input structure construction and downstream calls."
+}

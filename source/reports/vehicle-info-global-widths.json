@@ -1,0 +1,62 @@
+{
+  "globals": 3,
+  "bytes": 3,
+  "resolved_accesses": {
+    "0x25ae88": [
+      {
+        "function": "0xc9f18",
+        "instruction": "0xc9fe0",
+        "operation": "ldrb",
+        "width": 1,
+        "text": "c9fe0: 7818         \tldrb\tr0, [r3]"
+      },
+      {
+        "function": "0xc9f18",
+        "instruction": "0xc9fe6",
+        "operation": "strb",
+        "width": 1,
+        "text": "c9fe6: 7019         \tstrb\tr1, [r3]"
+      }
+    ],
+    "0x25bc91": [
+      {
+        "function": "0x14a15c",
+        "instruction": "0x14a374",
+        "operation": "ldrb",
+        "width": 1,
+        "text": "14a374: 7859         \tldrb\tr1, [r3, #0x1]"
+      },
+      {
+        "function": "0x14a15c",
+        "instruction": "0x14a37c",
+        "operation": "strb",
+        "width": 1,
+        "text": "14a37c: 705a         \tstrb\tr2, [r3, #0x1]"
+      }
+    ],
+    "0x25bd45": [
+      {
+        "function": "0x16f240",
+        "instruction": "0x16f2ac",
+        "operation": "ldrb",
+        "width": 1,
+        "text": "16f2ac: 785a         \tldrb\tr2, [r3, #0x1]"
+      },
+      {
+        "function": "0x16f240",
+        "instruction": "0x16f2b4",
+        "operation": "strb",
+        "width": 1,
+        "text": "16f2b4: 705a         \tstrb\tr2, [r3, #0x1]"
+      },
+      {
+        "function": "0x16f240",
+        "instruction": "0x16f2c4",
+        "operation": "strb",
+        "width": 1,
+        "text": "16f2c4: 705a         \tstrb\tr2, [r3, #0x1]"
+      }
+    ]
+  },
+  "scope": "Original PC-relative load/store width evidence in selected function bodies; concrete references, not a whole-program alias analysis."
+}

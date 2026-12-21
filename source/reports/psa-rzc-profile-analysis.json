@@ -1,0 +1,109 @@
+{
+  "module": "PSA Rzc remaining native methods, PSA memory JNI setters and packet-to-JNI integration",
+  "sources": [
+    "abi/psa_rzc_profile.cpp",
+    "abi/psa_memory_jni.cpp"
+  ],
+  "new_native_functions": 17,
+  "new_jni_functions": 3,
+  "class_inventory": {
+    "class": "CCanPSARzc",
+    "addresses": 52,
+    "symbols_including_aliases": 54
+  },
+  "factory": {
+    "types": [
+      127
+    ],
+    "native_allocation_bytes": 7884,
+    "cache": "0x25afe0",
+    "proof": [
+      "reports/factory.json",
+      "abi/startup.cpp"
+    ]
+  },
+  "evidence": [
+    "../reverse-engineering/evidence/typed-psa-rzc-profile/batch.json",
+    "../reverse-engineering/evidence/psa-rzc-profile.asm",
+    "reports/psa-rzc-check-mask.json",
+    "../reverse-engineering/evidence/typed-psa-memory-jni/batch.json",
+    "../reverse-engineering/evidence/psa-memory-jni.asm"
+  ],
+  "wire_contracts": {
+    "SetDis": "Command 82, three bytes {80,high(input16),low(input16)}.",
+    "ClearPage": "Command 82, three bytes {argument?41:22,0,0}.",
+    "SetPage": "Accept only byte page 0..2. If word f24+20*page is zero, call actual Query(page+33,0), then Sleep(5). Query sends command 8f with one payload byte. Finally command 82 sends {page,0,0}; transmitter vtable is reloaded after callbacks.",
+    "MemTabSet": "Shared PsaMemoryTable has 60 bytes: update/updateOnce/tableValid at 0/4/8; six slot flags at 12; six values at 36. Command 88 sends six initialized bytes. Byte0 has bit7 if mode is nonzero, otherwise low table-valid bit in bit6; slot flags 0..4 map to bits5..1. Five low data bytes follow. Sixth slot/value are not transmitted.",
+    "SpeedSetBase": "Command 89, seven bytes. Byte0=(type?40:80)|(mode?20:10), followed by six low data bytes. SpeedLimitSet/CruiseSpeedSet call actual SpeedSetBase with type0/1. Stack guard checks retained.",
+    "AvmSet": "Command a8 with exactly one byte."
+  },
+  "data_contracts": {
+    "AddFunc": "On signed argument equality, append third argument at 12bc+4*count, increment word12b4. No invented bounds guard; direct fixture counts remain inside backing storage.",
+    "DealFuncInfo": "Clear336 bytes at12ac, set flags, use actual AddFunc. Compare280 bytes at12bc against1bf8, copy changes, GotoWin(c1) only if signed count>=1. Reader returns all80 array entries.",
+    "DealMemTab": "Block172c, flags and tableValid from bit7; five slot flags from bits6..2 and five values at1750. Sixth slot/value preserved. No UI callback.",
+    "DealCruiseLimit": "Clear60 bytes each at1768/17a4, set flags, six byte-to-word values at178c/17c8.",
+    "DealCruiseDisp": "Two shared BSS bytes at original25bcfc/25bcfd, reconstructed as psaRzcCruiseDisplay. Compare/store packet bit7 before GotoWin(cb) on activation. Reload input after callback; compare/store bit6 before GotoWin(ca) on activation. State is shared across objects. Typed Kuna casts corrected from LDRB/LSR/UBFX instructions.",
+    "DealCheckInfo": "Clear816 bytes at13fc, set flags13fc/1400 and CurInfo=ff at1408. Count is packet[0] capped40; following bytes are alert identifiers. Append nonzero-table entries via actual AddCheck, retaining order and duplicates. Original table lookup is word2481d0+4*unsignedID. Fixed256-entry boolean mask has187 enabled entries. Byte identifier253 accesses zero padding at2485c4, checked through PT_LOAD file data; a section-only accessor would miss it. The method observes non-nullness only. No runtime dependency on original ELF. Reader returns200 entries.",
+    "IsDataValid": "Signed page/column 0..2. Inclusive signed thresholds page0 {300,2000,6000}, pages1/2 {300,250,9999}; negative values accepted, unsupported selectors return0.",
+    "DealPage": "Record f20+20*byteIndex: flags then three BE16 values at f28/f2c/f30. Actual IsDataValid replaces invalid fields with ffffffff. Page0 also updates f68/f6c flags and f70/f74/f78 from packet[6..8] only when byte18c9>=9. Original index behavior retained."
+  },
+  "clock_contract": "SendSrcTimer reads actual GetTickCount, compares unsigned tick against word18d4+800 including wrap. On expiry a second distinct GetTickCount result is stored at18d4. Actual GetLocalTime fills SYSTEMTIME. Command a6 sends five bytes: {uint16(year-2000)<100?low(year-2000):0,low(month),low(day),low(hour),low(minute)}. Missing Kuna calendar fields restored from assembly halfword loads at SYSTEMTIME offsets2/6/8/10.",
+  "jni_contract": {
+    "exports": [
+      "PSAMemTabSet",
+      "PSACruiseSpeedSet",
+      "PSASpeedLimitSet"
+    ],
+    "signature": "(Lcom/lgb/canmodule/CanDataInfo$PeugMemTab;I)V",
+    "flow": "Return if both PSA25aeb0 and Rzc25afe0 caches are absent. Zero60-byte table. InitDataClass PeugMemTab: stop only on zero result. Read fgTabAvalid, fgDatAvalid[6] at offset12, Data[6] at offset36. Reload caches after callbacks, prefer PSA then Rzc, skip if both disappeared. Call actual native encoders with full signed jint mode.",
+    "encoders": [
+      [
+        "0x127650",
+        "0x163568"
+      ],
+      [
+        "0x12775e",
+        "0x16393a"
+      ],
+      [
+        "0x127758",
+        "0x163934"
+      ]
+    ]
+  },
+  "validation": {
+    "native": {
+      "report": "reports/arm-psa-rzc-profile-differential.json",
+      "comparisons": 3760128,
+      "scope": "Seventeen remaining PSA Rzc methods. All 16-bit values on each normal page, all byte page indices using enlarged backing storage, signed validity boundaries, memory flags and byte values, alert counts 0..255 and every byte identifier, shared two-byte display state with callback/input mutations, all 16-bit calendar years on an expired timer, unsigned 800-ms timer edges and two distinct clock readings. Actual AddFunc/AddCheck/IsDataValid/SpeedSetBase/Query/GetTickCount/GetLocalTime/Sleep. Virtual transmitter, GotoWin, clock_gettime, time/localtime and usleep are recording boundaries. Sixteen-KiB backing state, 256-byte input, bounded aliases and three repeated calls with exact global/state/trace comparisons. Direct AddFunc index is constrained to backing storage. No VM or hardware."
+    },
+    "jni": {
+      "report": "reports/arm-psa-memory-jni-differential.json",
+      "comparisons": 147456,
+      "scope": "Three PSA memory JNI setters with actual PSA and PSA Rzc MemTabSet/CruiseSpeedSet/SpeedLimitSet and SpeedSetBase encoders. All 128 combinations of seven low-bit table/slot flags, signed jint mode edges, word and byte patterns, partial JNI array writes 0..6 into initialized 60-byte storage, relative array offsets and full table snapshots. Init results 0/1/-1/2, both cache priorities with presence/absence, four 8-KiB banks, cache swaps/appearances/disappearances and state/Java-field mutation during callbacks. Ordered Java read and native transmission trace, complete memory effects over three calls. Recording JNI/transmission boundaries, no hardware or Android VM."
+    },
+    "integration": {
+      "report": "reports/arm-psa-rzc-profile-integrated-differential.json",
+      "comparisons": 294912,
+      "scope": "Five actual PSA Rzc receiver bodies followed by six actual JNI readers. Three repeated page indices 0/1/2, BE16 values and validity thresholds, byte combinations, counts capped at 40 with byte alert IDs, complete 80/200 function/check arrays and six-element memory arrays. Actual AddFunc, AddCheck and IsDataValid; factory type 127/allocation 7884 and startup cache checked statically. Present/absent Rzc cache, two 8-KiB banks, alternative profile caches absent. JNI/UI callbacks mutate state and cache; init results 0/1/-1/2, exact ordered fields, array contents and memory effects. JNI/UI/libc are recording boundaries; no VM or hardware."
+    },
+    "mapping": "reports/psa-rzc-pipeline-map.json",
+    "actual_helpers": [
+      "AddFunc",
+      "AddCheck",
+      "IsDataValid",
+      "SpeedSetBase",
+      "Query",
+      "GetTickCount",
+      "GetLocalTime",
+      "Sleep"
+    ]
+  },
+  "limitations": [
+    "Finite tests do not prove universal equivalence.",
+    "Arbitrary page indices use enlarged backing storage; direct AddFunc indices are bounded to storage.",
+    "Alert pointer table is fixed in the original reference fixture.",
+    "JNI, UI, virtual transmission and OS clock/sleep calls are recording boundaries. No Android VM, vehicle or hardware.",
+    "Complete CCanPSARzc exports do not establish the full replacement shared library."
+  ]
+}

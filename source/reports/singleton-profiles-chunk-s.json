@@ -1,0 +1,381 @@
+[
+  {
+    "addr": "0xfc800",
+    "name": "BydWcGetCarSetData",
+    "symbols": [
+      "BydWcGetCarSetData"
+    ],
+    "types": [
+      "u32",
+      "u32",
+      "u32",
+      "i32"
+    ],
+    "return": "void",
+    "source": "abi/singleton_profiles_chunk_s.cpp"
+  },
+  {
+    "addr": "0xfc924",
+    "name": "BydWcGetCarTsData",
+    "symbols": [
+      "BydWcGetCarTsData"
+    ],
+    "types": [
+      "u32",
+      "u32",
+      "u32",
+      "i32"
+    ],
+    "return": "void",
+    "source": "abi/singleton_profiles_chunk_s.cpp"
+  },
+  {
+    "addr": "0xfca10",
+    "name": "BydWcCarSet",
+    "symbols": [
+      "BydWcCarSet"
+    ],
+    "types": [
+      "u32",
+      "u32",
+      "u8",
+      "u8",
+      "u8",
+      "u32"
+    ],
+    "return": "void",
+    "source": "abi/singleton_profiles_chunk_s.cpp"
+  },
+  {
+    "addr": "0xfd88c",
+    "name": "TrumpchiWcGetChargData",
+    "symbols": [
+      "TrumpchiWcGetChargData"
+    ],
+    "types": [
+      "u32",
+      "u32",
+      "u32"
+    ],
+    "return": "void",
+    "source": "abi/singleton_profiles_chunk_s.cpp"
+  },
+  {
+    "addr": "0xfd954",
+    "name": "TrumpchiWcChargSet",
+    "symbols": [
+      "TrumpchiWcChargSet"
+    ],
+    "types": [
+      "u32",
+      "u32",
+      "u8",
+      "u8",
+      "u8",
+      "u32",
+      "u32",
+      "u32"
+    ],
+    "return": "void",
+    "source": "abi/singleton_profiles_chunk_s.cpp"
+  },
+  {
+    "addr": "0xfdb44",
+    "name": "DfWcCarSet",
+    "symbols": [
+      "DfWcCarSet"
+    ],
+    "types": [
+      "u32",
+      "u32",
+      "u8",
+      "u8",
+      "u8",
+      "u32"
+    ],
+    "return": "void",
+    "source": "abi/singleton_profiles_chunk_s.cpp"
+  },
+  {
+    "addr": "0x106dc8",
+    "name": "BmwLzGetTextData",
+    "symbols": [
+      "BmwLzGetTextData"
+    ],
+    "types": [
+      "u32",
+      "u32",
+      "i32",
+      "u32"
+    ],
+    "return": "void",
+    "source": "abi/singleton_profiles_chunk_s.cpp"
+  },
+  {
+    "addr": "0x106f78",
+    "name": "BmwLzGetTimeData",
+    "symbols": [
+      "BmwLzGetTimeData"
+    ],
+    "types": [
+      "u32",
+      "u32",
+      "u32"
+    ],
+    "return": "void",
+    "source": "abi/singleton_profiles_chunk_s.cpp"
+  },
+  {
+    "addr": "0x106fdc",
+    "name": "BmwLzGetOutTempData",
+    "symbols": [
+      "BmwLzGetOutTempData"
+    ],
+    "types": [
+      "u32",
+      "u32",
+      "u32"
+    ],
+    "return": "void",
+    "source": "abi/singleton_profiles_chunk_s.cpp"
+  },
+  {
+    "addr": "0x107084",
+    "name": "BmwLzCarTimeSet",
+    "symbols": [
+      "BmwLzCarTimeSet"
+    ],
+    "types": [
+      "u32",
+      "u32",
+      "u8",
+      "u8",
+      "u8",
+      "u32",
+      "u32",
+      "u32"
+    ],
+    "return": "void",
+    "source": "abi/singleton_profiles_chunk_s.cpp"
+  },
+  {
+    "addr": "0x107398",
+    "name": "LandWindOdAcSet",
+    "symbols": [
+      "LandWindOdAcSet"
+    ],
+    "types": [
+      "u32",
+      "u32",
+      "u8",
+      "u8",
+      "u8",
+      "u32",
+      "u32",
+      "u32"
+    ],
+    "return": "void",
+    "source": "abi/singleton_profiles_chunk_s.cpp"
+  },
+  {
+    "addr": "0x1075a4",
+    "name": "LexusHZmytGetSwStudyInfo",
+    "symbols": [
+      "LexusHZmytGetSwStudyInfo"
+    ],
+    "types": [
+      "u32",
+      "u32",
+      "u32"
+    ],
+    "return": "void",
+    "source": "abi/singleton_profiles_chunk_s.cpp"
+  },
+  {
+    "addr": "0x10787c",
+    "name": "Ehs3T3GetRadarInfo",
+    "symbols": [
+      "Ehs3T3GetRadarInfo"
+    ],
+    "types": [
+      "u32",
+      "u32",
+      "u32",
+      "u32"
+    ],
+    "return": "void",
+    "source": "abi/singleton_profiles_chunk_s.cpp"
+  },
+  {
+    "addr": "0x107cd0",
+    "name": "SwmRzcAirCmd",
+    "symbols": [
+      "SwmRzcAirCmd"
+    ],
+    "types": [
+      "u32",
+      "u32",
+      "u8",
+      "u8",
+      "u8",
+      "u32",
+      "u32",
+      "u32"
+    ],
+    "return": "void",
+    "source": "abi/singleton_profiles_chunk_s.cpp"
+  },
+  {
+    "addr": "0x102998",
+    "name": "HyundaiRzcGetXnySet4",
+    "symbols": [
+      "HyundaiRzcGetXnySet4"
+    ],
+    "types": [
+      "u32",
+      "u32",
+      "u32"
+    ],
+    "return": "void",
+    "source": "abi/singleton_profiles_chunk_s.cpp"
+  },
+  {
+    "addr": "0x10302c",
+    "name": "DffgRzcGetCarInfo",
+    "symbols": [
+      "DffgRzcGetCarInfo"
+    ],
+    "types": [
+      "u32",
+      "u32",
+      "u32"
+    ],
+    "return": "void",
+    "source": "abi/singleton_profiles_chunk_s.cpp"
+  },
+  {
+    "addr": "0x103554",
+    "name": "RZChrOthMixSet",
+    "symbols": [
+      "RZChrOthMixSet"
+    ],
+    "types": [
+      "u32",
+      "u32",
+      "u8",
+      "u8",
+      "u8",
+      "u32",
+      "u32",
+      "u32"
+    ],
+    "return": "void",
+    "source": "abi/singleton_profiles_chunk_s.cpp"
+  },
+  {
+    "addr": "0x103588",
+    "name": "FiatAllWcGetPage",
+    "symbols": [
+      "FiatAllWcGetPage"
+    ],
+    "types": [
+      "u32",
+      "u32",
+      "u32",
+      "u32",
+      "u32"
+    ],
+    "return": "void",
+    "source": "abi/singleton_profiles_chunk_s.cpp"
+  },
+  {
+    "addr": "0x1036d0",
+    "name": "FiatAllWcGetUnit",
+    "symbols": [
+      "FiatAllWcGetUnit"
+    ],
+    "types": [
+      "u32",
+      "u32",
+      "u32",
+      "i32"
+    ],
+    "return": "void",
+    "source": "abi/singleton_profiles_chunk_s.cpp"
+  },
+  {
+    "addr": "0x1037e4",
+    "name": "FiatAllWcGetSetData",
+    "symbols": [
+      "FiatAllWcGetSetData"
+    ],
+    "types": [
+      "u32",
+      "u32",
+      "u32",
+      "i32"
+    ],
+    "return": "void",
+    "source": "abi/singleton_profiles_chunk_s.cpp"
+  },
+  {
+    "addr": "0x103a3c",
+    "name": "FiatAllWcGetSet2Data",
+    "symbols": [
+      "FiatAllWcGetSet2Data"
+    ],
+    "types": [
+      "u32",
+      "u32",
+      "u32",
+      "i32"
+    ],
+    "return": "void",
+    "source": "abi/singleton_profiles_chunk_s.cpp"
+  },
+  {
+    "addr": "0x10460c",
+    "name": "HondaDaRzcAvmTouchCmd",
+    "symbols": [
+      "HondaDaRzcAvmTouchCmd"
+    ],
+    "types": [
+      "u32",
+      "u32",
+      "u8",
+      "u32",
+      "u32"
+    ],
+    "return": "void",
+    "source": "abi/singleton_profiles_chunk_s.cpp"
+  },
+  {
+    "addr": "0x105558",
+    "name": "RenaultWcGetCarSetData",
+    "symbols": [
+      "RenaultWcGetCarSetData"
+    ],
+    "types": [
+      "u32",
+      "u32",
+      "u32"
+    ],
+    "return": "void",
+    "source": "abi/singleton_profiles_chunk_s.cpp"
+  },
+  {
+    "addr": "0x1059e0",
+    "name": "RenaultWcGetCarAirPanel",
+    "symbols": [
+      "RenaultWcGetCarAirPanel"
+    ],
+    "types": [
+      "u32",
+      "u32",
+      "u32",
+      "u32"
+    ],
+    "return": "void",
+    "source": "abi/singleton_profiles_chunk_s.cpp"
+  }
+]

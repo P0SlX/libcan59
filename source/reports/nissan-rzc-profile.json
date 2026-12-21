@@ -1,0 +1,451 @@
+[
+  {
+    "addr": "0x192ec8",
+    "name": "CCanNissanRzc::DealInfoRzc",
+    "symbols": [
+      "_ZN13CCanNissanRzc11DealInfoRzcEPh"
+    ],
+    "dependencies": {
+      "_Z12GetTickCountv": {
+        "addr": "0xc8034",
+        "name": "GetTickCount()",
+        "symbol": "_Z12GetTickCountv",
+        "types": [],
+        "return": "unsigned long long",
+        "member": false,
+        "inferred_kuna_return": "int4"
+      },
+      "_ZN4CCan7GotoWinEi": {
+        "addr": "0xc48d0",
+        "name": "CCan::GotoWin(int)",
+        "symbol": "_ZN4CCan7GotoWinEi",
+        "types": [
+          "void*",
+          "int"
+        ],
+        "return": "unsigned int",
+        "member": true,
+        "inferred_kuna_return": "unsigned int"
+      }
+    },
+    "types": [
+      "void*",
+      "unsigned char*"
+    ],
+    "return": "void",
+    "source": "abi/nissan_rzc_profile.cpp",
+    "output": "evidence/typed-nissan-rzc-profile/192ec8.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-nissan-rzc-profile/batch.assertions",
+    "assertions_sha256": "eb91e1af5fe4033ba33c43bf55fb660e6cb91d2e6489a487019e80f4da1c4767",
+    "output_sha256": "d83dcf7de00ea06fb13ff41787e0013363417e6310dd73ee71ea840094151789",
+    "json_output": "evidence/typed-nissan-rzc-profile/batch.json",
+    "json_sha256": "0c06ca219e4e16b833f5b585dd8bd4e7317b941edaddf278d3ae47aa767d3bce",
+    "evidence": "evidence/nissan-rzc-profile.asm",
+    "assembly_corrections": [
+      "Preserve signed receive-length checks, independent ordered input reads, exact initialized wire bytes, six byte AirKey arguments and ignored camera-key argument."
+    ]
+  },
+  {
+    "addr": "0x193578",
+    "name": "CCanNissanRzc::DealMode",
+    "symbols": [
+      "_ZN13CCanNissanRzc8DealModeEPh"
+    ],
+    "dependencies": {
+      "_Z14Can_TurnToModei": {
+        "addr": "0xc8d38",
+        "name": "Can_TurnToMode(int)",
+        "symbol": "_Z14Can_TurnToModei",
+        "types": [
+          "int"
+        ],
+        "return": "unsigned int",
+        "member": false,
+        "inferred_kuna_return": "unsigned int"
+      }
+    },
+    "types": [
+      "void*",
+      "unsigned char*"
+    ],
+    "return": "void",
+    "source": "abi/nissan_rzc_profile.cpp",
+    "output": "evidence/typed-nissan-rzc-profile/193578.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-nissan-rzc-profile/batch.assertions",
+    "assertions_sha256": "eb91e1af5fe4033ba33c43bf55fb660e6cb91d2e6489a487019e80f4da1c4767",
+    "output_sha256": "7b00599b527da1040ee4e406c2fffbc698e674b310ba3d7d256ba30f22145be9",
+    "json_output": "evidence/typed-nissan-rzc-profile/batch.json",
+    "json_sha256": "0c06ca219e4e16b833f5b585dd8bd4e7317b941edaddf278d3ae47aa767d3bce",
+    "evidence": "evidence/nissan-rzc-profile.asm",
+    "assembly_corrections": [
+      "Preserve signed receive-length checks, independent ordered input reads, exact initialized wire bytes, six byte AirKey arguments and ignored camera-key argument."
+    ]
+  },
+  {
+    "addr": "0x1935c8",
+    "name": "CCanNissanRzc::DealBtKey",
+    "symbols": [
+      "_ZN13CCanNissanRzc9DealBtKeyEh"
+    ],
+    "dependencies": {
+      "_ZN4CCan15HandleKeyDirectEi": {
+        "addr": "0xc500c",
+        "name": "CCan::HandleKeyDirect(int)",
+        "symbol": "_ZN4CCan15HandleKeyDirectEi",
+        "types": [
+          "void*",
+          "int"
+        ],
+        "return": "unsigned int",
+        "member": true,
+        "inferred_kuna_return": "unsigned int"
+      }
+    },
+    "types": [
+      "void*",
+      "unsigned char"
+    ],
+    "return": "void",
+    "source": "abi/nissan_rzc_profile.cpp",
+    "output": "evidence/typed-nissan-rzc-profile/1935c8.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-nissan-rzc-profile/batch.assertions",
+    "assertions_sha256": "eb91e1af5fe4033ba33c43bf55fb660e6cb91d2e6489a487019e80f4da1c4767",
+    "output_sha256": "91b518cc9f852cdad93aaa6b6eb1f71d451ca5cea4a787a428f1e53615006cfa",
+    "json_output": "evidence/typed-nissan-rzc-profile/batch.json",
+    "json_sha256": "0c06ca219e4e16b833f5b585dd8bd4e7317b941edaddf278d3ae47aa767d3bce",
+    "evidence": "evidence/nissan-rzc-profile.asm",
+    "assembly_corrections": [
+      "Preserve signed receive-length checks, independent ordered input reads, exact initialized wire bytes, six byte AirKey arguments and ignored camera-key argument."
+    ]
+  },
+  {
+    "addr": "0x1937bc",
+    "name": "CCanNissanRzc::DealTimeData",
+    "symbols": [
+      "_ZN13CCanNissanRzc12DealTimeDataEPh"
+    ],
+    "dependencies": {
+      "_ZN13CCanNissanRzc8BcdToDecEh": {
+        "addr": "0x1937a2",
+        "name": "CCanNissanRzc::BcdToDec(unsigned char)",
+        "symbol": "_ZN13CCanNissanRzc8BcdToDecEh",
+        "types": [
+          "void*",
+          "unsigned char"
+        ],
+        "return": "unsigned int",
+        "member": true,
+        "inferred_kuna_return": "uint4"
+      }
+    },
+    "types": [
+      "void*",
+      "unsigned char*"
+    ],
+    "return": "void",
+    "source": "abi/nissan_rzc_profile.cpp",
+    "output": "evidence/typed-nissan-rzc-profile/1937bc.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-nissan-rzc-profile/batch.assertions",
+    "assertions_sha256": "eb91e1af5fe4033ba33c43bf55fb660e6cb91d2e6489a487019e80f4da1c4767",
+    "output_sha256": "c5dd25ef2e76d2bd11e7870ec599e58c2b54eda59ea604ca9f3eca5e04819b74",
+    "json_output": "evidence/typed-nissan-rzc-profile/batch.json",
+    "json_sha256": "0c06ca219e4e16b833f5b585dd8bd4e7317b941edaddf278d3ae47aa767d3bce",
+    "evidence": "evidence/nissan-rzc-profile.asm",
+    "assembly_corrections": [
+      "Preserve signed receive-length checks, independent ordered input reads, exact initialized wire bytes, six byte AirKey arguments and ignored camera-key argument."
+    ]
+  },
+  {
+    "addr": "0x193868",
+    "name": "CCanNissanRzc::DealRadioText",
+    "symbols": [
+      "_ZN13CCanNissanRzc13DealRadioTextEPh"
+    ],
+    "dependencies": {},
+    "types": [
+      "void*",
+      "unsigned char*"
+    ],
+    "return": "void",
+    "source": "abi/nissan_rzc_profile.cpp",
+    "output": "evidence/typed-nissan-rzc-profile/193868.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-nissan-rzc-profile/batch.assertions",
+    "assertions_sha256": "eb91e1af5fe4033ba33c43bf55fb660e6cb91d2e6489a487019e80f4da1c4767",
+    "output_sha256": "37257dd3c2c3a1103481b044e57a1d9f1c89292b163ad13c03d5a67bda43459b",
+    "json_output": "evidence/typed-nissan-rzc-profile/batch.json",
+    "json_sha256": "0c06ca219e4e16b833f5b585dd8bd4e7317b941edaddf278d3ae47aa767d3bce",
+    "evidence": "evidence/nissan-rzc-profile.asm",
+    "assembly_corrections": [
+      "Preserve signed receive-length checks, independent ordered input reads, exact initialized wire bytes, six byte AirKey arguments and ignored camera-key argument."
+    ]
+  },
+  {
+    "addr": "0x19399c",
+    "name": "CCanNissanRzc::DealVol",
+    "symbols": [
+      "_ZN13CCanNissanRzc7DealVolEPh"
+    ],
+    "dependencies": {
+      "_ZN13CCanNissanRzc8BcdToDecEh": {
+        "addr": "0x1937a2",
+        "name": "CCanNissanRzc::BcdToDec(unsigned char)",
+        "symbol": "_ZN13CCanNissanRzc8BcdToDecEh",
+        "types": [
+          "void*",
+          "unsigned char"
+        ],
+        "return": "unsigned int",
+        "member": true,
+        "inferred_kuna_return": "uint4"
+      }
+    },
+    "types": [
+      "void*",
+      "unsigned char*"
+    ],
+    "return": "void",
+    "source": "abi/nissan_rzc_profile.cpp",
+    "output": "evidence/typed-nissan-rzc-profile/19399c.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-nissan-rzc-profile/batch.assertions",
+    "assertions_sha256": "eb91e1af5fe4033ba33c43bf55fb660e6cb91d2e6489a487019e80f4da1c4767",
+    "output_sha256": "e5ceb71c26c1547f49b5b4e2e25047f0c6cd5366c4d312058fd37b58ed6f3852",
+    "json_output": "evidence/typed-nissan-rzc-profile/batch.json",
+    "json_sha256": "0c06ca219e4e16b833f5b585dd8bd4e7317b941edaddf278d3ae47aa767d3bce",
+    "evidence": "evidence/nissan-rzc-profile.asm",
+    "assembly_corrections": [
+      "Preserve signed receive-length checks, independent ordered input reads, exact initialized wire bytes, six byte AirKey arguments and ignored camera-key argument."
+    ]
+  },
+  {
+    "addr": "0x1939c6",
+    "name": "CCanNissanRzc::DealCarMode",
+    "symbols": [
+      "_ZN13CCanNissanRzc11DealCarModeEPh"
+    ],
+    "dependencies": {
+      "_ZN4CCan7GotoWinEi": {
+        "addr": "0xc48d0",
+        "name": "CCan::GotoWin(int)",
+        "symbol": "_ZN4CCan7GotoWinEi",
+        "types": [
+          "void*",
+          "int"
+        ],
+        "return": "unsigned int",
+        "member": true,
+        "inferred_kuna_return": "unsigned int"
+      }
+    },
+    "types": [
+      "void*",
+      "unsigned char*"
+    ],
+    "return": "void",
+    "source": "abi/nissan_rzc_profile.cpp",
+    "output": "evidence/typed-nissan-rzc-profile/1939c6.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-nissan-rzc-profile/batch.assertions",
+    "assertions_sha256": "eb91e1af5fe4033ba33c43bf55fb660e6cb91d2e6489a487019e80f4da1c4767",
+    "output_sha256": "a961d570720f609181c04665117ec58d159840a6dbc3b17062c097fb6febb0bb",
+    "json_output": "evidence/typed-nissan-rzc-profile/batch.json",
+    "json_sha256": "0c06ca219e4e16b833f5b585dd8bd4e7317b941edaddf278d3ae47aa767d3bce",
+    "evidence": "evidence/nissan-rzc-profile.asm",
+    "assembly_corrections": [
+      "Preserve signed receive-length checks, independent ordered input reads, exact initialized wire bytes, six byte AirKey arguments and ignored camera-key argument."
+    ]
+  },
+  {
+    "addr": "0x193a3a",
+    "name": "CCanNissanRzc::DealEraGlonass",
+    "symbols": [
+      "_ZN13CCanNissanRzc14DealEraGlonassEPh"
+    ],
+    "dependencies": {
+      "_Z11Can_MuteSeth": {
+        "addr": "0xc8c18",
+        "name": "Can_MuteSet(unsigned char)",
+        "symbol": "_Z11Can_MuteSeth",
+        "types": [
+          "unsigned char"
+        ],
+        "return": "unsigned int",
+        "member": false,
+        "inferred_kuna_return": "unsigned int"
+      }
+    },
+    "types": [
+      "void*",
+      "unsigned char*"
+    ],
+    "return": "void",
+    "source": "abi/nissan_rzc_profile.cpp",
+    "output": "evidence/typed-nissan-rzc-profile/193a3a.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-nissan-rzc-profile/batch.assertions",
+    "assertions_sha256": "eb91e1af5fe4033ba33c43bf55fb660e6cb91d2e6489a487019e80f4da1c4767",
+    "output_sha256": "119767b670aabb5d8b3e8e7c8299eb8f68335e93e3c6797e579737613c0e52bd",
+    "json_output": "evidence/typed-nissan-rzc-profile/batch.json",
+    "json_sha256": "0c06ca219e4e16b833f5b585dd8bd4e7317b941edaddf278d3ae47aa767d3bce",
+    "evidence": "evidence/nissan-rzc-profile.asm",
+    "assembly_corrections": [
+      "Preserve signed receive-length checks, independent ordered input reads, exact initialized wire bytes, six byte AirKey arguments and ignored camera-key argument."
+    ]
+  },
+  {
+    "addr": "0x193bc2",
+    "name": "CCanNissanRzc::DealInfoRzcUser",
+    "symbols": [
+      "_ZN13CCanNissanRzc15DealInfoRzcUserEv"
+    ],
+    "dependencies": {},
+    "types": [
+      "void*"
+    ],
+    "return": "void",
+    "source": "abi/nissan_rzc_profile.cpp",
+    "output": "evidence/typed-nissan-rzc-profile/193bc2.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-nissan-rzc-profile/batch.assertions",
+    "assertions_sha256": "eb91e1af5fe4033ba33c43bf55fb660e6cb91d2e6489a487019e80f4da1c4767",
+    "output_sha256": "04733ec0c1f0888f7b4adcec6c4aa5fbf4be520a8e6fa41300f0324f86ff4f3b",
+    "json_output": "evidence/typed-nissan-rzc-profile/batch.json",
+    "json_sha256": "0c06ca219e4e16b833f5b585dd8bd4e7317b941edaddf278d3ae47aa767d3bce",
+    "evidence": "evidence/nissan-rzc-profile.asm",
+    "assembly_corrections": [
+      "Preserve signed receive-length checks, independent ordered input reads, exact initialized wire bytes, six byte AirKey arguments and ignored camera-key argument."
+    ]
+  },
+  {
+    "addr": "0x193cac",
+    "name": "CCanNissanRzc::SendCameraKey",
+    "symbols": [
+      "_ZN13CCanNissanRzc13SendCameraKeyEh"
+    ],
+    "dependencies": {},
+    "types": [
+      "void*",
+      "unsigned char"
+    ],
+    "return": "void",
+    "source": "abi/nissan_rzc_profile.cpp",
+    "output": "evidence/typed-nissan-rzc-profile/193cac.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-nissan-rzc-profile/batch.assertions",
+    "assertions_sha256": "eb91e1af5fe4033ba33c43bf55fb660e6cb91d2e6489a487019e80f4da1c4767",
+    "output_sha256": "551ae8f91673500e06a04d12f6ed390eccbfdc4fd22caeaa5f7872ef68728025",
+    "json_output": "evidence/typed-nissan-rzc-profile/batch.json",
+    "json_sha256": "0c06ca219e4e16b833f5b585dd8bd4e7317b941edaddf278d3ae47aa767d3bce",
+    "evidence": "evidence/nissan-rzc-profile.asm",
+    "assembly_corrections": [
+      "Preserve signed receive-length checks, independent ordered input reads, exact initialized wire bytes, six byte AirKey arguments and ignored camera-key argument."
+    ]
+  },
+  {
+    "addr": "0x19425a",
+    "name": "CCanNissanRzc::AmpConfigTask",
+    "symbols": [
+      "_ZN13CCanNissanRzc13AmpConfigTaskEv"
+    ],
+    "dependencies": {
+      "_ZN13CCanNissanRzc9AmpConfigEh": {
+        "addr": "0x194240",
+        "name": "CCanNissanRzc::AmpConfig(unsigned char)",
+        "symbol": "_ZN13CCanNissanRzc9AmpConfigEh",
+        "types": [
+          "void*",
+          "unsigned char"
+        ],
+        "return": "void",
+        "member": true,
+        "inferred_kuna_return": "void"
+      },
+      "_ZNK4CCan13GetCanSubTypeEv": {
+        "addr": "0xc48ca",
+        "name": "CCan::GetCanSubType() const",
+        "symbol": "_ZNK4CCan13GetCanSubTypeEv",
+        "types": [
+          "void*"
+        ],
+        "return": "unsigned int",
+        "member": true,
+        "inferred_kuna_return": "unsigned int"
+      }
+    },
+    "types": [
+      "void*"
+    ],
+    "return": "void",
+    "source": "abi/nissan_rzc_profile.cpp",
+    "output": "evidence/typed-nissan-rzc-profile/19425a.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-nissan-rzc-profile/batch.assertions",
+    "assertions_sha256": "eb91e1af5fe4033ba33c43bf55fb660e6cb91d2e6489a487019e80f4da1c4767",
+    "output_sha256": "010afa3ba5aac88dc0a12794d92fe1b44324a269122672987c98c2c7c62d4c13",
+    "json_output": "evidence/typed-nissan-rzc-profile/batch.json",
+    "json_sha256": "0c06ca219e4e16b833f5b585dd8bd4e7317b941edaddf278d3ae47aa767d3bce",
+    "evidence": "evidence/nissan-rzc-profile.asm",
+    "assembly_corrections": [
+      "Preserve signed receive-length checks, independent ordered input reads, exact initialized wire bytes, six byte AirKey arguments and ignored camera-key argument."
+    ]
+  },
+  {
+    "addr": "0x1945fa",
+    "name": "CCanNissanRzc::AirKey",
+    "symbols": [
+      "_ZN13CCanNissanRzc6AirKeyEhhhhhh"
+    ],
+    "dependencies": {
+      "_Z5Sleepi": {
+        "addr": "0xc8ca8",
+        "name": "Sleep(int)",
+        "symbol": "_Z5Sleepi",
+        "types": [
+          "int"
+        ],
+        "return": "unsigned int",
+        "member": false,
+        "inferred_kuna_return": "cxa_finalize(void)"
+      }
+    },
+    "types": [
+      "void*",
+      "unsigned char",
+      "unsigned char",
+      "unsigned char",
+      "unsigned char",
+      "unsigned char",
+      "unsigned char"
+    ],
+    "return": "void",
+    "source": "abi/nissan_rzc_profile.cpp",
+    "output": "evidence/typed-nissan-rzc-profile/1945fa.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-nissan-rzc-profile/batch.assertions",
+    "assertions_sha256": "eb91e1af5fe4033ba33c43bf55fb660e6cb91d2e6489a487019e80f4da1c4767",
+    "output_sha256": "c8d03ae2f8852bd1c618e5abd2ccd739a8480032ebcfe8b69c20e5fc281f282b",
+    "json_output": "evidence/typed-nissan-rzc-profile/batch.json",
+    "json_sha256": "0c06ca219e4e16b833f5b585dd8bd4e7317b941edaddf278d3ae47aa767d3bce",
+    "evidence": "evidence/nissan-rzc-profile.asm",
+    "assembly_corrections": [
+      "Preserve signed receive-length checks, independent ordered input reads, exact initialized wire bytes, six byte AirKey arguments and ignored camera-key argument."
+    ]
+  }
+]

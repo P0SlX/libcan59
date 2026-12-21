@@ -1,0 +1,827 @@
+[
+  {
+    "addr": "0x11f182",
+    "name": "CCanToyota::DealAMP",
+    "symbols": [
+      "_ZN10CCanToyota7DealAMPEPh"
+    ],
+    "dependencies": {},
+    "types": [
+      "void*",
+      "unsigned char*"
+    ],
+    "return": "void",
+    "source": "abi/amplifier.cpp",
+    "output": "evidence/typed-amplifier/11f182.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-amplifier/batch.assertions",
+    "assertions_sha256": "03803face8ec5e36cba168cde574cf1190c43fe393dddeb6cb96a7cc7cc8be6f",
+    "output_sha256": "ea76ad73e67367cdd36b7d959bd1486c42d278a5edcc2c5c8d91063a4806a1c5",
+    "json_output": "evidence/typed-amplifier/batch.json",
+    "json_sha256": "f2bb0ccbe5d98ee2c546f3144f55aa70acb5e55b9f4d3d0467b64a8551cf108c"
+  },
+  {
+    "addr": "0x11ffe0",
+    "name": "CCanToyota::AmpSet",
+    "symbols": [
+      "_ZN10CCanToyota6AmpSetEhh"
+    ],
+    "dependencies": {},
+    "types": [
+      "void*",
+      "unsigned char",
+      "unsigned char"
+    ],
+    "return": "void",
+    "source": "abi/amplifier.cpp",
+    "output": "evidence/typed-amplifier/11ffe0.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-amplifier/batch.assertions",
+    "assertions_sha256": "03803face8ec5e36cba168cde574cf1190c43fe393dddeb6cb96a7cc7cc8be6f",
+    "output_sha256": "8ed5a4d6e951978e19df6fc7d26c968e3eda6b8be8e9417100d895cee520af84",
+    "json_output": "evidence/typed-amplifier/batch.json",
+    "json_sha256": "f2bb0ccbe5d98ee2c546f3144f55aa70acb5e55b9f4d3d0467b64a8551cf108c"
+  },
+  {
+    "addr": "0x12119e",
+    "name": "CCanHondaDA::DealAmp",
+    "symbols": [
+      "_ZN11CCanHondaDA7DealAmpEPh"
+    ],
+    "dependencies": {},
+    "types": [
+      "void*",
+      "unsigned char*"
+    ],
+    "return": "void",
+    "source": "abi/amplifier.cpp",
+    "output": "evidence/typed-amplifier/12119e.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-amplifier/batch.assertions",
+    "assertions_sha256": "03803face8ec5e36cba168cde574cf1190c43fe393dddeb6cb96a7cc7cc8be6f",
+    "output_sha256": "27a5562eeab9133461511b87dfe2c9c263129859d283fa03e94e415ffa9f5277",
+    "json_output": "evidence/typed-amplifier/batch.json",
+    "json_sha256": "f2bb0ccbe5d98ee2c546f3144f55aa70acb5e55b9f4d3d0467b64a8551cf108c"
+  },
+  {
+    "addr": "0x12a5b0",
+    "name": "CCanHyundai::SendEQ",
+    "symbols": [
+      "_ZN11CCanHyundai6SendEQEih"
+    ],
+    "dependencies": {
+      "_ZN11CCanHyundai5GetEQER9HyundaiEQ": {
+        "addr": "0x12a5a0",
+        "name": "CCanHyundai::GetEQ(HyundaiEQ&)",
+        "symbol": "_ZN11CCanHyundai5GetEQER9HyundaiEQ",
+        "types": [
+          "void*",
+          "void*"
+        ],
+        "return": "unsigned int",
+        "member": true,
+        "inferred_kuna_return": "unsigned int"
+      }
+    },
+    "types": [
+      "void*",
+      "int",
+      "unsigned char"
+    ],
+    "return": "unsigned int",
+    "source": "abi/amplifier.cpp",
+    "output": "evidence/typed-amplifier/12a5b0.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-amplifier/batch.assertions",
+    "assertions_sha256": "03803face8ec5e36cba168cde574cf1190c43fe393dddeb6cb96a7cc7cc8be6f",
+    "output_sha256": "5f5b6457c533d6fecae04a904fee4d3d6bb26a6b89ccb8dfaf3c54a874e6f7e2",
+    "json_output": "evidence/typed-amplifier/batch.json",
+    "json_sha256": "f2bb0ccbe5d98ee2c546f3144f55aa70acb5e55b9f4d3d0467b64a8551cf108c"
+  },
+  {
+    "addr": "0x12b072",
+    "name": "CCanHyundai::DealAmp",
+    "symbols": [
+      "_ZN11CCanHyundai7DealAmpEPh"
+    ],
+    "dependencies": {
+      "_ZN11CCanHyundai6SendEQEih": {
+        "addr": "0x12a5b0",
+        "name": "CCanHyundai::SendEQ(int, unsigned char)",
+        "symbol": "_ZN11CCanHyundai6SendEQEih",
+        "types": [
+          "void*",
+          "int",
+          "unsigned char"
+        ],
+        "return": "unsigned int",
+        "member": true,
+        "inferred_kuna_return": "unsigned long long"
+      }
+    },
+    "types": [
+      "void*",
+      "unsigned char*"
+    ],
+    "return": "void",
+    "source": "abi/amplifier.cpp",
+    "output": "evidence/typed-amplifier/12b072.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-amplifier/batch.assertions",
+    "assertions_sha256": "03803face8ec5e36cba168cde574cf1190c43fe393dddeb6cb96a7cc7cc8be6f",
+    "output_sha256": "eefb27c4d815574fa749cbd7d331a5f6df0791596972df15439f314c684a4cb1",
+    "json_output": "evidence/typed-amplifier/batch.json",
+    "json_sha256": "f2bb0ccbe5d98ee2c546f3144f55aa70acb5e55b9f4d3d0467b64a8551cf108c"
+  },
+  {
+    "addr": "0x12bcba",
+    "name": "CCanChrysler::DealAmp",
+    "symbols": [
+      "_ZN12CCanChrysler7DealAmpEPh"
+    ],
+    "dependencies": {
+      "_ZN12CCanChrysler9AmpScrSetEhh": {
+        "addr": "0x12bc3c",
+        "name": "CCanChrysler::AmpScrSet(unsigned char, unsigned char)",
+        "symbol": "_ZN12CCanChrysler9AmpScrSetEhh",
+        "types": [
+          "void*",
+          "unsigned char",
+          "unsigned char"
+        ],
+        "return": "void",
+        "member": true,
+        "inferred_kuna_return": "void"
+      }
+    },
+    "types": [
+      "void*",
+      "unsigned char*"
+    ],
+    "return": "void",
+    "source": "abi/amplifier.cpp",
+    "output": "evidence/typed-amplifier/12bcba.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-amplifier/batch.assertions",
+    "assertions_sha256": "03803face8ec5e36cba168cde574cf1190c43fe393dddeb6cb96a7cc7cc8be6f",
+    "output_sha256": "80a41f7a28aef9934c312cfc15b39596073bc0c8d1a451c22859f623f13ed544",
+    "json_output": "evidence/typed-amplifier/batch.json",
+    "json_sha256": "f2bb0ccbe5d98ee2c546f3144f55aa70acb5e55b9f4d3d0467b64a8551cf108c"
+  },
+  {
+    "addr": "0x15b168",
+    "name": "CCanChrOthXbs::DealAmp",
+    "symbols": [
+      "_ZN13CCanChrOthXbs7DealAmpEPh"
+    ],
+    "dependencies": {},
+    "types": [
+      "void*",
+      "unsigned char*"
+    ],
+    "return": "void",
+    "source": "abi/amplifier.cpp",
+    "output": "evidence/typed-amplifier/15b168.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-amplifier/batch.assertions",
+    "assertions_sha256": "03803face8ec5e36cba168cde574cf1190c43fe393dddeb6cb96a7cc7cc8be6f",
+    "output_sha256": "b8a10a74c11e7ad88fc03acffa68d6a5daec998124e8420fe66d8ea7be83cad6",
+    "json_output": "evidence/typed-amplifier/batch.json",
+    "json_sha256": "f2bb0ccbe5d98ee2c546f3144f55aa70acb5e55b9f4d3d0467b64a8551cf108c"
+  },
+  {
+    "addr": "0x15c10a",
+    "name": "CCanChrOthXbs::AmpSet",
+    "symbols": [
+      "_ZN13CCanChrOthXbs6AmpSetEhh"
+    ],
+    "dependencies": {},
+    "types": [
+      "void*",
+      "unsigned char",
+      "unsigned char"
+    ],
+    "return": "void",
+    "source": "abi/amplifier.cpp",
+    "output": "evidence/typed-amplifier/15c10a.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-amplifier/batch.assertions",
+    "assertions_sha256": "03803face8ec5e36cba168cde574cf1190c43fe393dddeb6cb96a7cc7cc8be6f",
+    "output_sha256": "54395ef7fdd699f16cc9af1b2c483d3751609424266bcef3548e30011189ca14",
+    "json_output": "evidence/typed-amplifier/batch.json",
+    "json_sha256": "f2bb0ccbe5d98ee2c546f3144f55aa70acb5e55b9f4d3d0467b64a8551cf108c"
+  },
+  {
+    "addr": "0x15c4da",
+    "name": "CCanLexusIs250::DealAmp",
+    "symbols": [
+      "_ZN14CCanLexusIs2507DealAmpEPh"
+    ],
+    "dependencies": {},
+    "types": [
+      "void*",
+      "unsigned char*"
+    ],
+    "return": "void",
+    "source": "abi/amplifier.cpp",
+    "output": "evidence/typed-amplifier/15c4da.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-amplifier/batch.assertions",
+    "assertions_sha256": "03803face8ec5e36cba168cde574cf1190c43fe393dddeb6cb96a7cc7cc8be6f",
+    "output_sha256": "b142b501a67d8c19618da5efca303fb9c9455edc50af4339010570d92eeeb78a",
+    "json_output": "evidence/typed-amplifier/batch.json",
+    "json_sha256": "f2bb0ccbe5d98ee2c546f3144f55aa70acb5e55b9f4d3d0467b64a8551cf108c"
+  },
+  {
+    "addr": "0x163ca8",
+    "name": "CCanPSARzc::AmpSet",
+    "symbols": [
+      "_ZN10CCanPSARzc6AmpSetEhhhhhhhh"
+    ],
+    "dependencies": {},
+    "types": [
+      "void*",
+      "unsigned char",
+      "unsigned char",
+      "unsigned char",
+      "unsigned char",
+      "unsigned char",
+      "unsigned char",
+      "unsigned char",
+      "unsigned char"
+    ],
+    "return": "void",
+    "source": "abi/amplifier.cpp",
+    "output": "evidence/typed-amplifier/163ca8.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-amplifier/batch.assertions",
+    "assertions_sha256": "03803face8ec5e36cba168cde574cf1190c43fe393dddeb6cb96a7cc7cc8be6f",
+    "output_sha256": "69a9e2541c4d0528e79e90d6d8f91f44cd75a02169b40e108e7529940bd00db1",
+    "json_output": "evidence/typed-amplifier/batch.json",
+    "json_sha256": "f2bb0ccbe5d98ee2c546f3144f55aa70acb5e55b9f4d3d0467b64a8551cf108c"
+  },
+  {
+    "addr": "0x1648fc",
+    "name": "CCanToyotaRzc::DealAMP",
+    "symbols": [
+      "_ZN13CCanToyotaRzc7DealAMPEPh"
+    ],
+    "dependencies": {},
+    "types": [
+      "void*",
+      "unsigned char*"
+    ],
+    "return": "void",
+    "source": "abi/amplifier.cpp",
+    "output": "evidence/typed-amplifier/1648fc.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-amplifier/batch.assertions",
+    "assertions_sha256": "03803face8ec5e36cba168cde574cf1190c43fe393dddeb6cb96a7cc7cc8be6f",
+    "output_sha256": "a042b0add7a979a20d35acc6449ecb4b6ed7cdbbea76fbcce862a1825794d784",
+    "json_output": "evidence/typed-amplifier/batch.json",
+    "json_sha256": "f2bb0ccbe5d98ee2c546f3144f55aa70acb5e55b9f4d3d0467b64a8551cf108c"
+  },
+  {
+    "addr": "0x1659ee",
+    "name": "CCanToyotaRzc::AmpSet",
+    "symbols": [
+      "_ZN13CCanToyotaRzc6AmpSetEhh"
+    ],
+    "dependencies": {},
+    "types": [
+      "void*",
+      "unsigned char",
+      "unsigned char"
+    ],
+    "return": "void",
+    "source": "abi/amplifier.cpp",
+    "output": "evidence/typed-amplifier/1659ee.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-amplifier/batch.assertions",
+    "assertions_sha256": "03803face8ec5e36cba168cde574cf1190c43fe393dddeb6cb96a7cc7cc8be6f",
+    "output_sha256": "11a8d4831ebfd71f606d956ea9ea5622cee4aad443313cf89b2ecf7e4943dbfe",
+    "json_output": "evidence/typed-amplifier/batch.json",
+    "json_sha256": "f2bb0ccbe5d98ee2c546f3144f55aa70acb5e55b9f4d3d0467b64a8551cf108c"
+  },
+  {
+    "addr": "0x16c468",
+    "name": "CCanHyundaiXbs::SendEQ",
+    "symbols": [
+      "_ZN14CCanHyundaiXbs6SendEQEih"
+    ],
+    "dependencies": {
+      "_ZN14CCanHyundaiXbs5GetEQER9HyundaiEQ": {
+        "addr": "0x16c458",
+        "name": "CCanHyundaiXbs::GetEQ(HyundaiEQ&)",
+        "symbol": "_ZN14CCanHyundaiXbs5GetEQER9HyundaiEQ",
+        "types": [
+          "void*",
+          "void*"
+        ],
+        "return": "unsigned int",
+        "member": true,
+        "inferred_kuna_return": "unsigned int"
+      }
+    },
+    "types": [
+      "void*",
+      "int",
+      "unsigned char"
+    ],
+    "return": "unsigned int",
+    "source": "abi/amplifier.cpp",
+    "output": "evidence/typed-amplifier/16c468.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-amplifier/batch.assertions",
+    "assertions_sha256": "03803face8ec5e36cba168cde574cf1190c43fe393dddeb6cb96a7cc7cc8be6f",
+    "output_sha256": "85925878f4de17f15840253a90321e296f62b3f72aaf87084b80ccb0e7f6a788",
+    "json_output": "evidence/typed-amplifier/batch.json",
+    "json_sha256": "f2bb0ccbe5d98ee2c546f3144f55aa70acb5e55b9f4d3d0467b64a8551cf108c"
+  },
+  {
+    "addr": "0x194c0a",
+    "name": "CCanBydS6Sr::DealAmp",
+    "symbols": [
+      "_ZN11CCanBydS6Sr7DealAmpEv"
+    ],
+    "dependencies": {
+      "_Z12GetTickCountv": {
+        "addr": "0xc8034",
+        "name": "GetTickCount()",
+        "symbol": "_Z12GetTickCountv",
+        "types": [],
+        "return": "unsigned int",
+        "member": false,
+        "inferred_kuna_return": "int4"
+      },
+      "_ZN11CCanBydS6Sr6AmpSetEhh": {
+        "addr": "0x194bf2",
+        "name": "CCanBydS6Sr::AmpSet(unsigned char, unsigned char)",
+        "symbol": "_ZN11CCanBydS6Sr6AmpSetEhh",
+        "types": [
+          "void*",
+          "unsigned char",
+          "unsigned char"
+        ],
+        "return": "void",
+        "member": true,
+        "inferred_kuna_return": "void"
+      }
+    },
+    "types": [
+      "void*"
+    ],
+    "return": "void",
+    "source": "abi/amplifier.cpp",
+    "output": "evidence/typed-amplifier/194c0a.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-amplifier/batch.assertions",
+    "assertions_sha256": "03803face8ec5e36cba168cde574cf1190c43fe393dddeb6cb96a7cc7cc8be6f",
+    "output_sha256": "7bbe709d49b80e5792dc2eba048d46f319b11e8b16c72b4b2797a59866b998c7",
+    "json_output": "evidence/typed-amplifier/batch.json",
+    "json_sha256": "f2bb0ccbe5d98ee2c546f3144f55aa70acb5e55b9f4d3d0467b64a8551cf108c"
+  },
+  {
+    "addr": "0x196868",
+    "name": "CCanLexusLz::DealAmp",
+    "symbols": [
+      "_ZN11CCanLexusLz7DealAmpEPh"
+    ],
+    "dependencies": {
+      "_ZN4CCan7GotoWinEi": {
+        "addr": "0xc48d0",
+        "name": "CCan::GotoWin(int)",
+        "symbol": "_ZN4CCan7GotoWinEi",
+        "types": [
+          "void*",
+          "int"
+        ],
+        "return": "unsigned int",
+        "member": true,
+        "inferred_kuna_return": "unsigned int"
+      }
+    },
+    "types": [
+      "void*",
+      "unsigned char*"
+    ],
+    "return": "void",
+    "source": "abi/amplifier.cpp",
+    "output": "evidence/typed-amplifier/196868.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-amplifier/batch.assertions",
+    "assertions_sha256": "03803face8ec5e36cba168cde574cf1190c43fe393dddeb6cb96a7cc7cc8be6f",
+    "output_sha256": "5156d950fa7b8e59b8d142a3e031ef28e834942161f154b1bf790518c28fc54d",
+    "json_output": "evidence/typed-amplifier/batch.json",
+    "json_sha256": "f2bb0ccbe5d98ee2c546f3144f55aa70acb5e55b9f4d3d0467b64a8551cf108c"
+  },
+  {
+    "addr": "0x1b8a78",
+    "name": "CCanSubuarXp::AmpSet",
+    "symbols": [
+      "_ZN12CCanSubuarXp6AmpSetEhh"
+    ],
+    "dependencies": {
+      "_Z5Sleepi": {
+        "addr": "0xc8ca8",
+        "name": "Sleep(int)",
+        "symbol": "_Z5Sleepi",
+        "types": [
+          "int"
+        ],
+        "return": "unsigned int",
+        "member": false,
+        "inferred_kuna_return": "cxa_finalize(void)"
+      }
+    },
+    "types": [
+      "void*",
+      "unsigned char",
+      "unsigned char"
+    ],
+    "return": "void",
+    "source": "abi/amplifier.cpp",
+    "output": "evidence/typed-amplifier/1b8a78.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-amplifier/batch.assertions",
+    "assertions_sha256": "03803face8ec5e36cba168cde574cf1190c43fe393dddeb6cb96a7cc7cc8be6f",
+    "output_sha256": "3cb4ae869dac10d55eba8b56c39cfdc9d027bb86d932b619a51c957d24968c8d",
+    "json_output": "evidence/typed-amplifier/batch.json",
+    "json_sha256": "f2bb0ccbe5d98ee2c546f3144f55aa70acb5e55b9f4d3d0467b64a8551cf108c"
+  },
+  {
+    "addr": "0x1cbc80",
+    "name": "CCanLexushLz::DealAMP",
+    "symbols": [
+      "_ZN12CCanLexushLz7DealAMPEPh"
+    ],
+    "dependencies": {},
+    "types": [
+      "void*",
+      "unsigned char*"
+    ],
+    "return": "void",
+    "source": "abi/amplifier.cpp",
+    "output": "evidence/typed-amplifier/1cbc80.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-amplifier/batch.assertions",
+    "assertions_sha256": "03803face8ec5e36cba168cde574cf1190c43fe393dddeb6cb96a7cc7cc8be6f",
+    "output_sha256": "58964f82035c2c3ffa5f1add9b4efe113b067405b0296647d7aa026acb041201",
+    "json_output": "evidence/typed-amplifier/batch.json",
+    "json_sha256": "f2bb0ccbe5d98ee2c546f3144f55aa70acb5e55b9f4d3d0467b64a8551cf108c"
+  },
+  {
+    "addr": "0x1cbeaa",
+    "name": "CCanLexushLz::AmpSet",
+    "symbols": [
+      "_ZN12CCanLexushLz6AmpSetEhh"
+    ],
+    "dependencies": {},
+    "types": [
+      "void*",
+      "unsigned char",
+      "unsigned char"
+    ],
+    "return": "void",
+    "source": "abi/amplifier.cpp",
+    "output": "evidence/typed-amplifier/1cbeaa.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-amplifier/batch.assertions",
+    "assertions_sha256": "03803face8ec5e36cba168cde574cf1190c43fe393dddeb6cb96a7cc7cc8be6f",
+    "output_sha256": "125c9fef88a710b370a61a1550de27e40ffb3efc417047122a54ad570a80a136",
+    "json_output": "evidence/typed-amplifier/batch.json",
+    "json_sha256": "f2bb0ccbe5d98ee2c546f3144f55aa70acb5e55b9f4d3d0467b64a8551cf108c"
+  },
+  {
+    "addr": "0x1cd026",
+    "name": "CCanToyotaXfy::DealAMP",
+    "symbols": [
+      "_ZN13CCanToyotaXfy7DealAMPEPh"
+    ],
+    "dependencies": {},
+    "types": [
+      "void*",
+      "unsigned char*"
+    ],
+    "return": "void",
+    "source": "abi/amplifier.cpp",
+    "output": "evidence/typed-amplifier/1cd026.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-amplifier/batch.assertions",
+    "assertions_sha256": "03803face8ec5e36cba168cde574cf1190c43fe393dddeb6cb96a7cc7cc8be6f",
+    "output_sha256": "dfb60f7a8ba51dfd35673bfd1c1c6d7c3d97b77053a1da17613dbc7cc19dc180",
+    "json_output": "evidence/typed-amplifier/batch.json",
+    "json_sha256": "f2bb0ccbe5d98ee2c546f3144f55aa70acb5e55b9f4d3d0467b64a8551cf108c"
+  },
+  {
+    "addr": "0x1cd654",
+    "name": "CCanToyotaXfy::AmpSet",
+    "symbols": [
+      "_ZN13CCanToyotaXfy6AmpSetEhh"
+    ],
+    "dependencies": {},
+    "types": [
+      "void*",
+      "unsigned char",
+      "unsigned char"
+    ],
+    "return": "void",
+    "source": "abi/amplifier.cpp",
+    "output": "evidence/typed-amplifier/1cd654.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-amplifier/batch.assertions",
+    "assertions_sha256": "03803face8ec5e36cba168cde574cf1190c43fe393dddeb6cb96a7cc7cc8be6f",
+    "output_sha256": "5e966a0c08c8b08af63f5ecbecb73a870dc23e83f3d364724a3486ed0176eac8",
+    "json_output": "evidence/typed-amplifier/batch.json",
+    "json_sha256": "f2bb0ccbe5d98ee2c546f3144f55aa70acb5e55b9f4d3d0467b64a8551cf108c"
+  },
+  {
+    "addr": "0x1d0a78",
+    "name": "CCanLexusBnr::DealAmp",
+    "symbols": [
+      "_ZN12CCanLexusBnr7DealAmpEPh"
+    ],
+    "dependencies": {
+      "_ZN4CCan7GotoWinEi": {
+        "addr": "0xc48d0",
+        "name": "CCan::GotoWin(int)",
+        "symbol": "_ZN4CCan7GotoWinEi",
+        "types": [
+          "void*",
+          "int"
+        ],
+        "return": "unsigned int",
+        "member": true,
+        "inferred_kuna_return": "unsigned int"
+      }
+    },
+    "types": [
+      "void*",
+      "unsigned char*"
+    ],
+    "return": "void",
+    "source": "abi/amplifier.cpp",
+    "output": "evidence/typed-amplifier/1d0a78.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-amplifier/batch.assertions",
+    "assertions_sha256": "03803face8ec5e36cba168cde574cf1190c43fe393dddeb6cb96a7cc7cc8be6f",
+    "output_sha256": "3ebe5372f9c275e05c345604371fad479cb676218297b0cdf571867fdbe6dc95",
+    "json_output": "evidence/typed-amplifier/batch.json",
+    "json_sha256": "f2bb0ccbe5d98ee2c546f3144f55aa70acb5e55b9f4d3d0467b64a8551cf108c"
+  },
+  {
+    "addr": "0x1d9406",
+    "name": "CCanToyotaRdw::DealAMP",
+    "symbols": [
+      "_ZN13CCanToyotaRdw7DealAMPEPh"
+    ],
+    "dependencies": {},
+    "types": [
+      "void*",
+      "unsigned char*"
+    ],
+    "return": "void",
+    "source": "abi/amplifier.cpp",
+    "output": "evidence/typed-amplifier/1d9406.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-amplifier/batch.assertions",
+    "assertions_sha256": "03803face8ec5e36cba168cde574cf1190c43fe393dddeb6cb96a7cc7cc8be6f",
+    "output_sha256": "ecb8397bbe50c1afe8b2f5aae39d031aa9a436f6ab6fff445454213e5fd0da6e",
+    "json_output": "evidence/typed-amplifier/batch.json",
+    "json_sha256": "f2bb0ccbe5d98ee2c546f3144f55aa70acb5e55b9f4d3d0467b64a8551cf108c"
+  },
+  {
+    "addr": "0x1d9d1e",
+    "name": "CCanToyotaRdw::AmpSet",
+    "symbols": [
+      "_ZN13CCanToyotaRdw6AmpSetEhh"
+    ],
+    "dependencies": {},
+    "types": [
+      "void*",
+      "unsigned char",
+      "unsigned char"
+    ],
+    "return": "void",
+    "source": "abi/amplifier.cpp",
+    "output": "evidence/typed-amplifier/1d9d1e.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-amplifier/batch.assertions",
+    "assertions_sha256": "03803face8ec5e36cba168cde574cf1190c43fe393dddeb6cb96a7cc7cc8be6f",
+    "output_sha256": "20b21cefb3bcc0a1f9df1b20d117f21d9f8c72526f334286acee4a913bbbd692",
+    "json_output": "evidence/typed-amplifier/batch.json",
+    "json_sha256": "f2bb0ccbe5d98ee2c546f3144f55aa70acb5e55b9f4d3d0467b64a8551cf108c"
+  },
+  {
+    "addr": "0x1daee8",
+    "name": "CCanFiatDj::AmpSet",
+    "symbols": [
+      "_ZN10CCanFiatDj6AmpSetEhhhhhhhh"
+    ],
+    "dependencies": {},
+    "types": [
+      "void*",
+      "unsigned char",
+      "unsigned char",
+      "unsigned char",
+      "unsigned char",
+      "unsigned char",
+      "unsigned char",
+      "unsigned char",
+      "unsigned char"
+    ],
+    "return": "void",
+    "source": "abi/amplifier.cpp",
+    "output": "evidence/typed-amplifier/1daee8.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-amplifier/batch.assertions",
+    "assertions_sha256": "03803face8ec5e36cba168cde574cf1190c43fe393dddeb6cb96a7cc7cc8be6f",
+    "output_sha256": "beba1ba97b0849b5fd70f896f66406b39b665595e4d99892bbe6fa5438f80d07",
+    "json_output": "evidence/typed-amplifier/batch.json",
+    "json_sha256": "f2bb0ccbe5d98ee2c546f3144f55aa70acb5e55b9f4d3d0467b64a8551cf108c"
+  },
+  {
+    "addr": "0x1db668",
+    "name": "CCanToyotaPriusLz::DealAmp",
+    "symbols": [
+      "_ZN17CCanToyotaPriusLz7DealAmpEPh"
+    ],
+    "dependencies": {
+      "_ZN4CCan7GotoWinEi": {
+        "addr": "0xc48d0",
+        "name": "CCan::GotoWin(int)",
+        "symbol": "_ZN4CCan7GotoWinEi",
+        "types": [
+          "void*",
+          "int"
+        ],
+        "return": "unsigned int",
+        "member": true,
+        "inferred_kuna_return": "unsigned int"
+      }
+    },
+    "types": [
+      "void*",
+      "unsigned char*"
+    ],
+    "return": "void",
+    "source": "abi/amplifier.cpp",
+    "output": "evidence/typed-amplifier/1db668.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-amplifier/batch.assertions",
+    "assertions_sha256": "03803face8ec5e36cba168cde574cf1190c43fe393dddeb6cb96a7cc7cc8be6f",
+    "output_sha256": "dbf4b54a469eb33e23fe0468226818eea0eb8dd1bff44272fa03bdcfe03ef5e4",
+    "json_output": "evidence/typed-amplifier/batch.json",
+    "json_sha256": "f2bb0ccbe5d98ee2c546f3144f55aa70acb5e55b9f4d3d0467b64a8551cf108c"
+  },
+  {
+    "addr": "0x1dc980",
+    "name": "CCanToyotaBnr::DealAMP",
+    "symbols": [
+      "_ZN13CCanToyotaBnr7DealAMPEPh"
+    ],
+    "dependencies": {},
+    "types": [
+      "void*",
+      "unsigned char*"
+    ],
+    "return": "void",
+    "source": "abi/amplifier.cpp",
+    "output": "evidence/typed-amplifier/1dc980.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-amplifier/batch.assertions",
+    "assertions_sha256": "03803face8ec5e36cba168cde574cf1190c43fe393dddeb6cb96a7cc7cc8be6f",
+    "output_sha256": "dfaae12dbc1d52b2fa0e1eac94672fce32fc08908316115ed05cbbdacd39350b",
+    "json_output": "evidence/typed-amplifier/batch.json",
+    "json_sha256": "f2bb0ccbe5d98ee2c546f3144f55aa70acb5e55b9f4d3d0467b64a8551cf108c"
+  },
+  {
+    "addr": "0x1dd06a",
+    "name": "CCanToyotaBnr::AmpSet",
+    "symbols": [
+      "_ZN13CCanToyotaBnr6AmpSetEhh"
+    ],
+    "dependencies": {},
+    "types": [
+      "void*",
+      "unsigned char",
+      "unsigned char"
+    ],
+    "return": "void",
+    "source": "abi/amplifier.cpp",
+    "output": "evidence/typed-amplifier/1dd06a.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-amplifier/batch.assertions",
+    "assertions_sha256": "03803face8ec5e36cba168cde574cf1190c43fe393dddeb6cb96a7cc7cc8be6f",
+    "output_sha256": "f93985bbed79d52dd61b6744d8a614b16c0242ab8bfdb1e38c681db82e8f9fe8",
+    "json_output": "evidence/typed-amplifier/batch.json",
+    "json_sha256": "f2bb0ccbe5d98ee2c546f3144f55aa70acb5e55b9f4d3d0467b64a8551cf108c"
+  },
+  {
+    "addr": "0x1ead34",
+    "name": "CCanToyotaLandCruiserLz::DealAmp",
+    "symbols": [
+      "_ZN23CCanToyotaLandCruiserLz7DealAmpEPh"
+    ],
+    "dependencies": {
+      "_ZN4CCan7GotoWinEi": {
+        "addr": "0xc48d0",
+        "name": "CCan::GotoWin(int)",
+        "symbol": "_ZN4CCan7GotoWinEi",
+        "types": [
+          "void*",
+          "int"
+        ],
+        "return": "unsigned int",
+        "member": true,
+        "inferred_kuna_return": "unsigned int"
+      }
+    },
+    "types": [
+      "void*",
+      "unsigned char*"
+    ],
+    "return": "void",
+    "source": "abi/amplifier.cpp",
+    "output": "evidence/typed-amplifier/1ead34.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-amplifier/batch.assertions",
+    "assertions_sha256": "03803face8ec5e36cba168cde574cf1190c43fe393dddeb6cb96a7cc7cc8be6f",
+    "output_sha256": "2c0880696b78f30f7bac9952b28ba3590c759c06dbf35ee4a80e13da12581281",
+    "json_output": "evidence/typed-amplifier/batch.json",
+    "json_sha256": "f2bb0ccbe5d98ee2c546f3144f55aa70acb5e55b9f4d3d0467b64a8551cf108c"
+  },
+  {
+    "addr": "0x1f7a1c",
+    "name": "CCanToyotaTd::DealAMP",
+    "symbols": [
+      "_ZN12CCanToyotaTd7DealAMPEPh"
+    ],
+    "dependencies": {},
+    "types": [
+      "void*",
+      "unsigned char*"
+    ],
+    "return": "void",
+    "source": "abi/amplifier.cpp",
+    "output": "evidence/typed-amplifier/1f7a1c.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-amplifier/batch.assertions",
+    "assertions_sha256": "03803face8ec5e36cba168cde574cf1190c43fe393dddeb6cb96a7cc7cc8be6f",
+    "output_sha256": "32203a06888a104f48c8f0875ca6dabecbd78fafff0722c2eb42e5175cc1b07c",
+    "json_output": "evidence/typed-amplifier/batch.json",
+    "json_sha256": "f2bb0ccbe5d98ee2c546f3144f55aa70acb5e55b9f4d3d0467b64a8551cf108c"
+  },
+  {
+    "addr": "0x1f857e",
+    "name": "CCanToyotaTd::AmpSet",
+    "symbols": [
+      "_ZN12CCanToyotaTd6AmpSetEhh"
+    ],
+    "dependencies": {},
+    "types": [
+      "void*",
+      "unsigned char",
+      "unsigned char"
+    ],
+    "return": "void",
+    "source": "abi/amplifier.cpp",
+    "output": "evidence/typed-amplifier/1f857e.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-amplifier/batch.assertions",
+    "assertions_sha256": "03803face8ec5e36cba168cde574cf1190c43fe393dddeb6cb96a7cc7cc8be6f",
+    "output_sha256": "635b94436e098b05d08c15f86886fe39918bdd72829428e8481f5f1b5459d9bf",
+    "json_output": "evidence/typed-amplifier/batch.json",
+    "json_sha256": "f2bb0ccbe5d98ee2c546f3144f55aa70acb5e55b9f4d3d0467b64a8551cf108c"
+  }
+]

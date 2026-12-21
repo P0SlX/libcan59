@@ -1,0 +1,33 @@
+{
+  "functions": 253,
+  "linked_packet_functions": 44,
+  "trials_per_function": 24576,
+  "comparisons": 6217728,
+  "recording_dependencies": 627,
+  "reference_call_sites": 873,
+  "returncode": 0,
+  "stdout": "PASS: integrated source senders and formatted packets, exact format arguments, full objects and transmitted bytes match original ARM\n",
+  "stderr": "",
+  "scope": "The 253 coordinators are linked with 44 reconstructed packet builders, including 20 formatting functions. All 256 UI mode values, 32 state configurations and three successive calls; the six or seven defined radio band codes for each profile, bounded FM/AM frequencies, presets zero through six, tracks one through 999 and valid time fields. Compare full objects with guards, defined return values, ordered dependency calls and every transmitted byte. Typed doubles provide radio/media/Bluetooth/date data and can mutate the object and outgoing payload. Clock values advance and include uint32 wraparound. The formatter records exact strings and integer/IEEE-754 arguments, then supplies deterministic decimal text with the requested width/precision; this checks caller behavior and packet layout, not libc decimal-rounding equivalence. Original sender instructions execute unchanged; direct dependency call sites and virtual table entries are routed to the same recording doubles.",
+  "source_sha256": {
+    "../libcan59.so": "2b2b7f57833299ce909706a4e23549bcfe0f1d106ef3204243a0fc4098e45a84",
+    "../reverse-engineering/recovered/index.json": "7852b78f9e76af7d9d7b2dcdf6b82eb92a8d782e9da8106342f30c7caeda02ac",
+    "../reverse-engineering/scripts/inventory.py": "3e0d6f0f5af8b921d15ee902aed0e13ceb7c4ff3965ee3f6407729552b6c0240",
+    "abi/formatted_sources.cpp": "76cdaf5dae3f7180dfcba41271b63d8a151bfde52a88182f2cc300177b8efe83",
+    "abi/source_packets.cpp": "668aba57bb7a14b7a7953cd0c3f9daa5de8878b7ac0ed6246a262d35336031b9",
+    "abi/source_senders.cpp": "9e2e6cb5451985a6a0323bb46f50c77fd45ca14fdd8795b2df6b0f5935e8e4b7",
+    "include/can59/abi/FormattedSources.hpp": "ce36aefecd3c28be829ba9a4b74eec713c1828a2b2d3200c0202c2a1aeb465fc",
+    "include/can59/abi/SourcePackets.hpp": "c5949cd5f047d4e3d8f250fd6148b2ac7574bfd66549267f1001adab6d006ad1",
+    "include/can59/abi/SourceSenders.hpp": "d573a1bf491b58c25c609a91f243ce719a832a98621fa42df9011259247d9915",
+    "reports/formatted-source-dependencies.json": "645ee27d870432e650e835df5bc317edbe64cbb78e4a90c84c9af3ea96c352ae",
+    "reports/formatted-sources.json": "c7b41e0237540c29f9cd958913f076307bf4928b0e1dfb4a112258fee6924263",
+    "reports/source-packet-dependencies.json": "e0a2975d07db40b66a4b7e081d41af4767c09da60d1c6c915f629d070bf44df6",
+    "reports/source-packets.json": "5f98d3e7e1809b7a4b2a149fdcfcb31a26b1f4970e05d3e390358bcf7fc87fbf",
+    "reports/source-sender-dependencies.json": "a33c0f0a3809bff989a610c882f207cb66f60e010c4c1aed03ff2b5e300912f9",
+    "reports/source-senders.json": "ff814f32ebf4888d599f32995e2bdec8e7ee7ee0cd4ee34d78e4e6015f41798b",
+    "tests/support/legacy_symbols.hpp": "122fbb4a0acb8908e20ddf59b02134c6052b84bb9962091f1faf5e5e34926f76",
+    "tools/test_formatted_integrated_arm.py": "ac2de15b5193a6fe8400c2b20e6cc821d2c702ded8ce98521126cb8ca4f670ef",
+    "tools/test_provenance.py": "a3f50e9681685ddcbec00b70afe27d0838b5a59346caf37f287c621e5e9a9ebb",
+    "tools/toolchain.py": "ea525fa4ab4b06c3fc3c2c41c3f3ca70de20e403104288cc658a43c309c50120"
+  }
+}

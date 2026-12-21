@@ -1,0 +1,140 @@
+{
+  "functions": 48,
+  "families": {
+    "DealRadioInfo": 11,
+    "DealCdSta": 6,
+    "DealCdPlayInfo": 4,
+    "DealCdID3": 4,
+    "DealCdInfo": 7,
+    "DealCdText": 4,
+    "DealMediaInfo": 12
+  },
+  "globals": [
+    "0x25bc99",
+    "0x25bd00",
+    "0x25bed4",
+    "0x25c050",
+    "0x25c078",
+    "0x25c0e0",
+    "0x25c128"
+  ],
+  "dependencies": {
+    "_ZN4CCan7GotoWinEi": {
+      "addr": "0xc48d0",
+      "name": "CCan::GotoWin(int)",
+      "symbol": "_ZN4CCan7GotoWinEi",
+      "types": [
+        "void*",
+        "int"
+      ],
+      "return": "unsigned int",
+      "member": true,
+      "inferred_kuna_return": "unsigned int"
+    },
+    "_ZN10CCanHanler10GetFsCanTpEv": {
+      "addr": "0xc7e16",
+      "name": "CCanHanler::GetFsCanTp()",
+      "symbol": "_ZN10CCanHanler10GetFsCanTpEv",
+      "types": [],
+      "return": "unsigned int",
+      "member": false,
+      "inferred_kuna_return": "void"
+    },
+    "_ZN12CCanTeanaOld8BcdToDecEh": {
+      "addr": "0x1591e8",
+      "name": "CCanTeanaOld::BcdToDec(unsigned char)",
+      "symbol": "_ZN12CCanTeanaOld8BcdToDecEh",
+      "types": [
+        "void*",
+        "unsigned char"
+      ],
+      "return": "unsigned int",
+      "member": true,
+      "inferred_kuna_return": "uint4"
+    },
+    "_ZN11CCanAccord88BcdToDecEh": {
+      "addr": "0x15cb5a",
+      "name": "CCanAccord8::BcdToDec(unsigned char)",
+      "symbol": "_ZN11CCanAccord88BcdToDecEh",
+      "types": [
+        "void*",
+        "unsigned char"
+      ],
+      "return": "unsigned int",
+      "member": true,
+      "inferred_kuna_return": "uint4"
+    },
+    "_ZN11CCanCrownWc8BcdToDecEh": {
+      "addr": "0x185c34",
+      "name": "CCanCrownWc::BcdToDec(unsigned char)",
+      "symbol": "_ZN11CCanCrownWc8BcdToDecEh",
+      "types": [
+        "void*",
+        "unsigned char"
+      ],
+      "return": "unsigned int",
+      "member": true,
+      "inferred_kuna_return": "uint4"
+    },
+    "_ZN13CCanNissanRzc8BcdToDecEh": {
+      "addr": "0x1937a2",
+      "name": "CCanNissanRzc::BcdToDec(unsigned char)",
+      "symbol": "_ZN13CCanNissanRzc8BcdToDecEh",
+      "types": [
+        "void*",
+        "unsigned char"
+      ],
+      "return": "unsigned int",
+      "member": true,
+      "inferred_kuna_return": "uint4"
+    },
+    "_ZN15CCanAccord8_Xbs8BcdToDecEh": {
+      "addr": "0x1ad89c",
+      "name": "CCanAccord8_Xbs::BcdToDec(unsigned char)",
+      "symbol": "_ZN15CCanAccord8_Xbs8BcdToDecEh",
+      "types": [
+        "void*",
+        "unsigned char"
+      ],
+      "return": "unsigned int",
+      "member": true,
+      "inferred_kuna_return": "uint4"
+    },
+    "_ZN12CCanCrownhWc8BcdToDecEh": {
+      "addr": "0x1c0af8",
+      "name": "CCanCrownhWc::BcdToDec(unsigned char)",
+      "symbol": "_ZN12CCanCrownhWc8BcdToDecEh",
+      "types": [
+        "void*",
+        "unsigned char"
+      ],
+      "return": "unsigned int",
+      "member": true,
+      "inferred_kuna_return": "uint4"
+    },
+    "_Z7SetCanshh": {
+      "addr": "0xc83e8",
+      "name": "SetCans(unsigned char, unsigned char)",
+      "symbol": "_Z7SetCanshh",
+      "types": [
+        "unsigned char",
+        "unsigned char"
+      ],
+      "return": "void",
+      "member": false,
+      "inferred_kuna_return": "void"
+    }
+  },
+  "reconstruction_notes": [
+    "48 methods: 12 media info, 11 radio info, seven CD info, six CD status, four CD playback, four CD ID3 and four CD text.",
+    "Seven original globals use 25 bytes: CcH2 state is a byte; Toyota and Lexus source-state caches are uint32. Fourteen original load/store accesses establish widths.",
+    "Six actual BCD helpers from bcd_converters.cpp are linked to the decoders. TeanaOld rejects invalid packed digits with 255; other selected profiles treat each invalid nibble as zero.",
+    "Mazda Cx4 type 0xf3 changes the packet offsets of track/time words. Reads after GetFsCanTp and GotoWin remain ordered as in the original instructions.",
+    "Mazda Cx4 DealCdID3 at 0x146530 preserves R0: self when inactive and the destination of memset/memcpy when active. Its length is an unsigned byte and copied text is capped at 31 bytes.",
+    "OpelWc third byte parameter selects one of three 50-byte text buffers. Copy size is twice packet byte 1, capped at 50.",
+    "Accord8 radio conversion uses the cached band when input band exceeds five: (word-1)*3+153 for band4, *9+531 for signed band>2, otherwise *50+87500.",
+    "Toyota Rzc/Td store the current input pointer at object offset 0x918 and signed received length at 0xefc controls text copies. Source code preserves those pointer values and length updates.",
+    "Fixture alias offsets fit the original factory allocation including every byte read or mutated by the test; each full object plus guard is restored between original and source execution.",
+    "GotoWin/GetFsCanTp/SetCans are recorded runtime boundaries; all six BCD dependencies execute their real reconstructed code. Memory helpers record spans and input/object state."
+  ]
+}

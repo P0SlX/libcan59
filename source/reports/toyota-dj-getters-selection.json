@@ -1,0 +1,22 @@
+[
+  {
+    "addr": "0x10470c",
+    "name": "ToyotaDjGetSourcrInfo",
+    "signature": "(Lcom/lgb/canmodule/CanDataInfo$ToyotaDj_SourcrInfo;)V"
+  },
+  {
+    "addr": "0x104a14",
+    "name": "ToyotaDjGetRearAir",
+    "signature": "(Lcom/lgb/canmodule/CanDataInfo$ToyotaDj_RearAir;)V"
+  },
+  {
+    "addr": "0x104acc",
+    "name": "ToyotaDjGetAirAssit",
+    "signature": "(Lcom/lgb/canmodule/CanDataInfo$ToyotaDj_AirAssit;)V"
+  },
+  {
+    "addr": "0x104be8",
+    "name": "ToyotaDjGetAMPInfo",
+    "signature": "(Lcom/lgb/canmodule/CanDataInfo$ToyotaDj_AMPInfo;)V"
+  }
+]

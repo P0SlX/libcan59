@@ -1,0 +1,28 @@
+{
+  "functions": 7,
+  "cases_per_function": 73728,
+  "repeats": 3,
+  "start_case": 0,
+  "debug_address": null,
+  "comparisons": 1548288,
+  "returncode": 0,
+  "stdout": "PASS: all remaining BZ methods, real Query/Sleep/IsDataValid, payloads, aliases and full memory effects match original ARM\n",
+  "stderr": "",
+  "source_sha256": {
+    "../libcan59.so": "2b2b7f57833299ce909706a4e23549bcfe0f1d106ef3204243a0fc4098e45a84",
+    "../reverse-engineering/recovered/index.json": "7852b78f9e76af7d9d7b2dcdf6b82eb92a8d782e9da8106342f30c7caeda02ac",
+    "../reverse-engineering/scripts/inventory.py": "3e0d6f0f5af8b921d15ee902aed0e13ceb7c4ff3965ee3f6407729552b6c0240",
+    "abi/bz_profile.cpp": "642bac5bffbaf4a5d8d208ac024e39570ef28cb6a66634662cc0e6ada4601e75",
+    "abi/native_commands.cpp": "c52d7479a460abd1330a9f73d64aedb9e425c69064dbf5899ae081fb1e7cd468",
+    "abi/runtime_sleep.cpp": "5b034c77ef28f323f02df1ae42641855f780d03c197f22bffe51b647f34d682b",
+    "include/can59/abi/BzProfile.hpp": "d6fd4a5273297ac063f4cfaf4864393b6db43ff9f501a65ad840ec3d778ff65c",
+    "include/can59/abi/NativeCommands.hpp": "b01d7d8cd2ae24340a0ce428db034d8b63a216ae2915f20140f1e2af749ebb56",
+    "include/can59/abi/Runtime.hpp": "719a0450b0e628272a36245d42b4b7172c44432c88837d0c9594e49dff26ac1f",
+    "reports/bz-profile.json": "56c1bf085179dcb85f21aca6d014061ebbd14044b25a645a0fd7b859e43be4fe",
+    "tests/support/legacy_symbols.hpp": "122fbb4a0acb8908e20ddf59b02134c6052b84bb9962091f1faf5e5e34926f76",
+    "tools/test_bz_profile_arm.py": "5718bcc3f7d86c081b2bde8ee53b4238afa52a24908ca4fd7619127f86aa32d4",
+    "tools/test_provenance.py": "a3f50e9681685ddcbec00b70afe27d0838b5a59346caf37f287c621e5e9a9ebb",
+    "tools/toolchain.py": "ea525fa4ab4b06c3fc3c2c41c3f3ca70de20e403104288cc658a43c309c50120"
+  },
+  "scope": "Seven remaining CCanBZ methods. Actual Query, Sleep and IsDataValid execute on both sides; virtual transmit and usleep are recording boundaries with deterministic packet/object/vtable mutations. Every 16-bit field value on each of the three normal pages, all byte page arguments, signed threshold/selector edges, all 64 memory-flag combinations, byte memory values and word edges, packet/object aliases, initialized warning texts up to 71 characters with lengths 0..129. Complete guarded object, packet, return and ordered callback trace compared on three calls. Original image is test-only. No Android VM or hardware."
+}

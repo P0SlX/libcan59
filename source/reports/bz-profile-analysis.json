@@ -1,0 +1,105 @@
+{
+  "status": "Seven source methods reconstructed; component and reception-to-JNI differential tests passed.",
+  "functions": [
+    {
+      "addr": "0x1395bc",
+      "name": "CCanBZ::DealMemTab",
+      "types": [
+        "void*",
+        "unsigned char*"
+      ],
+      "return": "void"
+    },
+    {
+      "addr": "0x139620",
+      "name": "CCanBZ::DealWarnOpen",
+      "types": [
+        "void*",
+        "unsigned char*",
+        "unsigned char"
+      ],
+      "return": "void"
+    },
+    {
+      "addr": "0x13969a",
+      "name": "CCanBZ::ClearPage",
+      "types": [
+        "void*",
+        "unsigned char"
+      ],
+      "return": "void"
+    },
+    {
+      "addr": "0x1396e0",
+      "name": "CCanBZ::SetPage",
+      "types": [
+        "void*",
+        "unsigned char"
+      ],
+      "return": "void"
+    },
+    {
+      "addr": "0x1397a0",
+      "name": "CCanBZ::IsDataValid",
+      "types": [
+        "void*",
+        "int",
+        "int",
+        "int"
+      ],
+      "return": "bool"
+    },
+    {
+      "addr": "0x1397f2",
+      "name": "CCanBZ::DealPage",
+      "types": [
+        "void*",
+        "unsigned char*",
+        "unsigned char"
+      ],
+      "return": "void"
+    },
+    {
+      "addr": "0x139b0c",
+      "name": "CCanBZ::SetC4LMemTable",
+      "types": [
+        "void*",
+        "void*"
+      ],
+      "return": "unsigned int"
+    }
+  ],
+  "evidence": "../reverse-engineering/evidence/bz-profile.asm",
+  "findings": [
+    "Typed ABI removes spurious extra parameters: ClearPage and SetPage take only an unsigned-byte argument after self.",
+    "ClearPage and SetPage emit fully initialized six-byte packets through virtual slot 0x2c. SetPage calls actual Query(0x33 + page, 0), followed by Sleep(5), only when the selected page UpdateOnce is zero.",
+    "IsDataValid uses signed comparisons: page must be 0..2, field 0..2. Upper bounds are [300,2000,6000] for page zero, [300,250,9999] for pages one/two. Negative values meet those upper bounds.",
+    "DealPage writes flags and three big-endian 16-bit fields before calling IsDataValid on each field. Invalid fields become -1. Preserve packet/object alias ordering.",
+    "DealWarnOpen includes a temporary 128-byte text buffer and a 72-byte destination. Reconstruct its original operation order and validate only initialized, NUL-terminated text that fits those existing capacities; no out-of-domain reproduction is needed.",
+    "SetC4LMemTable packs six flag low bits and five data low bytes into a six-byte payload; return is 1."
+  ],
+  "source": "abi/bz_profile.cpp",
+  "header": "include/can59/abi/BzProfile.hpp",
+  "component_report": "reports/arm-bz-profile-differential.json",
+  "integrated_report": "reports/arm-bz-profile-integrated-differential.json",
+  "component_comparisons": 1548288,
+  "domain": {
+    "DealWarnOpen": "Length 0..129. For length >= 2, NUL appears in the length-1 copied bytes and at most 71 text characters precede it. This keeps reads initialized and within the original 128-byte temporary and 72-byte destination.",
+    "DealPage": "Byte page argument preserved; fixture uses a complete guarded CCanBZ allocation, which also contains the write locations for byte indices outside normal pages 0..2.",
+    "IsDataValid": "Signed page/field/value semantics retained. Negative values can satisfy the original upper-bound-only validation.",
+    "SetC4LMemTable": "ABI view is 13 32-bit words (52 bytes), flag fields at words 2..7 and data at words 8..12."
+  },
+  "validation_details": [
+    "Actual reconstructed Query and Sleep are linked in the component harness; recording virtual transmission and usleep do not contact hardware or delay execution.",
+    "All first-byte pairs for memory decoding, all 64 outgoing memory-flag combinations, 32-bit edge values and all low-byte values are exercised.",
+    "Each normal page sees every possible 16-bit value in each field. Additional byte page indices and signed selector/threshold edge combinations are checked.",
+    "State and packet alias cases preserve original instruction ordering. The complete object, packet, return and callback trace are compared across three calls.",
+    "Integration exercises actual DealPage/IsDataValid/BZGetPage and DealMemTab/BZGetMemTab with shared caches, callback mutations, integer-array mutations, multiple Java destinations and update clears."
+  ],
+  "limitations": [
+    "The 35 CCanBZ function implementations now have source coverage; this does not prove the entire library is ready to replace the original.",
+    "Differential reports cover their stated domains, not universal behavioral equivalence.",
+    "Tests use recording JNI/transmission boundaries; no Android VM or hardware."
+  ],
+  "integrated_comparisons": 393216
+}

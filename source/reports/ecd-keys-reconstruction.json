@@ -1,0 +1,997 @@
+{
+  "scope": "All 43 original DealEcdKey exports. Each signature is unsigned selector plus signed byte position. 81 cached position loads match original LDRSB instructions with explicit base adjustments. Five other position fields are only written. Most handlers compare against the previous signed position, emit one directional key on change, then store the incoming byte.",
+  "evidence": "evidence/ecd-keys.asm",
+  "functions": [
+    {
+      "addr": "0x145c58",
+      "name": "CCanDfFg580::DealEcdKey",
+      "signed_loads": [
+        {
+          "instruction": "0x145c68",
+          "offset": "0xf2e",
+          "base_calculation": null
+        },
+        {
+          "instruction": "0x145c88",
+          "offset": "0xf2f",
+          "base_calculation": null
+        }
+      ],
+      "position_offsets": [
+        3886,
+        3887
+      ],
+      "positions_written_without_reading_previous": false
+    },
+    {
+      "addr": "0x167078",
+      "name": "CCanAlsvinV7Wc::DealEcdKey",
+      "signed_loads": [
+        {
+          "instruction": "0x16708a",
+          "offset": "0xf30",
+          "base_calculation": null
+        },
+        {
+          "instruction": "0x1670aa",
+          "offset": "0xf31",
+          "base_calculation": null
+        },
+        {
+          "instruction": "0x1670c8",
+          "offset": "0xf32",
+          "base_calculation": null
+        }
+      ],
+      "position_offsets": [
+        3888,
+        3889,
+        3890
+      ],
+      "positions_written_without_reading_previous": false
+    },
+    {
+      "addr": "0x16f5bc",
+      "name": "CCanVwWc::DealEcdKey",
+      "signed_loads": [
+        {
+          "instruction": "0x16f5de",
+          "offset": "0xf7a",
+          "base_calculation": null
+        },
+        {
+          "instruction": "0x16f5fe",
+          "offset": "0xf7b",
+          "base_calculation": null
+        },
+        {
+          "instruction": "0x16f61c",
+          "offset": "0xf7c",
+          "base_calculation": null
+        }
+      ],
+      "position_offsets": [
+        3962,
+        3963,
+        3964
+      ],
+      "positions_written_without_reading_previous": false
+    },
+    {
+      "addr": "0x16fd5c",
+      "name": "CCanToyotaWc::DealEcdKey",
+      "signed_loads": [
+        {
+          "instruction": "0x16fd6e",
+          "offset": "0x1333",
+          "base_calculation": {
+            "instruction": "0x16fd6a",
+            "base_offset": "0x1300"
+          }
+        },
+        {
+          "instruction": "0x16fd8e",
+          "offset": "0x1334",
+          "base_calculation": {
+            "instruction": "0x16fd8a",
+            "base_offset": "0x1300"
+          }
+        }
+      ],
+      "position_offsets": [
+        4915,
+        4916
+      ],
+      "positions_written_without_reading_previous": false
+    },
+    {
+      "addr": "0x174878",
+      "name": "CCanPsaWc::DealEcdKey",
+      "signed_loads": [
+        {
+          "instruction": "0x174890",
+          "offset": "0x1221",
+          "base_calculation": {
+            "instruction": "0x17488c",
+            "base_offset": "0x1200"
+          }
+        },
+        {
+          "instruction": "0x1748b0",
+          "offset": "0x1222",
+          "base_calculation": {
+            "instruction": "0x1748ac",
+            "base_offset": "0x1200"
+          }
+        },
+        {
+          "instruction": "0x1748ce",
+          "offset": "0x1223",
+          "base_calculation": {
+            "instruction": "0x1748ca",
+            "base_offset": "0x1200"
+          }
+        },
+        {
+          "instruction": "0x1748ec",
+          "offset": "0x1224",
+          "base_calculation": {
+            "instruction": "0x1748e8",
+            "base_offset": "0x1200"
+          }
+        },
+        {
+          "instruction": "0x17490a",
+          "offset": "0x1225",
+          "base_calculation": {
+            "instruction": "0x174906",
+            "base_offset": "0x1200"
+          }
+        }
+      ],
+      "position_offsets": [
+        4641,
+        4642,
+        4643,
+        4644,
+        4645
+      ],
+      "positions_written_without_reading_previous": false
+    },
+    {
+      "addr": "0x1771e0",
+      "name": "CCanNissanWc::DealEcdKey",
+      "signed_loads": [
+        {
+          "instruction": "0x177232",
+          "offset": "0x1168",
+          "base_calculation": {
+            "instruction": "0x17722e",
+            "base_offset": "0x1140"
+          }
+        }
+      ],
+      "position_offsets": [
+        4456
+      ],
+      "positions_written_without_reading_previous": false
+    },
+    {
+      "addr": "0x178908",
+      "name": "CCanGmWc::DealEcdKey",
+      "signed_loads": [],
+      "position_offsets": [
+        4765,
+        4766,
+        4767
+      ],
+      "positions_written_without_reading_previous": true
+    },
+    {
+      "addr": "0x17a718",
+      "name": "CCanHyundaiWc::DealEcdKey",
+      "signed_loads": [
+        {
+          "instruction": "0x17a728",
+          "offset": "0xfac",
+          "base_calculation": null
+        },
+        {
+          "instruction": "0x17a748",
+          "offset": "0xfad",
+          "base_calculation": null
+        }
+      ],
+      "position_offsets": [
+        4012,
+        4013
+      ],
+      "positions_written_without_reading_previous": false
+    },
+    {
+      "addr": "0x17b500",
+      "name": "CCanCCWc::DealEcdKey",
+      "signed_loads": [
+        {
+          "instruction": "0x17b50a",
+          "offset": "0xf8c",
+          "base_calculation": null
+        }
+      ],
+      "position_offsets": [
+        3980
+      ],
+      "positions_written_without_reading_previous": false
+    },
+    {
+      "addr": "0x17dca0",
+      "name": "CCanFordWc::DealEcdKey",
+      "signed_loads": [],
+      "position_offsets": [
+        6449,
+        6450
+      ],
+      "positions_written_without_reading_previous": true
+    },
+    {
+      "addr": "0x17f7c4",
+      "name": "CCanBJ20Wc::DealEcdKey",
+      "signed_loads": [
+        {
+          "instruction": "0x17f7ce",
+          "offset": "0xf21",
+          "base_calculation": null
+        }
+      ],
+      "position_offsets": [
+        3873
+      ],
+      "positions_written_without_reading_previous": false
+    },
+    {
+      "addr": "0x180d14",
+      "name": "CCanTrumpchiWc::DealEcdKey",
+      "signed_loads": [
+        {
+          "instruction": "0x180d26",
+          "offset": "0x1025",
+          "base_calculation": {
+            "instruction": "0x180d22",
+            "base_offset": "0x1000"
+          }
+        },
+        {
+          "instruction": "0x180d46",
+          "offset": "0x1026",
+          "base_calculation": {
+            "instruction": "0x180d42",
+            "base_offset": "0x1000"
+          }
+        }
+      ],
+      "position_offsets": [
+        4133,
+        4134
+      ],
+      "positions_written_without_reading_previous": false
+    },
+    {
+      "addr": "0x181854",
+      "name": "CCanChryslerWc::DealEcdKey",
+      "signed_loads": [
+        {
+          "instruction": "0x181866",
+          "offset": "0x1401",
+          "base_calculation": {
+            "instruction": "0x181862",
+            "base_offset": "0x1400"
+          }
+        },
+        {
+          "instruction": "0x181884",
+          "offset": "0x1402",
+          "base_calculation": {
+            "instruction": "0x181880",
+            "base_offset": "0x1400"
+          }
+        }
+      ],
+      "position_offsets": [
+        5121,
+        5122
+      ],
+      "positions_written_without_reading_previous": false
+    },
+    {
+      "addr": "0x1829a8",
+      "name": "CCanBmwX1Wc::DealEcdKey",
+      "signed_loads": [
+        {
+          "instruction": "0x1829ca",
+          "offset": "0xf51",
+          "base_calculation": null
+        },
+        {
+          "instruction": "0x1829ea",
+          "offset": "0xf52",
+          "base_calculation": null
+        },
+        {
+          "instruction": "0x182a08",
+          "offset": "0xf53",
+          "base_calculation": null
+        }
+      ],
+      "position_offsets": [
+        3921,
+        3922,
+        3923
+      ],
+      "positions_written_without_reading_previous": false
+    },
+    {
+      "addr": "0x1833b4",
+      "name": "CCanMzdWc::DealEcdKey",
+      "signed_loads": [
+        {
+          "instruction": "0x1833c6",
+          "offset": "0x133d",
+          "base_calculation": {
+            "instruction": "0x1833c2",
+            "base_offset": "0x1300"
+          }
+        },
+        {
+          "instruction": "0x1833e6",
+          "offset": "0x133e",
+          "base_calculation": {
+            "instruction": "0x1833e2",
+            "base_offset": "0x1300"
+          }
+        }
+      ],
+      "position_offsets": [
+        4925,
+        4926
+      ],
+      "positions_written_without_reading_previous": false
+    },
+    {
+      "addr": "0x184e64",
+      "name": "CCanVenuciaWc::DealEcdKey",
+      "signed_loads": [
+        {
+          "instruction": "0x184e6e",
+          "offset": "0xf20",
+          "base_calculation": null
+        }
+      ],
+      "position_offsets": [
+        3872
+      ],
+      "positions_written_without_reading_previous": false
+    },
+    {
+      "addr": "0x185934",
+      "name": "CCanCrownWc::DealEcdKey",
+      "signed_loads": [
+        {
+          "instruction": "0x185946",
+          "offset": "0x1017",
+          "base_calculation": {
+            "instruction": "0x185942",
+            "base_offset": "0x1000"
+          }
+        },
+        {
+          "instruction": "0x185964",
+          "offset": "0x1018",
+          "base_calculation": {
+            "instruction": "0x185960",
+            "base_offset": "0x1000"
+          }
+        }
+      ],
+      "position_offsets": [
+        4119,
+        4120
+      ],
+      "positions_written_without_reading_previous": false
+    },
+    {
+      "addr": "0x18663c",
+      "name": "CCanElysionWc::DealEcdKey",
+      "signed_loads": [
+        {
+          "instruction": "0x18664e",
+          "offset": "0x10b5",
+          "base_calculation": {
+            "instruction": "0x18664a",
+            "base_offset": "0x1080"
+          }
+        },
+        {
+          "instruction": "0x18666e",
+          "offset": "0x10b6",
+          "base_calculation": {
+            "instruction": "0x18666a",
+            "base_offset": "0x1080"
+          }
+        }
+      ],
+      "position_offsets": [
+        4277,
+        4278
+      ],
+      "positions_written_without_reading_previous": false
+    },
+    {
+      "addr": "0x187444",
+      "name": "CCanCcH6Wc::DealEcdKey",
+      "signed_loads": [
+        {
+          "instruction": "0x187456",
+          "offset": "0x1015",
+          "base_calculation": {
+            "instruction": "0x187452",
+            "base_offset": "0x1000"
+          }
+        },
+        {
+          "instruction": "0x187474",
+          "offset": "0x1016",
+          "base_calculation": {
+            "instruction": "0x187470",
+            "base_offset": "0x1000"
+          }
+        }
+      ],
+      "position_offsets": [
+        4117,
+        4118
+      ],
+      "positions_written_without_reading_previous": false
+    },
+    {
+      "addr": "0x188648",
+      "name": "CCanChryslerCompassWc::DealEcdKey",
+      "signed_loads": [
+        {
+          "instruction": "0x18865a",
+          "offset": "0x10e1",
+          "base_calculation": {
+            "instruction": "0x188656",
+            "base_offset": "0x10c0"
+          }
+        },
+        {
+          "instruction": "0x18867a",
+          "offset": "0x10e2",
+          "base_calculation": {
+            "instruction": "0x188676",
+            "base_offset": "0x10c0"
+          }
+        }
+      ],
+      "position_offsets": [
+        4321,
+        4322
+      ],
+      "positions_written_without_reading_previous": false
+    },
+    {
+      "addr": "0x189188",
+      "name": "CCanCcH2Wc::DealEcdKey",
+      "signed_loads": [
+        {
+          "instruction": "0x189192",
+          "offset": "0xf2d",
+          "base_calculation": null
+        }
+      ],
+      "position_offsets": [
+        3885
+      ],
+      "positions_written_without_reading_previous": false
+    },
+    {
+      "addr": "0x18a56c",
+      "name": "CCanSailRwMgWc::DealEcdKey",
+      "signed_loads": [
+        {
+          "instruction": "0x18a576",
+          "offset": "0xf79",
+          "base_calculation": null
+        }
+      ],
+      "position_offsets": [
+        3961
+      ],
+      "positions_written_without_reading_previous": false
+    },
+    {
+      "addr": "0x18b658",
+      "name": "CCanCheryWc::DealEcdKey",
+      "signed_loads": [
+        {
+          "instruction": "0x18b664",
+          "offset": "0x1027",
+          "base_calculation": {
+            "instruction": "0x18b660",
+            "base_offset": "0x1000"
+          }
+        }
+      ],
+      "position_offsets": [
+        4135
+      ],
+      "positions_written_without_reading_previous": false
+    },
+    {
+      "addr": "0x18c7d8",
+      "name": "CCanBaoJunWc::DealEcdKey",
+      "signed_loads": [
+        {
+          "instruction": "0x18c7ea",
+          "offset": "0x1108",
+          "base_calculation": {
+            "instruction": "0x18c7e6",
+            "base_offset": "0x1100"
+          }
+        },
+        {
+          "instruction": "0x18c808",
+          "offset": "0x1109",
+          "base_calculation": {
+            "instruction": "0x18c804",
+            "base_offset": "0x1100"
+          }
+        }
+      ],
+      "position_offsets": [
+        4360,
+        4361
+      ],
+      "positions_written_without_reading_previous": false
+    },
+    {
+      "addr": "0x18e400",
+      "name": "CCanX40Wc::DealEcdKey",
+      "signed_loads": [
+        {
+          "instruction": "0x18e410",
+          "offset": "0xf20",
+          "base_calculation": null
+        },
+        {
+          "instruction": "0x18e430",
+          "offset": "0xf21",
+          "base_calculation": null
+        }
+      ],
+      "position_offsets": [
+        3872,
+        3873
+      ],
+      "positions_written_without_reading_previous": false
+    },
+    {
+      "addr": "0x18e708",
+      "name": "CCanB502016Wc::DealEcdKey",
+      "signed_loads": [
+        {
+          "instruction": "0x18e718",
+          "offset": "0xf21",
+          "base_calculation": null
+        },
+        {
+          "instruction": "0x18e738",
+          "offset": "0xf22",
+          "base_calculation": null
+        }
+      ],
+      "position_offsets": [
+        3873,
+        3874
+      ],
+      "positions_written_without_reading_previous": false
+    },
+    {
+      "addr": "0x18ec74",
+      "name": "CCanX802017Wc::DealEcdKey",
+      "signed_loads": [
+        {
+          "instruction": "0x18ec84",
+          "offset": "0xf3d",
+          "base_calculation": null
+        },
+        {
+          "instruction": "0x18eca4",
+          "offset": "0xf3e",
+          "base_calculation": null
+        }
+      ],
+      "position_offsets": [
+        3901,
+        3902
+      ],
+      "positions_written_without_reading_previous": false
+    },
+    {
+      "addr": "0x18ffa4",
+      "name": "CCanFordMondeo2013Wc::DealEcdKey",
+      "signed_loads": [],
+      "position_offsets": [],
+      "positions_written_without_reading_previous": false
+    },
+    {
+      "addr": "0x19cb54",
+      "name": "CCanRenaultWc::DealEcdKey",
+      "signed_loads": [
+        {
+          "instruction": "0x19cb68",
+          "offset": "0x10cd",
+          "base_calculation": {
+            "instruction": "0x19cb64",
+            "base_offset": "0x10c0"
+          }
+        },
+        {
+          "instruction": "0x19cb86",
+          "offset": "0x10ce",
+          "base_calculation": {
+            "instruction": "0x19cb82",
+            "base_offset": "0x10c0"
+          }
+        },
+        {
+          "instruction": "0x19cba2",
+          "offset": "0x10cf",
+          "base_calculation": {
+            "instruction": "0x19cb9e",
+            "base_offset": "0x10c0"
+          }
+        }
+      ],
+      "position_offsets": [
+        4301,
+        4302,
+        4303
+      ],
+      "positions_written_without_reading_previous": false
+    },
+    {
+      "addr": "0x19e080",
+      "name": "CCanVenuciaM50fWc::DealEcdKey",
+      "signed_loads": [
+        {
+          "instruction": "0x19e090",
+          "offset": "0xf29",
+          "base_calculation": null
+        },
+        {
+          "instruction": "0x19e0b0",
+          "offset": "0xf2a",
+          "base_calculation": null
+        }
+      ],
+      "position_offsets": [
+        3881,
+        3882
+      ],
+      "positions_written_without_reading_previous": false
+    },
+    {
+      "addr": "0x1a2eb8",
+      "name": "CCanZHWc::DealEcdKey",
+      "signed_loads": [
+        {
+          "instruction": "0x1a2ec8",
+          "offset": "0xf61",
+          "base_calculation": null
+        },
+        {
+          "instruction": "0x1a2ee8",
+          "offset": "0xf62",
+          "base_calculation": null
+        }
+      ],
+      "position_offsets": [
+        3937,
+        3938
+      ],
+      "positions_written_without_reading_previous": false
+    },
+    {
+      "addr": "0x1a37c4",
+      "name": "CCanNissanRich6Wc::DealEcdKey",
+      "signed_loads": [
+        {
+          "instruction": "0x1a37d4",
+          "offset": "0xf7d",
+          "base_calculation": null
+        },
+        {
+          "instruction": "0x1a37f4",
+          "offset": "0xf7e",
+          "base_calculation": null
+        }
+      ],
+      "position_offsets": [
+        3965,
+        3966
+      ],
+      "positions_written_without_reading_previous": false
+    },
+    {
+      "addr": "0x1a7eec",
+      "name": "CCanMgZsWc::DealEcdKey",
+      "signed_loads": [
+        {
+          "instruction": "0x1a7efc",
+          "offset": "0xfb0",
+          "base_calculation": null
+        },
+        {
+          "instruction": "0x1a7f1c",
+          "offset": "0xfb1",
+          "base_calculation": null
+        }
+      ],
+      "position_offsets": [
+        4016,
+        4017
+      ],
+      "positions_written_without_reading_previous": false
+    },
+    {
+      "addr": "0x1ab798",
+      "name": "CCanDfJyX5Wc::DealEcdKey",
+      "signed_loads": [
+        {
+          "instruction": "0x1ab7a8",
+          "offset": "0xf51",
+          "base_calculation": null
+        },
+        {
+          "instruction": "0x1ab7c8",
+          "offset": "0xf52",
+          "base_calculation": null
+        }
+      ],
+      "position_offsets": [
+        3921,
+        3922
+      ],
+      "positions_written_without_reading_previous": false
+    },
+    {
+      "addr": "0x1b5844",
+      "name": "CCanTaTaWc::DealEcdKey",
+      "signed_loads": [
+        {
+          "instruction": "0x1b5854",
+          "offset": "0xf5d",
+          "base_calculation": null
+        },
+        {
+          "instruction": "0x1b5874",
+          "offset": "0xf5e",
+          "base_calculation": null
+        }
+      ],
+      "position_offsets": [
+        3933,
+        3934
+      ],
+      "positions_written_without_reading_previous": false
+    },
+    {
+      "addr": "0x1be2ec",
+      "name": "CCanGmExcelleWc::DealEcdKey",
+      "signed_loads": [
+        {
+          "instruction": "0x1be2fc",
+          "offset": "0xf23",
+          "base_calculation": null
+        },
+        {
+          "instruction": "0x1be31c",
+          "offset": "0xf24",
+          "base_calculation": null
+        }
+      ],
+      "position_offsets": [
+        3875,
+        3876
+      ],
+      "positions_written_without_reading_previous": false
+    },
+    {
+      "addr": "0x1c0838",
+      "name": "CCanCrownhWc::DealEcdKey",
+      "signed_loads": [
+        {
+          "instruction": "0x1c0848",
+          "offset": "0xf8f",
+          "base_calculation": null
+        },
+        {
+          "instruction": "0x1c0868",
+          "offset": "0xf90",
+          "base_calculation": null
+        }
+      ],
+      "position_offsets": [
+        3983,
+        3984
+      ],
+      "positions_written_without_reading_previous": false
+    },
+    {
+      "addr": "0x1c46b4",
+      "name": "CCanInfinitiWc::DealEcdKey",
+      "signed_loads": [
+        {
+          "instruction": "0x1c46c4",
+          "offset": "0xf6a",
+          "base_calculation": null
+        },
+        {
+          "instruction": "0x1c46e4",
+          "offset": "0xf6b",
+          "base_calculation": null
+        }
+      ],
+      "position_offsets": [
+        3946,
+        3947
+      ],
+      "positions_written_without_reading_previous": false
+    },
+    {
+      "addr": "0x1c67e8",
+      "name": "CCanSaicAllWc::DealEcdKey",
+      "signed_loads": [
+        {
+          "instruction": "0x1c67f4",
+          "offset": "0x1179",
+          "base_calculation": {
+            "instruction": "0x1c67f0",
+            "base_offset": "0x1140"
+          }
+        }
+      ],
+      "position_offsets": [
+        4473
+      ],
+      "positions_written_without_reading_previous": false
+    },
+    {
+      "addr": "0x1d50cc",
+      "name": "CCanUazWc::DealEcdKey",
+      "signed_loads": [
+        {
+          "instruction": "0x1d50dc",
+          "offset": "0xf35",
+          "base_calculation": null
+        },
+        {
+          "instruction": "0x1d50fc",
+          "offset": "0xf36",
+          "base_calculation": null
+        }
+      ],
+      "position_offsets": [
+        3893,
+        3894
+      ],
+      "positions_written_without_reading_previous": false
+    },
+    {
+      "addr": "0x1e4ce4",
+      "name": "CCanHondaAccord7Wc::DealEcdKey",
+      "signed_loads": [
+        {
+          "instruction": "0x1e4cf4",
+          "offset": "0xf21",
+          "base_calculation": null
+        },
+        {
+          "instruction": "0x1e4d14",
+          "offset": "0xf22",
+          "base_calculation": null
+        }
+      ],
+      "position_offsets": [
+        3873,
+        3874
+      ],
+      "positions_written_without_reading_previous": false
+    },
+    {
+      "addr": "0x1f4430",
+      "name": "CCanAudiWc::DealEcdKey",
+      "signed_loads": [
+        {
+          "instruction": "0x1f4452",
+          "offset": "0xf3c",
+          "base_calculation": null
+        },
+        {
+          "instruction": "0x1f4472",
+          "offset": "0xf3d",
+          "base_calculation": null
+        },
+        {
+          "instruction": "0x1f4490",
+          "offset": "0xf3e",
+          "base_calculation": null
+        }
+      ],
+      "position_offsets": [
+        3900,
+        3901,
+        3902
+      ],
+      "positions_written_without_reading_previous": false
+    },
+    {
+      "addr": "0x1f8930",
+      "name": "CCanKey5aa5Wc::DealEcdKey",
+      "signed_loads": [
+        {
+          "instruction": "0x1f8952",
+          "offset": "0xf20",
+          "base_calculation": null
+        },
+        {
+          "instruction": "0x1f8972",
+          "offset": "0xf21",
+          "base_calculation": null
+        },
+        {
+          "instruction": "0x1f8990",
+          "offset": "0xf22",
+          "base_calculation": null
+        }
+      ],
+      "position_offsets": [
+        3872,
+        3873,
+        3874
+      ],
+      "positions_written_without_reading_previous": false
+    }
+  ],
+  "exceptions": [
+    {
+      "addr": "0x1771e0",
+      "name": "CCanNissanWc::DealEcdKey",
+      "behavior": "Selectors 1..12 first emit a selector-specific key. Every selector, including unrecognized values, then compares the signed position at offset 0x1168 and may emit a volume key. The position load follows the first call; dependency mutations remain visible."
+    },
+    {
+      "addresses": [
+        "0x178908",
+        "0x17dca0"
+      ],
+      "behavior": "GM and Ford choose direction from the sign of the incoming value, without reading the previous position. They store the incoming byte after the call, including zero when no call was emitted."
+    },
+    {
+      "addr": "0x18ffa4",
+      "name": "CCanFordMondeo2013Wc::DealEcdKey",
+      "behavior": "No stored position. Selectors 1/2 choose volume/tuning, positive/negative input chooses direction, zero emits no key. Magnitude does not produce repeated calls."
+    },
+    {
+      "addresses": [
+        "0x16f5bc",
+        "0x1829a8",
+        "0x1f4430",
+        "0x1f8930"
+      ],
+      "behavior": "Selector zero clears all three encoder position bytes without emitting a key."
+    }
+  ],
+  "validation": "reports/arm-ecd-keys-differential.json",
+  "limitations": "The component comparison replaces HandleKeyDirect by an observable dependency double. It verifies exact ordered keys and object effects; this does not claim live device or end-to-end UI behavior."
+}

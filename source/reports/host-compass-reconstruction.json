@@ -1,0 +1,585 @@
+{
+  "functions": 67,
+  "state_regions": 12,
+  "state_bytes": 144,
+  "remainder_repair_functions": 9,
+  "storage_and_format_evidence": "reports/host-compass-storage-evidence.json",
+  "functions_detail": [
+    {
+      "addr": "0xca198",
+      "name": "CCanVolkswagen::SendCompass",
+      "corrections": [
+        "Recreate contiguous scratch storage using original offsets; initialize unused padding so partial-word updates do not read indeterminate bits. Payload bytes follow the original explicit stores.",
+        "Use int8_t for recovered signed-byte arithmetic/branches (LDRSB/SXTB); byte stores retain the same low eight bits."
+      ]
+    },
+    {
+      "addr": "0x11d454",
+      "name": "CCanGolfBase::SendHostInfo",
+      "corrections": [
+        "Recreate contiguous scratch storage using original offsets; initialize unused padding so partial-word updates do not read indeterminate bits. Payload bytes follow the original explicit stores.",
+        "Use int8_t for recovered signed-byte arithmetic/branches (LDRSB/SXTB); byte stores retain the same low eight bits."
+      ]
+    },
+    {
+      "addr": "0x11e1bc",
+      "name": "CCanGolfBase::SendCompass",
+      "corrections": [
+        "Discard an incoming saved caller register in scratch storage; defined payload bytes are overwritten before sending. Validate on original packet bytes.",
+        "Recreate contiguous scratch storage using original offsets; initialize unused padding so partial-word updates do not read indeterminate bits. Payload bytes follow the original explicit stores.",
+        "Use int8_t for recovered signed-byte arithmetic/branches (LDRSB/SXTB); byte stores retain the same low eight bits."
+      ]
+    },
+    {
+      "addr": "0x11fd98",
+      "name": "CCanToyota::SendCompass",
+      "corrections": [
+        "Discard an incoming saved caller register in scratch storage; defined payload bytes are overwritten before sending. Validate on original packet bytes.",
+        "Discard an incoming saved caller register in scratch storage; defined payload bytes are overwritten before sending. Validate on original packet bytes.",
+        "Recreate contiguous scratch storage using original offsets; initialize unused padding so partial-word updates do not read indeterminate bits. Payload bytes follow the original explicit stores."
+      ]
+    },
+    {
+      "addr": "0x122cac",
+      "name": "CCanNissan::SendCompass",
+      "corrections": [
+        "Discard an incoming saved caller register in scratch storage; defined payload bytes are overwritten before sending. Validate on original packet bytes.",
+        "Discard an incoming saved caller register in scratch storage; defined payload bytes are overwritten before sending. Validate on original packet bytes.",
+        "Recreate contiguous scratch storage using original offsets; initialize unused padding so partial-word updates do not read indeterminate bits. Payload bytes follow the original explicit stores.",
+        "Use int8_t for recovered signed-byte arithmetic/branches (LDRSB/SXTB); byte stores retain the same low eight bits."
+      ]
+    },
+    {
+      "addr": "0x1262da",
+      "name": "CCanAccord::SendHostInfo",
+      "corrections": []
+    },
+    {
+      "addr": "0x12d478",
+      "name": "CCanTrumpchi::SendCompass",
+      "corrections": []
+    },
+    {
+      "addr": "0x12e99c",
+      "name": "CCanMZD::SendHostInfo",
+      "corrections": [
+        "Restore the R1 remainder from the AEABI divmod call before its consumer.",
+        "Recreate contiguous scratch storage using original offsets; initialize unused padding so partial-word updates do not read indeterminate bits. Payload bytes follow the original explicit stores."
+      ],
+      "remainder_calls": [
+        {
+          "instruction": "0x12ea66",
+          "abi": "unsigned"
+        }
+      ]
+    },
+    {
+      "addr": "0x12ed6c",
+      "name": "CCanRzB70::SendHostInfo",
+      "corrections": [
+        "Restore the R1 remainder from the AEABI divmod call before its consumer.",
+        "Recreate contiguous scratch storage using original offsets; initialize unused padding so partial-word updates do not read indeterminate bits. Payload bytes follow the original explicit stores."
+      ],
+      "remainder_calls": [
+        {
+          "instruction": "0x12ee3c",
+          "abi": "unsigned"
+        }
+      ]
+    },
+    {
+      "addr": "0x133258",
+      "name": "CCanChryslerOther::SendCompass",
+      "corrections": [
+        "Discard an incoming saved caller register in scratch storage; defined payload bytes are overwritten before sending. Validate on original packet bytes.",
+        "Discard an incoming saved caller register in scratch storage; defined payload bytes are overwritten before sending. Validate on original packet bytes.",
+        "Recreate contiguous scratch storage using original offsets; initialize unused padding so partial-word updates do not read indeterminate bits. Payload bytes follow the original explicit stores."
+      ]
+    },
+    {
+      "addr": "0x13732c",
+      "name": "CCanChrOthRZ::SendCompass",
+      "corrections": [
+        "Discard an incoming saved caller register in scratch storage; defined payload bytes are overwritten before sending. Validate on original packet bytes.",
+        "Discard an incoming saved caller register in scratch storage; defined payload bytes are overwritten before sending. Validate on original packet bytes.",
+        "Recreate contiguous scratch storage using original offsets; initialize unused padding so partial-word updates do not read indeterminate bits. Payload bytes follow the original explicit stores."
+      ]
+    },
+    {
+      "addr": "0x14036c",
+      "name": "CCanSLOutLander::SendHostInfo",
+      "corrections": [
+        "Recreate contiguous scratch storage using original offsets; initialize unused padding so partial-word updates do not read indeterminate bits. Payload bytes follow the original explicit stores.",
+        "Use int8_t for recovered signed-byte arithmetic/branches (LDRSB/SXTB); byte stores retain the same low eight bits."
+      ]
+    },
+    {
+      "addr": "0x142d3c",
+      "name": "CCanZtDMx5::SendHostInfo",
+      "corrections": [
+        "Discard an incoming saved caller register in scratch storage; defined payload bytes are overwritten before sending. Validate on original packet bytes.",
+        "Discard an incoming saved caller register in scratch storage; defined payload bytes are overwritten before sending. Validate on original packet bytes.",
+        "Recreate contiguous scratch storage using original offsets; initialize unused padding so partial-word updates do not read indeterminate bits. Payload bytes follow the original explicit stores.",
+        "Use int8_t for recovered signed-byte arithmetic/branches (LDRSB/SXTB); byte stores retain the same low eight bits."
+      ]
+    },
+    {
+      "addr": "0x147ee0",
+      "name": "CCanB50_2016::SendHostInfo",
+      "corrections": [
+        "Recreate contiguous scratch storage using original offsets; initialize unused padding so partial-word updates do not read indeterminate bits. Payload bytes follow the original explicit stores."
+      ]
+    },
+    {
+      "addr": "0x154294",
+      "name": "CCanAccordXbs::SendHostInfo",
+      "corrections": []
+    },
+    {
+      "addr": "0x155298",
+      "name": "CCanBaicEC180::SendHostInfo",
+      "corrections": [
+        "Recreate contiguous scratch storage using original offsets; initialize unused padding so partial-word updates do not read indeterminate bits. Payload bytes follow the original explicit stores.",
+        "Use int8_t for recovered signed-byte arithmetic/branches (LDRSB/SXTB); byte stores retain the same low eight bits."
+      ]
+    },
+    {
+      "addr": "0x15617e",
+      "name": "CCanAccordLowXbs::SendHostInfo",
+      "corrections": []
+    },
+    {
+      "addr": "0x156e06",
+      "name": "CCanKrSeries::SendCompass",
+      "corrections": []
+    },
+    {
+      "addr": "0x15aa18",
+      "name": "CCanToyotaSpy::SendCompass",
+      "corrections": [
+        "Discard an incoming saved caller register in scratch storage; defined payload bytes are overwritten before sending. Validate on original packet bytes.",
+        "Discard an incoming saved caller register in scratch storage; defined payload bytes are overwritten before sending. Validate on original packet bytes.",
+        "Recreate contiguous scratch storage using original offsets; initialize unused padding so partial-word updates do not read indeterminate bits. Payload bytes follow the original explicit stores.",
+        "Use int8_t for recovered signed-byte arithmetic/branches (LDRSB/SXTB); byte stores retain the same low eight bits."
+      ]
+    },
+    {
+      "addr": "0x160314",
+      "name": "CCanGolfBaseXp::SendHostInfo",
+      "corrections": [
+        "Recreate contiguous scratch storage using original offsets; initialize unused padding so partial-word updates do not read indeterminate bits. Payload bytes follow the original explicit stores.",
+        "Use int8_t for recovered signed-byte arithmetic/branches (LDRSB/SXTB); byte stores retain the same low eight bits."
+      ]
+    },
+    {
+      "addr": "0x161620",
+      "name": "CCanMZD6_Xbs::SendHostInfo",
+      "corrections": [
+        "Restore the R1 remainder from the AEABI divmod call before its consumer.",
+        "Recreate contiguous scratch storage using original offsets; initialize unused padding so partial-word updates do not read indeterminate bits. Payload bytes follow the original explicit stores."
+      ],
+      "remainder_calls": [
+        {
+          "instruction": "0x1616e8",
+          "abi": "unsigned"
+        }
+      ]
+    },
+    {
+      "addr": "0x165750",
+      "name": "CCanToyotaRzc::SendCompass",
+      "corrections": [
+        "Discard an incoming saved caller register in scratch storage; defined payload bytes are overwritten before sending. Validate on original packet bytes.",
+        "Discard an incoming saved caller register in scratch storage; defined payload bytes are overwritten before sending. Validate on original packet bytes.",
+        "Recreate contiguous scratch storage using original offsets; initialize unused padding so partial-word updates do not read indeterminate bits. Payload bytes follow the original explicit stores."
+      ]
+    },
+    {
+      "addr": "0x167e48",
+      "name": "CCanQorosBnr::SendCompass",
+      "corrections": [
+        "Recreate contiguous scratch storage using original offsets; initialize unused padding so partial-word updates do not read indeterminate bits. Payload bytes follow the original explicit stores.",
+        "Use int8_t for recovered signed-byte arithmetic/branches (LDRSB/SXTB); byte stores retain the same low eight bits."
+      ]
+    },
+    {
+      "addr": "0x16e684",
+      "name": "CCanGolfWc::SendHostInfo",
+      "corrections": [
+        "Restore the R1 remainder from the AEABI divmod call before its consumer.",
+        "Recreate contiguous scratch storage using original offsets; initialize unused padding so partial-word updates do not read indeterminate bits. Payload bytes follow the original explicit stores."
+      ],
+      "remainder_calls": [
+        {
+          "instruction": "0x16e7a0",
+          "abi": "unsigned"
+        }
+      ]
+    },
+    {
+      "addr": "0x16f768",
+      "name": "CCanVwWc::SendHostInfo",
+      "corrections": [
+        "Recreate contiguous scratch storage using original offsets; initialize unused padding so partial-word updates do not read indeterminate bits. Payload bytes follow the original explicit stores."
+      ]
+    },
+    {
+      "addr": "0x172de0",
+      "name": "CCanFordRzc::SendCompass",
+      "corrections": []
+    },
+    {
+      "addr": "0x18128c",
+      "name": "CCanTrumpchiWc::SendCompass",
+      "corrections": [
+        "Discard an incoming saved caller register in scratch storage; defined payload bytes are overwritten before sending. Validate on original packet bytes.",
+        "Discard an incoming saved caller register in scratch storage; defined payload bytes are overwritten before sending. Validate on original packet bytes.",
+        "Recreate contiguous scratch storage using original offsets; initialize unused padding so partial-word updates do not read indeterminate bits. Payload bytes follow the original explicit stores.",
+        "Use int8_t for recovered signed-byte arithmetic/branches (LDRSB/SXTB); byte stores retain the same low eight bits."
+      ]
+    },
+    {
+      "addr": "0x182540",
+      "name": "CCanChryslerWc::SendCompass",
+      "corrections": [
+        "Discard an incoming saved caller register in scratch storage; defined payload bytes are overwritten before sending. Validate on original packet bytes.",
+        "Discard an incoming saved caller register in scratch storage; defined payload bytes are overwritten before sending. Validate on original packet bytes.",
+        "Recreate contiguous scratch storage using original offsets; initialize unused padding so partial-word updates do not read indeterminate bits. Payload bytes follow the original explicit stores."
+      ]
+    },
+    {
+      "addr": "0x1846f0",
+      "name": "CCanBenzWc::SendHostInfo",
+      "corrections": [
+        "Restore the frequency argument retained in R2 at the integer-formatting call; verified loads and call addresses are in host-compass-storage-evidence.json.",
+        "Recreate contiguous scratch storage using original offsets; initialize unused padding so partial-word updates do not read indeterminate bits. Payload bytes follow the original explicit stores."
+      ]
+    },
+    {
+      "addr": "0x1862d8",
+      "name": "CCanJeepWc::SendHostInfo",
+      "corrections": [
+        "Recreate contiguous scratch storage using original offsets; initialize unused padding so partial-word updates do not read indeterminate bits. Payload bytes follow the original explicit stores."
+      ]
+    },
+    {
+      "addr": "0x186bc0",
+      "name": "CCanHondaOldSysWc::SendHostInfo",
+      "corrections": [
+        "Resolve the two SP-derived formatting destinations relative to the text buffer, using ADD r0,SP immediates.",
+        "Restore the R1 remainder from the AEABI divmod call before its consumer.",
+        "Restore the frequency argument retained in R2 at the integer-formatting call; verified loads and call addresses are in host-compass-storage-evidence.json.",
+        "Recreate contiguous scratch storage using original offsets; initialize unused padding so partial-word updates do not read indeterminate bits. Payload bytes follow the original explicit stores."
+      ],
+      "remainder_calls": [
+        {
+          "instruction": "0x186c2c",
+          "abi": "signed"
+        }
+      ]
+    },
+    {
+      "addr": "0x188c74",
+      "name": "CCanChryslerCompassWc::SendCompass",
+      "corrections": [
+        "Discard an incoming saved caller register in scratch storage; defined payload bytes are overwritten before sending. Validate on original packet bytes.",
+        "Discard an incoming saved caller register in scratch storage; defined payload bytes are overwritten before sending. Validate on original packet bytes.",
+        "Recreate contiguous scratch storage using original offsets; initialize unused padding so partial-word updates do not read indeterminate bits. Payload bytes follow the original explicit stores."
+      ]
+    },
+    {
+      "addr": "0x18e130",
+      "name": "CCanX802013Wc::SendHostInfo",
+      "corrections": [
+        "Recreate contiguous scratch storage using original offsets; initialize unused padding so partial-word updates do not read indeterminate bits. Payload bytes follow the original explicit stores."
+      ]
+    },
+    {
+      "addr": "0x1927dc",
+      "name": "CCanProscheOd::SendHostInfo",
+      "corrections": [
+        "Recreate contiguous scratch storage using original offsets; initialize unused padding so partial-word updates do not read indeterminate bits. Payload bytes follow the original explicit stores.",
+        "Use int8_t for recovered signed-byte arithmetic/branches (LDRSB/SXTB); byte stores retain the same low eight bits."
+      ]
+    },
+    {
+      "addr": "0x192aec",
+      "name": "CCanProscheOd::SendCompass",
+      "corrections": []
+    },
+    {
+      "addr": "0x1997e4",
+      "name": "CCanGM_Rzc::SendHostInfo",
+      "corrections": [
+        "Restore the R1 remainder from the AEABI divmod call before its consumer.",
+        "Recreate contiguous scratch storage using original offsets; initialize unused padding so partial-word updates do not read indeterminate bits. Payload bytes follow the original explicit stores."
+      ],
+      "remainder_calls": [
+        {
+          "instruction": "0x19989e",
+          "abi": "unsigned"
+        }
+      ]
+    },
+    {
+      "addr": "0x19b174",
+      "name": "CCanBencRzc::SendHostInfo",
+      "corrections": [
+        "Recreate contiguous scratch storage using original offsets; initialize unused padding so partial-word updates do not read indeterminate bits. Payload bytes follow the original explicit stores.",
+        "Use int8_t for recovered signed-byte arithmetic/branches (LDRSB/SXTB); byte stores retain the same low eight bits."
+      ]
+    },
+    {
+      "addr": "0x19e388",
+      "name": "CCanVenuciaM50fWc::SendHostInfo",
+      "corrections": [
+        "Restore the frequency argument retained in R2 at the integer-formatting call; verified loads and call addresses are in host-compass-storage-evidence.json.",
+        "Recreate contiguous scratch storage using original offsets; initialize unused padding so partial-word updates do not read indeterminate bits. Payload bytes follow the original explicit stores."
+      ]
+    },
+    {
+      "addr": "0x19f176",
+      "name": "CCanPorsCheLz::SendCompass",
+      "corrections": []
+    },
+    {
+      "addr": "0x1a1ad8",
+      "name": "CCanCcHfDj::SendCompass",
+      "corrections": [
+        "Discard an incoming saved caller register in scratch storage; defined payload bytes are overwritten before sending. Validate on original packet bytes.",
+        "Discard an incoming saved caller register in scratch storage; defined payload bytes are overwritten before sending. Validate on original packet bytes.",
+        "Recreate contiguous scratch storage using original offsets; initialize unused padding so partial-word updates do not read indeterminate bits. Payload bytes follow the original explicit stores."
+      ]
+    },
+    {
+      "addr": "0x1a2b6c",
+      "name": "CCanLieBaoWc::SendHostInfo",
+      "corrections": [
+        "Recreate contiguous scratch storage using original offsets; initialize unused padding so partial-word updates do not read indeterminate bits. Payload bytes follow the original explicit stores."
+      ]
+    },
+    {
+      "addr": "0x1a4184",
+      "name": "CCanSeDx7Rzc::SendCompass",
+      "corrections": [
+        "Discard an incoming saved caller register in scratch storage; defined payload bytes are overwritten before sending. Validate on original packet bytes.",
+        "Discard an incoming saved caller register in scratch storage; defined payload bytes are overwritten before sending. Validate on original packet bytes.",
+        "Recreate contiguous scratch storage using original offsets; initialize unused padding so partial-word updates do not read indeterminate bits. Payload bytes follow the original explicit stores.",
+        "Use int8_t for recovered signed-byte arithmetic/branches (LDRSB/SXTB); byte stores retain the same low eight bits."
+      ]
+    },
+    {
+      "addr": "0x1a8e88",
+      "name": "CCanFlatRzc::SendCompass",
+      "corrections": [
+        "Saved R1 high half is outside the two-byte compass payload; initialize discarded bits only.",
+        "Recreate contiguous scratch storage using original offsets; initialize unused padding so partial-word updates do not read indeterminate bits. Payload bytes follow the original explicit stores."
+      ]
+    },
+    {
+      "addr": "0x1b2b04",
+      "name": "CCanAccord_Bnr::SendHostInfo",
+      "corrections": []
+    },
+    {
+      "addr": "0x1b885c",
+      "name": "CCanSubuarXp::SendCompass",
+      "corrections": [
+        "Discard an incoming saved caller register in scratch storage; defined payload bytes are overwritten before sending. Validate on original packet bytes.",
+        "Discard an incoming saved caller register in scratch storage; defined payload bytes are overwritten before sending. Validate on original packet bytes.",
+        "Recreate contiguous scratch storage using original offsets; initialize unused padding so partial-word updates do not read indeterminate bits. Payload bytes follow the original explicit stores."
+      ]
+    },
+    {
+      "addr": "0x1baacc",
+      "name": "CCanHondaDARzc::SendCompass",
+      "corrections": [
+        "Restore the two-byte 5A/direction packet alias; saved R1 high half is outside the transmitted extent.",
+        "Recreate contiguous scratch storage using original offsets; initialize unused padding so partial-word updates do not read indeterminate bits. Payload bytes follow the original explicit stores.",
+        "Use int8_t for recovered signed-byte arithmetic/branches (LDRSB/SXTB); byte stores retain the same low eight bits."
+      ]
+    },
+    {
+      "addr": "0x1bd91c",
+      "name": "CCanAudiRzc::SendHostInfo",
+      "corrections": [
+        "Recreate contiguous scratch storage using original offsets; initialize unused padding so partial-word updates do not read indeterminate bits. Payload bytes follow the original explicit stores.",
+        "Use int8_t for recovered signed-byte arithmetic/branches (LDRSB/SXTB); byte stores retain the same low eight bits."
+      ]
+    },
+    {
+      "addr": "0x1c1e78",
+      "name": "CCanMitSubishiOutLanderWc::SendHostInfo",
+      "corrections": [
+        "Restore the frequency argument retained in R2 at the integer-formatting call; verified loads and call addresses are in host-compass-storage-evidence.json.",
+        "Recreate contiguous scratch storage using original offsets; initialize unused padding so partial-word updates do not read indeterminate bits. Payload bytes follow the original explicit stores."
+      ]
+    },
+    {
+      "addr": "0x1c415a",
+      "name": "CCanBmwRzc::SendHostInfo",
+      "corrections": [
+        "Use int8_t for recovered signed-byte arithmetic/branches (LDRSB/SXTB); byte stores retain the same low eight bits."
+      ]
+    },
+    {
+      "addr": "0x1c56b8",
+      "name": "CCanSubuarRzc::SendHostInfo",
+      "corrections": [
+        "Recreate contiguous scratch storage using original offsets; initialize unused padding so partial-word updates do not read indeterminate bits. Payload bytes follow the original explicit stores.",
+        "Use int8_t for recovered signed-byte arithmetic/branches (LDRSB/SXTB); byte stores retain the same low eight bits."
+      ]
+    },
+    {
+      "addr": "0x1c5a9c",
+      "name": "CCanSubuarRzc::SendCompass",
+      "corrections": [
+        "Discard an incoming saved caller register in scratch storage; defined payload bytes are overwritten before sending. Validate on original packet bytes.",
+        "Discard an incoming saved caller register in scratch storage; defined payload bytes are overwritten before sending. Validate on original packet bytes.",
+        "Recreate contiguous scratch storage using original offsets; initialize unused padding so partial-word updates do not read indeterminate bits. Payload bytes follow the original explicit stores."
+      ]
+    },
+    {
+      "addr": "0x1c95e0",
+      "name": "CCanFordXc::SendCompass",
+      "corrections": []
+    },
+    {
+      "addr": "0x1cc3e8",
+      "name": "CCanOpelWc::SendHostInfo",
+      "corrections": [
+        "Restore the R1 remainder from the AEABI divmod call before its consumer.",
+        "Recreate contiguous scratch storage using original offsets; initialize unused padding so partial-word updates do not read indeterminate bits. Payload bytes follow the original explicit stores."
+      ],
+      "remainder_calls": [
+        {
+          "instruction": "0x1cc48c",
+          "abi": "unsigned"
+        }
+      ]
+    },
+    {
+      "addr": "0x1d24fe",
+      "name": "CCanFreemontXc::SendCompass",
+      "corrections": []
+    },
+    {
+      "addr": "0x1d3d90",
+      "name": "CCanToyotaXc::SendCompass",
+      "corrections": [
+        "Discard an incoming saved caller register in scratch storage; defined payload bytes are overwritten before sending. Validate on original packet bytes.",
+        "Discard an incoming saved caller register in scratch storage; defined payload bytes are overwritten before sending. Validate on original packet bytes.",
+        "Recreate contiguous scratch storage using original offsets; initialize unused padding so partial-word updates do not read indeterminate bits. Payload bytes follow the original explicit stores."
+      ]
+    },
+    {
+      "addr": "0x1d9ae0",
+      "name": "CCanToyotaRdw::SendCompass",
+      "corrections": [
+        "Discard an incoming saved caller register in scratch storage; defined payload bytes are overwritten before sending. Validate on original packet bytes.",
+        "Discard an incoming saved caller register in scratch storage; defined payload bytes are overwritten before sending. Validate on original packet bytes.",
+        "Recreate contiguous scratch storage using original offsets; initialize unused padding so partial-word updates do not read indeterminate bits. Payload bytes follow the original explicit stores."
+      ]
+    },
+    {
+      "addr": "0x1df0f4",
+      "name": "CCanAudiXp::SendHostInfo",
+      "corrections": [
+        "Recreate contiguous scratch storage using original offsets; initialize unused padding so partial-word updates do not read indeterminate bits. Payload bytes follow the original explicit stores.",
+        "Use int8_t for recovered signed-byte arithmetic/branches (LDRSB/SXTB); byte stores retain the same low eight bits."
+      ]
+    },
+    {
+      "addr": "0x1df400",
+      "name": "CCanFordRp3Xp::SendHostInfo",
+      "corrections": [
+        "Restore the R1 remainder from the AEABI divmod call before its consumer.",
+        "Recreate contiguous scratch storage using original offsets; initialize unused padding so partial-word updates do not read indeterminate bits. Payload bytes follow the original explicit stores.",
+        "Use int8_t for recovered signed-byte arithmetic/branches (LDRSB/SXTB); byte stores retain the same low eight bits."
+      ],
+      "remainder_calls": [
+        {
+          "instruction": "0x1df536",
+          "abi": "signed"
+        }
+      ]
+    },
+    {
+      "addr": "0x1dff04",
+      "name": "CCanFordRp3Xp::SendCompass",
+      "corrections": [
+        "Saved R1 high half is outside the two-byte compass payload; initialize discarded bits only.",
+        "Recreate contiguous scratch storage using original offsets; initialize unused padding so partial-word updates do not read indeterminate bits. Payload bytes follow the original explicit stores."
+      ]
+    },
+    {
+      "addr": "0x1e17a0",
+      "name": "CCanSubaruForesterXbs::SendHostInfo",
+      "corrections": [
+        "Recreate contiguous scratch storage using original offsets; initialize unused padding so partial-word updates do not read indeterminate bits. Payload bytes follow the original explicit stores.",
+        "Use int8_t for recovered signed-byte arithmetic/branches (LDRSB/SXTB); byte stores retain the same low eight bits."
+      ]
+    },
+    {
+      "addr": "0x1e3896",
+      "name": "CCanMaserati13_19Lz::SendCompass",
+      "corrections": []
+    },
+    {
+      "addr": "0x1e744c",
+      "name": "CCanBaicEleOd::SendHostInfo",
+      "corrections": [
+        "Recreate contiguous scratch storage using original offsets; initialize unused padding so partial-word updates do not read indeterminate bits. Payload bytes follow the original explicit stores.",
+        "Use int8_t for recovered signed-byte arithmetic/branches (LDRSB/SXTB); byte stores retain the same low eight bits."
+      ]
+    },
+    {
+      "addr": "0x1e82a6",
+      "name": "CCanLincolnOd::SendCompass",
+      "corrections": []
+    },
+    {
+      "addr": "0x1e8598",
+      "name": "CCanOpelOldXp::SendHostInfo",
+      "corrections": [
+        "Restore the R1 remainder from the AEABI divmod call before its consumer.",
+        "Recreate contiguous scratch storage using original offsets; initialize unused padding so partial-word updates do not read indeterminate bits. Payload bytes follow the original explicit stores."
+      ],
+      "remainder_calls": [
+        {
+          "instruction": "0x1e86ae",
+          "abi": "unsigned"
+        }
+      ]
+    },
+    {
+      "addr": "0x1e98b8",
+      "name": "CCanPorscheMrw::SendCompass",
+      "corrections": [
+        "Saved R1 high half is outside the two-byte compass payload; initialize discarded bits only.",
+        "Recreate contiguous scratch storage using original offsets; initialize unused padding so partial-word updates do not read indeterminate bits. Payload bytes follow the original explicit stores."
+      ]
+    },
+    {
+      "addr": "0x1eca0c",
+      "name": "CCanFordMustangLz::SendCompass",
+      "corrections": []
+    },
+    {
+      "addr": "0x1f2d20",
+      "name": "CCanToyotaTs::SendCompass",
+      "corrections": [
+        "Discard an incoming saved caller register in scratch storage; defined payload bytes are overwritten before sending. Validate on original packet bytes.",
+        "Discard an incoming saved caller register in scratch storage; defined payload bytes are overwritten before sending. Validate on original packet bytes.",
+        "Recreate contiguous scratch storage using original offsets; initialize unused padding so partial-word updates do not read indeterminate bits. Payload bytes follow the original explicit stores."
+      ]
+    }
+  ],
+  "verification": "19,759,104 component comparisons pass with current source/header/fixture/manifest hashes; see reports/arm-host-compass-differential.json.",
+  "test_limits": [
+    "Radio band inputs cover 0..5 and Bluetooth states cover 0..4, corresponding to recovered text tables.",
+    "Text buffers remain within original capacities. The formatter boundary records integer, string and double arguments; the fixture is not an independent test of Android libc formatting.",
+    "Acquisition helpers and other profile methods are recording doubles. Sleep executes its actual reconstructed source.",
+    "GetYw2 high-nibble behavior is preserved from the original conditional instructions, but the component fixture supplies only 0 and 1 to this getter."
+  ]
+}

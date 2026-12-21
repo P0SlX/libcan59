@@ -1,0 +1,307 @@
+[
+  {
+    "decoder": "0x15f416",
+    "getter": "GolfGetTime",
+    "selectors": [],
+    "cache": "0x25ae90"
+  },
+  {
+    "decoder": "0x15f510",
+    "getter": "GolfGetLang",
+    "selectors": [
+      0
+    ],
+    "cache": "0x25ae90"
+  },
+  {
+    "decoder": "0x15f510",
+    "getter": "GolfGetEscSys",
+    "selectors": [
+      16
+    ],
+    "cache": "0x25ae90"
+  },
+  {
+    "decoder": "0x15f510",
+    "getter": "GolfGetTyres",
+    "selectors": [
+      32
+    ],
+    "cache": "0x25ae90"
+  },
+  {
+    "decoder": "0x15f510",
+    "getter": "GolfGetDriverAss",
+    "selectors": [
+      48,
+      49
+    ],
+    "cache": "0x25ae90"
+  },
+  {
+    "decoder": "0x15f510",
+    "getter": "GolfGetParkMan",
+    "selectors": [
+      64
+    ],
+    "cache": "0x25ae90"
+  },
+  {
+    "decoder": "0x15f510",
+    "getter": "GolfGetLight",
+    "selectors": [
+      80,
+      81
+    ],
+    "cache": "0x25ae90"
+  },
+  {
+    "decoder": "0x15f510",
+    "getter": "GolfGetMirrorWiper",
+    "selectors": [
+      96
+    ],
+    "cache": "0x25ae90"
+  },
+  {
+    "decoder": "0x15f510",
+    "getter": "GolfGetOpenClose",
+    "selectors": [
+      112
+    ],
+    "cache": "0x25ae90"
+  },
+  {
+    "decoder": "0x15f510",
+    "getter": "GolfGetMFD",
+    "selectors": [
+      128
+    ],
+    "cache": "0x25ae90"
+  },
+  {
+    "decoder": "0x15f510",
+    "getter": "GolfGetUnits",
+    "selectors": [
+      144
+    ],
+    "cache": "0x25ae90"
+  },
+  {
+    "decoder": "0x15f510",
+    "getter": "GolfGetSeatDriveProfile",
+    "selectors": [
+      160
+    ],
+    "cache": "0x25ae90"
+  },
+  {
+    "decoder": "0x15f9dc",
+    "getter": "GolfGetAdtEsc",
+    "selectors": [
+      16
+    ],
+    "cache": "0x25ae90"
+  },
+  {
+    "decoder": "0x15f9dc",
+    "getter": "GolfGetAdtTyres",
+    "selectors": [
+      32
+    ],
+    "cache": "0x25ae90"
+  },
+  {
+    "decoder": "0x15f9dc",
+    "getter": "GolfGetAdtDriverAssist",
+    "selectors": [
+      48,
+      49
+    ],
+    "cache": "0x25ae90"
+  },
+  {
+    "decoder": "0x15f9dc",
+    "getter": "GolfGetAdtPM",
+    "selectors": [
+      64
+    ],
+    "cache": "0x25ae90"
+  },
+  {
+    "decoder": "0x15f9dc",
+    "getter": "GolfGetAdtLight",
+    "selectors": [
+      80,
+      81
+    ],
+    "cache": "0x25ae90"
+  },
+  {
+    "decoder": "0x15f9dc",
+    "getter": "GolfGetAdtMW",
+    "selectors": [
+      96
+    ],
+    "cache": "0x25ae90"
+  },
+  {
+    "decoder": "0x15f9dc",
+    "getter": "GolfGetAdtOC",
+    "selectors": [
+      112
+    ],
+    "cache": "0x25ae90"
+  },
+  {
+    "decoder": "0x15f9dc",
+    "getter": "GolfGetAdtMFD",
+    "selectors": [
+      128
+    ],
+    "cache": "0x25ae90"
+  },
+  {
+    "decoder": "0x15f9dc",
+    "getter": "GolfGetAdtUntis",
+    "selectors": [
+      144
+    ],
+    "cache": "0x25ae90"
+  },
+  {
+    "decoder": "0x15fcba",
+    "getter": "GolfGetDrivingRange",
+    "selectors": [
+      16
+    ],
+    "cache": "0x25ae90"
+  },
+  {
+    "decoder": "0x15fcba",
+    "getter": "GolfGetDrivingSinSatrt",
+    "selectors": [
+      32,
+      48,
+      64,
+      80
+    ],
+    "cache": "0x25ae90"
+  },
+  {
+    "decoder": "0x15fcba",
+    "getter": "GolfGetDrivingSinRefu",
+    "selectors": [
+      33,
+      49,
+      65,
+      81
+    ],
+    "cache": "0x25ae90"
+  },
+  {
+    "decoder": "0x15fcba",
+    "getter": "GolfGetDrivingLongTerm",
+    "selectors": [
+      34,
+      50,
+      66,
+      82
+    ],
+    "cache": "0x25ae90"
+  },
+  {
+    "decoder": "0x15fcba",
+    "getter": "GolfGetDrivingConvConsumers",
+    "selectors": [
+      96
+    ],
+    "cache": "0x25ae90"
+  },
+  {
+    "decoder": "0x15fe4e",
+    "getter": "GolfGetCarTip",
+    "selectors": [],
+    "cache": "0x25ae90"
+  },
+  {
+    "decoder": "0x15fea6",
+    "getter": "GolfGetReports",
+    "selectors": [],
+    "cache": "0x25ae90"
+  },
+  {
+    "decoder": "0x15fefa",
+    "getter": "GolfGetConvConsumersInfo",
+    "selectors": [],
+    "cache": "0x25ae90"
+  },
+  {
+    "decoder": "0x15ff3c",
+    "getter": "GolfGetService",
+    "selectors": [
+      0,
+      16,
+      17,
+      32,
+      33
+    ],
+    "cache": "0x25ae90"
+  },
+  {
+    "decoder": "0x15f510",
+    "getter": "GolfGetGolfAirConditionSettings",
+    "selectors": [
+      192
+    ],
+    "cache": "0x25ae90"
+  },
+  {
+    "decoder": "0x15f510",
+    "getter": "MagotenGetBackgroundlight",
+    "selectors": [
+      82
+    ],
+    "cache": "0x25ae90"
+  },
+  {
+    "decoder": "0x15f510",
+    "getter": "MagotenGetSeat",
+    "selectors": [
+      176
+    ],
+    "cache": "0x25ae90"
+  },
+  {
+    "decoder": "0x15f510",
+    "getter": "MagotenGetRvsCameraMode",
+    "selectors": [
+      208
+    ],
+    "cache": "0x25ae90"
+  },
+  {
+    "decoder": "0x11c0a8",
+    "getter": "MagotenGetBackgroundlight",
+    "selectors": [
+      82
+    ],
+    "cache": "0x25ae8c"
+  },
+  {
+    "decoder": "0x11c0a8",
+    "getter": "MagotenGetSeat",
+    "selectors": [
+      176
+    ],
+    "cache": "0x25ae8c"
+  },
+  {
+    "decoder": "0x11c0a8",
+    "getter": "MagotenGetRvsCameraMode",
+    "selectors": [
+      64
+    ],
+    "cache": "0x25ae8c"
+  }
+]

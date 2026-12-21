@@ -1,0 +1,107 @@
+{
+  "new_native_functions": 4,
+  "new_jni_getters": 2,
+  "new_jni_commands": 2,
+  "resulting_class_coverage": {
+    "class": "CCanFordXc",
+    "addresses": 41,
+    "symbols": 43,
+    "jni_exports": 20,
+    "pending_after_registration": 0
+  },
+  "factory": {
+    "type": 322,
+    "allocation_bytes": 4364,
+    "constructor": "0x1c8a3c",
+    "cache": "0x25b248"
+  },
+  "lincoln_fallback": {
+    "type": 391,
+    "allocation_bytes": 4240,
+    "cache": "0x25b31c"
+  },
+  "shared_state": {
+    "source": "can59::abi::fordXcUiState[3]",
+    "original_addresses": [
+      "0x25c000",
+      "0x25c004",
+      "0x25c008"
+    ],
+    "width_bits": 32,
+    "purpose": [
+      "Last chair UiSta",
+      "Last parking Ts",
+      "Last source Mode"
+    ],
+    "contract": "Values are shared across instances and updated before GotoWin. Chair nonzero changed state calls0xd9; parking any changed state calls0x43; source changed state1/2 calls0xd1."
+  },
+  "native_contracts": [
+    {
+      "address": "0x1c911a",
+      "name": "DealRadioMen",
+      "minimum_packet_bytes": 13,
+      "record_offset": "0xf50",
+      "record_size": 136,
+      "behavior": "Set Update/Once and Disp=(byte0>>7), Men=byte0&7. Read signed bandword0xf48 once. Store six big-endian16-bit packet pairs as32-bit values at Am1(0xfa8) forband1, Am2(0xfc0) forband2, Fm1(0xf60) forband3, Fm2(0xf78) forband4, otherwiseFmAst(0xf90). Unselected banks retained."
+    },
+    {
+      "address": "0x1c9320",
+      "name": "DealChairInfo",
+      "minimum_packet_bytes": 10,
+      "record_offset": "0xffc",
+      "record_size": 68,
+      "behavior": "Header high-bit groups, six level bytes expanded to32-bit, byte7/8fields extracted atbits6..7,2..3,0..1, UiSta=byte9&7. Ui snapshot stored before optional0xd9 callback."
+    },
+    {
+      "address": "0x1c93a8",
+      "name": "DealActivePark",
+      "minimum_packet_bytes": 2,
+      "record_offset": "0x1040",
+      "record_size": 16,
+      "behavior": "Flags set then packet0/1 expanded toMode/Ts. Compare and update shared Ts, GotoWin0x43 on any change."
+    },
+    {
+      "address": "0x1c93d4",
+      "name": "DealModeInfo",
+      "minimum_packet_bytes": 1,
+      "record_offset": "0x1050",
+      "record_size": 12,
+      "behavior": "Mode=byte0&7, flags set. Snapshot compare/update and callback0xd1 for changed1/2. Reload object Mode after callback;0->SetCans(0x28,0),2->SetCans(0x28,3),1->SetCans(0x28,2 if signed band<=2 else1); other mode values return."
+    }
+  ],
+  "getters": {
+    "chair": "11scalar fields plus six-word Lev array; InitDataClass return ignored; captured cache object retained across callbacks; clear0xffc after fields.",
+    "park": "Update,UpdateOnce,Mode,Ts then clear0x1040; captured cache retained and InitDataClass return ignored."
+  },
+  "commands": {
+    "AmpCmd": "Seven independent Java int lowbytes form initialized7-byte cmd0x93 packet.",
+    "MimaCmd": "Six independent Java int lowbytes form initialized6-byte cmd0xc1 packet.",
+    "routing": "Prefer FordXc cache; fallbackLincoln only if FordXc absent; both absent no-op. Actual native routines emit through vtable0x2c.",
+    "correction": "Typed Kuna aliases arg2 with the caller stack slot reused for arg3; ARM saves original arg2 in r12/r7 before shifting the remaining bytes into outgoing stack slots."
+  },
+  "tests": [
+    "tools/test_ford_xc_profile_arm.py",
+    "tools/test_ford_xc_getters_arm.py",
+    "tools/test_ford_xc_commands_integrated_arm.py",
+    "tools/test_ford_xc_profile_integrated_arm.py"
+  ],
+  "manifests": [
+    "ford-xc-profile.json",
+    "ford-xc-getters.json",
+    "ford-xc-commands.json"
+  ],
+  "build_dependencies": {
+    "ford_xc_profile": [
+      "CCan::GotoWin(int)",
+      "SetCans(unsigned char,unsigned char)"
+    ],
+    "ford_xc_getters": [
+      "jni_getters"
+    ],
+    "ford_xc_commands": [
+      "jni_getters",
+      "native_commands"
+    ]
+  },
+  "bounds": "All tested inputs and callback mutations remain in initialized bounded buffers, including optional packet/state overlap. The largest decoder accesses13packet bytes; object writes remain below0x105c. No uninitialized wire bytes or out-of-bounds behavior required for these functions. No hardware tested."
+}

@@ -1,0 +1,51 @@
+{
+  "new_functions": 2,
+  "source": "abi/old_fiesta_remaining.cpp",
+  "header": "include/can59/abi/OldFiestaRemaining.hpp",
+  "coverage_after_registration": {
+    "native_addresses": 19,
+    "native_symbols": 21,
+    "jni_exports": 4,
+    "pending_native": [],
+    "pending_jni": []
+  },
+  "factory": {
+    "type": 53,
+    "allocation_bytes": 4012,
+    "cache": "0x25af14",
+    "constructor": "0x13e254"
+  },
+  "text_getter": {
+    "address": "0xdb47c",
+    "signature": "(ILcom/lgb/canmodule/CanDataInfo$FiestaInfo;)I",
+    "count_offset": "0xf24",
+    "pointer_table_offset": "0xf28",
+    "record_storage": "Constructor/DealCarInfo clear0x78bytes from0xf20, including28pointer slots. Decoder records at most24 recognized messages.",
+    "bounds": "Original signed conditions are index>=0 and index<=count; preserve inclusive equality. Count within0..24 with matching initialized pointer storage is the production domain. Malformed positive counts granting access beyond allocated pointer storage are not exercised.",
+    "missing_behavior": "Missing cached object, rejected index or null selected text returns0 without handler calls.",
+    "present_behavior": "Capture text pointer before InitDataClass(FiestaInfo), ignore its return, compute strlen after that callback, SetByteArrayField(szInfo,32,capturedText,length), return1. No update flag cleared.",
+    "text_domain": "Selected pointers must reference readable NUL-terminated strings. Tests use initialized0..63-byte strings, including bytes above127, and bounded callback shortening. Capacity32 and supplied length remain separate, as in the original."
+  },
+  "host_status": {
+    "address": "0x13e2b4",
+    "symbol": "_ZN13CCanOldFiesta11SendHostStaEi",
+    "signature": "void(this,int)",
+    "previous_status_offset": "0xfa8",
+    "retry_offset": "0xfa9",
+    "computation": "Bit7 set exactly when hostState==0 and UI mode!=0x11. UI mode is never queried for a nonzero hostState. Bit6 set when disc state==2; disc queried every call.",
+    "retry": "After external queries, compare computed status to previous byte. On change, save status and reset retry0. If retry<3, increment before invoking vtable0x30 with cmd0x82 and statusByte. Otherwise return.",
+    "callback_order": "Status/retry fields and vtable are read after UI/disc queries. Transmission observes saved status and already-incremented retry. Later calls observe callback changes."
+  },
+  "persistence_context": "Existing fiesta_persistence.cpp contains its own explicit canonicalization of reserved disk byte and short-read handling. These two remaining methods perform no filesystem operations and do not change those policies.",
+  "dependencies": [
+    "jni_getters: nativeCache and dataHandler",
+    "Can_GetUIMode from media_bridge",
+    "Can_GetDiscSta from ui_bridge",
+    "strlen from C library"
+  ],
+  "tests": [
+    "tools/test_old_fiesta_remaining_arm.py"
+  ],
+  "validation": "arm-old-fiesta-remaining-differential.json",
+  "limitations": "No Android VM, physical vehicle or filesystem tested. No invalid/non-terminated pointers, uninitialized text or out-of-bounds behavior reproduced."
+}

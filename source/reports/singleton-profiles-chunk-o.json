@@ -1,0 +1,370 @@
+[
+  {
+    "addr": "0xd3cb0",
+    "name": "AccordGetAdtData",
+    "symbols": [
+      "AccordGetAdtData"
+    ],
+    "types": [
+      "u32",
+      "u32",
+      "u32",
+      "u32"
+    ],
+    "return": "void",
+    "source": "abi/singleton_profiles_chunk_o.cpp"
+  },
+  {
+    "addr": "0xd4268",
+    "name": "AccordGetCamMode",
+    "symbols": [
+      "AccordGetCamMode"
+    ],
+    "types": [
+      "u32",
+      "u32",
+      "u32",
+      "u32"
+    ],
+    "return": "void",
+    "source": "abi/singleton_profiles_chunk_o.cpp"
+  },
+  {
+    "addr": "0xd42ec",
+    "name": "AccordGetScrSta",
+    "symbols": [
+      "AccordGetScrSta"
+    ],
+    "types": [
+      "u32",
+      "u32",
+      "u32",
+      "u32"
+    ],
+    "return": "void",
+    "source": "abi/singleton_profiles_chunk_o.cpp"
+  },
+  {
+    "addr": "0xf18c4",
+    "name": "CcWcGetCarSet2",
+    "symbols": [
+      "CcWcGetCarSet2"
+    ],
+    "types": [
+      "u32",
+      "u32",
+      "u8",
+      "u8",
+      "u8",
+      "u32"
+    ],
+    "return": "void",
+    "source": "abi/singleton_profiles_chunk_o.cpp"
+  },
+  {
+    "addr": "0xf1ba8",
+    "name": "HondaWcGetCameraSta",
+    "symbols": [
+      "HondaWcGetCameraSta"
+    ],
+    "types": [
+      "u32",
+      "u32",
+      "u32",
+      "u32"
+    ],
+    "return": "void",
+    "source": "abi/singleton_profiles_chunk_o.cpp"
+  },
+  {
+    "addr": "0xf1d14",
+    "name": "HondaWcGetLightSet",
+    "symbols": [
+      "HondaWcGetLightSet"
+    ],
+    "types": [
+      "u32",
+      "u32",
+      "u32",
+      "u32"
+    ],
+    "return": "void",
+    "source": "abi/singleton_profiles_chunk_o.cpp"
+  },
+  {
+    "addr": "0xf1e74",
+    "name": "HondaWcGetDoorSet",
+    "symbols": [
+      "HondaWcGetDoorSet"
+    ],
+    "types": [
+      "u32",
+      "u32",
+      "u32",
+      "u32"
+    ],
+    "return": "void",
+    "source": "abi/singleton_profiles_chunk_o.cpp"
+  },
+  {
+    "addr": "0xf213c",
+    "name": "HondaWcGetTftSta",
+    "symbols": [
+      "HondaWcGetTftSta"
+    ],
+    "types": [
+      "u32",
+      "u32",
+      "u32",
+      "u32"
+    ],
+    "return": "void",
+    "source": "abi/singleton_profiles_chunk_o.cpp"
+  },
+  {
+    "addr": "0xf2328",
+    "name": "HondaWcGetDdwm",
+    "symbols": [
+      "HondaWcGetDdwm"
+    ],
+    "types": [
+      "u32",
+      "u32",
+      "u32",
+      "u32"
+    ],
+    "return": "void",
+    "source": "abi/singleton_profiles_chunk_o.cpp"
+  },
+  {
+    "addr": "0xdbd30",
+    "name": "OutLanderGetAMPSet",
+    "symbols": [
+      "OutLanderGetAMPSet"
+    ],
+    "types": [
+      "u32",
+      "u32",
+      "u32",
+      "u32"
+    ],
+    "return": "void",
+    "source": "abi/singleton_profiles_chunk_o.cpp"
+  },
+  {
+    "addr": "0xdbe74",
+    "name": "OutLanderGetCaret",
+    "symbols": [
+      "OutLanderGetCaret"
+    ],
+    "types": [
+      "u32",
+      "u32",
+      "u32",
+      "u32"
+    ],
+    "return": "void",
+    "source": "abi/singleton_profiles_chunk_o.cpp"
+  },
+  {
+    "addr": "0xdc12c",
+    "name": "AiRuizeGetCarSet",
+    "symbols": [
+      "AiRuizeGetCarSet"
+    ],
+    "types": [
+      "u32",
+      "u32",
+      "u32"
+    ],
+    "return": "void",
+    "source": "abi/singleton_profiles_chunk_o.cpp"
+  },
+  {
+    "addr": "0xdd0d0",
+    "name": "FlatDobloGetCarSet",
+    "symbols": [
+      "FlatDobloGetCarSet"
+    ],
+    "types": [
+      "u32",
+      "u32",
+      "u32"
+    ],
+    "return": "void",
+    "source": "abi/singleton_profiles_chunk_o.cpp"
+  },
+  {
+    "addr": "0xde344",
+    "name": "MiniCarSet",
+    "symbols": [
+      "MiniCarSet"
+    ],
+    "types": [
+      "u32",
+      "u32",
+      "u8",
+      "u8",
+      "u8",
+      "u32",
+      "u32"
+    ],
+    "return": "void",
+    "source": "abi/singleton_profiles_chunk_o.cpp"
+  },
+  {
+    "addr": "0xde88c",
+    "name": "VenuciaGetVcuSta4",
+    "symbols": [
+      "VenuciaGetVcuSta4"
+    ],
+    "types": [
+      "u32",
+      "u32",
+      "u32"
+    ],
+    "return": "void",
+    "source": "abi/singleton_profiles_chunk_o.cpp"
+  },
+  {
+    "addr": "0xdeaf4",
+    "name": "VenuciaGetBmsVersion",
+    "symbols": [
+      "VenuciaGetBmsVersion"
+    ],
+    "types": [
+      "u32",
+      "u32",
+      "u32"
+    ],
+    "return": "void",
+    "source": "abi/singleton_profiles_chunk_o.cpp"
+  },
+  {
+    "addr": "0xdee30",
+    "name": "MzdCx4GetDevInfo",
+    "symbols": [
+      "MzdCx4GetDevInfo"
+    ],
+    "types": [
+      "u32",
+      "u32",
+      "u32",
+      "u32"
+    ],
+    "return": "void",
+    "source": "abi/singleton_profiles_chunk_o.cpp"
+  },
+  {
+    "addr": "0xe9480",
+    "name": "TouaregGetCarId",
+    "symbols": [
+      "TouaregGetCarId"
+    ],
+    "types": [
+      "u32",
+      "u32",
+      "u32",
+      "u32"
+    ],
+    "return": "void",
+    "source": "abi/singleton_profiles_chunk_o.cpp"
+  },
+  {
+    "addr": "0xe9518",
+    "name": "QorosDjGetCarSet",
+    "symbols": [
+      "QorosDjGetCarSet"
+    ],
+    "types": [
+      "u32",
+      "u32",
+      "u32"
+    ],
+    "return": "void",
+    "source": "abi/singleton_profiles_chunk_o.cpp"
+  },
+  {
+    "addr": "0xe9c8c",
+    "name": "QorosBnrGetAcInfo",
+    "symbols": [
+      "QorosBnrGetAcInfo"
+    ],
+    "types": [
+      "u32",
+      "u32",
+      "u32"
+    ],
+    "return": "void",
+    "source": "abi/singleton_profiles_chunk_o.cpp"
+  },
+  {
+    "addr": "0xea64c",
+    "name": "HanTOdAcSet",
+    "symbols": [
+      "HanTOdAcSet"
+    ],
+    "types": [
+      "u32",
+      "u32",
+      "u8",
+      "u8",
+      "u8",
+      "u32",
+      "u32",
+      "u32"
+    ],
+    "return": "void",
+    "source": "abi/singleton_profiles_chunk_o.cpp"
+  },
+  {
+    "addr": "0xea81c",
+    "name": "ChanAGetEnergyInfo",
+    "symbols": [
+      "ChanAGetEnergyInfo"
+    ],
+    "types": [
+      "u32",
+      "u32",
+      "u32",
+      "u32"
+    ],
+    "return": "void",
+    "source": "abi/singleton_profiles_chunk_o.cpp"
+  },
+  {
+    "addr": "0xea960",
+    "name": "ChanACarSetCarEnergy",
+    "symbols": [
+      "ChanACarSetCarEnergy"
+    ],
+    "types": [
+      "u32",
+      "u32",
+      "u8",
+      "u8",
+      "u8",
+      "u32",
+      "u32"
+    ],
+    "return": "void",
+    "source": "abi/singleton_profiles_chunk_o.cpp"
+  },
+  {
+    "addr": "0xead08",
+    "name": "HanTRzcAcKey",
+    "symbols": [
+      "HanTRzcAcKey"
+    ],
+    "types": [
+      "u32",
+      "u32",
+      "u8",
+      "u8",
+      "u8",
+      "u32"
+    ],
+    "return": "void",
+    "source": "abi/singleton_profiles_chunk_o.cpp"
+  }
+]

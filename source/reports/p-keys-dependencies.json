@@ -1,0 +1,309 @@
+{
+  "0x124eb8": {
+    "addr": "0x124eb8",
+    "name": "CCanGM::DealPKey_GL8(unsigned char, unsigned char)",
+    "symbol": "_ZN6CCanGM12DealPKey_GL8Ehh",
+    "types": [
+      "void*",
+      "unsigned char",
+      "unsigned char"
+    ],
+    "return": "void",
+    "member": true,
+    "inferred_kuna_return": "void"
+  },
+  "0x124ac4": {
+    "addr": "0x124ac4",
+    "name": "CCanGM::DealPKey_Comm(unsigned char, unsigned char)",
+    "symbol": "_ZN6CCanGM13DealPKey_CommEhh",
+    "types": [
+      "void*",
+      "unsigned char",
+      "unsigned char"
+    ],
+    "return": "void",
+    "member": true,
+    "inferred_kuna_return": "void"
+  },
+  "0x124d5c": {
+    "addr": "0x124d5c",
+    "name": "CCanGM::DealPKey_Lacr(unsigned char, unsigned char)",
+    "symbol": "_ZN6CCanGM13DealPKey_LacrEhh",
+    "types": [
+      "void*",
+      "unsigned char",
+      "unsigned char"
+    ],
+    "return": "void",
+    "member": true,
+    "inferred_kuna_return": "void"
+  },
+  "0x12522c": {
+    "addr": "0x12522c",
+    "name": "CCanGM::DealPKey_CD600(unsigned char, unsigned char)",
+    "symbol": "_ZN6CCanGM14DealPKey_CD600Ehh",
+    "types": [
+      "void*",
+      "unsigned char",
+      "unsigned char"
+    ],
+    "return": "void",
+    "member": true,
+    "inferred_kuna_return": "void"
+  },
+  "0x125084": {
+    "addr": "0x125084",
+    "name": "CCanGM::DealPKey_Encore(unsigned char, unsigned char)",
+    "symbol": "_ZN6CCanGM15DealPKey_EncoreEhh",
+    "types": [
+      "void*",
+      "unsigned char",
+      "unsigned char"
+    ],
+    "return": "void",
+    "member": true,
+    "inferred_kuna_return": "void"
+  },
+  "0x125214": {
+    "addr": "0x125214",
+    "name": "CCanGM::DealPKey_Navi950(unsigned char, unsigned char)",
+    "symbol": "_ZN6CCanGM16DealPKey_Navi950Ehh",
+    "types": [
+      "void*",
+      "unsigned char",
+      "unsigned char"
+    ],
+    "return": "void",
+    "member": true,
+    "inferred_kuna_return": "void"
+  },
+  "0xc48ca": {
+    "addr": "0xc48ca",
+    "name": "CCan::GetCanSubType() const",
+    "symbol": "_ZNK4CCan13GetCanSubTypeEv",
+    "types": [
+      "void*"
+    ],
+    "return": "unsigned int",
+    "member": true,
+    "inferred_kuna_return": "unsigned int"
+  },
+  "0xc500c": {
+    "addr": "0xc500c",
+    "name": "CCan::HandleKeyDirect(int)",
+    "symbol": "_ZN4CCan15HandleKeyDirectEi",
+    "types": [
+      "void*",
+      "int"
+    ],
+    "return": "unsigned int",
+    "member": true,
+    "inferred_kuna_return": "unsigned int"
+  },
+  "0xc52be": {
+    "addr": "0xc52be",
+    "name": "CCan::DealLongPressKey(int, int, int, int, int)",
+    "symbol": "_ZN4CCan16DealLongPressKeyEiiiii",
+    "types": [
+      "void*",
+      "int",
+      "int",
+      "int",
+      "int",
+      "int"
+    ],
+    "return": "void",
+    "member": true,
+    "inferred_kuna_return": "void"
+  },
+  "0x124aa0": {
+    "addr": "0x124aa0",
+    "name": "CCanGM::DealTelMuteKey()",
+    "symbol": "_ZN6CCanGM14DealTelMuteKeyEv",
+    "types": [
+      "void*"
+    ],
+    "return": "void",
+    "member": true,
+    "inferred_kuna_return": "void"
+  },
+  "0xc8b08": {
+    "addr": "0xc8b08",
+    "name": "Can_GetUIMode()",
+    "symbol": "_Z13Can_GetUIModev",
+    "types": [],
+    "return": "unsigned int",
+    "member": false,
+    "inferred_kuna_return": "unsigned int"
+  },
+  "0xc4f9c": {
+    "addr": "0xc4f9c",
+    "name": "CCan::GetBtInfo()",
+    "symbol": "_ZN4CCan9GetBtInfoEv",
+    "types": [
+      "void*"
+    ],
+    "return": "unsigned int",
+    "member": true,
+    "inferred_kuna_return": "unsigned int"
+  },
+  "0x129c88": {
+    "addr": "0x129c88",
+    "name": "CCanFord::SendCmd(unsigned char)",
+    "symbol": "_ZN8CCanFord7SendCmdEh",
+    "types": [
+      "void*",
+      "unsigned char"
+    ],
+    "return": "void",
+    "member": true,
+    "inferred_kuna_return": "void"
+  },
+  "0xc48d0": {
+    "addr": "0xc48d0",
+    "name": "CCan::GotoWin(int)",
+    "symbol": "_ZN4CCan7GotoWinEi",
+    "types": [
+      "void*",
+      "int"
+    ],
+    "return": "unsigned int",
+    "member": true,
+    "inferred_kuna_return": "unsigned int"
+  },
+  "0xc5384": {
+    "addr": "0xc5384",
+    "name": "CCan::CurrenPower()",
+    "symbol": "_ZN4CCan11CurrenPowerEv",
+    "types": [
+      "void*"
+    ],
+    "return": "unsigned int",
+    "member": true,
+    "inferred_kuna_return": "unsigned int"
+  },
+  "0xc531c": {
+    "addr": "0xc531c",
+    "name": "CCan::DealVolKey(int, int, int, int)",
+    "symbol": "_ZN4CCan10DealVolKeyEiiii",
+    "types": [
+      "void*",
+      "int",
+      "int",
+      "int",
+      "int"
+    ],
+    "return": "void",
+    "member": true,
+    "inferred_kuna_return": "void"
+  },
+  "0x172f7c": {
+    "addr": "0x172f7c",
+    "name": "CCanFordRzc::CarSet(unsigned char, unsigned char)",
+    "symbol": "_ZN11CCanFordRzc6CarSetEhh",
+    "types": [
+      "void*",
+      "unsigned char",
+      "unsigned char"
+    ],
+    "return": "void",
+    "member": true,
+    "inferred_kuna_return": "void"
+  },
+  "0x172ea4": {
+    "addr": "0x172ea4",
+    "name": "CCanFordRzc::SendCmd(unsigned char)",
+    "symbol": "_ZN11CCanFordRzc7SendCmdEh",
+    "types": [
+      "void*",
+      "unsigned char"
+    ],
+    "return": "void",
+    "member": true,
+    "inferred_kuna_return": "void"
+  },
+  "0xc5550": {
+    "addr": "0xc5550",
+    "name": "CCan::HandleAC()",
+    "symbol": "_ZN4CCan8HandleACEv",
+    "types": [
+      "void*"
+    ],
+    "return": "unsigned int",
+    "member": true,
+    "inferred_kuna_return": "unsigned int"
+  },
+  "0xc8d38": {
+    "addr": "0xc8d38",
+    "name": "Can_TurnToMode(int)",
+    "symbol": "_Z14Can_TurnToModei",
+    "types": [
+      "int"
+    ],
+    "return": "unsigned int",
+    "member": false,
+    "inferred_kuna_return": "unsigned int"
+  },
+  "0x198008": {
+    "addr": "0x198008",
+    "name": "CCanGM_Rzc::DealTelMuteKey()",
+    "symbol": "_ZN10CCanGM_Rzc14DealTelMuteKeyEv",
+    "types": [
+      "void*"
+    ],
+    "return": "void",
+    "member": true,
+    "inferred_kuna_return": "void"
+  },
+  "0x1983a0": {
+    "addr": "0x1983a0",
+    "name": "CCanGM_Rzc::DealPKey_GL8(unsigned char, unsigned char)",
+    "symbol": "_ZN10CCanGM_Rzc12DealPKey_GL8Ehh",
+    "types": [
+      "void*",
+      "unsigned char",
+      "unsigned char"
+    ],
+    "return": "void",
+    "member": true,
+    "inferred_kuna_return": "void"
+  },
+  "0x198114": {
+    "addr": "0x198114",
+    "name": "CCanGM_Rzc::DealPKey_Comm(unsigned char, unsigned char)",
+    "symbol": "_ZN10CCanGM_Rzc13DealPKey_CommEhh",
+    "types": [
+      "void*",
+      "unsigned char",
+      "unsigned char"
+    ],
+    "return": "void",
+    "member": true,
+    "inferred_kuna_return": "void"
+  },
+  "0x19857c": {
+    "addr": "0x19857c",
+    "name": "CCanGM_Rzc::DealPKey_Encore(unsigned char, unsigned char)",
+    "symbol": "_ZN10CCanGM_Rzc15DealPKey_EncoreEhh",
+    "types": [
+      "void*",
+      "unsigned char",
+      "unsigned char"
+    ],
+    "return": "void",
+    "member": true,
+    "inferred_kuna_return": "void"
+  },
+  "0x1eca94": {
+    "addr": "0x1eca94",
+    "name": "CCanFordMustangLz::SendCmd(unsigned char)",
+    "symbol": "_ZN17CCanFordMustangLz7SendCmdEh",
+    "types": [
+      "void*",
+      "unsigned char"
+    ],
+    "return": "void",
+    "member": true,
+    "inferred_kuna_return": "void"
+  }
+}

@@ -1,0 +1,206 @@
+{
+  "native_class": "CCanToyotaWc",
+  "inventory": "reports/next-parallel-profiles.json#toyota_wc",
+  "scope": {
+    "new_native_functions": 7,
+    "new_jni_getters": 2,
+    "native_addresses_in_class": 45,
+    "native_symbols_in_class": 47,
+    "already_covered_native_addresses_before_lot": 38,
+    "constructor_aliases": [
+      "_ZN12CCanToyotaWcC1Ev",
+      "_ZN12CCanToyotaWcC2Ev"
+    ],
+    "constructor_address": "0x16f9a4",
+    "nondeleting_destructor_aliases": [
+      "_ZN12CCanToyotaWcD1Ev",
+      "_ZN12CCanToyotaWcD2Ev"
+    ],
+    "nondeleting_destructor_address": "0x16f974",
+    "factory_types": [
+      144
+    ],
+    "factory_size": 4920,
+    "native_cache": "0x25b01c",
+    "factory_cache_owner": "Existing startup.cpp and jni_getters.cpp; not modified by this lot."
+  },
+  "artifacts": {
+    "native_source": "abi/toyota_wc_profile.cpp",
+    "native_header": "include/can59/abi/ToyotaWcProfile.hpp",
+    "getter_source": "abi/toyota_wc_getters.cpp",
+    "getter_header": "include/can59/abi/ToyotaWcGetters.hpp",
+    "manifests": [
+      "reports/toyota-wc-profile.json",
+      "reports/toyota-wc-getters.json"
+    ],
+    "typed_manifests": [
+      "reports/typed-toyota-wc-profile.json",
+      "reports/typed-toyota-wc-getters.json"
+    ],
+    "assembly": [
+      "evidence/toyota-wc-profile.asm",
+      "evidence/toyota-wc-getters.asm"
+    ],
+    "evidence_regenerator": "tools/inspect_toyota_wc_profile_evidence.py"
+  },
+  "functions": [
+    {
+      "addr": "0x16fe62",
+      "name": "CCanToyotaWc::DealYhPage2",
+      "symbols": [
+        "_ZN12CCanToyotaWc11DealYhPage2EPh"
+      ]
+    },
+    {
+      "addr": "0x170650",
+      "name": "CCanToyotaWc::DealAC3",
+      "symbols": [
+        "_ZN12CCanToyotaWc7DealAC3EPh"
+      ]
+    },
+    {
+      "addr": "0x1707b4",
+      "name": "CCanToyotaWc::DealSrc",
+      "symbols": [
+        "_ZN12CCanToyotaWc7DealSrcEPh"
+      ]
+    },
+    {
+      "addr": "0x170804",
+      "name": "CCanToyotaWc::DealBtState",
+      "symbols": [
+        "_ZN12CCanToyotaWc11DealBtStateEPh"
+      ]
+    },
+    {
+      "addr": "0x170842",
+      "name": "CCanToyotaWc::DealCdcInfo",
+      "symbols": [
+        "_ZN12CCanToyotaWc11DealCdcInfoEPh"
+      ]
+    },
+    {
+      "addr": "0x1708ee",
+      "name": "CCanToyotaWc::DealId3Info",
+      "symbols": [
+        "_ZN12CCanToyotaWc11DealId3InfoEPh"
+      ]
+    },
+    {
+      "addr": "0x170eaa",
+      "name": "CCanToyotaWc::CameraSet",
+      "symbols": [
+        "_ZN12CCanToyotaWc9CameraSetEhhh"
+      ]
+    },
+    {
+      "addr": "0xeda9c",
+      "name": "ToyotaWcGetYhPage2",
+      "symbols": [
+        "ToyotaWcGetYhPage2"
+      ]
+    },
+    {
+      "addr": "0xedb14",
+      "name": "ToyotaWcGetHybrid",
+      "symbols": [
+        "ToyotaWcGetHybrid"
+      ]
+    }
+  ],
+  "contracts": {
+    "DealYhPage2": "Consume 61 initialized bytes. Set Update/UpdateOnce at 0xf68/0xf6c, decode 30 big-endian unsigned 16-bit values into 32-bit slots starting0xf70, and read final byte into0xfe8. Preserve sequential reads/stores when bounded input overlaps destination.",
+    "DealAC3": "Only subtypes7 and8 run. Preserve the repeated real GetCanSubType calls, ordered mode flags, packet[1] store0x2a4, real Temp2Str2(self,3), then four two-bit fields extracted from packet[2]. Real temperature values0..253 format half-degrees Celsius;254/255 select LO/HI.",
+    "DealSrc": "Map input20/21/22/23/25/26/27(hex) to keys10020/1001f/10018/10003/10055/10015/10017(hex); other byte values return. Invoke real CCan::HandleKeyDirect and its configured key callback.",
+    "DealBtState": "Values2 and5 send10004(hex),1 sends10003(hex), other byte values return.",
+    "DealCdcInfo": "Consume8 initialized bytes, flags/disc/valid bits/three BCD bytes/scan-repeat-random fields/status. Keep cursor at self+0x918, ending at input+6. Real Toyota Wc BCD converter ignores each invalid nibble independently.",
+    "DealId3Info": "Clear40 bytes at0x114c, set the first two words to1, and use real ucsncpyh to write exactly16 UTF16 code units as32 big-endian bytes at0x1154. No terminator requirement and no UTF8 conversion.",
+    "CameraSet": "Read virtual slot0x38 and pass self, command0xfa, and three unsigned bytes. Fifth machine argument (third byte) is stacked. The sixth argument shown by raw Kuna is saved caller state, outside the SendCmd3 contract.",
+    "ToyotaWcGetYhPage2": "Capture cache25b01c before InitDataClass. Publish Update,UpdateOnce,YhData[30],Yhdw in exact order, then clear only Update0xf68. ELF.string(0x22da3f) confirms Yhdw.",
+    "ToyotaWcGetHybrid": "Capture cache25b01c before InitDataClass. Publish12 scalar fields from0xfec..0x1018 in original order; clear only Update0xfec. Both getters ignore InitDataClass result and return early only when native cache is NULL."
+  },
+  "assembly_repairs": [
+    "Typed two-argument native AC/ID3 prototypes remove decompiler surplus arguments while retaining all real register/stack arguments.",
+    "Replace CONCAT11 with explicit big-endian16 construction.",
+    "Camera virtual call uses the five meaningful machine arguments established by Thumb instructions and original virtual SendCmd3 ABI.",
+    "Both JNI signatures are object-to-void registration signatures, with JNIEnv* and jclass prefix arguments."
+  ],
+  "validation": {
+    "strict_arm_syntax": "PASS: clang ARMv7 Thumb C++17, -Wall -Wextra -Wpedantic -Werror, -fno-strict-aliasing -fwrapv",
+    "exact_nine_symbols_verified": true,
+    "reports": [
+      {
+        "test": "tools/test_toyota_wc_profile_arm.py",
+        "report": "reports/arm-toyota-wc-profile-differential.json",
+        "comparisons": 1769472,
+        "returncode": 0,
+        "strict_provenance_matches": true,
+        "executed_test": "tools/test_toyota_wc_profile_arm.py"
+      },
+      {
+        "test": "tools/test_toyota_wc_getters_arm.py",
+        "report": "reports/arm-toyota-wc-getters-differential.json",
+        "comparisons": 98304,
+        "returncode": 0,
+        "strict_provenance_matches": true,
+        "executed_test": "tools/test_toyota_wc_getters_arm.py"
+      },
+      {
+        "test": "tools/test_toyota_wc_profile_integrated_arm.py",
+        "report": "reports/arm-toyota-wc-profile-integrated-differential.json",
+        "comparisons": 884736,
+        "returncode": 0,
+        "strict_provenance_matches": true,
+        "executed_test": "tools/test_toyota_wc_profile_integrated_arm.py"
+      }
+    ],
+    "total_comparisons": 2752512
+  },
+  "real_dependencies_in_tests": [
+    "abi/native_can.cpp + src/CCan.cpp for GetCanSubType and HandleKeyDirect; real caller callback invocation, not a stubbed key handler",
+    "abi/temperature_aux.cpp: Temp2Str2",
+    "abi/bcd_converters.cpp: ToyotaWc BcdToDec",
+    "abi/id3_text.cpp: ucsncpyh",
+    "abi/jni_commands.cpp: existing ToyotaWcCameraSet -> new CameraSet -> recording virtual slot0x38",
+    "abi/state_functions.cpp: existing DealHybrid",
+    "abi/media_getters.cpp: existing ToyotaWcGetCdcInfo/ToyotaWcGetId3Info",
+    "abi/jni_getters.cpp: real native cache and dataHandler storage"
+  ],
+  "pipelines": [
+    {
+      "native": "0x16fe62 DealYhPage2",
+      "jni": "0xeda9c ToyotaWcGetYhPage2"
+    },
+    {
+      "native": "0x16fe92 DealHybrid",
+      "jni": "0xedb14 ToyotaWcGetHybrid"
+    },
+    {
+      "native": "0x170842 DealCdcInfo",
+      "jni": "0xee0c0 ToyotaWcGetCdcInfo"
+    },
+    {
+      "native": "0x1708ee DealId3Info",
+      "jni": "0xee1d8 ToyotaWcGetId3Info"
+    },
+    {
+      "jni": "0xee048 ToyotaWcCameraSet",
+      "native": "0x170eaa CameraSet",
+      "boundary": "virtual SendCmd3 slot0x38"
+    }
+  ],
+  "bounded_domain": {
+    "native": "73,728 cases per seven natives and camera JNI path, each repeated3 times. First65,536 exercise external byte pairs and all16-bit values at each Yh/ID3 element; remaining8,192 use selected initialized aliases within the allocated8-KiB object bank. ID3 inputs are halfword aligned. Compare the complete bank,256-byte packet, callback trace and native-cache pointer.",
+    "jni": "16,384 cases per new getter, each repeated3 times. Two initialized8-KiB banks; absent/present cache, captured-pointer/cache-swap behavior, signed32 scalar edges, array contents, null JNI inputs and InitDataClass result0/1/-1/2. Mutations cover published arrays, native fields and cache pointer.",
+    "pipelines": "73,728 cases per four decode/read pipelines, each repeated3 times. Two8-KiB banks and64-byte packet compared completely. First65,536 exercise full byte pairs and every16-bit Yh/ID3 unit; remaining8,192 use initialized input windows0x918,0xf68,0xf6c,0xf70,0xfe8,0xfec,0xff0,0xff4,0xffc,0x1000,0x1018,0x1100,0x1124,0x114c,0x1150,0x1154. All code reads remain within initialized allocated storage."
+  },
+  "boundaries_and_limits": [
+    "JNI publication methods are recording/mutation boundaries, not an Android VM. Key/camera callbacks are inert caller-provided functions; no hardware or vehicle access.",
+    "The actual temperature converter runs on both sides. The sprintf boundary captures the exact format and double and emits exact text for the executed range0..126.5; it is not a general libc-formatting test.",
+    "Object banks exceed the factory allocation to support complete initialized fixture comparisons, while decoder input aliases stay within the factory object prefix. No invalid pointers or indeterminate buffers are executed.",
+    "The source reuses existing class lifecycle/factory/cache implementations. This lot does not independently validate a full constructor-to-destruction lifecycle.",
+    "All nine new entry points are void. Test wrapper sentinel returns do not claim equality of unspecified return registers.",
+    "Existing DealHybrid is called for effects; its reconstructed register-return adapter is not part of the getter ABI claim."
+  ],
+  "provenance": "Every successful report passes strict matches(report, executed_test). Hashes include original ELF, linked sources and headers, harness-only headers, read manifests, AST fixture scripts and test_provenance. Typed artifact/assertion/JSON hashes were independently checked; all nine original symbols are present in built test ELFs."
+}

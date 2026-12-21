@@ -1,0 +1,70 @@
+[
+  {
+    "index": "534",
+    "table_vma": "0x25490c",
+    "name": "NissanGetCarSet",
+    "signature": "(Lcom/lgb/canmodule/CanDataInfo$CanTeanaJukeData;)V",
+    "pointer": "0xe5ec5",
+    "addr": "0xe5ec4",
+    "thumb": "True",
+    "symbols": [
+      "NissanGetCarSet"
+    ],
+    "arguments": [
+      {
+        "type": "void*",
+        "jni_type": "jobject",
+        "name": "arg0",
+        "signature": "Lcom/lgb/canmodule/CanDataInfo$CanTeanaJukeData;"
+      }
+    ],
+    "caches": [
+      "0x25aea4",
+      "0x25b0cc"
+    ],
+    "return": "void",
+    "source": "abi/nissan_getters.cpp",
+    "returncode": 0,
+    "error": null,
+    "output": "evidence/typed-nissan-getters/e5ec4.c",
+    "assertions": "evidence/typed-nissan-getters/batch.assertions",
+    "assertions_sha256": "5dac927512ffafbff1d3618a2c31263ddc0c8d84eb887d6ac18aeb029f152e6b",
+    "output_sha256": "ee3d96d50b20ae740b8d6029a1fadd7f90212b26dc9f813837d85bd296cd7b83",
+    "json_output": "evidence/typed-nissan-getters/batch.json",
+    "json_sha256": "2b085e0f89a4eb934b6bfd816ec07be8040167999cd4768d2737b3429444cf3c"
+  },
+  {
+    "index": "535",
+    "table_vma": "0x254918",
+    "name": "NissanGetRvsAssis",
+    "signature": "(Lcom/lgb/canmodule/CanDataInfo$CanTeanaAvmData;)V",
+    "pointer": "0xe6041",
+    "addr": "0xe6040",
+    "thumb": "True",
+    "symbols": [
+      "NissanGetRvsAssis"
+    ],
+    "arguments": [
+      {
+        "type": "void*",
+        "jni_type": "jobject",
+        "name": "arg0",
+        "signature": "Lcom/lgb/canmodule/CanDataInfo$CanTeanaAvmData;"
+      }
+    ],
+    "caches": [
+      "0x25aea4",
+      "0x25b0cc"
+    ],
+    "return": "void",
+    "source": "abi/nissan_getters.cpp",
+    "returncode": 0,
+    "error": null,
+    "output": "evidence/typed-nissan-getters/e6040.c",
+    "assertions": "evidence/typed-nissan-getters/batch.assertions",
+    "assertions_sha256": "5dac927512ffafbff1d3618a2c31263ddc0c8d84eb887d6ac18aeb029f152e6b",
+    "output_sha256": "5a7a7b640e1a1fd3118608df1c34da3d89d2ba91d5ed4c70e9022ad88350dbd2",
+    "json_output": "evidence/typed-nissan-getters/batch.json",
+    "json_sha256": "2b085e0f89a4eb934b6bfd816ec07be8040167999cd4768d2737b3429444cf3c"
+  }
+]

@@ -1,0 +1,46 @@
+{
+  "executed_test": "tools/test_bz_profile_integrated_arm.py",
+  "pipelines": 2,
+  "decoders": 2,
+  "getters": 2,
+  "trials_per_pipeline": 65536,
+  "repeats": 3,
+  "comparisons": 393216,
+  "returncode": 0,
+  "stdout": "PASS: BZ page and memory-table reception-to-JNI paths, real IsDataValid, cache reloads, arrays and complete memory effects match original ARM\n",
+  "stderr": "",
+  "source_sha256": {
+    "../libcan59.so": "2b2b7f57833299ce909706a4e23549bcfe0f1d106ef3204243a0fc4098e45a84",
+    "../reverse-engineering/recovered/index.json": "7852b78f9e76af7d9d7b2dcdf6b82eb92a8d782e9da8106342f30c7caeda02ac",
+    "../reverse-engineering/scripts/inventory.py": "3e0d6f0f5af8b921d15ee902aed0e13ceb7c4ff3965ee3f6407729552b6c0240",
+    "abi/bz_profile.cpp": "642bac5bffbaf4a5d8d208ac024e39570ef28cb6a66634662cc0e6ada4601e75",
+    "abi/jni_getters.cpp": "6e134e1f0cde98d0fa1bc9f7d367a5caafe1bd2acb210ce406d4c28bffc5a8c6",
+    "abi/psa_bz_getters.cpp": "29e2fc56b58b904d0cf2bbb1b0219746deaf9c8a2e1ac5230defc36d7ec30549",
+    "include/can59/abi/BzProfile.hpp": "d6fd4a5273297ac063f4cfaf4864393b6db43ff9f501a65ad840ec3d778ff65c",
+    "include/can59/abi/CJNIHandler.hpp": "5c9b6bb321f2d66baffd604324d84762da9e855e93782413e56639defcded60a",
+    "include/can59/abi/JniGetters.hpp": "d81b0f2ba63013e3c6622797d73fe091b9dd74b6717e8d16e1d1f0f3daf8ffec",
+    "include/can59/abi/NativeCommands.hpp": "b01d7d8cd2ae24340a0ce428db034d8b63a216ae2915f20140f1e2af749ebb56",
+    "include/can59/abi/PsaBzGetters.hpp": "dabff8637c345f15e502ca6333304b005598bd9a0ceed910873af8edc0ee336b",
+    "include/can59/abi/Runtime.hpp": "719a0450b0e628272a36245d42b4b7172c44432c88837d0c9594e49dff26ac1f",
+    "reports/bz-profile.json": "56c1bf085179dcb85f21aca6d014061ebbd14044b25a645a0fd7b859e43be4fe",
+    "reports/psa-bz-getters.json": "e740ec857c65340d7af98b8bd616bf45c8ce47b6c8dd8a42683aa17eab278bc2",
+    "tests/support/legacy_symbols.hpp": "122fbb4a0acb8908e20ddf59b02134c6052b84bb9962091f1faf5e5e34926f76",
+    "tools/test_bz_profile_integrated_arm.py": "3fc79dbaf2dd4eafd194f4076755b6fd0bee7daebd01716237d01d4b00924636",
+    "tools/test_provenance.py": "a3f50e9681685ddcbec00b70afe27d0838b5a59346caf37f287c621e5e9a9ebb",
+    "tools/test_psa_bz_getters_arm.py": "1d71287d4c2c74c652ded7f9fb8ef7c0c0f29a3a64222d69215acf668c9515cb",
+    "tools/toolchain.py": "ea525fa4ab4b06c3fc3c2c41c3f3ca70de20e403104288cc658a43c309c50120"
+  },
+  "links": [
+    {
+      "decoder": "0x1397f2",
+      "getter": "0xda580",
+      "cache": "0x25af04"
+    },
+    {
+      "decoder": "0x1395bc",
+      "getter": "0xdab38",
+      "cache": "0x25af04"
+    }
+  ],
+  "scope": "DealPage with real IsDataValid then BZGetPage, and DealMemTab then BZGetMemTab. All 16-bit page values at each of the three page indices, all first-byte memory pairs, present/absent cache, two 36-KiB banks, callback mutation and cache swaps, init results 0/1/-1/2, complete integer arrays, update clears, packet and state across three calls. Shared JNI recording boundaries, no Android VM or hardware."
+}

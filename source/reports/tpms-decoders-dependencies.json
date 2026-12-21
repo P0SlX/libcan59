@@ -1,0 +1,26 @@
+{
+  "0xc48d0": {
+    "addr": "0xc48d0",
+    "name": "CCan::GotoWin(int)",
+    "symbol": "_ZN4CCan7GotoWinEi",
+    "types": [
+      "void*",
+      "int"
+    ],
+    "return": "unsigned int",
+    "member": true,
+    "inferred_kuna_return": "unsigned int"
+  },
+  "0x142882": {
+    "addr": "0x142882",
+    "name": "CCanZtDMx5::CalcWarn(unsigned char)",
+    "symbol": "_ZN10CCanZtDMx58CalcWarnEh",
+    "types": [
+      "void*",
+      "unsigned char"
+    ],
+    "return": "unsigned int",
+    "member": true,
+    "inferred_kuna_return": "unsigned int"
+  }
+}

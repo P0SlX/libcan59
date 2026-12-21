@@ -1,0 +1,29 @@
+{
+  "functions": 7,
+  "native_targets": 38,
+  "cache_branches": 37,
+  "comparisons": 180224,
+  "returncode": 0,
+  "stdout": "PASS: all38 native targets,37 cache branches, empty selections, priority collisions and independent full-width/byte JNI arguments up to nine values\n",
+  "stderr": "",
+  "source_sha256": {
+    "../libcan59.so": "2b2b7f57833299ce909706a4e23549bcfe0f1d106ef3204243a0fc4098e45a84",
+    "../reverse-engineering/recovered/index.json": "7852b78f9e76af7d9d7b2dcdf6b82eb92a8d782e9da8106342f30c7caeda02ac",
+    "../reverse-engineering/scripts/inventory.py": "3e0d6f0f5af8b921d15ee902aed0e13ceb7c4ff3965ee3f6407729552b6c0240",
+    "abi/extended_car_commands.cpp": "cab34218d2c65194a034593c2bea0703cddb568f77f28cf4cb710e685b8d1a8a",
+    "abi/jni_getters.cpp": "6e134e1f0cde98d0fa1bc9f7d367a5caafe1bd2acb210ce406d4c28bffc5a8c6",
+    "include/can59/abi/CJNIHandler.hpp": "5c9b6bb321f2d66baffd604324d84762da9e855e93782413e56639defcded60a",
+    "include/can59/abi/ExtendedCarCommands.hpp": "388e404276e2fdcee8b2ca61ee6383fa72ffb3a5af5fa4779ce8f05b0ce4651b",
+    "include/can59/abi/JniGetters.hpp": "d81b0f2ba63013e3c6622797d73fe091b9dd74b6717e8d16e1d1f0f3daf8ffec",
+    "reports/extended-car-commands-dependencies.json": "9ab25ead02522f5883c4b236bced4e3822eddd9c86eb43e82e37103b28b00304",
+    "reports/extended-car-commands.json": "af145977ce9d7ab913f8b26aedcfdf874d75c1b751c798b5d19b5d8bfcb131cb",
+    "reports/jni-commands.json": "0c5aeda15402cf7a49c7317e491429b4d8e16360a5b9a590c0d2eff60906f751",
+    "tests/support/legacy_symbols.hpp": "122fbb4a0acb8908e20ddf59b02134c6052b84bb9962091f1faf5e5e34926f76",
+    "tools/test_extended_car_commands_arm.py": "b04c94b47d4e6b641a25fb01e6b71e7ea64135982914eca6c26f97faf94f2975",
+    "tools/test_jni_commands_arm.py": "8d89688ae30cf8ed84d3b44e0238d5e421e7c7a9d7b43da71537121e7955f222",
+    "tools/test_provenance.py": "a3f50e9681685ddcbec00b70afe27d0838b5a59346caf37f287c621e5e9a9ebb",
+    "tools/toolchain.py": "ea525fa4ab4b06c3fc3c2c41c3f3ca70de20e403104288cc658a43c309c50120"
+  },
+  "executed_test": "tools/test_extended_car_commands_arm.py",
+  "scope": "All first-populated caches and empty selection, suffix presence masks, independent32-bit and byte-boundary Java arguments including up to seven stacked Java arguments, full-int Prius selector0/256, exact native call identity/this/argument vector and335cache identities. All38native bodies are typed recording boundaries here; native emitters have their separate source evidence."
+}

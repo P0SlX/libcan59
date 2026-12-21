@@ -1,0 +1,27 @@
+{
+  "functions": 13,
+  "trials_per_function": 16384,
+  "start_case": 0,
+  "debug_address": null,
+  "repeats": 3,
+  "comparisons": 638976,
+  "returncode": 0,
+  "stdout": "PASS: all GolfWc byte-field getters, signed selector, byte widths, callback changes and update clears match original ARM\n",
+  "stderr": "",
+  "source_sha256": {
+    "../libcan59.so": "2b2b7f57833299ce909706a4e23549bcfe0f1d106ef3204243a0fc4098e45a84",
+    "../reverse-engineering/recovered/index.json": "7852b78f9e76af7d9d7b2dcdf6b82eb92a8d782e9da8106342f30c7caeda02ac",
+    "../reverse-engineering/scripts/inventory.py": "3e0d6f0f5af8b921d15ee902aed0e13ceb7c4ff3965ee3f6407729552b6c0240",
+    "abi/golf_wc_getters.cpp": "c70fe4c78edcda841533ab97f4fdf03152678f2c36dfe8f05d5348962f207119",
+    "abi/jni_getters.cpp": "6e134e1f0cde98d0fa1bc9f7d367a5caafe1bd2acb210ce406d4c28bffc5a8c6",
+    "include/can59/abi/CJNIHandler.hpp": "5c9b6bb321f2d66baffd604324d84762da9e855e93782413e56639defcded60a",
+    "include/can59/abi/GolfWcGetters.hpp": "1b7a593f5a18fc982d59b1d78a6ddcad9b488d94b10062fb42e894a19582c91c",
+    "include/can59/abi/JniGetters.hpp": "d81b0f2ba63013e3c6622797d73fe091b9dd74b6717e8d16e1d1f0f3daf8ffec",
+    "reports/golf-wc-getters.json": "a1063f88dd89c3370a711cc5ded166cef25a4ac67d2f98ecde37436f5644ff84",
+    "tests/support/legacy_symbols.hpp": "122fbb4a0acb8908e20ddf59b02134c6052b84bb9962091f1faf5e5e34926f76",
+    "tools/test_golf_wc_getters_arm.py": "bedceae7c6466fa94fe2b50f1ac73e3166c0b34b007d21b93cdebbed52d47da1",
+    "tools/test_provenance.py": "a3f50e9681685ddcbec00b70afe27d0838b5a59346caf37f287c621e5e9a9ebb",
+    "tools/toolchain.py": "ea525fa4ab4b06c3fc3c2c41c3f3ca70de20e403104288cc658a43c309c50120"
+  },
+  "scope": "All 13 pending GolfWc byte-field getters, 138 field calls. Signed selectors INT_MIN/-65536/-2/-1/0/1/2/INT_MAX; present/absent shared cache, unsigned byte values, two 8-KiB native banks, InitDataClass results 0/1/-1/2, mutations of both selected field blocks during every callback and cache swaps. Exact JNI class/field names, values, destination/env, ordered traces and complete native state compared across three calls. Recording JNI boundary; no VM or hardware."
+}

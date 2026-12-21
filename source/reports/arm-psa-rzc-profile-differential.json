@@ -1,0 +1,33 @@
+{
+  "functions": 17,
+  "cases_per_function": 73728,
+  "repeats": 3,
+  "start_case": 0,
+  "debug_address": null,
+  "comparisons": 3760128,
+  "returncode": 0,
+  "stdout": "PASS: seventeen PSA Rzc methods, three-byte pages, memory commands, alert list, shared display flags and real clocks and exact memory match original ARM\n",
+  "stderr": "",
+  "source_sha256": {
+    "../libcan59.so": "2b2b7f57833299ce909706a4e23549bcfe0f1d106ef3204243a0fc4098e45a84",
+    "../reverse-engineering/recovered/index.json": "7852b78f9e76af7d9d7b2dcdf6b82eb92a8d782e9da8106342f30c7caeda02ac",
+    "../reverse-engineering/scripts/inventory.py": "3e0d6f0f5af8b921d15ee902aed0e13ceb7c4ff3965ee3f6407729552b6c0240",
+    "abi/native_commands.cpp": "c52d7479a460abd1330a9f73d64aedb9e425c69064dbf5899ae081fb1e7cd468",
+    "abi/psa_rzc_profile.cpp": "f2f1b264d6c8e1283a649d9ec3c40d3daac9f35fbb1a4bb7a44fc4d5b6b65b97",
+    "abi/runtime.cpp": "4cf6c7ba55387ba6c80594cf1e8a36ee23f68169117047c3bdd632b9dd3ab484",
+    "abi/runtime_sleep.cpp": "5b034c77ef28f323f02df1ae42641855f780d03c197f22bffe51b647f34d682b",
+    "abi/runtime_time.cpp": "8aacfc4f4ad28138cfadd9510386ac9a5fdf5c6f38f3c8dabf7598536797b9dc",
+    "abi/state_functions.cpp": "3cdb67fa4c7884c1d05909970d2ecfe1a94f137dc47cc8e8ba2712118f3a772a",
+    "include/can59/abi/CJNIUIHandler.hpp": "680fbdfe5cb3ddb3e54276cc37603424f00079b75b0b32ce7b0c7d0dc6e06ba2",
+    "include/can59/abi/CommonBridge.hpp": "d12e715231b90b258fa784e54ef4e1c766f26b89b061b52b1db9160ddfc35a3c",
+    "include/can59/abi/PsaProfile.hpp": "29c04e065bcec017526461fbe8171dcbd8f73a5b8d49e2bcfb6502a9637c57cd",
+    "include/can59/abi/PsaRzcProfile.hpp": "ede7ffaf61b38eedd7fb476eec927a888b6f02ad45985061b22ebfbf1b72a92a",
+    "include/can59/abi/Runtime.hpp": "719a0450b0e628272a36245d42b4b7172c44432c88837d0c9594e49dff26ac1f",
+    "reports/psa-rzc-profile.json": "713c60b4e1e2124713930a71d7e3e1a6bde1b82039aa42f8b8b26f3a096cb7da",
+    "tests/support/legacy_symbols.hpp": "122fbb4a0acb8908e20ddf59b02134c6052b84bb9962091f1faf5e5e34926f76",
+    "tools/test_provenance.py": "a3f50e9681685ddcbec00b70afe27d0838b5a59346caf37f287c621e5e9a9ebb",
+    "tools/test_psa_rzc_profile_arm.py": "0238086e5fc2102b8eb7835741df4a246fdda8127ea440f8ec3c13a899dffc07",
+    "tools/toolchain.py": "ea525fa4ab4b06c3fc3c2c41c3f3ca70de20e403104288cc658a43c309c50120"
+  },
+  "scope": "Seventeen remaining PSA Rzc methods. All 16-bit values on each normal page, all byte page indices using enlarged backing storage, signed validity boundaries, memory flags and byte values, alert counts 0..255 and every byte identifier, shared two-byte display state with callback/input mutations, all 16-bit calendar years on an expired timer, unsigned 800-ms timer edges and two distinct clock readings. Actual AddFunc/AddCheck/IsDataValid/SpeedSetBase/Query/GetTickCount/GetLocalTime/Sleep. Virtual transmitter, GotoWin, clock_gettime, time/localtime and usleep are recording boundaries. Sixteen-KiB backing state, 256-byte input, bounded aliases and three repeated calls with exact global/state/trace comparisons. Direct AddFunc index is constrained to backing storage. No VM or hardware."
+}

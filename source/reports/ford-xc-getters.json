@@ -1,0 +1,76 @@
+[
+  {
+    "index": "1784",
+    "table_vma": "0x2583a4",
+    "name": "FordXcGetChairInfo",
+    "signature": "(Lcom/lgb/canmodule/CanDataInfo$FordXcChairInfo;)V",
+    "pointer": "0x10c741",
+    "addr": "0x10c740",
+    "thumb": "True",
+    "symbols": [
+      "FordXcGetChairInfo"
+    ],
+    "return": "void",
+    "arguments": [
+      {
+        "type": "void*",
+        "jni_type": "jobject",
+        "name": "arg0",
+        "signature": "Lcom/lgb/canmodule/CanDataInfo$FordXcChairInfo;"
+      }
+    ],
+    "source": "abi/ford_xc_getters.cpp",
+    "returncode": 0,
+    "error": null,
+    "output": "evidence/typed-ford-xc-getters/10c740.c",
+    "assertions": "evidence/typed-ford-xc-getters/batch.assertions",
+    "assertions_sha256": "126d98c6af2b3045777ac6e2c7452f901ee029f85a7b3ea3ca3f8a3185693f64",
+    "output_sha256": "2a812f37bdef529399f26fcb79c9a7c55eae04b719ede734a1d2bcae4d8e85a3",
+    "json_output": "evidence/typed-ford-xc-getters/batch.json",
+    "json_sha256": "f7a18e6e4074ca307e218848f766669041ca4b7505b05e6b55b66c869bbfd1ee",
+    "caches": [
+      "0x25b248"
+    ],
+    "evidence": "evidence/ford-xc-getters.asm",
+    "assembly_corrections": [
+      "Use the shared dataHandler and original nativeCache slot identities; preserve cached pointer selection, scalar/array field order and interleaved update clears."
+    ]
+  },
+  {
+    "index": "1785",
+    "table_vma": "0x2583b0",
+    "name": "FordXcGetParkInfo",
+    "signature": "(Lcom/lgb/canmodule/CanDataInfo$FordXcParkInfo;)V",
+    "pointer": "0x10c83d",
+    "addr": "0x10c83c",
+    "thumb": "True",
+    "symbols": [
+      "FordXcGetParkInfo"
+    ],
+    "return": "void",
+    "arguments": [
+      {
+        "type": "void*",
+        "jni_type": "jobject",
+        "name": "arg0",
+        "signature": "Lcom/lgb/canmodule/CanDataInfo$FordXcParkInfo;"
+      }
+    ],
+    "source": "abi/ford_xc_getters.cpp",
+    "returncode": 0,
+    "error": null,
+    "output": "evidence/typed-ford-xc-getters/10c83c.c",
+    "assertions": "evidence/typed-ford-xc-getters/batch.assertions",
+    "assertions_sha256": "126d98c6af2b3045777ac6e2c7452f901ee029f85a7b3ea3ca3f8a3185693f64",
+    "output_sha256": "7c58f5ce908725bd09d14857dcfd6a311c99805dc419ea8173db1c7ceafc4279",
+    "json_output": "evidence/typed-ford-xc-getters/batch.json",
+    "json_sha256": "f7a18e6e4074ca307e218848f766669041ca4b7505b05e6b55b66c869bbfd1ee",
+    "caches": [
+      "0x25b248"
+    ],
+    "evidence": "evidence/ford-xc-getters.asm",
+    "assembly_corrections": [
+      "Use the shared dataHandler and original nativeCache slot identities; preserve cached pointer selection, scalar/array field order and interleaved update clears."
+    ]
+  }
+]

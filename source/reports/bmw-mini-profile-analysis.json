@@ -1,0 +1,112 @@
+{
+  "module": "BMW Mini native profile and JNI data readers",
+  "native_source": "abi/bmw_mini_profile.cpp",
+  "jni_source": "abi/bmw_mini_getters.cpp",
+  "new_native_functions": 24,
+  "new_jni_functions": 4,
+  "class_inventory": {
+    "class": "CCanBMW_Mini",
+    "addresses": 49,
+    "symbols_including_aliases": 51
+  },
+  "factory": {
+    "type": 65,
+    "native_allocation_bytes": 267808,
+    "cache": "0x25af3c",
+    "proof": [
+      "reports/factory.json",
+      "abi/startup.cpp"
+    ]
+  },
+  "evidence": [
+    "../reverse-engineering/evidence/bmw-mini-profile.asm",
+    "../reverse-engineering/evidence/typed-bmw-mini-profile/batch.json",
+    "../reverse-engineering/evidence/bmw-mini-getters.asm",
+    "../reverse-engineering/evidence/typed-bmw-mini-getters/batch.json"
+  ],
+  "corrections": [
+    {
+      "function": "DealCarStatus",
+      "address": "0x144466",
+      "detail": "Signed LDRSB controls negation of the seven-bit magnitude before multiplication by five. Input is reread after storing magnitude, preserving aliases. Kuna char comparison is replaced with explicit int8_t < 0."
+    },
+    {
+      "function": "SyncTime",
+      "address": "0x145290",
+      "detail": "Assembly loads hour and minute from _SYSTEMTIME offsets 8 and 10, and month/day from offsets 2 and 6. Typed Kuna still omits these four assignments. Rebuild complete five-byte time and date packets, retaining year high/low order and the second virtual-table lookup after the first callback."
+    },
+    {
+      "function": "SyncStart",
+      "address": "0x145200",
+      "detail": "Only one initialized byte is transmitted. Extra saved-register bytes and the decompiler fifth argument are not part of the call contract."
+    },
+    {
+      "function": "SWKeySend/iDriverKeySend/PankeySend",
+      "detail": "Two initialized unsigned bytes, virtual slot 0x2c, commands 0xa1/0xa2/0xa3, then actual Sleep(30) only for the original state argument equal to one. Callback packet mutations do not change that condition."
+    },
+    {
+      "function": "ComAnswer",
+      "address": "0x144714",
+      "detail": "Eight-byte zeroed packet with the first byte supplied by the caller. Retain stack-guard capture/check and real composition through DealComCheck."
+    }
+  ],
+  "layout": {
+    "0x450": "16-byte car-status block: word update flags and signed value at 0x458.",
+    "0xf18": "13-byte circle-light state, two byte update flags then 11 byte fields; named layout in BmwMiniProfile.hpp.",
+    "0xf90": "20-byte car-PC block: word flags, range, consumption, average speed.",
+    "0xfa4": "92-byte RPA block: flags/status followed by tyre status, pressure and temperature fields; extended values only when signed message length at 0xefc > 2.",
+    "0x1000": "24-byte engine-oil block: six 32-bit values.",
+    "0x1018": "304-byte service area, four scalar words followed by nine arrays of eight words.",
+    "0x1148": "Check area: four scalar words then 256 words at 0x1158. Decoder writes indices 1..255; the reader returns all 256 slots.",
+    "0x1558": "Eight-byte date: two update bytes followed by year, month and day uint16_t values.",
+    "0x1560": "Four-byte time: update, updateOnce, minute, hour.",
+    "0x1564": "Update-status flags and little-endian status word at 0x1568; sets 0x41618 false for 0xfffd and 0xffff.",
+    "0x41604": "Packed pending lighting word.",
+    "0x41608": "Car-source-mode gate before actual CCan::IsRadioWin.",
+    "0x4160c": "Lighting acknowledgment flag; cleared only when nonzero and first two received bytes match packed lighting word.",
+    "0x41614": "Last SyncStart tick.",
+    "0x41618": "Synchronization disabled byte.",
+    "0x4161c": "Last SyncTime tick."
+  },
+  "service_rules": {
+    "count": "Flags are set before testing count. Count > 8 returns without changing Num. Zero updates Num then returns.",
+    "index": "Accept index <= count, including zero. Zero targets preceding scalar/array fields through the original one-based offset arithmetic; no invented index guard.",
+    "type_mapping": {
+      "1": 0,
+      "2": 1,
+      "3": 2,
+      "4": 3,
+      "5": 4,
+      "130": 5,
+      "134": 6,
+      "137": 7,
+      "149": 8,
+      "other": 9
+    },
+    "date": "Year byte below 99 maps to 2000+byte, otherwise 2000. Month outside 1..12 maps to 1.",
+    "distance": "20-bit big-endian-like value uses byte 7 low nibble, byte 8 then byte 9; byte 7 high bit is a separate status."
+  },
+  "jni_rules": {
+    "exports_completed": "All nine MiniGetCar exports (four in the new file, five in jni_getters.cpp).",
+    "init_return": "InitDataClass return is ignored, as in the original; fields and clear proceed whenever native cache is present.",
+    "captured_cache": "Reader retains the original native object across JNI callbacks, even if a callback changes the shared cache.",
+    "arrays": "Service returns nine arrays of eight signed Java ints; check returns exactly 256 ints; native bit patterns preserved.",
+    "time": "Unsigned byte fields, only first update byte cleared."
+  },
+  "timer_rules": "Unsigned 32-bit last+40000 or last+5000 comparison is strict (< current tick), including overflow. Synchronization gate is read before obtaining time. Helpers execute before the timer field is reread.",
+  "tests": {
+    "native": "reports/arm-bmw-mini-profile-differential.json",
+    "jni": "reports/arm-bmw-mini-getters-differential.json",
+    "integration": "reports/arm-bmw-mini-profile-integrated-differential.json",
+    "scope": "Native fixture links actual IsRadioWin, GetBtInfo, GetTickCount, GetLocalTime and Sleep; integration uses nine actual decoder/reader pairs. Recording boundaries replace platform clocks, UI, Bluetooth, sleep and virtual transmission. No VM or hardware. Full Mini allocation compared for native/integration fixtures.",
+    "results": {
+      "arm-bmw-mini-profile-differential.json": 1179648,
+      "arm-bmw-mini-getters-differential.json": 196608,
+      "arm-bmw-mini-profile-integrated-differential.json": 221184
+    }
+  },
+  "limitations": [
+    "Checks compare documented finite input domains, not all possible executions.",
+    "Full native class coverage does not establish a complete replacement shared library; other vehicle profiles and final integration remain."
+  ]
+}

@@ -1,0 +1,743 @@
+[
+  {
+    "addr": "0x12afec",
+    "name": "CCanHyundai::DealBaseInfo",
+    "direct_input_extent": 2,
+    "input_writes": [],
+    "scope": "Bounds of direct accesses in recovered body, including bounded loop limits; dependency input contracts are separate."
+  },
+  {
+    "addr": "0x12c282",
+    "name": "CCanBaojun::DealBaseInfo",
+    "direct_input_extent": 1,
+    "input_writes": [],
+    "scope": "Bounds of direct accesses in recovered body, including bounded loop limits; dependency input contracts are separate."
+  },
+  {
+    "addr": "0x138ce0",
+    "name": "CCanAudiA3::DealBaseInfo",
+    "direct_input_extent": 3,
+    "input_writes": [],
+    "scope": "Bounds of direct accesses in recovered body, including bounded loop limits; dependency input contracts are separate."
+  },
+  {
+    "addr": "0x13ecf8",
+    "name": "CCanKadjar::DealBaseInfo",
+    "direct_input_extent": 2,
+    "input_writes": [],
+    "scope": "Bounds of direct accesses in recovered body, including bounded loop limits; dependency input contracts are separate."
+  },
+  {
+    "addr": "0x142428",
+    "name": "CCanZtDMx5::DealBaseInfo",
+    "direct_input_extent": 3,
+    "input_writes": [],
+    "scope": "Bounds of direct accesses in recovered body, including bounded loop limits; dependency input contracts are separate."
+  },
+  {
+    "addr": "0x145b18",
+    "name": "CCanDfFg580::DealBaseInfo",
+    "direct_input_extent": 8,
+    "input_writes": [],
+    "scope": "Bounds of direct accesses in recovered body, including bounded loop limits; dependency input contracts are separate."
+  },
+  {
+    "addr": "0x147be0",
+    "name": "CCanB50_2016::DealBaseInfo",
+    "direct_input_extent": 2,
+    "input_writes": [],
+    "scope": "Bounds of direct accesses in recovered body, including bounded loop limits; dependency input contracts are separate."
+  },
+  {
+    "addr": "0x14c892",
+    "name": "CCanCcH2::DealBaseInfo",
+    "direct_input_extent": 2,
+    "input_writes": [],
+    "scope": "Bounds of direct accesses in recovered body, including bounded loop limits; dependency input contracts are separate."
+  },
+  {
+    "addr": "0x14eb14",
+    "name": "CCanRwRx5::DealBaseInfo",
+    "direct_input_extent": 8,
+    "input_writes": [],
+    "scope": "Bounds of direct accesses in recovered body, including bounded loop limits; dependency input contracts are separate."
+  },
+  {
+    "addr": "0x159854",
+    "name": "CCanJACRefineWc::DealBaseInfo",
+    "direct_input_extent": 8,
+    "input_writes": [],
+    "scope": "Bounds of direct accesses in recovered body, including bounded loop limits; dependency input contracts are separate."
+  },
+  {
+    "addr": "0x166000",
+    "name": "CCanTouaregWc::DealBaseInfo",
+    "direct_input_extent": 10,
+    "input_writes": [],
+    "scope": "Bounds of direct accesses in recovered body, including bounded loop limits; dependency input contracts are separate."
+  },
+  {
+    "addr": "0x166eb4",
+    "name": "CCanAlsvinV7Wc::DealBaseInfo",
+    "direct_input_extent": 8,
+    "input_writes": [],
+    "scope": "Bounds of direct accesses in recovered body, including bounded loop limits; dependency input contracts are separate."
+  },
+  {
+    "addr": "0x16a298",
+    "name": "CCanBmwWithCD::DealBaseInfo",
+    "direct_input_extent": 6,
+    "input_writes": [],
+    "scope": "Bounds of direct accesses in recovered body, including bounded loop limits; dependency input contracts are separate."
+  },
+  {
+    "addr": "0x16aadc",
+    "name": "CCanMondeoChiaxWc::DealBaseInfo",
+    "direct_input_extent": 14,
+    "input_writes": [],
+    "scope": "Bounds of direct accesses in recovered body, including bounded loop limits; dependency input contracts are separate."
+  },
+  {
+    "addr": "0x16cd00",
+    "name": "CCanGolfWc::DealBaseInfo",
+    "direct_input_extent": 8,
+    "input_writes": [],
+    "scope": "Bounds of direct accesses in recovered body, including bounded loop limits; dependency input contracts are separate."
+  },
+  {
+    "addr": "0x16f094",
+    "name": "CCanVwWc::DealBaseInfo",
+    "direct_input_extent": 14,
+    "input_writes": [],
+    "scope": "Bounds of direct accesses in recovered body, including bounded loop limits; dependency input contracts are separate."
+  },
+  {
+    "addr": "0x16fafc",
+    "name": "CCanToyotaWc::DealBaseInfo",
+    "direct_input_extent": 8,
+    "input_writes": [],
+    "scope": "Bounds of direct accesses in recovered body, including bounded loop limits; dependency input contracts are separate."
+  },
+  {
+    "addr": "0x171314",
+    "name": "CCanSciRzc::DealBaseInfo",
+    "direct_input_extent": 4,
+    "input_writes": [
+      "param1[2] = v1 & 0x7f;"
+    ],
+    "scope": "Bounds of direct accesses in recovered body, including bounded loop limits; dependency input contracts are separate."
+  },
+  {
+    "addr": "0x174610",
+    "name": "CCanPsaWc::DealBaseInfo",
+    "direct_input_extent": 8,
+    "input_writes": [],
+    "scope": "Bounds of direct accesses in recovered body, including bounded loop limits; dependency input contracts are separate."
+  },
+  {
+    "addr": "0x176de0",
+    "name": "CCanNissanWc::DealBaseInfo",
+    "direct_input_extent": 10,
+    "input_writes": [],
+    "scope": "Bounds of direct accesses in recovered body, including bounded loop limits; dependency input contracts are separate."
+  },
+  {
+    "addr": "0x178704",
+    "name": "CCanGmWc::DealBaseInfo",
+    "direct_input_extent": 8,
+    "input_writes": [],
+    "scope": "Bounds of direct accesses in recovered body, including bounded loop limits; dependency input contracts are separate."
+  },
+  {
+    "addr": "0x179b84",
+    "name": "CCanAudi_ZMYT::DealBaseInfo",
+    "direct_input_extent": 1,
+    "input_writes": [],
+    "scope": "Bounds of direct accesses in recovered body, including bounded loop limits; dependency input contracts are separate."
+  },
+  {
+    "addr": "0x17a620",
+    "name": "CCanHyundaiWc::DealBaseInfo",
+    "direct_input_extent": 8,
+    "input_writes": [],
+    "scope": "Bounds of direct accesses in recovered body, including bounded loop limits; dependency input contracts are separate."
+  },
+  {
+    "addr": "0x17b39c",
+    "name": "CCanCCWc::DealBaseInfo",
+    "direct_input_extent": 8,
+    "input_writes": [],
+    "scope": "Bounds of direct accesses in recovered body, including bounded loop limits; dependency input contracts are separate."
+  },
+  {
+    "addr": "0x17c184",
+    "name": "CCanHondaWc::DealBaseInfo",
+    "direct_input_extent": 8,
+    "input_writes": [],
+    "scope": "Bounds of direct accesses in recovered body, including bounded loop limits; dependency input contracts are separate."
+  },
+  {
+    "addr": "0x17da74",
+    "name": "CCanFordWc::DealBaseInfo",
+    "direct_input_extent": 8,
+    "input_writes": [],
+    "scope": "Bounds of direct accesses in recovered body, including bounded loop limits; dependency input contracts are separate."
+  },
+  {
+    "addr": "0x17f694",
+    "name": "CCanBJ20Wc::DealBaseInfo",
+    "direct_input_extent": 8,
+    "input_writes": [],
+    "scope": "Bounds of direct accesses in recovered body, including bounded loop limits; dependency input contracts are separate."
+  },
+  {
+    "addr": "0x17fbc4",
+    "name": "CCanDFWc::DealBaseInfo",
+    "direct_input_extent": 8,
+    "input_writes": [],
+    "scope": "Bounds of direct accesses in recovered body, including bounded loop limits; dependency input contracts are separate."
+  },
+  {
+    "addr": "0x1803bc",
+    "name": "CCanChanACs75Wc::DealBaseInfo",
+    "direct_input_extent": 8,
+    "input_writes": [],
+    "scope": "Bounds of direct accesses in recovered body, including bounded loop limits; dependency input contracts are separate."
+  },
+  {
+    "addr": "0x180b54",
+    "name": "CCanTrumpchiWc::DealBaseInfo",
+    "direct_input_extent": 8,
+    "input_writes": [],
+    "scope": "Bounds of direct accesses in recovered body, including bounded loop limits; dependency input contracts are separate."
+  },
+  {
+    "addr": "0x18167c",
+    "name": "CCanChryslerWc::DealBaseInfo",
+    "direct_input_extent": 8,
+    "input_writes": [],
+    "scope": "Bounds of direct accesses in recovered body, including bounded loop limits; dependency input contracts are separate."
+  },
+  {
+    "addr": "0x182a54",
+    "name": "CCanBmwX1Wc::DealBaseInfo",
+    "direct_input_extent": 14,
+    "input_writes": [],
+    "scope": "Bounds of direct accesses in recovered body, including bounded loop limits; dependency input contracts are separate."
+  },
+  {
+    "addr": "0x183218",
+    "name": "CCanMzdWc::DealBaseInfo",
+    "direct_input_extent": 8,
+    "input_writes": [],
+    "scope": "Bounds of direct accesses in recovered body, including bounded loop limits; dependency input contracts are separate."
+  },
+  {
+    "addr": "0x1840d0",
+    "name": "CCanBenzWc::DealBaseInfo",
+    "direct_input_extent": 9,
+    "input_writes": [],
+    "scope": "Bounds of direct accesses in recovered body, including bounded loop limits; dependency input contracts are separate."
+  },
+  {
+    "addr": "0x184d34",
+    "name": "CCanVenuciaWc::DealBaseInfo",
+    "direct_input_extent": 4,
+    "input_writes": [],
+    "scope": "Bounds of direct accesses in recovered body, including bounded loop limits; dependency input contracts are separate."
+  },
+  {
+    "addr": "0x185864",
+    "name": "CCanCrownWc::DealBaseInfo",
+    "direct_input_extent": 5,
+    "input_writes": [],
+    "scope": "Bounds of direct accesses in recovered body, including bounded loop limits; dependency input contracts are separate."
+  },
+  {
+    "addr": "0x186148",
+    "name": "CCanJeepWc::DealBaseInfo",
+    "direct_input_extent": 6,
+    "input_writes": [],
+    "scope": "Bounds of direct accesses in recovered body, including bounded loop limits; dependency input contracts are separate."
+  },
+  {
+    "addr": "0x186558",
+    "name": "CCanElysionWc::DealBaseInfo",
+    "direct_input_extent": 4,
+    "input_writes": [],
+    "scope": "Bounds of direct accesses in recovered body, including bounded loop limits; dependency input contracts are separate."
+  },
+  {
+    "addr": "0x1870d0",
+    "name": "CCanHondaOldSysWc::DealBaseInfo",
+    "direct_input_extent": 3,
+    "input_writes": [],
+    "scope": "Bounds of direct accesses in recovered body, including bounded loop limits; dependency input contracts are separate."
+  },
+  {
+    "addr": "0x1872c0",
+    "name": "CCanCcH6Wc::DealBaseInfo",
+    "direct_input_extent": 8,
+    "input_writes": [],
+    "scope": "Bounds of direct accesses in recovered body, including bounded loop limits; dependency input contracts are separate."
+  },
+  {
+    "addr": "0x1884d4",
+    "name": "CCanChryslerCompassWc::DealBaseInfo",
+    "direct_input_extent": 8,
+    "input_writes": [],
+    "scope": "Bounds of direct accesses in recovered body, including bounded loop limits; dependency input contracts are separate."
+  },
+  {
+    "addr": "0x188fc8",
+    "name": "CCanCcH2Wc::DealBaseInfo",
+    "direct_input_extent": 8,
+    "input_writes": [],
+    "scope": "Bounds of direct accesses in recovered body, including bounded loop limits; dependency input contracts are separate."
+  },
+  {
+    "addr": "0x189c44",
+    "name": "CCanBMW_ZMYT::DealBaseInfo",
+    "direct_input_extent": 6,
+    "input_writes": [],
+    "scope": "Bounds of direct accesses in recovered body, including bounded loop limits; dependency input contracts are separate."
+  },
+  {
+    "addr": "0x18a368",
+    "name": "CCanSailRwMgWc::DealBaseInfo",
+    "direct_input_extent": 8,
+    "input_writes": [],
+    "scope": "Bounds of direct accesses in recovered body, including bounded loop limits; dependency input contracts are separate."
+  },
+  {
+    "addr": "0x18ab84",
+    "name": "CCanB50OldWc::DealBaseInfo",
+    "direct_input_extent": 3,
+    "input_writes": [],
+    "scope": "Bounds of direct accesses in recovered body, including bounded loop limits; dependency input contracts are separate."
+  },
+  {
+    "addr": "0x18b2bc",
+    "name": "CCanBydWc::DealBaseInfo",
+    "direct_input_extent": 8,
+    "input_writes": [],
+    "scope": "Bounds of direct accesses in recovered body, including bounded loop limits; dependency input contracts are separate."
+  },
+  {
+    "addr": "0x18b510",
+    "name": "CCanCheryWc::DealBaseInfo",
+    "direct_input_extent": 8,
+    "input_writes": [],
+    "scope": "Bounds of direct accesses in recovered body, including bounded loop limits; dependency input contracts are separate."
+  },
+  {
+    "addr": "0x18c668",
+    "name": "CCanBaoJunWc::DealBaseInfo",
+    "direct_input_extent": 8,
+    "input_writes": [],
+    "scope": "Bounds of direct accesses in recovered body, including bounded loop limits; dependency input contracts are separate."
+  },
+  {
+    "addr": "0x18d124",
+    "name": "CCanTeanaOldWc::DealBaseInfo",
+    "direct_input_extent": 4,
+    "input_writes": [],
+    "scope": "Bounds of direct accesses in recovered body, including bounded loop limits; dependency input contracts are separate."
+  },
+  {
+    "addr": "0x18d788",
+    "name": "CCanCcH1Wc::DealBaseInfo",
+    "direct_input_extent": 4,
+    "input_writes": [],
+    "scope": "Bounds of direct accesses in recovered body, including bounded loop limits; dependency input contracts are separate."
+  },
+  {
+    "addr": "0x18d8ac",
+    "name": "CCanGeelyVisionWc::DealBaseInfo",
+    "direct_input_extent": 4,
+    "input_writes": [],
+    "scope": "Bounds of direct accesses in recovered body, including bounded loop limits; dependency input contracts are separate."
+  },
+  {
+    "addr": "0x18db5c",
+    "name": "CCanB502013Wc::DealBaseInfo",
+    "direct_input_extent": 3,
+    "input_writes": [],
+    "scope": "Bounds of direct accesses in recovered body, including bounded loop limits; dependency input contracts are separate."
+  },
+  {
+    "addr": "0x18de04",
+    "name": "CCanX802013Wc::DealBaseInfo",
+    "direct_input_extent": 14,
+    "input_writes": [],
+    "scope": "Bounds of direct accesses in recovered body, including bounded loop limits; dependency input contracts are separate."
+  },
+  {
+    "addr": "0x18e380",
+    "name": "CCanX40Wc::DealBaseInfo",
+    "direct_input_extent": 4,
+    "input_writes": [],
+    "scope": "Bounds of direct accesses in recovered body, including bounded loop limits; dependency input contracts are separate."
+  },
+  {
+    "addr": "0x18e58c",
+    "name": "CCanB502016Wc::DealBaseInfo",
+    "direct_input_extent": 8,
+    "input_writes": [],
+    "scope": "Bounds of direct accesses in recovered body, including bounded loop limits; dependency input contracts are separate."
+  },
+  {
+    "addr": "0x18eaf8",
+    "name": "CCanX802017Wc::DealBaseInfo",
+    "direct_input_extent": 8,
+    "input_writes": [],
+    "scope": "Bounds of direct accesses in recovered body, including bounded loop limits; dependency input contracts are separate."
+  },
+  {
+    "addr": "0x18f0ec",
+    "name": "CCanZtDmX5Wc::DealBaseInfo",
+    "direct_input_extent": 8,
+    "input_writes": [],
+    "scope": "Bounds of direct accesses in recovered body, including bounded loop limits; dependency input contracts are separate."
+  },
+  {
+    "addr": "0x18f618",
+    "name": "CCanHmV70Wc::DealBaseInfo",
+    "direct_input_extent": 8,
+    "input_writes": [],
+    "scope": "Bounds of direct accesses in recovered body, including bounded loop limits; dependency input contracts are separate."
+  },
+  {
+    "addr": "0x18fa1c",
+    "name": "CCanHmFmlWc::DealBaseInfo",
+    "direct_input_extent": 4,
+    "input_writes": [],
+    "scope": "Bounds of direct accesses in recovered body, including bounded loop limits; dependency input contracts are separate."
+  },
+  {
+    "addr": "0x18fda8",
+    "name": "CCanFordMondeo2013Wc::DealBaseInfo",
+    "direct_input_extent": 8,
+    "input_writes": [],
+    "scope": "Bounds of direct accesses in recovered body, including bounded loop limits; dependency input contracts are separate."
+  },
+  {
+    "addr": "0x190b70",
+    "name": "CCanHmM3S7Wc::DealBaseInfo",
+    "direct_input_extent": 4,
+    "input_writes": [],
+    "scope": "Bounds of direct accesses in recovered body, including bounded loop limits; dependency input contracts are separate."
+  },
+  {
+    "addr": "0x190dc0",
+    "name": "CCanHondaAccord9Wc::DealBaseInfo",
+    "direct_input_extent": 8,
+    "input_writes": [],
+    "scope": "Bounds of direct accesses in recovered body, including bounded loop limits; dependency input contracts are separate."
+  },
+  {
+    "addr": "0x1915ac",
+    "name": "CCanBaicHsS6Wc::DealBaseInfo",
+    "direct_input_extent": 8,
+    "input_writes": [],
+    "scope": "Bounds of direct accesses in recovered body, including bounded loop limits; dependency input contracts are separate."
+  },
+  {
+    "addr": "0x195b10",
+    "name": "CCanSciLz::DealBaseInfo",
+    "direct_input_extent": 4,
+    "input_writes": [
+      "param1[2] = param1[2] & 0x7f;",
+      "param1[3] = v1 & 0xf0;",
+      "param1[3] = v1 & 0xf0 | ((uint1 *)self)[0xf32] & 0xf;"
+    ],
+    "scope": "Bounds of direct accesses in recovered body, including bounded loop limits; dependency input contracts are separate."
+  },
+  {
+    "addr": "0x196bc0",
+    "name": "CCanRw550Wc::DealBaseInfo",
+    "direct_input_extent": 3,
+    "input_writes": [],
+    "scope": "Bounds of direct accesses in recovered body, including bounded loop limits; dependency input contracts are separate."
+  },
+  {
+    "addr": "0x197304",
+    "name": "CCanLexus_ZMYT::DealBaseInfo",
+    "direct_input_extent": 31,
+    "input_writes": [],
+    "scope": "Bounds of direct accesses in recovered body, including bounded loop limits; dependency input contracts are separate."
+  },
+  {
+    "addr": "0x19b948",
+    "name": "CCanChanAWc::DealBaseInfo",
+    "direct_input_extent": 8,
+    "input_writes": [],
+    "scope": "Bounds of direct accesses in recovered body, including bounded loop limits; dependency input contracts are separate."
+  },
+  {
+    "addr": "0x19c9f0",
+    "name": "CCanRenaultWc::DealBaseInfo",
+    "direct_input_extent": 8,
+    "input_writes": [],
+    "scope": "Bounds of direct accesses in recovered body, including bounded loop limits; dependency input contracts are separate."
+  },
+  {
+    "addr": "0x19dbd4",
+    "name": "CCanVenuciaM50vWc::DealBaseInfo",
+    "direct_input_extent": 4,
+    "input_writes": [],
+    "scope": "Bounds of direct accesses in recovered body, including bounded loop limits; dependency input contracts are separate."
+  },
+  {
+    "addr": "0x19ddfc",
+    "name": "CCanVenuciaM50fWc::DealBaseInfo",
+    "direct_input_extent": 8,
+    "input_writes": [],
+    "scope": "Bounds of direct accesses in recovered body, including bounded loop limits; dependency input contracts are separate."
+  },
+  {
+    "addr": "0x19e5d8",
+    "name": "CCanChanACx70Wc::DealBaseInfo",
+    "direct_input_extent": 8,
+    "input_writes": [],
+    "scope": "Bounds of direct accesses in recovered body, including bounded loop limits; dependency input contracts are separate."
+  },
+  {
+    "addr": "0x1a26b4",
+    "name": "CCanFlatWc::DealBaseInfo",
+    "direct_input_extent": 3,
+    "input_writes": [],
+    "scope": "Bounds of direct accesses in recovered body, including bounded loop limits; dependency input contracts are separate."
+  },
+  {
+    "addr": "0x1a2774",
+    "name": "CCan_SGMW_Wc::DealBaseInfo",
+    "direct_input_extent": 4,
+    "input_writes": [],
+    "scope": "Bounds of direct accesses in recovered body, including bounded loop limits; dependency input contracts are separate."
+  },
+  {
+    "addr": "0x1a2a6e",
+    "name": "CCanLieBaoWc::DealBaseInfo",
+    "direct_input_extent": 10,
+    "input_writes": [],
+    "scope": "Bounds of direct accesses in recovered body, including bounded loop limits; dependency input contracts are separate."
+  },
+  {
+    "addr": "0x1a2d00",
+    "name": "CCanZHWc::DealBaseInfo",
+    "direct_input_extent": 8,
+    "input_writes": [],
+    "scope": "Bounds of direct accesses in recovered body, including bounded loop limits; dependency input contracts are separate."
+  },
+  {
+    "addr": "0x1a3820",
+    "name": "CCanNissanRich6Wc::DealBaseInfo",
+    "direct_input_extent": 4,
+    "input_writes": [],
+    "scope": "Bounds of direct accesses in recovered body, including bounded loop limits; dependency input contracts are separate."
+  },
+  {
+    "addr": "0x1a72f0",
+    "name": "CCanLuxgenWc::DealBaseInfo",
+    "direct_input_extent": 4,
+    "input_writes": [],
+    "scope": "Bounds of direct accesses in recovered body, including bounded loop limits; dependency input contracts are separate."
+  },
+  {
+    "addr": "0x1a7e0c",
+    "name": "CCanMgZsWc::DealBaseInfo",
+    "direct_input_extent": 8,
+    "input_writes": [],
+    "scope": "Bounds of direct accesses in recovered body, including bounded loop limits; dependency input contracts are separate."
+  },
+  {
+    "addr": "0x1a92c0",
+    "name": "CCanChanACos1Wc::DealBaseInfo",
+    "direct_input_extent": 8,
+    "input_writes": [],
+    "scope": "Bounds of direct accesses in recovered body, including bounded loop limits; dependency input contracts are separate."
+  },
+  {
+    "addr": "0x1ab524",
+    "name": "CCanDfJyX5Wc::DealBaseInfo",
+    "direct_input_extent": 8,
+    "input_writes": [],
+    "scope": "Bounds of direct accesses in recovered body, including bounded loop limits; dependency input contracts are separate."
+  },
+  {
+    "addr": "0x1adf88",
+    "name": "CCanOldFiestaWc::DealBaseInfo",
+    "direct_input_extent": 3,
+    "input_writes": [],
+    "scope": "Bounds of direct accesses in recovered body, including bounded loop limits; dependency input contracts are separate."
+  },
+  {
+    "addr": "0x1ae43c",
+    "name": "CCanFiatAllWc::DealBaseInfo",
+    "direct_input_extent": 8,
+    "input_writes": [],
+    "scope": "Bounds of direct accesses in recovered body, including bounded loop limits; dependency input contracts are separate."
+  },
+  {
+    "addr": "0x1b523c",
+    "name": "CCanBmw2_Lz::DealBaseInfo",
+    "direct_input_extent": 6,
+    "input_writes": [],
+    "scope": "Bounds of direct accesses in recovered body, including bounded loop limits; dependency input contracts are separate."
+  },
+  {
+    "addr": "0x1b56b0",
+    "name": "CCanTaTaWc::DealBaseInfo",
+    "direct_input_extent": 8,
+    "input_writes": [],
+    "scope": "Bounds of direct accesses in recovered body, including bounded loop limits; dependency input contracts are separate."
+  },
+  {
+    "addr": "0x1b60a4",
+    "name": "CCanMahindraWc::DealBaseInfo",
+    "direct_input_extent": 8,
+    "input_writes": [],
+    "scope": "Bounds of direct accesses in recovered body, including bounded loop limits; dependency input contracts are separate."
+  },
+  {
+    "addr": "0x1b8e7c",
+    "name": "CCanKaWeiWc::DealBaseInfo",
+    "direct_input_extent": 4,
+    "input_writes": [],
+    "scope": "Bounds of direct accesses in recovered body, including bounded loop limits; dependency input contracts are separate."
+  },
+  {
+    "addr": "0x1bbbe0",
+    "name": "CCanWeiChaiWc::DealBaseInfo",
+    "direct_input_extent": 4,
+    "input_writes": [],
+    "scope": "Bounds of direct accesses in recovered body, including bounded loop limits; dependency input contracts are separate."
+  },
+  {
+    "addr": "0x1be018",
+    "name": "CCanGmExcelleWc::DealBaseInfo",
+    "direct_input_extent": 8,
+    "input_writes": [],
+    "scope": "Bounds of direct accesses in recovered body, including bounded loop limits; dependency input contracts are separate."
+  },
+  {
+    "addr": "0x1bf6e0",
+    "name": "CCanGmEnclaveWc::DealBaseInfo",
+    "direct_input_extent": 8,
+    "input_writes": [],
+    "scope": "Bounds of direct accesses in recovered body, including bounded loop limits; dependency input contracts are separate."
+  },
+  {
+    "addr": "0x1c0894",
+    "name": "CCanCrownhWc::DealBaseInfo",
+    "direct_input_extent": 5,
+    "input_writes": [],
+    "scope": "Bounds of direct accesses in recovered body, including bounded loop limits; dependency input contracts are separate."
+  },
+  {
+    "addr": "0x1c1034",
+    "name": "CCanAudiWithCdXbs::DealBaseInfo",
+    "direct_input_extent": 1,
+    "input_writes": [],
+    "scope": "Bounds of direct accesses in recovered body, including bounded loop limits; dependency input contracts are separate."
+  },
+  {
+    "addr": "0x1c19bc",
+    "name": "CCanMitSubishiOutLanderWc::DealBaseInfo",
+    "direct_input_extent": 8,
+    "input_writes": [],
+    "scope": "Bounds of direct accesses in recovered body, including bounded loop limits; dependency input contracts are separate."
+  },
+  {
+    "addr": "0x1c479c",
+    "name": "CCanInfinitiWc::DealBaseInfo",
+    "direct_input_extent": 8,
+    "input_writes": [],
+    "scope": "Bounds of direct accesses in recovered body, including bounded loop limits; dependency input contracts are separate."
+  },
+  {
+    "addr": "0x1c6708",
+    "name": "CCanSaicAllWc::DealBaseInfo",
+    "direct_input_extent": 8,
+    "input_writes": [],
+    "scope": "Bounds of direct accesses in recovered body, including bounded loop limits; dependency input contracts are separate."
+  },
+  {
+    "addr": "0x1cbf90",
+    "name": "CCanOpelWc::DealBaseInfo",
+    "direct_input_extent": 8,
+    "input_writes": [],
+    "scope": "Bounds of direct accesses in recovered body, including bounded loop limits; dependency input contracts are separate."
+  },
+  {
+    "addr": "0x1cc658",
+    "name": "CCanFordEdgeExplorerWc::DealBaseInfo",
+    "direct_input_extent": 8,
+    "input_writes": [],
+    "scope": "Bounds of direct accesses in recovered body, including bounded loop limits; dependency input contracts are separate."
+  },
+  {
+    "addr": "0x1ce774",
+    "name": "CCanVolvoWc::DealBaseInfo",
+    "direct_input_extent": 8,
+    "input_writes": [],
+    "scope": "Bounds of direct accesses in recovered body, including bounded loop limits; dependency input contracts are separate."
+  },
+  {
+    "addr": "0x1d2884",
+    "name": "CCanSAABWc::DealBaseInfo",
+    "direct_input_extent": 8,
+    "input_writes": [],
+    "scope": "Bounds of direct accesses in recovered body, including bounded loop limits; dependency input contracts are separate."
+  },
+  {
+    "addr": "0x1d4f18",
+    "name": "CCanUazWc::DealBaseInfo",
+    "direct_input_extent": 8,
+    "input_writes": [],
+    "scope": "Bounds of direct accesses in recovered body, including bounded loop limits; dependency input contracts are separate."
+  },
+  {
+    "addr": "0x1dd420",
+    "name": "CCanYuTongFl::DealBaseInfo",
+    "direct_input_extent": 20,
+    "input_writes": [],
+    "scope": "Bounds of direct accesses in recovered body, including bounded loop limits; dependency input contracts are separate."
+  },
+  {
+    "addr": "0x1eb284",
+    "name": "CCanPeroduaWc::DealBaseInfo",
+    "direct_input_extent": 8,
+    "input_writes": [],
+    "scope": "Bounds of direct accesses in recovered body, including bounded loop limits; dependency input contracts are separate."
+  },
+  {
+    "addr": "0x1f407c",
+    "name": "CCanAudiWc::DealBaseInfo",
+    "direct_input_extent": 14,
+    "input_writes": [],
+    "scope": "Bounds of direct accesses in recovered body, including bounded loop limits; dependency input contracts are separate."
+  },
+  {
+    "addr": "0x1f5ed8",
+    "name": "CCanSubuarWc::DealBaseInfo",
+    "direct_input_extent": 8,
+    "input_writes": [],
+    "scope": "Bounds of direct accesses in recovered body, including bounded loop limits; dependency input contracts are separate."
+  },
+  {
+    "addr": "0x1fb24c",
+    "name": "CCanG2Ts::DealBaseInfo",
+    "direct_input_extent": 3,
+    "input_writes": [],
+    "scope": "Bounds of direct accesses in recovered body, including bounded loop limits; dependency input contracts are separate."
+  },
+  {
+    "addr": "0x1fc494",
+    "name": "CCanBaoTengWc::DealBaseInfo",
+    "direct_input_extent": 8,
+    "input_writes": [],
+    "scope": "Bounds of direct accesses in recovered body, including bounded loop limits; dependency input contracts are separate."
+  }
+]

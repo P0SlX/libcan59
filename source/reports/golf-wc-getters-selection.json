@@ -1,0 +1,158 @@
+[
+  {
+    "index": "693",
+    "table_vma": "0x255080",
+    "name": "GolfWcGetAcData",
+    "signature": "(ILcom/lgb/canmodule/CanDataInfo$GolfWcACData;)V",
+    "pointer": "0xebddd",
+    "addr": "0xebddc",
+    "thumb": "True",
+    "symbols": [
+      "GolfWcGetAcData"
+    ]
+  },
+  {
+    "index": "694",
+    "table_vma": "0x25508c",
+    "name": "GolfWcGetParkingManoeuvring",
+    "signature": "(ILcom/lgb/canmodule/CanDataInfo$GolfWcParkingManoeuvring;)V",
+    "pointer": "0xebe8d",
+    "addr": "0xebe8c",
+    "thumb": "True",
+    "symbols": [
+      "GolfWcGetParkingManoeuvring"
+    ]
+  },
+  {
+    "index": "695",
+    "table_vma": "0x255098",
+    "name": "GolfWcGetTyresData",
+    "signature": "(ILcom/lgb/canmodule/CanDataInfo$GolfWcTyres;)V",
+    "pointer": "0xebfa1",
+    "addr": "0xebfa0",
+    "thumb": "True",
+    "symbols": [
+      "GolfWcGetTyresData"
+    ]
+  },
+  {
+    "index": "696",
+    "table_vma": "0x2550a4",
+    "name": "GolfWcGetAssistData",
+    "signature": "(ILcom/lgb/canmodule/CanDataInfo$GolfWcAssist;)V",
+    "pointer": "0xec051",
+    "addr": "0xec050",
+    "thumb": "True",
+    "symbols": [
+      "GolfWcGetAssistData"
+    ]
+  },
+  {
+    "index": "698",
+    "table_vma": "0x2550bc",
+    "name": "GolfWcGetLight2Data",
+    "signature": "(ILcom/lgb/canmodule/CanDataInfo$GolfWcLight2;)V",
+    "pointer": "0xec275",
+    "addr": "0xec274",
+    "thumb": "True",
+    "symbols": [
+      "GolfWcGetLight2Data"
+    ]
+  },
+  {
+    "index": "699",
+    "table_vma": "0x2550c8",
+    "name": "GolfWcGetLightData",
+    "signature": "(ILcom/lgb/canmodule/CanDataInfo$GolfWcLight;)V",
+    "pointer": "0xec349",
+    "addr": "0xec348",
+    "thumb": "True",
+    "symbols": [
+      "GolfWcGetLightData"
+    ]
+  },
+  {
+    "index": "700",
+    "table_vma": "0x2550d4",
+    "name": "GolfWcGetMirrorWipersData",
+    "signature": "(ILcom/lgb/canmodule/CanDataInfo$GolfWcMirrorWipers;)V",
+    "pointer": "0xec47d",
+    "addr": "0xec47c",
+    "thumb": "True",
+    "symbols": [
+      "GolfWcGetMirrorWipersData"
+    ]
+  },
+  {
+    "index": "701",
+    "table_vma": "0x2550e0",
+    "name": "GolfWcGetOpeningAndClosingData",
+    "signature": "(ILcom/lgb/canmodule/CanDataInfo$GolfWcOpeningAndClosing;)V",
+    "pointer": "0xec561",
+    "addr": "0xec560",
+    "thumb": "True",
+    "symbols": [
+      "GolfWcGetOpeningAndClosingData"
+    ]
+  },
+  {
+    "index": "702",
+    "table_vma": "0x2550ec",
+    "name": "GolfWcGetDisplayData",
+    "signature": "(ILcom/lgb/canmodule/CanDataInfo$GolfWcDisplay;)V",
+    "pointer": "0xec655",
+    "addr": "0xec654",
+    "thumb": "True",
+    "symbols": [
+      "GolfWcGetDisplayData"
+    ]
+  },
+  {
+    "index": "703",
+    "table_vma": "0x2550f8",
+    "name": "GolfWcGetSportModeInfo",
+    "signature": "(ILcom/lgb/canmodule/CanDataInfo$GolfWcSportModeInfo;)V",
+    "pointer": "0xec769",
+    "addr": "0xec768",
+    "thumb": "True",
+    "symbols": [
+      "GolfWcGetSportModeInfo"
+    ]
+  },
+  {
+    "index": "704",
+    "table_vma": "0x255104",
+    "name": "GolfWcGetDrivingModeSelection",
+    "signature": "(ILcom/lgb/canmodule/CanDataInfo$GolfWcDrivingModeSelection;)V",
+    "pointer": "0xec7f9",
+    "addr": "0xec7f8",
+    "thumb": "True",
+    "symbols": [
+      "GolfWcGetDrivingModeSelection"
+    ]
+  },
+  {
+    "index": "705",
+    "table_vma": "0x255110",
+    "name": "GolfWcGetDrivingMode2Selection",
+    "signature": "(ILcom/lgb/canmodule/CanDataInfo$GolfWcDrivingMode2Selection;)V",
+    "pointer": "0xec94d",
+    "addr": "0xec94c",
+    "thumb": "True",
+    "symbols": [
+      "GolfWcGetDrivingMode2Selection"
+    ]
+  },
+  {
+    "index": "706",
+    "table_vma": "0x25511c",
+    "name": "GolfWcGetDwData",
+    "signature": "(ILcom/lgb/canmodule/CanDataInfo$GolfWcDw;)V",
+    "pointer": "0xecab1",
+    "addr": "0xecab0",
+    "thumb": "True",
+    "symbols": [
+      "GolfWcGetDwData"
+    ]
+  }
+]

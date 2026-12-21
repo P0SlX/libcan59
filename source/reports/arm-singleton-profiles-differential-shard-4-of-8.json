@@ -1,0 +1,28 @@
+{
+  "executed_test": "tools/test_singleton_profiles_arm.py",
+  "functions": 491,
+  "selected_functions": 61,
+  "shard_count": 8,
+  "shard_index": 4,
+  "trials_per_function": 65536,
+  "start_case": 0,
+  "debug_address": null,
+  "repeats": 3,
+  "comparisons": 11993088,
+  "returncode": 0,
+  "stdout": "PASS: 491 isolated vehicle profile exports match original ARM\n",
+  "stderr": "",
+  "source_sha256": {
+    "../libcan59.so": "2b2b7f57833299ce909706a4e23549bcfe0f1d106ef3204243a0fc4098e45a84",
+    "../reverse-engineering/recovered/index.json": "7852b78f9e76af7d9d7b2dcdf6b82eb92a8d782e9da8106342f30c7caeda02ac",
+    "../reverse-engineering/scripts/inventory.py": "3e0d6f0f5af8b921d15ee902aed0e13ceb7c4ff3965ee3f6407729552b6c0240",
+    "abi/singleton_profiles.cpp": "b5bb7d90cba3f35e266cb2c0ff37593c9ae837e89fbd596f1b3be8e6deb86b07",
+    "include/can59/abi/SingletonProfiles.hpp": "6288ce82e81833bfbcc501624c5db668d535652a0d014764760fc656c052575a",
+    "reports/singleton-profiles.json": "b25552e76e0c6f546fbee59d840711e8d5ec9617ef992c2acdd143ffc485ab0e",
+    "tests/support/legacy_symbols.hpp": "122fbb4a0acb8908e20ddf59b02134c6052b84bb9962091f1faf5e5e34926f76",
+    "tools/test_provenance.py": "a3f50e9681685ddcbec00b70afe27d0838b5a59346caf37f287c621e5e9a9ebb",
+    "tools/test_singleton_profiles_arm.py": "c5460ed7704a047345479f17ed211494fc46d3ac9e647559ef1308f16e71f5bb",
+    "tools/toolchain.py": "ea525fa4ab4b06c3fc3c2c41c3f3ca70de20e403104288cc658a43c309c50120"
+  },
+  "scope": "491 isolated profile exports over all byte pairs and three repeated calls. Compares full objects and packets, pointer aliasing, virtual calls, callback order and mutations, persistent global state, indexed settings, keys and return registers."
+}

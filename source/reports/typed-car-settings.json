@@ -1,0 +1,2372 @@
+[
+  {
+    "addr": "0x11fe80",
+    "name": "CCanToyota::CarSet",
+    "symbols": [
+      "_ZN10CCanToyota6CarSetEhh"
+    ],
+    "dependencies": {
+      "_ZN10CCanToyota8SaveLangEi": {
+        "addr": "0x11f9f6",
+        "name": "CCanToyota::SaveLang(int)",
+        "symbol": "_ZN10CCanToyota8SaveLangEi",
+        "types": [
+          "void*",
+          "int"
+        ],
+        "return": "void",
+        "member": true,
+        "inferred_kuna_return": "void"
+      }
+    },
+    "types": [
+      "void*",
+      "unsigned char",
+      "unsigned char"
+    ],
+    "return": "void",
+    "source": "abi/car_settings.cpp",
+    "output": "evidence/typed-car-settings/11fe80.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-car-settings/batch.assertions",
+    "assertions_sha256": "48ac9338a97c02b7090b43f5ef22699f65316f29b79a2c0d52e2a2a630ad1370",
+    "output_sha256": "4c976955ac19f8cac66aaecd9cd55968641ddd3cceb66121b637e8f815e7ea42",
+    "json_output": "evidence/typed-car-settings/batch.json",
+    "json_sha256": "0614f45b5f9953d1d9d7cb8b5606e8d759380bb1f37b31d3b70f51366f178bd9"
+  },
+  {
+    "addr": "0x1232d0",
+    "name": "CCanNissan::CarSet",
+    "symbols": [
+      "_ZN10CCanNissan6CarSetEhh"
+    ],
+    "dependencies": {
+      "_Z5Sleepi": {
+        "addr": "0xc8ca8",
+        "name": "Sleep(int)",
+        "symbol": "_Z5Sleepi",
+        "types": [
+          "int"
+        ],
+        "return": "unsigned int",
+        "member": false,
+        "inferred_kuna_return": "cxa_finalize(void)"
+      }
+    },
+    "types": [
+      "void*",
+      "unsigned char",
+      "unsigned char"
+    ],
+    "return": "void",
+    "source": "abi/car_settings.cpp",
+    "output": "evidence/typed-car-settings/1232d0.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-car-settings/batch.assertions",
+    "assertions_sha256": "48ac9338a97c02b7090b43f5ef22699f65316f29b79a2c0d52e2a2a630ad1370",
+    "output_sha256": "588e1ab775912b0a4c68e7b3d526e9645828b1ecd426a47ab9c94c66483cf3f4",
+    "json_output": "evidence/typed-car-settings/batch.json",
+    "json_sha256": "0614f45b5f9953d1d9d7cb8b5606e8d759380bb1f37b31d3b70f51366f178bd9"
+  },
+  {
+    "addr": "0x125858",
+    "name": "CCanAccord::CarSet",
+    "symbols": [
+      "_ZN10CCanAccord6CarSetEhh"
+    ],
+    "dependencies": {
+      "_ZN10CCanAccord12ScrLightSaveEi": {
+        "addr": "0x125830",
+        "name": "CCanAccord::ScrLightSave(int)",
+        "symbol": "_ZN10CCanAccord12ScrLightSaveEi",
+        "types": [
+          "void*",
+          "int"
+        ],
+        "return": "void",
+        "member": true,
+        "inferred_kuna_return": "void"
+      }
+    },
+    "types": [
+      "void*",
+      "unsigned char",
+      "unsigned char"
+    ],
+    "return": "void",
+    "source": "abi/car_settings.cpp",
+    "output": "evidence/typed-car-settings/125858.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-car-settings/batch.assertions",
+    "assertions_sha256": "48ac9338a97c02b7090b43f5ef22699f65316f29b79a2c0d52e2a2a630ad1370",
+    "output_sha256": "99ef694a9bf22b3924f4fcf91cd8bd5c5b5f50161999d0c8821dd953c8eeceab",
+    "json_output": "evidence/typed-car-settings/batch.json",
+    "json_sha256": "0614f45b5f9953d1d9d7cb8b5606e8d759380bb1f37b31d3b70f51366f178bd9"
+  },
+  {
+    "addr": "0x127c04",
+    "name": "CCanPSA::CarSet",
+    "symbols": [
+      "_ZN7CCanPSA6CarSetEhh"
+    ],
+    "dependencies": {
+      "_ZN7CCanPSA8SaveLangEi": {
+        "addr": "0x127bf2",
+        "name": "CCanPSA::SaveLang(int)",
+        "symbol": "_ZN7CCanPSA8SaveLangEi",
+        "types": [
+          "void*",
+          "int"
+        ],
+        "return": "void",
+        "member": true,
+        "inferred_kuna_return": "void"
+      }
+    },
+    "types": [
+      "void*",
+      "unsigned char",
+      "unsigned char"
+    ],
+    "return": "void",
+    "source": "abi/car_settings.cpp",
+    "output": "evidence/typed-car-settings/127c04.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-car-settings/batch.assertions",
+    "assertions_sha256": "48ac9338a97c02b7090b43f5ef22699f65316f29b79a2c0d52e2a2a630ad1370",
+    "output_sha256": "665fd16a63519b5ebedb9bdf2c3b1feba9dab3959fee068cc78bc4dc63a1df83",
+    "json_output": "evidence/typed-car-settings/batch.json",
+    "json_sha256": "0614f45b5f9953d1d9d7cb8b5606e8d759380bb1f37b31d3b70f51366f178bd9"
+  },
+  {
+    "addr": "0x12b4f8",
+    "name": "CCanHyundai::CarSet",
+    "symbols": [
+      "_ZN11CCanHyundai6CarSetEhh"
+    ],
+    "dependencies": {},
+    "types": [
+      "void*",
+      "unsigned char",
+      "unsigned char"
+    ],
+    "return": "void",
+    "source": "abi/car_settings.cpp",
+    "output": "evidence/typed-car-settings/12b4f8.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-car-settings/batch.assertions",
+    "assertions_sha256": "48ac9338a97c02b7090b43f5ef22699f65316f29b79a2c0d52e2a2a630ad1370",
+    "output_sha256": "db08d4f2abf840aff92871d9e54859788c6b8d26fea4228054250191a88bdd34",
+    "json_output": "evidence/typed-car-settings/batch.json",
+    "json_sha256": "0614f45b5f9953d1d9d7cb8b5606e8d759380bb1f37b31d3b70f51366f178bd9"
+  },
+  {
+    "addr": "0x130e54",
+    "name": "CCanMG_GS::CarTypeSet",
+    "symbols": [
+      "_ZN9CCanMG_GS10CarTypeSetEv"
+    ],
+    "dependencies": {
+      "_ZNK4CCan13GetCanSubTypeEv": {
+        "addr": "0xc48ca",
+        "name": "CCan::GetCanSubType() const",
+        "symbol": "_ZNK4CCan13GetCanSubTypeEv",
+        "types": [
+          "void*"
+        ],
+        "return": "unsigned int",
+        "member": true,
+        "inferred_kuna_return": "unsigned int"
+      }
+    },
+    "types": [
+      "void*"
+    ],
+    "return": "void",
+    "source": "abi/car_settings.cpp",
+    "output": "evidence/typed-car-settings/130e54.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-car-settings/batch.assertions",
+    "assertions_sha256": "48ac9338a97c02b7090b43f5ef22699f65316f29b79a2c0d52e2a2a630ad1370",
+    "output_sha256": "856059df7eb9ba75d5121b0824ba095076384e51f1b5480ab0451e6137326d9e",
+    "json_output": "evidence/typed-car-settings/batch.json",
+    "json_sha256": "0614f45b5f9953d1d9d7cb8b5606e8d759380bb1f37b31d3b70f51366f178bd9"
+  },
+  {
+    "addr": "0x138658",
+    "name": "CCanBMWHc::CarSet",
+    "symbols": [
+      "_ZN9CCanBMWHc6CarSetER12BMW_Settings"
+    ],
+    "dependencies": {},
+    "types": [
+      "void*",
+      "void*"
+    ],
+    "return": "void",
+    "source": "abi/car_settings.cpp",
+    "output": "evidence/typed-car-settings/138658.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-car-settings/batch.assertions",
+    "assertions_sha256": "48ac9338a97c02b7090b43f5ef22699f65316f29b79a2c0d52e2a2a630ad1370",
+    "output_sha256": "80ff59b8fd4bbd69d6c0a96db6c66768a61047ca231d705cc26400d384fa9a97",
+    "json_output": "evidence/typed-car-settings/batch.json",
+    "json_sha256": "0614f45b5f9953d1d9d7cb8b5606e8d759380bb1f37b31d3b70f51366f178bd9"
+  },
+  {
+    "addr": "0x13869a",
+    "name": "CCanBMWHc::CarSet",
+    "symbols": [
+      "_ZN9CCanBMWHc6CarSetEhh"
+    ],
+    "dependencies": {
+      "_ZN9CCanBMWHc6CarSetER12BMW_Settings": {
+        "addr": "0x138658",
+        "name": "CCanBMWHc::CarSet(BMW_Settings&)",
+        "symbol": "_ZN9CCanBMWHc6CarSetER12BMW_Settings",
+        "types": [
+          "void*",
+          "void*"
+        ],
+        "return": "void",
+        "member": true,
+        "inferred_kuna_return": "void"
+      }
+    },
+    "types": [
+      "void*",
+      "unsigned char",
+      "unsigned char"
+    ],
+    "return": "void",
+    "source": "abi/car_settings.cpp",
+    "output": "evidence/typed-car-settings/13869a.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-car-settings/batch.assertions",
+    "assertions_sha256": "48ac9338a97c02b7090b43f5ef22699f65316f29b79a2c0d52e2a2a630ad1370",
+    "output_sha256": "fbe7b45a007cf328d28e1cacc1d39e599f42f0df09d198a24116263b38e40a56",
+    "json_output": "evidence/typed-car-settings/batch.json",
+    "json_sha256": "0614f45b5f9953d1d9d7cb8b5606e8d759380bb1f37b31d3b70f51366f178bd9"
+  },
+  {
+    "addr": "0x13ce0c",
+    "name": "CCanHM_M5::CarSet",
+    "symbols": [
+      "_ZN9CCanHM_M56CarSetEhh"
+    ],
+    "dependencies": {
+      "_Z5Sleepi": {
+        "addr": "0xc8ca8",
+        "name": "Sleep(int)",
+        "symbol": "_Z5Sleepi",
+        "types": [
+          "int"
+        ],
+        "return": "unsigned int",
+        "member": false,
+        "inferred_kuna_return": "cxa_finalize(void)"
+      }
+    },
+    "types": [
+      "void*",
+      "unsigned char",
+      "unsigned char"
+    ],
+    "return": "void",
+    "source": "abi/car_settings.cpp",
+    "output": "evidence/typed-car-settings/13ce0c.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-car-settings/batch.assertions",
+    "assertions_sha256": "48ac9338a97c02b7090b43f5ef22699f65316f29b79a2c0d52e2a2a630ad1370",
+    "output_sha256": "5cd3f5e023e89d8096ad3ae7c8f7fe4b530dd1efa50afedd2e28880e07b254f4",
+    "json_output": "evidence/typed-car-settings/batch.json",
+    "json_sha256": "0614f45b5f9953d1d9d7cb8b5606e8d759380bb1f37b31d3b70f51366f178bd9"
+  },
+  {
+    "addr": "0x13da48",
+    "name": "CCanFengshenAX7::CarSet",
+    "symbols": [
+      "_ZN15CCanFengshenAX76CarSetEhh"
+    ],
+    "dependencies": {},
+    "types": [
+      "void*",
+      "unsigned char",
+      "unsigned char"
+    ],
+    "return": "void",
+    "source": "abi/car_settings.cpp",
+    "output": "evidence/typed-car-settings/13da48.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-car-settings/batch.assertions",
+    "assertions_sha256": "48ac9338a97c02b7090b43f5ef22699f65316f29b79a2c0d52e2a2a630ad1370",
+    "output_sha256": "21758e39d7e3436c75e17bff4b874016a62068e201c3cea430af15ee0e09ff19",
+    "json_output": "evidence/typed-car-settings/batch.json",
+    "json_sha256": "0614f45b5f9953d1d9d7cb8b5606e8d759380bb1f37b31d3b70f51366f178bd9"
+  },
+  {
+    "addr": "0x13dd48",
+    "name": "CCanOldFiesta::CarSet",
+    "symbols": [
+      "_ZN13CCanOldFiesta6CarSetEhh"
+    ],
+    "dependencies": {},
+    "types": [
+      "void*",
+      "unsigned char",
+      "unsigned char"
+    ],
+    "return": "unsigned int",
+    "source": "abi/car_settings.cpp",
+    "output": "evidence/typed-car-settings/13dd48.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-car-settings/batch.assertions",
+    "assertions_sha256": "48ac9338a97c02b7090b43f5ef22699f65316f29b79a2c0d52e2a2a630ad1370",
+    "output_sha256": "c27b630538260a69f0d94998652508a88360416603a69e53b326c57ef8a32532",
+    "json_output": "evidence/typed-car-settings/batch.json",
+    "json_sha256": "0614f45b5f9953d1d9d7cb8b5606e8d759380bb1f37b31d3b70f51366f178bd9"
+  },
+  {
+    "addr": "0x141736",
+    "name": "CCanCheryAiRuize::CarSet",
+    "symbols": [
+      "_ZN16CCanCheryAiRuize6CarSetEhh"
+    ],
+    "dependencies": {
+      "_Z5Sleepi": {
+        "addr": "0xc8ca8",
+        "name": "Sleep(int)",
+        "symbol": "_Z5Sleepi",
+        "types": [
+          "int"
+        ],
+        "return": "unsigned int",
+        "member": false,
+        "inferred_kuna_return": "cxa_finalize(void)"
+      }
+    },
+    "types": [
+      "void*",
+      "unsigned char",
+      "unsigned char"
+    ],
+    "return": "void",
+    "source": "abi/car_settings.cpp",
+    "output": "evidence/typed-car-settings/141736.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-car-settings/batch.assertions",
+    "assertions_sha256": "48ac9338a97c02b7090b43f5ef22699f65316f29b79a2c0d52e2a2a630ad1370",
+    "output_sha256": "9a6b3ec3efa1be8ab66e855ac1ca5aefdb6438f1cdab248858d66da1d1b13db5",
+    "json_output": "evidence/typed-car-settings/batch.json",
+    "json_sha256": "0614f45b5f9953d1d9d7cb8b5606e8d759380bb1f37b31d3b70f51366f178bd9"
+  },
+  {
+    "addr": "0x145fe4",
+    "name": "CCanDfFg580::CarTypeSet",
+    "symbols": [
+      "_ZN11CCanDfFg58010CarTypeSetEv"
+    ],
+    "dependencies": {
+      "_ZN11CCanDfFg5807CarTypeEhh": {
+        "addr": "0x145fd2",
+        "name": "CCanDfFg580::CarType(unsigned char, unsigned char)",
+        "symbol": "_ZN11CCanDfFg5807CarTypeEhh",
+        "types": [
+          "void*",
+          "unsigned char",
+          "unsigned char"
+        ],
+        "return": "unsigned int",
+        "member": true,
+        "inferred_kuna_return": "void"
+      },
+      "_ZNK4CCan13GetCanSubTypeEv": {
+        "addr": "0xc48ca",
+        "name": "CCan::GetCanSubType() const",
+        "symbol": "_ZNK4CCan13GetCanSubTypeEv",
+        "types": [
+          "void*"
+        ],
+        "return": "unsigned int",
+        "member": true,
+        "inferred_kuna_return": "unsigned int"
+      }
+    },
+    "types": [
+      "void*"
+    ],
+    "return": "unsigned int",
+    "source": "abi/car_settings.cpp",
+    "output": "evidence/typed-car-settings/145fe4.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-car-settings/batch.assertions",
+    "assertions_sha256": "48ac9338a97c02b7090b43f5ef22699f65316f29b79a2c0d52e2a2a630ad1370",
+    "output_sha256": "4cda444a3610538bf82428e5410e0a8977a5cbdc6df49ac0c4eabc11ee7307ad",
+    "json_output": "evidence/typed-car-settings/batch.json",
+    "json_sha256": "0614f45b5f9953d1d9d7cb8b5606e8d759380bb1f37b31d3b70f51366f178bd9"
+  },
+  {
+    "addr": "0x1495a4",
+    "name": "CCanGeelyEC7::CarSet",
+    "symbols": [
+      "_ZN12CCanGeelyEC76CarSetEhh"
+    ],
+    "dependencies": {
+      "_Z5Sleepi": {
+        "addr": "0xc8ca8",
+        "name": "Sleep(int)",
+        "symbol": "_Z5Sleepi",
+        "types": [
+          "int"
+        ],
+        "return": "unsigned int",
+        "member": false,
+        "inferred_kuna_return": "cxa_finalize(void)"
+      }
+    },
+    "types": [
+      "void*",
+      "unsigned char",
+      "unsigned char"
+    ],
+    "return": "void",
+    "source": "abi/car_settings.cpp",
+    "output": "evidence/typed-car-settings/1495a4.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-car-settings/batch.assertions",
+    "assertions_sha256": "48ac9338a97c02b7090b43f5ef22699f65316f29b79a2c0d52e2a2a630ad1370",
+    "output_sha256": "404c02478161597f54100b0594610808b2f9af7c2ca8b87e139b920b2f197afc",
+    "json_output": "evidence/typed-car-settings/batch.json",
+    "json_sha256": "0614f45b5f9953d1d9d7cb8b5606e8d759380bb1f37b31d3b70f51366f178bd9"
+  },
+  {
+    "addr": "0x14ad9e",
+    "name": "CCanCS75::CarTypeSet",
+    "symbols": [
+      "_ZN8CCanCS7510CarTypeSetEv"
+    ],
+    "dependencies": {
+      "_Z12GetTickCountv": {
+        "addr": "0xc8034",
+        "name": "GetTickCount()",
+        "symbol": "_Z12GetTickCountv",
+        "types": [],
+        "return": "unsigned int",
+        "member": false,
+        "inferred_kuna_return": "int4"
+      },
+      "_ZN8CCanCS757CarTypeEhh": {
+        "addr": "0x14ad86",
+        "name": "CCanCS75::CarType(unsigned char, unsigned char)",
+        "symbol": "_ZN8CCanCS757CarTypeEhh",
+        "types": [
+          "void*",
+          "unsigned char",
+          "unsigned char"
+        ],
+        "return": "void",
+        "member": true,
+        "inferred_kuna_return": "void"
+      },
+      "_ZNK4CCan13GetCanSubTypeEv": {
+        "addr": "0xc48ca",
+        "name": "CCan::GetCanSubType() const",
+        "symbol": "_ZNK4CCan13GetCanSubTypeEv",
+        "types": [
+          "void*"
+        ],
+        "return": "unsigned int",
+        "member": true,
+        "inferred_kuna_return": "unsigned int"
+      }
+    },
+    "types": [
+      "void*"
+    ],
+    "return": "void",
+    "source": "abi/car_settings.cpp",
+    "output": "evidence/typed-car-settings/14ad9e.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-car-settings/batch.assertions",
+    "assertions_sha256": "48ac9338a97c02b7090b43f5ef22699f65316f29b79a2c0d52e2a2a630ad1370",
+    "output_sha256": "8fc87a4eddc97e2732d16b146dac1683f639f1315541d85f3782b1a4381243c5",
+    "json_output": "evidence/typed-car-settings/batch.json",
+    "json_sha256": "0614f45b5f9953d1d9d7cb8b5606e8d759380bb1f37b31d3b70f51366f178bd9"
+  },
+  {
+    "addr": "0x14b868",
+    "name": "CCanAccord7::CarTypeSet",
+    "symbols": [
+      "_ZN11CCanAccord710CarTypeSetEh"
+    ],
+    "dependencies": {},
+    "types": [
+      "void*",
+      "unsigned char"
+    ],
+    "return": "void",
+    "source": "abi/car_settings.cpp",
+    "output": "evidence/typed-car-settings/14b868.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-car-settings/batch.assertions",
+    "assertions_sha256": "48ac9338a97c02b7090b43f5ef22699f65316f29b79a2c0d52e2a2a630ad1370",
+    "output_sha256": "8379cba1d9333fad1514e1aa852a96eaf6327c72be1ca04965aa94d9fa03ae65",
+    "json_output": "evidence/typed-car-settings/batch.json",
+    "json_sha256": "0614f45b5f9953d1d9d7cb8b5606e8d759380bb1f37b31d3b70f51366f178bd9"
+  },
+  {
+    "addr": "0x14e5f6",
+    "name": "CCanHM_FML::CarSet",
+    "symbols": [
+      "_ZN10CCanHM_FML6CarSetEh"
+    ],
+    "dependencies": {},
+    "types": [
+      "void*",
+      "unsigned char"
+    ],
+    "return": "void",
+    "source": "abi/car_settings.cpp",
+    "output": "evidence/typed-car-settings/14e5f6.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-car-settings/batch.assertions",
+    "assertions_sha256": "48ac9338a97c02b7090b43f5ef22699f65316f29b79a2c0d52e2a2a630ad1370",
+    "output_sha256": "4b857ba7435409efdd0655a87e0d4bce365468a0fb7c7011673ddf00f274b46c",
+    "json_output": "evidence/typed-car-settings/batch.json",
+    "json_sha256": "0614f45b5f9953d1d9d7cb8b5606e8d759380bb1f37b31d3b70f51366f178bd9"
+  },
+  {
+    "addr": "0x14f354",
+    "name": "CCanBMW_X1::CarSet",
+    "symbols": [
+      "_ZN10CCanBMW_X16CarSetEh"
+    ],
+    "dependencies": {},
+    "types": [
+      "void*",
+      "unsigned char"
+    ],
+    "return": "void",
+    "source": "abi/car_settings.cpp",
+    "output": "evidence/typed-car-settings/14f354.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-car-settings/batch.assertions",
+    "assertions_sha256": "48ac9338a97c02b7090b43f5ef22699f65316f29b79a2c0d52e2a2a630ad1370",
+    "output_sha256": "25ea7d1c8cb8a2fa1cb5b2b858655807b60c27e1abb98c734e4aca26692ff6f1",
+    "json_output": "evidence/typed-car-settings/batch.json",
+    "json_sha256": "0614f45b5f9953d1d9d7cb8b5606e8d759380bb1f37b31d3b70f51366f178bd9"
+  },
+  {
+    "addr": "0x1525c2",
+    "name": "CCanGeelyBoy::CarSet",
+    "symbols": [
+      "_ZN12CCanGeelyBoy6CarSetEhh"
+    ],
+    "dependencies": {
+      "_Z5Sleepi": {
+        "addr": "0xc8ca8",
+        "name": "Sleep(int)",
+        "symbol": "_Z5Sleepi",
+        "types": [
+          "int"
+        ],
+        "return": "unsigned int",
+        "member": false,
+        "inferred_kuna_return": "cxa_finalize(void)"
+      }
+    },
+    "types": [
+      "void*",
+      "unsigned char",
+      "unsigned char"
+    ],
+    "return": "void",
+    "source": "abi/car_settings.cpp",
+    "output": "evidence/typed-car-settings/1525c2.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-car-settings/batch.assertions",
+    "assertions_sha256": "48ac9338a97c02b7090b43f5ef22699f65316f29b79a2c0d52e2a2a630ad1370",
+    "output_sha256": "7d093765ba3dbc4e7fbae095deb2fc4c406f15718a3e00b65261bf68e942c19e",
+    "json_output": "evidence/typed-car-settings/batch.json",
+    "json_sha256": "0614f45b5f9953d1d9d7cb8b5606e8d759380bb1f37b31d3b70f51366f178bd9"
+  },
+  {
+    "addr": "0x154ab8",
+    "name": "CCanBlsuM3::CarSet",
+    "symbols": [
+      "_ZN10CCanBlsuM36CarSetEh"
+    ],
+    "dependencies": {},
+    "types": [
+      "void*",
+      "unsigned char"
+    ],
+    "return": "void",
+    "source": "abi/car_settings.cpp",
+    "output": "evidence/typed-car-settings/154ab8.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-car-settings/batch.assertions",
+    "assertions_sha256": "48ac9338a97c02b7090b43f5ef22699f65316f29b79a2c0d52e2a2a630ad1370",
+    "output_sha256": "7d6f93d6e1a498b58eadfa37ffccd129a52db4450df40650840e448f2d30bcb1",
+    "json_output": "evidence/typed-car-settings/batch.json",
+    "json_sha256": "0614f45b5f9953d1d9d7cb8b5606e8d759380bb1f37b31d3b70f51366f178bd9"
+  },
+  {
+    "addr": "0x1554a6",
+    "name": "CCanBaicEC180::CarSet",
+    "symbols": [
+      "_ZN13CCanBaicEC1806CarSetEh"
+    ],
+    "dependencies": {},
+    "types": [
+      "void*",
+      "unsigned char"
+    ],
+    "return": "void",
+    "source": "abi/car_settings.cpp",
+    "output": "evidence/typed-car-settings/1554a6.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-car-settings/batch.assertions",
+    "assertions_sha256": "48ac9338a97c02b7090b43f5ef22699f65316f29b79a2c0d52e2a2a630ad1370",
+    "output_sha256": "2f4494a44c7ce7994677280d5aa53021aa144aca688ccd3ff4b6765d746009f2",
+    "json_output": "evidence/typed-car-settings/batch.json",
+    "json_sha256": "0614f45b5f9953d1d9d7cb8b5606e8d759380bb1f37b31d3b70f51366f178bd9"
+  },
+  {
+    "addr": "0x155932",
+    "name": "CCanAlsvinV7::CarSet",
+    "symbols": [
+      "_ZN12CCanAlsvinV76CarSetEhh"
+    ],
+    "dependencies": {
+      "_Z5Sleepi": {
+        "addr": "0xc8ca8",
+        "name": "Sleep(int)",
+        "symbol": "_Z5Sleepi",
+        "types": [
+          "int"
+        ],
+        "return": "unsigned int",
+        "member": false,
+        "inferred_kuna_return": "cxa_finalize(void)"
+      }
+    },
+    "types": [
+      "void*",
+      "unsigned char",
+      "unsigned char"
+    ],
+    "return": "void",
+    "source": "abi/car_settings.cpp",
+    "output": "evidence/typed-car-settings/155932.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-car-settings/batch.assertions",
+    "assertions_sha256": "48ac9338a97c02b7090b43f5ef22699f65316f29b79a2c0d52e2a2a630ad1370",
+    "output_sha256": "da3d269c8b49f31412ec1051c9b56568bc9a5a4ea39b67e0d42d9dbad69d8b5c",
+    "json_output": "evidence/typed-car-settings/batch.json",
+    "json_sha256": "0614f45b5f9953d1d9d7cb8b5606e8d759380bb1f37b31d3b70f51366f178bd9"
+  },
+  {
+    "addr": "0x168ae2",
+    "name": "CCanRenaulKoleos::CarSet",
+    "symbols": [
+      "_ZN16CCanRenaulKoleos6CarSetEiii"
+    ],
+    "dependencies": {},
+    "types": [
+      "void*",
+      "int",
+      "int",
+      "int"
+    ],
+    "return": "void",
+    "source": "abi/car_settings.cpp",
+    "output": "evidence/typed-car-settings/168ae2.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-car-settings/batch.assertions",
+    "assertions_sha256": "48ac9338a97c02b7090b43f5ef22699f65316f29b79a2c0d52e2a2a630ad1370",
+    "output_sha256": "1f9d21c6c00058376515ca6ac7f8762f4d4968358fa17d68752cc3e5e7acea62",
+    "json_output": "evidence/typed-car-settings/batch.json",
+    "json_sha256": "0614f45b5f9953d1d9d7cb8b5606e8d759380bb1f37b31d3b70f51366f178bd9"
+  },
+  {
+    "addr": "0x170e82",
+    "name": "CCanToyotaWc::CarSet",
+    "symbols": [
+      "_ZN12CCanToyotaWc6CarSetEhhh"
+    ],
+    "dependencies": {},
+    "types": [
+      "void*",
+      "unsigned char",
+      "unsigned char",
+      "unsigned char"
+    ],
+    "return": "void",
+    "source": "abi/car_settings.cpp",
+    "output": "evidence/typed-car-settings/170e82.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-car-settings/batch.assertions",
+    "assertions_sha256": "48ac9338a97c02b7090b43f5ef22699f65316f29b79a2c0d52e2a2a630ad1370",
+    "output_sha256": "827c21b76c5ec9699046df6ee25fb50d5347b578a881f75c421acf152c5b65bd",
+    "json_output": "evidence/typed-car-settings/batch.json",
+    "json_sha256": "0614f45b5f9953d1d9d7cb8b5606e8d759380bb1f37b31d3b70f51366f178bd9"
+  },
+  {
+    "addr": "0x177b6c",
+    "name": "CCanNissanWc::CarTypeSet",
+    "symbols": [
+      "_ZN12CCanNissanWc10CarTypeSetEv"
+    ],
+    "dependencies": {
+      "_ZNK4CCan13GetCanSubTypeEv": {
+        "addr": "0xc48ca",
+        "name": "CCan::GetCanSubType() const",
+        "symbol": "_ZNK4CCan13GetCanSubTypeEv",
+        "types": [
+          "void*"
+        ],
+        "return": "unsigned int",
+        "member": true,
+        "inferred_kuna_return": "unsigned int"
+      }
+    },
+    "types": [
+      "void*"
+    ],
+    "return": "void",
+    "source": "abi/car_settings.cpp",
+    "output": "evidence/typed-car-settings/177b6c.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-car-settings/batch.assertions",
+    "assertions_sha256": "48ac9338a97c02b7090b43f5ef22699f65316f29b79a2c0d52e2a2a630ad1370",
+    "output_sha256": "5315460a6d485b1ce40d7993b7eec00445705865a8eb19e4d502822777099494",
+    "json_output": "evidence/typed-car-settings/batch.json",
+    "json_sha256": "0614f45b5f9953d1d9d7cb8b5606e8d759380bb1f37b31d3b70f51366f178bd9"
+  },
+  {
+    "addr": "0x177cba",
+    "name": "CCanNissanWc::CarSet",
+    "symbols": [
+      "_ZN12CCanNissanWc6CarSetEhhhh"
+    ],
+    "dependencies": {},
+    "types": [
+      "void*",
+      "unsigned char",
+      "unsigned char",
+      "unsigned char",
+      "unsigned char"
+    ],
+    "return": "void",
+    "source": "abi/car_settings.cpp",
+    "output": "evidence/typed-car-settings/177cba.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-car-settings/batch.assertions",
+    "assertions_sha256": "48ac9338a97c02b7090b43f5ef22699f65316f29b79a2c0d52e2a2a630ad1370",
+    "output_sha256": "f22d81e7bccce38b346e56e1394ebf0ef9b1b2c794bbb02a4618ba3af84f81b5",
+    "json_output": "evidence/typed-car-settings/batch.json",
+    "json_sha256": "0614f45b5f9953d1d9d7cb8b5606e8d759380bb1f37b31d3b70f51366f178bd9"
+  },
+  {
+    "addr": "0x17b27c",
+    "name": "CCanHyundaiWc::CarSet",
+    "symbols": [
+      "_ZN13CCanHyundaiWc6CarSetEhhhh"
+    ],
+    "dependencies": {},
+    "types": [
+      "void*",
+      "unsigned char",
+      "unsigned char",
+      "unsigned char",
+      "unsigned char"
+    ],
+    "return": "void",
+    "source": "abi/car_settings.cpp",
+    "output": "evidence/typed-car-settings/17b27c.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-car-settings/batch.assertions",
+    "assertions_sha256": "48ac9338a97c02b7090b43f5ef22699f65316f29b79a2c0d52e2a2a630ad1370",
+    "output_sha256": "b2ce468454dc5ba2dcdf17c6205fcab4a9a14672ce7b7cbd3cae3d51ba82656f",
+    "json_output": "evidence/typed-car-settings/batch.json",
+    "json_sha256": "0614f45b5f9953d1d9d7cb8b5606e8d759380bb1f37b31d3b70f51366f178bd9"
+  },
+  {
+    "addr": "0x17b9ce",
+    "name": "CCanCCWc::CarTypeSet",
+    "symbols": [
+      "_ZN8CCanCCWc10CarTypeSetEv"
+    ],
+    "dependencies": {
+      "_ZN8CCanCCWc7CarTypeEhh": {
+        "addr": "0x17b9bc",
+        "name": "CCanCCWc::CarType(unsigned char, unsigned char)",
+        "symbol": "_ZN8CCanCCWc7CarTypeEhh",
+        "types": [
+          "void*",
+          "unsigned char",
+          "unsigned char"
+        ],
+        "return": "void",
+        "member": true,
+        "inferred_kuna_return": "void"
+      },
+      "_ZNK4CCan13GetCanSubTypeEv": {
+        "addr": "0xc48ca",
+        "name": "CCan::GetCanSubType() const",
+        "symbol": "_ZNK4CCan13GetCanSubTypeEv",
+        "types": [
+          "void*"
+        ],
+        "return": "unsigned int",
+        "member": true,
+        "inferred_kuna_return": "unsigned int"
+      }
+    },
+    "types": [
+      "void*"
+    ],
+    "return": "void",
+    "source": "abi/car_settings.cpp",
+    "output": "evidence/typed-car-settings/17b9ce.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-car-settings/batch.assertions",
+    "assertions_sha256": "48ac9338a97c02b7090b43f5ef22699f65316f29b79a2c0d52e2a2a630ad1370",
+    "output_sha256": "262185c5c6cd00af8c1f04b978a2c206caf6e85643076ee12ff573d1886f06c2",
+    "json_output": "evidence/typed-car-settings/batch.json",
+    "json_sha256": "0614f45b5f9953d1d9d7cb8b5606e8d759380bb1f37b31d3b70f51366f178bd9"
+  },
+  {
+    "addr": "0x17f59c",
+    "name": "CCanFordWc::CarSet",
+    "symbols": [
+      "_ZN10CCanFordWc6CarSetEhhhh"
+    ],
+    "dependencies": {},
+    "types": [
+      "void*",
+      "unsigned char",
+      "unsigned char",
+      "unsigned char",
+      "unsigned char"
+    ],
+    "return": "void",
+    "source": "abi/car_settings.cpp",
+    "output": "evidence/typed-car-settings/17f59c.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-car-settings/batch.assertions",
+    "assertions_sha256": "48ac9338a97c02b7090b43f5ef22699f65316f29b79a2c0d52e2a2a630ad1370",
+    "output_sha256": "6782732fe05dc5a80d595ce1e236598867b7f3cdb7b30fd0bea662ee7f571b35",
+    "json_output": "evidence/typed-car-settings/batch.json",
+    "json_sha256": "0614f45b5f9953d1d9d7cb8b5606e8d759380bb1f37b31d3b70f51366f178bd9"
+  },
+  {
+    "addr": "0x1802c0",
+    "name": "CCanDFWc::CarSet",
+    "symbols": [
+      "_ZN8CCanDFWc6CarSetEhhhh"
+    ],
+    "dependencies": {},
+    "types": [
+      "void*",
+      "unsigned char",
+      "unsigned char",
+      "unsigned char",
+      "unsigned char"
+    ],
+    "return": "void",
+    "source": "abi/car_settings.cpp",
+    "output": "evidence/typed-car-settings/1802c0.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-car-settings/batch.assertions",
+    "assertions_sha256": "48ac9338a97c02b7090b43f5ef22699f65316f29b79a2c0d52e2a2a630ad1370",
+    "output_sha256": "e12d662b86b720d3fb5472f541932e4138eee9fcef0d31a0acbcadf75b5ecbe3",
+    "json_output": "evidence/typed-car-settings/batch.json",
+    "json_sha256": "0614f45b5f9953d1d9d7cb8b5606e8d759380bb1f37b31d3b70f51366f178bd9"
+  },
+  {
+    "addr": "0x18309a",
+    "name": "CCanBmwX1Wc::CarTypeSet",
+    "symbols": [
+      "_ZN11CCanBmwX1Wc10CarTypeSetEv"
+    ],
+    "dependencies": {
+      "_ZNK4CCan13GetCanSubTypeEv": {
+        "addr": "0xc48ca",
+        "name": "CCan::GetCanSubType() const",
+        "symbol": "_ZNK4CCan13GetCanSubTypeEv",
+        "types": [
+          "void*"
+        ],
+        "return": "unsigned int",
+        "member": true,
+        "inferred_kuna_return": "unsigned int"
+      }
+    },
+    "types": [
+      "void*"
+    ],
+    "return": "void",
+    "source": "abi/car_settings.cpp",
+    "output": "evidence/typed-car-settings/18309a.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-car-settings/batch.assertions",
+    "assertions_sha256": "48ac9338a97c02b7090b43f5ef22699f65316f29b79a2c0d52e2a2a630ad1370",
+    "output_sha256": "b267da6101587c6a803bdda3b741a1f3bc8bcc7270d1efa56ac1cb322660f399",
+    "json_output": "evidence/typed-car-settings/batch.json",
+    "json_sha256": "0614f45b5f9953d1d9d7cb8b5606e8d759380bb1f37b31d3b70f51366f178bd9"
+  },
+  {
+    "addr": "0x183f6a",
+    "name": "CCanMzdWc::CarSet",
+    "symbols": [
+      "_ZN9CCanMzdWc6CarSetEhhhh"
+    ],
+    "dependencies": {},
+    "types": [
+      "void*",
+      "unsigned char",
+      "unsigned char",
+      "unsigned char",
+      "unsigned char"
+    ],
+    "return": "void",
+    "source": "abi/car_settings.cpp",
+    "output": "evidence/typed-car-settings/183f6a.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-car-settings/batch.assertions",
+    "assertions_sha256": "48ac9338a97c02b7090b43f5ef22699f65316f29b79a2c0d52e2a2a630ad1370",
+    "output_sha256": "dab8a42f575204386fa09eecbb7868677b843a0f381a68fb027753e82bb5b4e6",
+    "json_output": "evidence/typed-car-settings/batch.json",
+    "json_sha256": "0614f45b5f9953d1d9d7cb8b5606e8d759380bb1f37b31d3b70f51366f178bd9"
+  },
+  {
+    "addr": "0x183fae",
+    "name": "CCanMzdWc::CarTypeSet",
+    "symbols": [
+      "_ZN9CCanMzdWc10CarTypeSetEv"
+    ],
+    "dependencies": {
+      "_ZNK4CCan13GetCanSubTypeEv": {
+        "addr": "0xc48ca",
+        "name": "CCan::GetCanSubType() const",
+        "symbol": "_ZNK4CCan13GetCanSubTypeEv",
+        "types": [
+          "void*"
+        ],
+        "return": "unsigned int",
+        "member": true,
+        "inferred_kuna_return": "unsigned int"
+      }
+    },
+    "types": [
+      "void*"
+    ],
+    "return": "void",
+    "source": "abi/car_settings.cpp",
+    "output": "evidence/typed-car-settings/183fae.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-car-settings/batch.assertions",
+    "assertions_sha256": "48ac9338a97c02b7090b43f5ef22699f65316f29b79a2c0d52e2a2a630ad1370",
+    "output_sha256": "51ff87848b08af9c75abf2772361aa8441b82a5e08412034928789877e15b5a1",
+    "json_output": "evidence/typed-car-settings/batch.json",
+    "json_sha256": "0614f45b5f9953d1d9d7cb8b5606e8d759380bb1f37b31d3b70f51366f178bd9"
+  },
+  {
+    "addr": "0x185076",
+    "name": "CCanVenuciaWc::CarTypeSet",
+    "symbols": [
+      "_ZN13CCanVenuciaWc10CarTypeSetEv"
+    ],
+    "dependencies": {
+      "_ZNK4CCan13GetCanSubTypeEv": {
+        "addr": "0xc48ca",
+        "name": "CCan::GetCanSubType() const",
+        "symbol": "_ZNK4CCan13GetCanSubTypeEv",
+        "types": [
+          "void*"
+        ],
+        "return": "unsigned int",
+        "member": true,
+        "inferred_kuna_return": "unsigned int"
+      }
+    },
+    "types": [
+      "void*"
+    ],
+    "return": "void",
+    "source": "abi/car_settings.cpp",
+    "output": "evidence/typed-car-settings/185076.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-car-settings/batch.assertions",
+    "assertions_sha256": "48ac9338a97c02b7090b43f5ef22699f65316f29b79a2c0d52e2a2a630ad1370",
+    "output_sha256": "5009ed98f82d4f4c479ff15813a141f6f6f895099e2da0dfe21909bdfdb1b750",
+    "json_output": "evidence/typed-car-settings/batch.json",
+    "json_sha256": "0614f45b5f9953d1d9d7cb8b5606e8d759380bb1f37b31d3b70f51366f178bd9"
+  },
+  {
+    "addr": "0x18837e",
+    "name": "CCanCcH6Wc::CarSet",
+    "symbols": [
+      "_ZN10CCanCcH6Wc6CarSetEhhhh"
+    ],
+    "dependencies": {},
+    "types": [
+      "void*",
+      "unsigned char",
+      "unsigned char",
+      "unsigned char",
+      "unsigned char"
+    ],
+    "return": "void",
+    "source": "abi/car_settings.cpp",
+    "output": "evidence/typed-car-settings/18837e.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-car-settings/batch.assertions",
+    "assertions_sha256": "48ac9338a97c02b7090b43f5ef22699f65316f29b79a2c0d52e2a2a630ad1370",
+    "output_sha256": "943d5a9ca9b9fec426f3669161b07e9dce865c500f92f47ee5b5f8be61cbae70",
+    "json_output": "evidence/typed-car-settings/batch.json",
+    "json_sha256": "0614f45b5f9953d1d9d7cb8b5606e8d759380bb1f37b31d3b70f51366f178bd9"
+  },
+  {
+    "addr": "0x18aa80",
+    "name": "CCanSailRwMgWc::CarTypeSet",
+    "symbols": [
+      "_ZN14CCanSailRwMgWc10CarTypeSetEv"
+    ],
+    "dependencies": {
+      "_ZNK4CCan13GetCanSubTypeEv": {
+        "addr": "0xc48ca",
+        "name": "CCan::GetCanSubType() const",
+        "symbol": "_ZNK4CCan13GetCanSubTypeEv",
+        "types": [
+          "void*"
+        ],
+        "return": "unsigned int",
+        "member": true,
+        "inferred_kuna_return": "unsigned int"
+      }
+    },
+    "types": [
+      "void*"
+    ],
+    "return": "void",
+    "source": "abi/car_settings.cpp",
+    "output": "evidence/typed-car-settings/18aa80.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-car-settings/batch.assertions",
+    "assertions_sha256": "48ac9338a97c02b7090b43f5ef22699f65316f29b79a2c0d52e2a2a630ad1370",
+    "output_sha256": "b7b748b9f278e584222c6b62ed739240005257b1321fefb7fa4f983663e20019",
+    "json_output": "evidence/typed-car-settings/batch.json",
+    "json_sha256": "0614f45b5f9953d1d9d7cb8b5606e8d759380bb1f37b31d3b70f51366f178bd9"
+  },
+  {
+    "addr": "0x18aaf4",
+    "name": "CCanSailRwMgWc::CarSet",
+    "symbols": [
+      "_ZN14CCanSailRwMgWc6CarSetEhhhh"
+    ],
+    "dependencies": {},
+    "types": [
+      "void*",
+      "unsigned char",
+      "unsigned char",
+      "unsigned char",
+      "unsigned char"
+    ],
+    "return": "void",
+    "source": "abi/car_settings.cpp",
+    "output": "evidence/typed-car-settings/18aaf4.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-car-settings/batch.assertions",
+    "assertions_sha256": "48ac9338a97c02b7090b43f5ef22699f65316f29b79a2c0d52e2a2a630ad1370",
+    "output_sha256": "beaa5c4a92b3fc69e717586d0fe0d7c6b4ec08574c78ef2717122f9aee697060",
+    "json_output": "evidence/typed-car-settings/batch.json",
+    "json_sha256": "0614f45b5f9953d1d9d7cb8b5606e8d759380bb1f37b31d3b70f51366f178bd9"
+  },
+  {
+    "addr": "0x18b47a",
+    "name": "CCanBydWc::CarTypeSet",
+    "symbols": [
+      "_ZN9CCanBydWc10CarTypeSetEv"
+    ],
+    "dependencies": {
+      "_ZNK4CCan13GetCanSubTypeEv": {
+        "addr": "0xc48ca",
+        "name": "CCan::GetCanSubType() const",
+        "symbol": "_ZNK4CCan13GetCanSubTypeEv",
+        "types": [
+          "void*"
+        ],
+        "return": "unsigned int",
+        "member": true,
+        "inferred_kuna_return": "unsigned int"
+      }
+    },
+    "types": [
+      "void*"
+    ],
+    "return": "void",
+    "source": "abi/car_settings.cpp",
+    "output": "evidence/typed-car-settings/18b47a.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-car-settings/batch.assertions",
+    "assertions_sha256": "48ac9338a97c02b7090b43f5ef22699f65316f29b79a2c0d52e2a2a630ad1370",
+    "output_sha256": "b671922f8f79c7c4d95bdc308b135fb3fdf4bd90caf8f8d94ff2788c48db561b",
+    "json_output": "evidence/typed-car-settings/batch.json",
+    "json_sha256": "0614f45b5f9953d1d9d7cb8b5606e8d759380bb1f37b31d3b70f51366f178bd9"
+  },
+  {
+    "addr": "0x18b4be",
+    "name": "CCanBydWc::CarSet",
+    "symbols": [
+      "_ZN9CCanBydWc6CarSetEhhhh"
+    ],
+    "dependencies": {},
+    "types": [
+      "void*",
+      "unsigned char",
+      "unsigned char",
+      "unsigned char",
+      "unsigned char"
+    ],
+    "return": "void",
+    "source": "abi/car_settings.cpp",
+    "output": "evidence/typed-car-settings/18b4be.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-car-settings/batch.assertions",
+    "assertions_sha256": "48ac9338a97c02b7090b43f5ef22699f65316f29b79a2c0d52e2a2a630ad1370",
+    "output_sha256": "879e8585ab99004aae58bad00cd48317bf2690b069871058f1af3403bcef4b6d",
+    "json_output": "evidence/typed-car-settings/batch.json",
+    "json_sha256": "0614f45b5f9953d1d9d7cb8b5606e8d759380bb1f37b31d3b70f51366f178bd9"
+  },
+  {
+    "addr": "0x18c09e",
+    "name": "CCanCheryWc::CarTypeSet",
+    "symbols": [
+      "_ZN11CCanCheryWc10CarTypeSetEv"
+    ],
+    "dependencies": {
+      "_ZNK4CCan13GetCanSubTypeEv": {
+        "addr": "0xc48ca",
+        "name": "CCan::GetCanSubType() const",
+        "symbol": "_ZNK4CCan13GetCanSubTypeEv",
+        "types": [
+          "void*"
+        ],
+        "return": "unsigned int",
+        "member": true,
+        "inferred_kuna_return": "unsigned int"
+      }
+    },
+    "types": [
+      "void*"
+    ],
+    "return": "void",
+    "source": "abi/car_settings.cpp",
+    "output": "evidence/typed-car-settings/18c09e.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-car-settings/batch.assertions",
+    "assertions_sha256": "48ac9338a97c02b7090b43f5ef22699f65316f29b79a2c0d52e2a2a630ad1370",
+    "output_sha256": "140fa37da9ed119ef305c1562322f75edf3dbcdd5e1b4c5ac234adc8b5204675",
+    "json_output": "evidence/typed-car-settings/batch.json",
+    "json_sha256": "0614f45b5f9953d1d9d7cb8b5606e8d759380bb1f37b31d3b70f51366f178bd9"
+  },
+  {
+    "addr": "0x18d536",
+    "name": "CCanTeanaOldWc::CarTypeSet",
+    "symbols": [
+      "_ZN14CCanTeanaOldWc10CarTypeSetEv"
+    ],
+    "dependencies": {
+      "_ZNK4CCan13GetCanSubTypeEv": {
+        "addr": "0xc48ca",
+        "name": "CCan::GetCanSubType() const",
+        "symbol": "_ZNK4CCan13GetCanSubTypeEv",
+        "types": [
+          "void*"
+        ],
+        "return": "unsigned int",
+        "member": true,
+        "inferred_kuna_return": "unsigned int"
+      }
+    },
+    "types": [
+      "void*"
+    ],
+    "return": "void",
+    "source": "abi/car_settings.cpp",
+    "output": "evidence/typed-car-settings/18d536.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-car-settings/batch.assertions",
+    "assertions_sha256": "48ac9338a97c02b7090b43f5ef22699f65316f29b79a2c0d52e2a2a630ad1370",
+    "output_sha256": "3bd38d71fee9ef67e9f33b04e112b8633726bfc01263452508011c16b6dcb220",
+    "json_output": "evidence/typed-car-settings/batch.json",
+    "json_sha256": "0614f45b5f9953d1d9d7cb8b5606e8d759380bb1f37b31d3b70f51366f178bd9"
+  },
+  {
+    "addr": "0x190a8e",
+    "name": "CCanFordMondeo2013Wc::CarSet",
+    "symbols": [
+      "_ZN20CCanFordMondeo2013Wc6CarSetEhhhh"
+    ],
+    "dependencies": {},
+    "types": [
+      "void*",
+      "unsigned char",
+      "unsigned char",
+      "unsigned char",
+      "unsigned char"
+    ],
+    "return": "void",
+    "source": "abi/car_settings.cpp",
+    "output": "evidence/typed-car-settings/190a8e.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-car-settings/batch.assertions",
+    "assertions_sha256": "48ac9338a97c02b7090b43f5ef22699f65316f29b79a2c0d52e2a2a630ad1370",
+    "output_sha256": "0c24ac36a6d7be5897ac38ef82a4442ac76042ec6a6521b8e10fb7c6858faec4",
+    "json_output": "evidence/typed-car-settings/batch.json",
+    "json_sha256": "0614f45b5f9953d1d9d7cb8b5606e8d759380bb1f37b31d3b70f51366f178bd9"
+  },
+  {
+    "addr": "0x194222",
+    "name": "CCanNissanRzc::CarSet",
+    "symbols": [
+      "_ZN13CCanNissanRzc6CarSetEhh"
+    ],
+    "dependencies": {
+      "_Z5Sleepi": {
+        "addr": "0xc8ca8",
+        "name": "Sleep(int)",
+        "symbol": "_Z5Sleepi",
+        "types": [
+          "int"
+        ],
+        "return": "unsigned int",
+        "member": false,
+        "inferred_kuna_return": "cxa_finalize(void)"
+      }
+    },
+    "types": [
+      "void*",
+      "unsigned char",
+      "unsigned char"
+    ],
+    "return": "void",
+    "source": "abi/car_settings.cpp",
+    "output": "evidence/typed-car-settings/194222.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-car-settings/batch.assertions",
+    "assertions_sha256": "48ac9338a97c02b7090b43f5ef22699f65316f29b79a2c0d52e2a2a630ad1370",
+    "output_sha256": "02e5e9fbb46d2a24a758e192845f911f1eeb2be8920c584468abb3bcb6ebecb7",
+    "json_output": "evidence/typed-car-settings/batch.json",
+    "json_sha256": "0614f45b5f9953d1d9d7cb8b5606e8d759380bb1f37b31d3b70f51366f178bd9"
+  },
+  {
+    "addr": "0x196de2",
+    "name": "CCanRw550Wc::CarTypeSet",
+    "symbols": [
+      "_ZN11CCanRw550Wc10CarTypeSetEv"
+    ],
+    "dependencies": {
+      "_ZNK4CCan13GetCanSubTypeEv": {
+        "addr": "0xc48ca",
+        "name": "CCan::GetCanSubType() const",
+        "symbol": "_ZNK4CCan13GetCanSubTypeEv",
+        "types": [
+          "void*"
+        ],
+        "return": "unsigned int",
+        "member": true,
+        "inferred_kuna_return": "unsigned int"
+      }
+    },
+    "types": [
+      "void*"
+    ],
+    "return": "void",
+    "source": "abi/car_settings.cpp",
+    "output": "evidence/typed-car-settings/196de2.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-car-settings/batch.assertions",
+    "assertions_sha256": "48ac9338a97c02b7090b43f5ef22699f65316f29b79a2c0d52e2a2a630ad1370",
+    "output_sha256": "c49681389800902f8627304c37cbc2c32b1fa6f90698e06bfb0ebf0319a8a568",
+    "json_output": "evidence/typed-car-settings/batch.json",
+    "json_sha256": "0614f45b5f9953d1d9d7cb8b5606e8d759380bb1f37b31d3b70f51366f178bd9"
+  },
+  {
+    "addr": "0x199bd0",
+    "name": "CCanGM_Rzc::CarTypeSet",
+    "symbols": [
+      "_ZN10CCanGM_Rzc10CarTypeSetEv"
+    ],
+    "dependencies": {
+      "_ZN10CCanGM_Rzc11DealCarTypeEh": {
+        "addr": "0x199bc2",
+        "name": "CCanGM_Rzc::DealCarType(unsigned char)",
+        "symbol": "_ZN10CCanGM_Rzc11DealCarTypeEh",
+        "types": [
+          "void*",
+          "unsigned char"
+        ],
+        "return": "void",
+        "member": true,
+        "inferred_kuna_return": "void"
+      },
+      "_ZNK4CCan13GetCanSubTypeEv": {
+        "addr": "0xc48ca",
+        "name": "CCan::GetCanSubType() const",
+        "symbol": "_ZNK4CCan13GetCanSubTypeEv",
+        "types": [
+          "void*"
+        ],
+        "return": "unsigned int",
+        "member": true,
+        "inferred_kuna_return": "unsigned int"
+      }
+    },
+    "types": [
+      "void*"
+    ],
+    "return": "void",
+    "source": "abi/car_settings.cpp",
+    "output": "evidence/typed-car-settings/199bd0.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-car-settings/batch.assertions",
+    "assertions_sha256": "48ac9338a97c02b7090b43f5ef22699f65316f29b79a2c0d52e2a2a630ad1370",
+    "output_sha256": "193574b1a0b39c97fb1ed51eca9987f513a4aa2ac53c5c5020b1ed676278d492",
+    "json_output": "evidence/typed-car-settings/batch.json",
+    "json_sha256": "0614f45b5f9953d1d9d7cb8b5606e8d759380bb1f37b31d3b70f51366f178bd9"
+  },
+  {
+    "addr": "0x19d3e6",
+    "name": "CCanRenaultWc::CarTypeSet",
+    "symbols": [
+      "_ZN13CCanRenaultWc10CarTypeSetEv"
+    ],
+    "dependencies": {
+      "_ZNK4CCan13GetCanSubTypeEv": {
+        "addr": "0xc48ca",
+        "name": "CCan::GetCanSubType() const",
+        "symbol": "_ZNK4CCan13GetCanSubTypeEv",
+        "types": [
+          "void*"
+        ],
+        "return": "unsigned int",
+        "member": true,
+        "inferred_kuna_return": "unsigned int"
+      }
+    },
+    "types": [
+      "void*"
+    ],
+    "return": "void",
+    "source": "abi/car_settings.cpp",
+    "output": "evidence/typed-car-settings/19d3e6.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-car-settings/batch.assertions",
+    "assertions_sha256": "48ac9338a97c02b7090b43f5ef22699f65316f29b79a2c0d52e2a2a630ad1370",
+    "output_sha256": "c4c06b2688c12b14d5bc9cdc64972cff9048166ecce89588ee8c13ef7cb44eb9",
+    "json_output": "evidence/typed-car-settings/batch.json",
+    "json_sha256": "0614f45b5f9953d1d9d7cb8b5606e8d759380bb1f37b31d3b70f51366f178bd9"
+  },
+  {
+    "addr": "0x19d43a",
+    "name": "CCanRenaultWc::CarSet",
+    "symbols": [
+      "_ZN13CCanRenaultWc6CarSetEiiii"
+    ],
+    "dependencies": {},
+    "types": [
+      "void*",
+      "int",
+      "int",
+      "int",
+      "int"
+    ],
+    "return": "void",
+    "source": "abi/car_settings.cpp",
+    "output": "evidence/typed-car-settings/19d43a.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-car-settings/batch.assertions",
+    "assertions_sha256": "48ac9338a97c02b7090b43f5ef22699f65316f29b79a2c0d52e2a2a630ad1370",
+    "output_sha256": "02ec4656771646ef2ec45f87f8c78185b5f777763e53f7527cb15c81f9abe50a",
+    "json_output": "evidence/typed-car-settings/batch.json",
+    "json_sha256": "0614f45b5f9953d1d9d7cb8b5606e8d759380bb1f37b31d3b70f51366f178bd9"
+  },
+  {
+    "addr": "0x19e352",
+    "name": "CCanVenuciaM50fWc::CarTypeSet",
+    "symbols": [
+      "_ZN17CCanVenuciaM50fWc10CarTypeSetEv"
+    ],
+    "dependencies": {
+      "_ZNK4CCan13GetCanSubTypeEv": {
+        "addr": "0xc48ca",
+        "name": "CCan::GetCanSubType() const",
+        "symbol": "_ZNK4CCan13GetCanSubTypeEv",
+        "types": [
+          "void*"
+        ],
+        "return": "unsigned int",
+        "member": true,
+        "inferred_kuna_return": "unsigned int"
+      }
+    },
+    "types": [
+      "void*"
+    ],
+    "return": "void",
+    "source": "abi/car_settings.cpp",
+    "output": "evidence/typed-car-settings/19e352.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-car-settings/batch.assertions",
+    "assertions_sha256": "48ac9338a97c02b7090b43f5ef22699f65316f29b79a2c0d52e2a2a630ad1370",
+    "output_sha256": "447cc558769d4cd0453927ec601a4dbd89da1fa5e33d54345821e04ebe1eef07",
+    "json_output": "evidence/typed-car-settings/batch.json",
+    "json_sha256": "0614f45b5f9953d1d9d7cb8b5606e8d759380bb1f37b31d3b70f51366f178bd9"
+  },
+  {
+    "addr": "0x19f870",
+    "name": "CCanSenovaOd::CarTypeSet",
+    "symbols": [
+      "_ZN12CCanSenovaOd10CarTypeSetEh"
+    ],
+    "dependencies": {},
+    "types": [
+      "void*",
+      "unsigned char"
+    ],
+    "return": "void",
+    "source": "abi/car_settings.cpp",
+    "output": "evidence/typed-car-settings/19f870.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-car-settings/batch.assertions",
+    "assertions_sha256": "48ac9338a97c02b7090b43f5ef22699f65316f29b79a2c0d52e2a2a630ad1370",
+    "output_sha256": "0876df591c6af3289da6b7f035d8f21007960b5ad2938c46faab444e3d811f39",
+    "json_output": "evidence/typed-car-settings/batch.json",
+    "json_sha256": "0614f45b5f9953d1d9d7cb8b5606e8d759380bb1f37b31d3b70f51366f178bd9"
+  },
+  {
+    "addr": "0x1a3c3a",
+    "name": "CCanNissanRich6Wc::CarSet",
+    "symbols": [
+      "_ZN17CCanNissanRich6Wc6CarSetEhhhh"
+    ],
+    "dependencies": {},
+    "types": [
+      "void*",
+      "unsigned char",
+      "unsigned char",
+      "unsigned char",
+      "unsigned char"
+    ],
+    "return": "void",
+    "source": "abi/car_settings.cpp",
+    "output": "evidence/typed-car-settings/1a3c3a.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-car-settings/batch.assertions",
+    "assertions_sha256": "48ac9338a97c02b7090b43f5ef22699f65316f29b79a2c0d52e2a2a630ad1370",
+    "output_sha256": "f2d7daca6495e95c26087d6252e7087d2f5fbfad1093ea7c4609b05bef11f137",
+    "json_output": "evidence/typed-car-settings/batch.json",
+    "json_sha256": "0614f45b5f9953d1d9d7cb8b5606e8d759380bb1f37b31d3b70f51366f178bd9"
+  },
+  {
+    "addr": "0x1a8458",
+    "name": "CCanMgZsWc::CarSet",
+    "symbols": [
+      "_ZN10CCanMgZsWc6CarSetEhh"
+    ],
+    "dependencies": {},
+    "types": [
+      "void*",
+      "unsigned char",
+      "unsigned char"
+    ],
+    "return": "void",
+    "source": "abi/car_settings.cpp",
+    "output": "evidence/typed-car-settings/1a8458.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-car-settings/batch.assertions",
+    "assertions_sha256": "48ac9338a97c02b7090b43f5ef22699f65316f29b79a2c0d52e2a2a630ad1370",
+    "output_sha256": "1443a852d26c22109c16d99b7df3d53443459bc02ef105516e1dd7238b9a4074",
+    "json_output": "evidence/typed-car-settings/batch.json",
+    "json_sha256": "0614f45b5f9953d1d9d7cb8b5606e8d759380bb1f37b31d3b70f51366f178bd9"
+  },
+  {
+    "addr": "0x1b1bd0",
+    "name": "CCanChanAOd::CarTypeSet",
+    "symbols": [
+      "_ZN11CCanChanAOd10CarTypeSetEv"
+    ],
+    "dependencies": {
+      "_Z12GetTickCountv": {
+        "addr": "0xc8034",
+        "name": "GetTickCount()",
+        "symbol": "_Z12GetTickCountv",
+        "types": [],
+        "return": "unsigned int",
+        "member": false,
+        "inferred_kuna_return": "int4"
+      },
+      "_ZN11CCanChanAOd7CarTypeEhh": {
+        "addr": "0x1b1bb8",
+        "name": "CCanChanAOd::CarType(unsigned char, unsigned char)",
+        "symbol": "_ZN11CCanChanAOd7CarTypeEhh",
+        "types": [
+          "void*",
+          "unsigned char",
+          "unsigned char"
+        ],
+        "return": "void",
+        "member": true,
+        "inferred_kuna_return": "void"
+      },
+      "_ZNK4CCan13GetCanSubTypeEv": {
+        "addr": "0xc48ca",
+        "name": "CCan::GetCanSubType() const",
+        "symbol": "_ZNK4CCan13GetCanSubTypeEv",
+        "types": [
+          "void*"
+        ],
+        "return": "unsigned int",
+        "member": true,
+        "inferred_kuna_return": "unsigned int"
+      }
+    },
+    "types": [
+      "void*"
+    ],
+    "return": "void",
+    "source": "abi/car_settings.cpp",
+    "output": "evidence/typed-car-settings/1b1bd0.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-car-settings/batch.assertions",
+    "assertions_sha256": "48ac9338a97c02b7090b43f5ef22699f65316f29b79a2c0d52e2a2a630ad1370",
+    "output_sha256": "51c108b724cac808424a482350b4235f5043f767650dffcb420c26f07d081709",
+    "json_output": "evidence/typed-car-settings/batch.json",
+    "json_sha256": "0614f45b5f9953d1d9d7cb8b5606e8d759380bb1f37b31d3b70f51366f178bd9"
+  },
+  {
+    "addr": "0x1b20a8",
+    "name": "CCanAccord_Bnr::CarSet",
+    "symbols": [
+      "_ZN14CCanAccord_Bnr6CarSetEhh"
+    ],
+    "dependencies": {
+      "_ZN14CCanAccord_Bnr12ScrLightSaveEi": {
+        "addr": "0x1b2080",
+        "name": "CCanAccord_Bnr::ScrLightSave(int)",
+        "symbol": "_ZN14CCanAccord_Bnr12ScrLightSaveEi",
+        "types": [
+          "void*",
+          "int"
+        ],
+        "return": "void",
+        "member": true,
+        "inferred_kuna_return": "void"
+      }
+    },
+    "types": [
+      "void*",
+      "unsigned char",
+      "unsigned char"
+    ],
+    "return": "void",
+    "source": "abi/car_settings.cpp",
+    "output": "evidence/typed-car-settings/1b20a8.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-car-settings/batch.assertions",
+    "assertions_sha256": "48ac9338a97c02b7090b43f5ef22699f65316f29b79a2c0d52e2a2a630ad1370",
+    "output_sha256": "3019d605329ef3a90bfe9e0baba8791ed4177e9324ece8a32fd545f6fb285ff3",
+    "json_output": "evidence/typed-car-settings/batch.json",
+    "json_sha256": "0614f45b5f9953d1d9d7cb8b5606e8d759380bb1f37b31d3b70f51366f178bd9"
+  },
+  {
+    "addr": "0x1b65ce",
+    "name": "CCanMahindraWc::CarTypeSet",
+    "symbols": [
+      "_ZN14CCanMahindraWc10CarTypeSetEv"
+    ],
+    "dependencies": {
+      "_ZNK4CCan13GetCanSubTypeEv": {
+        "addr": "0xc48ca",
+        "name": "CCan::GetCanSubType() const",
+        "symbol": "_ZNK4CCan13GetCanSubTypeEv",
+        "types": [
+          "void*"
+        ],
+        "return": "unsigned int",
+        "member": true,
+        "inferred_kuna_return": "unsigned int"
+      }
+    },
+    "types": [
+      "void*"
+    ],
+    "return": "void",
+    "source": "abi/car_settings.cpp",
+    "output": "evidence/typed-car-settings/1b65ce.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-car-settings/batch.assertions",
+    "assertions_sha256": "48ac9338a97c02b7090b43f5ef22699f65316f29b79a2c0d52e2a2a630ad1370",
+    "output_sha256": "24e8a3fd9dd11e308452c3a79ea02a8b9198dd66aecd1aa75b188608f7ceb4a3",
+    "json_output": "evidence/typed-car-settings/batch.json",
+    "json_sha256": "0614f45b5f9953d1d9d7cb8b5606e8d759380bb1f37b31d3b70f51366f178bd9"
+  },
+  {
+    "addr": "0x1b769c",
+    "name": "CCanSwmRzc::CarSet",
+    "symbols": [
+      "_ZN10CCanSwmRzc6CarSetEhh"
+    ],
+    "dependencies": {
+      "_Z5Sleepi": {
+        "addr": "0xc8ca8",
+        "name": "Sleep(int)",
+        "symbol": "_Z5Sleepi",
+        "types": [
+          "int"
+        ],
+        "return": "unsigned int",
+        "member": false,
+        "inferred_kuna_return": "cxa_finalize(void)"
+      }
+    },
+    "types": [
+      "void*",
+      "unsigned char",
+      "unsigned char"
+    ],
+    "return": "void",
+    "source": "abi/car_settings.cpp",
+    "output": "evidence/typed-car-settings/1b769c.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-car-settings/batch.assertions",
+    "assertions_sha256": "48ac9338a97c02b7090b43f5ef22699f65316f29b79a2c0d52e2a2a630ad1370",
+    "output_sha256": "9dec9e33388d6d0af1d2ae02202b5630c91983bf2ce25a168d07830c45960de3",
+    "json_output": "evidence/typed-car-settings/batch.json",
+    "json_sha256": "0614f45b5f9953d1d9d7cb8b5606e8d759380bb1f37b31d3b70f51366f178bd9"
+  },
+  {
+    "addr": "0x1b89c0",
+    "name": "CCanSubuarXp::CarSet",
+    "symbols": [
+      "_ZN12CCanSubuarXp6CarSetEhhh"
+    ],
+    "dependencies": {
+      "_Z5Sleepi": {
+        "addr": "0xc8ca8",
+        "name": "Sleep(int)",
+        "symbol": "_Z5Sleepi",
+        "types": [
+          "int"
+        ],
+        "return": "unsigned int",
+        "member": false,
+        "inferred_kuna_return": "cxa_finalize(void)"
+      }
+    },
+    "types": [
+      "void*",
+      "unsigned char",
+      "unsigned char",
+      "unsigned char"
+    ],
+    "return": "void",
+    "source": "abi/car_settings.cpp",
+    "output": "evidence/typed-car-settings/1b89c0.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-car-settings/batch.assertions",
+    "assertions_sha256": "48ac9338a97c02b7090b43f5ef22699f65316f29b79a2c0d52e2a2a630ad1370",
+    "output_sha256": "5be6fbb7251d617ee3b446476844d33292aad0b9217e378e1246bd9de5e988e4",
+    "json_output": "evidence/typed-car-settings/batch.json",
+    "json_sha256": "0614f45b5f9953d1d9d7cb8b5606e8d759380bb1f37b31d3b70f51366f178bd9"
+  },
+  {
+    "addr": "0x1bc052",
+    "name": "CCanWeiChaiWc::CarTypeSet",
+    "symbols": [
+      "_ZN13CCanWeiChaiWc10CarTypeSetEv"
+    ],
+    "dependencies": {
+      "_ZNK4CCan13GetCanSubTypeEv": {
+        "addr": "0xc48ca",
+        "name": "CCan::GetCanSubType() const",
+        "symbol": "_ZNK4CCan13GetCanSubTypeEv",
+        "types": [
+          "void*"
+        ],
+        "return": "unsigned int",
+        "member": true,
+        "inferred_kuna_return": "unsigned int"
+      }
+    },
+    "types": [
+      "void*"
+    ],
+    "return": "void",
+    "source": "abi/car_settings.cpp",
+    "output": "evidence/typed-car-settings/1bc052.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-car-settings/batch.assertions",
+    "assertions_sha256": "48ac9338a97c02b7090b43f5ef22699f65316f29b79a2c0d52e2a2a630ad1370",
+    "output_sha256": "39406622981d7b4308e47bdd8ed54b4c1ba9921d2aa5a9d09ea22b3beb4a108d",
+    "json_output": "evidence/typed-car-settings/batch.json",
+    "json_sha256": "0614f45b5f9953d1d9d7cb8b5606e8d759380bb1f37b31d3b70f51366f178bd9"
+  },
+  {
+    "addr": "0x1bc0ae",
+    "name": "CCanWeiChaiWc::CarSet",
+    "symbols": [
+      "_ZN13CCanWeiChaiWc6CarSetEhhhh"
+    ],
+    "dependencies": {},
+    "types": [
+      "void*",
+      "unsigned char",
+      "unsigned char",
+      "unsigned char",
+      "unsigned char"
+    ],
+    "return": "void",
+    "source": "abi/car_settings.cpp",
+    "output": "evidence/typed-car-settings/1bc0ae.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-car-settings/batch.assertions",
+    "assertions_sha256": "48ac9338a97c02b7090b43f5ef22699f65316f29b79a2c0d52e2a2a630ad1370",
+    "output_sha256": "e0a9f8564f39c9b960377560fa6a152ce07bcee732f035425463320da30b4edf",
+    "json_output": "evidence/typed-car-settings/batch.json",
+    "json_sha256": "0614f45b5f9953d1d9d7cb8b5606e8d759380bb1f37b31d3b70f51366f178bd9"
+  },
+  {
+    "addr": "0x1c0560",
+    "name": "CCanCheryTiggoXp::CarSet",
+    "symbols": [
+      "_ZN16CCanCheryTiggoXp6CarSetEhh"
+    ],
+    "dependencies": {
+      "_Z12Can_SaveLangi": {
+        "addr": "0xc82e0",
+        "name": "Can_SaveLang(int)",
+        "symbol": "_Z12Can_SaveLangi",
+        "types": [
+          "int"
+        ],
+        "return": "unsigned int",
+        "member": false,
+        "inferred_kuna_return": "unsigned int"
+      },
+      "_Z5Sleepi": {
+        "addr": "0xc8ca8",
+        "name": "Sleep(int)",
+        "symbol": "_Z5Sleepi",
+        "types": [
+          "int"
+        ],
+        "return": "unsigned int",
+        "member": false,
+        "inferred_kuna_return": "cxa_finalize(void)"
+      }
+    },
+    "types": [
+      "void*",
+      "unsigned char",
+      "unsigned char"
+    ],
+    "return": "void",
+    "source": "abi/car_settings.cpp",
+    "output": "evidence/typed-car-settings/1c0560.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-car-settings/batch.assertions",
+    "assertions_sha256": "48ac9338a97c02b7090b43f5ef22699f65316f29b79a2c0d52e2a2a630ad1370",
+    "output_sha256": "0fc9417f4c19983fe9e9e99240f5578bdbc6f29b631a9a03db76349becb2e6fa",
+    "json_output": "evidence/typed-car-settings/batch.json",
+    "json_sha256": "0614f45b5f9953d1d9d7cb8b5606e8d759380bb1f37b31d3b70f51366f178bd9"
+  },
+  {
+    "addr": "0x1c223a",
+    "name": "CCanMitSubishiOutLanderWc::CarTypeSet",
+    "symbols": [
+      "_ZN25CCanMitSubishiOutLanderWc10CarTypeSetEv"
+    ],
+    "dependencies": {
+      "_ZNK4CCan13GetCanSubTypeEv": {
+        "addr": "0xc48ca",
+        "name": "CCan::GetCanSubType() const",
+        "symbol": "_ZNK4CCan13GetCanSubTypeEv",
+        "types": [
+          "void*"
+        ],
+        "return": "unsigned int",
+        "member": true,
+        "inferred_kuna_return": "unsigned int"
+      }
+    },
+    "types": [
+      "void*"
+    ],
+    "return": "void",
+    "source": "abi/car_settings.cpp",
+    "output": "evidence/typed-car-settings/1c223a.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-car-settings/batch.assertions",
+    "assertions_sha256": "48ac9338a97c02b7090b43f5ef22699f65316f29b79a2c0d52e2a2a630ad1370",
+    "output_sha256": "6dcebfbeed219911c669a26e571f96b6dfeea92f4e39ae825a965f1ee25f8e7f",
+    "json_output": "evidence/typed-car-settings/batch.json",
+    "json_sha256": "0614f45b5f9953d1d9d7cb8b5606e8d759380bb1f37b31d3b70f51366f178bd9"
+  },
+  {
+    "addr": "0x1c5066",
+    "name": "CCanInfinitiWc::CarSet",
+    "symbols": [
+      "_ZN14CCanInfinitiWc6CarSetEhhhh"
+    ],
+    "dependencies": {},
+    "types": [
+      "void*",
+      "unsigned char",
+      "unsigned char",
+      "unsigned char",
+      "unsigned char"
+    ],
+    "return": "void",
+    "source": "abi/car_settings.cpp",
+    "output": "evidence/typed-car-settings/1c5066.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-car-settings/batch.assertions",
+    "assertions_sha256": "48ac9338a97c02b7090b43f5ef22699f65316f29b79a2c0d52e2a2a630ad1370",
+    "output_sha256": "022a706f747bfae1993f63ef32a5c4181a865b7a8c18eeb3d8fbd055cf898bf1",
+    "json_output": "evidence/typed-car-settings/batch.json",
+    "json_sha256": "0614f45b5f9953d1d9d7cb8b5606e8d759380bb1f37b31d3b70f51366f178bd9"
+  },
+  {
+    "addr": "0x1c5b84",
+    "name": "CCanSubuarRzc::CarSet",
+    "symbols": [
+      "_ZN13CCanSubuarRzc6CarSetEhhh"
+    ],
+    "dependencies": {},
+    "types": [
+      "void*",
+      "unsigned char",
+      "unsigned char",
+      "unsigned char"
+    ],
+    "return": "void",
+    "source": "abi/car_settings.cpp",
+    "output": "evidence/typed-car-settings/1c5b84.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-car-settings/batch.assertions",
+    "assertions_sha256": "48ac9338a97c02b7090b43f5ef22699f65316f29b79a2c0d52e2a2a630ad1370",
+    "output_sha256": "a5f1348d373439b78cc26f850a9dbe12761fb8e9c5a216f87104fd5a732c337d",
+    "json_output": "evidence/typed-car-settings/batch.json",
+    "json_sha256": "0614f45b5f9953d1d9d7cb8b5606e8d759380bb1f37b31d3b70f51366f178bd9"
+  },
+  {
+    "addr": "0x1c7212",
+    "name": "CCanSaicAllWc::CarTypeSet",
+    "symbols": [
+      "_ZN13CCanSaicAllWc10CarTypeSetEv"
+    ],
+    "dependencies": {
+      "_ZNK4CCan13GetCanSubTypeEv": {
+        "addr": "0xc48ca",
+        "name": "CCan::GetCanSubType() const",
+        "symbol": "_ZNK4CCan13GetCanSubTypeEv",
+        "types": [
+          "void*"
+        ],
+        "return": "unsigned int",
+        "member": true,
+        "inferred_kuna_return": "unsigned int"
+      }
+    },
+    "types": [
+      "void*"
+    ],
+    "return": "void",
+    "source": "abi/car_settings.cpp",
+    "output": "evidence/typed-car-settings/1c7212.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-car-settings/batch.assertions",
+    "assertions_sha256": "48ac9338a97c02b7090b43f5ef22699f65316f29b79a2c0d52e2a2a630ad1370",
+    "output_sha256": "7ffbec78b9afec58ec8e959fc3ad74978a4fdfebebf596f9c30b1d0ac16af270",
+    "json_output": "evidence/typed-car-settings/batch.json",
+    "json_sha256": "0614f45b5f9953d1d9d7cb8b5606e8d759380bb1f37b31d3b70f51366f178bd9"
+  },
+  {
+    "addr": "0x1c728c",
+    "name": "CCanSaicAllWc::CarSet",
+    "symbols": [
+      "_ZN13CCanSaicAllWc6CarSetEhhhh"
+    ],
+    "dependencies": {},
+    "types": [
+      "void*",
+      "unsigned char",
+      "unsigned char",
+      "unsigned char",
+      "unsigned char"
+    ],
+    "return": "void",
+    "source": "abi/car_settings.cpp",
+    "output": "evidence/typed-car-settings/1c728c.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-car-settings/batch.assertions",
+    "assertions_sha256": "48ac9338a97c02b7090b43f5ef22699f65316f29b79a2c0d52e2a2a630ad1370",
+    "output_sha256": "53984de1129ce8609c5e1d15d8253fcda4d5c230ab87f884dfcd73a8a7e60dae",
+    "json_output": "evidence/typed-car-settings/batch.json",
+    "json_sha256": "0614f45b5f9953d1d9d7cb8b5606e8d759380bb1f37b31d3b70f51366f178bd9"
+  },
+  {
+    "addr": "0x1caa12",
+    "name": "CCanNeZaFl::CarSet",
+    "symbols": [
+      "_ZN10CCanNeZaFl6CarSetEiihh"
+    ],
+    "dependencies": {},
+    "types": [
+      "void*",
+      "int",
+      "int",
+      "unsigned char",
+      "unsigned char"
+    ],
+    "return": "void",
+    "source": "abi/car_settings.cpp",
+    "output": "evidence/typed-car-settings/1caa12.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-car-settings/batch.assertions",
+    "assertions_sha256": "48ac9338a97c02b7090b43f5ef22699f65316f29b79a2c0d52e2a2a630ad1370",
+    "output_sha256": "3042d138795b24fc2b77c4c0722f8859689321f5278cf92841d21a9ffa704839",
+    "json_output": "evidence/typed-car-settings/batch.json",
+    "json_sha256": "0614f45b5f9953d1d9d7cb8b5606e8d759380bb1f37b31d3b70f51366f178bd9"
+  },
+  {
+    "addr": "0x1cc592",
+    "name": "CCanOpelWc::CarTypeSet",
+    "symbols": [
+      "_ZN10CCanOpelWc10CarTypeSetEv"
+    ],
+    "dependencies": {
+      "_ZNK4CCan13GetCanSubTypeEv": {
+        "addr": "0xc48ca",
+        "name": "CCan::GetCanSubType() const",
+        "symbol": "_ZNK4CCan13GetCanSubTypeEv",
+        "types": [
+          "void*"
+        ],
+        "return": "unsigned int",
+        "member": true,
+        "inferred_kuna_return": "unsigned int"
+      }
+    },
+    "types": [
+      "void*"
+    ],
+    "return": "void",
+    "source": "abi/car_settings.cpp",
+    "output": "evidence/typed-car-settings/1cc592.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-car-settings/batch.assertions",
+    "assertions_sha256": "48ac9338a97c02b7090b43f5ef22699f65316f29b79a2c0d52e2a2a630ad1370",
+    "output_sha256": "42652570a1c3063705a72239778268a1fef3f38944f7d45e2ceefcdf360ec9e7",
+    "json_output": "evidence/typed-car-settings/batch.json",
+    "json_sha256": "0614f45b5f9953d1d9d7cb8b5606e8d759380bb1f37b31d3b70f51366f178bd9"
+  },
+  {
+    "addr": "0x1cf172",
+    "name": "CCanNissanBnr::CarSet",
+    "symbols": [
+      "_ZN13CCanNissanBnr6CarSetEhh"
+    ],
+    "dependencies": {
+      "_Z5Sleepi": {
+        "addr": "0xc8ca8",
+        "name": "Sleep(int)",
+        "symbol": "_Z5Sleepi",
+        "types": [
+          "int"
+        ],
+        "return": "unsigned int",
+        "member": false,
+        "inferred_kuna_return": "cxa_finalize(void)"
+      }
+    },
+    "types": [
+      "void*",
+      "unsigned char",
+      "unsigned char"
+    ],
+    "return": "void",
+    "source": "abi/car_settings.cpp",
+    "output": "evidence/typed-car-settings/1cf172.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-car-settings/batch.assertions",
+    "assertions_sha256": "48ac9338a97c02b7090b43f5ef22699f65316f29b79a2c0d52e2a2a630ad1370",
+    "output_sha256": "5a97737d2a40a309ecb89b5ac4594d482127e9b4333ef04993b4ba1b635ba8e0",
+    "json_output": "evidence/typed-car-settings/batch.json",
+    "json_sha256": "0614f45b5f9953d1d9d7cb8b5606e8d759380bb1f37b31d3b70f51366f178bd9"
+  },
+  {
+    "addr": "0x1d473a",
+    "name": "CCanJaguarLz::CarSet",
+    "symbols": [
+      "_ZN12CCanJaguarLz6CarSetEhhh"
+    ],
+    "dependencies": {},
+    "types": [
+      "void*",
+      "unsigned char",
+      "unsigned char",
+      "unsigned char"
+    ],
+    "return": "void",
+    "source": "abi/car_settings.cpp",
+    "output": "evidence/typed-car-settings/1d473a.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-car-settings/batch.assertions",
+    "assertions_sha256": "48ac9338a97c02b7090b43f5ef22699f65316f29b79a2c0d52e2a2a630ad1370",
+    "output_sha256": "cb6e374874e2ad36b319e4f8990ff1120d7c938da031c9a7953ea58a4d1e44fb",
+    "json_output": "evidence/typed-car-settings/batch.json",
+    "json_sha256": "0614f45b5f9953d1d9d7cb8b5606e8d759380bb1f37b31d3b70f51366f178bd9"
+  },
+  {
+    "addr": "0x1d55a0",
+    "name": "CCanUazWc::CarSet",
+    "symbols": [
+      "_ZN9CCanUazWc6CarSetEhhhh"
+    ],
+    "dependencies": {},
+    "types": [
+      "void*",
+      "unsigned char",
+      "unsigned char",
+      "unsigned char",
+      "unsigned char"
+    ],
+    "return": "void",
+    "source": "abi/car_settings.cpp",
+    "output": "evidence/typed-car-settings/1d55a0.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-car-settings/batch.assertions",
+    "assertions_sha256": "48ac9338a97c02b7090b43f5ef22699f65316f29b79a2c0d52e2a2a630ad1370",
+    "output_sha256": "d8f1a8bf6adc4d9d6051a96ff0d5e6cdc7a116f0ca81f0c07702fd7c714f2448",
+    "json_output": "evidence/typed-car-settings/batch.json",
+    "json_sha256": "0614f45b5f9953d1d9d7cb8b5606e8d759380bb1f37b31d3b70f51366f178bd9"
+  },
+  {
+    "addr": "0x1d8e2a",
+    "name": "CCanIvecoOs48vRzc::CarSet",
+    "symbols": [
+      "_ZN17CCanIvecoOs48vRzc6CarSetEh"
+    ],
+    "dependencies": {},
+    "types": [
+      "void*",
+      "unsigned char"
+    ],
+    "return": "void",
+    "source": "abi/car_settings.cpp",
+    "output": "evidence/typed-car-settings/1d8e2a.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-car-settings/batch.assertions",
+    "assertions_sha256": "48ac9338a97c02b7090b43f5ef22699f65316f29b79a2c0d52e2a2a630ad1370",
+    "output_sha256": "c643097775e8cdcb7e0c6eb13f2acb42a077716ad17e77e73f396545b1ccd177",
+    "json_output": "evidence/typed-car-settings/batch.json",
+    "json_sha256": "0614f45b5f9953d1d9d7cb8b5606e8d759380bb1f37b31d3b70f51366f178bd9"
+  },
+  {
+    "addr": "0x1dcff6",
+    "name": "CCanToyotaBnr::CarSet",
+    "symbols": [
+      "_ZN13CCanToyotaBnr6CarSetEhh"
+    ],
+    "dependencies": {
+      "_ZN13CCanToyotaBnr8SaveLangEi": {
+        "addr": "0x1dcfea",
+        "name": "CCanToyotaBnr::SaveLang(int)",
+        "symbol": "_ZN13CCanToyotaBnr8SaveLangEi",
+        "types": [
+          "void*",
+          "int"
+        ],
+        "return": "void",
+        "member": true,
+        "inferred_kuna_return": "void"
+      }
+    },
+    "types": [
+      "void*",
+      "unsigned char",
+      "unsigned char"
+    ],
+    "return": "void",
+    "source": "abi/car_settings.cpp",
+    "output": "evidence/typed-car-settings/1dcff6.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-car-settings/batch.assertions",
+    "assertions_sha256": "48ac9338a97c02b7090b43f5ef22699f65316f29b79a2c0d52e2a2a630ad1370",
+    "output_sha256": "c1fac1d99a574b25d54f03a61ea08ea154a833845525b4f44b3331a64e15f32f",
+    "json_output": "evidence/typed-car-settings/batch.json",
+    "json_sha256": "0614f45b5f9953d1d9d7cb8b5606e8d759380bb1f37b31d3b70f51366f178bd9"
+  },
+  {
+    "addr": "0x1ea1d8",
+    "name": "CCanNissanBy::CarSet",
+    "symbols": [
+      "_ZN12CCanNissanBy6CarSetEh"
+    ],
+    "dependencies": {},
+    "types": [
+      "void*",
+      "unsigned char"
+    ],
+    "return": "void",
+    "source": "abi/car_settings.cpp",
+    "output": "evidence/typed-car-settings/1ea1d8.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-car-settings/batch.assertions",
+    "assertions_sha256": "48ac9338a97c02b7090b43f5ef22699f65316f29b79a2c0d52e2a2a630ad1370",
+    "output_sha256": "02babb335f4bb078d1ccce24b409445faf6b21890a23074af457c7c57c61ece0",
+    "json_output": "evidence/typed-car-settings/batch.json",
+    "json_sha256": "0614f45b5f9953d1d9d7cb8b5606e8d759380bb1f37b31d3b70f51366f178bd9"
+  },
+  {
+    "addr": "0x1effcc",
+    "name": "CCanNissanInfiniti2Lz::CarSet",
+    "symbols": [
+      "_ZN21CCanNissanInfiniti2Lz6CarSetEhhh"
+    ],
+    "dependencies": {},
+    "types": [
+      "void*",
+      "unsigned char",
+      "unsigned char",
+      "unsigned char"
+    ],
+    "return": "void",
+    "source": "abi/car_settings.cpp",
+    "output": "evidence/typed-car-settings/1effcc.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-car-settings/batch.assertions",
+    "assertions_sha256": "48ac9338a97c02b7090b43f5ef22699f65316f29b79a2c0d52e2a2a630ad1370",
+    "output_sha256": "ffe0a061814e7a54ea0f9942ef351b72304d5fad75c404d568649e535c919219",
+    "json_output": "evidence/typed-car-settings/batch.json",
+    "json_sha256": "0614f45b5f9953d1d9d7cb8b5606e8d759380bb1f37b31d3b70f51366f178bd9"
+  },
+  {
+    "addr": "0x1f596e",
+    "name": "CCanNissanTeanaLz::CarSet",
+    "symbols": [
+      "_ZN17CCanNissanTeanaLz6CarSetEhhh"
+    ],
+    "dependencies": {},
+    "types": [
+      "void*",
+      "unsigned char",
+      "unsigned char",
+      "unsigned char"
+    ],
+    "return": "void",
+    "source": "abi/car_settings.cpp",
+    "output": "evidence/typed-car-settings/1f596e.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-car-settings/batch.assertions",
+    "assertions_sha256": "48ac9338a97c02b7090b43f5ef22699f65316f29b79a2c0d52e2a2a630ad1370",
+    "output_sha256": "725a5802b33827192a9705a619d8adadce697e01faccc0bc6a6acfe9abf6e596",
+    "json_output": "evidence/typed-car-settings/batch.json",
+    "json_sha256": "0614f45b5f9953d1d9d7cb8b5606e8d759380bb1f37b31d3b70f51366f178bd9"
+  },
+  {
+    "addr": "0x1f850a",
+    "name": "CCanToyotaTd::CarSet",
+    "symbols": [
+      "_ZN12CCanToyotaTd6CarSetEhh"
+    ],
+    "dependencies": {
+      "_ZN12CCanToyotaTd8SaveLangEi": {
+        "addr": "0x1f84fe",
+        "name": "CCanToyotaTd::SaveLang(int)",
+        "symbol": "_ZN12CCanToyotaTd8SaveLangEi",
+        "types": [
+          "void*",
+          "int"
+        ],
+        "return": "void",
+        "member": true,
+        "inferred_kuna_return": "void"
+      }
+    },
+    "types": [
+      "void*",
+      "unsigned char",
+      "unsigned char"
+    ],
+    "return": "void",
+    "source": "abi/car_settings.cpp",
+    "output": "evidence/typed-car-settings/1f850a.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-car-settings/batch.assertions",
+    "assertions_sha256": "48ac9338a97c02b7090b43f5ef22699f65316f29b79a2c0d52e2a2a630ad1370",
+    "output_sha256": "7f900c005686a37429335c70e0f04cf954fb451630b4e1a8631c3139e456c4de",
+    "json_output": "evidence/typed-car-settings/batch.json",
+    "json_sha256": "0614f45b5f9953d1d9d7cb8b5606e8d759380bb1f37b31d3b70f51366f178bd9"
+  },
+  {
+    "addr": "0x1fc13e",
+    "name": "CCanNissanCimaLz::CarSet",
+    "symbols": [
+      "_ZN16CCanNissanCimaLz6CarSetEhhh"
+    ],
+    "dependencies": {},
+    "types": [
+      "void*",
+      "unsigned char",
+      "unsigned char",
+      "unsigned char"
+    ],
+    "return": "void",
+    "source": "abi/car_settings.cpp",
+    "output": "evidence/typed-car-settings/1fc13e.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-car-settings/batch.assertions",
+    "assertions_sha256": "48ac9338a97c02b7090b43f5ef22699f65316f29b79a2c0d52e2a2a630ad1370",
+    "output_sha256": "dace2bd681b08c971df91f896f64cb4ca0868d135b535bc8fbc21118ccd401ac",
+    "json_output": "evidence/typed-car-settings/batch.json",
+    "json_sha256": "0614f45b5f9953d1d9d7cb8b5606e8d759380bb1f37b31d3b70f51366f178bd9"
+  },
+  {
+    "addr": "0x1fd028",
+    "name": "CCanBaoTengWc::CarSet",
+    "symbols": [
+      "_ZN13CCanBaoTengWc6CarSetEhhhh"
+    ],
+    "dependencies": {},
+    "types": [
+      "void*",
+      "unsigned char",
+      "unsigned char",
+      "unsigned char",
+      "unsigned char"
+    ],
+    "return": "void",
+    "source": "abi/car_settings.cpp",
+    "output": "evidence/typed-car-settings/1fd028.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-car-settings/batch.assertions",
+    "assertions_sha256": "48ac9338a97c02b7090b43f5ef22699f65316f29b79a2c0d52e2a2a630ad1370",
+    "output_sha256": "7d519141a7a09953a9611df0ec30e9136ad4ebf286c61c76a6dcbc78ab5561e2",
+    "json_output": "evidence/typed-car-settings/batch.json",
+    "json_sha256": "0614f45b5f9953d1d9d7cb8b5606e8d759380bb1f37b31d3b70f51366f178bd9"
+  },
+  {
+    "addr": "0x1fdeb0",
+    "name": "CCan_Shudu_8686_Ts::CarSet",
+    "symbols": [
+      "_ZN18CCan_Shudu_8686_Ts6CarSetEhhhhhhhhh"
+    ],
+    "dependencies": {},
+    "types": [
+      "void*",
+      "unsigned char",
+      "unsigned char",
+      "unsigned char",
+      "unsigned char",
+      "unsigned char",
+      "unsigned char",
+      "unsigned char",
+      "unsigned char",
+      "unsigned char"
+    ],
+    "return": "void",
+    "source": "abi/car_settings.cpp",
+    "output": "evidence/typed-car-settings/1fdeb0.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-car-settings/batch.assertions",
+    "assertions_sha256": "48ac9338a97c02b7090b43f5ef22699f65316f29b79a2c0d52e2a2a630ad1370",
+    "output_sha256": "24d1973c46378cf7bde07a79260cdf28b569e2796a34f4617d7a500763ea9867",
+    "json_output": "evidence/typed-car-settings/batch.json",
+    "json_sha256": "0614f45b5f9953d1d9d7cb8b5606e8d759380bb1f37b31d3b70f51366f178bd9"
+  }
+]

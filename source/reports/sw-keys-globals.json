@@ -1,0 +1,66 @@
+[
+  {
+    "addr": "0x25bbbc",
+    "symbol": "swKeyState_25bbbc",
+    "type": "uint32_t",
+    "size": 4,
+    "initial": 0,
+    "external": false
+  },
+  {
+    "addr": "0x25adcc",
+    "symbol": "swKeyState_25adcc",
+    "type": "uint8_t",
+    "size": 1,
+    "initial": 255,
+    "external": false
+  },
+  {
+    "addr": "0x25bca1",
+    "symbol": "swKeyState_25bca1",
+    "type": "uint8_t",
+    "size": 1,
+    "initial": 0,
+    "external": false
+  },
+  {
+    "addr": "0x25bcb0",
+    "symbol": "swKeyState_25bcb0",
+    "type": "uint32_t",
+    "size": 4,
+    "initial": 0,
+    "external": false
+  },
+  {
+    "addr": "0x25bcb4",
+    "symbol": "swKeyState_25bcb4",
+    "type": "uint32_t",
+    "size": 4,
+    "initial": 0,
+    "external": false
+  },
+  {
+    "addr": "0x25bf74",
+    "symbol": "swKeyState_25bf74",
+    "type": "uint32_t",
+    "size": 4,
+    "initial": 0,
+    "external": false
+  },
+  {
+    "addr": "0x25c07c",
+    "symbol": "swKeyState_25c07c",
+    "type": "uint32_t",
+    "size": 4,
+    "initial": 0,
+    "external": false
+  },
+  {
+    "addr": "0x25c0c4",
+    "symbol": "swKeyState_25c0c4",
+    "type": "uint32_t",
+    "size": 4,
+    "initial": 0,
+    "external": false
+  }
+]

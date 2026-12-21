@@ -1,0 +1,66 @@
+{
+  "functions": 2,
+  "paths": 4,
+  "pipelines": [
+    {
+      "id": "0xfdd848",
+      "decoder": "0x192ec8",
+      "getter": "GetCarInfo",
+      "getter_address": "0xe4a98"
+    },
+    {
+      "id": "0xfe2948",
+      "decoder": "0x192ec8",
+      "getter": "GetCarInfoAidl",
+      "getter_address": "0xe4fa8"
+    },
+    {
+      "id": "0xfde542",
+      "decoder": "0x193bc2",
+      "getter": "GetCarInfo",
+      "getter_address": "0xe4a98"
+    },
+    {
+      "id": "0xfe3642",
+      "decoder": "0x193bc2",
+      "getter": "GetCarInfoAidl",
+      "getter_address": "0xe4fa8"
+    }
+  ],
+  "trials_per_function": 65536,
+  "start_case": 0,
+  "debug_address": null,
+  "repeats": 3,
+  "comparisons": 786432,
+  "returncode": 0,
+  "stdout": "PASS: Nissan Rzc decode/timeout through both CAN_Msg JNI readers and actual GetCans match original ARM\n",
+  "stderr": "",
+  "source_sha256": {
+    "../libcan59.so": "2b2b7f57833299ce909706a4e23549bcfe0f1d106ef3204243a0fc4098e45a84",
+    "../reverse-engineering/recovered/index.json": "7852b78f9e76af7d9d7b2dcdf6b82eb92a8d782e9da8106342f30c7caeda02ac",
+    "../reverse-engineering/scripts/inventory.py": "3e0d6f0f5af8b921d15ee902aed0e13ceb7c4ff3965ee3f6407729552b6c0240",
+    "abi/car_info_getters.cpp": "6c477dceb5656cea9ba632585f3d03f1791bd915fa353b4f785b041536f030aa",
+    "abi/jni_getters.cpp": "6e134e1f0cde98d0fa1bc9f7d367a5caafe1bd2acb210ce406d4c28bffc5a8c6",
+    "abi/media_bridge.cpp": "c511740e79ce7c8dc33f5c8996a1061ef4548134b471f494734f8e095da073d4",
+    "abi/nissan_rzc_profile.cpp": "49d399d65f3f76c61f11c81d4cb5b7477d2462f16b4599c394f271939bc1cf14",
+    "include/can59/NativeState.hpp": "b4e66ce0b3147261f7190efa1cd2327bd5590fe60158a540da6153f0664d8ad2",
+    "include/can59/abi/CCan.hpp": "fd6fc65fc413e86b11ca92f407d78328ef0d83a46e555df35c8cfcd0e1fa79b3",
+    "include/can59/abi/CJNIHandler.hpp": "5c9b6bb321f2d66baffd604324d84762da9e855e93782413e56639defcded60a",
+    "include/can59/abi/CJNIUIHandler.hpp": "680fbdfe5cb3ddb3e54276cc37603424f00079b75b0b32ce7b0c7d0dc6e06ba2",
+    "include/can59/abi/CarInfoGetters.hpp": "3c8382e621cffcea610ecd732fe6d214330b56e83684d4999d72e9d588ba391b",
+    "include/can59/abi/JniGetters.hpp": "d81b0f2ba63013e3c6622797d73fe091b9dd74b6717e8d16e1d1f0f3daf8ffec",
+    "include/can59/abi/MediaBridge.hpp": "24f9a2f5b43a84d9626ee2aeb2807d92ed6b8119832dda477e0f97ce75fc86a6",
+    "include/can59/abi/NissanRzcProfile.hpp": "a4bbbdbb89de839d5f6971e570046b49f1074f6269333f5acefe7e3b827d1430",
+    "include/can59/abi/Runtime.hpp": "719a0450b0e628272a36245d42b4b7172c44432c88837d0c9594e49dff26ac1f",
+    "reports/car-info-getters.json": "b3a191d85123cff5e1d44d0679fd6fb2ef3c5112aca984f1c81eb47db3d931e6",
+    "reports/factory.json": "b763fe0802d2842bb6da0242eb9a3c5c74592360bed5a9edebcffdd6c749f7f0",
+    "reports/nissan-rzc-profile.json": "b7d7c533a5a4bd91c7dfa8e9649c9a5f6c94364521239a6b47678ec0904de3a1",
+    "tests/support/legacy_symbols.hpp": "122fbb4a0acb8908e20ddf59b02134c6052b84bb9962091f1faf5e5e34926f76",
+    "tools/test_car_info_getters_arm.py": "932120f229ece06ce6fc8396c1f1c241f2080708a0213682ed2b46d915516b7e",
+    "tools/test_nissan_rzc_profile_integrated_arm.py": "f30e819bc39d47272dcb11d3f6f558c7ba5c63d6a2397c5137502251f1e6334e",
+    "tools/test_provenance.py": "a3f50e9681685ddcbec00b70afe27d0838b5a59346caf37f287c621e5e9a9ebb",
+    "tools/toolchain.py": "ea525fa4ab4b06c3fc3c2c41c3f3ca70de20e403104288cc658a43c309c50120"
+  },
+  "scope": "Four actual pipelines: Nissan Rzc DealInfoRzc0x192ec8 and DealInfoRzcUser0x193bc2 each followed by GetCarInfo and GetCarInfoAidl.65536trials\u00d73repeats\u00d74paths. Two fully initialized8192byte banks exceeding original4680byte allocation; all12bytes accessible for short advertised receive lengths. Covers indicator debounce/expiration, speed/RPM/fuel/distance sentinels, door/steering flags and gates, JNI InitDataClass failure, activeCan capture/swap, real GetCans turn-remapping configuration, ordered scalar/array publication and callback state/config/array mutations. CommonRuntime GetCanInfo and JNI methods plus UI/tick calls are recording boundaries; no JVM or hardware.",
+  "executed_test": "tools/test_nissan_rzc_profile_integrated_arm.py"
+}

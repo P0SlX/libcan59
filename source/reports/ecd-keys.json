@@ -1,0 +1,1605 @@
+[
+  {
+    "addr": "0x145c58",
+    "name": "CCanDfFg580::DealEcdKey",
+    "symbols": [
+      "_ZN11CCanDfFg58010DealEcdKeyEha"
+    ],
+    "source": "abi/ecd_keys.cpp",
+    "return": "void",
+    "types": [
+      "void*",
+      "unsigned char",
+      "signed char"
+    ],
+    "output": "evidence/typed-ecd-keys/145c58.c",
+    "output_sha256": "082a55d7716e78f61b40ff0257955e654d51bf7d54bbfdd29f0ea4094d8836b7",
+    "assertions": "evidence/typed-ecd-keys/batch.assertions",
+    "assertions_sha256": "0c4613e0b01b9cdd392c5d901f4834d09a07787e93d6e3866391b956760f7155",
+    "json_output": "evidence/typed-ecd-keys/batch.json",
+    "json_sha256": "0e31132658d54ceddef4a01a67016301e65945e649748f7b5e6b59ecfb1fa35f",
+    "evidence": "evidence/ecd-keys.asm",
+    "position_offsets": [
+      3886,
+      3887
+    ],
+    "exhaustive_selectors": [
+      0,
+      1,
+      2,
+      255
+    ],
+    "dependencies": [
+      "_ZN4CCan15HandleKeyDirectEi"
+    ],
+    "assembly_corrections": [
+      "Restore the signed char input and signed byte position loads; preserve the call before the new position is stored."
+    ]
+  },
+  {
+    "addr": "0x167078",
+    "name": "CCanAlsvinV7Wc::DealEcdKey",
+    "symbols": [
+      "_ZN14CCanAlsvinV7Wc10DealEcdKeyEha"
+    ],
+    "source": "abi/ecd_keys.cpp",
+    "return": "void",
+    "types": [
+      "void*",
+      "unsigned char",
+      "signed char"
+    ],
+    "output": "evidence/typed-ecd-keys/167078.c",
+    "output_sha256": "211e02fb2195712b7aa1656345ef4eba72e85cf368123743308aaeee8614766b",
+    "assertions": "evidence/typed-ecd-keys/batch.assertions",
+    "assertions_sha256": "0c4613e0b01b9cdd392c5d901f4834d09a07787e93d6e3866391b956760f7155",
+    "json_output": "evidence/typed-ecd-keys/batch.json",
+    "json_sha256": "0e31132658d54ceddef4a01a67016301e65945e649748f7b5e6b59ecfb1fa35f",
+    "evidence": "evidence/ecd-keys.asm",
+    "position_offsets": [
+      3888,
+      3889,
+      3890
+    ],
+    "exhaustive_selectors": [
+      0,
+      1,
+      2,
+      3,
+      255
+    ],
+    "dependencies": [
+      "_ZN4CCan15HandleKeyDirectEi"
+    ],
+    "assembly_corrections": [
+      "Restore the signed char input and signed byte position loads; preserve the call before the new position is stored."
+    ]
+  },
+  {
+    "addr": "0x16f5bc",
+    "name": "CCanVwWc::DealEcdKey",
+    "symbols": [
+      "_ZN8CCanVwWc10DealEcdKeyEha"
+    ],
+    "source": "abi/ecd_keys.cpp",
+    "return": "void",
+    "types": [
+      "void*",
+      "unsigned char",
+      "signed char"
+    ],
+    "output": "evidence/typed-ecd-keys/16f5bc.c",
+    "output_sha256": "703d86191d1e7c093f94fd96e0f80377d88f436e73b031645db5ed62e7c7a424",
+    "assertions": "evidence/typed-ecd-keys/batch.assertions",
+    "assertions_sha256": "0c4613e0b01b9cdd392c5d901f4834d09a07787e93d6e3866391b956760f7155",
+    "json_output": "evidence/typed-ecd-keys/batch.json",
+    "json_sha256": "0e31132658d54ceddef4a01a67016301e65945e649748f7b5e6b59ecfb1fa35f",
+    "evidence": "evidence/ecd-keys.asm",
+    "position_offsets": [
+      3962,
+      3963,
+      3964
+    ],
+    "exhaustive_selectors": [
+      0,
+      1,
+      2,
+      3,
+      255
+    ],
+    "dependencies": [
+      "_ZN4CCan15HandleKeyDirectEi"
+    ],
+    "assembly_corrections": [
+      "Restore the signed char input and signed byte position loads; preserve the call before the new position is stored."
+    ]
+  },
+  {
+    "addr": "0x16fd5c",
+    "name": "CCanToyotaWc::DealEcdKey",
+    "symbols": [
+      "_ZN12CCanToyotaWc10DealEcdKeyEha"
+    ],
+    "source": "abi/ecd_keys.cpp",
+    "return": "void",
+    "types": [
+      "void*",
+      "unsigned char",
+      "signed char"
+    ],
+    "output": "evidence/typed-ecd-keys/16fd5c.c",
+    "output_sha256": "a5d77fd4633c575eafecab73da7110790291095e48772c226bd58640ce866efb",
+    "assertions": "evidence/typed-ecd-keys/batch.assertions",
+    "assertions_sha256": "0c4613e0b01b9cdd392c5d901f4834d09a07787e93d6e3866391b956760f7155",
+    "json_output": "evidence/typed-ecd-keys/batch.json",
+    "json_sha256": "0e31132658d54ceddef4a01a67016301e65945e649748f7b5e6b59ecfb1fa35f",
+    "evidence": "evidence/ecd-keys.asm",
+    "position_offsets": [
+      4915,
+      4916
+    ],
+    "exhaustive_selectors": [
+      0,
+      1,
+      2,
+      255
+    ],
+    "dependencies": [
+      "_ZN4CCan15HandleKeyDirectEi"
+    ],
+    "assembly_corrections": [
+      "Restore the signed char input and signed byte position loads; preserve the call before the new position is stored."
+    ]
+  },
+  {
+    "addr": "0x174878",
+    "name": "CCanPsaWc::DealEcdKey",
+    "symbols": [
+      "_ZN9CCanPsaWc10DealEcdKeyEha"
+    ],
+    "source": "abi/ecd_keys.cpp",
+    "return": "void",
+    "types": [
+      "void*",
+      "unsigned char",
+      "signed char"
+    ],
+    "output": "evidence/typed-ecd-keys/174878.c",
+    "output_sha256": "b662600056a2711ac72c1604237809071d5920711c4021be3e59a2940cca45ad",
+    "assertions": "evidence/typed-ecd-keys/batch.assertions",
+    "assertions_sha256": "0c4613e0b01b9cdd392c5d901f4834d09a07787e93d6e3866391b956760f7155",
+    "json_output": "evidence/typed-ecd-keys/batch.json",
+    "json_sha256": "0e31132658d54ceddef4a01a67016301e65945e649748f7b5e6b59ecfb1fa35f",
+    "evidence": "evidence/ecd-keys.asm",
+    "position_offsets": [
+      4641,
+      4642,
+      4643,
+      4644,
+      4645
+    ],
+    "exhaustive_selectors": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      255
+    ],
+    "dependencies": [
+      "_ZN4CCan15HandleKeyDirectEi"
+    ],
+    "assembly_corrections": [
+      "Restore the signed char input and signed byte position loads; preserve the call before the new position is stored."
+    ]
+  },
+  {
+    "addr": "0x1771e0",
+    "name": "CCanNissanWc::DealEcdKey",
+    "symbols": [
+      "_ZN12CCanNissanWc10DealEcdKeyEha"
+    ],
+    "source": "abi/ecd_keys.cpp",
+    "return": "void",
+    "types": [
+      "void*",
+      "unsigned char",
+      "signed char"
+    ],
+    "output": "evidence/typed-ecd-keys/1771e0.c",
+    "output_sha256": "a74673d06c1aa710196c3c47997fb6f08dc83318c4cb1cfa0c7873c2cff358ce",
+    "assertions": "evidence/typed-ecd-keys/batch.assertions",
+    "assertions_sha256": "0c4613e0b01b9cdd392c5d901f4834d09a07787e93d6e3866391b956760f7155",
+    "json_output": "evidence/typed-ecd-keys/batch.json",
+    "json_sha256": "0e31132658d54ceddef4a01a67016301e65945e649748f7b5e6b59ecfb1fa35f",
+    "evidence": "evidence/ecd-keys.asm",
+    "position_offsets": [
+      4456
+    ],
+    "exhaustive_selectors": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      255
+    ],
+    "dependencies": [
+      "_ZN4CCan15HandleKeyDirectEi"
+    ],
+    "assembly_corrections": [
+      "Restore the signed char input and signed byte position loads; preserve the call before the new position is stored."
+    ]
+  },
+  {
+    "addr": "0x178908",
+    "name": "CCanGmWc::DealEcdKey",
+    "symbols": [
+      "_ZN8CCanGmWc10DealEcdKeyEha"
+    ],
+    "source": "abi/ecd_keys.cpp",
+    "return": "void",
+    "types": [
+      "void*",
+      "unsigned char",
+      "signed char"
+    ],
+    "output": "evidence/typed-ecd-keys/178908.c",
+    "output_sha256": "f29f1891e784be502d52a3dc5ccc41b99d1282f90364fb2b26c89a47b50152ef",
+    "assertions": "evidence/typed-ecd-keys/batch.assertions",
+    "assertions_sha256": "0c4613e0b01b9cdd392c5d901f4834d09a07787e93d6e3866391b956760f7155",
+    "json_output": "evidence/typed-ecd-keys/batch.json",
+    "json_sha256": "0e31132658d54ceddef4a01a67016301e65945e649748f7b5e6b59ecfb1fa35f",
+    "evidence": "evidence/ecd-keys.asm",
+    "position_offsets": [
+      4765,
+      4766,
+      4767
+    ],
+    "exhaustive_selectors": [
+      0,
+      1,
+      2,
+      3,
+      255
+    ],
+    "dependencies": [
+      "_ZN4CCan15HandleKeyDirectEi"
+    ],
+    "assembly_corrections": [
+      "Restore the signed char input and signed byte position loads; preserve the call before the new position is stored."
+    ]
+  },
+  {
+    "addr": "0x17a718",
+    "name": "CCanHyundaiWc::DealEcdKey",
+    "symbols": [
+      "_ZN13CCanHyundaiWc10DealEcdKeyEha"
+    ],
+    "source": "abi/ecd_keys.cpp",
+    "return": "void",
+    "types": [
+      "void*",
+      "unsigned char",
+      "signed char"
+    ],
+    "output": "evidence/typed-ecd-keys/17a718.c",
+    "output_sha256": "ac31b06622fadffb83e97dd23926392136646797855c026ce51af9f283c2fc04",
+    "assertions": "evidence/typed-ecd-keys/batch.assertions",
+    "assertions_sha256": "0c4613e0b01b9cdd392c5d901f4834d09a07787e93d6e3866391b956760f7155",
+    "json_output": "evidence/typed-ecd-keys/batch.json",
+    "json_sha256": "0e31132658d54ceddef4a01a67016301e65945e649748f7b5e6b59ecfb1fa35f",
+    "evidence": "evidence/ecd-keys.asm",
+    "position_offsets": [
+      4012,
+      4013
+    ],
+    "exhaustive_selectors": [
+      0,
+      1,
+      2,
+      255
+    ],
+    "dependencies": [
+      "_ZN4CCan15HandleKeyDirectEi"
+    ],
+    "assembly_corrections": [
+      "Restore the signed char input and signed byte position loads; preserve the call before the new position is stored."
+    ]
+  },
+  {
+    "addr": "0x17b500",
+    "name": "CCanCCWc::DealEcdKey",
+    "symbols": [
+      "_ZN8CCanCCWc10DealEcdKeyEha"
+    ],
+    "source": "abi/ecd_keys.cpp",
+    "return": "void",
+    "types": [
+      "void*",
+      "unsigned char",
+      "signed char"
+    ],
+    "output": "evidence/typed-ecd-keys/17b500.c",
+    "output_sha256": "2833012cc885d083b688c21fadece8030b98dfc0fb30a96744c4941f88e9b1c8",
+    "assertions": "evidence/typed-ecd-keys/batch.assertions",
+    "assertions_sha256": "0c4613e0b01b9cdd392c5d901f4834d09a07787e93d6e3866391b956760f7155",
+    "json_output": "evidence/typed-ecd-keys/batch.json",
+    "json_sha256": "0e31132658d54ceddef4a01a67016301e65945e649748f7b5e6b59ecfb1fa35f",
+    "evidence": "evidence/ecd-keys.asm",
+    "position_offsets": [
+      3980
+    ],
+    "exhaustive_selectors": [
+      0,
+      1,
+      255
+    ],
+    "dependencies": [
+      "_ZN4CCan15HandleKeyDirectEi"
+    ],
+    "assembly_corrections": [
+      "Restore the signed char input and signed byte position loads; preserve the call before the new position is stored."
+    ]
+  },
+  {
+    "addr": "0x17dca0",
+    "name": "CCanFordWc::DealEcdKey",
+    "symbols": [
+      "_ZN10CCanFordWc10DealEcdKeyEha"
+    ],
+    "source": "abi/ecd_keys.cpp",
+    "return": "void",
+    "types": [
+      "void*",
+      "unsigned char",
+      "signed char"
+    ],
+    "output": "evidence/typed-ecd-keys/17dca0.c",
+    "output_sha256": "81275a54661a3a2b95d6543a3110a36290e7228eb89fc9873c246e8896e2242a",
+    "assertions": "evidence/typed-ecd-keys/batch.assertions",
+    "assertions_sha256": "0c4613e0b01b9cdd392c5d901f4834d09a07787e93d6e3866391b956760f7155",
+    "json_output": "evidence/typed-ecd-keys/batch.json",
+    "json_sha256": "0e31132658d54ceddef4a01a67016301e65945e649748f7b5e6b59ecfb1fa35f",
+    "evidence": "evidence/ecd-keys.asm",
+    "position_offsets": [
+      6449,
+      6450
+    ],
+    "exhaustive_selectors": [
+      0,
+      1,
+      2,
+      255
+    ],
+    "dependencies": [
+      "_ZN4CCan15HandleKeyDirectEi"
+    ],
+    "assembly_corrections": [
+      "Restore the signed char input and signed byte position loads; preserve the call before the new position is stored."
+    ]
+  },
+  {
+    "addr": "0x17f7c4",
+    "name": "CCanBJ20Wc::DealEcdKey",
+    "symbols": [
+      "_ZN10CCanBJ20Wc10DealEcdKeyEha"
+    ],
+    "source": "abi/ecd_keys.cpp",
+    "return": "void",
+    "types": [
+      "void*",
+      "unsigned char",
+      "signed char"
+    ],
+    "output": "evidence/typed-ecd-keys/17f7c4.c",
+    "output_sha256": "d32fe8412bf73227416db114c712a2e7767bf5d11fd2f1a6911cbcb73c998216",
+    "assertions": "evidence/typed-ecd-keys/batch.assertions",
+    "assertions_sha256": "0c4613e0b01b9cdd392c5d901f4834d09a07787e93d6e3866391b956760f7155",
+    "json_output": "evidence/typed-ecd-keys/batch.json",
+    "json_sha256": "0e31132658d54ceddef4a01a67016301e65945e649748f7b5e6b59ecfb1fa35f",
+    "evidence": "evidence/ecd-keys.asm",
+    "position_offsets": [
+      3873
+    ],
+    "exhaustive_selectors": [
+      0,
+      1,
+      255
+    ],
+    "dependencies": [
+      "_ZN4CCan15HandleKeyDirectEi"
+    ],
+    "assembly_corrections": [
+      "Restore the signed char input and signed byte position loads; preserve the call before the new position is stored."
+    ]
+  },
+  {
+    "addr": "0x180d14",
+    "name": "CCanTrumpchiWc::DealEcdKey",
+    "symbols": [
+      "_ZN14CCanTrumpchiWc10DealEcdKeyEha"
+    ],
+    "source": "abi/ecd_keys.cpp",
+    "return": "void",
+    "types": [
+      "void*",
+      "unsigned char",
+      "signed char"
+    ],
+    "output": "evidence/typed-ecd-keys/180d14.c",
+    "output_sha256": "5d67ff4f111d066465fc5fa8eaee92ebc0514289677e661c4913acfcbd0967d8",
+    "assertions": "evidence/typed-ecd-keys/batch.assertions",
+    "assertions_sha256": "0c4613e0b01b9cdd392c5d901f4834d09a07787e93d6e3866391b956760f7155",
+    "json_output": "evidence/typed-ecd-keys/batch.json",
+    "json_sha256": "0e31132658d54ceddef4a01a67016301e65945e649748f7b5e6b59ecfb1fa35f",
+    "evidence": "evidence/ecd-keys.asm",
+    "position_offsets": [
+      4133,
+      4134
+    ],
+    "exhaustive_selectors": [
+      0,
+      1,
+      2,
+      255
+    ],
+    "dependencies": [
+      "_ZN4CCan15HandleKeyDirectEi"
+    ],
+    "assembly_corrections": [
+      "Restore the signed char input and signed byte position loads; preserve the call before the new position is stored."
+    ]
+  },
+  {
+    "addr": "0x181854",
+    "name": "CCanChryslerWc::DealEcdKey",
+    "symbols": [
+      "_ZN14CCanChryslerWc10DealEcdKeyEha"
+    ],
+    "source": "abi/ecd_keys.cpp",
+    "return": "void",
+    "types": [
+      "void*",
+      "unsigned char",
+      "signed char"
+    ],
+    "output": "evidence/typed-ecd-keys/181854.c",
+    "output_sha256": "d4b999c306645ca27254b25e85e5237d179c1b73c956df81e21efe7665330680",
+    "assertions": "evidence/typed-ecd-keys/batch.assertions",
+    "assertions_sha256": "0c4613e0b01b9cdd392c5d901f4834d09a07787e93d6e3866391b956760f7155",
+    "json_output": "evidence/typed-ecd-keys/batch.json",
+    "json_sha256": "0e31132658d54ceddef4a01a67016301e65945e649748f7b5e6b59ecfb1fa35f",
+    "evidence": "evidence/ecd-keys.asm",
+    "position_offsets": [
+      5121,
+      5122
+    ],
+    "exhaustive_selectors": [
+      0,
+      1,
+      2,
+      255
+    ],
+    "dependencies": [
+      "_ZN4CCan15HandleKeyDirectEi"
+    ],
+    "assembly_corrections": [
+      "Restore the signed char input and signed byte position loads; preserve the call before the new position is stored."
+    ]
+  },
+  {
+    "addr": "0x1829a8",
+    "name": "CCanBmwX1Wc::DealEcdKey",
+    "symbols": [
+      "_ZN11CCanBmwX1Wc10DealEcdKeyEha"
+    ],
+    "source": "abi/ecd_keys.cpp",
+    "return": "void",
+    "types": [
+      "void*",
+      "unsigned char",
+      "signed char"
+    ],
+    "output": "evidence/typed-ecd-keys/1829a8.c",
+    "output_sha256": "27bcb3bb4f3913ebf9afc37ad039c89adac640bbc5ac8700523ee158fe82d472",
+    "assertions": "evidence/typed-ecd-keys/batch.assertions",
+    "assertions_sha256": "0c4613e0b01b9cdd392c5d901f4834d09a07787e93d6e3866391b956760f7155",
+    "json_output": "evidence/typed-ecd-keys/batch.json",
+    "json_sha256": "0e31132658d54ceddef4a01a67016301e65945e649748f7b5e6b59ecfb1fa35f",
+    "evidence": "evidence/ecd-keys.asm",
+    "position_offsets": [
+      3921,
+      3922,
+      3923
+    ],
+    "exhaustive_selectors": [
+      0,
+      1,
+      2,
+      3,
+      255
+    ],
+    "dependencies": [
+      "_ZN4CCan15HandleKeyDirectEi"
+    ],
+    "assembly_corrections": [
+      "Restore the signed char input and signed byte position loads; preserve the call before the new position is stored."
+    ]
+  },
+  {
+    "addr": "0x1833b4",
+    "name": "CCanMzdWc::DealEcdKey",
+    "symbols": [
+      "_ZN9CCanMzdWc10DealEcdKeyEha"
+    ],
+    "source": "abi/ecd_keys.cpp",
+    "return": "void",
+    "types": [
+      "void*",
+      "unsigned char",
+      "signed char"
+    ],
+    "output": "evidence/typed-ecd-keys/1833b4.c",
+    "output_sha256": "cfe0ba997df3d0c1db61703979c132f93b1a611c7b2db9be8ff659bdb5356082",
+    "assertions": "evidence/typed-ecd-keys/batch.assertions",
+    "assertions_sha256": "0c4613e0b01b9cdd392c5d901f4834d09a07787e93d6e3866391b956760f7155",
+    "json_output": "evidence/typed-ecd-keys/batch.json",
+    "json_sha256": "0e31132658d54ceddef4a01a67016301e65945e649748f7b5e6b59ecfb1fa35f",
+    "evidence": "evidence/ecd-keys.asm",
+    "position_offsets": [
+      4925,
+      4926
+    ],
+    "exhaustive_selectors": [
+      0,
+      1,
+      2,
+      255
+    ],
+    "dependencies": [
+      "_ZN4CCan15HandleKeyDirectEi"
+    ],
+    "assembly_corrections": [
+      "Restore the signed char input and signed byte position loads; preserve the call before the new position is stored."
+    ]
+  },
+  {
+    "addr": "0x184e64",
+    "name": "CCanVenuciaWc::DealEcdKey",
+    "symbols": [
+      "_ZN13CCanVenuciaWc10DealEcdKeyEha"
+    ],
+    "source": "abi/ecd_keys.cpp",
+    "return": "void",
+    "types": [
+      "void*",
+      "unsigned char",
+      "signed char"
+    ],
+    "output": "evidence/typed-ecd-keys/184e64.c",
+    "output_sha256": "aa9a85fa94eda10f19d482c3c07082aa14aad384599e8029dcfa7188c4723860",
+    "assertions": "evidence/typed-ecd-keys/batch.assertions",
+    "assertions_sha256": "0c4613e0b01b9cdd392c5d901f4834d09a07787e93d6e3866391b956760f7155",
+    "json_output": "evidence/typed-ecd-keys/batch.json",
+    "json_sha256": "0e31132658d54ceddef4a01a67016301e65945e649748f7b5e6b59ecfb1fa35f",
+    "evidence": "evidence/ecd-keys.asm",
+    "position_offsets": [
+      3872
+    ],
+    "exhaustive_selectors": [
+      0,
+      1,
+      255
+    ],
+    "dependencies": [
+      "_ZN4CCan15HandleKeyDirectEi"
+    ],
+    "assembly_corrections": [
+      "Restore the signed char input and signed byte position loads; preserve the call before the new position is stored."
+    ]
+  },
+  {
+    "addr": "0x185934",
+    "name": "CCanCrownWc::DealEcdKey",
+    "symbols": [
+      "_ZN11CCanCrownWc10DealEcdKeyEha"
+    ],
+    "source": "abi/ecd_keys.cpp",
+    "return": "void",
+    "types": [
+      "void*",
+      "unsigned char",
+      "signed char"
+    ],
+    "output": "evidence/typed-ecd-keys/185934.c",
+    "output_sha256": "5ea4f57cfdef62b6b7921daccbb019827f97659e0f70b97f1411c4fa1014a272",
+    "assertions": "evidence/typed-ecd-keys/batch.assertions",
+    "assertions_sha256": "0c4613e0b01b9cdd392c5d901f4834d09a07787e93d6e3866391b956760f7155",
+    "json_output": "evidence/typed-ecd-keys/batch.json",
+    "json_sha256": "0e31132658d54ceddef4a01a67016301e65945e649748f7b5e6b59ecfb1fa35f",
+    "evidence": "evidence/ecd-keys.asm",
+    "position_offsets": [
+      4119,
+      4120
+    ],
+    "exhaustive_selectors": [
+      0,
+      1,
+      2,
+      255
+    ],
+    "dependencies": [
+      "_ZN4CCan15HandleKeyDirectEi"
+    ],
+    "assembly_corrections": [
+      "Restore the signed char input and signed byte position loads; preserve the call before the new position is stored."
+    ]
+  },
+  {
+    "addr": "0x18663c",
+    "name": "CCanElysionWc::DealEcdKey",
+    "symbols": [
+      "_ZN13CCanElysionWc10DealEcdKeyEha"
+    ],
+    "source": "abi/ecd_keys.cpp",
+    "return": "void",
+    "types": [
+      "void*",
+      "unsigned char",
+      "signed char"
+    ],
+    "output": "evidence/typed-ecd-keys/18663c.c",
+    "output_sha256": "d12e3dc562a05067fe57532afb91e0a49fc757ccb964377fb04f8d448eff8145",
+    "assertions": "evidence/typed-ecd-keys/batch.assertions",
+    "assertions_sha256": "0c4613e0b01b9cdd392c5d901f4834d09a07787e93d6e3866391b956760f7155",
+    "json_output": "evidence/typed-ecd-keys/batch.json",
+    "json_sha256": "0e31132658d54ceddef4a01a67016301e65945e649748f7b5e6b59ecfb1fa35f",
+    "evidence": "evidence/ecd-keys.asm",
+    "position_offsets": [
+      4277,
+      4278
+    ],
+    "exhaustive_selectors": [
+      0,
+      1,
+      2,
+      255
+    ],
+    "dependencies": [
+      "_ZN4CCan15HandleKeyDirectEi"
+    ],
+    "assembly_corrections": [
+      "Restore the signed char input and signed byte position loads; preserve the call before the new position is stored."
+    ]
+  },
+  {
+    "addr": "0x187444",
+    "name": "CCanCcH6Wc::DealEcdKey",
+    "symbols": [
+      "_ZN10CCanCcH6Wc10DealEcdKeyEha"
+    ],
+    "source": "abi/ecd_keys.cpp",
+    "return": "void",
+    "types": [
+      "void*",
+      "unsigned char",
+      "signed char"
+    ],
+    "output": "evidence/typed-ecd-keys/187444.c",
+    "output_sha256": "24b807b3176f73ba1cf7a4dd01c8637a85b5dcb0109c6f4af3f6ac56f89ac119",
+    "assertions": "evidence/typed-ecd-keys/batch.assertions",
+    "assertions_sha256": "0c4613e0b01b9cdd392c5d901f4834d09a07787e93d6e3866391b956760f7155",
+    "json_output": "evidence/typed-ecd-keys/batch.json",
+    "json_sha256": "0e31132658d54ceddef4a01a67016301e65945e649748f7b5e6b59ecfb1fa35f",
+    "evidence": "evidence/ecd-keys.asm",
+    "position_offsets": [
+      4117,
+      4118
+    ],
+    "exhaustive_selectors": [
+      0,
+      1,
+      2,
+      255
+    ],
+    "dependencies": [
+      "_ZN4CCan15HandleKeyDirectEi"
+    ],
+    "assembly_corrections": [
+      "Restore the signed char input and signed byte position loads; preserve the call before the new position is stored."
+    ]
+  },
+  {
+    "addr": "0x188648",
+    "name": "CCanChryslerCompassWc::DealEcdKey",
+    "symbols": [
+      "_ZN21CCanChryslerCompassWc10DealEcdKeyEha"
+    ],
+    "source": "abi/ecd_keys.cpp",
+    "return": "void",
+    "types": [
+      "void*",
+      "unsigned char",
+      "signed char"
+    ],
+    "output": "evidence/typed-ecd-keys/188648.c",
+    "output_sha256": "918ac66956924dc93fd11069a99715f0bb9a0a0eafb01cf9f5448dd193dbfb44",
+    "assertions": "evidence/typed-ecd-keys/batch.assertions",
+    "assertions_sha256": "0c4613e0b01b9cdd392c5d901f4834d09a07787e93d6e3866391b956760f7155",
+    "json_output": "evidence/typed-ecd-keys/batch.json",
+    "json_sha256": "0e31132658d54ceddef4a01a67016301e65945e649748f7b5e6b59ecfb1fa35f",
+    "evidence": "evidence/ecd-keys.asm",
+    "position_offsets": [
+      4321,
+      4322
+    ],
+    "exhaustive_selectors": [
+      0,
+      1,
+      2,
+      255
+    ],
+    "dependencies": [
+      "_ZN4CCan15HandleKeyDirectEi"
+    ],
+    "assembly_corrections": [
+      "Restore the signed char input and signed byte position loads; preserve the call before the new position is stored."
+    ]
+  },
+  {
+    "addr": "0x189188",
+    "name": "CCanCcH2Wc::DealEcdKey",
+    "symbols": [
+      "_ZN10CCanCcH2Wc10DealEcdKeyEha"
+    ],
+    "source": "abi/ecd_keys.cpp",
+    "return": "void",
+    "types": [
+      "void*",
+      "unsigned char",
+      "signed char"
+    ],
+    "output": "evidence/typed-ecd-keys/189188.c",
+    "output_sha256": "8bce03918549e7db61d80326af76b0129dcebab5cd503a5603c5441ab5d53622",
+    "assertions": "evidence/typed-ecd-keys/batch.assertions",
+    "assertions_sha256": "0c4613e0b01b9cdd392c5d901f4834d09a07787e93d6e3866391b956760f7155",
+    "json_output": "evidence/typed-ecd-keys/batch.json",
+    "json_sha256": "0e31132658d54ceddef4a01a67016301e65945e649748f7b5e6b59ecfb1fa35f",
+    "evidence": "evidence/ecd-keys.asm",
+    "position_offsets": [
+      3885
+    ],
+    "exhaustive_selectors": [
+      0,
+      1,
+      255
+    ],
+    "dependencies": [
+      "_ZN4CCan15HandleKeyDirectEi"
+    ],
+    "assembly_corrections": [
+      "Restore the signed char input and signed byte position loads; preserve the call before the new position is stored."
+    ]
+  },
+  {
+    "addr": "0x18a56c",
+    "name": "CCanSailRwMgWc::DealEcdKey",
+    "symbols": [
+      "_ZN14CCanSailRwMgWc10DealEcdKeyEha"
+    ],
+    "source": "abi/ecd_keys.cpp",
+    "return": "void",
+    "types": [
+      "void*",
+      "unsigned char",
+      "signed char"
+    ],
+    "output": "evidence/typed-ecd-keys/18a56c.c",
+    "output_sha256": "66a8a9e06af9e0e324dbd873e3f604061c64adc3fa59d8433959f82fa3c5898b",
+    "assertions": "evidence/typed-ecd-keys/batch.assertions",
+    "assertions_sha256": "0c4613e0b01b9cdd392c5d901f4834d09a07787e93d6e3866391b956760f7155",
+    "json_output": "evidence/typed-ecd-keys/batch.json",
+    "json_sha256": "0e31132658d54ceddef4a01a67016301e65945e649748f7b5e6b59ecfb1fa35f",
+    "evidence": "evidence/ecd-keys.asm",
+    "position_offsets": [
+      3961
+    ],
+    "exhaustive_selectors": [
+      0,
+      1,
+      255
+    ],
+    "dependencies": [
+      "_ZN4CCan15HandleKeyDirectEi"
+    ],
+    "assembly_corrections": [
+      "Restore the signed char input and signed byte position loads; preserve the call before the new position is stored."
+    ]
+  },
+  {
+    "addr": "0x18b658",
+    "name": "CCanCheryWc::DealEcdKey",
+    "symbols": [
+      "_ZN11CCanCheryWc10DealEcdKeyEha"
+    ],
+    "source": "abi/ecd_keys.cpp",
+    "return": "void",
+    "types": [
+      "void*",
+      "unsigned char",
+      "signed char"
+    ],
+    "output": "evidence/typed-ecd-keys/18b658.c",
+    "output_sha256": "b5a240168fd73340cb9cb9e909964bc5d9264db833d36afbe58f783b02dffa57",
+    "assertions": "evidence/typed-ecd-keys/batch.assertions",
+    "assertions_sha256": "0c4613e0b01b9cdd392c5d901f4834d09a07787e93d6e3866391b956760f7155",
+    "json_output": "evidence/typed-ecd-keys/batch.json",
+    "json_sha256": "0e31132658d54ceddef4a01a67016301e65945e649748f7b5e6b59ecfb1fa35f",
+    "evidence": "evidence/ecd-keys.asm",
+    "position_offsets": [
+      4135
+    ],
+    "exhaustive_selectors": [
+      0,
+      1,
+      255
+    ],
+    "dependencies": [
+      "_ZN4CCan15HandleKeyDirectEi"
+    ],
+    "assembly_corrections": [
+      "Restore the signed char input and signed byte position loads; preserve the call before the new position is stored."
+    ]
+  },
+  {
+    "addr": "0x18c7d8",
+    "name": "CCanBaoJunWc::DealEcdKey",
+    "symbols": [
+      "_ZN12CCanBaoJunWc10DealEcdKeyEha"
+    ],
+    "source": "abi/ecd_keys.cpp",
+    "return": "void",
+    "types": [
+      "void*",
+      "unsigned char",
+      "signed char"
+    ],
+    "output": "evidence/typed-ecd-keys/18c7d8.c",
+    "output_sha256": "fd30041b237f684c3c59399ae8a621bb7989e7cd968cd8ef80142233976e0850",
+    "assertions": "evidence/typed-ecd-keys/batch.assertions",
+    "assertions_sha256": "0c4613e0b01b9cdd392c5d901f4834d09a07787e93d6e3866391b956760f7155",
+    "json_output": "evidence/typed-ecd-keys/batch.json",
+    "json_sha256": "0e31132658d54ceddef4a01a67016301e65945e649748f7b5e6b59ecfb1fa35f",
+    "evidence": "evidence/ecd-keys.asm",
+    "position_offsets": [
+      4360,
+      4361
+    ],
+    "exhaustive_selectors": [
+      0,
+      1,
+      2,
+      255
+    ],
+    "dependencies": [
+      "_ZN4CCan15HandleKeyDirectEi"
+    ],
+    "assembly_corrections": [
+      "Restore the signed char input and signed byte position loads; preserve the call before the new position is stored."
+    ]
+  },
+  {
+    "addr": "0x18e400",
+    "name": "CCanX40Wc::DealEcdKey",
+    "symbols": [
+      "_ZN9CCanX40Wc10DealEcdKeyEha"
+    ],
+    "source": "abi/ecd_keys.cpp",
+    "return": "void",
+    "types": [
+      "void*",
+      "unsigned char",
+      "signed char"
+    ],
+    "output": "evidence/typed-ecd-keys/18e400.c",
+    "output_sha256": "bfa71431b6c5ab86cd598d9e291013bca36b86f3ed342d3a7a8a1e6e11033cc1",
+    "assertions": "evidence/typed-ecd-keys/batch.assertions",
+    "assertions_sha256": "0c4613e0b01b9cdd392c5d901f4834d09a07787e93d6e3866391b956760f7155",
+    "json_output": "evidence/typed-ecd-keys/batch.json",
+    "json_sha256": "0e31132658d54ceddef4a01a67016301e65945e649748f7b5e6b59ecfb1fa35f",
+    "evidence": "evidence/ecd-keys.asm",
+    "position_offsets": [
+      3872,
+      3873
+    ],
+    "exhaustive_selectors": [
+      0,
+      1,
+      2,
+      255
+    ],
+    "dependencies": [
+      "_ZN4CCan15HandleKeyDirectEi"
+    ],
+    "assembly_corrections": [
+      "Restore the signed char input and signed byte position loads; preserve the call before the new position is stored."
+    ]
+  },
+  {
+    "addr": "0x18e708",
+    "name": "CCanB502016Wc::DealEcdKey",
+    "symbols": [
+      "_ZN13CCanB502016Wc10DealEcdKeyEha"
+    ],
+    "source": "abi/ecd_keys.cpp",
+    "return": "void",
+    "types": [
+      "void*",
+      "unsigned char",
+      "signed char"
+    ],
+    "output": "evidence/typed-ecd-keys/18e708.c",
+    "output_sha256": "e96e9766ce6f9a2aee5266ccadbe03b077bec4dfde19fff0c0b39048a182c213",
+    "assertions": "evidence/typed-ecd-keys/batch.assertions",
+    "assertions_sha256": "0c4613e0b01b9cdd392c5d901f4834d09a07787e93d6e3866391b956760f7155",
+    "json_output": "evidence/typed-ecd-keys/batch.json",
+    "json_sha256": "0e31132658d54ceddef4a01a67016301e65945e649748f7b5e6b59ecfb1fa35f",
+    "evidence": "evidence/ecd-keys.asm",
+    "position_offsets": [
+      3873,
+      3874
+    ],
+    "exhaustive_selectors": [
+      0,
+      1,
+      2,
+      255
+    ],
+    "dependencies": [
+      "_ZN4CCan15HandleKeyDirectEi"
+    ],
+    "assembly_corrections": [
+      "Restore the signed char input and signed byte position loads; preserve the call before the new position is stored."
+    ]
+  },
+  {
+    "addr": "0x18ec74",
+    "name": "CCanX802017Wc::DealEcdKey",
+    "symbols": [
+      "_ZN13CCanX802017Wc10DealEcdKeyEha"
+    ],
+    "source": "abi/ecd_keys.cpp",
+    "return": "void",
+    "types": [
+      "void*",
+      "unsigned char",
+      "signed char"
+    ],
+    "output": "evidence/typed-ecd-keys/18ec74.c",
+    "output_sha256": "26c52e58a647d3a36ee18412476c8405ec42e2bf2e16730fec4b60caa705912d",
+    "assertions": "evidence/typed-ecd-keys/batch.assertions",
+    "assertions_sha256": "0c4613e0b01b9cdd392c5d901f4834d09a07787e93d6e3866391b956760f7155",
+    "json_output": "evidence/typed-ecd-keys/batch.json",
+    "json_sha256": "0e31132658d54ceddef4a01a67016301e65945e649748f7b5e6b59ecfb1fa35f",
+    "evidence": "evidence/ecd-keys.asm",
+    "position_offsets": [
+      3901,
+      3902
+    ],
+    "exhaustive_selectors": [
+      0,
+      1,
+      2,
+      255
+    ],
+    "dependencies": [
+      "_ZN4CCan15HandleKeyDirectEi"
+    ],
+    "assembly_corrections": [
+      "Restore the signed char input and signed byte position loads; preserve the call before the new position is stored."
+    ]
+  },
+  {
+    "addr": "0x18ffa4",
+    "name": "CCanFordMondeo2013Wc::DealEcdKey",
+    "symbols": [
+      "_ZN20CCanFordMondeo2013Wc10DealEcdKeyEha"
+    ],
+    "source": "abi/ecd_keys.cpp",
+    "return": "void",
+    "types": [
+      "void*",
+      "unsigned char",
+      "signed char"
+    ],
+    "output": "evidence/typed-ecd-keys/18ffa4.c",
+    "output_sha256": "4b0c231ad292a45ecd1d049856ab04064857a685e569ec9df5b1158abf907f9d",
+    "assertions": "evidence/typed-ecd-keys/batch.assertions",
+    "assertions_sha256": "0c4613e0b01b9cdd392c5d901f4834d09a07787e93d6e3866391b956760f7155",
+    "json_output": "evidence/typed-ecd-keys/batch.json",
+    "json_sha256": "0e31132658d54ceddef4a01a67016301e65945e649748f7b5e6b59ecfb1fa35f",
+    "evidence": "evidence/ecd-keys.asm",
+    "position_offsets": [],
+    "exhaustive_selectors": [
+      0,
+      1,
+      2,
+      255
+    ],
+    "dependencies": [
+      "_ZN4CCan15HandleKeyDirectEi"
+    ],
+    "assembly_corrections": [
+      "Restore the signed char input and signed byte position loads; preserve the call before the new position is stored."
+    ]
+  },
+  {
+    "addr": "0x19cb54",
+    "name": "CCanRenaultWc::DealEcdKey",
+    "symbols": [
+      "_ZN13CCanRenaultWc10DealEcdKeyEha"
+    ],
+    "source": "abi/ecd_keys.cpp",
+    "return": "void",
+    "types": [
+      "void*",
+      "unsigned char",
+      "signed char"
+    ],
+    "output": "evidence/typed-ecd-keys/19cb54.c",
+    "output_sha256": "9b1fb0f3816d5d42aa40ee939997b33b01d2f6018043c25bb06ce26da7e2a79c",
+    "assertions": "evidence/typed-ecd-keys/batch.assertions",
+    "assertions_sha256": "0c4613e0b01b9cdd392c5d901f4834d09a07787e93d6e3866391b956760f7155",
+    "json_output": "evidence/typed-ecd-keys/batch.json",
+    "json_sha256": "0e31132658d54ceddef4a01a67016301e65945e649748f7b5e6b59ecfb1fa35f",
+    "evidence": "evidence/ecd-keys.asm",
+    "position_offsets": [
+      4301,
+      4302,
+      4303
+    ],
+    "exhaustive_selectors": [
+      0,
+      1,
+      2,
+      3,
+      255
+    ],
+    "dependencies": [
+      "_ZN4CCan15HandleKeyDirectEi"
+    ],
+    "assembly_corrections": [
+      "Restore the signed char input and signed byte position loads; preserve the call before the new position is stored."
+    ]
+  },
+  {
+    "addr": "0x19e080",
+    "name": "CCanVenuciaM50fWc::DealEcdKey",
+    "symbols": [
+      "_ZN17CCanVenuciaM50fWc10DealEcdKeyEha"
+    ],
+    "source": "abi/ecd_keys.cpp",
+    "return": "void",
+    "types": [
+      "void*",
+      "unsigned char",
+      "signed char"
+    ],
+    "output": "evidence/typed-ecd-keys/19e080.c",
+    "output_sha256": "d29863aeb1a058b270d9953c83635db94af956003cdc7f2a92f5f1480b9fb972",
+    "assertions": "evidence/typed-ecd-keys/batch.assertions",
+    "assertions_sha256": "0c4613e0b01b9cdd392c5d901f4834d09a07787e93d6e3866391b956760f7155",
+    "json_output": "evidence/typed-ecd-keys/batch.json",
+    "json_sha256": "0e31132658d54ceddef4a01a67016301e65945e649748f7b5e6b59ecfb1fa35f",
+    "evidence": "evidence/ecd-keys.asm",
+    "position_offsets": [
+      3881,
+      3882
+    ],
+    "exhaustive_selectors": [
+      0,
+      1,
+      2,
+      255
+    ],
+    "dependencies": [
+      "_ZN4CCan15HandleKeyDirectEi"
+    ],
+    "assembly_corrections": [
+      "Restore the signed char input and signed byte position loads; preserve the call before the new position is stored."
+    ]
+  },
+  {
+    "addr": "0x1a2eb8",
+    "name": "CCanZHWc::DealEcdKey",
+    "symbols": [
+      "_ZN8CCanZHWc10DealEcdKeyEha"
+    ],
+    "source": "abi/ecd_keys.cpp",
+    "return": "void",
+    "types": [
+      "void*",
+      "unsigned char",
+      "signed char"
+    ],
+    "output": "evidence/typed-ecd-keys/1a2eb8.c",
+    "output_sha256": "d490df70fd80bdec62deb3ba79a520a764a29c35ffe611ad98e54eacf2652046",
+    "assertions": "evidence/typed-ecd-keys/batch.assertions",
+    "assertions_sha256": "0c4613e0b01b9cdd392c5d901f4834d09a07787e93d6e3866391b956760f7155",
+    "json_output": "evidence/typed-ecd-keys/batch.json",
+    "json_sha256": "0e31132658d54ceddef4a01a67016301e65945e649748f7b5e6b59ecfb1fa35f",
+    "evidence": "evidence/ecd-keys.asm",
+    "position_offsets": [
+      3937,
+      3938
+    ],
+    "exhaustive_selectors": [
+      0,
+      1,
+      2,
+      255
+    ],
+    "dependencies": [
+      "_ZN4CCan15HandleKeyDirectEi"
+    ],
+    "assembly_corrections": [
+      "Restore the signed char input and signed byte position loads; preserve the call before the new position is stored."
+    ]
+  },
+  {
+    "addr": "0x1a37c4",
+    "name": "CCanNissanRich6Wc::DealEcdKey",
+    "symbols": [
+      "_ZN17CCanNissanRich6Wc10DealEcdKeyEha"
+    ],
+    "source": "abi/ecd_keys.cpp",
+    "return": "void",
+    "types": [
+      "void*",
+      "unsigned char",
+      "signed char"
+    ],
+    "output": "evidence/typed-ecd-keys/1a37c4.c",
+    "output_sha256": "ba002d1e31a0384bf7c5c2d3c4a11d1bd00d285b647f2f998a05ee98175f6bc8",
+    "assertions": "evidence/typed-ecd-keys/batch.assertions",
+    "assertions_sha256": "0c4613e0b01b9cdd392c5d901f4834d09a07787e93d6e3866391b956760f7155",
+    "json_output": "evidence/typed-ecd-keys/batch.json",
+    "json_sha256": "0e31132658d54ceddef4a01a67016301e65945e649748f7b5e6b59ecfb1fa35f",
+    "evidence": "evidence/ecd-keys.asm",
+    "position_offsets": [
+      3965,
+      3966
+    ],
+    "exhaustive_selectors": [
+      0,
+      1,
+      2,
+      255
+    ],
+    "dependencies": [
+      "_ZN4CCan15HandleKeyDirectEi"
+    ],
+    "assembly_corrections": [
+      "Restore the signed char input and signed byte position loads; preserve the call before the new position is stored."
+    ]
+  },
+  {
+    "addr": "0x1a7eec",
+    "name": "CCanMgZsWc::DealEcdKey",
+    "symbols": [
+      "_ZN10CCanMgZsWc10DealEcdKeyEha"
+    ],
+    "source": "abi/ecd_keys.cpp",
+    "return": "void",
+    "types": [
+      "void*",
+      "unsigned char",
+      "signed char"
+    ],
+    "output": "evidence/typed-ecd-keys/1a7eec.c",
+    "output_sha256": "d5371f11694e11db97ded9465e36cd9710f88fc4ce0c4ec080ec367a5ac67dc4",
+    "assertions": "evidence/typed-ecd-keys/batch.assertions",
+    "assertions_sha256": "0c4613e0b01b9cdd392c5d901f4834d09a07787e93d6e3866391b956760f7155",
+    "json_output": "evidence/typed-ecd-keys/batch.json",
+    "json_sha256": "0e31132658d54ceddef4a01a67016301e65945e649748f7b5e6b59ecfb1fa35f",
+    "evidence": "evidence/ecd-keys.asm",
+    "position_offsets": [
+      4016,
+      4017
+    ],
+    "exhaustive_selectors": [
+      0,
+      1,
+      2,
+      255
+    ],
+    "dependencies": [
+      "_ZN4CCan15HandleKeyDirectEi"
+    ],
+    "assembly_corrections": [
+      "Restore the signed char input and signed byte position loads; preserve the call before the new position is stored."
+    ]
+  },
+  {
+    "addr": "0x1ab798",
+    "name": "CCanDfJyX5Wc::DealEcdKey",
+    "symbols": [
+      "_ZN12CCanDfJyX5Wc10DealEcdKeyEha"
+    ],
+    "source": "abi/ecd_keys.cpp",
+    "return": "void",
+    "types": [
+      "void*",
+      "unsigned char",
+      "signed char"
+    ],
+    "output": "evidence/typed-ecd-keys/1ab798.c",
+    "output_sha256": "9ba20c8111343a31be6759b66d568d67a86efba57a063aa22fb91297a2d7bd37",
+    "assertions": "evidence/typed-ecd-keys/batch.assertions",
+    "assertions_sha256": "0c4613e0b01b9cdd392c5d901f4834d09a07787e93d6e3866391b956760f7155",
+    "json_output": "evidence/typed-ecd-keys/batch.json",
+    "json_sha256": "0e31132658d54ceddef4a01a67016301e65945e649748f7b5e6b59ecfb1fa35f",
+    "evidence": "evidence/ecd-keys.asm",
+    "position_offsets": [
+      3921,
+      3922
+    ],
+    "exhaustive_selectors": [
+      0,
+      1,
+      2,
+      255
+    ],
+    "dependencies": [
+      "_ZN4CCan15HandleKeyDirectEi"
+    ],
+    "assembly_corrections": [
+      "Restore the signed char input and signed byte position loads; preserve the call before the new position is stored."
+    ]
+  },
+  {
+    "addr": "0x1b5844",
+    "name": "CCanTaTaWc::DealEcdKey",
+    "symbols": [
+      "_ZN10CCanTaTaWc10DealEcdKeyEha"
+    ],
+    "source": "abi/ecd_keys.cpp",
+    "return": "void",
+    "types": [
+      "void*",
+      "unsigned char",
+      "signed char"
+    ],
+    "output": "evidence/typed-ecd-keys/1b5844.c",
+    "output_sha256": "9577ba77c552069dfd6571cffef44a69f9c4ca903501a7dbd31d69aea925831c",
+    "assertions": "evidence/typed-ecd-keys/batch.assertions",
+    "assertions_sha256": "0c4613e0b01b9cdd392c5d901f4834d09a07787e93d6e3866391b956760f7155",
+    "json_output": "evidence/typed-ecd-keys/batch.json",
+    "json_sha256": "0e31132658d54ceddef4a01a67016301e65945e649748f7b5e6b59ecfb1fa35f",
+    "evidence": "evidence/ecd-keys.asm",
+    "position_offsets": [
+      3933,
+      3934
+    ],
+    "exhaustive_selectors": [
+      0,
+      1,
+      2,
+      255
+    ],
+    "dependencies": [
+      "_ZN4CCan15HandleKeyDirectEi"
+    ],
+    "assembly_corrections": [
+      "Restore the signed char input and signed byte position loads; preserve the call before the new position is stored."
+    ]
+  },
+  {
+    "addr": "0x1be2ec",
+    "name": "CCanGmExcelleWc::DealEcdKey",
+    "symbols": [
+      "_ZN15CCanGmExcelleWc10DealEcdKeyEha"
+    ],
+    "source": "abi/ecd_keys.cpp",
+    "return": "void",
+    "types": [
+      "void*",
+      "unsigned char",
+      "signed char"
+    ],
+    "output": "evidence/typed-ecd-keys/1be2ec.c",
+    "output_sha256": "c0fbc8fccb4784a1c5a2082cf948b1ba3355e9e7b9b29d7e43f35e22ca710990",
+    "assertions": "evidence/typed-ecd-keys/batch.assertions",
+    "assertions_sha256": "0c4613e0b01b9cdd392c5d901f4834d09a07787e93d6e3866391b956760f7155",
+    "json_output": "evidence/typed-ecd-keys/batch.json",
+    "json_sha256": "0e31132658d54ceddef4a01a67016301e65945e649748f7b5e6b59ecfb1fa35f",
+    "evidence": "evidence/ecd-keys.asm",
+    "position_offsets": [
+      3875,
+      3876
+    ],
+    "exhaustive_selectors": [
+      0,
+      1,
+      2,
+      255
+    ],
+    "dependencies": [
+      "_ZN4CCan15HandleKeyDirectEi"
+    ],
+    "assembly_corrections": [
+      "Restore the signed char input and signed byte position loads; preserve the call before the new position is stored."
+    ]
+  },
+  {
+    "addr": "0x1c0838",
+    "name": "CCanCrownhWc::DealEcdKey",
+    "symbols": [
+      "_ZN12CCanCrownhWc10DealEcdKeyEha"
+    ],
+    "source": "abi/ecd_keys.cpp",
+    "return": "void",
+    "types": [
+      "void*",
+      "unsigned char",
+      "signed char"
+    ],
+    "output": "evidence/typed-ecd-keys/1c0838.c",
+    "output_sha256": "ee21617f2048279f9ac669c27cff62e8f9611a956e20b30c75010f21f9d19dbc",
+    "assertions": "evidence/typed-ecd-keys/batch.assertions",
+    "assertions_sha256": "0c4613e0b01b9cdd392c5d901f4834d09a07787e93d6e3866391b956760f7155",
+    "json_output": "evidence/typed-ecd-keys/batch.json",
+    "json_sha256": "0e31132658d54ceddef4a01a67016301e65945e649748f7b5e6b59ecfb1fa35f",
+    "evidence": "evidence/ecd-keys.asm",
+    "position_offsets": [
+      3983,
+      3984
+    ],
+    "exhaustive_selectors": [
+      0,
+      1,
+      2,
+      255
+    ],
+    "dependencies": [
+      "_ZN4CCan15HandleKeyDirectEi"
+    ],
+    "assembly_corrections": [
+      "Restore the signed char input and signed byte position loads; preserve the call before the new position is stored."
+    ]
+  },
+  {
+    "addr": "0x1c46b4",
+    "name": "CCanInfinitiWc::DealEcdKey",
+    "symbols": [
+      "_ZN14CCanInfinitiWc10DealEcdKeyEha"
+    ],
+    "source": "abi/ecd_keys.cpp",
+    "return": "void",
+    "types": [
+      "void*",
+      "unsigned char",
+      "signed char"
+    ],
+    "output": "evidence/typed-ecd-keys/1c46b4.c",
+    "output_sha256": "15a44b7fb007d875cce5da0774e00dafa42050556b4c61b735582cda2f69f7c7",
+    "assertions": "evidence/typed-ecd-keys/batch.assertions",
+    "assertions_sha256": "0c4613e0b01b9cdd392c5d901f4834d09a07787e93d6e3866391b956760f7155",
+    "json_output": "evidence/typed-ecd-keys/batch.json",
+    "json_sha256": "0e31132658d54ceddef4a01a67016301e65945e649748f7b5e6b59ecfb1fa35f",
+    "evidence": "evidence/ecd-keys.asm",
+    "position_offsets": [
+      3946,
+      3947
+    ],
+    "exhaustive_selectors": [
+      0,
+      1,
+      2,
+      255
+    ],
+    "dependencies": [
+      "_ZN4CCan15HandleKeyDirectEi"
+    ],
+    "assembly_corrections": [
+      "Restore the signed char input and signed byte position loads; preserve the call before the new position is stored."
+    ]
+  },
+  {
+    "addr": "0x1c67e8",
+    "name": "CCanSaicAllWc::DealEcdKey",
+    "symbols": [
+      "_ZN13CCanSaicAllWc10DealEcdKeyEha"
+    ],
+    "source": "abi/ecd_keys.cpp",
+    "return": "void",
+    "types": [
+      "void*",
+      "unsigned char",
+      "signed char"
+    ],
+    "output": "evidence/typed-ecd-keys/1c67e8.c",
+    "output_sha256": "2a5297d5ed7796b2ce7f590f8c75f78400b789e33b89f5622ed62e085f0cdcfc",
+    "assertions": "evidence/typed-ecd-keys/batch.assertions",
+    "assertions_sha256": "0c4613e0b01b9cdd392c5d901f4834d09a07787e93d6e3866391b956760f7155",
+    "json_output": "evidence/typed-ecd-keys/batch.json",
+    "json_sha256": "0e31132658d54ceddef4a01a67016301e65945e649748f7b5e6b59ecfb1fa35f",
+    "evidence": "evidence/ecd-keys.asm",
+    "position_offsets": [
+      4473
+    ],
+    "exhaustive_selectors": [
+      0,
+      1,
+      255
+    ],
+    "dependencies": [
+      "_ZN4CCan15HandleKeyDirectEi"
+    ],
+    "assembly_corrections": [
+      "Restore the signed char input and signed byte position loads; preserve the call before the new position is stored."
+    ]
+  },
+  {
+    "addr": "0x1d50cc",
+    "name": "CCanUazWc::DealEcdKey",
+    "symbols": [
+      "_ZN9CCanUazWc10DealEcdKeyEha"
+    ],
+    "source": "abi/ecd_keys.cpp",
+    "return": "void",
+    "types": [
+      "void*",
+      "unsigned char",
+      "signed char"
+    ],
+    "output": "evidence/typed-ecd-keys/1d50cc.c",
+    "output_sha256": "27985ecb4eba132941593bbd74aa531ff4f55154d43ea195208d092fa2144cda",
+    "assertions": "evidence/typed-ecd-keys/batch.assertions",
+    "assertions_sha256": "0c4613e0b01b9cdd392c5d901f4834d09a07787e93d6e3866391b956760f7155",
+    "json_output": "evidence/typed-ecd-keys/batch.json",
+    "json_sha256": "0e31132658d54ceddef4a01a67016301e65945e649748f7b5e6b59ecfb1fa35f",
+    "evidence": "evidence/ecd-keys.asm",
+    "position_offsets": [
+      3893,
+      3894
+    ],
+    "exhaustive_selectors": [
+      0,
+      1,
+      2,
+      255
+    ],
+    "dependencies": [
+      "_ZN4CCan15HandleKeyDirectEi"
+    ],
+    "assembly_corrections": [
+      "Restore the signed char input and signed byte position loads; preserve the call before the new position is stored."
+    ]
+  },
+  {
+    "addr": "0x1e4ce4",
+    "name": "CCanHondaAccord7Wc::DealEcdKey",
+    "symbols": [
+      "_ZN18CCanHondaAccord7Wc10DealEcdKeyEha"
+    ],
+    "source": "abi/ecd_keys.cpp",
+    "return": "void",
+    "types": [
+      "void*",
+      "unsigned char",
+      "signed char"
+    ],
+    "output": "evidence/typed-ecd-keys/1e4ce4.c",
+    "output_sha256": "9dc8533e1aa51fe5f8b02510be67ab5fcb8d4a18d0982eea9e9498686f333161",
+    "assertions": "evidence/typed-ecd-keys/batch.assertions",
+    "assertions_sha256": "0c4613e0b01b9cdd392c5d901f4834d09a07787e93d6e3866391b956760f7155",
+    "json_output": "evidence/typed-ecd-keys/batch.json",
+    "json_sha256": "0e31132658d54ceddef4a01a67016301e65945e649748f7b5e6b59ecfb1fa35f",
+    "evidence": "evidence/ecd-keys.asm",
+    "position_offsets": [
+      3873,
+      3874
+    ],
+    "exhaustive_selectors": [
+      0,
+      1,
+      2,
+      255
+    ],
+    "dependencies": [
+      "_ZN4CCan15HandleKeyDirectEi"
+    ],
+    "assembly_corrections": [
+      "Restore the signed char input and signed byte position loads; preserve the call before the new position is stored."
+    ]
+  },
+  {
+    "addr": "0x1f4430",
+    "name": "CCanAudiWc::DealEcdKey",
+    "symbols": [
+      "_ZN10CCanAudiWc10DealEcdKeyEha"
+    ],
+    "source": "abi/ecd_keys.cpp",
+    "return": "void",
+    "types": [
+      "void*",
+      "unsigned char",
+      "signed char"
+    ],
+    "output": "evidence/typed-ecd-keys/1f4430.c",
+    "output_sha256": "82c59193733b34ea938df09691944c63cf5575cb1be02f5aa41d9b5557971a72",
+    "assertions": "evidence/typed-ecd-keys/batch.assertions",
+    "assertions_sha256": "0c4613e0b01b9cdd392c5d901f4834d09a07787e93d6e3866391b956760f7155",
+    "json_output": "evidence/typed-ecd-keys/batch.json",
+    "json_sha256": "0e31132658d54ceddef4a01a67016301e65945e649748f7b5e6b59ecfb1fa35f",
+    "evidence": "evidence/ecd-keys.asm",
+    "position_offsets": [
+      3900,
+      3901,
+      3902
+    ],
+    "exhaustive_selectors": [
+      0,
+      1,
+      2,
+      3,
+      255
+    ],
+    "dependencies": [
+      "_ZN4CCan15HandleKeyDirectEi"
+    ],
+    "assembly_corrections": [
+      "Restore the signed char input and signed byte position loads; preserve the call before the new position is stored."
+    ]
+  },
+  {
+    "addr": "0x1f8930",
+    "name": "CCanKey5aa5Wc::DealEcdKey",
+    "symbols": [
+      "_ZN13CCanKey5aa5Wc10DealEcdKeyEha"
+    ],
+    "source": "abi/ecd_keys.cpp",
+    "return": "void",
+    "types": [
+      "void*",
+      "unsigned char",
+      "signed char"
+    ],
+    "output": "evidence/typed-ecd-keys/1f8930.c",
+    "output_sha256": "70aef3dd5d5becfb29ff431e33ca0ca77d325df907042b297c06987808d23527",
+    "assertions": "evidence/typed-ecd-keys/batch.assertions",
+    "assertions_sha256": "0c4613e0b01b9cdd392c5d901f4834d09a07787e93d6e3866391b956760f7155",
+    "json_output": "evidence/typed-ecd-keys/batch.json",
+    "json_sha256": "0e31132658d54ceddef4a01a67016301e65945e649748f7b5e6b59ecfb1fa35f",
+    "evidence": "evidence/ecd-keys.asm",
+    "position_offsets": [
+      3872,
+      3873,
+      3874
+    ],
+    "exhaustive_selectors": [
+      0,
+      1,
+      2,
+      3,
+      255
+    ],
+    "dependencies": [
+      "_ZN4CCan15HandleKeyDirectEi"
+    ],
+    "assembly_corrections": [
+      "Restore the signed char input and signed byte position loads; preserve the call before the new position is stored."
+    ]
+  }
+]

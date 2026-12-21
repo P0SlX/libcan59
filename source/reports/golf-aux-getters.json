@@ -1,0 +1,85 @@
+[
+  {
+    "index": "449",
+    "table_vma": "0x254510",
+    "name": "TeramontGetRearAir",
+    "signature": "(Lcom/lgb/canmodule/CanDataInfo$GolfRearAir;)V",
+    "pointer": "0xe2bad",
+    "addr": "0xe2bac",
+    "thumb": "True",
+    "symbols": [
+      "TeramontGetRearAir"
+    ],
+    "return": "void",
+    "arguments": [
+      {
+        "type": "void*",
+        "jni_type": "jobject",
+        "name": "arg0",
+        "signature": "Lcom/lgb/canmodule/CanDataInfo$GolfRearAir;"
+      }
+    ],
+    "source": "abi/golf_aux_getters.cpp",
+    "returncode": 0,
+    "error": null,
+    "output": "evidence/typed-golf-aux-getters/e2bac.c",
+    "assertions": "evidence/typed-golf-aux-getters/batch.assertions",
+    "assertions_sha256": "1d2b75dd1c4c1a6ac827376511f249ffa65e665b50aa61bdae1447dd59c1c8f7",
+    "output_sha256": "c699dc675a036f04df76524b939c26549195da4b0a0b39fcd802be9ac3ada49e",
+    "json_output": "evidence/typed-golf-aux-getters/batch.json",
+    "json_sha256": "90b26369e6d94aa01f7e6b6302b6ded6d2ce1c674b7927459ae3436af0bc8af1",
+    "caches": [
+      "0x25ae8c",
+      "0x25ae90",
+      "0x25b014"
+    ],
+    "evidence": "evidence/golf-aux-getters.asm",
+    "assembly_corrections": [
+      "Use the shared dataHandler and original nativeCache slot identities; preserve cached pointer selection, scalar/array field order and interleaved update clears."
+    ]
+  },
+  {
+    "index": "1821",
+    "table_vma": "0x258560",
+    "name": "GolfRzcGetEleManageInfo",
+    "signature": "(Lcom/lgb/canmodule/CanDataInfo$GolfElePartManageInfo;I)V",
+    "pointer": "0x10e089",
+    "addr": "0x10e088",
+    "thumb": "True",
+    "symbols": [
+      "GolfRzcGetEleManageInfo"
+    ],
+    "return": "void",
+    "arguments": [
+      {
+        "type": "void*",
+        "jni_type": "jobject",
+        "name": "arg0",
+        "signature": "Lcom/lgb/canmodule/CanDataInfo$GolfElePartManageInfo;"
+      },
+      {
+        "type": "int",
+        "jni_type": "jint",
+        "name": "arg1",
+        "signature": "I"
+      }
+    ],
+    "source": "abi/golf_aux_getters.cpp",
+    "returncode": 0,
+    "error": null,
+    "output": "evidence/typed-golf-aux-getters/10e088.c",
+    "assertions": "evidence/typed-golf-aux-getters/batch.assertions",
+    "assertions_sha256": "1d2b75dd1c4c1a6ac827376511f249ffa65e665b50aa61bdae1447dd59c1c8f7",
+    "output_sha256": "70d626b1ac04fad1d2c602dfdf230e05b3c8bc613c88883f886ca684a7fd783b",
+    "json_output": "evidence/typed-golf-aux-getters/batch.json",
+    "json_sha256": "90b26369e6d94aa01f7e6b6302b6ded6d2ce1c674b7927459ae3436af0bc8af1",
+    "caches": [
+      "0x25ae8c",
+      "0x25b014"
+    ],
+    "evidence": "evidence/golf-aux-getters.asm",
+    "assembly_corrections": [
+      "Use the shared dataHandler and original nativeCache slot identities; preserve cached pointer selection, scalar/array field order and interleaved update clears."
+    ]
+  }
+]

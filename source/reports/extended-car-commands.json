@@ -1,0 +1,514 @@
+[
+  {
+    "index": "1891",
+    "table_vma": "0x2588a8",
+    "name": "CanCmdAirSet6",
+    "signature": "(IIIIII)V",
+    "pointer": "0x10ff21",
+    "addr": "0x10ff20",
+    "thumb": "True",
+    "symbols": [
+      "CanCmdAirSet6"
+    ],
+    "arguments": [
+      {
+        "jni_type": "jint",
+        "type": "int",
+        "name": "arg0"
+      },
+      {
+        "jni_type": "jint",
+        "type": "int",
+        "name": "arg1"
+      },
+      {
+        "jni_type": "jint",
+        "type": "int",
+        "name": "arg2"
+      },
+      {
+        "jni_type": "jint",
+        "type": "int",
+        "name": "arg3"
+      },
+      {
+        "jni_type": "jint",
+        "type": "int",
+        "name": "arg4"
+      },
+      {
+        "jni_type": "jint",
+        "type": "int",
+        "name": "arg5"
+      }
+    ],
+    "return": "void",
+    "source": "abi/extended_car_commands.cpp",
+    "returncode": 0,
+    "output": "evidence/typed-extended-car-commands/10ff20.c",
+    "output_sha256": "2690dd1366089115e628db2a9fe66b2a1e07b287ccd6be9fd9b560a0abc65338",
+    "assertions": "evidence/typed-extended-car-commands/batch.assertions",
+    "assertions_sha256": "85a33a354ffa92228d5d1eec1e63a829c304d9ec315eab614e8726d040e81894",
+    "json_output": "evidence/typed-extended-car-commands/batch.json",
+    "json_sha256": "7abb8a81407cbed9b7497126f1c0090567918b301a59e085c0d1ff709da79864",
+    "caches": [
+      "0x25b314",
+      "0x25b318",
+      "0x25b388",
+      "0x25b398",
+      "0x25b39c"
+    ],
+    "targets": [
+      "0x1e6c46",
+      "0x1e76c6",
+      "0x1c5bac",
+      "0x1f8e1a",
+      "0x1f9a2a"
+    ],
+    "evidence": "evidence/extended-car-commands.asm",
+    "assembly_corrections": [
+      "Restore independent Java arguments before outgoing ARM stack reuse. Every native argument consumes the corresponding Java argument with exact byte/int narrowing; Prius SpeedCmd/RpmCmd selection tests full Java arg4."
+    ]
+  },
+  {
+    "index": "1894",
+    "table_vma": "0x2588cc",
+    "name": "CanCmdCarSet5",
+    "signature": "(IIIII)V",
+    "pointer": "0x110659",
+    "addr": "0x110658",
+    "thumb": "True",
+    "symbols": [
+      "CanCmdCarSet5"
+    ],
+    "arguments": [
+      {
+        "jni_type": "jint",
+        "type": "int",
+        "name": "arg0"
+      },
+      {
+        "jni_type": "jint",
+        "type": "int",
+        "name": "arg1"
+      },
+      {
+        "jni_type": "jint",
+        "type": "int",
+        "name": "arg2"
+      },
+      {
+        "jni_type": "jint",
+        "type": "int",
+        "name": "arg3"
+      },
+      {
+        "jni_type": "jint",
+        "type": "int",
+        "name": "arg4"
+      }
+    ],
+    "return": "void",
+    "source": "abi/extended_car_commands.cpp",
+    "returncode": 0,
+    "output": "evidence/typed-extended-car-commands/110658.c",
+    "output_sha256": "001e4e116e51f8403ee0e6696c31b85fd545fb2b0d412b765ffcecc42aa395d0",
+    "assertions": "evidence/typed-extended-car-commands/batch.assertions",
+    "assertions_sha256": "85a33a354ffa92228d5d1eec1e63a829c304d9ec315eab614e8726d040e81894",
+    "json_output": "evidence/typed-extended-car-commands/batch.json",
+    "json_sha256": "7abb8a81407cbed9b7497126f1c0090567918b301a59e085c0d1ff709da79864",
+    "caches": [
+      "0x25b2a4",
+      "0x25b2bc",
+      "0x25b2c0",
+      "0x25afd8",
+      "0x25b32c"
+    ],
+    "targets": [
+      "0x1d6f98",
+      "0x1dae28",
+      "0x1db8e8",
+      "0x1db8f6",
+      "0x158064",
+      "0x1ea416"
+    ],
+    "evidence": "evidence/extended-car-commands.asm",
+    "assembly_corrections": [
+      "Restore independent Java arguments before outgoing ARM stack reuse. Every native argument consumes the corresponding Java argument with exact byte/int narrowing; Prius SpeedCmd/RpmCmd selection tests full Java arg4."
+    ]
+  },
+  {
+    "index": "1895",
+    "table_vma": "0x2588d8",
+    "name": "CanCmdCarSet6",
+    "signature": "(IIIIII)V",
+    "pointer": "0x1106e1",
+    "addr": "0x1106e0",
+    "thumb": "True",
+    "symbols": [
+      "CanCmdCarSet6"
+    ],
+    "arguments": [
+      {
+        "jni_type": "jint",
+        "type": "int",
+        "name": "arg0"
+      },
+      {
+        "jni_type": "jint",
+        "type": "int",
+        "name": "arg1"
+      },
+      {
+        "jni_type": "jint",
+        "type": "int",
+        "name": "arg2"
+      },
+      {
+        "jni_type": "jint",
+        "type": "int",
+        "name": "arg3"
+      },
+      {
+        "jni_type": "jint",
+        "type": "int",
+        "name": "arg4"
+      },
+      {
+        "jni_type": "jint",
+        "type": "int",
+        "name": "arg5"
+      }
+    ],
+    "return": "void",
+    "source": "abi/extended_car_commands.cpp",
+    "returncode": 0,
+    "output": "evidence/typed-extended-car-commands/1106e0.c",
+    "output_sha256": "cd998c113c74cac7294a4fa3f2694aaa72ccf2e324cb09c54a5194b5a23510ff",
+    "assertions": "evidence/typed-extended-car-commands/batch.assertions",
+    "assertions_sha256": "85a33a354ffa92228d5d1eec1e63a829c304d9ec315eab614e8726d040e81894",
+    "json_output": "evidence/typed-extended-car-commands/batch.json",
+    "json_sha256": "7abb8a81407cbed9b7497126f1c0090567918b301a59e085c0d1ff709da79864",
+    "caches": [
+      "0x25b33c",
+      "0x25b340",
+      "0x25afd8",
+      "0x25b32c"
+    ],
+    "targets": [
+      "0x1ed190",
+      "0x1d3054",
+      "0x15807c",
+      "0x1ea42e"
+    ],
+    "evidence": "evidence/extended-car-commands.asm",
+    "assembly_corrections": [
+      "Restore independent Java arguments before outgoing ARM stack reuse. Every native argument consumes the corresponding Java argument with exact byte/int narrowing; Prius SpeedCmd/RpmCmd selection tests full Java arg4."
+    ]
+  },
+  {
+    "index": "1896",
+    "table_vma": "0x2588e4",
+    "name": "CanCmdCarSet9",
+    "signature": "(IIIIIIIII)V",
+    "pointer": "0x110759",
+    "addr": "0x110758",
+    "thumb": "True",
+    "symbols": [
+      "CanCmdCarSet9"
+    ],
+    "arguments": [
+      {
+        "jni_type": "jint",
+        "type": "int",
+        "name": "arg0"
+      },
+      {
+        "jni_type": "jint",
+        "type": "int",
+        "name": "arg1"
+      },
+      {
+        "jni_type": "jint",
+        "type": "int",
+        "name": "arg2"
+      },
+      {
+        "jni_type": "jint",
+        "type": "int",
+        "name": "arg3"
+      },
+      {
+        "jni_type": "jint",
+        "type": "int",
+        "name": "arg4"
+      },
+      {
+        "jni_type": "jint",
+        "type": "int",
+        "name": "arg5"
+      },
+      {
+        "jni_type": "jint",
+        "type": "int",
+        "name": "arg6"
+      },
+      {
+        "jni_type": "jint",
+        "type": "int",
+        "name": "arg7"
+      },
+      {
+        "jni_type": "jint",
+        "type": "int",
+        "name": "arg8"
+      }
+    ],
+    "return": "void",
+    "source": "abi/extended_car_commands.cpp",
+    "returncode": 0,
+    "output": "evidence/typed-extended-car-commands/110758.c",
+    "output_sha256": "6d2103e74feaf4faf1ce61a32032cebf4ad74b15de4b4b9a4d22e8478d3130fa",
+    "assertions": "evidence/typed-extended-car-commands/batch.assertions",
+    "assertions_sha256": "85a33a354ffa92228d5d1eec1e63a829c304d9ec315eab614e8726d040e81894",
+    "json_output": "evidence/typed-extended-car-commands/batch.json",
+    "json_sha256": "7abb8a81407cbed9b7497126f1c0090567918b301a59e085c0d1ff709da79864",
+    "caches": [
+      "0x25b3c4"
+    ],
+    "targets": [
+      "0x1fdeb0"
+    ],
+    "evidence": "evidence/extended-car-commands.asm",
+    "assembly_corrections": [
+      "Restore independent Java arguments before outgoing ARM stack reuse. Every native argument consumes the corresponding Java argument with exact byte/int narrowing; Prius SpeedCmd/RpmCmd selection tests full Java arg4."
+    ]
+  },
+  {
+    "index": "1898",
+    "table_vma": "0x2588fc",
+    "name": "CanCmdTimeSet",
+    "signature": "(IIIIIII)V",
+    "pointer": "0x110bb9",
+    "addr": "0x110bb8",
+    "thumb": "True",
+    "symbols": [
+      "CanCmdTimeSet"
+    ],
+    "arguments": [
+      {
+        "jni_type": "jint",
+        "type": "int",
+        "name": "arg0"
+      },
+      {
+        "jni_type": "jint",
+        "type": "int",
+        "name": "arg1"
+      },
+      {
+        "jni_type": "jint",
+        "type": "int",
+        "name": "arg2"
+      },
+      {
+        "jni_type": "jint",
+        "type": "int",
+        "name": "arg3"
+      },
+      {
+        "jni_type": "jint",
+        "type": "int",
+        "name": "arg4"
+      },
+      {
+        "jni_type": "jint",
+        "type": "int",
+        "name": "arg5"
+      },
+      {
+        "jni_type": "jint",
+        "type": "int",
+        "name": "arg6"
+      }
+    ],
+    "return": "void",
+    "source": "abi/extended_car_commands.cpp",
+    "returncode": 0,
+    "output": "evidence/typed-extended-car-commands/110bb8.c",
+    "output_sha256": "91fdfe1f9cce94cc1faa4c4442920965e7bb3dc6ae203f3f2d96539c4984b566",
+    "assertions": "evidence/typed-extended-car-commands/batch.assertions",
+    "assertions_sha256": "85a33a354ffa92228d5d1eec1e63a829c304d9ec315eab614e8726d040e81894",
+    "json_output": "evidence/typed-extended-car-commands/batch.json",
+    "json_sha256": "7abb8a81407cbed9b7497126f1c0090567918b301a59e085c0d1ff709da79864",
+    "caches": [
+      "0x25b298",
+      "0x25b254",
+      "0x25b2a0",
+      "0x25b2a4",
+      "0x25b2ac",
+      "0x25b2d0",
+      "0x25af80",
+      "0x25b2ec",
+      "0x25b2f0",
+      "0x25b2f8",
+      "0x25b2fc",
+      "0x25b304",
+      "0x25b37c"
+    ],
+    "targets": [
+      "0x1d46e2",
+      "0x1cbec8",
+      "0x1d6830",
+      "0x1d6fc4",
+      "0x1d8a26",
+      "0x1de34e",
+      "0x13be2a",
+      "0x137f10",
+      "0x1e15f6",
+      "0x1e2dc0",
+      "0x1e3814",
+      "0x1e4bec",
+      "0x1f5e3a"
+    ],
+    "evidence": "evidence/extended-car-commands.asm",
+    "assembly_corrections": [
+      "Restore independent Java arguments before outgoing ARM stack reuse. Every native argument consumes the corresponding Java argument with exact byte/int narrowing; Prius SpeedCmd/RpmCmd selection tests full Java arg4."
+    ]
+  },
+  {
+    "index": "1900",
+    "table_vma": "0x258914",
+    "name": "CanCmdAmpSet",
+    "signature": "(IIIIIII)V",
+    "pointer": "0x110de5",
+    "addr": "0x110de4",
+    "thumb": "True",
+    "symbols": [
+      "CanCmdAmpSet"
+    ],
+    "arguments": [
+      {
+        "jni_type": "jint",
+        "type": "int",
+        "name": "arg0"
+      },
+      {
+        "jni_type": "jint",
+        "type": "int",
+        "name": "arg1"
+      },
+      {
+        "jni_type": "jint",
+        "type": "int",
+        "name": "arg2"
+      },
+      {
+        "jni_type": "jint",
+        "type": "int",
+        "name": "arg3"
+      },
+      {
+        "jni_type": "jint",
+        "type": "int",
+        "name": "arg4"
+      },
+      {
+        "jni_type": "jint",
+        "type": "int",
+        "name": "arg5"
+      },
+      {
+        "jni_type": "jint",
+        "type": "int",
+        "name": "arg6"
+      }
+    ],
+    "return": "void",
+    "source": "abi/extended_car_commands.cpp",
+    "returncode": 0,
+    "output": "evidence/typed-extended-car-commands/110de4.c",
+    "output_sha256": "89a98bdbe082bad0ed258efe3b72226773a0f3b1cc9af43b66e131a1a4fc8f6b",
+    "assertions": "evidence/typed-extended-car-commands/batch.assertions",
+    "assertions_sha256": "85a33a354ffa92228d5d1eec1e63a829c304d9ec315eab614e8726d040e81894",
+    "json_output": "evidence/typed-extended-car-commands/batch.json",
+    "json_sha256": "7abb8a81407cbed9b7497126f1c0090567918b301a59e085c0d1ff709da79864",
+    "caches": [
+      "0x25b2ac",
+      "0x25b2fc",
+      "0x25afd8",
+      "0x25afc4",
+      "0x25b0ec",
+      "0x25b378",
+      "0x25b388",
+      "0x25b3b0"
+    ],
+    "targets": [
+      "0x1d8a5a",
+      "0x1e3848",
+      "0x158050",
+      "0x15da2e",
+      "0x199da4",
+      "0x1f59c8",
+      "0x1c5b9a",
+      "0x1fc154"
+    ],
+    "evidence": "evidence/extended-car-commands.asm",
+    "assembly_corrections": [
+      "Restore independent Java arguments before outgoing ARM stack reuse. Every native argument consumes the corresponding Java argument with exact byte/int narrowing; Prius SpeedCmd/RpmCmd selection tests full Java arg4."
+    ]
+  },
+  {
+    "index": "1902",
+    "table_vma": "0x25892c",
+    "name": "CanCmdCarTouchCmd4",
+    "signature": "(IIII)V",
+    "pointer": "0x111009",
+    "addr": "0x111008",
+    "thumb": "True",
+    "symbols": [
+      "CanCmdCarTouchCmd4"
+    ],
+    "arguments": [
+      {
+        "jni_type": "jint",
+        "type": "int",
+        "name": "arg0"
+      },
+      {
+        "jni_type": "jint",
+        "type": "int",
+        "name": "arg1"
+      },
+      {
+        "jni_type": "jint",
+        "type": "int",
+        "name": "arg2"
+      },
+      {
+        "jni_type": "jint",
+        "type": "int",
+        "name": "arg3"
+      }
+    ],
+    "return": "void",
+    "source": "abi/extended_car_commands.cpp",
+    "returncode": 0,
+    "output": "evidence/typed-extended-car-commands/111008.c",
+    "output_sha256": "42aeb1b5e09a013626e261bafb4682d1ef71c15623a56b0df2033288cc6a8a95",
+    "assertions": "evidence/typed-extended-car-commands/batch.assertions",
+    "assertions_sha256": "85a33a354ffa92228d5d1eec1e63a829c304d9ec315eab614e8726d040e81894",
+    "json_output": "evidence/typed-extended-car-commands/batch.json",
+    "json_sha256": "7abb8a81407cbed9b7497126f1c0090567918b301a59e085c0d1ff709da79864",
+    "caches": [
+      "0x25b03c"
+    ],
+    "targets": [
+      "0x17a3f6"
+    ],
+    "evidence": "evidence/extended-car-commands.asm",
+    "assembly_corrections": [
+      "Restore independent Java arguments before outgoing ARM stack reuse. Every native argument consumes the corresponding Java argument with exact byte/int narrowing; Prius SpeedCmd/RpmCmd selection tests full Java arg4."
+    ]
+  }
+]

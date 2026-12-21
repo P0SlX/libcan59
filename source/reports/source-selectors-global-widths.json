@@ -1,0 +1,309 @@
+{
+  "globals": 18,
+  "bytes": 57,
+  "resolved_accesses": {
+    "0x25adb8": [
+      {
+        "function": "0x122204",
+        "instruction": "0x1222d6",
+        "operation": "ldr",
+        "width": 4,
+        "text": "1222d6: 6876         \tldr\tr6, [r6, #0x4]"
+      },
+      {
+        "function": "0x122204",
+        "instruction": "0x1222ea",
+        "operation": "str",
+        "width": 4,
+        "text": "1222ea: 6068         \tstr\tr0, [r5, #0x4]"
+      }
+    ],
+    "0x25adb4": [
+      {
+        "function": "0x122204",
+        "instruction": "0x1222ca",
+        "operation": "ldr.w",
+        "width": 4,
+        "text": "1222ca: f8d6 8000    \tldr.w\tr8, [r6]"
+      },
+      {
+        "function": "0x122204",
+        "instruction": "0x1222f0",
+        "operation": "str",
+        "width": 4,
+        "text": "1222f0: 6028         \tstr\tr0, [r5]"
+      }
+    ],
+    "0x25bc14": [
+      {
+        "function": "0x14120c",
+        "instruction": "0x141224",
+        "operation": "ldr",
+        "width": 4,
+        "text": "141224: 681a         \tldr\tr2, [r3]"
+      },
+      {
+        "function": "0x14120c",
+        "instruction": "0x141230",
+        "operation": "str",
+        "width": 4,
+        "text": "141230: 6018         \tstr\tr0, [r3]"
+      }
+    ],
+    "0x25bc18": [
+      {
+        "function": "0x14120c",
+        "instruction": "0x141252",
+        "operation": "ldrb",
+        "width": 1,
+        "text": "141252: 791b         \tldrb\tr3, [r3, #0x4]"
+      },
+      {
+        "function": "0x14120c",
+        "instruction": "0x141282",
+        "operation": "strb",
+        "width": 1,
+        "text": "141282: 7119         \tstrb\tr1, [r3, #0x4]"
+      }
+    ],
+    "0x25bc78": [
+      {
+        "function": "0x148dcc",
+        "instruction": "0x148de4",
+        "operation": "ldr",
+        "width": 4,
+        "text": "148de4: 685a         \tldr\tr2, [r3, #0x4]"
+      },
+      {
+        "function": "0x148dcc",
+        "instruction": "0x148dee",
+        "operation": "str",
+        "width": 4,
+        "text": "148dee: 6058         \tstr\tr0, [r3, #0x4]"
+      }
+    ],
+    "0x25bc90": [
+      {
+        "function": "0x1497dc",
+        "instruction": "0x14982a",
+        "operation": "strb",
+        "width": 1,
+        "text": "14982a: 7013         \tstrb\tr3, [r2]"
+      },
+      {
+        "function": "0x1497dc",
+        "instruction": "0x149832",
+        "operation": "ldrb",
+        "width": 1,
+        "text": "149832: 781b         \tldrb\tr3, [r3]"
+      }
+    ],
+    "0x25bc9c": [
+      {
+        "function": "0x152410",
+        "instruction": "0x152428",
+        "operation": "ldr",
+        "width": 4,
+        "text": "152428: 682b         \tldr\tr3, [r5]"
+      },
+      {
+        "function": "0x152410",
+        "instruction": "0x152438",
+        "operation": "str",
+        "width": 4,
+        "text": "152438: 6028         \tstr\tr0, [r5]"
+      }
+    ],
+    "0x25bca0": [
+      {
+        "function": "0x152410",
+        "instruction": "0x152476",
+        "operation": "strb",
+        "width": 1,
+        "text": "152476: 712a         \tstrb\tr2, [r5, #0x4]"
+      },
+      {
+        "function": "0x152410",
+        "instruction": "0x1524c4",
+        "operation": "ldrb",
+        "width": 1,
+        "text": "1524c4: 791a         \tldrb\tr2, [r3, #0x4]"
+      },
+      {
+        "function": "0x152410",
+        "instruction": "0x1524ca",
+        "operation": "strb",
+        "width": 1,
+        "text": "1524ca: 711d         \tstrb\tr5, [r3, #0x4]"
+      }
+    ],
+    "0x25bca4": [
+      {
+        "function": "0x152e78",
+        "instruction": "0x152e8e",
+        "operation": "ldr",
+        "width": 4,
+        "text": "152e8e: 681a         \tldr\tr2, [r3]"
+      },
+      {
+        "function": "0x152e78",
+        "instruction": "0x152e98",
+        "operation": "str",
+        "width": 4,
+        "text": "152e98: 6018         \tstr\tr0, [r3]"
+      }
+    ],
+    "0x25bcb8": [
+      {
+        "function": "0x156bf4",
+        "instruction": "0x156c30",
+        "operation": "ldrb",
+        "width": 1,
+        "text": "156c30: 7811         \tldrb\tr1, [r2]"
+      },
+      {
+        "function": "0x156bf4",
+        "instruction": "0x156c36",
+        "operation": "strb",
+        "width": 1,
+        "text": "156c36: 7013         \tstrb\tr3, [r2]"
+      }
+    ],
+    "0x25bcc9": [
+      {
+        "function": "0x156bf4",
+        "instruction": "0x156d5c",
+        "operation": "ldrb",
+        "width": 1,
+        "text": "156d5c: 7c63         \tldrb\tr3, [r4, #0x11]"
+      },
+      {
+        "function": "0x156bf4",
+        "instruction": "0x156d6e",
+        "operation": "ldrb",
+        "width": 1,
+        "text": "156d6e: 7c63         \tldrb\tr3, [r4, #0x11]"
+      },
+      {
+        "function": "0x156bf4",
+        "instruction": "0x156d72",
+        "operation": "strb",
+        "width": 1,
+        "text": "156d72: 7463         \tstrb\tr3, [r4, #0x11]"
+      }
+    ],
+    "0x25bf90": [
+      {
+        "function": "0x1b7440",
+        "instruction": "0x1b7458",
+        "operation": "ldr",
+        "width": 4,
+        "text": "1b7458: 681a         \tldr\tr2, [r3]"
+      },
+      {
+        "function": "0x1b7440",
+        "instruction": "0x1b7462",
+        "operation": "str",
+        "width": 4,
+        "text": "1b7462: 6018         \tstr\tr0, [r3]"
+      }
+    ],
+    "0x25ae38": [
+      {
+        "function": "0x1b7bec",
+        "instruction": "0x1b7bf4",
+        "operation": "ldr",
+        "width": 4,
+        "text": "1b7bf4: 682e         \tldr\tr6, [r5]"
+      },
+      {
+        "function": "0x1b7bec",
+        "instruction": "0x1b7c12",
+        "operation": "str",
+        "width": 4,
+        "text": "1b7c12: 6028         \tstr\tr0, [r5]"
+      }
+    ],
+    "0x25ae3c": [
+      {
+        "function": "0x1ba164",
+        "instruction": "0x1ba214",
+        "operation": "ldr",
+        "width": 4,
+        "text": "1ba214: 6837         \tldr\tr7, [r6]"
+      },
+      {
+        "function": "0x1ba164",
+        "instruction": "0x1ba238",
+        "operation": "str",
+        "width": 4,
+        "text": "1ba238: 6028         \tstr\tr0, [r5]"
+      }
+    ],
+    "0x25ae40": [
+      {
+        "function": "0x1ba164",
+        "instruction": "0x1ba21e",
+        "operation": "ldr",
+        "width": 4,
+        "text": "1ba21e: 6876         \tldr\tr6, [r6, #0x4]"
+      },
+      {
+        "function": "0x1ba164",
+        "instruction": "0x1ba232",
+        "operation": "str",
+        "width": 4,
+        "text": "1ba232: 6068         \tstr\tr0, [r5, #0x4]"
+      }
+    ],
+    "0x25bffc": [
+      {
+        "function": "0x1c883c",
+        "instruction": "0x1c8852",
+        "operation": "ldr",
+        "width": 4,
+        "text": "1c8852: 68da         \tldr\tr2, [r3, #0xc]"
+      },
+      {
+        "function": "0x1c883c",
+        "instruction": "0x1c885c",
+        "operation": "str",
+        "width": 4,
+        "text": "1c885c: 60d8         \tstr\tr0, [r3, #0xc]"
+      }
+    ],
+    "0x25ae5c": [
+      {
+        "function": "0x1d7b58",
+        "instruction": "0x1d7b66",
+        "operation": "ldr",
+        "width": 4,
+        "text": "1d7b66: 682e         \tldr\tr6, [r5]"
+      },
+      {
+        "function": "0x1d7b58",
+        "instruction": "0x1d7b8e",
+        "operation": "str",
+        "width": 4,
+        "text": "1d7b8e: 6028         \tstr\tr0, [r5]"
+      }
+    ],
+    "0x25ae60": [
+      {
+        "function": "0x1d7b58",
+        "instruction": "0x1d7b70",
+        "operation": "ldr",
+        "width": 4,
+        "text": "1d7b70: 686d         \tldr\tr5, [r5, #0x4]"
+      },
+      {
+        "function": "0x1d7b58",
+        "instruction": "0x1d7b88",
+        "operation": "str",
+        "width": 4,
+        "text": "1d7b88: 6068         \tstr\tr0, [r5, #0x4]"
+      }
+    ]
+  },
+  "scope": "Original PC-relative load/store width evidence in selected function bodies; concrete references, not a whole-program alias analysis."
+}

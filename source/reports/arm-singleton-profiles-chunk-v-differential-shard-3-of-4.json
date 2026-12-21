@@ -1,0 +1,26 @@
+{
+  "executed_test": "tools/test_singleton_profiles_chunk_v_arm.py",
+  "functions": 16,
+  "selected_functions": 4,
+  "shard_count": 4,
+  "shard_index": 3,
+  "trials_per_function": 65536,
+  "start_case": 0,
+  "debug_address": null,
+  "repeats": 3,
+  "comparisons": 786432,
+  "returncode": 0,
+  "stdout": "PASS: 16 chunk V exports match original ARM\n",
+  "stderr": "",
+  "source_sha256": {
+    "../libcan59.so": "2b2b7f57833299ce909706a4e23549bcfe0f1d106ef3204243a0fc4098e45a84",
+    "abi/singleton_profiles_chunk_v.cpp": "2aa363f5f3735f2acff38727df6fc25b471157ac61178b333366a088b699da97",
+    "include/can59/abi/CJNIHandler.hpp": "ff306fc63aa61f339cd6929e961f25a1e3d68e97bc55f8073ecf98d52e98e53e",
+    "include/can59/abi/JniGetters.hpp": "8823178876a6168db6931b7c33895e31ad22f5334da09c2aba3335f5cdd8a1df",
+    "include/can59/abi/SingletonProfilesChunkV.hpp": "f8c88b38421adf9dc4c4491b2ab390bbe5bfbc045fe5fc4b1465bd96d4a43f6d",
+    "reports/singleton-profiles-chunk-v.json": "bd90f98b251236bf4a3f11d566a6ee277c5c6d01447b8f353a19ce242bbb2512",
+    "tools/test_provenance.py": "11814632b36ac473f88b420ebc68b8001ea2bad6f3deed9bd62da6f62c9495cd",
+    "tools/test_singleton_profiles_chunk_v_arm.py": "8b82684c091a9134c9c7db1476597a1dda6fbc00d5b9bd87c7f42d1b237230c3"
+  },
+  "scope": "16 chunk V exports; native cache selection, data handler calls, JNI array callbacks, send buffer payload, CAN calls, UI helper lifetime, fields, arrays and resets."
+}

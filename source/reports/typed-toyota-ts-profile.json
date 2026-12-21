@@ -1,0 +1,329 @@
+[
+  {
+    "addr": "0x1f14f0",
+    "name": "CCanToyotaTs::DealMediaCrl",
+    "symbols": [
+      "_ZN12CCanToyotaTs12DealMediaCrlEPh"
+    ],
+    "dependencies": {
+      "_ZN4CCan15HandleKeyDirectEi": {
+        "addr": "0xc500c",
+        "name": "CCan::HandleKeyDirect(int)",
+        "symbol": "_ZN4CCan15HandleKeyDirectEi",
+        "types": [
+          "void*",
+          "int"
+        ],
+        "return": "unsigned int",
+        "member": true,
+        "inferred_kuna_return": "unsigned int"
+      },
+      "_ZN4CCan9GetBtInfoEv": {
+        "addr": "0xc4f9c",
+        "name": "CCan::GetBtInfo()",
+        "symbol": "_ZN4CCan9GetBtInfoEv",
+        "types": [
+          "void*"
+        ],
+        "return": "unsigned int",
+        "member": true,
+        "inferred_kuna_return": "unsigned int"
+      }
+    },
+    "types": [
+      "void*",
+      "unsigned char*"
+    ],
+    "return": "void",
+    "source": "abi/toyota_ts_profile.cpp",
+    "output": "evidence/typed-toyota-ts-profile/1f14f0.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-toyota-ts-profile/batch.assertions",
+    "assertions_sha256": "a548f39730dd1dd95de38922cd5894be5793b9e9180111f541d0bcec0c83bcd5",
+    "output_sha256": "e984c7af20312c8dc1bd89380e2b8567d24d5c93ef85bf5bde40467dc00b34a0",
+    "json_output": "evidence/typed-toyota-ts-profile/batch.json",
+    "json_sha256": "ec1e36bf26e20313bacb68ccedccb9b4af08edec63f4238efa5e23cd0f3681ff"
+  },
+  {
+    "addr": "0x1f1a26",
+    "name": "CCanToyotaTs::DealJsmsInfo",
+    "symbols": [
+      "_ZN12CCanToyotaTs12DealJsmsInfoEPh"
+    ],
+    "dependencies": {},
+    "types": [
+      "void*",
+      "unsigned char*"
+    ],
+    "return": "void",
+    "source": "abi/toyota_ts_profile.cpp",
+    "output": "evidence/typed-toyota-ts-profile/1f1a26.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-toyota-ts-profile/batch.assertions",
+    "assertions_sha256": "a548f39730dd1dd95de38922cd5894be5793b9e9180111f541d0bcec0c83bcd5",
+    "output_sha256": "311b4c5841927e0c7da1040e3df62f4229d5c810e7faec1e7fc297f70e85503d",
+    "json_output": "evidence/typed-toyota-ts-profile/batch.json",
+    "json_sha256": "ec1e36bf26e20313bacb68ccedccb9b4af08edec63f4238efa5e23cd0f3681ff"
+  },
+  {
+    "addr": "0x1f1b1a",
+    "name": "CCanToyotaTs::DealAcAdt",
+    "symbols": [
+      "_ZN12CCanToyotaTs9DealAcAdtEPh"
+    ],
+    "dependencies": {},
+    "types": [
+      "void*",
+      "unsigned char*"
+    ],
+    "return": "void",
+    "source": "abi/toyota_ts_profile.cpp",
+    "output": "evidence/typed-toyota-ts-profile/1f1b1a.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-toyota-ts-profile/batch.assertions",
+    "assertions_sha256": "a548f39730dd1dd95de38922cd5894be5793b9e9180111f541d0bcec0c83bcd5",
+    "output_sha256": "f7c1b59f839e7c113ad14dc148c6355bb6a9ad45b6a035871aa63cc7f6688b0f",
+    "json_output": "evidence/typed-toyota-ts-profile/batch.json",
+    "json_sha256": "ec1e36bf26e20313bacb68ccedccb9b4af08edec63f4238efa5e23cd0f3681ff"
+  },
+  {
+    "addr": "0x1f1c7c",
+    "name": "CCanToyotaTs::DealDriveMode",
+    "symbols": [
+      "_ZN12CCanToyotaTs13DealDriveModeEPh"
+    ],
+    "dependencies": {},
+    "types": [
+      "void*",
+      "unsigned char*"
+    ],
+    "return": "void",
+    "source": "abi/toyota_ts_profile.cpp",
+    "output": "evidence/typed-toyota-ts-profile/1f1c7c.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-toyota-ts-profile/batch.assertions",
+    "assertions_sha256": "a548f39730dd1dd95de38922cd5894be5793b9e9180111f541d0bcec0c83bcd5",
+    "output_sha256": "9228be043731e82ed5663fe9e2d812d5b40354f72141706da0ef07b519da125d",
+    "json_output": "evidence/typed-toyota-ts-profile/batch.json",
+    "json_sha256": "ec1e36bf26e20313bacb68ccedccb9b4af08edec63f4238efa5e23cd0f3681ff"
+  },
+  {
+    "addr": "0x1f1d60",
+    "name": "CCanToyotaTs::DealExtSet",
+    "symbols": [
+      "_ZN12CCanToyotaTs10DealExtSetEPh"
+    ],
+    "dependencies": {},
+    "types": [
+      "void*",
+      "unsigned char*"
+    ],
+    "return": "void",
+    "source": "abi/toyota_ts_profile.cpp",
+    "output": "evidence/typed-toyota-ts-profile/1f1d60.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-toyota-ts-profile/batch.assertions",
+    "assertions_sha256": "a548f39730dd1dd95de38922cd5894be5793b9e9180111f541d0bcec0c83bcd5",
+    "output_sha256": "17f9668d77ae49150966570b5e39fcf955fad1b51f43e6cfd454b1a2a5b1ddde",
+    "json_output": "evidence/typed-toyota-ts-profile/batch.json",
+    "json_sha256": "ec1e36bf26e20313bacb68ccedccb9b4af08edec63f4238efa5e23cd0f3681ff"
+  },
+  {
+    "addr": "0x1f1fa4",
+    "name": "CCanToyotaTs::DealInSet",
+    "symbols": [
+      "_ZN12CCanToyotaTs9DealInSetEPh"
+    ],
+    "dependencies": {},
+    "types": [
+      "void*",
+      "unsigned char*"
+    ],
+    "return": "void",
+    "source": "abi/toyota_ts_profile.cpp",
+    "output": "evidence/typed-toyota-ts-profile/1f1fa4.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-toyota-ts-profile/batch.assertions",
+    "assertions_sha256": "a548f39730dd1dd95de38922cd5894be5793b9e9180111f541d0bcec0c83bcd5",
+    "output_sha256": "0a7990d7cc649529561ad934eca52deab3cc0590cb0679ca191ae940b53a4e3a",
+    "json_output": "evidence/typed-toyota-ts-profile/batch.json",
+    "json_sha256": "ec1e36bf26e20313bacb68ccedccb9b4af08edec63f4238efa5e23cd0f3681ff"
+  },
+  {
+    "addr": "0x1f21de",
+    "name": "CCanToyotaTs::DealOtherSet",
+    "symbols": [
+      "_ZN12CCanToyotaTs12DealOtherSetEPh"
+    ],
+    "dependencies": {},
+    "types": [
+      "void*",
+      "unsigned char*"
+    ],
+    "return": "void",
+    "source": "abi/toyota_ts_profile.cpp",
+    "output": "evidence/typed-toyota-ts-profile/1f21de.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-toyota-ts-profile/batch.assertions",
+    "assertions_sha256": "a548f39730dd1dd95de38922cd5894be5793b9e9180111f541d0bcec0c83bcd5",
+    "output_sha256": "f722fcdb59d47db1bf96e6564cad2862b0fcd6bd2136333aeae18ff73919c0dd",
+    "json_output": "evidence/typed-toyota-ts-profile/batch.json",
+    "json_sha256": "ec1e36bf26e20313bacb68ccedccb9b4af08edec63f4238efa5e23cd0f3681ff"
+  },
+  {
+    "addr": "0x1f2948",
+    "name": "CCanToyotaTs::SaveLang",
+    "symbols": [
+      "_ZN12CCanToyotaTs8SaveLangEi"
+    ],
+    "dependencies": {
+      "_Z12Can_SaveLangi": {
+        "addr": "0xc82e0",
+        "name": "Can_SaveLang(int)",
+        "symbol": "_Z12Can_SaveLangi",
+        "types": [
+          "int"
+        ],
+        "return": "unsigned int",
+        "member": false,
+        "inferred_kuna_return": "unsigned int"
+      }
+    },
+    "types": [
+      "void*",
+      "int"
+    ],
+    "return": "void",
+    "source": "abi/toyota_ts_profile.cpp",
+    "output": "evidence/typed-toyota-ts-profile/1f2948.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-toyota-ts-profile/batch.assertions",
+    "assertions_sha256": "a548f39730dd1dd95de38922cd5894be5793b9e9180111f541d0bcec0c83bcd5",
+    "output_sha256": "83253c76273011d19ce08a27764528e2c79585a91ba1c84c739a6497a6f961ae",
+    "json_output": "evidence/typed-toyota-ts-profile/batch.json",
+    "json_sha256": "ec1e36bf26e20313bacb68ccedccb9b4af08edec63f4238efa5e23cd0f3681ff"
+  },
+  {
+    "addr": "0x1f2e9e",
+    "name": "CCanToyotaTs::CarSet2",
+    "symbols": [
+      "_ZN12CCanToyotaTs7CarSet2Ehh"
+    ],
+    "dependencies": {
+      "_ZN12CCanToyotaTs8SaveLangEi": {
+        "addr": "0x1f2948",
+        "name": "CCanToyotaTs::SaveLang(int)",
+        "symbol": "_ZN12CCanToyotaTs8SaveLangEi",
+        "types": [
+          "void*",
+          "int"
+        ],
+        "return": "void",
+        "member": true,
+        "inferred_kuna_return": "void"
+      }
+    },
+    "types": [
+      "void*",
+      "unsigned char",
+      "unsigned char"
+    ],
+    "return": "void",
+    "source": "abi/toyota_ts_profile.cpp",
+    "output": "evidence/typed-toyota-ts-profile/1f2e9e.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-toyota-ts-profile/batch.assertions",
+    "assertions_sha256": "a548f39730dd1dd95de38922cd5894be5793b9e9180111f541d0bcec0c83bcd5",
+    "output_sha256": "51f6ad75024a2b1e4fcb48bcca7de09f4429751b18c539ea3b78b443c17032f1",
+    "json_output": "evidence/typed-toyota-ts-profile/batch.json",
+    "json_sha256": "ec1e36bf26e20313bacb68ccedccb9b4af08edec63f4238efa5e23cd0f3681ff"
+  },
+  {
+    "addr": "0x1f2ec2",
+    "name": "CCanToyotaTs::GetLang",
+    "symbols": [
+      "_ZN12CCanToyotaTs7GetLangEv"
+    ],
+    "dependencies": {
+      "_Z11Can_GetLangv": {
+        "addr": "0xc82bc",
+        "name": "Can_GetLang()",
+        "symbol": "_Z11Can_GetLangv",
+        "types": [],
+        "return": "unsigned int",
+        "member": false,
+        "inferred_kuna_return": "unsigned int"
+      },
+      "_ZN12CCanToyotaTs7CarSet2Ehh": {
+        "addr": "0x1f2e9e",
+        "name": "CCanToyotaTs::CarSet2(unsigned char, unsigned char)",
+        "symbol": "_ZN12CCanToyotaTs7CarSet2Ehh",
+        "types": [
+          "void*",
+          "unsigned char",
+          "unsigned char"
+        ],
+        "return": "void",
+        "member": true,
+        "inferred_kuna_return": "void"
+      }
+    },
+    "types": [
+      "void*"
+    ],
+    "return": "void",
+    "source": "abi/toyota_ts_profile.cpp",
+    "output": "evidence/typed-toyota-ts-profile/1f2ec2.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-toyota-ts-profile/batch.assertions",
+    "assertions_sha256": "a548f39730dd1dd95de38922cd5894be5793b9e9180111f541d0bcec0c83bcd5",
+    "output_sha256": "7410947cf75831621729f2648c8db941c5746c96de62705ab7b6192cccbccdf5",
+    "json_output": "evidence/typed-toyota-ts-profile/batch.json",
+    "json_sha256": "ec1e36bf26e20313bacb68ccedccb9b4af08edec63f4238efa5e23cd0f3681ff"
+  },
+  {
+    "addr": "0x1f2f4c",
+    "name": "CCanToyotaTs::Timer",
+    "symbols": [
+      "_ZN12CCanToyotaTs5TimerEv"
+    ],
+    "dependencies": {
+      "_ZN12CCanToyotaTs5QueryEhh": {
+        "addr": "0x1f2efe",
+        "name": "CCanToyotaTs::Query(unsigned char, unsigned char)",
+        "symbol": "_ZN12CCanToyotaTs5QueryEhh",
+        "types": [
+          "void*",
+          "unsigned char",
+          "unsigned char"
+        ],
+        "return": "void",
+        "member": true,
+        "inferred_kuna_return": "void"
+      }
+    },
+    "types": [
+      "void*"
+    ],
+    "return": "void",
+    "source": "abi/toyota_ts_profile.cpp",
+    "output": "evidence/typed-toyota-ts-profile/1f2f4c.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-toyota-ts-profile/batch.assertions",
+    "assertions_sha256": "a548f39730dd1dd95de38922cd5894be5793b9e9180111f541d0bcec0c83bcd5",
+    "output_sha256": "a059a10f244ad10f4af6783f38996ed471e03bdb73ca4fede85fa0ad8582c449",
+    "json_output": "evidence/typed-toyota-ts-profile/batch.json",
+    "json_sha256": "ec1e36bf26e20313bacb68ccedccb9b4af08edec63f4238efa5e23cd0f3681ff"
+  }
+]

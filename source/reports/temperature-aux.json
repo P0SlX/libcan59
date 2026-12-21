@@ -1,0 +1,801 @@
+[
+  {
+    "addr": "0x11ce60",
+    "name": "CCanGolfBase::RTemp2Str",
+    "symbols": [
+      "_ZN12CCanGolfBase9RTemp2StrEh"
+    ],
+    "source": "abi/temperature_aux.cpp",
+    "types": [
+      "void*",
+      "unsigned char"
+    ],
+    "return": "unsigned int",
+    "output": "evidence/typed-temperature-aux/11ce60.c",
+    "output_sha256": "88555f2dacaa8d2d8df3cfb3ebd0235cbcc529e3b8a1c38d813db9b1a6e0b00c",
+    "assertions": "evidence/typed-temperature-aux/11ce60.assertions",
+    "assertions_sha256": "f98a97130afce2dc9552845b4d56a5fb8a87e162d0ae41112da0f23a21958c09",
+    "dependencies": [],
+    "resolved_strings": [],
+    "evidence": "evidence/temperature-aux.asm",
+    "assembly_corrections": []
+  },
+  {
+    "addr": "0x129410",
+    "name": "CCanFord::OtherTemp2Str",
+    "symbols": [
+      "_ZN8CCanFord13OtherTemp2StrEihh"
+    ],
+    "source": "abi/temperature_aux.cpp",
+    "types": [
+      "void*",
+      "int",
+      "unsigned char",
+      "unsigned char"
+    ],
+    "return": "void",
+    "output": "evidence/typed-temperature-aux/129410.c",
+    "output_sha256": "93b6953fc21c0c76bf6882600be1024e7243a492f479297924e5f6a4daf4d488",
+    "assertions": "evidence/typed-temperature-aux/129410.assertions",
+    "assertions_sha256": "c935abe90267d266667dc3c381b6d9fd6238f170b69025b7869f4bd3ba0fb703",
+    "dependencies": [
+      "_Z6GetYw3v"
+    ],
+    "resolved_strings": [],
+    "evidence": "evidence/temperature-aux.asm",
+    "assembly_corrections": []
+  },
+  {
+    "addr": "0x12da04",
+    "name": "CCanRoewe::KingTemp2Str",
+    "symbols": [
+      "_ZN9CCanRoewe12KingTemp2StrEi"
+    ],
+    "source": "abi/temperature_aux.cpp",
+    "types": [
+      "void*",
+      "int"
+    ],
+    "return": "unsigned int",
+    "output": "evidence/typed-temperature-aux/12da04.c",
+    "output_sha256": "d745bc0d062f7ac1829858d3308390d6003320ec6a9d03116a35b5c3c3941ee2",
+    "assertions": "evidence/typed-temperature-aux/12da04.assertions",
+    "assertions_sha256": "e79d0f4a8613ea08b8a3b729ffe69138ed90dec841a247f65eb11133c176d2fd",
+    "dependencies": [],
+    "resolved_strings": [],
+    "evidence": "evidence/temperature-aux.asm",
+    "assembly_corrections": []
+  },
+  {
+    "addr": "0x12f4d4",
+    "name": "CCanBX80::_Temp2Str",
+    "symbols": [
+      "_ZN8CCanBX809_Temp2StrEi"
+    ],
+    "source": "abi/temperature_aux.cpp",
+    "types": [
+      "void*",
+      "int"
+    ],
+    "return": "unsigned int",
+    "output": "evidence/typed-temperature-aux/12f4d4.c",
+    "output_sha256": "19457c9bee4345bfc84bd3d67dcd7b6b1152e39bc48a1fbc0ea0952fd08f7d6b",
+    "assertions": "evidence/typed-temperature-aux/12f4d4.assertions",
+    "assertions_sha256": "b687a0120778233f1ca0a73db5acd814f4482c1d1bf002a3fbfef0f6fb5f6fc3",
+    "dependencies": [],
+    "resolved_strings": [],
+    "evidence": "evidence/temperature-aux.asm",
+    "assembly_corrections": [
+      "Preserve VCVT.F32.S32 then VCVT.F64.F32. The accepted input range is exactly representable as float32, but retaining the intermediate type also mirrors the original instructions."
+    ]
+  },
+  {
+    "addr": "0x12fc10",
+    "name": "CCanRoewe950::temp2Str",
+    "symbols": [
+      "_ZN12CCanRoewe9508temp2StrEi"
+    ],
+    "source": "abi/temperature_aux.cpp",
+    "types": [
+      "void*",
+      "int"
+    ],
+    "return": "void",
+    "output": "evidence/typed-temperature-aux/12fc10.c",
+    "output_sha256": "af0030c53f9fabd1e72f61034752186771739588c273ae4520c6ef33a3eaed71",
+    "assertions": "evidence/typed-temperature-aux/12fc10.assertions",
+    "assertions_sha256": "7e8f10b1e7a2bcc58d48a2f9e916f28d09ee48994340ecd1a62a1208030833e0",
+    "dependencies": [],
+    "resolved_strings": [],
+    "evidence": "evidence/temperature-aux.asm",
+    "assembly_corrections": []
+  },
+  {
+    "addr": "0x13a2fc",
+    "name": "CCanHmM3::_Temp2Str",
+    "symbols": [
+      "_ZN8CCanHmM39_Temp2StrEi"
+    ],
+    "source": "abi/temperature_aux.cpp",
+    "types": [
+      "void*",
+      "int"
+    ],
+    "return": "unsigned int",
+    "output": "evidence/typed-temperature-aux/13a2fc.c",
+    "output_sha256": "139a399d32accc92d63d6533b092a20d68fbb2008789d41203c40b45ff73cf71",
+    "assertions": "evidence/typed-temperature-aux/13a2fc.assertions",
+    "assertions_sha256": "47f146c0ebc4eaab390ef306ae2e0fc20489df7dcb3f628baa91c4df5dcc95bd",
+    "dependencies": [],
+    "resolved_strings": [],
+    "evidence": "evidence/temperature-aux.asm",
+    "assembly_corrections": [
+      "Preserve VCVT.F32.S32 then VCVT.F64.F32. The accepted input range is exactly representable as float32, but retaining the intermediate type also mirrors the original instructions."
+    ]
+  },
+  {
+    "addr": "0x13a480",
+    "name": "CCanHmM3::_ZtTemp2Str",
+    "symbols": [
+      "_ZN8CCanHmM311_ZtTemp2StrEi"
+    ],
+    "source": "abi/temperature_aux.cpp",
+    "types": [
+      "void*",
+      "int"
+    ],
+    "return": "unsigned int",
+    "output": "evidence/typed-temperature-aux/13a480.c",
+    "output_sha256": "743edb28d1c0779a1bf14c3c1ebbbb424908d33e06d73d50dfb3c14b348f1139",
+    "assertions": "evidence/typed-temperature-aux/13a480.assertions",
+    "assertions_sha256": "4f1be78f7f54ed261a86b78609ea1dae413d0ac462dc55124f127e34d2354439",
+    "dependencies": [],
+    "resolved_strings": [],
+    "evidence": "evidence/temperature-aux.asm",
+    "assembly_corrections": [
+      "Preserve VCVT.F32.S32 then VCVT.F64.F32. The accepted input range is exactly representable as float32, but retaining the intermediate type also mirrors the original instructions."
+    ]
+  },
+  {
+    "addr": "0x1438c0",
+    "name": "CCanBZC200::_Temp2Str",
+    "symbols": [
+      "_ZN10CCanBZC2009_Temp2StrEi"
+    ],
+    "source": "abi/temperature_aux.cpp",
+    "types": [
+      "void*",
+      "int"
+    ],
+    "return": "unsigned int",
+    "output": "evidence/typed-temperature-aux/1438c0.c",
+    "output_sha256": "beeee90c5ccefd4f7800963dc613f699078a88fe9491f78007381bbdbe4cbac7",
+    "assertions": "evidence/typed-temperature-aux/1438c0.assertions",
+    "assertions_sha256": "6d1da6d7017ada79074b86e4dc530f36b33a8ad51ffc7cfef7963680e6447c99",
+    "dependencies": [],
+    "resolved_strings": [],
+    "evidence": "evidence/temperature-aux.asm",
+    "assembly_corrections": []
+  },
+  {
+    "addr": "0x14d5cc",
+    "name": "CCanCC_H6::TempToStr",
+    "symbols": [
+      "_ZN9CCanCC_H69TempToStrEi"
+    ],
+    "source": "abi/temperature_aux.cpp",
+    "types": [
+      "void*",
+      "int"
+    ],
+    "return": "void",
+    "output": "evidence/typed-temperature-aux/14d5cc.c",
+    "output_sha256": "35a587b12038746e4a8a72dd31f661df461f93a7e0fc7170ccc75babf8e609ba",
+    "assertions": "evidence/typed-temperature-aux/14d5cc.assertions",
+    "assertions_sha256": "ce4a6e8eff746f1152030a0623fb345093d4a23122fe5fc149949cabf0be71e6",
+    "dependencies": [],
+    "resolved_strings": [],
+    "evidence": "evidence/temperature-aux.asm",
+    "assembly_corrections": []
+  },
+  {
+    "addr": "0x1509dc",
+    "name": "CCanGmSb::TempToStr",
+    "symbols": [
+      "_ZN8CCanGmSb9TempToStrEi"
+    ],
+    "source": "abi/temperature_aux.cpp",
+    "types": [
+      "void*",
+      "int"
+    ],
+    "return": "void",
+    "output": "evidence/typed-temperature-aux/1509dc.c",
+    "output_sha256": "a2a1a33c555582fa8458075868ac16166821b8f2b6577ecc2254de89ce2324e8",
+    "assertions": "evidence/typed-temperature-aux/1509dc.assertions",
+    "assertions_sha256": "800c8d5b025fa5f7462d29dd73a6b8be0338ba037bbe0e7a35bf03d1c9858cee",
+    "dependencies": [],
+    "resolved_strings": [],
+    "evidence": "evidence/temperature-aux.asm",
+    "assembly_corrections": []
+  },
+  {
+    "addr": "0x16009c",
+    "name": "CCanGolfBaseXp::RTemp2Str",
+    "symbols": [
+      "_ZN14CCanGolfBaseXp9RTemp2StrEh"
+    ],
+    "source": "abi/temperature_aux.cpp",
+    "types": [
+      "void*",
+      "unsigned char"
+    ],
+    "return": "unsigned int",
+    "output": "evidence/typed-temperature-aux/16009c.c",
+    "output_sha256": "fb321e29153be03ad43b510f31b784d758b0d9e49169aaa04797975951923534",
+    "assertions": "evidence/typed-temperature-aux/16009c.assertions",
+    "assertions_sha256": "057e325613518faa58e0e757cb1b38d2a094e3c3d93265192cf1c5a58f5f0b05",
+    "dependencies": [],
+    "resolved_strings": [],
+    "evidence": "evidence/temperature-aux.asm",
+    "assembly_corrections": []
+  },
+  {
+    "addr": "0x164eb8",
+    "name": "CCanToyotaRzc::TempR2Str",
+    "symbols": [
+      "_ZN13CCanToyotaRzc9TempR2StrEih"
+    ],
+    "source": "abi/temperature_aux.cpp",
+    "types": [
+      "void*",
+      "int",
+      "unsigned char"
+    ],
+    "return": "unsigned int",
+    "output": "evidence/typed-temperature-aux/164eb8.c",
+    "output_sha256": "33334b0247449149bc145903f8b6433f95fc37415c5124564c218dbd1cce2730",
+    "assertions": "evidence/typed-temperature-aux/164eb8.assertions",
+    "assertions_sha256": "93e46053f5063be78b9a25eb7e819d0e4c81b3e2a81fe2df61d372a6a9f1a8b2",
+    "dependencies": [],
+    "resolved_strings": [],
+    "evidence": "evidence/temperature-aux.asm",
+    "assembly_corrections": []
+  },
+  {
+    "addr": "0x16b690",
+    "name": "CCanBC_ZMYT::_Temp2Str",
+    "symbols": [
+      "_ZN11CCanBC_ZMYT9_Temp2StrEi"
+    ],
+    "source": "abi/temperature_aux.cpp",
+    "types": [
+      "void*",
+      "int"
+    ],
+    "return": "unsigned int",
+    "output": "evidence/typed-temperature-aux/16b690.c",
+    "output_sha256": "ea7bd0bb2efc8192de3ad816099e16015e71eb5bfe6335012bbae5ecd490aba4",
+    "assertions": "evidence/typed-temperature-aux/16b690.assertions",
+    "assertions_sha256": "ba8591f998f6da43cc78020dd291da6291d85d748410171974c93b71c081ea06",
+    "dependencies": [
+      "_Z7GetLgb2v"
+    ],
+    "resolved_strings": [],
+    "evidence": "evidence/temperature-aux.asm",
+    "assembly_corrections": []
+  },
+  {
+    "addr": "0x16d340",
+    "name": "CCanGolfWc::RTemp2Str",
+    "symbols": [
+      "_ZN10CCanGolfWc9RTemp2StrEh"
+    ],
+    "source": "abi/temperature_aux.cpp",
+    "types": [
+      "void*",
+      "unsigned char"
+    ],
+    "return": "unsigned int",
+    "output": "evidence/typed-temperature-aux/16d340.c",
+    "output_sha256": "d5a47bae2fb66d07863fc0beb448a62be790368f7f287657be8720a8c6b6e91e",
+    "assertions": "evidence/typed-temperature-aux/16d340.assertions",
+    "assertions_sha256": "65fed9b09fba007b7ade2ac5501b8d0002ac00082e6255d023e36afc799619d5",
+    "dependencies": [],
+    "resolved_strings": [],
+    "evidence": "evidence/temperature-aux.asm",
+    "assembly_corrections": []
+  },
+  {
+    "addr": "0x170344",
+    "name": "CCanToyotaWc::Temp2Str2",
+    "symbols": [
+      "_ZN12CCanToyotaWc9Temp2Str2Ei"
+    ],
+    "source": "abi/temperature_aux.cpp",
+    "types": [
+      "void*",
+      "int"
+    ],
+    "return": "unsigned int",
+    "output": "evidence/typed-temperature-aux/170344.c",
+    "output_sha256": "883a959284c5e31886dbef4b68edc981d5e23d81c463767f72542485074d45b5",
+    "assertions": "evidence/typed-temperature-aux/170344.assertions",
+    "assertions_sha256": "d8c03a1d6ecfc32693b43c67beb6b9f68cc795dc8e29da1835030228b3ebfa7c",
+    "dependencies": [],
+    "resolved_strings": [],
+    "evidence": "evidence/temperature-aux.asm",
+    "assembly_corrections": []
+  },
+  {
+    "addr": "0x179c54",
+    "name": "CCanAudi_ZMYT::_Temp2Str",
+    "symbols": [
+      "_ZN13CCanAudi_ZMYT9_Temp2StrEii"
+    ],
+    "source": "abi/temperature_aux.cpp",
+    "types": [
+      "void*",
+      "int",
+      "int"
+    ],
+    "return": "unsigned int",
+    "output": "evidence/typed-temperature-aux/179c54.c",
+    "output_sha256": "8df455704b6e4f9378d849df3980ad8d247175eedc831747c8ae15c417ddc9d2",
+    "assertions": "evidence/typed-temperature-aux/179c54.assertions",
+    "assertions_sha256": "081e3107c357186579657ac0f146f0cdc9a951b9ab149d65baeb2153b17d07a9",
+    "dependencies": [],
+    "resolved_strings": [],
+    "evidence": "evidence/temperature-aux.asm",
+    "assembly_corrections": []
+  },
+  {
+    "addr": "0x193338",
+    "name": "CCanNissanRzc::TempR2Str",
+    "symbols": [
+      "_ZN13CCanNissanRzc9TempR2StrEi"
+    ],
+    "source": "abi/temperature_aux.cpp",
+    "types": [
+      "void*",
+      "int"
+    ],
+    "return": "void",
+    "output": "evidence/typed-temperature-aux/193338.c",
+    "output_sha256": "9a68acbe69a71bc130cefc9d597759b5181fd479f940a46c5a016b1b86746367",
+    "assertions": "evidence/typed-temperature-aux/193338.assertions",
+    "assertions_sha256": "6cfeaedc7dcc45ccbbbaf1c4dc15aca9b3a8b7c696bdf359bf3b7becbcb24b2c",
+    "dependencies": [],
+    "resolved_strings": [],
+    "evidence": "evidence/temperature-aux.asm",
+    "assembly_corrections": []
+  },
+  {
+    "addr": "0x195210",
+    "name": "CCanBYDS6::OutTemp2Str",
+    "symbols": [
+      "_ZN9CCanBYDS611OutTemp2StrEv"
+    ],
+    "source": "abi/temperature_aux.cpp",
+    "types": [
+      "void*"
+    ],
+    "return": "unsigned int",
+    "output": "evidence/typed-temperature-aux/195210.c",
+    "output_sha256": "57e44f83a9bfb756148095eafaa9aa9f7b765ef14ebd5cc9905033e86b0e163b",
+    "assertions": "evidence/typed-temperature-aux/195210.assertions",
+    "assertions_sha256": "6e4ea2cbbe3617228f2e00207a374537b2cf189b83edd3f4b1527b5b4d46a349",
+    "dependencies": [],
+    "resolved_strings": [],
+    "evidence": "evidence/temperature-aux.asm",
+    "assembly_corrections": []
+  },
+  {
+    "addr": "0x199f38",
+    "name": "CCanBydS_Od::_Temp2Str",
+    "symbols": [
+      "_ZN11CCanBydS_Od9_Temp2StrEi"
+    ],
+    "source": "abi/temperature_aux.cpp",
+    "types": [
+      "void*",
+      "int"
+    ],
+    "return": "unsigned int",
+    "output": "evidence/typed-temperature-aux/199f38.c",
+    "output_sha256": "dfd159718ef96359d9065b647c642c05961178fb977a8c3a36de4e51f7d1668a",
+    "assertions": "evidence/typed-temperature-aux/199f38.assertions",
+    "assertions_sha256": "8010010be27c8cce330f8e257bcac777573b46589a753c9b9c15a9ec7c2831e1",
+    "dependencies": [],
+    "resolved_strings": [],
+    "evidence": "evidence/temperature-aux.asm",
+    "assembly_corrections": []
+  },
+  {
+    "addr": "0x1be6c8",
+    "name": "CCanAudiWithCd_Lz::_Temp2Str",
+    "symbols": [
+      "_ZN17CCanAudiWithCd_Lz9_Temp2StrEii"
+    ],
+    "source": "abi/temperature_aux.cpp",
+    "types": [
+      "void*",
+      "int",
+      "int"
+    ],
+    "return": "unsigned int",
+    "output": "evidence/typed-temperature-aux/1be6c8.c",
+    "output_sha256": "68faa6f4f59bb218e4eca81422e156e6c98508dcd7ff0fd1aaeb6be4de6e82fa",
+    "assertions": "evidence/typed-temperature-aux/1be6c8.assertions",
+    "assertions_sha256": "a3ae9e97155bc36cbd03141acbac22551c572be32eb46dfa9546b17d1f0474c1",
+    "dependencies": [],
+    "resolved_strings": [],
+    "evidence": "evidence/temperature-aux.asm",
+    "assembly_corrections": []
+  },
+  {
+    "addr": "0x1c1100",
+    "name": "CCanAudiWithCdXbs::_Temp2Str",
+    "symbols": [
+      "_ZN17CCanAudiWithCdXbs9_Temp2StrEii"
+    ],
+    "source": "abi/temperature_aux.cpp",
+    "types": [
+      "void*",
+      "int",
+      "int"
+    ],
+    "return": "unsigned int",
+    "output": "evidence/typed-temperature-aux/1c1100.c",
+    "output_sha256": "42d2111c94d0978b9534a3e659d155be365b114d0be9842405aff0f574e67a89",
+    "assertions": "evidence/typed-temperature-aux/1c1100.assertions",
+    "assertions_sha256": "1f6dc5089106b9ec6a841fa36c78420d92b826fef77f0c218b46d66ce9766bc6",
+    "dependencies": [],
+    "resolved_strings": [],
+    "evidence": "evidence/temperature-aux.asm",
+    "assembly_corrections": []
+  },
+  {
+    "addr": "0x1cb618",
+    "name": "CCanLexushLz::Temp2RStr",
+    "symbols": [
+      "_ZN12CCanLexushLz9Temp2RStrEii"
+    ],
+    "source": "abi/temperature_aux.cpp",
+    "types": [
+      "void*",
+      "int",
+      "int"
+    ],
+    "return": "void",
+    "output": "evidence/typed-temperature-aux/1cb618.c",
+    "output_sha256": "ef60df5f212639d87a64eb560929b3ba1583f75c1bd5c982d289304de33bcc7c",
+    "assertions": "evidence/typed-temperature-aux/1cb618.assertions",
+    "assertions_sha256": "b4d18506b31516e484dfaf55c26c21c4bb5585fb387025052373233f0564aeda",
+    "dependencies": [
+      "_Z6GetYw3v"
+    ],
+    "resolved_strings": [
+      {
+        "address": "0x22c0ae",
+        "text": "%.1f\u2109"
+      },
+      {
+        "address": "0x22c0bc",
+        "text": "%.1f\u2103"
+      }
+    ],
+    "evidence": "evidence/temperature-aux.asm",
+    "assembly_corrections": []
+  },
+  {
+    "addr": "0x1d8068",
+    "name": "CCanJaguar2Lz::TempR2Str",
+    "symbols": [
+      "_ZN13CCanJaguar2Lz9TempR2StrEii"
+    ],
+    "source": "abi/temperature_aux.cpp",
+    "types": [
+      "void*",
+      "int",
+      "int"
+    ],
+    "return": "void",
+    "output": "evidence/typed-temperature-aux/1d8068.c",
+    "output_sha256": "131e6f8daa92fc984a86ed831cc82d2af0c3e0bd5ba488e0efbb9a3f4066d80d",
+    "assertions": "evidence/typed-temperature-aux/1d8068.assertions",
+    "assertions_sha256": "d7a4a20b70aa5d6a29cd9bc10e820d8a7547220eccb6af4f081ea97dbe40c480",
+    "dependencies": [],
+    "resolved_strings": [],
+    "evidence": "evidence/temperature-aux.asm",
+    "assembly_corrections": []
+  },
+  {
+    "addr": "0x1d97ec",
+    "name": "CCanToyotaRdw::TempR2Str",
+    "symbols": [
+      "_ZN13CCanToyotaRdw9TempR2StrEi"
+    ],
+    "source": "abi/temperature_aux.cpp",
+    "types": [
+      "void*",
+      "int"
+    ],
+    "return": "unsigned int",
+    "output": "evidence/typed-temperature-aux/1d97ec.c",
+    "output_sha256": "67647a16b0253df6dba8fc73ccd3f3f86977e8adc58eeb0bbbfdf024f67ee759",
+    "assertions": "evidence/typed-temperature-aux/1d97ec.assertions",
+    "assertions_sha256": "a26e882671579ab7ebd66d5ca6a99409e63accc104a2c7c9c8af6599c026105b",
+    "dependencies": [],
+    "resolved_strings": [],
+    "evidence": "evidence/temperature-aux.asm",
+    "assembly_corrections": []
+  },
+  {
+    "addr": "0x1da944",
+    "name": "CCanFiatDj::Temp2RStr",
+    "symbols": [
+      "_ZN10CCanFiatDj9Temp2RStrEi"
+    ],
+    "source": "abi/temperature_aux.cpp",
+    "types": [
+      "void*",
+      "int"
+    ],
+    "return": "void",
+    "output": "evidence/typed-temperature-aux/1da944.c",
+    "output_sha256": "fff20d4911edf782051fcd106b387c62139c3151778f5672d0c5858ce683a7bb",
+    "assertions": "evidence/typed-temperature-aux/1da944.assertions",
+    "assertions_sha256": "69a1f18ac6f0708f2636e5f1482187b2d976d493d466b17024ce23dfa1f9a12f",
+    "dependencies": [],
+    "resolved_strings": [],
+    "evidence": "evidence/temperature-aux.asm",
+    "assembly_corrections": []
+  },
+  {
+    "addr": "0x1ddfb8",
+    "name": "CCanBzC200Lz::_Temp2Str",
+    "symbols": [
+      "_ZN12CCanBzC200Lz9_Temp2StrEi"
+    ],
+    "source": "abi/temperature_aux.cpp",
+    "types": [
+      "void*",
+      "int"
+    ],
+    "return": "unsigned int",
+    "output": "evidence/typed-temperature-aux/1ddfb8.c",
+    "output_sha256": "c5d592e57d1b5bd0e8277e6d3215bf3479b0c7671da2f8c40018f91b996f39a1",
+    "assertions": "evidence/typed-temperature-aux/1ddfb8.assertions",
+    "assertions_sha256": "39b0ac2aa80539a829676ecf47dee653e5564bb7a55712f93eecd6e7cbd7b69c",
+    "dependencies": [],
+    "resolved_strings": [],
+    "evidence": "evidence/temperature-aux.asm",
+    "assembly_corrections": []
+  },
+  {
+    "addr": "0x1dfc60",
+    "name": "CCanFordRp3Xp::Temp2RStr",
+    "symbols": [
+      "_ZN13CCanFordRp3Xp9Temp2RStrEv"
+    ],
+    "source": "abi/temperature_aux.cpp",
+    "types": [
+      "void*"
+    ],
+    "return": "void",
+    "output": "evidence/typed-temperature-aux/1dfc60.c",
+    "output_sha256": "115862550719a24068f2c4bcee391d5d481231000a8c978a7a48394510db7427",
+    "assertions": "evidence/typed-temperature-aux/1dfc60.assertions",
+    "assertions_sha256": "afd0752bfaefccf060eed68d544e275f6947be05e3f3e133cd482b75295f5039",
+    "dependencies": [],
+    "resolved_strings": [],
+    "evidence": "evidence/temperature-aux.asm",
+    "assembly_corrections": []
+  },
+  {
+    "addr": "0x1e1c78",
+    "name": "CCanToyotaAlphaTy::_Temp2Str",
+    "symbols": [
+      "_ZN17CCanToyotaAlphaTy9_Temp2StrEi"
+    ],
+    "source": "abi/temperature_aux.cpp",
+    "types": [
+      "void*",
+      "int"
+    ],
+    "return": "unsigned int",
+    "output": "evidence/typed-temperature-aux/1e1c78.c",
+    "output_sha256": "ac833a8136e352c92c4b35292fd423afc75f0867832d499816cfe6f68d9d44d9",
+    "assertions": "evidence/typed-temperature-aux/1e1c78.assertions",
+    "assertions_sha256": "e0fb679eb552e24379f47c2d557c24b248dfa78f292dce20a96b4736f1342479",
+    "dependencies": [
+      "_Z6GetYw3v"
+    ],
+    "resolved_strings": [],
+    "evidence": "evidence/temperature-aux.asm",
+    "assembly_corrections": []
+  },
+  {
+    "addr": "0x1e2614",
+    "name": "CCanAudi2Lz::_Temp2Str",
+    "symbols": [
+      "_ZN11CCanAudi2Lz9_Temp2StrEii"
+    ],
+    "source": "abi/temperature_aux.cpp",
+    "types": [
+      "void*",
+      "int",
+      "int"
+    ],
+    "return": "unsigned int",
+    "output": "evidence/typed-temperature-aux/1e2614.c",
+    "output_sha256": "623c782512d8fceb82367a49d2142604885ded0ef37ae5220b092541425d6410",
+    "assertions": "evidence/typed-temperature-aux/1e2614.assertions",
+    "assertions_sha256": "b5aa9919ee7606ebcf739d7ea91f5a998134b12898e60d8c863a10ad75eb8708",
+    "dependencies": [],
+    "resolved_strings": [],
+    "evidence": "evidence/temperature-aux.asm",
+    "assembly_corrections": []
+  },
+  {
+    "addr": "0x1e3004",
+    "name": "CCanMaserati13_19Lz::TempR2Str",
+    "symbols": [
+      "_ZN19CCanMaserati13_19Lz9TempR2StrEii"
+    ],
+    "source": "abi/temperature_aux.cpp",
+    "types": [
+      "void*",
+      "int",
+      "int"
+    ],
+    "return": "void",
+    "output": "evidence/typed-temperature-aux/1e3004.c",
+    "output_sha256": "04cabfc325d55d4d1fda140749ddaa3ae857a62a91d592495232caf6095f67ba",
+    "assertions": "evidence/typed-temperature-aux/1e3004.assertions",
+    "assertions_sha256": "59e6a50789cdad31dc5f630f995c3b312245674c6ab48a4db1701cf1b7640043",
+    "dependencies": [],
+    "resolved_strings": [],
+    "evidence": "evidence/temperature-aux.asm",
+    "assembly_corrections": []
+  },
+  {
+    "addr": "0x1e9050",
+    "name": "CCanPorscheMrw::_Temp2Str",
+    "symbols": [
+      "_ZN14CCanPorscheMrw9_Temp2StrEi"
+    ],
+    "source": "abi/temperature_aux.cpp",
+    "types": [
+      "void*",
+      "int"
+    ],
+    "return": "unsigned int",
+    "output": "evidence/typed-temperature-aux/1e9050.c",
+    "output_sha256": "5d414cea5dd8c27220768453c4c092ab5ba4e2051a43425f392626f692fcaab5",
+    "assertions": "evidence/typed-temperature-aux/1e9050.assertions",
+    "assertions_sha256": "91638b5652ac9b4107138cecbd4166152546b981958a09532ea9adee71851822",
+    "dependencies": [
+      "_Z6GetYw3v"
+    ],
+    "resolved_strings": [],
+    "evidence": "evidence/temperature-aux.asm",
+    "assembly_corrections": []
+  },
+  {
+    "addr": "0x1e9dc8",
+    "name": "CCanNissanBy::TempR2Str",
+    "symbols": [
+      "_ZN12CCanNissanBy9TempR2StrEi"
+    ],
+    "source": "abi/temperature_aux.cpp",
+    "types": [
+      "void*",
+      "int"
+    ],
+    "return": "void",
+    "output": "evidence/typed-temperature-aux/1e9dc8.c",
+    "output_sha256": "472eb1738782f3e239589ff26e38472698a899fbac86e461c91b2b99f80af734",
+    "assertions": "evidence/typed-temperature-aux/1e9dc8.assertions",
+    "assertions_sha256": "2c3e1e0b1ce07333925e9d7b2f733a554c4ec071ba3a23a4e15a736cb102f326",
+    "dependencies": [
+      "_Z6GetYw3v"
+    ],
+    "resolved_strings": [],
+    "evidence": "evidence/temperature-aux.asm",
+    "assembly_corrections": []
+  },
+  {
+    "addr": "0x1ea9f0",
+    "name": "CCanToyotaLandCruiserLz::TempR2Str",
+    "symbols": [
+      "_ZN23CCanToyotaLandCruiserLz9TempR2StrEii"
+    ],
+    "source": "abi/temperature_aux.cpp",
+    "types": [
+      "void*",
+      "int",
+      "int"
+    ],
+    "return": "void",
+    "output": "evidence/typed-temperature-aux/1ea9f0.c",
+    "output_sha256": "f66a34e3f460cdf069fded65a07f70616be230ea7c7ea42a25eb42a362732712",
+    "assertions": "evidence/typed-temperature-aux/1ea9f0.assertions",
+    "assertions_sha256": "2867348acf64dc7ebaaef687f78a98425d3665f19d6566beb21d33af5f46d0d4",
+    "dependencies": [
+      "_Z6GetYw3v"
+    ],
+    "resolved_strings": [],
+    "evidence": "evidence/temperature-aux.asm",
+    "assembly_corrections": []
+  },
+  {
+    "addr": "0x1ef908",
+    "name": "CCanNissanInfiniti2Lz::TempR2Str",
+    "symbols": [
+      "_ZN21CCanNissanInfiniti2Lz9TempR2StrEv"
+    ],
+    "source": "abi/temperature_aux.cpp",
+    "types": [
+      "void*"
+    ],
+    "return": "void",
+    "output": "evidence/typed-temperature-aux/1ef908.c",
+    "output_sha256": "8f948e7750d2ca5c9faecad2e1ce69fd4a87afa2456b70888b473a07e0dccb22",
+    "assertions": "evidence/typed-temperature-aux/1ef908.assertions",
+    "assertions_sha256": "18ad6a3af6f63212b6b14eb25ead9f221c3c7d26f2e5d4892ae017ea2fecb363",
+    "dependencies": [
+      "_Z6GetYw3v"
+    ],
+    "resolved_strings": [],
+    "evidence": "evidence/temperature-aux.asm",
+    "assembly_corrections": []
+  },
+  {
+    "addr": "0x1f09e0",
+    "name": "CCanLandRover2Lz::TempR2Str",
+    "symbols": [
+      "_ZN16CCanLandRover2Lz9TempR2StrEii"
+    ],
+    "source": "abi/temperature_aux.cpp",
+    "types": [
+      "void*",
+      "int",
+      "int"
+    ],
+    "return": "void",
+    "output": "evidence/typed-temperature-aux/1f09e0.c",
+    "output_sha256": "f71f51b22a1fdb5726ae025737515e5db0a85fe2917971c57b5b385ed34ed961",
+    "assertions": "evidence/typed-temperature-aux/1f09e0.assertions",
+    "assertions_sha256": "6c3f92e8da65aa88c0d52ae0f9561e5db4f746db1e09c5d7d5c9192c8020b0ea",
+    "dependencies": [
+      "_Z6GetYw3v"
+    ],
+    "resolved_strings": [],
+    "evidence": "evidence/temperature-aux.asm",
+    "assembly_corrections": []
+  },
+  {
+    "addr": "0x1f5148",
+    "name": "CCanNissanTeanaLz::TempR2Str",
+    "symbols": [
+      "_ZN17CCanNissanTeanaLz9TempR2StrEv"
+    ],
+    "source": "abi/temperature_aux.cpp",
+    "types": [
+      "void*"
+    ],
+    "return": "void",
+    "output": "evidence/typed-temperature-aux/1f5148.c",
+    "output_sha256": "b9bb3ba51ec6e6825c8203ed4fc31de4194a9e00b1ba40caeeb5cf5cba9ba919",
+    "assertions": "evidence/typed-temperature-aux/1f5148.assertions",
+    "assertions_sha256": "4c9ca334dc5fbc47ac0252a0c9f60664a2cb689587dd3928f1c3e456eefc0801",
+    "dependencies": [
+      "_Z6GetYw3v"
+    ],
+    "resolved_strings": [],
+    "evidence": "evidence/temperature-aux.asm",
+    "assembly_corrections": []
+  }
+]

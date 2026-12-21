@@ -1,0 +1,399 @@
+{
+  "scope": "Strict audit of the 21 requested abi/native_can.cpp exports.",
+  "summary": {
+    "requested": 21,
+    "differential_pass": 21,
+    "divergences": 0,
+    "unexamined": 0
+  },
+  "report": "reports/arm-native-completion-a-differential.json",
+  "harness": "tools/test_native_completion_a_arm.py",
+  "provenance": {
+    "abi/native_can_destructor.cpp": "ecc8add68f92f290481802c5d45e0465bbf646483940668d4c42d81ed630f9fe",
+    "binding": "reports/arm-native-completion-a-differential.json:source_sha256"
+  },
+  "prior_evidence_assessment": {
+    "reports/arm-native-differential.json": "Exercises BMWX1 methods and the CCan non-deleting destructor at 0xc44f4, but does not directly invoke or attribute coverage to these 21 requested entry points.",
+    "reports/native-abi.json": "Proves symbol/vtable presence and spelling only; it is not behavioral evidence.",
+    "decision": "Use direct per-address differential calls for every executable requested entry point instead of inferring coverage from shared source files or downstream callers."
+  },
+  "functions": [
+    {
+      "addr": "0xc4504",
+      "name": "CCan::Connect",
+      "source": "abi/native_can.cpp",
+      "status": "pass",
+      "validated": true,
+      "evidence": {
+        "report": "reports/arm-native-completion-a-differential.json",
+        "mode": "direct address invocation against original ARM image",
+        "cases": 128,
+        "comparisons": [
+          "return where defined",
+          "object bytes excluding relocated vptr",
+          "external effects",
+          "output buffers"
+        ]
+      }
+    },
+    {
+      "addr": "0xc451a",
+      "name": "CCan::SetCanSubType",
+      "source": "abi/native_can.cpp",
+      "status": "pass",
+      "validated": true,
+      "evidence": {
+        "report": "reports/arm-native-completion-a-differential.json",
+        "mode": "direct address invocation against original ARM image",
+        "cases": 128,
+        "comparisons": [
+          "return where defined",
+          "object bytes excluding relocated vptr",
+          "external effects",
+          "output buffers"
+        ]
+      }
+    },
+    {
+      "addr": "0xc452a",
+      "name": "CCan::SetCallBack",
+      "source": "abi/native_can.cpp",
+      "status": "pass",
+      "validated": true,
+      "evidence": {
+        "report": "reports/arm-native-completion-a-differential.json",
+        "mode": "direct address invocation against original ARM image",
+        "cases": 128,
+        "comparisons": [
+          "return where defined",
+          "object bytes excluding relocated vptr",
+          "external effects",
+          "output buffers"
+        ]
+      }
+    },
+    {
+      "addr": "0xc4590",
+      "name": "CCan::QuerySpeed",
+      "source": "abi/native_can.cpp",
+      "status": "pass",
+      "validated": true,
+      "evidence": {
+        "report": "reports/arm-native-completion-a-differential.json",
+        "mode": "direct address invocation against original ARM image",
+        "cases": 128,
+        "comparisons": [
+          "return where defined",
+          "object bytes excluding relocated vptr",
+          "external effects",
+          "output buffers"
+        ]
+      }
+    },
+    {
+      "addr": "0xc4592",
+      "name": "CCan::SendCmd1",
+      "source": "abi/native_can.cpp",
+      "status": "pass",
+      "validated": true,
+      "evidence": {
+        "report": "reports/arm-native-completion-a-differential.json",
+        "mode": "direct address invocation against original ARM image",
+        "cases": 128,
+        "comparisons": [
+          "return where defined",
+          "object bytes excluding relocated vptr",
+          "external effects",
+          "output buffers"
+        ]
+      }
+    },
+    {
+      "addr": "0xc45a6",
+      "name": "CCan::SendCmd2",
+      "source": "abi/native_can.cpp",
+      "status": "pass",
+      "validated": true,
+      "evidence": {
+        "report": "reports/arm-native-completion-a-differential.json",
+        "mode": "direct address invocation against original ARM image",
+        "cases": 128,
+        "comparisons": [
+          "return where defined",
+          "object bytes excluding relocated vptr",
+          "external effects",
+          "output buffers"
+        ]
+      }
+    },
+    {
+      "addr": "0xc45bc",
+      "name": "CCan::SendCmd3",
+      "source": "abi/native_can.cpp",
+      "status": "pass",
+      "validated": true,
+      "evidence": {
+        "report": "reports/arm-native-completion-a-differential.json",
+        "mode": "direct address invocation against original ARM image",
+        "cases": 128,
+        "comparisons": [
+          "return where defined",
+          "object bytes excluding relocated vptr",
+          "external effects",
+          "output buffers"
+        ]
+      }
+    },
+    {
+      "addr": "0xc45da",
+      "name": "CCan::SendCmd4",
+      "source": "abi/native_can.cpp",
+      "status": "pass",
+      "validated": true,
+      "evidence": {
+        "report": "reports/arm-native-completion-a-differential.json",
+        "mode": "direct address invocation against original ARM image",
+        "cases": 128,
+        "comparisons": [
+          "return where defined",
+          "object bytes excluding relocated vptr",
+          "external effects",
+          "output buffers"
+        ]
+      }
+    },
+    {
+      "addr": "0xc4600",
+      "name": "CCan::SendCmd5",
+      "source": "abi/native_can.cpp",
+      "status": "pass",
+      "validated": true,
+      "evidence": {
+        "report": "reports/arm-native-completion-a-differential.json",
+        "mode": "direct address invocation against original ARM image",
+        "cases": 128,
+        "comparisons": [
+          "return where defined",
+          "object bytes excluding relocated vptr",
+          "external effects",
+          "output buffers"
+        ]
+      }
+    },
+    {
+      "addr": "0xc464c",
+      "name": "CCan::SetLongTouchTimes",
+      "source": "abi/native_can.cpp",
+      "status": "pass",
+      "validated": true,
+      "evidence": {
+        "report": "reports/arm-native-completion-a-differential.json",
+        "mode": "direct address invocation against original ARM image",
+        "cases": 128,
+        "comparisons": [
+          "return where defined",
+          "object bytes excluding relocated vptr",
+          "external effects",
+          "output buffers"
+        ]
+      }
+    },
+    {
+      "addr": "0xc4656",
+      "name": "CCan::~CCan deleting",
+      "source": "abi/native_can_destructor.cpp",
+      "status": "pass",
+      "validated": true,
+      "evidence": {
+        "report": "reports/arm-native-completion-a-differential.json",
+        "mode": "direct address invocation against original ARM image",
+        "cases": 128,
+        "comparisons": [
+          "object bytes excluding relocated vptr",
+          "operator delete call effect"
+        ]
+      }
+    },
+    {
+      "addr": "0xc4668",
+      "name": "CCan::CheckCmd",
+      "source": "abi/native_can.cpp",
+      "status": "pass",
+      "validated": true,
+      "evidence": {
+        "report": "reports/arm-native-completion-a-differential.json",
+        "mode": "direct address invocation against original ARM image",
+        "cases": 128,
+        "comparisons": [
+          "return where defined",
+          "object bytes excluding relocated vptr",
+          "external effects",
+          "output buffers"
+        ]
+      }
+    },
+    {
+      "addr": "0xc47c0",
+      "name": "CCan::MakeCmd",
+      "source": "abi/native_can.cpp",
+      "status": "pass",
+      "validated": true,
+      "evidence": {
+        "report": "reports/arm-native-completion-a-differential.json",
+        "mode": "direct address invocation against original ARM image",
+        "cases": 128,
+        "comparisons": [
+          "return where defined",
+          "object bytes excluding relocated vptr",
+          "external effects",
+          "output buffers"
+        ]
+      }
+    },
+    {
+      "addr": "0xc4866",
+      "name": "CCan::Disconnect",
+      "source": "abi/native_can.cpp",
+      "status": "pass",
+      "validated": true,
+      "evidence": {
+        "report": "reports/arm-native-completion-a-differential.json",
+        "mode": "direct address invocation against original ARM image",
+        "cases": 128,
+        "comparisons": [
+          "return where defined",
+          "object bytes excluding relocated vptr",
+          "external effects",
+          "output buffers"
+        ]
+      }
+    },
+    {
+      "addr": "0xc487e",
+      "name": "CCan::GetCanType",
+      "source": "abi/native_can.cpp",
+      "status": "pass",
+      "validated": true,
+      "evidence": {
+        "report": "reports/arm-native-completion-a-differential.json",
+        "mode": "direct address invocation against original ARM image",
+        "cases": 128,
+        "comparisons": [
+          "return where defined",
+          "object bytes excluding relocated vptr",
+          "external effects",
+          "output buffers"
+        ]
+      }
+    },
+    {
+      "addr": "0xc4884",
+      "name": "CCan::GetOutTempInfo",
+      "source": "abi/native_can.cpp",
+      "status": "pass",
+      "validated": true,
+      "evidence": {
+        "report": "reports/arm-native-completion-a-differential.json",
+        "mode": "direct address invocation against original ARM image",
+        "cases": 128,
+        "comparisons": [
+          "return where defined",
+          "object bytes excluding relocated vptr",
+          "external effects",
+          "output buffers"
+        ]
+      }
+    },
+    {
+      "addr": "0xc489c",
+      "name": "CCan::UpdateOutTemp",
+      "source": "abi/native_can.cpp",
+      "status": "pass",
+      "validated": true,
+      "evidence": {
+        "report": "reports/arm-native-completion-a-differential.json",
+        "mode": "direct address invocation against original ARM image",
+        "cases": 128,
+        "comparisons": [
+          "return where defined",
+          "object bytes excluding relocated vptr",
+          "external effects",
+          "output buffers"
+        ]
+      }
+    },
+    {
+      "addr": "0xc48c4",
+      "name": "CCan::SetCanType",
+      "source": "abi/native_can.cpp",
+      "status": "pass",
+      "validated": true,
+      "evidence": {
+        "report": "reports/arm-native-completion-a-differential.json",
+        "mode": "direct address invocation against original ARM image",
+        "cases": 128,
+        "comparisons": [
+          "return where defined",
+          "object bytes excluding relocated vptr",
+          "external effects",
+          "output buffers"
+        ]
+      }
+    },
+    {
+      "addr": "0xc48ca",
+      "name": "CCan::GetCanSubType",
+      "source": "abi/native_can.cpp",
+      "status": "pass",
+      "validated": true,
+      "evidence": {
+        "report": "reports/arm-native-completion-a-differential.json",
+        "mode": "direct address invocation against original ARM image",
+        "cases": 128,
+        "comparisons": [
+          "return where defined",
+          "object bytes excluding relocated vptr",
+          "external effects",
+          "output buffers"
+        ]
+      }
+    },
+    {
+      "addr": "0xc48d0",
+      "name": "CCan::GotoWin",
+      "source": "abi/native_can.cpp",
+      "status": "pass",
+      "validated": true,
+      "evidence": {
+        "report": "reports/arm-native-completion-a-differential.json",
+        "mode": "direct address invocation against original ARM image",
+        "cases": 128,
+        "comparisons": [
+          "return where defined",
+          "object bytes excluding relocated vptr",
+          "external effects",
+          "output buffers"
+        ]
+      }
+    },
+    {
+      "addr": "0xc48e4",
+      "name": "CCan::HandleRadar",
+      "source": "abi/native_can.cpp",
+      "status": "pass",
+      "validated": true,
+      "evidence": {
+        "report": "reports/arm-native-completion-a-differential.json",
+        "mode": "direct address invocation against original ARM image",
+        "cases": 128,
+        "comparisons": [
+          "return where defined",
+          "object bytes excluding relocated vptr",
+          "external effects",
+          "output buffers"
+        ]
+      }
+    }
+  ],
+  "conclusion": "All 21 requested exports match the original in the tested domains, including the deleting destructor supplied by abi/native_can_destructor.cpp."
+}

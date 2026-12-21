@@ -1,0 +1,27 @@
+{
+  "functions": 69,
+  "cases_per_function": 81920,
+  "repeats": 5,
+  "comparisons": 28262400,
+  "recording_dependencies": 32,
+  "reference_call_sites": 139,
+  "globals": 50,
+  "returncode": 0,
+  "stdout": "PASS: panel key handlers, objects, packets, debounce state and ordered calls match original ARM\n",
+  "stderr": "",
+  "source_sha256": {
+    "../libcan59.so": "2b2b7f57833299ce909706a4e23549bcfe0f1d106ef3204243a0fc4098e45a84",
+    "../reverse-engineering/recovered/index.json": "7852b78f9e76af7d9d7b2dcdf6b82eb92a8d782e9da8106342f30c7caeda02ac",
+    "../reverse-engineering/scripts/inventory.py": "3e0d6f0f5af8b921d15ee902aed0e13ceb7c4ff3965ee3f6407729552b6c0240",
+    "abi/pan_keys.cpp": "d3a189e21f3976a500018d6aa4231b9204aec8da5253b39c81272ab14c7dbb3b",
+    "include/can59/abi/PanKeys.hpp": "593090047dfe6e27bc0c086ff5c5b97618077d4d05f1b5b726e80d4dbc42b2dc",
+    "reports/pan-keys-dependencies.json": "4a3ebb15834e9061f59eb09dc6a6be05bfaed72ad8af73f307f1f7cd17b7f84c",
+    "reports/pan-keys-globals.json": "b589ce62c88738976edf64b6a367b7782adeaa3ce96452f676197070877c5ebb",
+    "reports/pan-keys.json": "7688126d49408ad73aea4f681a97eb0bc419e218edf3b9c8569a8462bd778893",
+    "tests/support/legacy_symbols.hpp": "122fbb4a0acb8908e20ddf59b02134c6052b84bb9962091f1faf5e5e34926f76",
+    "tools/test_pan_keys_arm.py": "6c7684ff8db274294f35ec2c1420a301184144d86bb8add0c361061f49c11c7a",
+    "tools/test_provenance.py": "a3f50e9681685ddcbec00b70afe27d0838b5a59346caf37f287c621e5e9a9ebb",
+    "tools/toolchain.py": "ea525fa4ab4b06c3fc3c2c41c3f3ca70de20e403104288cc658a43c309c50120"
+  },
+  "scope": "Every pair of byte-valued key/event inputs, plus all 256 keys across 64 subtype and state configurations with event 1. Each case runs the initial event twice, then 2, 0 and 1 while retaining state. Cover subtypes 0..40 and selected upper boundaries, Bluetooth, power, UI and camera states. The 28 pointer interfaces receive guarded two-byte packets; PSA signed arguments retain their original ABI. Compare entire factory-sized objects with guards, input packets, all 50 four-byte globals, defined returns and ordered dependency arguments. Dependency records include the current debounce state; selected member calls mutate it to test whether original state writes precede or follow the call. Only dependency call sites are patched in reference Thumb code. No input device, Java or vehicle effects execute."
+}

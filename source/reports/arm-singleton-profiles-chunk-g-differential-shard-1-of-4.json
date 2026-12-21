@@ -1,0 +1,24 @@
+{
+  "executed_test": "tools/test_singleton_profiles_chunk_g_arm.py",
+  "functions": 14,
+  "selected_functions": 4,
+  "shard_count": 4,
+  "shard_index": 1,
+  "trials_per_function": 65536,
+  "start_case": 0,
+  "debug_address": null,
+  "repeats": 3,
+  "comparisons": 786432,
+  "returncode": 0,
+  "stdout": "PASS: 14 chunk G profile exports match original ARM\n",
+  "stderr": "",
+  "source_sha256": {
+    "../libcan59.so": "2b2b7f57833299ce909706a4e23549bcfe0f1d106ef3204243a0fc4098e45a84",
+    "abi/singleton_profiles_chunk_g.cpp": "8e67f5dbf998c554b792797281f0a8a044db1eee79c691ecd09d17d246530854",
+    "include/can59/abi/SingletonProfilesChunkG.hpp": "a58d17ba30e7ea6ed3dd3d5afab7f44a95766035d1ba8f25c6b9a392294981a1",
+    "reports/singleton-profiles-chunk-g.json": "45ab53f8b400a2ce959b0cc2807d76d4d711f7e383667c546071b217703efc7c",
+    "tools/test_provenance.py": "11814632b36ac473f88b420ebc68b8001ea2bad6f3deed9bd62da6f62c9495cd",
+    "tools/test_singleton_profiles_chunk_g_arm.py": "8037add0fecc771f3e2e5fe714fb6b4b5f41936399e0ee77953d349773803aea"
+  },
+  "scope": "14 isolated chunk G exports over all byte pairs and three repeated calls. Compares returns, full objects and packets, aliases, virtual calls, external call order, callback mutations, globals, and timer state."
+}

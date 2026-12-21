@@ -1,0 +1,20 @@
+{
+  "family": [
+    "Query",
+    "QueryEps",
+    "QueryEPS"
+  ],
+  "reconstructed": 206,
+  "pending": [],
+  "reconstruction": [
+    "Original mangled symbols and ARM32 argument types are retained.",
+    "Virtual SendCmd3 at slot 0x38 receives self, command and three byte arguments; SendCmd4 at slot 0x3c receives four byte arguments. Extra saved-register artifacts in typed Kuna calls are not arguments.",
+    "Chrysler QueryEPS dispatches through profile virtual slot 0x58 with four byte arguments.",
+    "Thirteen EPS helpers transmit exactly two explicitly written bytes. Their saved-R1 upper halves are outside the transmitted length and need no incoming-register read.",
+    "GmSb QueryEps sends one explicit zero byte; the remaining saved-R1 bytes are outside the transmitted length.",
+    "MG_GS and CadillacWithCD use a predecrement byte store at SP+7, whose address is passed with length one. Reconstruct an explicit byte variable."
+  ],
+  "differential_evidence": "arm-query-senders-differential.json",
+  "assembly_sha256": "aaa57da0a646b126d7b2a8d7d00f85bfc854194dad9e1acb2b065657d5ba5176",
+  "scope": "Offline source reconstruction and validation. Production sources do not embed or load the original ELF. No external vehicle communication occurs in validation."
+}

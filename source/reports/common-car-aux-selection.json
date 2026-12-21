@@ -1,0 +1,45 @@
+[
+  {
+    "addr": "0x141754",
+    "name": "CCanCheryAiRuize::CarSet2",
+    "symbols": [
+      "_ZN16CCanCheryAiRuize7CarSet2Ehh"
+    ],
+    "types": [
+      "void*",
+      "unsigned char",
+      "unsigned char"
+    ],
+    "source": "abi/common_car_aux.cpp",
+    "return_type": "void"
+  },
+  {
+    "addr": "0x1de640",
+    "name": "CCanBzC200Lz::LangSet",
+    "symbols": [
+      "_ZN12CCanBzC200Lz7LangSetEh"
+    ],
+    "types": [
+      "void*",
+      "unsigned char"
+    ],
+    "source": "abi/common_car_aux.cpp",
+    "return_type": "void"
+  },
+  {
+    "addr": "0x18d036",
+    "name": "CCanBaoJunWc::CarSet2",
+    "symbols": [
+      "_ZN12CCanBaoJunWc7CarSet2Ehhhh"
+    ],
+    "types": [
+      "void*",
+      "unsigned char",
+      "unsigned char",
+      "unsigned char",
+      "unsigned char"
+    ],
+    "source": "abi/common_car_aux.cpp",
+    "return_type": "void"
+  }
+]

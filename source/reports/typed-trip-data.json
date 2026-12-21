@@ -1,0 +1,872 @@
+[
+  {
+    "addr": "0x11ee08",
+    "name": "CCanToyota::DealTripHistory",
+    "symbols": [
+      "_ZN10CCanToyota15DealTripHistoryEPh"
+    ],
+    "dependencies": {},
+    "types": [
+      "void*",
+      "unsigned char*"
+    ],
+    "return": "void",
+    "source": "abi/trip_data.cpp",
+    "output": "evidence/typed-trip-data/11ee08.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-trip-data/batch.assertions",
+    "assertions_sha256": "2b552dadac0b1a9a9ae82550052dfdf73fb2a947d258fc652350259ed0c2eee8",
+    "output_sha256": "c288a165d943bc13e09ee04e151f2be9a9a4fe74b21075a13b156845011a3fcd",
+    "json_output": "evidence/typed-trip-data/batch.json",
+    "json_sha256": "81b406833df8e62621453c921b805fbc3c263864f4027ccf9d75a95176c74899"
+  },
+  {
+    "addr": "0x11f072",
+    "name": "CCanToyota::DealTrip15Min",
+    "symbols": [
+      "_ZN10CCanToyota13DealTrip15MinEPh"
+    ],
+    "dependencies": {},
+    "types": [
+      "void*",
+      "unsigned char*"
+    ],
+    "return": "void",
+    "source": "abi/trip_data.cpp",
+    "output": "evidence/typed-trip-data/11f072.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-trip-data/batch.assertions",
+    "assertions_sha256": "2b552dadac0b1a9a9ae82550052dfdf73fb2a947d258fc652350259ed0c2eee8",
+    "output_sha256": "1b6b3d5b3ddc6adeef0b97a80a33949cb6e921d8f9f738df89e0ea7ca40cb181",
+    "json_output": "evidence/typed-trip-data/batch.json",
+    "json_sha256": "81b406833df8e62621453c921b805fbc3c263864f4027ccf9d75a95176c74899"
+  },
+  {
+    "addr": "0x121bf4",
+    "name": "CCanHondaDA::CalcYhlc",
+    "symbols": [
+      "_ZN11CCanHondaDA8CalcYhlcEi"
+    ],
+    "dependencies": {},
+    "types": [
+      "void*",
+      "int"
+    ],
+    "return": "unsigned int",
+    "source": "abi/trip_data.cpp",
+    "output": "evidence/typed-trip-data/121bf4.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-trip-data/batch.assertions",
+    "assertions_sha256": "2b552dadac0b1a9a9ae82550052dfdf73fb2a947d258fc652350259ed0c2eee8",
+    "output_sha256": "597f98668ef63d935143ecd484c4136afd6f97c62c29b62846f075be9c54f4c4",
+    "json_output": "evidence/typed-trip-data/batch.json",
+    "json_sha256": "81b406833df8e62621453c921b805fbc3c263864f4027ccf9d75a95176c74899"
+  },
+  {
+    "addr": "0x121c0c",
+    "name": "CCanHondaDA::DealTripInfo",
+    "symbols": [
+      "_ZN11CCanHondaDA12DealTripInfoEPh"
+    ],
+    "dependencies": {
+      "_ZN11CCanHondaDA8CalcYhlcEi": {
+        "addr": "0x121bf4",
+        "name": "CCanHondaDA::CalcYhlc(int)",
+        "symbol": "_ZN11CCanHondaDA8CalcYhlcEi",
+        "types": [
+          "void*",
+          "int"
+        ],
+        "return": "unsigned int",
+        "member": true,
+        "inferred_kuna_return": "unsigned int"
+      }
+    },
+    "types": [
+      "void*",
+      "unsigned char*"
+    ],
+    "return": "void",
+    "source": "abi/trip_data.cpp",
+    "output": "evidence/typed-trip-data/121c0c.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-trip-data/batch.assertions",
+    "assertions_sha256": "2b552dadac0b1a9a9ae82550052dfdf73fb2a947d258fc652350259ed0c2eee8",
+    "output_sha256": "257b8a9e7da9e8c69ab026318aaff5d78c694e2941545f8985590074839132ba",
+    "json_output": "evidence/typed-trip-data/batch.json",
+    "json_sha256": "81b406833df8e62621453c921b805fbc3c263864f4027ccf9d75a95176c74899"
+  },
+  {
+    "addr": "0x125980",
+    "name": "CCanAccord::CalcYhlc",
+    "symbols": [
+      "_ZN10CCanAccord8CalcYhlcEj"
+    ],
+    "dependencies": {},
+    "types": [
+      "void*",
+      "unsigned int"
+    ],
+    "return": "unsigned int",
+    "source": "abi/trip_data.cpp",
+    "output": "evidence/typed-trip-data/125980.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-trip-data/batch.assertions",
+    "assertions_sha256": "2b552dadac0b1a9a9ae82550052dfdf73fb2a947d258fc652350259ed0c2eee8",
+    "output_sha256": "4f78d67bc87e0b2eeee9e54327074c09fa268cda30e95d5c46ed384535523399",
+    "json_output": "evidence/typed-trip-data/batch.json",
+    "json_sha256": "81b406833df8e62621453c921b805fbc3c263864f4027ccf9d75a95176c74899"
+  },
+  {
+    "addr": "0x125998",
+    "name": "CCanAccord::DealTripInfo",
+    "symbols": [
+      "_ZN10CCanAccord12DealTripInfoEPh"
+    ],
+    "dependencies": {
+      "_ZN10CCanAccord8CalcYhlcEj": {
+        "addr": "0x125980",
+        "name": "CCanAccord::CalcYhlc(unsigned int)",
+        "symbol": "_ZN10CCanAccord8CalcYhlcEj",
+        "types": [
+          "void*",
+          "unsigned int"
+        ],
+        "return": "unsigned int",
+        "member": true,
+        "inferred_kuna_return": "unsigned int"
+      }
+    },
+    "types": [
+      "void*",
+      "unsigned char*"
+    ],
+    "return": "void",
+    "source": "abi/trip_data.cpp",
+    "output": "evidence/typed-trip-data/125998.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-trip-data/batch.assertions",
+    "assertions_sha256": "2b552dadac0b1a9a9ae82550052dfdf73fb2a947d258fc652350259ed0c2eee8",
+    "output_sha256": "91fb9cd00fb213c0eeb5951e2111135969e1139e436cec5d5b8b8ad437927965",
+    "json_output": "evidence/typed-trip-data/batch.json",
+    "json_sha256": "81b406833df8e62621453c921b805fbc3c263864f4027ccf9d75a95176c74899"
+  },
+  {
+    "addr": "0x12e3e8",
+    "name": "CCanCrosstour14::CalcYhlc",
+    "symbols": [
+      "_ZN15CCanCrosstour148CalcYhlcEj"
+    ],
+    "dependencies": {},
+    "types": [
+      "void*",
+      "unsigned int"
+    ],
+    "return": "unsigned char",
+    "source": "abi/trip_data.cpp",
+    "output": "evidence/typed-trip-data/12e3e8.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-trip-data/batch.assertions",
+    "assertions_sha256": "2b552dadac0b1a9a9ae82550052dfdf73fb2a947d258fc652350259ed0c2eee8",
+    "output_sha256": "89b2112a2161c368cf8791d380a3828adb38ca017b579c769c6645ca73460a97",
+    "json_output": "evidence/typed-trip-data/batch.json",
+    "json_sha256": "81b406833df8e62621453c921b805fbc3c263864f4027ccf9d75a95176c74899"
+  },
+  {
+    "addr": "0x153f28",
+    "name": "CCanAccordXbs::CalcYhlc",
+    "symbols": [
+      "_ZN13CCanAccordXbs8CalcYhlcEj"
+    ],
+    "dependencies": {},
+    "types": [
+      "void*",
+      "unsigned int"
+    ],
+    "return": "unsigned int",
+    "source": "abi/trip_data.cpp",
+    "output": "evidence/typed-trip-data/153f28.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-trip-data/batch.assertions",
+    "assertions_sha256": "2b552dadac0b1a9a9ae82550052dfdf73fb2a947d258fc652350259ed0c2eee8",
+    "output_sha256": "c79d28fc8b35573854e4d8d6100666ad895a5fd11e09decd6ca2e7259f835bc7",
+    "json_output": "evidence/typed-trip-data/batch.json",
+    "json_sha256": "81b406833df8e62621453c921b805fbc3c263864f4027ccf9d75a95176c74899"
+  },
+  {
+    "addr": "0x153f40",
+    "name": "CCanAccordXbs::DealTripInfo",
+    "symbols": [
+      "_ZN13CCanAccordXbs12DealTripInfoEPh"
+    ],
+    "dependencies": {
+      "_ZN13CCanAccordXbs8CalcYhlcEj": {
+        "addr": "0x153f28",
+        "name": "CCanAccordXbs::CalcYhlc(unsigned int)",
+        "symbol": "_ZN13CCanAccordXbs8CalcYhlcEj",
+        "types": [
+          "void*",
+          "unsigned int"
+        ],
+        "return": "unsigned int",
+        "member": true,
+        "inferred_kuna_return": "unsigned int"
+      }
+    },
+    "types": [
+      "void*",
+      "unsigned char*"
+    ],
+    "return": "void",
+    "source": "abi/trip_data.cpp",
+    "output": "evidence/typed-trip-data/153f40.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-trip-data/batch.assertions",
+    "assertions_sha256": "2b552dadac0b1a9a9ae82550052dfdf73fb2a947d258fc652350259ed0c2eee8",
+    "output_sha256": "ef5822f27586c50ea6955885732da6e2c202898c04400b8e8305c606e962870d",
+    "json_output": "evidence/typed-trip-data/batch.json",
+    "json_sha256": "81b406833df8e62621453c921b805fbc3c263864f4027ccf9d75a95176c74899"
+  },
+  {
+    "addr": "0x155ef0",
+    "name": "CCanAccordLowXbs::CalcYhlc",
+    "symbols": [
+      "_ZN16CCanAccordLowXbs8CalcYhlcEj"
+    ],
+    "dependencies": {},
+    "types": [
+      "void*",
+      "unsigned int"
+    ],
+    "return": "unsigned int",
+    "source": "abi/trip_data.cpp",
+    "output": "evidence/typed-trip-data/155ef0.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-trip-data/batch.assertions",
+    "assertions_sha256": "2b552dadac0b1a9a9ae82550052dfdf73fb2a947d258fc652350259ed0c2eee8",
+    "output_sha256": "2988ccec35468110cddbd9e8d05129f6ce8a47cf38d1568350bedc6fcd9638d9",
+    "json_output": "evidence/typed-trip-data/batch.json",
+    "json_sha256": "81b406833df8e62621453c921b805fbc3c263864f4027ccf9d75a95176c74899"
+  },
+  {
+    "addr": "0x155f08",
+    "name": "CCanAccordLowXbs::DealTripInfo",
+    "symbols": [
+      "_ZN16CCanAccordLowXbs12DealTripInfoEPh"
+    ],
+    "dependencies": {
+      "_ZN16CCanAccordLowXbs8CalcYhlcEj": {
+        "addr": "0x155ef0",
+        "name": "CCanAccordLowXbs::CalcYhlc(unsigned int)",
+        "symbol": "_ZN16CCanAccordLowXbs8CalcYhlcEj",
+        "types": [
+          "void*",
+          "unsigned int"
+        ],
+        "return": "unsigned int",
+        "member": true,
+        "inferred_kuna_return": "unsigned int"
+      }
+    },
+    "types": [
+      "void*",
+      "unsigned char*"
+    ],
+    "return": "void",
+    "source": "abi/trip_data.cpp",
+    "output": "evidence/typed-trip-data/155f08.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-trip-data/batch.assertions",
+    "assertions_sha256": "2b552dadac0b1a9a9ae82550052dfdf73fb2a947d258fc652350259ed0c2eee8",
+    "output_sha256": "96faeee84624779dc7ee966e7c638fd58c29a3f370c12f73cfc41b7bf8267791",
+    "json_output": "evidence/typed-trip-data/batch.json",
+    "json_sha256": "81b406833df8e62621453c921b805fbc3c263864f4027ccf9d75a95176c74899"
+  },
+  {
+    "addr": "0x15a696",
+    "name": "CCanToyotaSpy::DealTripHistory",
+    "symbols": [
+      "_ZN13CCanToyotaSpy15DealTripHistoryEPh"
+    ],
+    "dependencies": {},
+    "types": [
+      "void*",
+      "unsigned char*"
+    ],
+    "return": "void",
+    "source": "abi/trip_data.cpp",
+    "output": "evidence/typed-trip-data/15a696.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-trip-data/batch.assertions",
+    "assertions_sha256": "2b552dadac0b1a9a9ae82550052dfdf73fb2a947d258fc652350259ed0c2eee8",
+    "output_sha256": "04042fc0aad4fef7f676df9a695f362c0a4f783df18ee8a5b2499c86fedfb828",
+    "json_output": "evidence/typed-trip-data/batch.json",
+    "json_sha256": "81b406833df8e62621453c921b805fbc3c263864f4027ccf9d75a95176c74899"
+  },
+  {
+    "addr": "0x15a6d2",
+    "name": "CCanToyotaSpy::DealTrip15Min",
+    "symbols": [
+      "_ZN13CCanToyotaSpy13DealTrip15MinEPh"
+    ],
+    "dependencies": {},
+    "types": [
+      "void*",
+      "unsigned char*"
+    ],
+    "return": "void",
+    "source": "abi/trip_data.cpp",
+    "output": "evidence/typed-trip-data/15a6d2.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-trip-data/batch.assertions",
+    "assertions_sha256": "2b552dadac0b1a9a9ae82550052dfdf73fb2a947d258fc652350259ed0c2eee8",
+    "output_sha256": "0db2c0b3bd71a808a45a16b52e1b24c2028be41f788003e9709334bf0ec83703",
+    "json_output": "evidence/typed-trip-data/batch.json",
+    "json_sha256": "81b406833df8e62621453c921b805fbc3c263864f4027ccf9d75a95176c74899"
+  },
+  {
+    "addr": "0x164118",
+    "name": "CCanToyotaRzc::DealTripHistory",
+    "symbols": [
+      "_ZN13CCanToyotaRzc15DealTripHistoryEPh"
+    ],
+    "dependencies": {},
+    "types": [
+      "void*",
+      "unsigned char*"
+    ],
+    "return": "void",
+    "source": "abi/trip_data.cpp",
+    "output": "evidence/typed-trip-data/164118.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-trip-data/batch.assertions",
+    "assertions_sha256": "2b552dadac0b1a9a9ae82550052dfdf73fb2a947d258fc652350259ed0c2eee8",
+    "output_sha256": "d7012d8c60d3ff462359537ebce0bf0fbcc0405d7136061cf5b065058d5362c9",
+    "json_output": "evidence/typed-trip-data/batch.json",
+    "json_sha256": "81b406833df8e62621453c921b805fbc3c263864f4027ccf9d75a95176c74899"
+  },
+  {
+    "addr": "0x164366",
+    "name": "CCanToyotaRzc::DealTrip15Min",
+    "symbols": [
+      "_ZN13CCanToyotaRzc13DealTrip15MinEPh"
+    ],
+    "dependencies": {},
+    "types": [
+      "void*",
+      "unsigned char*"
+    ],
+    "return": "void",
+    "source": "abi/trip_data.cpp",
+    "output": "evidence/typed-trip-data/164366.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-trip-data/batch.assertions",
+    "assertions_sha256": "2b552dadac0b1a9a9ae82550052dfdf73fb2a947d258fc652350259ed0c2eee8",
+    "output_sha256": "02459f34e572de788086eaf64eb9371b407742e81d51b3c5c0bfc8106b526547",
+    "json_output": "evidence/typed-trip-data/batch.json",
+    "json_sha256": "81b406833df8e62621453c921b805fbc3c263864f4027ccf9d75a95176c74899"
+  },
+  {
+    "addr": "0x1a8d72",
+    "name": "CCanFlatRzc::DealTripInfo",
+    "symbols": [
+      "_ZN11CCanFlatRzc12DealTripInfoEPh"
+    ],
+    "dependencies": {},
+    "types": [
+      "void*",
+      "unsigned char*"
+    ],
+    "return": "void",
+    "source": "abi/trip_data.cpp",
+    "output": "evidence/typed-trip-data/1a8d72.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-trip-data/batch.assertions",
+    "assertions_sha256": "2b552dadac0b1a9a9ae82550052dfdf73fb2a947d258fc652350259ed0c2eee8",
+    "output_sha256": "59d6c912b82b2ffd4e14d32063eb77c48d826bdd33c33c2064a7b2c54f7d3bc3",
+    "json_output": "evidence/typed-trip-data/batch.json",
+    "json_sha256": "81b406833df8e62621453c921b805fbc3c263864f4027ccf9d75a95176c74899"
+  },
+  {
+    "addr": "0x1b21d0",
+    "name": "CCanAccord_Bnr::CalcYhlc",
+    "symbols": [
+      "_ZN14CCanAccord_Bnr8CalcYhlcEj"
+    ],
+    "dependencies": {},
+    "types": [
+      "void*",
+      "unsigned int"
+    ],
+    "return": "unsigned int",
+    "source": "abi/trip_data.cpp",
+    "output": "evidence/typed-trip-data/1b21d0.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-trip-data/batch.assertions",
+    "assertions_sha256": "2b552dadac0b1a9a9ae82550052dfdf73fb2a947d258fc652350259ed0c2eee8",
+    "output_sha256": "0aa573e58d8129f423cf646be697d1be62227e258366f7c47d048c3842fc8caa",
+    "json_output": "evidence/typed-trip-data/batch.json",
+    "json_sha256": "81b406833df8e62621453c921b805fbc3c263864f4027ccf9d75a95176c74899"
+  },
+  {
+    "addr": "0x1b21e8",
+    "name": "CCanAccord_Bnr::DealTripInfo",
+    "symbols": [
+      "_ZN14CCanAccord_Bnr12DealTripInfoEPh"
+    ],
+    "dependencies": {
+      "_ZN14CCanAccord_Bnr8CalcYhlcEj": {
+        "addr": "0x1b21d0",
+        "name": "CCanAccord_Bnr::CalcYhlc(unsigned int)",
+        "symbol": "_ZN14CCanAccord_Bnr8CalcYhlcEj",
+        "types": [
+          "void*",
+          "unsigned int"
+        ],
+        "return": "unsigned int",
+        "member": true,
+        "inferred_kuna_return": "unsigned int"
+      }
+    },
+    "types": [
+      "void*",
+      "unsigned char*"
+    ],
+    "return": "void",
+    "source": "abi/trip_data.cpp",
+    "output": "evidence/typed-trip-data/1b21e8.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-trip-data/batch.assertions",
+    "assertions_sha256": "2b552dadac0b1a9a9ae82550052dfdf73fb2a947d258fc652350259ed0c2eee8",
+    "output_sha256": "8b23fcbaa6f4ac0c1b21455926ccb707c1b68cd2fc75b37550a731f6b70ad01f",
+    "json_output": "evidence/typed-trip-data/batch.json",
+    "json_sha256": "81b406833df8e62621453c921b805fbc3c263864f4027ccf9d75a95176c74899"
+  },
+  {
+    "addr": "0x1b9d00",
+    "name": "CCanHondaDARzc::CalcYhlc",
+    "symbols": [
+      "_ZN14CCanHondaDARzc8CalcYhlcEi"
+    ],
+    "dependencies": {},
+    "types": [
+      "void*",
+      "int"
+    ],
+    "return": "unsigned int",
+    "source": "abi/trip_data.cpp",
+    "output": "evidence/typed-trip-data/1b9d00.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-trip-data/batch.assertions",
+    "assertions_sha256": "2b552dadac0b1a9a9ae82550052dfdf73fb2a947d258fc652350259ed0c2eee8",
+    "output_sha256": "09c401df6f768378acf0becd89c5f44c9cabcbf79499f806519e1d3380347d0d",
+    "json_output": "evidence/typed-trip-data/batch.json",
+    "json_sha256": "81b406833df8e62621453c921b805fbc3c263864f4027ccf9d75a95176c74899"
+  },
+  {
+    "addr": "0x1b9d1c",
+    "name": "CCanHondaDARzc::DealTripInfo",
+    "symbols": [
+      "_ZN14CCanHondaDARzc12DealTripInfoEPh"
+    ],
+    "dependencies": {
+      "_ZN14CCanHondaDARzc8CalcYhlcEi": {
+        "addr": "0x1b9d00",
+        "name": "CCanHondaDARzc::CalcYhlc(int)",
+        "symbol": "_ZN14CCanHondaDARzc8CalcYhlcEi",
+        "types": [
+          "void*",
+          "int"
+        ],
+        "return": "unsigned int",
+        "member": true,
+        "inferred_kuna_return": "unsigned int"
+      }
+    },
+    "types": [
+      "void*",
+      "unsigned char*"
+    ],
+    "return": "void",
+    "source": "abi/trip_data.cpp",
+    "output": "evidence/typed-trip-data/1b9d1c.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-trip-data/batch.assertions",
+    "assertions_sha256": "2b552dadac0b1a9a9ae82550052dfdf73fb2a947d258fc652350259ed0c2eee8",
+    "output_sha256": "dba9ca97312c2f9a02162f83ad7a0206c1e41845519c9b076b02ccd38ccdd3d0",
+    "json_output": "evidence/typed-trip-data/batch.json",
+    "json_sha256": "81b406833df8e62621453c921b805fbc3c263864f4027ccf9d75a95176c74899"
+  },
+  {
+    "addr": "0x1c6434",
+    "name": "CCanAcuraOd::DealTripHistory",
+    "symbols": [
+      "_ZN11CCanAcuraOd15DealTripHistoryEPh"
+    ],
+    "dependencies": {},
+    "types": [
+      "void*",
+      "unsigned char*"
+    ],
+    "return": "void",
+    "source": "abi/trip_data.cpp",
+    "output": "evidence/typed-trip-data/1c6434.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-trip-data/batch.assertions",
+    "assertions_sha256": "2b552dadac0b1a9a9ae82550052dfdf73fb2a947d258fc652350259ed0c2eee8",
+    "output_sha256": "eab527db37d401952207cb611a2c9a880abcd10094ef9b3e158670d3f889ca4b",
+    "json_output": "evidence/typed-trip-data/batch.json",
+    "json_sha256": "81b406833df8e62621453c921b805fbc3c263864f4027ccf9d75a95176c74899"
+  },
+  {
+    "addr": "0x1cbaa8",
+    "name": "CCanLexushLz::DealTripHistory",
+    "symbols": [
+      "_ZN12CCanLexushLz15DealTripHistoryEPh"
+    ],
+    "dependencies": {},
+    "types": [
+      "void*",
+      "unsigned char*"
+    ],
+    "return": "void",
+    "source": "abi/trip_data.cpp",
+    "output": "evidence/typed-trip-data/1cbaa8.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-trip-data/batch.assertions",
+    "assertions_sha256": "2b552dadac0b1a9a9ae82550052dfdf73fb2a947d258fc652350259ed0c2eee8",
+    "output_sha256": "b0d67571774c252a669cb69369d0e26d66a699e4eac55d348393ae12484091e4",
+    "json_output": "evidence/typed-trip-data/batch.json",
+    "json_sha256": "81b406833df8e62621453c921b805fbc3c263864f4027ccf9d75a95176c74899"
+  },
+  {
+    "addr": "0x1cbae4",
+    "name": "CCanLexushLz::DealTrip15Min",
+    "symbols": [
+      "_ZN12CCanLexushLz13DealTrip15MinEPh"
+    ],
+    "dependencies": {},
+    "types": [
+      "void*",
+      "unsigned char*"
+    ],
+    "return": "void",
+    "source": "abi/trip_data.cpp",
+    "output": "evidence/typed-trip-data/1cbae4.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-trip-data/batch.assertions",
+    "assertions_sha256": "2b552dadac0b1a9a9ae82550052dfdf73fb2a947d258fc652350259ed0c2eee8",
+    "output_sha256": "b76407946cb94ab55ba085ee37b2444c8acbf01bf5ade9a06c87a4ae90cf597d",
+    "json_output": "evidence/typed-trip-data/batch.json",
+    "json_sha256": "81b406833df8e62621453c921b805fbc3c263864f4027ccf9d75a95176c74899"
+  },
+  {
+    "addr": "0x1ccd34",
+    "name": "CCanToyotaXfy::DealTripHistory",
+    "symbols": [
+      "_ZN13CCanToyotaXfy15DealTripHistoryEPh"
+    ],
+    "dependencies": {},
+    "types": [
+      "void*",
+      "unsigned char*"
+    ],
+    "return": "void",
+    "source": "abi/trip_data.cpp",
+    "output": "evidence/typed-trip-data/1ccd34.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-trip-data/batch.assertions",
+    "assertions_sha256": "2b552dadac0b1a9a9ae82550052dfdf73fb2a947d258fc652350259ed0c2eee8",
+    "output_sha256": "2f04cc7bfbc7d40abf419bea9f622be4651eaa2558e5c4d6b6a0f12a29fdf47e",
+    "json_output": "evidence/typed-trip-data/batch.json",
+    "json_sha256": "81b406833df8e62621453c921b805fbc3c263864f4027ccf9d75a95176c74899"
+  },
+  {
+    "addr": "0x1ccf22",
+    "name": "CCanToyotaXfy::DealTrip15Min",
+    "symbols": [
+      "_ZN13CCanToyotaXfy13DealTrip15MinEPh"
+    ],
+    "dependencies": {},
+    "types": [
+      "void*",
+      "unsigned char*"
+    ],
+    "return": "void",
+    "source": "abi/trip_data.cpp",
+    "output": "evidence/typed-trip-data/1ccf22.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-trip-data/batch.assertions",
+    "assertions_sha256": "2b552dadac0b1a9a9ae82550052dfdf73fb2a947d258fc652350259ed0c2eee8",
+    "output_sha256": "11aaa26f82429893dad1758f8b99e441bc210536cdad04dba988359cc52bdc0b",
+    "json_output": "evidence/typed-trip-data/batch.json",
+    "json_sha256": "81b406833df8e62621453c921b805fbc3c263864f4027ccf9d75a95176c74899"
+  },
+  {
+    "addr": "0x1d3a44",
+    "name": "CCanToyotaXc::DealTripHistory",
+    "symbols": [
+      "_ZN12CCanToyotaXc15DealTripHistoryEPh"
+    ],
+    "dependencies": {},
+    "types": [
+      "void*",
+      "unsigned char*"
+    ],
+    "return": "void",
+    "source": "abi/trip_data.cpp",
+    "output": "evidence/typed-trip-data/1d3a44.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-trip-data/batch.assertions",
+    "assertions_sha256": "2b552dadac0b1a9a9ae82550052dfdf73fb2a947d258fc652350259ed0c2eee8",
+    "output_sha256": "1d3659e8dc687aa23a1634f7d7a4361a18c4a364f14b8acb46c18a4f3423a15b",
+    "json_output": "evidence/typed-trip-data/batch.json",
+    "json_sha256": "81b406833df8e62621453c921b805fbc3c263864f4027ccf9d75a95176c74899"
+  },
+  {
+    "addr": "0x1d3a84",
+    "name": "CCanToyotaXc::DealTrip15Min",
+    "symbols": [
+      "_ZN12CCanToyotaXc13DealTrip15MinEPh"
+    ],
+    "dependencies": {},
+    "types": [
+      "void*",
+      "unsigned char*"
+    ],
+    "return": "void",
+    "source": "abi/trip_data.cpp",
+    "output": "evidence/typed-trip-data/1d3a84.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-trip-data/batch.assertions",
+    "assertions_sha256": "2b552dadac0b1a9a9ae82550052dfdf73fb2a947d258fc652350259ed0c2eee8",
+    "output_sha256": "325409f3e2df4cef9137bc2de185d1357c62a416aac8b743c5f37046f178160f",
+    "json_output": "evidence/typed-trip-data/batch.json",
+    "json_sha256": "81b406833df8e62621453c921b805fbc3c263864f4027ccf9d75a95176c74899"
+  },
+  {
+    "addr": "0x1d4ba0",
+    "name": "CCanSubuarLz::DealTripInfo",
+    "symbols": [
+      "_ZN12CCanSubuarLz12DealTripInfoEPh"
+    ],
+    "dependencies": {},
+    "types": [
+      "void*",
+      "unsigned char*"
+    ],
+    "return": "void",
+    "source": "abi/trip_data.cpp",
+    "output": "evidence/typed-trip-data/1d4ba0.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-trip-data/batch.assertions",
+    "assertions_sha256": "2b552dadac0b1a9a9ae82550052dfdf73fb2a947d258fc652350259ed0c2eee8",
+    "output_sha256": "931c7b1d3b56482dba6243e02b740eab12dbefa34cfb6611b0f56f97ee1d1b8d",
+    "json_output": "evidence/typed-trip-data/batch.json",
+    "json_sha256": "81b406833df8e62621453c921b805fbc3c263864f4027ccf9d75a95176c74899"
+  },
+  {
+    "addr": "0x1d90ac",
+    "name": "CCanToyotaRdw::DealTripHistory",
+    "symbols": [
+      "_ZN13CCanToyotaRdw15DealTripHistoryEPh"
+    ],
+    "dependencies": {},
+    "types": [
+      "void*",
+      "unsigned char*"
+    ],
+    "return": "void",
+    "source": "abi/trip_data.cpp",
+    "output": "evidence/typed-trip-data/1d90ac.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-trip-data/batch.assertions",
+    "assertions_sha256": "2b552dadac0b1a9a9ae82550052dfdf73fb2a947d258fc652350259ed0c2eee8",
+    "output_sha256": "1363d33512c995d6f5df0673e1559626ef32ff3a50b09721ae0747670a007c44",
+    "json_output": "evidence/typed-trip-data/batch.json",
+    "json_sha256": "81b406833df8e62621453c921b805fbc3c263864f4027ccf9d75a95176c74899"
+  },
+  {
+    "addr": "0x1d92f6",
+    "name": "CCanToyotaRdw::DealTrip15Min",
+    "symbols": [
+      "_ZN13CCanToyotaRdw13DealTrip15MinEPh"
+    ],
+    "dependencies": {},
+    "types": [
+      "void*",
+      "unsigned char*"
+    ],
+    "return": "void",
+    "source": "abi/trip_data.cpp",
+    "output": "evidence/typed-trip-data/1d92f6.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-trip-data/batch.assertions",
+    "assertions_sha256": "2b552dadac0b1a9a9ae82550052dfdf73fb2a947d258fc652350259ed0c2eee8",
+    "output_sha256": "55e4470ed229e8b7fa7ace330c96c5f04e3051360e41d3f416e5f358e7c5750b",
+    "json_output": "evidence/typed-trip-data/batch.json",
+    "json_sha256": "81b406833df8e62621453c921b805fbc3c263864f4027ccf9d75a95176c74899"
+  },
+  {
+    "addr": "0x1dc640",
+    "name": "CCanToyotaBnr::DealTripHistory",
+    "symbols": [
+      "_ZN13CCanToyotaBnr15DealTripHistoryEPh"
+    ],
+    "dependencies": {},
+    "types": [
+      "void*",
+      "unsigned char*"
+    ],
+    "return": "void",
+    "source": "abi/trip_data.cpp",
+    "output": "evidence/typed-trip-data/1dc640.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-trip-data/batch.assertions",
+    "assertions_sha256": "2b552dadac0b1a9a9ae82550052dfdf73fb2a947d258fc652350259ed0c2eee8",
+    "output_sha256": "c09ead94ef313c8aeb3a102c4ab78811cb0fe3869efba06e80da7ed822cd140d",
+    "json_output": "evidence/typed-trip-data/batch.json",
+    "json_sha256": "81b406833df8e62621453c921b805fbc3c263864f4027ccf9d75a95176c74899"
+  },
+  {
+    "addr": "0x1dc870",
+    "name": "CCanToyotaBnr::DealTrip15Min",
+    "symbols": [
+      "_ZN13CCanToyotaBnr13DealTrip15MinEPh"
+    ],
+    "dependencies": {},
+    "types": [
+      "void*",
+      "unsigned char*"
+    ],
+    "return": "void",
+    "source": "abi/trip_data.cpp",
+    "output": "evidence/typed-trip-data/1dc870.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-trip-data/batch.assertions",
+    "assertions_sha256": "2b552dadac0b1a9a9ae82550052dfdf73fb2a947d258fc652350259ed0c2eee8",
+    "output_sha256": "9138cb1e565d84f62f7b163782aa4540cec9afd377da6c67aa38901ffeaadb39",
+    "json_output": "evidence/typed-trip-data/batch.json",
+    "json_sha256": "81b406833df8e62621453c921b805fbc3c263864f4027ccf9d75a95176c74899"
+  },
+  {
+    "addr": "0x1f17dc",
+    "name": "CCanToyotaTs::DealTripHistory",
+    "symbols": [
+      "_ZN12CCanToyotaTs15DealTripHistoryEPh"
+    ],
+    "dependencies": {},
+    "types": [
+      "void*",
+      "unsigned char*"
+    ],
+    "return": "void",
+    "source": "abi/trip_data.cpp",
+    "output": "evidence/typed-trip-data/1f17dc.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-trip-data/batch.assertions",
+    "assertions_sha256": "2b552dadac0b1a9a9ae82550052dfdf73fb2a947d258fc652350259ed0c2eee8",
+    "output_sha256": "1d2712477ae800d1e637e2c910c841d03c9db4c55af37a145ab4986499aaf5d3",
+    "json_output": "evidence/typed-trip-data/batch.json",
+    "json_sha256": "81b406833df8e62621453c921b805fbc3c263864f4027ccf9d75a95176c74899"
+  },
+  {
+    "addr": "0x1f1ace",
+    "name": "CCanToyotaTs::DealTrip15Min",
+    "symbols": [
+      "_ZN12CCanToyotaTs13DealTrip15MinEPh"
+    ],
+    "dependencies": {},
+    "types": [
+      "void*",
+      "unsigned char*"
+    ],
+    "return": "void",
+    "source": "abi/trip_data.cpp",
+    "output": "evidence/typed-trip-data/1f1ace.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-trip-data/batch.assertions",
+    "assertions_sha256": "2b552dadac0b1a9a9ae82550052dfdf73fb2a947d258fc652350259ed0c2eee8",
+    "output_sha256": "58b7cd87543433188ca26fa8ea93b7b46abe51e923caccfbb3337d4346358d15",
+    "json_output": "evidence/typed-trip-data/batch.json",
+    "json_sha256": "81b406833df8e62621453c921b805fbc3c263864f4027ccf9d75a95176c74899"
+  },
+  {
+    "addr": "0x1f76f4",
+    "name": "CCanToyotaTd::DealTripHistory",
+    "symbols": [
+      "_ZN12CCanToyotaTd15DealTripHistoryEPh"
+    ],
+    "dependencies": {},
+    "types": [
+      "void*",
+      "unsigned char*"
+    ],
+    "return": "void",
+    "source": "abi/trip_data.cpp",
+    "output": "evidence/typed-trip-data/1f76f4.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-trip-data/batch.assertions",
+    "assertions_sha256": "2b552dadac0b1a9a9ae82550052dfdf73fb2a947d258fc652350259ed0c2eee8",
+    "output_sha256": "7706cc3f5484fc6892a6db3db726ff478a295082921fd1090420e8c7cfb0acf3",
+    "json_output": "evidence/typed-trip-data/batch.json",
+    "json_sha256": "81b406833df8e62621453c921b805fbc3c263864f4027ccf9d75a95176c74899"
+  },
+  {
+    "addr": "0x1f790c",
+    "name": "CCanToyotaTd::DealTrip15Min",
+    "symbols": [
+      "_ZN12CCanToyotaTd13DealTrip15MinEPh"
+    ],
+    "dependencies": {},
+    "types": [
+      "void*",
+      "unsigned char*"
+    ],
+    "return": "void",
+    "source": "abi/trip_data.cpp",
+    "output": "evidence/typed-trip-data/1f790c.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-trip-data/batch.assertions",
+    "assertions_sha256": "2b552dadac0b1a9a9ae82550052dfdf73fb2a947d258fc652350259ed0c2eee8",
+    "output_sha256": "7beb700852935a43828845cdea9bdb8f78c0e6415d29ccaa90cca26ee515a073",
+    "json_output": "evidence/typed-trip-data/batch.json",
+    "json_sha256": "81b406833df8e62621453c921b805fbc3c263864f4027ccf9d75a95176c74899"
+  }
+]

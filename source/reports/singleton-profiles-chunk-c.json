@@ -1,0 +1,16 @@
+[
+  {"addr":"0x181460","name":"CCanTrumpchiWc::ChargSet","symbols":["_ZN14CCanTrumpchiWc8ChargSetEhhhhhh"],"types":["void*","unsigned char","unsigned char","unsigned char","unsigned char","unsigned char","unsigned char"],"return":"void","source":"abi/singleton_profiles_chunk_c.cpp"},
+  {"addr":"0x18601e","name":"CCanCrownWc::CdSet","symbols":["_ZN11CCanCrownWc5CdSetEhh"],"types":["void*","unsigned char","unsigned char"],"return":"void","source":"abi/singleton_profiles_chunk_c.cpp"},
+  {"addr":"0x15439c","name":"CCanAccordXbs::RadioCtrl","symbols":["_ZN13CCanAccordXbs9RadioCtrlEhh"],"types":["void*","unsigned char","unsigned char"],"return":"void","source":"abi/singleton_profiles_chunk_c.cpp"},
+  {"addr":"0x16678c","name":"CCanTouaregWc::SetCarTime","symbols":["_ZN13CCanTouaregWc10SetCarTimeER8GolfTime"],"types":["void*","void*"],"return":"void","source":"abi/singleton_profiles_chunk_c.cpp"},
+  {"addr":"0x17d338","name":"CCanHondaWc::SendMediaTime","symbols":["_ZN11CCanHondaWc13SendMediaTimeEv"],"types":["void*"],"return":"void","source":"abi/singleton_profiles_chunk_c.cpp"},
+  {"addr":"0x13c6ea","name":"CCan_Jiangling::HandleCanCmd","symbols":["_ZN14CCan_Jiangling12HandleCanCmdEPh"],"types":["void*","unsigned char*"],"return":"void","source":"abi/singleton_profiles_chunk_c.cpp"},
+  {"addr":"0x140024","name":"CCanSLOutLander::SendTimer","symbols":["_ZN15CCanSLOutLander9SendTimerEv"],"types":["void*"],"return":"void","source":"abi/singleton_profiles_chunk_c.cpp"},
+  {"addr":"0x1463a0","name":"CCanMZD3_Cx4::DealObdBaseInfo1","symbols":["_ZN12CCanMZD3_Cx416DealObdBaseInfo1EPh"],"types":["void*","unsigned char*"],"return":"void","source":"abi/singleton_profiles_chunk_c.cpp"},
+  {"addr":"0x1bf470","name":"CCanT3Fl::SendTimeInfo","symbols":["_ZN8CCanT3Fl12SendTimeInfoEv"],"types":["void*"],"return":"void","source":"abi/singleton_profiles_chunk_c.cpp"},
+  {"addr":"0x199eb0","name":"CCanBydS_Od::DealCmd","symbols":["_ZN11CCanBydS_Od7DealCmdEh"],"types":["void*","unsigned char"],"return":"void","source":"abi/singleton_profiles_chunk_c.cpp"},
+  {"addr":"0x1c2184","name":"CCanMitSubishiOutLanderWc::TimeSet","symbols":["_ZN25CCanMitSubishiOutLanderWc7TimeSetEv"],"types":["void*"],"return":"void","source":"abi/singleton_profiles_chunk_c.cpp"},
+  {"addr":"0x1ca7ec","name":"CCanNeZaFl::DealTimeInfo","symbols":["_ZN10CCanNeZaFl12DealTimeInfoEPh"],"types":["void*","unsigned char*"],"return":"void","source":"abi/singleton_profiles_chunk_c.cpp"},
+  {"addr":"0x1f4aa0","name":"CCan_NewGoNow_Fl::DealTimeInfo","symbols":["_ZN16CCan_NewGoNow_Fl12DealTimeInfoEPh"],"types":["void*","unsigned char*"],"return":"void","source":"abi/singleton_profiles_chunk_c.cpp"},
+  {"addr":"0x12fe14","name":"CCanRoewe950::dealCarSet","symbols":["_ZN12CCanRoewe95010dealCarSetEPh"],"types":["void*","unsigned char*"],"return":"void","source":"abi/singleton_profiles_chunk_c.cpp"}
+]

@@ -1,0 +1,71 @@
+{
+  "libcan59.so": {
+    "bytes": 2466652,
+    "sha256": "2b2b7f57833299ce909706a4e23549bcfe0f1d106ef3204243a0fc4098e45a84",
+    "needed": [
+      "libts59xhw.so",
+      "liblog.so",
+      "libstdc++.so",
+      "libm.so",
+      "libc.so",
+      "libdl.so"
+    ],
+    "dynsym": 13442,
+    "exported_function_symbols": 12950,
+    "unique_exported_function_addresses": 12067
+  },
+  "libpymatch.so": {
+    "bytes": 132240,
+    "sha256": "4f167e8e7ad48824e7463c5bb27418777e6ed19a6e04b2effd3c60df83916052",
+    "needed": [
+      "liblog.so",
+      "libstdc++.so",
+      "libm.so",
+      "libc.so",
+      "libdl.so"
+    ],
+    "dynsym": 84,
+    "exported_function_symbols": 64,
+    "unique_exported_function_addresses": 58
+  },
+  "libts59xhw.so": {
+    "bytes": 320656,
+    "sha256": "2c58eef4d5acf216a4550a13dec5f236d61db53b35c01292ddf5024bb1da1fc8",
+    "needed": [
+      "liblog.so",
+      "libstdc++.so",
+      "libc.so",
+      "libm.so",
+      "libdl.so"
+    ],
+    "dynsym": 1240,
+    "exported_function_symbols": 1078,
+    "unique_exported_function_addresses": 1053
+  },
+  "libts70xicfg.so": {
+    "bytes": 13448,
+    "sha256": "95d655fa35eb51bfaedbd7db0e1a290fa800c3c97361a059a1f87d384d624874",
+    "needed": [
+      "liblog.so",
+      "libstdc++.so",
+      "libm.so",
+      "libc.so",
+      "libdl.so"
+    ],
+    "dynsym": 73,
+    "exported_function_symbols": 45,
+    "unique_exported_function_addresses": 39
+  },
+  "jni": {
+    "table_vma": "0x253004",
+    "entries": 2091,
+    "unique_signatures": 2091,
+    "smali_file": "/home/fsavoure/Documents/BMW/og_sources/smali_classes2/com/lgb/canmodule/CanJni.smali",
+    "smali_count": 2091,
+    "only_binary": [],
+    "only_smali": []
+  },
+  "classes": 438,
+  "vtables": 430,
+  "vtable_slots": 9036
+}

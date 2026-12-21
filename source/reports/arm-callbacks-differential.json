@@ -1,0 +1,23 @@
+{
+  "functions": 6,
+  "trials_per_function": 288,
+  "comparisons": 1728,
+  "returncode": 0,
+  "stdout": "PASS: callbacks, key translation, UTF-16 metadata, dependency order and returns match original ARM\n",
+  "stderr": "",
+  "scope": "All six startup callbacks versus original ARM with identical UI-handler and mode-switch doubles. 144 input cases and two direction settings; covers all key mapping cases, null/non-null metadata, UTF-16 write buffers, call order/names/arguments and r0 return. Does not invoke Java or physical hardware.",
+  "source_sha256": {
+    "../libcan59.so": "2b2b7f57833299ce909706a4e23549bcfe0f1d106ef3204243a0fc4098e45a84",
+    "../reverse-engineering/recovered/index.json": "7852b78f9e76af7d9d7b2dcdf6b82eb92a8d782e9da8106342f30c7caeda02ac",
+    "../reverse-engineering/scripts/inventory.py": "3e0d6f0f5af8b921d15ee902aed0e13ceb7c4ff3965ee3f6407729552b6c0240",
+    "abi/callbacks.cpp": "dded0527900097a1d568b3cfba2e0f709e7bd149e4a1707c387648179bbd70c8",
+    "abi/key_translation.cpp": "d08e8b05604f69f743e098e3b5e3fbfa04876332d0e0831fd88a3dce05f6e263",
+    "include/can59/abi/CJNIUIHandler.hpp": "680fbdfe5cb3ddb3e54276cc37603424f00079b75b0b32ce7b0c7d0dc6e06ba2",
+    "include/can59/abi/Callbacks.hpp": "9273d64331f143dccbe716ee8949ef1684ce685ebadad9872038c11ee50185e6",
+    "reports/callbacks.json": "420144fb65c89363c93bd9b8d218ef749feada69630ee5ea5a48880bd8ba3cda",
+    "tests/support/legacy_symbols.hpp": "122fbb4a0acb8908e20ddf59b02134c6052b84bb9962091f1faf5e5e34926f76",
+    "tools/test_callbacks_arm.py": "e5da2e0dbfe48f9452f7b24f12baa413de496ee56fe73a4097c22196561a7ef2",
+    "tools/test_provenance.py": "a3f50e9681685ddcbec00b70afe27d0838b5a59346caf37f287c621e5e9a9ebb",
+    "tools/toolchain.py": "ea525fa4ab4b06c3fc3c2c41c3f3ca70de20e403104288cc658a43c309c50120"
+  }
+}

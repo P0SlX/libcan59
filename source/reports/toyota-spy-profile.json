@@ -1,0 +1,58 @@
+[
+  {
+    "addr": "0x15a728",
+    "name": "CCanToyotaSpy::SendConfigData",
+    "symbols": [
+      "_ZN13CCanToyotaSpy14SendConfigDataEv"
+    ],
+    "dependencies": {
+      "_Z13Can_IsCamModev": {
+        "addr": "0xc8be0",
+        "name": "Can_IsCamMode()",
+        "symbol": "_Z13Can_IsCamModev",
+        "types": [],
+        "return": "unsigned int",
+        "member": false,
+        "inferred_kuna_return": "unsigned int"
+      },
+      "_Z16Can_IsAvmCamModev": {
+        "addr": "0xc8bf8",
+        "name": "Can_IsAvmCamMode()",
+        "symbol": "_Z16Can_IsAvmCamModev",
+        "types": [],
+        "return": "unsigned int",
+        "member": false,
+        "inferred_kuna_return": "unsigned int"
+      },
+      "_Z18Can_SendConfigDataPhi": {
+        "addr": "0xc8c30",
+        "name": "Can_SendConfigData(unsigned char*, int)",
+        "symbol": "_Z18Can_SendConfigDataPhi",
+        "types": [
+          "unsigned char*",
+          "int"
+        ],
+        "return": "void",
+        "member": false,
+        "inferred_kuna_return": "void"
+      }
+    },
+    "types": [
+      "void*"
+    ],
+    "return": "void",
+    "source": "abi/toyota_spy_profile.cpp",
+    "output": "evidence/typed-toyota-spy-profile/15a728.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-toyota-spy-profile/batch.assertions",
+    "assertions_sha256": "88046ca07e9738664c873bb6acba3c2bd08a154e728fec282ddb250049d382ec",
+    "output_sha256": "29e73e2845d35512f0e5d7c8b4081c35380c5cf1a17e041e52a33341cd5653da",
+    "json_output": "evidence/typed-toyota-spy-profile/batch.json",
+    "json_sha256": "935afe8e7ac2bf1abc49f09f91873aec54d99ffe783610a50d31eab430aa03f4",
+    "evidence": "evidence/toyota-spy-profile.asm",
+    "assembly_corrections": [
+      "Preserve ARM widths, argument narrowing, ordered packet stores/reloads, exact timing and signed counters. Restore SendConfigData log fourth argument from r3=currentpage. Configuration payload contains20initializedbytes."
+    ]
+  }
+]

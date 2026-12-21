@@ -1,0 +1,22 @@
+{
+  "functions": 11,
+  "byte_inputs": 256,
+  "object_contexts": 16,
+  "comparisons": 45056,
+  "returncode": 0,
+  "stdout": "PASS: every byte input matches original BCD behavior; object memory unchanged across 16 contexts\n",
+  "stderr": "",
+  "source_sha256": {
+    "../libcan59.so": "2b2b7f57833299ce909706a4e23549bcfe0f1d106ef3204243a0fc4098e45a84",
+    "../reverse-engineering/recovered/index.json": "7852b78f9e76af7d9d7b2dcdf6b82eb92a8d782e9da8106342f30c7caeda02ac",
+    "../reverse-engineering/scripts/inventory.py": "3e0d6f0f5af8b921d15ee902aed0e13ceb7c4ff3965ee3f6407729552b6c0240",
+    "abi/bcd_converters.cpp": "903fce894d84247a35f5cc0e1ce45ba8afc465e2ebe398f6b0b3f21b54890b79",
+    "include/can59/abi/BcdConverters.hpp": "aa6863aee31268239817a9e78ba2492649e485bb5528341dacb93d7347b9c602",
+    "reports/bcd-converters.json": "2cf59711c2303bee12e35d3e0386274edee933f0af31cfe79a3bdcf809051b31",
+    "tests/support/legacy_symbols.hpp": "122fbb4a0acb8908e20ddf59b02134c6052b84bb9962091f1faf5e5e34926f76",
+    "tools/test_bcd_converters_arm.py": "f8cf08fe01158099b6d2d1471a39068824452bde28b8f9d1f3306166275fb2c6",
+    "tools/test_provenance.py": "a3f50e9681685ddcbec00b70afe27d0838b5a59346caf37f287c621e5e9a9ebb",
+    "tools/toolchain.py": "ea525fa4ab4b06c3fc3c2c41c3f3ca70de20e403104288cc658a43c309c50120"
+  },
+  "scope": "Exhaustive unsigned-byte parameter domain for all eleven BCD conversions. All return-register bits and unchanged object memory compared in sixteen object/address contexts. Nine methods treat each invalid digit as zero; Kadjar and TeanaOld reject the full byte with 255. Raw R1 values outside the unsigned-char ABI are not part of this source interface."
+}

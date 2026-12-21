@@ -1,0 +1,26 @@
+[
+  {
+    "addr": "0x25bc6c",
+    "type": "uint32_t",
+    "size": 4,
+    "initial": 0,
+    "symbol": "sourceCache_25bc6c",
+    "external": false
+  },
+  {
+    "addr": "0x25bf4c",
+    "type": "uint32_t",
+    "size": 4,
+    "initial": 0,
+    "symbol": "sourceCache_25bf4c",
+    "external": false
+  },
+  {
+    "addr": "0x25bff8",
+    "type": "uint32_t",
+    "size": 4,
+    "initial": 0,
+    "symbol": "sourceCache_25bff8",
+    "external": false
+  }
+]

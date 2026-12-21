@@ -1,0 +1,27 @@
+{
+  "functions": 121,
+  "trials_per_function": 65536,
+  "comparisons": 7929856,
+  "runtime_sleep_comparisons": 112,
+  "recording_dependencies": 14,
+  "reference_call_sites": 328,
+  "returncode": 0,
+  "stdout": "PASS: time/date senders, full objects, transmitted bytes, retained pointers and ordered dependencies match original ARM\n",
+  "stderr": "",
+  "scope": "Offline ARM comparison of time/date senders with full object/guard and global-cache comparisons, ordered calls, all transmitted bytes, defined returns and actual runtime Sleep. Four successive calls include unchanged clock and advancing clock. SYSTEMTIME spans year boundaries, months, weekdays, days, hours/minutes/seconds and independent milliseconds. Both clock formats, timer wraparound, varied subtype and input-byte arguments are exercised. Remaining dependencies are recording doubles; no hardware access.",
+  "source_sha256": {
+    "../libcan59.so": "2b2b7f57833299ce909706a4e23549bcfe0f1d106ef3204243a0fc4098e45a84",
+    "../reverse-engineering/recovered/index.json": "7852b78f9e76af7d9d7b2dcdf6b82eb92a8d782e9da8106342f30c7caeda02ac",
+    "../reverse-engineering/scripts/inventory.py": "3e0d6f0f5af8b921d15ee902aed0e13ceb7c4ff3965ee3f6407729552b6c0240",
+    "abi/runtime_sleep.cpp": "5b034c77ef28f323f02df1ae42641855f780d03c197f22bffe51b647f34d682b",
+    "abi/time_senders.cpp": "8f132170dfcfba3ca1a4a9702d8744282a26c02986a900a71f4f1875eba521df",
+    "include/can59/abi/Runtime.hpp": "719a0450b0e628272a36245d42b4b7172c44432c88837d0c9594e49dff26ac1f",
+    "include/can59/abi/TimeSenders.hpp": "3db0dfcf808810ac4d81eb51fd5a6ddcadcae6f28162dd702d90cb81c166918b",
+    "reports/time-senders-dependencies.json": "9890ae8c20325bdab5a5b2eff0f924eeaa619151f95b8ba02a40c4eea1aadb81",
+    "reports/time-senders.json": "59c55d2978c6527348ddde90f0c7ef694aebd826022c45c602c4cf698dd87bfb",
+    "tests/support/legacy_symbols.hpp": "122fbb4a0acb8908e20ddf59b02134c6052b84bb9962091f1faf5e5e34926f76",
+    "tools/test_provenance.py": "a3f50e9681685ddcbec00b70afe27d0838b5a59346caf37f287c621e5e9a9ebb",
+    "tools/test_time_senders_arm.py": "9f89e06efa567d063cab6ce38b333ccbaf1daf1fe86a1f14f89b3def9ce042c4",
+    "tools/toolchain.py": "ea525fa4ab4b06c3fc3c2c41c3f3ca70de20e403104288cc658a43c309c50120"
+  }
+}

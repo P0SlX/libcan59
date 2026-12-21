@@ -1,0 +1,59 @@
+{
+  "validation_command": "python3 tools/validate.py --reuse-valid-evidence",
+  "validation_suite": {
+    "ok": true,
+    "checks": 223,
+    "failed": 0,
+    "verified_existing": 215,
+    "executed_fresh": 8,
+    "arm_build": "pass",
+    "host_build": "pass",
+    "host_tests": "pass",
+    "link_coverage": "pass",
+    "native_abi": "pass",
+    "vtables": "pass",
+    "source_status": "pass"
+  },
+  "inventory": {
+    "application_functions": 12027,
+    "reconstructed_exports": 12027,
+    "pending": 0,
+    "exports_with_valid_proof": 12027,
+    "differentially_verified_functions": 11998,
+    "structurally_verified_jni_class_functions": 29,
+    "exports_without_function_level_proof": 0,
+    "all_reconstructed_functions_have_valid_proof": true
+  },
+  "native_completion": {
+    "exports": 56,
+    "comparisons": 925568,
+    "batches": {
+      "A": {"exports": 21, "comparisons": 2688, "result": "pass"},
+      "B": {"exports": 21, "comparisons": 5376, "result": "pass"},
+      "C": {"exports": 14, "comparisons": 917504, "result": "pass"}
+    },
+    "deleting_destructor": {
+      "address": "0xc4656",
+      "symbol": "_ZN4CCanD0Ev",
+      "result": "pass",
+      "source": "abi/native_can_destructor.cpp"
+    }
+  },
+  "manifest_aggregate_provenance": {
+    "aggregate_files_checked": 167,
+    "functions_covered": 11924,
+    "valid": 167,
+    "stale": 0,
+    "missing": 0
+  },
+  "singleton_chunks": {
+    "manifests": 21,
+    "functions": 418,
+    "comparisons": 82182144,
+    "stale": [],
+    "missing": []
+  },
+  "stale_evidence": [],
+  "missing_function_level_proof": [],
+  "conclusion": "The complete validation suite passes. All 12,027 reconstructed application functions have current function-level evidence: 11,998 direct differential proofs and 29 structural JNI class proofs."
+}

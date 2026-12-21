@@ -1,0 +1,33 @@
+{
+  "functions": 2,
+  "trials_per_function": 65536,
+  "start_case": 0,
+  "debug_address": null,
+  "repeats": 8,
+  "comparisons": 1048576,
+  "returncode": 0,
+  "stdout": "PASS: Old Fiesta text pointer/count contract and host-status three-send limit match original ARM\n",
+  "stderr": "",
+  "source_sha256": {
+    "../libcan59.so": "2b2b7f57833299ce909706a4e23549bcfe0f1d106ef3204243a0fc4098e45a84",
+    "../reverse-engineering/recovered/index.json": "7852b78f9e76af7d9d7b2dcdf6b82eb92a8d782e9da8106342f30c7caeda02ac",
+    "../reverse-engineering/scripts/inventory.py": "3e0d6f0f5af8b921d15ee902aed0e13ceb7c4ff3965ee3f6407729552b6c0240",
+    "abi/jni_getters.cpp": "6e134e1f0cde98d0fa1bc9f7d367a5caafe1bd2acb210ce406d4c28bffc5a8c6",
+    "abi/old_fiesta_remaining.cpp": "fcd74d6b132f6de224bd381d1291b2e86560fbe24e5fa043b059124d705e9bce",
+    "abi/startup.cpp": "1284cf0ebadb99a1d22e6a639fa2bd4d45def1aa74c2c1625ba460d0afe6040e",
+    "include/can59/abi/CJNIHandler.hpp": "5c9b6bb321f2d66baffd604324d84762da9e855e93782413e56639defcded60a",
+    "include/can59/abi/JniGetters.hpp": "d81b0f2ba63013e3c6622797d73fe091b9dd74b6717e8d16e1d1f0f3daf8ffec",
+    "include/can59/abi/JniMethods.hpp": "42386520b6988c5110c9860fd6a3d1c7473f1437de06e022187a23c3f6dd358f",
+    "include/can59/abi/MediaBridge.hpp": "24f9a2f5b43a84d9626ee2aeb2807d92ed6b8119832dda477e0f97ce75fc86a6",
+    "include/can59/abi/OldFiestaRemaining.hpp": "6fded72d77a031b2f66137ad38ff0769b9b390801d893f14d637b19bc2282825",
+    "include/can59/abi/UIBridge.hpp": "febdb60ff7ff74d1f37eec31ba2f9756353a02c277707276378200ed7703329b",
+    "reports/factory.json": "b763fe0802d2842bb6da0242eb9a3c5c74592360bed5a9edebcffdd6c749f7f0",
+    "reports/old-fiesta-remaining.json": "58aaaaa1a98e808b506b769daadabe72c73ffac60d951e9352308f9d09c1ff80",
+    "tests/support/legacy_symbols.hpp": "122fbb4a0acb8908e20ddf59b02134c6052b84bb9962091f1faf5e5e34926f76",
+    "tools/test_old_fiesta_remaining_arm.py": "e682d1cf61c88eaa91927c7a9cdb5f6313304328a166c326c1de350129078f27",
+    "tools/test_provenance.py": "a3f50e9681685ddcbec00b70afe27d0838b5a59346caf37f287c621e5e9a9ebb",
+    "tools/toolchain.py": "ea525fa4ab4b06c3fc3c2c41c3f3ca70de20e403104288cc658a43c309c50120"
+  },
+  "executed_test": "tools/test_old_fiesta_remaining_arm.py",
+  "scope": "OldFiestaGetText and SendHostSta. Factory53/allocation4012, cache0x25af14. Signed inclusive text index bounds, initialized28-slot pointer storage, null strings, NUL-terminated byte strings up to63bytes, capacity32 with independent count, InitDataClass results ignored, captured pointer retained across cache/table swaps and string changes before strlen. Host-state int edges, UI-mode short circuit, disc state, all previous-status/retry bytes, three-send limit over eight repeated calls, status reset, callback changes and vtable reloads, full object/cache/output traces. All buffers initialized and bounded; no files or hardware."
+}

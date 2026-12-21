@@ -1,0 +1,29 @@
+{
+  "functions": 2,
+  "trials_per_function": 16384,
+  "start_case": 0,
+  "debug_address": null,
+  "repeats": 3,
+  "comparisons": 98304,
+  "returncode": 0,
+  "stdout": "PASS: complete Toyota Rzc JNI signatures, fields, arrays, return values, cache priorities/reloads and update clears match original ARM\n",
+  "stderr": "",
+  "source_sha256": {
+    "../libcan59.so": "2b2b7f57833299ce909706a4e23549bcfe0f1d106ef3204243a0fc4098e45a84",
+    "../reverse-engineering/recovered/index.json": "7852b78f9e76af7d9d7b2dcdf6b82eb92a8d782e9da8106342f30c7caeda02ac",
+    "../reverse-engineering/scripts/inventory.py": "3e0d6f0f5af8b921d15ee902aed0e13ceb7c4ff3965ee3f6407729552b6c0240",
+    "abi/jni_getters.cpp": "6e134e1f0cde98d0fa1bc9f7d367a5caafe1bd2acb210ce406d4c28bffc5a8c6",
+    "abi/toyota_rzc_getters.cpp": "e1a3a7414b2324446ebd5feae977c8f9389e4b5df37f8d7b43ccdc9f70ba4967",
+    "include/can59/abi/CJNIHandler.hpp": "5c9b6bb321f2d66baffd604324d84762da9e855e93782413e56639defcded60a",
+    "include/can59/abi/JniGetters.hpp": "d81b0f2ba63013e3c6622797d73fe091b9dd74b6717e8d16e1d1f0f3daf8ffec",
+    "include/can59/abi/Runtime.hpp": "719a0450b0e628272a36245d42b4b7172c44432c88837d0c9594e49dff26ac1f",
+    "include/can59/abi/ToyotaRzcGetters.hpp": "9ce1bddb7442950cc26485c7216915d041f05f5f7749f536b7c3751f6cfd6db5",
+    "reports/toyota-rzc-getters.json": "d4d7e73f6d57b7012d40729f2eb303f94df83db85f475c4ca06e2867f59b9462",
+    "tests/support/legacy_symbols.hpp": "122fbb4a0acb8908e20ddf59b02134c6052b84bb9962091f1faf5e5e34926f76",
+    "tools/test_provenance.py": "a3f50e9681685ddcbec00b70afe27d0838b5a59346caf37f287c621e5e9a9ebb",
+    "tools/test_toyota_rzc_getters_arm.py": "5fb1dfb849dcbd4b1b539a0b049c8548f1f2e09e4b926aa1bf1260cb3ccb2583",
+    "tools/toolchain.py": "ea525fa4ab4b06c3fc3c2c41c3f3ca70de20e403104288cc658a43c309c50120"
+  },
+  "executed_test": "tools/test_toyota_rzc_getters_arm.py",
+  "scope": "Two shared Toyota Rzc byte-record getters. Xdp cache priority25afe4 then25b2c8 then25b394 with offsets116c/10fc; Set3 priority25afe4 then25b290 with offsets1173/1174. Every cache presence combination, unsigned byte fields, captured record pointer, ignored initialization return, ordered callbacks and update clears. Bounded initialized state banks, no hardware."
+}

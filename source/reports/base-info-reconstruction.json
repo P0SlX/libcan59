@@ -1,0 +1,42 @@
+{
+  "functions": 105,
+  "source": "abi/base_info.cpp",
+  "header": "include/can59/abi/BaseInfo.hpp",
+  "original_abi": "Android ARM32 Thumb; void method with this pointer and mutable unsigned-char packet pointer.",
+  "globals": {
+    "count": 87,
+    "bytes": 330,
+    "uint32": 81,
+    "uint8": 6,
+    "evidence": "base-info-global-widths.json",
+    "references": 178
+  },
+  "tables": {
+    "count": 52,
+    "element_type": "int32_t",
+    "evidence": "base-info-tables.json"
+  },
+  "recovery_corrections": [
+    {
+      "functions": [
+        "0x147be0",
+        "0x171314",
+        "0x16a298"
+      ],
+      "change": "Restore omitted fourth log argument: temperature word self+0x458 remains in R3 before the logging veneer.",
+      "instructions": [
+        "0x147c6a",
+        "0x147c74",
+        "0x171352",
+        "0x171360",
+        "0x16a380",
+        "0x16a38a"
+      ]
+    },
+    {
+      "change": "Use explicit int8_t for recovered signed-byte comparisons and -1 for signed 0xff constants; ARM plain char is unsigned. Original LDRSB reads occur at 17c290,18de52,190e1c,19cace."
+    }
+  ],
+  "packet_accesses": "base-info-packets.json",
+  "scope": "All exact DealBaseInfo methods. Tables and caches have source storage; no reference ELF dependency in production. Differential comparisons and combined validation tracked separately; completion of this family does not establish full-library equivalence."
+}

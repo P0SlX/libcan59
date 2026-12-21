@@ -1,0 +1,793 @@
+{
+  "schema_version": 1,
+  "source_binary": "../libcan59.so",
+  "classification_scope": "Pending PLT imports, compiler-generated init/fini and JNI wrappers, and embedded ARM division/unwind runtime. Application routines and 0xc8014 are excluded.",
+  "provider_checks": {
+    "original_dynamic_dependencies": [
+      "libts59xhw.so",
+      "liblog.so",
+      "libstdc++.so",
+      "libm.so",
+      "libc.so",
+      "libdl.so"
+    ],
+    "hardware_interface": {
+      "provider": "../libts59xhw.so",
+      "expected_symbols": [
+        "c_GetCarLang",
+        "c_IIc_1_SendOneByte",
+        "c_MetaZoneFlush",
+        "c_SendCan360Msg",
+        "c_SendCanMsg",
+        "c_SendCanMsgConfig",
+        "c_SendClock",
+        "c_SendDisp",
+        "c_SetCarLang"
+      ],
+      "matched_symbols": [
+        "c_GetCarLang",
+        "c_IIc_1_SendOneByte",
+        "c_MetaZoneFlush",
+        "c_SendCan360Msg",
+        "c_SendCanMsg",
+        "c_SendCanMsgConfig",
+        "c_SendClock",
+        "c_SendDisp",
+        "c_SetCarLang"
+      ],
+      "declarations": [
+        "abi/runtime.cpp",
+        "abi/navigation_bridge.cpp",
+        "abi/media_bridge.cpp",
+        "abi/common_bridge.cpp"
+      ],
+      "link_evidence": "CMakeLists.txt target can59_bmw_core links ../libts59xhw.so"
+    },
+    "android_ndk": {
+      "version": "27.1.12297006",
+      "target": "armv7a-linux-androideabi21",
+      "libc_and_log": "NDK sysroot linker scripts available for libc.so and liblog.so",
+      "division": "clang++ --print-libgcc-file-name resolves libclang_rt.builtins-arm-android.a; llvm-nm confirms __aeabi_idiv, __aeabi_uidiv, __aeabi_idivmod, __aeabi_uidivmod and __aeabi_idiv0",
+      "unwind": "NDK ARM libunwind.a exports _Unwind, __aeabi_unwind_cpp_pr* and __gnu_unwind_frame interfaces",
+      "cxx_abi": "NDK libc++_shared.so exports operator new/delete, __cxa_pure_virtual and __cxa_begin_cleanup"
+    },
+    "compiler_generated_arrays": {
+      "init_array": [
+        "0xc7fe5",
+        "0x11bac1",
+        "0x12f961"
+      ],
+      "fini_array": [
+        "0xc43e4"
+      ],
+      "evidence": "Values read directly from ELF .init_array/.fini_array and confirmed by disassembly."
+    },
+    "link_validation": {
+      "command": "cmake --build build-arm --target can59_bmw_core -j4",
+      "result": "pass",
+      "link_policy": "Target links ../libts59xhw.so and log with -Wl,--no-undefined; NDK clang++ supplies bionic, C++ ABI, compiler-rt and unwind support."
+    }
+  },
+  "summary": {
+    "functions": 102,
+    "external_dependency": 35,
+    "toolchain_runtime": 67,
+    "application_functions_included": 0
+  },
+  "functions": [
+    {
+      "addr": "0xc41b4",
+      "name": "__cxa_atexit",
+      "category": "toolchain_runtime",
+      "provider": "Android NDK compiler runtime (bionic/libc++, libc++abi, libunwind)",
+      "evidence": "The address is an ARM PLT import with an undefined dynamic symbol. It is a C++ ABI, stack-protector, allocation, atexit, or unwind service supplied by the NDK compiler/linker runtime rather than application source."
+    },
+    {
+      "addr": "0xc41c0",
+      "name": "__cxa_finalize",
+      "category": "toolchain_runtime",
+      "provider": "Android NDK compiler runtime (bionic/libc++, libc++abi, libunwind)",
+      "evidence": "The address is an ARM PLT import with an undefined dynamic symbol. It is a C++ ABI, stack-protector, allocation, atexit, or unwind service supplied by the NDK compiler/linker runtime rather than application source."
+    },
+    {
+      "addr": "0xc41cc",
+      "name": "__android_log_print",
+      "category": "external_dependency",
+      "provider": "Android NDK liblog.so",
+      "evidence": "The address is an ARM PLT import with an undefined dynamic symbol; original DT_NEEDED contains liblog.so and CMake links log for targets that use Android logging."
+    },
+    {
+      "addr": "0xc41d8",
+      "name": "__stack_chk_fail",
+      "category": "toolchain_runtime",
+      "provider": "Android NDK compiler runtime (bionic/libc++, libc++abi, libunwind)",
+      "evidence": "The address is an ARM PLT import with an undefined dynamic symbol. It is a C++ ABI, stack-protector, allocation, atexit, or unwind service supplied by the NDK compiler/linker runtime rather than application source."
+    },
+    {
+      "addr": "0xc41e4",
+      "name": "operator delete",
+      "category": "toolchain_runtime",
+      "provider": "Android NDK compiler runtime (bionic/libc++, libc++abi, libunwind)",
+      "evidence": "The address is an ARM PLT import with an undefined dynamic symbol. It is a C++ ABI, stack-protector, allocation, atexit, or unwind service supplied by the NDK compiler/linker runtime rather than application source."
+    },
+    {
+      "addr": "0xc41f0",
+      "name": "memcpy",
+      "category": "external_dependency",
+      "provider": "Android bionic libc.so (NDK sysroot)",
+      "evidence": "The address is an ARM PLT import with an undefined dynamic symbol; original DT_NEEDED contains libc.so and the NDK clang++ driver links bionic libc implicitly."
+    },
+    {
+      "addr": "0xc41fc",
+      "name": "memset",
+      "category": "external_dependency",
+      "provider": "Android bionic libc.so (NDK sysroot)",
+      "evidence": "The address is an ARM PLT import with an undefined dynamic symbol; original DT_NEEDED contains libc.so and the NDK clang++ driver links bionic libc implicitly."
+    },
+    {
+      "addr": "0xc4208",
+      "name": "strcpy",
+      "category": "external_dependency",
+      "provider": "Android bionic libc.so (NDK sysroot)",
+      "evidence": "The address is an ARM PLT import with an undefined dynamic symbol; original DT_NEEDED contains libc.so and the NDK clang++ driver links bionic libc implicitly."
+    },
+    {
+      "addr": "0xc4214",
+      "name": "sprintf",
+      "category": "external_dependency",
+      "provider": "Android bionic libc.so (NDK sysroot)",
+      "evidence": "The address is an ARM PLT import with an undefined dynamic symbol; original DT_NEEDED contains libc.so and the NDK clang++ driver links bionic libc implicitly."
+    },
+    {
+      "addr": "0xc4220",
+      "name": "strcat",
+      "category": "external_dependency",
+      "provider": "Android bionic libc.so (NDK sysroot)",
+      "evidence": "The address is an ARM PLT import with an undefined dynamic symbol; original DT_NEEDED contains libc.so and the NDK clang++ driver links bionic libc implicitly."
+    },
+    {
+      "addr": "0xc422c",
+      "name": "operator new",
+      "category": "toolchain_runtime",
+      "provider": "Android NDK compiler runtime (bionic/libc++, libc++abi, libunwind)",
+      "evidence": "The address is an ARM PLT import with an undefined dynamic symbol. It is a C++ ABI, stack-protector, allocation, atexit, or unwind service supplied by the NDK compiler/linker runtime rather than application source."
+    },
+    {
+      "addr": "0xc4238",
+      "name": "__aeabi_atexit",
+      "category": "toolchain_runtime",
+      "provider": "Android NDK compiler runtime (bionic/libc++, libc++abi, libunwind)",
+      "evidence": "The address is an ARM PLT import with an undefined dynamic symbol. It is a C++ ABI, stack-protector, allocation, atexit, or unwind service supplied by the NDK compiler/linker runtime rather than application source."
+    },
+    {
+      "addr": "0xc4244",
+      "name": "__cxa_pure_virtual",
+      "category": "toolchain_runtime",
+      "provider": "Android NDK compiler runtime (bionic/libc++, libc++abi, libunwind)",
+      "evidence": "The address is an ARM PLT import with an undefined dynamic symbol. It is a C++ ABI, stack-protector, allocation, atexit, or unwind service supplied by the NDK compiler/linker runtime rather than application source."
+    },
+    {
+      "addr": "0xc4250",
+      "name": "clock_gettime",
+      "category": "external_dependency",
+      "provider": "Android bionic libc.so (NDK sysroot)",
+      "evidence": "The address is an ARM PLT import with an undefined dynamic symbol; original DT_NEEDED contains libc.so and the NDK clang++ driver links bionic libc implicitly."
+    },
+    {
+      "addr": "0xc425c",
+      "name": "time",
+      "category": "external_dependency",
+      "provider": "Android bionic libc.so (NDK sysroot)",
+      "evidence": "The address is an ARM PLT import with an undefined dynamic symbol; original DT_NEEDED contains libc.so and the NDK clang++ driver links bionic libc implicitly."
+    },
+    {
+      "addr": "0xc4268",
+      "name": "localtime",
+      "category": "external_dependency",
+      "provider": "Android bionic libc.so (NDK sysroot)",
+      "evidence": "The address is an ARM PLT import with an undefined dynamic symbol; original DT_NEEDED contains libc.so and the NDK clang++ driver links bionic libc implicitly."
+    },
+    {
+      "addr": "0xc4274",
+      "name": "c_SendCanMsg",
+      "category": "external_dependency",
+      "provider": "libts59xhw.so hardware integration ABI",
+      "evidence": "The address is an ARM PLT import with an undefined dynamic symbol; all nine c_* symbols are exported by ../libts59xhw.so, declared by the reconstructed ABI sources, and the Android aggregate target links ../libts59xhw.so."
+    },
+    {
+      "addr": "0xc4280",
+      "name": "c_SendDisp",
+      "category": "external_dependency",
+      "provider": "libts59xhw.so hardware integration ABI",
+      "evidence": "The address is an ARM PLT import with an undefined dynamic symbol; all nine c_* symbols are exported by ../libts59xhw.so, declared by the reconstructed ABI sources, and the Android aggregate target links ../libts59xhw.so."
+    },
+    {
+      "addr": "0xc428c",
+      "name": "c_SendClock",
+      "category": "external_dependency",
+      "provider": "libts59xhw.so hardware integration ABI",
+      "evidence": "The address is an ARM PLT import with an undefined dynamic symbol; all nine c_* symbols are exported by ../libts59xhw.so, declared by the reconstructed ABI sources, and the Android aggregate target links ../libts59xhw.so."
+    },
+    {
+      "addr": "0xc4298",
+      "name": "c_SendCan360Msg",
+      "category": "external_dependency",
+      "provider": "libts59xhw.so hardware integration ABI",
+      "evidence": "The address is an ARM PLT import with an undefined dynamic symbol; all nine c_* symbols are exported by ../libts59xhw.so, declared by the reconstructed ABI sources, and the Android aggregate target links ../libts59xhw.so."
+    },
+    {
+      "addr": "0xc42a4",
+      "name": "c_GetCarLang",
+      "category": "external_dependency",
+      "provider": "libts59xhw.so hardware integration ABI",
+      "evidence": "The address is an ARM PLT import with an undefined dynamic symbol; all nine c_* symbols are exported by ../libts59xhw.so, declared by the reconstructed ABI sources, and the Android aggregate target links ../libts59xhw.so."
+    },
+    {
+      "addr": "0xc42b0",
+      "name": "c_SetCarLang",
+      "category": "external_dependency",
+      "provider": "libts59xhw.so hardware integration ABI",
+      "evidence": "The address is an ARM PLT import with an undefined dynamic symbol; all nine c_* symbols are exported by ../libts59xhw.so, declared by the reconstructed ABI sources, and the Android aggregate target links ../libts59xhw.so."
+    },
+    {
+      "addr": "0xc42bc",
+      "name": "c_MetaZoneFlush",
+      "category": "external_dependency",
+      "provider": "libts59xhw.so hardware integration ABI",
+      "evidence": "The address is an ARM PLT import with an undefined dynamic symbol; all nine c_* symbols are exported by ../libts59xhw.so, declared by the reconstructed ABI sources, and the Android aggregate target links ../libts59xhw.so."
+    },
+    {
+      "addr": "0xc42c8",
+      "name": "c_IIc_1_SendOneByte",
+      "category": "external_dependency",
+      "provider": "libts59xhw.so hardware integration ABI",
+      "evidence": "The address is an ARM PLT import with an undefined dynamic symbol; all nine c_* symbols are exported by ../libts59xhw.so, declared by the reconstructed ABI sources, and the Android aggregate target links ../libts59xhw.so."
+    },
+    {
+      "addr": "0xc42d4",
+      "name": "c_SendCanMsgConfig",
+      "category": "external_dependency",
+      "provider": "libts59xhw.so hardware integration ABI",
+      "evidence": "The address is an ARM PLT import with an undefined dynamic symbol; all nine c_* symbols are exported by ../libts59xhw.so, declared by the reconstructed ABI sources, and the Android aggregate target links ../libts59xhw.so."
+    },
+    {
+      "addr": "0xc42e0",
+      "name": "usleep",
+      "category": "external_dependency",
+      "provider": "Android bionic libc.so (NDK sysroot)",
+      "evidence": "The address is an ARM PLT import with an undefined dynamic symbol; original DT_NEEDED contains libc.so and the NDK clang++ driver links bionic libc implicitly."
+    },
+    {
+      "addr": "0xc42ec",
+      "name": "strlen",
+      "category": "external_dependency",
+      "provider": "Android bionic libc.so (NDK sysroot)",
+      "evidence": "The address is an ARM PLT import with an undefined dynamic symbol; original DT_NEEDED contains libc.so and the NDK clang++ driver links bionic libc implicitly."
+    },
+    {
+      "addr": "0xc42f8",
+      "name": "memcmp",
+      "category": "external_dependency",
+      "provider": "Android bionic libc.so (NDK sysroot)",
+      "evidence": "The address is an ARM PLT import with an undefined dynamic symbol; original DT_NEEDED contains libc.so and the NDK clang++ driver links bionic libc implicitly."
+    },
+    {
+      "addr": "0xc4304",
+      "name": "strncpy",
+      "category": "external_dependency",
+      "provider": "Android bionic libc.so (NDK sysroot)",
+      "evidence": "The address is an ARM PLT import with an undefined dynamic symbol; original DT_NEEDED contains libc.so and the NDK clang++ driver links bionic libc implicitly."
+    },
+    {
+      "addr": "0xc4310",
+      "name": "qsort",
+      "category": "external_dependency",
+      "provider": "Android bionic libc.so (NDK sysroot)",
+      "evidence": "The address is an ARM PLT import with an undefined dynamic symbol; original DT_NEEDED contains libc.so and the NDK clang++ driver links bionic libc implicitly."
+    },
+    {
+      "addr": "0xc431c",
+      "name": "opendir",
+      "category": "external_dependency",
+      "provider": "Android bionic libc.so (NDK sysroot)",
+      "evidence": "The address is an ARM PLT import with an undefined dynamic symbol; original DT_NEEDED contains libc.so and the NDK clang++ driver links bionic libc implicitly."
+    },
+    {
+      "addr": "0xc4328",
+      "name": "closedir",
+      "category": "external_dependency",
+      "provider": "Android bionic libc.so (NDK sysroot)",
+      "evidence": "The address is an ARM PLT import with an undefined dynamic symbol; original DT_NEEDED contains libc.so and the NDK clang++ driver links bionic libc implicitly."
+    },
+    {
+      "addr": "0xc4334",
+      "name": "mkdir",
+      "category": "external_dependency",
+      "provider": "Android bionic libc.so (NDK sysroot)",
+      "evidence": "The address is an ARM PLT import with an undefined dynamic symbol; original DT_NEEDED contains libc.so and the NDK clang++ driver links bionic libc implicitly."
+    },
+    {
+      "addr": "0xc4340",
+      "name": "chmod",
+      "category": "external_dependency",
+      "provider": "Android bionic libc.so (NDK sysroot)",
+      "evidence": "The address is an ARM PLT import with an undefined dynamic symbol; original DT_NEEDED contains libc.so and the NDK clang++ driver links bionic libc implicitly."
+    },
+    {
+      "addr": "0xc434c",
+      "name": "fopen",
+      "category": "external_dependency",
+      "provider": "Android bionic libc.so (NDK sysroot)",
+      "evidence": "The address is an ARM PLT import with an undefined dynamic symbol; original DT_NEEDED contains libc.so and the NDK clang++ driver links bionic libc implicitly."
+    },
+    {
+      "addr": "0xc4358",
+      "name": "fwrite",
+      "category": "external_dependency",
+      "provider": "Android bionic libc.so (NDK sysroot)",
+      "evidence": "The address is an ARM PLT import with an undefined dynamic symbol; original DT_NEEDED contains libc.so and the NDK clang++ driver links bionic libc implicitly."
+    },
+    {
+      "addr": "0xc4364",
+      "name": "fclose",
+      "category": "external_dependency",
+      "provider": "Android bionic libc.so (NDK sysroot)",
+      "evidence": "The address is an ARM PLT import with an undefined dynamic symbol; original DT_NEEDED contains libc.so and the NDK clang++ driver links bionic libc implicitly."
+    },
+    {
+      "addr": "0xc4370",
+      "name": "fseek",
+      "category": "external_dependency",
+      "provider": "Android bionic libc.so (NDK sysroot)",
+      "evidence": "The address is an ARM PLT import with an undefined dynamic symbol; original DT_NEEDED contains libc.so and the NDK clang++ driver links bionic libc implicitly."
+    },
+    {
+      "addr": "0xc437c",
+      "name": "ftell",
+      "category": "external_dependency",
+      "provider": "Android bionic libc.so (NDK sysroot)",
+      "evidence": "The address is an ARM PLT import with an undefined dynamic symbol; original DT_NEEDED contains libc.so and the NDK clang++ driver links bionic libc implicitly."
+    },
+    {
+      "addr": "0xc4388",
+      "name": "fread",
+      "category": "external_dependency",
+      "provider": "Android bionic libc.so (NDK sysroot)",
+      "evidence": "The address is an ARM PLT import with an undefined dynamic symbol; original DT_NEEDED contains libc.so and the NDK clang++ driver links bionic libc implicitly."
+    },
+    {
+      "addr": "0xc4394",
+      "name": "raise",
+      "category": "external_dependency",
+      "provider": "Android bionic libc.so (NDK sysroot)",
+      "evidence": "The address is an ARM PLT import with an undefined dynamic symbol; original DT_NEEDED contains libc.so and the NDK clang++ driver links bionic libc implicitly."
+    },
+    {
+      "addr": "0xc43a0",
+      "name": "__gnu_Unwind_Find_exidx",
+      "category": "toolchain_runtime",
+      "provider": "Android NDK compiler runtime (bionic/libc++, libc++abi, libunwind)",
+      "evidence": "The address is an ARM PLT import with an undefined dynamic symbol. It is a C++ ABI, stack-protector, allocation, atexit, or unwind service supplied by the NDK compiler/linker runtime rather than application source."
+    },
+    {
+      "addr": "0xc43ac",
+      "name": "abort",
+      "category": "external_dependency",
+      "provider": "Android bionic libc.so (NDK sysroot)",
+      "evidence": "The address is an ARM PLT import with an undefined dynamic symbol; original DT_NEEDED contains libc.so and the NDK clang++ driver links bionic libc implicitly."
+    },
+    {
+      "addr": "0xc43b8",
+      "name": "__cxa_begin_cleanup",
+      "category": "toolchain_runtime",
+      "provider": "Android NDK compiler runtime (bionic/libc++, libc++abi, libunwind)",
+      "evidence": "The address is an ARM PLT import with an undefined dynamic symbol. It is a C++ ABI, stack-protector, allocation, atexit, or unwind service supplied by the NDK compiler/linker runtime rather than application source."
+    },
+    {
+      "addr": "0xc43c4",
+      "name": "__cxa_type_match",
+      "category": "toolchain_runtime",
+      "provider": "Android NDK compiler runtime (bionic/libc++, libc++abi, libunwind)",
+      "evidence": "The address is an ARM PLT import with an undefined dynamic symbol. It is a C++ ABI, stack-protector, allocation, atexit, or unwind service supplied by the NDK compiler/linker runtime rather than application source."
+    },
+    {
+      "addr": "0xc43e4",
+      "name": "_FINI_0",
+      "category": "toolchain_runtime",
+      "provider": "C++ compiler-generated shared-object finalization",
+      "evidence": "Exact ARM entry 0xc43e4 appears in ELF .fini_array; disassembly computes the DSO handle and tail-calls __cxa_finalize@plt."
+    },
+    {
+      "addr": "0xc7fe4",
+      "name": "_INIT_0",
+      "category": "toolchain_runtime",
+      "provider": "C++ compiler-generated static initialization",
+      "evidence": "Exact Thumb entry 0xc7fe5 appears in ELF .init_array. Disassembly constructs the CCanHanler singleton and tail-calls the atexit registration thunk; this code is emitted from the corresponding reconstructed global object definition."
+    },
+    {
+      "addr": "0xc91e4",
+      "name": "_JNIEnv::CallObjectMethod",
+      "category": "toolchain_runtime",
+      "provider": "Android NDK jni.h C++ interface wrapper",
+      "evidence": "ELF marks this definition WEAK. Disassembly is the standard variadic _JNIEnv inline wrapper: it forms a va_list and dispatches through JNINativeInterface vtable slot 0x8c; rebuilding against NDK jni.h supplies the interface behavior."
+    },
+    {
+      "addr": "0xc9200",
+      "name": "_JNIEnv::CallStaticObjectMethod",
+      "category": "toolchain_runtime",
+      "provider": "Android NDK jni.h C++ interface wrapper",
+      "evidence": "ELF marks this definition WEAK. Disassembly is the standard variadic _JNIEnv inline wrapper: it forms a va_list and dispatches through JNINativeInterface vtable slot 0x1cc; rebuilding against NDK jni.h supplies the interface behavior."
+    },
+    {
+      "addr": "0xc921c",
+      "name": "_JNIEnv::CallStaticIntMethod",
+      "category": "toolchain_runtime",
+      "provider": "Android NDK jni.h C++ interface wrapper",
+      "evidence": "ELF marks this definition WEAK. Disassembly is the standard variadic _JNIEnv inline wrapper: it forms a va_list and dispatches through JNINativeInterface vtable slot 0x208; rebuilding against NDK jni.h supplies the interface behavior."
+    },
+    {
+      "addr": "0x11bac0",
+      "name": "_INIT_1",
+      "category": "toolchain_runtime",
+      "provider": "C++ compiler-generated static initialization",
+      "evidence": "Exact Thumb entry 0x11bac1 appears in ELF .init_array. Disassembly constructs the CJNIHandler dataHandler singleton and tail-calls the atexit registration thunk; this code is emitted from the corresponding reconstructed global object definition."
+    },
+    {
+      "addr": "0x12f960",
+      "name": "_INIT_2",
+      "category": "toolchain_runtime",
+      "provider": "C++ compiler-generated static initialization",
+      "evidence": "Exact Thumb entry 0x12f961 appears in ELF .init_array. Disassembly constructs the CArmSender singleton and tail-calls the atexit registration thunk; this code is emitted from the corresponding reconstructed global object definition."
+    },
+    {
+      "addr": "0x1fdf14",
+      "name": "__aeabi_uidiv",
+      "category": "toolchain_runtime",
+      "provider": "ARM EABI compiler-rt builtins (original embedded libgcc division runtime)",
+      "evidence": "Public ARM EABI integer-division symbol in the embedded runtime. The selected NDK compiler-rt builtins archive exports the same __aeabi division ABI and is linked automatically by clang++."
+    },
+    {
+      "addr": "0x1fdfbc",
+      "name": "__aeabi_uidivmod",
+      "category": "toolchain_runtime",
+      "provider": "ARM EABI compiler-rt builtins (original embedded libgcc division runtime)",
+      "evidence": "Public ARM EABI integer-division symbol in the embedded runtime. The selected NDK compiler-rt builtins archive exports the same __aeabi division ABI and is linked automatically by clang++."
+    },
+    {
+      "addr": "0x1fdfdc",
+      "name": "__aeabi_idiv",
+      "category": "toolchain_runtime",
+      "provider": "ARM EABI compiler-rt builtins (original embedded libgcc division runtime)",
+      "evidence": "Public ARM EABI integer-division symbol in the embedded runtime. The selected NDK compiler-rt builtins archive exports the same __aeabi division ABI and is linked automatically by clang++."
+    },
+    {
+      "addr": "0x1fe0b8",
+      "name": "__aeabi_idivmod",
+      "category": "toolchain_runtime",
+      "provider": "ARM EABI compiler-rt builtins (original embedded libgcc division runtime)",
+      "evidence": "Public ARM EABI integer-division symbol in the embedded runtime. The selected NDK compiler-rt builtins archive exports the same __aeabi division ABI and is linked automatically by clang++."
+    },
+    {
+      "addr": "0x1fe0d8",
+      "name": "__aeabi_idiv0",
+      "category": "toolchain_runtime",
+      "provider": "ARM EABI compiler-rt builtins (original embedded libgcc division runtime)",
+      "evidence": "Public ARM EABI integer-division symbol in the embedded runtime. The selected NDK compiler-rt builtins archive exports the same __aeabi division ABI and is linked automatically by clang++."
+    },
+    {
+      "addr": "0x1fe0e8",
+      "name": "sub_1fe0e8",
+      "category": "toolchain_runtime",
+      "provider": "ARM EABI compiler-rt builtins (original embedded libgcc division runtime)",
+      "evidence": "Private helper lies inside the contiguous embedded ARM integer-division runtime between __aeabi_uidiv and the first unwind entry. The NDK ARM compiler-rt builtins archive exports the public __aeabi_[u]idiv[mod] entry points."
+    },
+    {
+      "addr": "0x1fe100",
+      "name": "sub_1fe100",
+      "category": "toolchain_runtime",
+      "provider": "ARM EABI compiler-rt builtins (original embedded libgcc division runtime)",
+      "evidence": "Private helper lies inside the contiguous embedded ARM integer-division runtime between __aeabi_uidiv and the first unwind entry. The NDK ARM compiler-rt builtins archive exports the public __aeabi_[u]idiv[mod] entry points."
+    },
+    {
+      "addr": "0x1fe2d4",
+      "name": "sub_1fe2d4",
+      "category": "toolchain_runtime",
+      "provider": "ARM EABI compiler-rt builtins (original embedded libgcc division runtime)",
+      "evidence": "Private helper lies inside the contiguous embedded ARM integer-division runtime between __aeabi_uidiv and the first unwind entry. The NDK ARM compiler-rt builtins archive exports the public __aeabi_[u]idiv[mod] entry points."
+    },
+    {
+      "addr": "0x1fe340",
+      "name": "sub_1fe340",
+      "category": "toolchain_runtime",
+      "provider": "ARM EABI compiler-rt builtins (original embedded libgcc division runtime)",
+      "evidence": "Private helper lies inside the contiguous embedded ARM integer-division runtime between __aeabi_uidiv and the first unwind entry. The NDK ARM compiler-rt builtins archive exports the public __aeabi_[u]idiv[mod] entry points."
+    },
+    {
+      "addr": "0x1fe454",
+      "name": "sub_1fe454",
+      "category": "toolchain_runtime",
+      "provider": "ARM EABI compiler-rt builtins (original embedded libgcc division runtime)",
+      "evidence": "Private helper lies inside the contiguous embedded ARM integer-division runtime between __aeabi_uidiv and the first unwind entry. The NDK ARM compiler-rt builtins archive exports the public __aeabi_[u]idiv[mod] entry points."
+    },
+    {
+      "addr": "0x1fe4ac",
+      "name": "_Unwind_VRS_Get",
+      "category": "toolchain_runtime",
+      "provider": "ARM EHABI unwinder (original embedded libgcc; NDK libunwind replacement)",
+      "evidence": "Public or assembly support entry in the contiguous embedded ARM EHABI unwind block. NDK ARM libunwind exports the corresponding _Unwind, __aeabi_unwind, and __gnu_unwind interfaces."
+    },
+    {
+      "addr": "0x1fe4f0",
+      "name": "sub_1fe4f0",
+      "category": "toolchain_runtime",
+      "provider": "ARM EHABI unwinder (original embedded libgcc; NDK libunwind replacement)",
+      "evidence": "Private helper is contiguous with and called by the embedded ARM EHABI unwind implementation; it is not an application entry point. NDK ARM libunwind supplies the public unwind implementation."
+    },
+    {
+      "addr": "0x1fe518",
+      "name": "_Unwind_VRS_Set",
+      "category": "toolchain_runtime",
+      "provider": "ARM EHABI unwinder (original embedded libgcc; NDK libunwind replacement)",
+      "evidence": "Public or assembly support entry in the contiguous embedded ARM EHABI unwind block. NDK ARM libunwind exports the corresponding _Unwind, __aeabi_unwind, and __gnu_unwind interfaces."
+    },
+    {
+      "addr": "0x1fe55c",
+      "name": "sub_1fe55c",
+      "category": "toolchain_runtime",
+      "provider": "ARM EHABI unwinder (original embedded libgcc; NDK libunwind replacement)",
+      "evidence": "Private helper is contiguous with and called by the embedded ARM EHABI unwind implementation; it is not an application entry point. NDK ARM libunwind supplies the public unwind implementation."
+    },
+    {
+      "addr": "0x1fe588",
+      "name": "sub_1fe588",
+      "category": "toolchain_runtime",
+      "provider": "ARM EHABI unwinder (original embedded libgcc; NDK libunwind replacement)",
+      "evidence": "Private helper is contiguous with and called by the embedded ARM EHABI unwind implementation; it is not an application entry point. NDK ARM libunwind supplies the public unwind implementation."
+    },
+    {
+      "addr": "0x1fe918",
+      "name": "__aeabi_unwind_cpp_pr2",
+      "category": "toolchain_runtime",
+      "provider": "ARM EHABI unwinder (original embedded libgcc; NDK libunwind replacement)",
+      "evidence": "Public or assembly support entry in the contiguous embedded ARM EHABI unwind block. NDK ARM libunwind exports the corresponding _Unwind, __aeabi_unwind, and __gnu_unwind interfaces."
+    },
+    {
+      "addr": "0x1fe920",
+      "name": "__aeabi_unwind_cpp_pr1",
+      "category": "toolchain_runtime",
+      "provider": "ARM EHABI unwinder (original embedded libgcc; NDK libunwind replacement)",
+      "evidence": "Public or assembly support entry in the contiguous embedded ARM EHABI unwind block. NDK ARM libunwind exports the corresponding _Unwind, __aeabi_unwind, and __gnu_unwind interfaces."
+    },
+    {
+      "addr": "0x1fe928",
+      "name": "__aeabi_unwind_cpp_pr0",
+      "category": "toolchain_runtime",
+      "provider": "ARM EHABI unwinder (original embedded libgcc; NDK libunwind replacement)",
+      "evidence": "Public or assembly support entry in the contiguous embedded ARM EHABI unwind block. NDK ARM libunwind exports the corresponding _Unwind, __aeabi_unwind, and __gnu_unwind interfaces."
+    },
+    {
+      "addr": "0x1fe930",
+      "name": "_Unwind_VRS_Pop",
+      "category": "toolchain_runtime",
+      "provider": "ARM EHABI unwinder (original embedded libgcc; NDK libunwind replacement)",
+      "evidence": "Public or assembly support entry in the contiguous embedded ARM EHABI unwind block. NDK ARM libunwind exports the corresponding _Unwind, __aeabi_unwind, and __gnu_unwind interfaces."
+    },
+    {
+      "addr": "0x1fec7c",
+      "name": "_Unwind_GetCFA",
+      "category": "toolchain_runtime",
+      "provider": "ARM EHABI unwinder (original embedded libgcc; NDK libunwind replacement)",
+      "evidence": "Public or assembly support entry in the contiguous embedded ARM EHABI unwind block. NDK ARM libunwind exports the corresponding _Unwind, __aeabi_unwind, and __gnu_unwind interfaces."
+    },
+    {
+      "addr": "0x1fec84",
+      "name": "__gnu_Unwind_RaiseException",
+      "category": "toolchain_runtime",
+      "provider": "ARM EHABI unwinder (original embedded libgcc; NDK libunwind replacement)",
+      "evidence": "Public or assembly support entry in the contiguous embedded ARM EHABI unwind block. NDK ARM libunwind exports the corresponding _Unwind, __aeabi_unwind, and __gnu_unwind interfaces."
+    },
+    {
+      "addr": "0x1fed28",
+      "name": "__gnu_Unwind_ForcedUnwind",
+      "category": "toolchain_runtime",
+      "provider": "ARM EHABI unwinder (original embedded libgcc; NDK libunwind replacement)",
+      "evidence": "Public or assembly support entry in the contiguous embedded ARM EHABI unwind block. NDK ARM libunwind exports the corresponding _Unwind, __aeabi_unwind, and __gnu_unwind interfaces."
+    },
+    {
+      "addr": "0x1fed44",
+      "name": "__gnu_Unwind_Resume",
+      "category": "toolchain_runtime",
+      "provider": "ARM EHABI unwinder (original embedded libgcc; NDK libunwind replacement)",
+      "evidence": "Public or assembly support entry in the contiguous embedded ARM EHABI unwind block. NDK ARM libunwind exports the corresponding _Unwind, __aeabi_unwind, and __gnu_unwind interfaces."
+    },
+    {
+      "addr": "0x1fedb0",
+      "name": "__gnu_Unwind_Resume_or_Rethrow",
+      "category": "toolchain_runtime",
+      "provider": "ARM EHABI unwinder (original embedded libgcc; NDK libunwind replacement)",
+      "evidence": "Public or assembly support entry in the contiguous embedded ARM EHABI unwind block. NDK ARM libunwind exports the corresponding _Unwind, __aeabi_unwind, and __gnu_unwind interfaces."
+    },
+    {
+      "addr": "0x1fedd0",
+      "name": "_Unwind_Complete",
+      "category": "toolchain_runtime",
+      "provider": "ARM EHABI unwinder (original embedded libgcc; NDK libunwind replacement)",
+      "evidence": "Public or assembly support entry in the contiguous embedded ARM EHABI unwind block. NDK ARM libunwind exports the corresponding _Unwind, __aeabi_unwind, and __gnu_unwind interfaces."
+    },
+    {
+      "addr": "0x1fedd4",
+      "name": "_Unwind_DeleteException",
+      "category": "toolchain_runtime",
+      "provider": "ARM EHABI unwinder (original embedded libgcc; NDK libunwind replacement)",
+      "evidence": "Public or assembly support entry in the contiguous embedded ARM EHABI unwind block. NDK ARM libunwind exports the corresponding _Unwind, __aeabi_unwind, and __gnu_unwind interfaces."
+    },
+    {
+      "addr": "0x1fedf4",
+      "name": "__gnu_Unwind_Backtrace",
+      "category": "toolchain_runtime",
+      "provider": "ARM EHABI unwinder (original embedded libgcc; NDK libunwind replacement)",
+      "evidence": "Public or assembly support entry in the contiguous embedded ARM EHABI unwind block. NDK ARM libunwind exports the corresponding _Unwind, __aeabi_unwind, and __gnu_unwind interfaces."
+    },
+    {
+      "addr": "0x1feeb4",
+      "name": "restore_core_regs",
+      "category": "toolchain_runtime",
+      "provider": "ARM EHABI unwinder (original embedded libgcc; NDK libunwind replacement)",
+      "evidence": "Public or assembly support entry in the contiguous embedded ARM EHABI unwind block. NDK ARM libunwind exports the corresponding _Unwind, __aeabi_unwind, and __gnu_unwind interfaces."
+    },
+    {
+      "addr": "0x1feec8",
+      "name": "__gnu_Unwind_Restore_VFP",
+      "category": "toolchain_runtime",
+      "provider": "ARM EHABI unwinder (original embedded libgcc; NDK libunwind replacement)",
+      "evidence": "Public or assembly support entry in the contiguous embedded ARM EHABI unwind block. NDK ARM libunwind exports the corresponding _Unwind, __aeabi_unwind, and __gnu_unwind interfaces."
+    },
+    {
+      "addr": "0x1feed0",
+      "name": "__gnu_Unwind_Save_VFP",
+      "category": "toolchain_runtime",
+      "provider": "ARM EHABI unwinder (original embedded libgcc; NDK libunwind replacement)",
+      "evidence": "Public or assembly support entry in the contiguous embedded ARM EHABI unwind block. NDK ARM libunwind exports the corresponding _Unwind, __aeabi_unwind, and __gnu_unwind interfaces."
+    },
+    {
+      "addr": "0x1feed8",
+      "name": "__gnu_Unwind_Restore_VFP_D",
+      "category": "toolchain_runtime",
+      "provider": "ARM EHABI unwinder (original embedded libgcc; NDK libunwind replacement)",
+      "evidence": "Public or assembly support entry in the contiguous embedded ARM EHABI unwind block. NDK ARM libunwind exports the corresponding _Unwind, __aeabi_unwind, and __gnu_unwind interfaces."
+    },
+    {
+      "addr": "0x1feee0",
+      "name": "__gnu_Unwind_Save_VFP_D",
+      "category": "toolchain_runtime",
+      "provider": "ARM EHABI unwinder (original embedded libgcc; NDK libunwind replacement)",
+      "evidence": "Public or assembly support entry in the contiguous embedded ARM EHABI unwind block. NDK ARM libunwind exports the corresponding _Unwind, __aeabi_unwind, and __gnu_unwind interfaces."
+    },
+    {
+      "addr": "0x1feee8",
+      "name": "__gnu_Unwind_Restore_VFP_D_16_to_31",
+      "category": "toolchain_runtime",
+      "provider": "ARM EHABI unwinder (original embedded libgcc; NDK libunwind replacement)",
+      "evidence": "Public or assembly support entry in the contiguous embedded ARM EHABI unwind block. NDK ARM libunwind exports the corresponding _Unwind, __aeabi_unwind, and __gnu_unwind interfaces."
+    },
+    {
+      "addr": "0x1feef0",
+      "name": "__gnu_Unwind_Save_VFP_D_16_to_31",
+      "category": "toolchain_runtime",
+      "provider": "ARM EHABI unwinder (original embedded libgcc; NDK libunwind replacement)",
+      "evidence": "Public or assembly support entry in the contiguous embedded ARM EHABI unwind block. NDK ARM libunwind exports the corresponding _Unwind, __aeabi_unwind, and __gnu_unwind interfaces."
+    },
+    {
+      "addr": "0x1feef8",
+      "name": "__gnu_Unwind_Restore_WMMXD",
+      "category": "toolchain_runtime",
+      "provider": "ARM EHABI unwinder (original embedded libgcc; NDK libunwind replacement)",
+      "evidence": "Public or assembly support entry in the contiguous embedded ARM EHABI unwind block. NDK ARM libunwind exports the corresponding _Unwind, __aeabi_unwind, and __gnu_unwind interfaces."
+    },
+    {
+      "addr": "0x1fef3c",
+      "name": "__gnu_Unwind_Save_WMMXD",
+      "category": "toolchain_runtime",
+      "provider": "ARM EHABI unwinder (original embedded libgcc; NDK libunwind replacement)",
+      "evidence": "Public or assembly support entry in the contiguous embedded ARM EHABI unwind block. NDK ARM libunwind exports the corresponding _Unwind, __aeabi_unwind, and __gnu_unwind interfaces."
+    },
+    {
+      "addr": "0x1fef80",
+      "name": "__gnu_Unwind_Restore_WMMXC",
+      "category": "toolchain_runtime",
+      "provider": "ARM EHABI unwinder (original embedded libgcc; NDK libunwind replacement)",
+      "evidence": "Public or assembly support entry in the contiguous embedded ARM EHABI unwind block. NDK ARM libunwind exports the corresponding _Unwind, __aeabi_unwind, and __gnu_unwind interfaces."
+    },
+    {
+      "addr": "0x1fef94",
+      "name": "__gnu_Unwind_Save_WMMXC",
+      "category": "toolchain_runtime",
+      "provider": "ARM EHABI unwinder (original embedded libgcc; NDK libunwind replacement)",
+      "evidence": "Public or assembly support entry in the contiguous embedded ARM EHABI unwind block. NDK ARM libunwind exports the corresponding _Unwind, __aeabi_unwind, and __gnu_unwind interfaces."
+    },
+    {
+      "addr": "0x1fefa8",
+      "name": "___Unwind_RaiseException",
+      "category": "toolchain_runtime",
+      "provider": "ARM EHABI unwinder (original embedded libgcc; NDK libunwind replacement)",
+      "evidence": "Public or assembly support entry in the contiguous embedded ARM EHABI unwind block. NDK ARM libunwind exports the corresponding _Unwind, __aeabi_unwind, and __gnu_unwind interfaces."
+    },
+    {
+      "addr": "0x1fefcc",
+      "name": "___Unwind_Resume",
+      "category": "toolchain_runtime",
+      "provider": "ARM EHABI unwinder (original embedded libgcc; NDK libunwind replacement)",
+      "evidence": "Public or assembly support entry in the contiguous embedded ARM EHABI unwind block. NDK ARM libunwind exports the corresponding _Unwind, __aeabi_unwind, and __gnu_unwind interfaces."
+    },
+    {
+      "addr": "0x1feff0",
+      "name": "___Unwind_Resume_or_Rethrow",
+      "category": "toolchain_runtime",
+      "provider": "ARM EHABI unwinder (original embedded libgcc; NDK libunwind replacement)",
+      "evidence": "Public or assembly support entry in the contiguous embedded ARM EHABI unwind block. NDK ARM libunwind exports the corresponding _Unwind, __aeabi_unwind, and __gnu_unwind interfaces."
+    },
+    {
+      "addr": "0x1ff014",
+      "name": "___Unwind_ForcedUnwind",
+      "category": "toolchain_runtime",
+      "provider": "ARM EHABI unwinder (original embedded libgcc; NDK libunwind replacement)",
+      "evidence": "Public or assembly support entry in the contiguous embedded ARM EHABI unwind block. NDK ARM libunwind exports the corresponding _Unwind, __aeabi_unwind, and __gnu_unwind interfaces."
+    },
+    {
+      "addr": "0x1ff038",
+      "name": "___Unwind_Backtrace",
+      "category": "toolchain_runtime",
+      "provider": "ARM EHABI unwinder (original embedded libgcc; NDK libunwind replacement)",
+      "evidence": "Public or assembly support entry in the contiguous embedded ARM EHABI unwind block. NDK ARM libunwind exports the corresponding _Unwind, __aeabi_unwind, and __gnu_unwind interfaces."
+    },
+    {
+      "addr": "0x1ff05c",
+      "name": "sub_1ff05c",
+      "category": "toolchain_runtime",
+      "provider": "ARM EHABI unwinder (original embedded libgcc; NDK libunwind replacement)",
+      "evidence": "Private helper is contiguous with and called by the embedded ARM EHABI unwind implementation; it is not an application entry point. NDK ARM libunwind supplies the public unwind implementation."
+    },
+    {
+      "addr": "0x1ff0b4",
+      "name": "__gnu_unwind_execute",
+      "category": "toolchain_runtime",
+      "provider": "ARM EHABI unwinder (original embedded libgcc; NDK libunwind replacement)",
+      "evidence": "Public or assembly support entry in the contiguous embedded ARM EHABI unwind block. NDK ARM libunwind exports the corresponding _Unwind, __aeabi_unwind, and __gnu_unwind interfaces."
+    },
+    {
+      "addr": "0x1ff448",
+      "name": "__gnu_unwind_frame",
+      "category": "toolchain_runtime",
+      "provider": "ARM EHABI unwinder (original embedded libgcc; NDK libunwind replacement)",
+      "evidence": "Public or assembly support entry in the contiguous embedded ARM EHABI unwind block. NDK ARM libunwind exports the corresponding _Unwind, __aeabi_unwind, and __gnu_unwind interfaces."
+    },
+    {
+      "addr": "0x1ff488",
+      "name": "_Unwind_GetRegionStart",
+      "category": "toolchain_runtime",
+      "provider": "ARM EHABI unwinder (original embedded libgcc; NDK libunwind replacement)",
+      "evidence": "Public or assembly support entry in the contiguous embedded ARM EHABI unwind block. NDK ARM libunwind exports the corresponding _Unwind, __aeabi_unwind, and __gnu_unwind interfaces."
+    },
+    {
+      "addr": "0x1ff4b4",
+      "name": "_Unwind_GetLanguageSpecificData",
+      "category": "toolchain_runtime",
+      "provider": "ARM EHABI unwinder (original embedded libgcc; NDK libunwind replacement)",
+      "evidence": "Public or assembly support entry in the contiguous embedded ARM EHABI unwind block. NDK ARM libunwind exports the corresponding _Unwind, __aeabi_unwind, and __gnu_unwind interfaces."
+    },
+    {
+      "addr": "0x1ff4ec",
+      "name": "_Unwind_GetDataRelBase",
+      "category": "toolchain_runtime",
+      "provider": "ARM EHABI unwinder (original embedded libgcc; NDK libunwind replacement)",
+      "evidence": "Public or assembly support entry in the contiguous embedded ARM EHABI unwind block. NDK ARM libunwind exports the corresponding _Unwind, __aeabi_unwind, and __gnu_unwind interfaces."
+    },
+    {
+      "addr": "0x1ff4f4",
+      "name": "_Unwind_GetTextRelBase",
+      "category": "toolchain_runtime",
+      "provider": "ARM EHABI unwinder (original embedded libgcc; NDK libunwind replacement)",
+      "evidence": "Public or assembly support entry in the contiguous embedded ARM EHABI unwind block. NDK ARM libunwind exports the corresponding _Unwind, __aeabi_unwind, and __gnu_unwind interfaces."
+    }
+  ]
+}

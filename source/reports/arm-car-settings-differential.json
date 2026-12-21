@@ -1,0 +1,31 @@
+{
+  "functions": 78,
+  "cases_per_function": 81920,
+  "repeats": 4,
+  "comparisons": 25559040,
+  "runtime_sleep_comparisons": 112,
+  "linked_native_dependencies": 5,
+  "recording_dependencies": 9,
+  "reference_call_sites": 92,
+  "returncode": 0,
+  "stdout": "PASS: car settings, packet bytes, virtual dispatch, return values and object state match original ARM\n",
+  "stderr": "",
+  "scope": "78 settings methods including both BMW overloads. All 65536 first/second byte combinations plus 16384 cases varying other arguments and signed word edges; zero-argument methods exercise all subtype bytes and boundary values. Four sequential calls compare full guarded objects, reference input bytes, all emitted payload bytes, ordered calls and defined R0 returns. Virtual transmit may mutate the payload, and subtype calls may replace the object vtable. Existing native command dependencies and Sleep execute their actual sources. External persistence operations and usleep are recording boundaries; no hardware effects.",
+  "source_sha256": {
+    "../libcan59.so": "2b2b7f57833299ce909706a4e23549bcfe0f1d106ef3204243a0fc4098e45a84",
+    "../reverse-engineering/recovered/index.json": "7852b78f9e76af7d9d7b2dcdf6b82eb92a8d782e9da8106342f30c7caeda02ac",
+    "../reverse-engineering/scripts/inventory.py": "3e0d6f0f5af8b921d15ee902aed0e13ceb7c4ff3965ee3f6407729552b6c0240",
+    "abi/car_settings.cpp": "49a7aa0bef2e8262ce1659e46a96e21720b9da054c130cd249a52c3be60c9d39",
+    "abi/native_commands.cpp": "c52d7479a460abd1330a9f73d64aedb9e425c69064dbf5899ae081fb1e7cd468",
+    "abi/runtime_sleep.cpp": "5b034c77ef28f323f02df1ae42641855f780d03c197f22bffe51b647f34d682b",
+    "include/can59/abi/CarSettings.hpp": "20644a3381cdd9e847138f503a9de2a5529249e46e46110d43e6b0ae46638666",
+    "include/can59/abi/Runtime.hpp": "719a0450b0e628272a36245d42b4b7172c44432c88837d0c9594e49dff26ac1f",
+    "reports/car-settings-dependencies.json": "75b8d7a908e26101eef0063810a6a7bd50ce9fbc2aca0bfe6fae1fbb039cfdfd",
+    "reports/car-settings.json": "e3fd1b5ac75de29406bf86dce026e7929ae3828ed7d134499e6a260f1766fb48",
+    "reports/native-commands.json": "1ce7a1dfe3a48e2f761967aaafca354cb32a6e9115b35361aca5740125ffd0a5",
+    "tests/support/legacy_symbols.hpp": "122fbb4a0acb8908e20ddf59b02134c6052b84bb9962091f1faf5e5e34926f76",
+    "tools/test_car_settings_arm.py": "40f235e44b987787bf56afae4fa5825e12d81ff8818645bc16ef9d8a784c9289",
+    "tools/test_provenance.py": "a3f50e9681685ddcbec00b70afe27d0838b5a59346caf37f287c621e5e9a9ebb",
+    "tools/toolchain.py": "ea525fa4ab4b06c3fc3c2c41c3f3ca70de20e403104288cc658a43c309c50120"
+  }
+}

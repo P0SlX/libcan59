@@ -1,0 +1,28 @@
+{
+  "functions": 3,
+  "trials_per_function": 16384,
+  "start_case": 0,
+  "debug_address": null,
+  "repeats": 3,
+  "comparisons": 147456,
+  "returncode": 0,
+  "stdout": "PASS: complete GM Rzc JNI signatures, fields, arrays, return values, cache priorities/reloads and update clears match original ARM\n",
+  "stderr": "",
+  "source_sha256": {
+    "../libcan59.so": "2b2b7f57833299ce909706a4e23549bcfe0f1d106ef3204243a0fc4098e45a84",
+    "../reverse-engineering/recovered/index.json": "7852b78f9e76af7d9d7b2dcdf6b82eb92a8d782e9da8106342f30c7caeda02ac",
+    "../reverse-engineering/scripts/inventory.py": "3e0d6f0f5af8b921d15ee902aed0e13ceb7c4ff3965ee3f6407729552b6c0240",
+    "abi/gm_rzc_getters.cpp": "d2b8a03d1e50058a7626efd622314b5db566e5f4482030dd0db1ec830a1d0f35",
+    "abi/jni_getters.cpp": "6e134e1f0cde98d0fa1bc9f7d367a5caafe1bd2acb210ce406d4c28bffc5a8c6",
+    "include/can59/abi/CJNIHandler.hpp": "5c9b6bb321f2d66baffd604324d84762da9e855e93782413e56639defcded60a",
+    "include/can59/abi/GmRzcGetters.hpp": "2bfb61eb0e19788120a52ad6aa60c8bbc375712ff8262567646c917a3e034825",
+    "include/can59/abi/JniGetters.hpp": "d81b0f2ba63013e3c6622797d73fe091b9dd74b6717e8d16e1d1f0f3daf8ffec",
+    "include/can59/abi/Runtime.hpp": "719a0450b0e628272a36245d42b4b7172c44432c88837d0c9594e49dff26ac1f",
+    "reports/gm-rzc-getters.json": "0c6de1092b68162fbe058a939f9eae8328a33b22d7464b2630434906adcbb5d4",
+    "tests/support/legacy_symbols.hpp": "122fbb4a0acb8908e20ddf59b02134c6052b84bb9962091f1faf5e5e34926f76",
+    "tools/test_gm_rzc_getters_arm.py": "7a9d7abe780eef1c676c0d9523e870893c5d6681af3b21977151c89758b28fb9",
+    "tools/test_provenance.py": "a3f50e9681685ddcbec00b70afe27d0838b5a59346caf37f287c621e5e9a9ebb",
+    "tools/toolchain.py": "ea525fa4ab4b06c3fc3c2c41c3f3ca70de20e403104288cc658a43c309c50120"
+  },
+  "scope": "Three GM Rzc JNI getters: fixed 24-byte OnStar Wi-Fi point/password and CarInfo3 tire/consumption/trip selections. Shared GM Rzc cache, two banks per cache, unsigned byte-to-Java-int fields, callback mutations/cache swaps, init results 0/1/-1/2, ordered fields and captured-block update clears over three calls. JNI recording boundaries, no VM or hardware."
+}

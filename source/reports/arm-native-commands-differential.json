@@ -1,0 +1,21 @@
+{
+  "functions": 913,
+  "trials_per_function": 10,
+  "comparisons": 9130,
+  "returncode": 0,
+  "stdout": "PASS: reconstructed native command bytes, virtual dispatch, returns and memory match original ARM\n",
+  "stderr": "",
+  "scope": "Full original instruction bodies versus source implementations; virtual slot, this, scalar arguments, payload bytes, r0 return and object memory; ten scalar boundary patterns. Virtual sending operations are recording dependencies.",
+  "source_sha256": {
+    "../libcan59.so": "2b2b7f57833299ce909706a4e23549bcfe0f1d106ef3204243a0fc4098e45a84",
+    "../reverse-engineering/recovered/index.json": "7852b78f9e76af7d9d7b2dcdf6b82eb92a8d782e9da8106342f30c7caeda02ac",
+    "../reverse-engineering/scripts/inventory.py": "3e0d6f0f5af8b921d15ee902aed0e13ceb7c4ff3965ee3f6407729552b6c0240",
+    "abi/native_commands.cpp": "c52d7479a460abd1330a9f73d64aedb9e425c69064dbf5899ae081fb1e7cd468",
+    "include/can59/abi/NativeCommands.hpp": "b01d7d8cd2ae24340a0ce428db034d8b63a216ae2915f20140f1e2af749ebb56",
+    "reports/native-commands.json": "1ce7a1dfe3a48e2f761967aaafca354cb32a6e9115b35361aca5740125ffd0a5",
+    "tests/support/legacy_symbols.hpp": "122fbb4a0acb8908e20ddf59b02134c6052b84bb9962091f1faf5e5e34926f76",
+    "tools/test_native_commands_arm.py": "0e18a2c56ea93a68c10e4f51aebe0cf4a1d167f1eaf2ff8361c86515ff4be57d",
+    "tools/test_provenance.py": "a3f50e9681685ddcbec00b70afe27d0838b5a59346caf37f287c621e5e9a9ebb",
+    "tools/toolchain.py": "ea525fa4ab4b06c3fc3c2c41c3f3ca70de20e403104288cc658a43c309c50120"
+  }
+}

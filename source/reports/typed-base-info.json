@@ -1,0 +1,5168 @@
+[
+  {
+    "addr": "0x12afec",
+    "name": "CCanHyundai::DealBaseInfo",
+    "symbols": [
+      "_ZN11CCanHyundai12DealBaseInfoEPh"
+    ],
+    "dependencies": {
+      "_Z14Can_TurnToModei": {
+        "addr": "0xc8d38",
+        "name": "Can_TurnToMode(int)",
+        "symbol": "_Z14Can_TurnToModei",
+        "types": [
+          "int"
+        ],
+        "return": "unsigned int",
+        "member": false,
+        "inferred_kuna_return": "unsigned int"
+      },
+      "_ZN4CCan7GotoWinEi": {
+        "addr": "0xc48d0",
+        "name": "CCan::GotoWin(int)",
+        "symbol": "_ZN4CCan7GotoWinEi",
+        "types": [
+          "void*",
+          "int"
+        ],
+        "return": "unsigned int",
+        "member": true,
+        "inferred_kuna_return": "unsigned int"
+      }
+    },
+    "types": [
+      "void*",
+      "unsigned char*"
+    ],
+    "return": "void",
+    "source": "abi/base_info.cpp",
+    "output": "evidence/typed-base-info/12afec.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-base-info/batch.assertions",
+    "assertions_sha256": "d25910641ff603d19a7f3dc866cb4bc114f4bfb89776f00fd1805bd444d27218",
+    "output_sha256": "897277bdb7b069c4ae1f8434797f7d49346e20a5e2ee435393f3cc36cbb67fd6",
+    "json_output": "evidence/typed-base-info/batch.json",
+    "json_sha256": "6f163901535a64462eac50e319ceef33c303d174d64019256001bc5d55874ea3"
+  },
+  {
+    "addr": "0x12c282",
+    "name": "CCanBaojun::DealBaseInfo",
+    "symbols": [
+      "_ZN10CCanBaojun12DealBaseInfoEPh"
+    ],
+    "dependencies": {
+      "_ZN10CCanBaojun11Deal730DoorEPh": {
+        "addr": "0x12c1e0",
+        "name": "CCanBaojun::Deal730Door(unsigned char*)",
+        "symbol": "_ZN10CCanBaojun11Deal730DoorEPh",
+        "types": [
+          "void*",
+          "unsigned char*"
+        ],
+        "return": "void",
+        "member": true,
+        "inferred_kuna_return": "void"
+      },
+      "_ZN10CCanBaojun12DealCommDoorEPh": {
+        "addr": "0x12c22a",
+        "name": "CCanBaojun::DealCommDoor(unsigned char*)",
+        "symbol": "_ZN10CCanBaojun12DealCommDoorEPh",
+        "types": [
+          "void*",
+          "unsigned char*"
+        ],
+        "return": "void",
+        "member": true,
+        "inferred_kuna_return": "void"
+      },
+      "_ZNK4CCan13GetCanSubTypeEv": {
+        "addr": "0xc48ca",
+        "name": "CCan::GetCanSubType() const",
+        "symbol": "_ZNK4CCan13GetCanSubTypeEv",
+        "types": [
+          "void*"
+        ],
+        "return": "unsigned int",
+        "member": true,
+        "inferred_kuna_return": "unsigned int"
+      }
+    },
+    "types": [
+      "void*",
+      "unsigned char*"
+    ],
+    "return": "void",
+    "source": "abi/base_info.cpp",
+    "output": "evidence/typed-base-info/12c282.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-base-info/batch.assertions",
+    "assertions_sha256": "d25910641ff603d19a7f3dc866cb4bc114f4bfb89776f00fd1805bd444d27218",
+    "output_sha256": "fcf2778a81fad5767595fef5ef83b5c03e63aae57d6af0a9f0aa276157013b98",
+    "json_output": "evidence/typed-base-info/batch.json",
+    "json_sha256": "6f163901535a64462eac50e319ceef33c303d174d64019256001bc5d55874ea3"
+  },
+  {
+    "addr": "0x138ce0",
+    "name": "CCanAudiA3::DealBaseInfo",
+    "symbols": [
+      "_ZN10CCanAudiA312DealBaseInfoEPh"
+    ],
+    "dependencies": {
+      "_ZN10CCanAudiA37DealKeyEh": {
+        "addr": "0x138c88",
+        "name": "CCanAudiA3::DealKey(unsigned char)",
+        "symbol": "_ZN10CCanAudiA37DealKeyEh",
+        "types": [
+          "void*",
+          "unsigned char"
+        ],
+        "return": "void",
+        "member": true,
+        "inferred_kuna_return": "void"
+      }
+    },
+    "types": [
+      "void*",
+      "unsigned char*"
+    ],
+    "return": "void",
+    "source": "abi/base_info.cpp",
+    "output": "evidence/typed-base-info/138ce0.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-base-info/batch.assertions",
+    "assertions_sha256": "d25910641ff603d19a7f3dc866cb4bc114f4bfb89776f00fd1805bd444d27218",
+    "output_sha256": "48034ce10a5906029b3bc2cc79a9e5f654c40168456f3ffd674da0a4168c7e6d",
+    "json_output": "evidence/typed-base-info/batch.json",
+    "json_sha256": "6f163901535a64462eac50e319ceef33c303d174d64019256001bc5d55874ea3"
+  },
+  {
+    "addr": "0x13ecf8",
+    "name": "CCanKadjar::DealBaseInfo",
+    "symbols": [
+      "_ZN10CCanKadjar12DealBaseInfoEPh"
+    ],
+    "dependencies": {
+      "_ZN4CCan7GotoWinEi": {
+        "addr": "0xc48d0",
+        "name": "CCan::GotoWin(int)",
+        "symbol": "_ZN4CCan7GotoWinEi",
+        "types": [
+          "void*",
+          "int"
+        ],
+        "return": "unsigned int",
+        "member": true,
+        "inferred_kuna_return": "unsigned int"
+      }
+    },
+    "types": [
+      "void*",
+      "unsigned char*"
+    ],
+    "return": "void",
+    "source": "abi/base_info.cpp",
+    "output": "evidence/typed-base-info/13ecf8.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-base-info/batch.assertions",
+    "assertions_sha256": "d25910641ff603d19a7f3dc866cb4bc114f4bfb89776f00fd1805bd444d27218",
+    "output_sha256": "6dc48e4d0fb45505e68b26a77cddb38f40faa04d793f0a0a199b2b62d4eb7a23",
+    "json_output": "evidence/typed-base-info/batch.json",
+    "json_sha256": "6f163901535a64462eac50e319ceef33c303d174d64019256001bc5d55874ea3"
+  },
+  {
+    "addr": "0x142428",
+    "name": "CCanZtDMx5::DealBaseInfo",
+    "symbols": [
+      "_ZN10CCanZtDMx512DealBaseInfoEPh"
+    ],
+    "dependencies": {
+      "_ZN4CCan7GotoWinEi": {
+        "addr": "0xc48d0",
+        "name": "CCan::GotoWin(int)",
+        "symbol": "_ZN4CCan7GotoWinEi",
+        "types": [
+          "void*",
+          "int"
+        ],
+        "return": "unsigned int",
+        "member": true,
+        "inferred_kuna_return": "unsigned int"
+      },
+      "_ZN4CCan8HandleACEv": {
+        "addr": "0xc5550",
+        "name": "CCan::HandleAC()",
+        "symbol": "_ZN4CCan8HandleACEv",
+        "types": [
+          "void*"
+        ],
+        "return": "unsigned int",
+        "member": true,
+        "inferred_kuna_return": "unsigned int"
+      },
+      "_ZNK4CCan13GetCanSubTypeEv": {
+        "addr": "0xc48ca",
+        "name": "CCan::GetCanSubType() const",
+        "symbol": "_ZNK4CCan13GetCanSubTypeEv",
+        "types": [
+          "void*"
+        ],
+        "return": "unsigned int",
+        "member": true,
+        "inferred_kuna_return": "unsigned int"
+      }
+    },
+    "types": [
+      "void*",
+      "unsigned char*"
+    ],
+    "return": "void",
+    "source": "abi/base_info.cpp",
+    "output": "evidence/typed-base-info/142428.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-base-info/batch.assertions",
+    "assertions_sha256": "d25910641ff603d19a7f3dc866cb4bc114f4bfb89776f00fd1805bd444d27218",
+    "output_sha256": "7ce5bcd39c90f5cec1bc27a60867cb259c75b87af7d73569a92f2855aefcab58",
+    "json_output": "evidence/typed-base-info/batch.json",
+    "json_sha256": "6f163901535a64462eac50e319ceef33c303d174d64019256001bc5d55874ea3"
+  },
+  {
+    "addr": "0x145b18",
+    "name": "CCanDfFg580::DealBaseInfo",
+    "symbols": [
+      "_ZN11CCanDfFg58012DealBaseInfoEPh"
+    ],
+    "dependencies": {
+      "_Z12GetTickCountv": {
+        "addr": "0xc8034",
+        "name": "GetTickCount()",
+        "symbol": "_Z12GetTickCountv",
+        "types": [],
+        "return": "unsigned int",
+        "member": false,
+        "inferred_kuna_return": "int4"
+      },
+      "_ZN4CCan15HandleKeyDirectEi": {
+        "addr": "0xc500c",
+        "name": "CCan::HandleKeyDirect(int)",
+        "symbol": "_ZN4CCan15HandleKeyDirectEi",
+        "types": [
+          "void*",
+          "int"
+        ],
+        "return": "unsigned int",
+        "member": true,
+        "inferred_kuna_return": "unsigned int"
+      }
+    },
+    "types": [
+      "void*",
+      "unsigned char*"
+    ],
+    "return": "void",
+    "source": "abi/base_info.cpp",
+    "output": "evidence/typed-base-info/145b18.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-base-info/batch.assertions",
+    "assertions_sha256": "d25910641ff603d19a7f3dc866cb4bc114f4bfb89776f00fd1805bd444d27218",
+    "output_sha256": "bb5b34a0ad6b5f3efbbc95da088ccebf99ed654a429d84b9cc22a7af39923288",
+    "json_output": "evidence/typed-base-info/batch.json",
+    "json_sha256": "6f163901535a64462eac50e319ceef33c303d174d64019256001bc5d55874ea3"
+  },
+  {
+    "addr": "0x147be0",
+    "name": "CCanB50_2016::DealBaseInfo",
+    "symbols": [
+      "_ZN12CCanB50_201612DealBaseInfoEPh"
+    ],
+    "dependencies": {
+      "_ZN4CCan7GotoWinEi": {
+        "addr": "0xc48d0",
+        "name": "CCan::GotoWin(int)",
+        "symbol": "_ZN4CCan7GotoWinEi",
+        "types": [
+          "void*",
+          "int"
+        ],
+        "return": "unsigned int",
+        "member": true,
+        "inferred_kuna_return": "unsigned int"
+      }
+    },
+    "types": [
+      "void*",
+      "unsigned char*"
+    ],
+    "return": "void",
+    "source": "abi/base_info.cpp",
+    "output": "evidence/typed-base-info/147be0.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-base-info/batch.assertions",
+    "assertions_sha256": "d25910641ff603d19a7f3dc866cb4bc114f4bfb89776f00fd1805bd444d27218",
+    "output_sha256": "40dd4bb4da8c71709ce5a348c4bf94ff2d8fbc7e470e2b06bbf4926074503b30",
+    "json_output": "evidence/typed-base-info/batch.json",
+    "json_sha256": "6f163901535a64462eac50e319ceef33c303d174d64019256001bc5d55874ea3"
+  },
+  {
+    "addr": "0x14c892",
+    "name": "CCanCcH2::DealBaseInfo",
+    "symbols": [
+      "_ZN8CCanCcH212DealBaseInfoEPh"
+    ],
+    "dependencies": {
+      "_Z5Sleepi": {
+        "addr": "0xc8ca8",
+        "name": "Sleep(int)",
+        "symbol": "_Z5Sleepi",
+        "types": [
+          "int"
+        ],
+        "return": "unsigned int",
+        "member": false,
+        "inferred_kuna_return": "cxa_finalize(void)"
+      },
+      "_ZN4CCan7GotoWinEi": {
+        "addr": "0xc48d0",
+        "name": "CCan::GotoWin(int)",
+        "symbol": "_ZN4CCan7GotoWinEi",
+        "types": [
+          "void*",
+          "int"
+        ],
+        "return": "unsigned int",
+        "member": true,
+        "inferred_kuna_return": "unsigned int"
+      },
+      "_ZN8CCanCcH29RevCamSetEh": {
+        "addr": "0x14c888",
+        "name": "CCanCcH2::RevCamSet(unsigned char)",
+        "symbol": "_ZN8CCanCcH29RevCamSetEh",
+        "types": [
+          "void*",
+          "unsigned char"
+        ],
+        "return": "void",
+        "member": true,
+        "inferred_kuna_return": "void"
+      }
+    },
+    "types": [
+      "void*",
+      "unsigned char*"
+    ],
+    "return": "void",
+    "source": "abi/base_info.cpp",
+    "output": "evidence/typed-base-info/14c892.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-base-info/batch.assertions",
+    "assertions_sha256": "d25910641ff603d19a7f3dc866cb4bc114f4bfb89776f00fd1805bd444d27218",
+    "output_sha256": "5504d84522e649355b178f4809161818a3ab7ffadab3ab6874fba2909cef0258",
+    "json_output": "evidence/typed-base-info/batch.json",
+    "json_sha256": "6f163901535a64462eac50e319ceef33c303d174d64019256001bc5d55874ea3"
+  },
+  {
+    "addr": "0x14eb14",
+    "name": "CCanRwRx5::DealBaseInfo",
+    "symbols": [
+      "_ZN9CCanRwRx512DealBaseInfoEPh"
+    ],
+    "dependencies": {
+      "_Z12GetTickCountv": {
+        "addr": "0xc8034",
+        "name": "GetTickCount()",
+        "symbol": "_Z12GetTickCountv",
+        "types": [],
+        "return": "unsigned int",
+        "member": false,
+        "inferred_kuna_return": "int4"
+      },
+      "_ZN4CCan15HandleKeyDirectEi": {
+        "addr": "0xc500c",
+        "name": "CCan::HandleKeyDirect(int)",
+        "symbol": "_ZN4CCan15HandleKeyDirectEi",
+        "types": [
+          "void*",
+          "int"
+        ],
+        "return": "unsigned int",
+        "member": true,
+        "inferred_kuna_return": "unsigned int"
+      }
+    },
+    "types": [
+      "void*",
+      "unsigned char*"
+    ],
+    "return": "void",
+    "source": "abi/base_info.cpp",
+    "output": "evidence/typed-base-info/14eb14.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-base-info/batch.assertions",
+    "assertions_sha256": "d25910641ff603d19a7f3dc866cb4bc114f4bfb89776f00fd1805bd444d27218",
+    "output_sha256": "a12f9dda4adfcc78212a908ba5ec1d07b129d78b570ec42f96706a7bda63accc",
+    "json_output": "evidence/typed-base-info/batch.json",
+    "json_sha256": "6f163901535a64462eac50e319ceef33c303d174d64019256001bc5d55874ea3"
+  },
+  {
+    "addr": "0x159854",
+    "name": "CCanJACRefineWc::DealBaseInfo",
+    "symbols": [
+      "_ZN15CCanJACRefineWc12DealBaseInfoEPh"
+    ],
+    "dependencies": {
+      "_Z12GetTickCountv": {
+        "addr": "0xc8034",
+        "name": "GetTickCount()",
+        "symbol": "_Z12GetTickCountv",
+        "types": [],
+        "return": "unsigned int",
+        "member": false,
+        "inferred_kuna_return": "int4"
+      },
+      "_ZN4CCan15HandleKeyDirectEi": {
+        "addr": "0xc500c",
+        "name": "CCan::HandleKeyDirect(int)",
+        "symbol": "_ZN4CCan15HandleKeyDirectEi",
+        "types": [
+          "void*",
+          "int"
+        ],
+        "return": "unsigned int",
+        "member": true,
+        "inferred_kuna_return": "unsigned int"
+      }
+    },
+    "types": [
+      "void*",
+      "unsigned char*"
+    ],
+    "return": "void",
+    "source": "abi/base_info.cpp",
+    "output": "evidence/typed-base-info/159854.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-base-info/batch.assertions",
+    "assertions_sha256": "d25910641ff603d19a7f3dc866cb4bc114f4bfb89776f00fd1805bd444d27218",
+    "output_sha256": "aa133d4123e124a5dd3880863752d086b8382fb065eb80414059d1c28009ed77",
+    "json_output": "evidence/typed-base-info/batch.json",
+    "json_sha256": "6f163901535a64462eac50e319ceef33c303d174d64019256001bc5d55874ea3"
+  },
+  {
+    "addr": "0x166000",
+    "name": "CCanTouaregWc::DealBaseInfo",
+    "symbols": [
+      "_ZN13CCanTouaregWc12DealBaseInfoEPh"
+    ],
+    "dependencies": {
+      "_Z12GetTickCountv": {
+        "addr": "0xc8034",
+        "name": "GetTickCount()",
+        "symbol": "_Z12GetTickCountv",
+        "types": [],
+        "return": "unsigned int",
+        "member": false,
+        "inferred_kuna_return": "int4"
+      },
+      "_Z14Can_GetFsCanTpv": {
+        "addr": "0xc82b0",
+        "name": "Can_GetFsCanTp()",
+        "symbol": "_Z14Can_GetFsCanTpv",
+        "types": [],
+        "return": "unsigned int",
+        "member": false,
+        "inferred_kuna_return": "unsigned int"
+      },
+      "_ZN4CCan15HandleKeyDirectEi": {
+        "addr": "0xc500c",
+        "name": "CCan::HandleKeyDirect(int)",
+        "symbol": "_ZN4CCan15HandleKeyDirectEi",
+        "types": [
+          "void*",
+          "int"
+        ],
+        "return": "unsigned int",
+        "member": true,
+        "inferred_kuna_return": "unsigned int"
+      },
+      "_ZN4CCan7GotoWinEi": {
+        "addr": "0xc48d0",
+        "name": "CCan::GotoWin(int)",
+        "symbol": "_ZN4CCan7GotoWinEi",
+        "types": [
+          "void*",
+          "int"
+        ],
+        "return": "unsigned int",
+        "member": true,
+        "inferred_kuna_return": "unsigned int"
+      }
+    },
+    "types": [
+      "void*",
+      "unsigned char*"
+    ],
+    "return": "void",
+    "source": "abi/base_info.cpp",
+    "output": "evidence/typed-base-info/166000.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-base-info/batch.assertions",
+    "assertions_sha256": "d25910641ff603d19a7f3dc866cb4bc114f4bfb89776f00fd1805bd444d27218",
+    "output_sha256": "c582732e0c9092c145d74afef81ae3fd2abcabab0d2b0d26f2eba1ba73ad644c",
+    "json_output": "evidence/typed-base-info/batch.json",
+    "json_sha256": "6f163901535a64462eac50e319ceef33c303d174d64019256001bc5d55874ea3"
+  },
+  {
+    "addr": "0x166eb4",
+    "name": "CCanAlsvinV7Wc::DealBaseInfo",
+    "symbols": [
+      "_ZN14CCanAlsvinV7Wc12DealBaseInfoEPh"
+    ],
+    "dependencies": {
+      "_Z12GetTickCountv": {
+        "addr": "0xc8034",
+        "name": "GetTickCount()",
+        "symbol": "_Z12GetTickCountv",
+        "types": [],
+        "return": "unsigned int",
+        "member": false,
+        "inferred_kuna_return": "int4"
+      },
+      "_ZN4CCan15HandleKeyDirectEi": {
+        "addr": "0xc500c",
+        "name": "CCan::HandleKeyDirect(int)",
+        "symbol": "_ZN4CCan15HandleKeyDirectEi",
+        "types": [
+          "void*",
+          "int"
+        ],
+        "return": "unsigned int",
+        "member": true,
+        "inferred_kuna_return": "unsigned int"
+      },
+      "_ZN4CCan9GetBtInfoEv": {
+        "addr": "0xc4f9c",
+        "name": "CCan::GetBtInfo()",
+        "symbol": "_ZN4CCan9GetBtInfoEv",
+        "types": [
+          "void*"
+        ],
+        "return": "unsigned int",
+        "member": true,
+        "inferred_kuna_return": "unsigned int"
+      }
+    },
+    "types": [
+      "void*",
+      "unsigned char*"
+    ],
+    "return": "void",
+    "source": "abi/base_info.cpp",
+    "output": "evidence/typed-base-info/166eb4.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-base-info/batch.assertions",
+    "assertions_sha256": "d25910641ff603d19a7f3dc866cb4bc114f4bfb89776f00fd1805bd444d27218",
+    "output_sha256": "3b79beb5119c35708d0fa69d51c2030479ffc859a34d49660a8c50e11dfbfde4",
+    "json_output": "evidence/typed-base-info/batch.json",
+    "json_sha256": "6f163901535a64462eac50e319ceef33c303d174d64019256001bc5d55874ea3"
+  },
+  {
+    "addr": "0x16a298",
+    "name": "CCanBmwWithCD::DealBaseInfo",
+    "symbols": [
+      "_ZN13CCanBmwWithCD12DealBaseInfoEPh"
+    ],
+    "dependencies": {
+      "_ZN4CCan7GotoWinEi": {
+        "addr": "0xc48d0",
+        "name": "CCan::GotoWin(int)",
+        "symbol": "_ZN4CCan7GotoWinEi",
+        "types": [
+          "void*",
+          "int"
+        ],
+        "return": "unsigned int",
+        "member": true,
+        "inferred_kuna_return": "unsigned int"
+      }
+    },
+    "types": [
+      "void*",
+      "unsigned char*"
+    ],
+    "return": "void",
+    "source": "abi/base_info.cpp",
+    "output": "evidence/typed-base-info/16a298.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-base-info/batch.assertions",
+    "assertions_sha256": "d25910641ff603d19a7f3dc866cb4bc114f4bfb89776f00fd1805bd444d27218",
+    "output_sha256": "9347615dfebdcfa17b3157fa948e1f4518a9f2bd9b10189d7fdf84b8c0938236",
+    "json_output": "evidence/typed-base-info/batch.json",
+    "json_sha256": "6f163901535a64462eac50e319ceef33c303d174d64019256001bc5d55874ea3"
+  },
+  {
+    "addr": "0x16aadc",
+    "name": "CCanMondeoChiaxWc::DealBaseInfo",
+    "symbols": [
+      "_ZN17CCanMondeoChiaxWc12DealBaseInfoEPh"
+    ],
+    "dependencies": {
+      "_Z12GetTickCountv": {
+        "addr": "0xc8034",
+        "name": "GetTickCount()",
+        "symbol": "_Z12GetTickCountv",
+        "types": [],
+        "return": "unsigned int",
+        "member": false,
+        "inferred_kuna_return": "int4"
+      },
+      "_ZN17CCanMondeoChiaxWc9CalcRadarEhh": {
+        "addr": "0x16aab8",
+        "name": "CCanMondeoChiaxWc::CalcRadar(unsigned char, unsigned char)",
+        "symbol": "_ZN17CCanMondeoChiaxWc9CalcRadarEhh",
+        "types": [
+          "void*",
+          "unsigned char",
+          "unsigned char"
+        ],
+        "return": "unsigned char",
+        "member": true,
+        "inferred_kuna_return": "char"
+      },
+      "_ZN4CCan11HandleRadarEi": {
+        "addr": "0xc48e4",
+        "name": "CCan::HandleRadar(int)",
+        "symbol": "_ZN4CCan11HandleRadarEi",
+        "types": [
+          "void*",
+          "int"
+        ],
+        "return": "unsigned int",
+        "member": true,
+        "inferred_kuna_return": "unsigned int"
+      },
+      "_ZN4CCan15HandleKeyDirectEi": {
+        "addr": "0xc500c",
+        "name": "CCan::HandleKeyDirect(int)",
+        "symbol": "_ZN4CCan15HandleKeyDirectEi",
+        "types": [
+          "void*",
+          "int"
+        ],
+        "return": "unsigned int",
+        "member": true,
+        "inferred_kuna_return": "unsigned int"
+      },
+      "_ZN4CCan8HandleACEv": {
+        "addr": "0xc5550",
+        "name": "CCan::HandleAC()",
+        "symbol": "_ZN4CCan8HandleACEv",
+        "types": [
+          "void*"
+        ],
+        "return": "unsigned int",
+        "member": true,
+        "inferred_kuna_return": "unsigned int"
+      }
+    },
+    "types": [
+      "void*",
+      "unsigned char*"
+    ],
+    "return": "void",
+    "source": "abi/base_info.cpp",
+    "output": "evidence/typed-base-info/16aadc.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-base-info/batch.assertions",
+    "assertions_sha256": "d25910641ff603d19a7f3dc866cb4bc114f4bfb89776f00fd1805bd444d27218",
+    "output_sha256": "650646315cb7a88c48f195374251e9c05ca6674962262a002a5e633077a3c4cb",
+    "json_output": "evidence/typed-base-info/batch.json",
+    "json_sha256": "6f163901535a64462eac50e319ceef33c303d174d64019256001bc5d55874ea3"
+  },
+  {
+    "addr": "0x16cd00",
+    "name": "CCanGolfWc::DealBaseInfo",
+    "symbols": [
+      "_ZN10CCanGolfWc12DealBaseInfoEPh"
+    ],
+    "dependencies": {
+      "_Z12GetTickCountv": {
+        "addr": "0xc8034",
+        "name": "GetTickCount()",
+        "symbol": "_Z12GetTickCountv",
+        "types": [],
+        "return": "unsigned int",
+        "member": false,
+        "inferred_kuna_return": "int4"
+      },
+      "_ZN4CCan15HandleKeyDirectEi": {
+        "addr": "0xc500c",
+        "name": "CCan::HandleKeyDirect(int)",
+        "symbol": "_ZN4CCan15HandleKeyDirectEi",
+        "types": [
+          "void*",
+          "int"
+        ],
+        "return": "unsigned int",
+        "member": true,
+        "inferred_kuna_return": "unsigned int"
+      },
+      "_ZN4CCan7GotoWinEi": {
+        "addr": "0xc48d0",
+        "name": "CCan::GotoWin(int)",
+        "symbol": "_ZN4CCan7GotoWinEi",
+        "types": [
+          "void*",
+          "int"
+        ],
+        "return": "unsigned int",
+        "member": true,
+        "inferred_kuna_return": "unsigned int"
+      }
+    },
+    "types": [
+      "void*",
+      "unsigned char*"
+    ],
+    "return": "void",
+    "source": "abi/base_info.cpp",
+    "output": "evidence/typed-base-info/16cd00.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-base-info/batch.assertions",
+    "assertions_sha256": "d25910641ff603d19a7f3dc866cb4bc114f4bfb89776f00fd1805bd444d27218",
+    "output_sha256": "3c69268ed2b46f82b22cdecd205d89e0e29c9bc77a393d9e22122d8eb1b8ffb1",
+    "json_output": "evidence/typed-base-info/batch.json",
+    "json_sha256": "6f163901535a64462eac50e319ceef33c303d174d64019256001bc5d55874ea3"
+  },
+  {
+    "addr": "0x16f094",
+    "name": "CCanVwWc::DealBaseInfo",
+    "symbols": [
+      "_ZN8CCanVwWc12DealBaseInfoEPh"
+    ],
+    "dependencies": {
+      "_Z12GetTickCountv": {
+        "addr": "0xc8034",
+        "name": "GetTickCount()",
+        "symbol": "_Z12GetTickCountv",
+        "types": [],
+        "return": "unsigned int",
+        "member": false,
+        "inferred_kuna_return": "int4"
+      },
+      "_ZN4CCan11HandleRadarEi": {
+        "addr": "0xc48e4",
+        "name": "CCan::HandleRadar(int)",
+        "symbol": "_ZN4CCan11HandleRadarEi",
+        "types": [
+          "void*",
+          "int"
+        ],
+        "return": "unsigned int",
+        "member": true,
+        "inferred_kuna_return": "unsigned int"
+      },
+      "_ZN4CCan15HandleKeyDirectEi": {
+        "addr": "0xc500c",
+        "name": "CCan::HandleKeyDirect(int)",
+        "symbol": "_ZN4CCan15HandleKeyDirectEi",
+        "types": [
+          "void*",
+          "int"
+        ],
+        "return": "unsigned int",
+        "member": true,
+        "inferred_kuna_return": "unsigned int"
+      },
+      "_ZN4CCan7GotoWinEi": {
+        "addr": "0xc48d0",
+        "name": "CCan::GotoWin(int)",
+        "symbol": "_ZN4CCan7GotoWinEi",
+        "types": [
+          "void*",
+          "int"
+        ],
+        "return": "unsigned int",
+        "member": true,
+        "inferred_kuna_return": "unsigned int"
+      },
+      "_ZN8CCanVwWc9CalcRadarEh": {
+        "addr": "0x16f074",
+        "name": "CCanVwWc::CalcRadar(unsigned char)",
+        "symbol": "_ZN8CCanVwWc9CalcRadarEh",
+        "types": [
+          "void*",
+          "unsigned char"
+        ],
+        "return": "unsigned char",
+        "member": true,
+        "inferred_kuna_return": "char"
+      }
+    },
+    "types": [
+      "void*",
+      "unsigned char*"
+    ],
+    "return": "void",
+    "source": "abi/base_info.cpp",
+    "output": "evidence/typed-base-info/16f094.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-base-info/batch.assertions",
+    "assertions_sha256": "d25910641ff603d19a7f3dc866cb4bc114f4bfb89776f00fd1805bd444d27218",
+    "output_sha256": "ff825ca3589599b2d8aaf57e05be385c4933b609b3521658bf58e014cf4464d1",
+    "json_output": "evidence/typed-base-info/batch.json",
+    "json_sha256": "6f163901535a64462eac50e319ceef33c303d174d64019256001bc5d55874ea3"
+  },
+  {
+    "addr": "0x16fafc",
+    "name": "CCanToyotaWc::DealBaseInfo",
+    "symbols": [
+      "_ZN12CCanToyotaWc12DealBaseInfoEPh"
+    ],
+    "dependencies": {
+      "_Z11Can_MuteSeth": {
+        "addr": "0xc8c18",
+        "name": "Can_MuteSet(unsigned char)",
+        "symbol": "_Z11Can_MuteSeth",
+        "types": [
+          "unsigned char"
+        ],
+        "return": "unsigned int",
+        "member": false,
+        "inferred_kuna_return": "unsigned int"
+      },
+      "_Z12GetTickCountv": {
+        "addr": "0xc8034",
+        "name": "GetTickCount()",
+        "symbol": "_Z12GetTickCountv",
+        "types": [],
+        "return": "unsigned int",
+        "member": false,
+        "inferred_kuna_return": "int4"
+      },
+      "_ZN4CCan10SwStudyingEii": {
+        "addr": "0xc50a4",
+        "name": "CCan::SwStudying(int, int)",
+        "symbol": "_ZN4CCan10SwStudyingEii",
+        "types": [
+          "void*",
+          "int",
+          "int"
+        ],
+        "return": "unsigned int",
+        "member": true,
+        "inferred_kuna_return": "unsigned int"
+      },
+      "_ZN4CCan15HandleKeyDirectEi": {
+        "addr": "0xc500c",
+        "name": "CCan::HandleKeyDirect(int)",
+        "symbol": "_ZN4CCan15HandleKeyDirectEi",
+        "types": [
+          "void*",
+          "int"
+        ],
+        "return": "unsigned int",
+        "member": true,
+        "inferred_kuna_return": "unsigned int"
+      },
+      "_ZN4CCan7GotoWinEi": {
+        "addr": "0xc48d0",
+        "name": "CCan::GotoWin(int)",
+        "symbol": "_ZN4CCan7GotoWinEi",
+        "types": [
+          "void*",
+          "int"
+        ],
+        "return": "unsigned int",
+        "member": true,
+        "inferred_kuna_return": "unsigned int"
+      }
+    },
+    "types": [
+      "void*",
+      "unsigned char*"
+    ],
+    "return": "void",
+    "source": "abi/base_info.cpp",
+    "output": "evidence/typed-base-info/16fafc.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-base-info/batch.assertions",
+    "assertions_sha256": "d25910641ff603d19a7f3dc866cb4bc114f4bfb89776f00fd1805bd444d27218",
+    "output_sha256": "7c3dba27e3bcfa09eb3ba59967bb170e347356a870d5de197ca0c559d75b87e8",
+    "json_output": "evidence/typed-base-info/batch.json",
+    "json_sha256": "6f163901535a64462eac50e319ceef33c303d174d64019256001bc5d55874ea3"
+  },
+  {
+    "addr": "0x171314",
+    "name": "CCanSciRzc::DealBaseInfo",
+    "symbols": [
+      "_ZN10CCanSciRzc12DealBaseInfoEPh"
+    ],
+    "dependencies": {
+      "_ZN10CCanSciRzc8Temp2StrEih": {
+        "addr": "0x1712bc",
+        "name": "CCanSciRzc::Temp2Str(int, unsigned char)",
+        "symbol": "_ZN10CCanSciRzc8Temp2StrEih",
+        "types": [
+          "void*",
+          "int",
+          "unsigned char"
+        ],
+        "return": "unsigned int",
+        "member": true,
+        "inferred_kuna_return": "unsigned int"
+      },
+      "_ZN4CCan8HandleACEv": {
+        "addr": "0xc5550",
+        "name": "CCan::HandleAC()",
+        "symbol": "_ZN4CCan8HandleACEv",
+        "types": [
+          "void*"
+        ],
+        "return": "unsigned int",
+        "member": true,
+        "inferred_kuna_return": "unsigned int"
+      }
+    },
+    "types": [
+      "void*",
+      "unsigned char*"
+    ],
+    "return": "void",
+    "source": "abi/base_info.cpp",
+    "output": "evidence/typed-base-info/171314.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-base-info/batch.assertions",
+    "assertions_sha256": "d25910641ff603d19a7f3dc866cb4bc114f4bfb89776f00fd1805bd444d27218",
+    "output_sha256": "2009786e5ed84747586f7d434730b40359b08920130ef0d1b3ac63fc54fa0dbc",
+    "json_output": "evidence/typed-base-info/batch.json",
+    "json_sha256": "6f163901535a64462eac50e319ceef33c303d174d64019256001bc5d55874ea3"
+  },
+  {
+    "addr": "0x174610",
+    "name": "CCanPsaWc::DealBaseInfo",
+    "symbols": [
+      "_ZN9CCanPsaWc12DealBaseInfoEPh"
+    ],
+    "dependencies": {
+      "_Z12GetTickCountv": {
+        "addr": "0xc8034",
+        "name": "GetTickCount()",
+        "symbol": "_Z12GetTickCountv",
+        "types": [],
+        "return": "unsigned int",
+        "member": false,
+        "inferred_kuna_return": "int4"
+      },
+      "_ZN4CCan15HandleKeyDirectEi": {
+        "addr": "0xc500c",
+        "name": "CCan::HandleKeyDirect(int)",
+        "symbol": "_ZN4CCan15HandleKeyDirectEi",
+        "types": [
+          "void*",
+          "int"
+        ],
+        "return": "unsigned int",
+        "member": true,
+        "inferred_kuna_return": "unsigned int"
+      },
+      "_ZN4CCan7GotoWinEi": {
+        "addr": "0xc48d0",
+        "name": "CCan::GotoWin(int)",
+        "symbol": "_ZN4CCan7GotoWinEi",
+        "types": [
+          "void*",
+          "int"
+        ],
+        "return": "unsigned int",
+        "member": true,
+        "inferred_kuna_return": "unsigned int"
+      }
+    },
+    "types": [
+      "void*",
+      "unsigned char*"
+    ],
+    "return": "void",
+    "source": "abi/base_info.cpp",
+    "output": "evidence/typed-base-info/174610.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-base-info/batch.assertions",
+    "assertions_sha256": "d25910641ff603d19a7f3dc866cb4bc114f4bfb89776f00fd1805bd444d27218",
+    "output_sha256": "3e637d3ed370603e74461e8a2b14cb0465fd24e54c5457deb85498e4d57da1e9",
+    "json_output": "evidence/typed-base-info/batch.json",
+    "json_sha256": "6f163901535a64462eac50e319ceef33c303d174d64019256001bc5d55874ea3"
+  },
+  {
+    "addr": "0x176de0",
+    "name": "CCanNissanWc::DealBaseInfo",
+    "symbols": [
+      "_ZN12CCanNissanWc12DealBaseInfoEPh"
+    ],
+    "dependencies": {
+      "_Z12GetTickCountv": {
+        "addr": "0xc8034",
+        "name": "GetTickCount()",
+        "symbol": "_Z12GetTickCountv",
+        "types": [],
+        "return": "unsigned int",
+        "member": false,
+        "inferred_kuna_return": "int4"
+      },
+      "_ZN4CCan15HandleKeyDirectEi": {
+        "addr": "0xc500c",
+        "name": "CCan::HandleKeyDirect(int)",
+        "symbol": "_ZN4CCan15HandleKeyDirectEi",
+        "types": [
+          "void*",
+          "int"
+        ],
+        "return": "unsigned int",
+        "member": true,
+        "inferred_kuna_return": "unsigned int"
+      },
+      "_ZN4CCan9GetBtInfoEv": {
+        "addr": "0xc4f9c",
+        "name": "CCan::GetBtInfo()",
+        "symbol": "_ZN4CCan9GetBtInfoEv",
+        "types": [
+          "void*"
+        ],
+        "return": "unsigned int",
+        "member": true,
+        "inferred_kuna_return": "unsigned int"
+      },
+      "_ZNK4CCan13GetCanSubTypeEv": {
+        "addr": "0xc48ca",
+        "name": "CCan::GetCanSubType() const",
+        "symbol": "_ZNK4CCan13GetCanSubTypeEv",
+        "types": [
+          "void*"
+        ],
+        "return": "unsigned int",
+        "member": true,
+        "inferred_kuna_return": "unsigned int"
+      }
+    },
+    "types": [
+      "void*",
+      "unsigned char*"
+    ],
+    "return": "void",
+    "source": "abi/base_info.cpp",
+    "output": "evidence/typed-base-info/176de0.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-base-info/batch.assertions",
+    "assertions_sha256": "d25910641ff603d19a7f3dc866cb4bc114f4bfb89776f00fd1805bd444d27218",
+    "output_sha256": "4e9cd7f324acef89b7eae78979957bff80c9dbde5b1efbbcc7f76473f95ce851",
+    "json_output": "evidence/typed-base-info/batch.json",
+    "json_sha256": "6f163901535a64462eac50e319ceef33c303d174d64019256001bc5d55874ea3"
+  },
+  {
+    "addr": "0x178704",
+    "name": "CCanGmWc::DealBaseInfo",
+    "symbols": [
+      "_ZN8CCanGmWc12DealBaseInfoEPh"
+    ],
+    "dependencies": {
+      "_Z12GetTickCountv": {
+        "addr": "0xc8034",
+        "name": "GetTickCount()",
+        "symbol": "_Z12GetTickCountv",
+        "types": [],
+        "return": "unsigned int",
+        "member": false,
+        "inferred_kuna_return": "int4"
+      },
+      "_ZN4CCan15HandleKeyDirectEi": {
+        "addr": "0xc500c",
+        "name": "CCan::HandleKeyDirect(int)",
+        "symbol": "_ZN4CCan15HandleKeyDirectEi",
+        "types": [
+          "void*",
+          "int"
+        ],
+        "return": "unsigned int",
+        "member": true,
+        "inferred_kuna_return": "unsigned int"
+      },
+      "_ZN4CCan9GetBtInfoEv": {
+        "addr": "0xc4f9c",
+        "name": "CCan::GetBtInfo()",
+        "symbol": "_ZN4CCan9GetBtInfoEv",
+        "types": [
+          "void*"
+        ],
+        "return": "unsigned int",
+        "member": true,
+        "inferred_kuna_return": "unsigned int"
+      }
+    },
+    "types": [
+      "void*",
+      "unsigned char*"
+    ],
+    "return": "void",
+    "source": "abi/base_info.cpp",
+    "output": "evidence/typed-base-info/178704.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-base-info/batch.assertions",
+    "assertions_sha256": "d25910641ff603d19a7f3dc866cb4bc114f4bfb89776f00fd1805bd444d27218",
+    "output_sha256": "16405413087c98acb2ee6d85bbb9788655cea5b004d459eb5d2c0853ab7bc799",
+    "json_output": "evidence/typed-base-info/batch.json",
+    "json_sha256": "6f163901535a64462eac50e319ceef33c303d174d64019256001bc5d55874ea3"
+  },
+  {
+    "addr": "0x179b84",
+    "name": "CCanAudi_ZMYT::DealBaseInfo",
+    "symbols": [
+      "_ZN13CCanAudi_ZMYT12DealBaseInfoEPh"
+    ],
+    "dependencies": {
+      "_ZN4CCan7GotoWinEi": {
+        "addr": "0xc48d0",
+        "name": "CCan::GotoWin(int)",
+        "symbol": "_ZN4CCan7GotoWinEi",
+        "types": [
+          "void*",
+          "int"
+        ],
+        "return": "unsigned int",
+        "member": true,
+        "inferred_kuna_return": "unsigned int"
+      },
+      "_ZNK4CCan13GetCanSubTypeEv": {
+        "addr": "0xc48ca",
+        "name": "CCan::GetCanSubType() const",
+        "symbol": "_ZNK4CCan13GetCanSubTypeEv",
+        "types": [
+          "void*"
+        ],
+        "return": "unsigned int",
+        "member": true,
+        "inferred_kuna_return": "unsigned int"
+      }
+    },
+    "types": [
+      "void*",
+      "unsigned char*"
+    ],
+    "return": "void",
+    "source": "abi/base_info.cpp",
+    "output": "evidence/typed-base-info/179b84.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-base-info/batch.assertions",
+    "assertions_sha256": "d25910641ff603d19a7f3dc866cb4bc114f4bfb89776f00fd1805bd444d27218",
+    "output_sha256": "900459deb88e5c70e43b612c24a4487051d7cd043203d9c78124d95c01363114",
+    "json_output": "evidence/typed-base-info/batch.json",
+    "json_sha256": "6f163901535a64462eac50e319ceef33c303d174d64019256001bc5d55874ea3"
+  },
+  {
+    "addr": "0x17a620",
+    "name": "CCanHyundaiWc::DealBaseInfo",
+    "symbols": [
+      "_ZN13CCanHyundaiWc12DealBaseInfoEPh"
+    ],
+    "dependencies": {
+      "_Z12GetTickCountv": {
+        "addr": "0xc8034",
+        "name": "GetTickCount()",
+        "symbol": "_Z12GetTickCountv",
+        "types": [],
+        "return": "unsigned int",
+        "member": false,
+        "inferred_kuna_return": "int4"
+      },
+      "_ZN4CCan15HandleKeyDirectEi": {
+        "addr": "0xc500c",
+        "name": "CCan::HandleKeyDirect(int)",
+        "symbol": "_ZN4CCan15HandleKeyDirectEi",
+        "types": [
+          "void*",
+          "int"
+        ],
+        "return": "unsigned int",
+        "member": true,
+        "inferred_kuna_return": "unsigned int"
+      }
+    },
+    "types": [
+      "void*",
+      "unsigned char*"
+    ],
+    "return": "void",
+    "source": "abi/base_info.cpp",
+    "output": "evidence/typed-base-info/17a620.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-base-info/batch.assertions",
+    "assertions_sha256": "d25910641ff603d19a7f3dc866cb4bc114f4bfb89776f00fd1805bd444d27218",
+    "output_sha256": "bba006840e73423bd20f17be6cec25e68051145415c5c48625b5929380981da9",
+    "json_output": "evidence/typed-base-info/batch.json",
+    "json_sha256": "6f163901535a64462eac50e319ceef33c303d174d64019256001bc5d55874ea3"
+  },
+  {
+    "addr": "0x17b39c",
+    "name": "CCanCCWc::DealBaseInfo",
+    "symbols": [
+      "_ZN8CCanCCWc12DealBaseInfoEPh"
+    ],
+    "dependencies": {
+      "_Z12GetTickCountv": {
+        "addr": "0xc8034",
+        "name": "GetTickCount()",
+        "symbol": "_Z12GetTickCountv",
+        "types": [],
+        "return": "unsigned int",
+        "member": false,
+        "inferred_kuna_return": "int4"
+      },
+      "_ZN4CCan15HandleKeyDirectEi": {
+        "addr": "0xc500c",
+        "name": "CCan::HandleKeyDirect(int)",
+        "symbol": "_ZN4CCan15HandleKeyDirectEi",
+        "types": [
+          "void*",
+          "int"
+        ],
+        "return": "unsigned int",
+        "member": true,
+        "inferred_kuna_return": "unsigned int"
+      }
+    },
+    "types": [
+      "void*",
+      "unsigned char*"
+    ],
+    "return": "void",
+    "source": "abi/base_info.cpp",
+    "output": "evidence/typed-base-info/17b39c.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-base-info/batch.assertions",
+    "assertions_sha256": "d25910641ff603d19a7f3dc866cb4bc114f4bfb89776f00fd1805bd444d27218",
+    "output_sha256": "207404e7db98ffb4619189c631b6a1cafe292bb558a1bb99f7419760d2af089f",
+    "json_output": "evidence/typed-base-info/batch.json",
+    "json_sha256": "6f163901535a64462eac50e319ceef33c303d174d64019256001bc5d55874ea3"
+  },
+  {
+    "addr": "0x17c184",
+    "name": "CCanHondaWc::DealBaseInfo",
+    "symbols": [
+      "_ZN11CCanHondaWc12DealBaseInfoEPh"
+    ],
+    "dependencies": {
+      "_Z12GetTickCountv": {
+        "addr": "0xc8034",
+        "name": "GetTickCount()",
+        "symbol": "_Z12GetTickCountv",
+        "types": [],
+        "return": "unsigned int",
+        "member": false,
+        "inferred_kuna_return": "int4"
+      },
+      "_ZN4CCan10SwStudyingEii": {
+        "addr": "0xc50a4",
+        "name": "CCan::SwStudying(int, int)",
+        "symbol": "_ZN4CCan10SwStudyingEii",
+        "types": [
+          "void*",
+          "int",
+          "int"
+        ],
+        "return": "unsigned int",
+        "member": true,
+        "inferred_kuna_return": "unsigned int"
+      },
+      "_ZN4CCan15HandleKeyDirectEi": {
+        "addr": "0xc500c",
+        "name": "CCan::HandleKeyDirect(int)",
+        "symbol": "_ZN4CCan15HandleKeyDirectEi",
+        "types": [
+          "void*",
+          "int"
+        ],
+        "return": "unsigned int",
+        "member": true,
+        "inferred_kuna_return": "unsigned int"
+      },
+      "_ZN4CCan9GetBtInfoEv": {
+        "addr": "0xc4f9c",
+        "name": "CCan::GetBtInfo()",
+        "symbol": "_ZN4CCan9GetBtInfoEv",
+        "types": [
+          "void*"
+        ],
+        "return": "unsigned int",
+        "member": true,
+        "inferred_kuna_return": "unsigned int"
+      },
+      "_ZNK4CCan13GetCanSubTypeEv": {
+        "addr": "0xc48ca",
+        "name": "CCan::GetCanSubType() const",
+        "symbol": "_ZNK4CCan13GetCanSubTypeEv",
+        "types": [
+          "void*"
+        ],
+        "return": "unsigned int",
+        "member": true,
+        "inferred_kuna_return": "unsigned int"
+      }
+    },
+    "types": [
+      "void*",
+      "unsigned char*"
+    ],
+    "return": "void",
+    "source": "abi/base_info.cpp",
+    "output": "evidence/typed-base-info/17c184.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-base-info/batch.assertions",
+    "assertions_sha256": "d25910641ff603d19a7f3dc866cb4bc114f4bfb89776f00fd1805bd444d27218",
+    "output_sha256": "60b091f18d682d4962b4d07268a6457b061cf9e51c046509c7f396233c7a8083",
+    "json_output": "evidence/typed-base-info/batch.json",
+    "json_sha256": "6f163901535a64462eac50e319ceef33c303d174d64019256001bc5d55874ea3"
+  },
+  {
+    "addr": "0x17da74",
+    "name": "CCanFordWc::DealBaseInfo",
+    "symbols": [
+      "_ZN10CCanFordWc12DealBaseInfoEPh"
+    ],
+    "dependencies": {
+      "_Z12GetTickCountv": {
+        "addr": "0xc8034",
+        "name": "GetTickCount()",
+        "symbol": "_Z12GetTickCountv",
+        "types": [],
+        "return": "unsigned int",
+        "member": false,
+        "inferred_kuna_return": "int4"
+      },
+      "_ZN4CCan15HandleKeyDirectEi": {
+        "addr": "0xc500c",
+        "name": "CCan::HandleKeyDirect(int)",
+        "symbol": "_ZN4CCan15HandleKeyDirectEi",
+        "types": [
+          "void*",
+          "int"
+        ],
+        "return": "unsigned int",
+        "member": true,
+        "inferred_kuna_return": "unsigned int"
+      },
+      "_ZN4CCan9GetBtInfoEv": {
+        "addr": "0xc4f9c",
+        "name": "CCan::GetBtInfo()",
+        "symbol": "_ZN4CCan9GetBtInfoEv",
+        "types": [
+          "void*"
+        ],
+        "return": "unsigned int",
+        "member": true,
+        "inferred_kuna_return": "unsigned int"
+      },
+      "_ZNK4CCan13GetCanSubTypeEv": {
+        "addr": "0xc48ca",
+        "name": "CCan::GetCanSubType() const",
+        "symbol": "_ZNK4CCan13GetCanSubTypeEv",
+        "types": [
+          "void*"
+        ],
+        "return": "unsigned int",
+        "member": true,
+        "inferred_kuna_return": "unsigned int"
+      }
+    },
+    "types": [
+      "void*",
+      "unsigned char*"
+    ],
+    "return": "void",
+    "source": "abi/base_info.cpp",
+    "output": "evidence/typed-base-info/17da74.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-base-info/batch.assertions",
+    "assertions_sha256": "d25910641ff603d19a7f3dc866cb4bc114f4bfb89776f00fd1805bd444d27218",
+    "output_sha256": "0f672683df751a473f08bcd530115b73110d0c25d8c66bfad3cd2120f65aed7f",
+    "json_output": "evidence/typed-base-info/batch.json",
+    "json_sha256": "6f163901535a64462eac50e319ceef33c303d174d64019256001bc5d55874ea3"
+  },
+  {
+    "addr": "0x17f694",
+    "name": "CCanBJ20Wc::DealBaseInfo",
+    "symbols": [
+      "_ZN10CCanBJ20Wc12DealBaseInfoEPh"
+    ],
+    "dependencies": {
+      "_Z12GetTickCountv": {
+        "addr": "0xc8034",
+        "name": "GetTickCount()",
+        "symbol": "_Z12GetTickCountv",
+        "types": [],
+        "return": "unsigned int",
+        "member": false,
+        "inferred_kuna_return": "int4"
+      },
+      "_ZN4CCan15HandleKeyDirectEi": {
+        "addr": "0xc500c",
+        "name": "CCan::HandleKeyDirect(int)",
+        "symbol": "_ZN4CCan15HandleKeyDirectEi",
+        "types": [
+          "void*",
+          "int"
+        ],
+        "return": "unsigned int",
+        "member": true,
+        "inferred_kuna_return": "unsigned int"
+      }
+    },
+    "types": [
+      "void*",
+      "unsigned char*"
+    ],
+    "return": "void",
+    "source": "abi/base_info.cpp",
+    "output": "evidence/typed-base-info/17f694.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-base-info/batch.assertions",
+    "assertions_sha256": "d25910641ff603d19a7f3dc866cb4bc114f4bfb89776f00fd1805bd444d27218",
+    "output_sha256": "ae6c7d9b4280cbd21a19fb3a2bf9981203b54d1799bf3af8d4558e384112dd6e",
+    "json_output": "evidence/typed-base-info/batch.json",
+    "json_sha256": "6f163901535a64462eac50e319ceef33c303d174d64019256001bc5d55874ea3"
+  },
+  {
+    "addr": "0x17fbc4",
+    "name": "CCanDFWc::DealBaseInfo",
+    "symbols": [
+      "_ZN8CCanDFWc12DealBaseInfoEPh"
+    ],
+    "dependencies": {
+      "_Z12GetTickCountv": {
+        "addr": "0xc8034",
+        "name": "GetTickCount()",
+        "symbol": "_Z12GetTickCountv",
+        "types": [],
+        "return": "unsigned int",
+        "member": false,
+        "inferred_kuna_return": "int4"
+      },
+      "_ZN4CCan15HandleKeyDirectEi": {
+        "addr": "0xc500c",
+        "name": "CCan::HandleKeyDirect(int)",
+        "symbol": "_ZN4CCan15HandleKeyDirectEi",
+        "types": [
+          "void*",
+          "int"
+        ],
+        "return": "unsigned int",
+        "member": true,
+        "inferred_kuna_return": "unsigned int"
+      },
+      "_ZN4CCan9GetBtInfoEv": {
+        "addr": "0xc4f9c",
+        "name": "CCan::GetBtInfo()",
+        "symbol": "_ZN4CCan9GetBtInfoEv",
+        "types": [
+          "void*"
+        ],
+        "return": "unsigned int",
+        "member": true,
+        "inferred_kuna_return": "unsigned int"
+      },
+      "_ZNK4CCan13GetCanSubTypeEv": {
+        "addr": "0xc48ca",
+        "name": "CCan::GetCanSubType() const",
+        "symbol": "_ZNK4CCan13GetCanSubTypeEv",
+        "types": [
+          "void*"
+        ],
+        "return": "unsigned int",
+        "member": true,
+        "inferred_kuna_return": "unsigned int"
+      }
+    },
+    "types": [
+      "void*",
+      "unsigned char*"
+    ],
+    "return": "void",
+    "source": "abi/base_info.cpp",
+    "output": "evidence/typed-base-info/17fbc4.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-base-info/batch.assertions",
+    "assertions_sha256": "d25910641ff603d19a7f3dc866cb4bc114f4bfb89776f00fd1805bd444d27218",
+    "output_sha256": "0149ca48e609c04e7f8ed8d3ae2850f9a01a2af2f813f790a67ee47989bec5a1",
+    "json_output": "evidence/typed-base-info/batch.json",
+    "json_sha256": "6f163901535a64462eac50e319ceef33c303d174d64019256001bc5d55874ea3"
+  },
+  {
+    "addr": "0x1803bc",
+    "name": "CCanChanACs75Wc::DealBaseInfo",
+    "symbols": [
+      "_ZN15CCanChanACs75Wc12DealBaseInfoEPh"
+    ],
+    "dependencies": {
+      "_Z12GetTickCountv": {
+        "addr": "0xc8034",
+        "name": "GetTickCount()",
+        "symbol": "_Z12GetTickCountv",
+        "types": [],
+        "return": "unsigned int",
+        "member": false,
+        "inferred_kuna_return": "int4"
+      },
+      "_ZN4CCan15HandleKeyDirectEi": {
+        "addr": "0xc500c",
+        "name": "CCan::HandleKeyDirect(int)",
+        "symbol": "_ZN4CCan15HandleKeyDirectEi",
+        "types": [
+          "void*",
+          "int"
+        ],
+        "return": "unsigned int",
+        "member": true,
+        "inferred_kuna_return": "unsigned int"
+      }
+    },
+    "types": [
+      "void*",
+      "unsigned char*"
+    ],
+    "return": "void",
+    "source": "abi/base_info.cpp",
+    "output": "evidence/typed-base-info/1803bc.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-base-info/batch.assertions",
+    "assertions_sha256": "d25910641ff603d19a7f3dc866cb4bc114f4bfb89776f00fd1805bd444d27218",
+    "output_sha256": "295f4d58820f220d1203daa770f6730d1b0cbf166354bdbd85250d0e7bac890f",
+    "json_output": "evidence/typed-base-info/batch.json",
+    "json_sha256": "6f163901535a64462eac50e319ceef33c303d174d64019256001bc5d55874ea3"
+  },
+  {
+    "addr": "0x180b54",
+    "name": "CCanTrumpchiWc::DealBaseInfo",
+    "symbols": [
+      "_ZN14CCanTrumpchiWc12DealBaseInfoEPh"
+    ],
+    "dependencies": {
+      "_Z12GetTickCountv": {
+        "addr": "0xc8034",
+        "name": "GetTickCount()",
+        "symbol": "_Z12GetTickCountv",
+        "types": [],
+        "return": "unsigned int",
+        "member": false,
+        "inferred_kuna_return": "int4"
+      },
+      "_ZN4CCan15HandleKeyDirectEi": {
+        "addr": "0xc500c",
+        "name": "CCan::HandleKeyDirect(int)",
+        "symbol": "_ZN4CCan15HandleKeyDirectEi",
+        "types": [
+          "void*",
+          "int"
+        ],
+        "return": "unsigned int",
+        "member": true,
+        "inferred_kuna_return": "unsigned int"
+      }
+    },
+    "types": [
+      "void*",
+      "unsigned char*"
+    ],
+    "return": "void",
+    "source": "abi/base_info.cpp",
+    "output": "evidence/typed-base-info/180b54.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-base-info/batch.assertions",
+    "assertions_sha256": "d25910641ff603d19a7f3dc866cb4bc114f4bfb89776f00fd1805bd444d27218",
+    "output_sha256": "ce149caa876a1d94064ee0b807486074b50b962005689adf764ebcb78007f82f",
+    "json_output": "evidence/typed-base-info/batch.json",
+    "json_sha256": "6f163901535a64462eac50e319ceef33c303d174d64019256001bc5d55874ea3"
+  },
+  {
+    "addr": "0x18167c",
+    "name": "CCanChryslerWc::DealBaseInfo",
+    "symbols": [
+      "_ZN14CCanChryslerWc12DealBaseInfoEPh"
+    ],
+    "dependencies": {
+      "_Z12GetTickCountv": {
+        "addr": "0xc8034",
+        "name": "GetTickCount()",
+        "symbol": "_Z12GetTickCountv",
+        "types": [],
+        "return": "unsigned int",
+        "member": false,
+        "inferred_kuna_return": "int4"
+      },
+      "_Z14Can_TurnToModei": {
+        "addr": "0xc8d38",
+        "name": "Can_TurnToMode(int)",
+        "symbol": "_Z14Can_TurnToModei",
+        "types": [
+          "int"
+        ],
+        "return": "unsigned int",
+        "member": false,
+        "inferred_kuna_return": "unsigned int"
+      },
+      "_ZN4CCan15HandleKeyDirectEi": {
+        "addr": "0xc500c",
+        "name": "CCan::HandleKeyDirect(int)",
+        "symbol": "_ZN4CCan15HandleKeyDirectEi",
+        "types": [
+          "void*",
+          "int"
+        ],
+        "return": "unsigned int",
+        "member": true,
+        "inferred_kuna_return": "unsigned int"
+      },
+      "_ZNK4CCan13GetCanSubTypeEv": {
+        "addr": "0xc48ca",
+        "name": "CCan::GetCanSubType() const",
+        "symbol": "_ZNK4CCan13GetCanSubTypeEv",
+        "types": [
+          "void*"
+        ],
+        "return": "unsigned int",
+        "member": true,
+        "inferred_kuna_return": "unsigned int"
+      }
+    },
+    "types": [
+      "void*",
+      "unsigned char*"
+    ],
+    "return": "void",
+    "source": "abi/base_info.cpp",
+    "output": "evidence/typed-base-info/18167c.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-base-info/batch.assertions",
+    "assertions_sha256": "d25910641ff603d19a7f3dc866cb4bc114f4bfb89776f00fd1805bd444d27218",
+    "output_sha256": "2fcb5e080d2f5e72c9dbd682991b4b25295db503ccb067ad8ed2f16ef43240c8",
+    "json_output": "evidence/typed-base-info/batch.json",
+    "json_sha256": "6f163901535a64462eac50e319ceef33c303d174d64019256001bc5d55874ea3"
+  },
+  {
+    "addr": "0x182a54",
+    "name": "CCanBmwX1Wc::DealBaseInfo",
+    "symbols": [
+      "_ZN11CCanBmwX1Wc12DealBaseInfoEPh"
+    ],
+    "dependencies": {
+      "_Z12GetTickCountv": {
+        "addr": "0xc8034",
+        "name": "GetTickCount()",
+        "symbol": "_Z12GetTickCountv",
+        "types": [],
+        "return": "unsigned int",
+        "member": false,
+        "inferred_kuna_return": "int4"
+      },
+      "_ZN11CCanBmwX1Wc9CalcRadarEh": {
+        "addr": "0x182a34",
+        "name": "CCanBmwX1Wc::CalcRadar(unsigned char)",
+        "symbol": "_ZN11CCanBmwX1Wc9CalcRadarEh",
+        "types": [
+          "void*",
+          "unsigned char"
+        ],
+        "return": "unsigned char",
+        "member": true,
+        "inferred_kuna_return": "char"
+      },
+      "_ZN4CCan11HandleRadarEi": {
+        "addr": "0xc48e4",
+        "name": "CCan::HandleRadar(int)",
+        "symbol": "_ZN4CCan11HandleRadarEi",
+        "types": [
+          "void*",
+          "int"
+        ],
+        "return": "unsigned int",
+        "member": true,
+        "inferred_kuna_return": "unsigned int"
+      },
+      "_ZN4CCan15HandleKeyDirectEi": {
+        "addr": "0xc500c",
+        "name": "CCan::HandleKeyDirect(int)",
+        "symbol": "_ZN4CCan15HandleKeyDirectEi",
+        "types": [
+          "void*",
+          "int"
+        ],
+        "return": "unsigned int",
+        "member": true,
+        "inferred_kuna_return": "unsigned int"
+      }
+    },
+    "types": [
+      "void*",
+      "unsigned char*"
+    ],
+    "return": "void",
+    "source": "abi/base_info.cpp",
+    "output": "evidence/typed-base-info/182a54.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-base-info/batch.assertions",
+    "assertions_sha256": "d25910641ff603d19a7f3dc866cb4bc114f4bfb89776f00fd1805bd444d27218",
+    "output_sha256": "d7292cf57c0ac6459f93d23844d8d1d6b73da55c621f6512991d8d9c9ddd2e95",
+    "json_output": "evidence/typed-base-info/batch.json",
+    "json_sha256": "6f163901535a64462eac50e319ceef33c303d174d64019256001bc5d55874ea3"
+  },
+  {
+    "addr": "0x183218",
+    "name": "CCanMzdWc::DealBaseInfo",
+    "symbols": [
+      "_ZN9CCanMzdWc12DealBaseInfoEPh"
+    ],
+    "dependencies": {
+      "_Z12GetTickCountv": {
+        "addr": "0xc8034",
+        "name": "GetTickCount()",
+        "symbol": "_Z12GetTickCountv",
+        "types": [],
+        "return": "unsigned int",
+        "member": false,
+        "inferred_kuna_return": "int4"
+      },
+      "_ZN4CCan15HandleKeyDirectEi": {
+        "addr": "0xc500c",
+        "name": "CCan::HandleKeyDirect(int)",
+        "symbol": "_ZN4CCan15HandleKeyDirectEi",
+        "types": [
+          "void*",
+          "int"
+        ],
+        "return": "unsigned int",
+        "member": true,
+        "inferred_kuna_return": "unsigned int"
+      }
+    },
+    "types": [
+      "void*",
+      "unsigned char*"
+    ],
+    "return": "void",
+    "source": "abi/base_info.cpp",
+    "output": "evidence/typed-base-info/183218.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-base-info/batch.assertions",
+    "assertions_sha256": "d25910641ff603d19a7f3dc866cb4bc114f4bfb89776f00fd1805bd444d27218",
+    "output_sha256": "3f6214f316329855c0d2e99cce7250b9b2c522ddfcfb70f11984f1aaee3df993",
+    "json_output": "evidence/typed-base-info/batch.json",
+    "json_sha256": "6f163901535a64462eac50e319ceef33c303d174d64019256001bc5d55874ea3"
+  },
+  {
+    "addr": "0x1840d0",
+    "name": "CCanBenzWc::DealBaseInfo",
+    "symbols": [
+      "_ZN10CCanBenzWc12DealBaseInfoEPh"
+    ],
+    "dependencies": {
+      "_Z12GetTickCountv": {
+        "addr": "0xc8034",
+        "name": "GetTickCount()",
+        "symbol": "_Z12GetTickCountv",
+        "types": [],
+        "return": "unsigned int",
+        "member": false,
+        "inferred_kuna_return": "int4"
+      },
+      "_ZN4CCan15HandleKeyDirectEi": {
+        "addr": "0xc500c",
+        "name": "CCan::HandleKeyDirect(int)",
+        "symbol": "_ZN4CCan15HandleKeyDirectEi",
+        "types": [
+          "void*",
+          "int"
+        ],
+        "return": "unsigned int",
+        "member": true,
+        "inferred_kuna_return": "unsigned int"
+      }
+    },
+    "types": [
+      "void*",
+      "unsigned char*"
+    ],
+    "return": "void",
+    "source": "abi/base_info.cpp",
+    "output": "evidence/typed-base-info/1840d0.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-base-info/batch.assertions",
+    "assertions_sha256": "d25910641ff603d19a7f3dc866cb4bc114f4bfb89776f00fd1805bd444d27218",
+    "output_sha256": "f4ddf5cf9707eb49fc916b989b7fbbcc571eab96aca15d90dd7bf8429039bafc",
+    "json_output": "evidence/typed-base-info/batch.json",
+    "json_sha256": "6f163901535a64462eac50e319ceef33c303d174d64019256001bc5d55874ea3"
+  },
+  {
+    "addr": "0x184d34",
+    "name": "CCanVenuciaWc::DealBaseInfo",
+    "symbols": [
+      "_ZN13CCanVenuciaWc12DealBaseInfoEPh"
+    ],
+    "dependencies": {
+      "_ZN4CCan15HandleKeyDirectEi": {
+        "addr": "0xc500c",
+        "name": "CCan::HandleKeyDirect(int)",
+        "symbol": "_ZN4CCan15HandleKeyDirectEi",
+        "types": [
+          "void*",
+          "int"
+        ],
+        "return": "unsigned int",
+        "member": true,
+        "inferred_kuna_return": "unsigned int"
+      },
+      "_ZN4CCan9GetBtInfoEv": {
+        "addr": "0xc4f9c",
+        "name": "CCan::GetBtInfo()",
+        "symbol": "_ZN4CCan9GetBtInfoEv",
+        "types": [
+          "void*"
+        ],
+        "return": "unsigned int",
+        "member": true,
+        "inferred_kuna_return": "unsigned int"
+      }
+    },
+    "types": [
+      "void*",
+      "unsigned char*"
+    ],
+    "return": "void",
+    "source": "abi/base_info.cpp",
+    "output": "evidence/typed-base-info/184d34.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-base-info/batch.assertions",
+    "assertions_sha256": "d25910641ff603d19a7f3dc866cb4bc114f4bfb89776f00fd1805bd444d27218",
+    "output_sha256": "fd90bbd044f3badcee6d0a09c7cdfa45c76672d78b9ab277598f65985dfa4183",
+    "json_output": "evidence/typed-base-info/batch.json",
+    "json_sha256": "6f163901535a64462eac50e319ceef33c303d174d64019256001bc5d55874ea3"
+  },
+  {
+    "addr": "0x185864",
+    "name": "CCanCrownWc::DealBaseInfo",
+    "symbols": [
+      "_ZN11CCanCrownWc12DealBaseInfoEPh"
+    ],
+    "dependencies": {
+      "_ZN4CCan15HandleKeyDirectEi": {
+        "addr": "0xc500c",
+        "name": "CCan::HandleKeyDirect(int)",
+        "symbol": "_ZN4CCan15HandleKeyDirectEi",
+        "types": [
+          "void*",
+          "int"
+        ],
+        "return": "unsigned int",
+        "member": true,
+        "inferred_kuna_return": "unsigned int"
+      },
+      "_ZN4CCan8HandleACEv": {
+        "addr": "0xc5550",
+        "name": "CCan::HandleAC()",
+        "symbol": "_ZN4CCan8HandleACEv",
+        "types": [
+          "void*"
+        ],
+        "return": "unsigned int",
+        "member": true,
+        "inferred_kuna_return": "unsigned int"
+      }
+    },
+    "types": [
+      "void*",
+      "unsigned char*"
+    ],
+    "return": "void",
+    "source": "abi/base_info.cpp",
+    "output": "evidence/typed-base-info/185864.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-base-info/batch.assertions",
+    "assertions_sha256": "d25910641ff603d19a7f3dc866cb4bc114f4bfb89776f00fd1805bd444d27218",
+    "output_sha256": "6ece6cb47ca5636ce96e22abff3d53e93e00c39678a67f15f6f0e349f6cb4ea9",
+    "json_output": "evidence/typed-base-info/batch.json",
+    "json_sha256": "6f163901535a64462eac50e319ceef33c303d174d64019256001bc5d55874ea3"
+  },
+  {
+    "addr": "0x186148",
+    "name": "CCanJeepWc::DealBaseInfo",
+    "symbols": [
+      "_ZN10CCanJeepWc12DealBaseInfoEPh"
+    ],
+    "dependencies": {
+      "_Z12GetTickCountv": {
+        "addr": "0xc8034",
+        "name": "GetTickCount()",
+        "symbol": "_Z12GetTickCountv",
+        "types": [],
+        "return": "unsigned int",
+        "member": false,
+        "inferred_kuna_return": "int4"
+      },
+      "_ZN4CCan15HandleKeyDirectEi": {
+        "addr": "0xc500c",
+        "name": "CCan::HandleKeyDirect(int)",
+        "symbol": "_ZN4CCan15HandleKeyDirectEi",
+        "types": [
+          "void*",
+          "int"
+        ],
+        "return": "unsigned int",
+        "member": true,
+        "inferred_kuna_return": "unsigned int"
+      }
+    },
+    "types": [
+      "void*",
+      "unsigned char*"
+    ],
+    "return": "void",
+    "source": "abi/base_info.cpp",
+    "output": "evidence/typed-base-info/186148.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-base-info/batch.assertions",
+    "assertions_sha256": "d25910641ff603d19a7f3dc866cb4bc114f4bfb89776f00fd1805bd444d27218",
+    "output_sha256": "d37ec3932ceac3cda9fbacdff71de84b87a12a9c07dad222f20f584c5a93c590",
+    "json_output": "evidence/typed-base-info/batch.json",
+    "json_sha256": "6f163901535a64462eac50e319ceef33c303d174d64019256001bc5d55874ea3"
+  },
+  {
+    "addr": "0x186558",
+    "name": "CCanElysionWc::DealBaseInfo",
+    "symbols": [
+      "_ZN13CCanElysionWc12DealBaseInfoEPh"
+    ],
+    "dependencies": {
+      "_ZN4CCan15HandleKeyDirectEi": {
+        "addr": "0xc500c",
+        "name": "CCan::HandleKeyDirect(int)",
+        "symbol": "_ZN4CCan15HandleKeyDirectEi",
+        "types": [
+          "void*",
+          "int"
+        ],
+        "return": "unsigned int",
+        "member": true,
+        "inferred_kuna_return": "unsigned int"
+      }
+    },
+    "types": [
+      "void*",
+      "unsigned char*"
+    ],
+    "return": "void",
+    "source": "abi/base_info.cpp",
+    "output": "evidence/typed-base-info/186558.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-base-info/batch.assertions",
+    "assertions_sha256": "d25910641ff603d19a7f3dc866cb4bc114f4bfb89776f00fd1805bd444d27218",
+    "output_sha256": "9cb254429047e61a0ca76384a706622f199024b4a91437796f0f65fbc25105ab",
+    "json_output": "evidence/typed-base-info/batch.json",
+    "json_sha256": "6f163901535a64462eac50e319ceef33c303d174d64019256001bc5d55874ea3"
+  },
+  {
+    "addr": "0x1870d0",
+    "name": "CCanHondaOldSysWc::DealBaseInfo",
+    "symbols": [
+      "_ZN17CCanHondaOldSysWc12DealBaseInfoEPh"
+    ],
+    "dependencies": {
+      "_Z13Can_GetUIModev": {
+        "addr": "0xc8b08",
+        "name": "Can_GetUIMode()",
+        "symbol": "_Z13Can_GetUIModev",
+        "types": [],
+        "return": "unsigned int",
+        "member": false,
+        "inferred_kuna_return": "unsigned int"
+      },
+      "_ZN17CCanHondaOldSysWc8MediaCmdEhh": {
+        "addr": "0x1870a6",
+        "name": "CCanHondaOldSysWc::MediaCmd(unsigned char, unsigned char)",
+        "symbol": "_ZN17CCanHondaOldSysWc8MediaCmdEhh",
+        "types": [
+          "void*",
+          "unsigned char",
+          "unsigned char"
+        ],
+        "return": "void",
+        "member": true,
+        "inferred_kuna_return": "void"
+      },
+      "_ZN4CCan15HandleKeyDirectEi": {
+        "addr": "0xc500c",
+        "name": "CCan::HandleKeyDirect(int)",
+        "symbol": "_ZN4CCan15HandleKeyDirectEi",
+        "types": [
+          "void*",
+          "int"
+        ],
+        "return": "unsigned int",
+        "member": true,
+        "inferred_kuna_return": "unsigned int"
+      }
+    },
+    "types": [
+      "void*",
+      "unsigned char*"
+    ],
+    "return": "void",
+    "source": "abi/base_info.cpp",
+    "output": "evidence/typed-base-info/1870d0.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-base-info/batch.assertions",
+    "assertions_sha256": "d25910641ff603d19a7f3dc866cb4bc114f4bfb89776f00fd1805bd444d27218",
+    "output_sha256": "acf7a1dfc44382966c9c23f746fcdb348d5ab43ad47ddd96929a4fe3b5d9b923",
+    "json_output": "evidence/typed-base-info/batch.json",
+    "json_sha256": "6f163901535a64462eac50e319ceef33c303d174d64019256001bc5d55874ea3"
+  },
+  {
+    "addr": "0x1872c0",
+    "name": "CCanCcH6Wc::DealBaseInfo",
+    "symbols": [
+      "_ZN10CCanCcH6Wc12DealBaseInfoEPh"
+    ],
+    "dependencies": {
+      "_Z12GetTickCountv": {
+        "addr": "0xc8034",
+        "name": "GetTickCount()",
+        "symbol": "_Z12GetTickCountv",
+        "types": [],
+        "return": "unsigned int",
+        "member": false,
+        "inferred_kuna_return": "int4"
+      },
+      "_ZN4CCan15HandleKeyDirectEi": {
+        "addr": "0xc500c",
+        "name": "CCan::HandleKeyDirect(int)",
+        "symbol": "_ZN4CCan15HandleKeyDirectEi",
+        "types": [
+          "void*",
+          "int"
+        ],
+        "return": "unsigned int",
+        "member": true,
+        "inferred_kuna_return": "unsigned int"
+      },
+      "_ZNK4CCan13GetCanSubTypeEv": {
+        "addr": "0xc48ca",
+        "name": "CCan::GetCanSubType() const",
+        "symbol": "_ZNK4CCan13GetCanSubTypeEv",
+        "types": [
+          "void*"
+        ],
+        "return": "unsigned int",
+        "member": true,
+        "inferred_kuna_return": "unsigned int"
+      }
+    },
+    "types": [
+      "void*",
+      "unsigned char*"
+    ],
+    "return": "void",
+    "source": "abi/base_info.cpp",
+    "output": "evidence/typed-base-info/1872c0.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-base-info/batch.assertions",
+    "assertions_sha256": "d25910641ff603d19a7f3dc866cb4bc114f4bfb89776f00fd1805bd444d27218",
+    "output_sha256": "d174e3390a1e69e5b94de621a19b92603f10ddcd21a9660abfad3032877d97d3",
+    "json_output": "evidence/typed-base-info/batch.json",
+    "json_sha256": "6f163901535a64462eac50e319ceef33c303d174d64019256001bc5d55874ea3"
+  },
+  {
+    "addr": "0x1884d4",
+    "name": "CCanChryslerCompassWc::DealBaseInfo",
+    "symbols": [
+      "_ZN21CCanChryslerCompassWc12DealBaseInfoEPh"
+    ],
+    "dependencies": {
+      "_Z12GetTickCountv": {
+        "addr": "0xc8034",
+        "name": "GetTickCount()",
+        "symbol": "_Z12GetTickCountv",
+        "types": [],
+        "return": "unsigned int",
+        "member": false,
+        "inferred_kuna_return": "int4"
+      },
+      "_ZN4CCan15HandleKeyDirectEi": {
+        "addr": "0xc500c",
+        "name": "CCan::HandleKeyDirect(int)",
+        "symbol": "_ZN4CCan15HandleKeyDirectEi",
+        "types": [
+          "void*",
+          "int"
+        ],
+        "return": "unsigned int",
+        "member": true,
+        "inferred_kuna_return": "unsigned int"
+      }
+    },
+    "types": [
+      "void*",
+      "unsigned char*"
+    ],
+    "return": "void",
+    "source": "abi/base_info.cpp",
+    "output": "evidence/typed-base-info/1884d4.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-base-info/batch.assertions",
+    "assertions_sha256": "d25910641ff603d19a7f3dc866cb4bc114f4bfb89776f00fd1805bd444d27218",
+    "output_sha256": "d16da4c519309257c4924002cbeb0aa0f8700bbfb3ce4724ca580e9f3f039201",
+    "json_output": "evidence/typed-base-info/batch.json",
+    "json_sha256": "6f163901535a64462eac50e319ceef33c303d174d64019256001bc5d55874ea3"
+  },
+  {
+    "addr": "0x188fc8",
+    "name": "CCanCcH2Wc::DealBaseInfo",
+    "symbols": [
+      "_ZN10CCanCcH2Wc12DealBaseInfoEPh"
+    ],
+    "dependencies": {
+      "_Z12GetTickCountv": {
+        "addr": "0xc8034",
+        "name": "GetTickCount()",
+        "symbol": "_Z12GetTickCountv",
+        "types": [],
+        "return": "unsigned int",
+        "member": false,
+        "inferred_kuna_return": "int4"
+      },
+      "_ZN4CCan15HandleKeyDirectEi": {
+        "addr": "0xc500c",
+        "name": "CCan::HandleKeyDirect(int)",
+        "symbol": "_ZN4CCan15HandleKeyDirectEi",
+        "types": [
+          "void*",
+          "int"
+        ],
+        "return": "unsigned int",
+        "member": true,
+        "inferred_kuna_return": "unsigned int"
+      },
+      "_ZNK4CCan13GetCanSubTypeEv": {
+        "addr": "0xc48ca",
+        "name": "CCan::GetCanSubType() const",
+        "symbol": "_ZNK4CCan13GetCanSubTypeEv",
+        "types": [
+          "void*"
+        ],
+        "return": "unsigned int",
+        "member": true,
+        "inferred_kuna_return": "unsigned int"
+      }
+    },
+    "types": [
+      "void*",
+      "unsigned char*"
+    ],
+    "return": "void",
+    "source": "abi/base_info.cpp",
+    "output": "evidence/typed-base-info/188fc8.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-base-info/batch.assertions",
+    "assertions_sha256": "d25910641ff603d19a7f3dc866cb4bc114f4bfb89776f00fd1805bd444d27218",
+    "output_sha256": "0ec5920202320e8c7e01b2ad534098e2faae09e4a02ca6a85dafe6558334a56d",
+    "json_output": "evidence/typed-base-info/batch.json",
+    "json_sha256": "6f163901535a64462eac50e319ceef33c303d174d64019256001bc5d55874ea3"
+  },
+  {
+    "addr": "0x189c44",
+    "name": "CCanBMW_ZMYT::DealBaseInfo",
+    "symbols": [
+      "_ZN12CCanBMW_ZMYT12DealBaseInfoEPh"
+    ],
+    "dependencies": {
+      "_ZN4CCan7GotoWinEi": {
+        "addr": "0xc48d0",
+        "name": "CCan::GotoWin(int)",
+        "symbol": "_ZN4CCan7GotoWinEi",
+        "types": [
+          "void*",
+          "int"
+        ],
+        "return": "unsigned int",
+        "member": true,
+        "inferred_kuna_return": "unsigned int"
+      }
+    },
+    "types": [
+      "void*",
+      "unsigned char*"
+    ],
+    "return": "void",
+    "source": "abi/base_info.cpp",
+    "output": "evidence/typed-base-info/189c44.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-base-info/batch.assertions",
+    "assertions_sha256": "d25910641ff603d19a7f3dc866cb4bc114f4bfb89776f00fd1805bd444d27218",
+    "output_sha256": "87960158d8426a2630d4aca7da0dc3f449c3c45e9b5e24ffb61d054663eb3368",
+    "json_output": "evidence/typed-base-info/batch.json",
+    "json_sha256": "6f163901535a64462eac50e319ceef33c303d174d64019256001bc5d55874ea3"
+  },
+  {
+    "addr": "0x18a368",
+    "name": "CCanSailRwMgWc::DealBaseInfo",
+    "symbols": [
+      "_ZN14CCanSailRwMgWc12DealBaseInfoEPh"
+    ],
+    "dependencies": {
+      "_Z12GetTickCountv": {
+        "addr": "0xc8034",
+        "name": "GetTickCount()",
+        "symbol": "_Z12GetTickCountv",
+        "types": [],
+        "return": "unsigned int",
+        "member": false,
+        "inferred_kuna_return": "int4"
+      },
+      "_ZN4CCan15HandleKeyDirectEi": {
+        "addr": "0xc500c",
+        "name": "CCan::HandleKeyDirect(int)",
+        "symbol": "_ZN4CCan15HandleKeyDirectEi",
+        "types": [
+          "void*",
+          "int"
+        ],
+        "return": "unsigned int",
+        "member": true,
+        "inferred_kuna_return": "unsigned int"
+      },
+      "_ZN4CCan9GetBtInfoEv": {
+        "addr": "0xc4f9c",
+        "name": "CCan::GetBtInfo()",
+        "symbol": "_ZN4CCan9GetBtInfoEv",
+        "types": [
+          "void*"
+        ],
+        "return": "unsigned int",
+        "member": true,
+        "inferred_kuna_return": "unsigned int"
+      },
+      "_ZNK4CCan13GetCanSubTypeEv": {
+        "addr": "0xc48ca",
+        "name": "CCan::GetCanSubType() const",
+        "symbol": "_ZNK4CCan13GetCanSubTypeEv",
+        "types": [
+          "void*"
+        ],
+        "return": "unsigned int",
+        "member": true,
+        "inferred_kuna_return": "unsigned int"
+      }
+    },
+    "types": [
+      "void*",
+      "unsigned char*"
+    ],
+    "return": "void",
+    "source": "abi/base_info.cpp",
+    "output": "evidence/typed-base-info/18a368.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-base-info/batch.assertions",
+    "assertions_sha256": "d25910641ff603d19a7f3dc866cb4bc114f4bfb89776f00fd1805bd444d27218",
+    "output_sha256": "085622c87ae347b7d60ce0a020e614f1d6cf13a9226846b5c7fd2c0d6a9a2a6d",
+    "json_output": "evidence/typed-base-info/batch.json",
+    "json_sha256": "6f163901535a64462eac50e319ceef33c303d174d64019256001bc5d55874ea3"
+  },
+  {
+    "addr": "0x18ab84",
+    "name": "CCanB50OldWc::DealBaseInfo",
+    "symbols": [
+      "_ZN12CCanB50OldWc12DealBaseInfoEPh"
+    ],
+    "dependencies": {
+      "_ZN4CCan15HandleKeyDirectEi": {
+        "addr": "0xc500c",
+        "name": "CCan::HandleKeyDirect(int)",
+        "symbol": "_ZN4CCan15HandleKeyDirectEi",
+        "types": [
+          "void*",
+          "int"
+        ],
+        "return": "unsigned int",
+        "member": true,
+        "inferred_kuna_return": "unsigned int"
+      }
+    },
+    "types": [
+      "void*",
+      "unsigned char*"
+    ],
+    "return": "void",
+    "source": "abi/base_info.cpp",
+    "output": "evidence/typed-base-info/18ab84.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-base-info/batch.assertions",
+    "assertions_sha256": "d25910641ff603d19a7f3dc866cb4bc114f4bfb89776f00fd1805bd444d27218",
+    "output_sha256": "26c5cc72c23c41e535fca2c53995e66599929570ad6958f768953502ebe8bb37",
+    "json_output": "evidence/typed-base-info/batch.json",
+    "json_sha256": "6f163901535a64462eac50e319ceef33c303d174d64019256001bc5d55874ea3"
+  },
+  {
+    "addr": "0x18b2bc",
+    "name": "CCanBydWc::DealBaseInfo",
+    "symbols": [
+      "_ZN9CCanBydWc12DealBaseInfoEPh"
+    ],
+    "dependencies": {
+      "_Z12GetTickCountv": {
+        "addr": "0xc8034",
+        "name": "GetTickCount()",
+        "symbol": "_Z12GetTickCountv",
+        "types": [],
+        "return": "unsigned int",
+        "member": false,
+        "inferred_kuna_return": "int4"
+      },
+      "_ZN4CCan15HandleKeyDirectEi": {
+        "addr": "0xc500c",
+        "name": "CCan::HandleKeyDirect(int)",
+        "symbol": "_ZN4CCan15HandleKeyDirectEi",
+        "types": [
+          "void*",
+          "int"
+        ],
+        "return": "unsigned int",
+        "member": true,
+        "inferred_kuna_return": "unsigned int"
+      },
+      "_ZN9CCanBydWc10CallRCamerEi": {
+        "addr": "0x18b2ae",
+        "name": "CCanBydWc::CallRCamer(int)",
+        "symbol": "_ZN9CCanBydWc10CallRCamerEi",
+        "types": [
+          "void*",
+          "int"
+        ],
+        "return": "void",
+        "member": true,
+        "inferred_kuna_return": "void"
+      }
+    },
+    "types": [
+      "void*",
+      "unsigned char*"
+    ],
+    "return": "void",
+    "source": "abi/base_info.cpp",
+    "output": "evidence/typed-base-info/18b2bc.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-base-info/batch.assertions",
+    "assertions_sha256": "d25910641ff603d19a7f3dc866cb4bc114f4bfb89776f00fd1805bd444d27218",
+    "output_sha256": "ddbb2f2feba1504edb9f91dba086667549b72cb80941e3c5d862111ad28063cc",
+    "json_output": "evidence/typed-base-info/batch.json",
+    "json_sha256": "6f163901535a64462eac50e319ceef33c303d174d64019256001bc5d55874ea3"
+  },
+  {
+    "addr": "0x18b510",
+    "name": "CCanCheryWc::DealBaseInfo",
+    "symbols": [
+      "_ZN11CCanCheryWc12DealBaseInfoEPh"
+    ],
+    "dependencies": {
+      "_Z12GetTickCountv": {
+        "addr": "0xc8034",
+        "name": "GetTickCount()",
+        "symbol": "_Z12GetTickCountv",
+        "types": [],
+        "return": "unsigned int",
+        "member": false,
+        "inferred_kuna_return": "int4"
+      },
+      "_ZN4CCan15HandleKeyDirectEi": {
+        "addr": "0xc500c",
+        "name": "CCan::HandleKeyDirect(int)",
+        "symbol": "_ZN4CCan15HandleKeyDirectEi",
+        "types": [
+          "void*",
+          "int"
+        ],
+        "return": "unsigned int",
+        "member": true,
+        "inferred_kuna_return": "unsigned int"
+      }
+    },
+    "types": [
+      "void*",
+      "unsigned char*"
+    ],
+    "return": "void",
+    "source": "abi/base_info.cpp",
+    "output": "evidence/typed-base-info/18b510.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-base-info/batch.assertions",
+    "assertions_sha256": "d25910641ff603d19a7f3dc866cb4bc114f4bfb89776f00fd1805bd444d27218",
+    "output_sha256": "acc32ba3e826616636060383b95c92f9fbcaf6df4dca942bf5f27ec64356f33a",
+    "json_output": "evidence/typed-base-info/batch.json",
+    "json_sha256": "6f163901535a64462eac50e319ceef33c303d174d64019256001bc5d55874ea3"
+  },
+  {
+    "addr": "0x18c668",
+    "name": "CCanBaoJunWc::DealBaseInfo",
+    "symbols": [
+      "_ZN12CCanBaoJunWc12DealBaseInfoEPh"
+    ],
+    "dependencies": {
+      "_Z12GetTickCountv": {
+        "addr": "0xc8034",
+        "name": "GetTickCount()",
+        "symbol": "_Z12GetTickCountv",
+        "types": [],
+        "return": "unsigned int",
+        "member": false,
+        "inferred_kuna_return": "int4"
+      },
+      "_ZN4CCan15HandleKeyDirectEi": {
+        "addr": "0xc500c",
+        "name": "CCan::HandleKeyDirect(int)",
+        "symbol": "_ZN4CCan15HandleKeyDirectEi",
+        "types": [
+          "void*",
+          "int"
+        ],
+        "return": "unsigned int",
+        "member": true,
+        "inferred_kuna_return": "unsigned int"
+      },
+      "_ZN4CCan9GetBtInfoEv": {
+        "addr": "0xc4f9c",
+        "name": "CCan::GetBtInfo()",
+        "symbol": "_ZN4CCan9GetBtInfoEv",
+        "types": [
+          "void*"
+        ],
+        "return": "unsigned int",
+        "member": true,
+        "inferred_kuna_return": "unsigned int"
+      }
+    },
+    "types": [
+      "void*",
+      "unsigned char*"
+    ],
+    "return": "void",
+    "source": "abi/base_info.cpp",
+    "output": "evidence/typed-base-info/18c668.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-base-info/batch.assertions",
+    "assertions_sha256": "d25910641ff603d19a7f3dc866cb4bc114f4bfb89776f00fd1805bd444d27218",
+    "output_sha256": "3b68166b19aaf527f2214f3c64b8c8e40567de67addbe59e8f6cefa55b1de1c8",
+    "json_output": "evidence/typed-base-info/batch.json",
+    "json_sha256": "6f163901535a64462eac50e319ceef33c303d174d64019256001bc5d55874ea3"
+  },
+  {
+    "addr": "0x18d124",
+    "name": "CCanTeanaOldWc::DealBaseInfo",
+    "symbols": [
+      "_ZN14CCanTeanaOldWc12DealBaseInfoEPh"
+    ],
+    "dependencies": {
+      "_ZN4CCan15HandleKeyDirectEi": {
+        "addr": "0xc500c",
+        "name": "CCan::HandleKeyDirect(int)",
+        "symbol": "_ZN4CCan15HandleKeyDirectEi",
+        "types": [
+          "void*",
+          "int"
+        ],
+        "return": "unsigned int",
+        "member": true,
+        "inferred_kuna_return": "unsigned int"
+      }
+    },
+    "types": [
+      "void*",
+      "unsigned char*"
+    ],
+    "return": "void",
+    "source": "abi/base_info.cpp",
+    "output": "evidence/typed-base-info/18d124.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-base-info/batch.assertions",
+    "assertions_sha256": "d25910641ff603d19a7f3dc866cb4bc114f4bfb89776f00fd1805bd444d27218",
+    "output_sha256": "ff80dff7f7746f4e5eaaacebd2f7db89d1c13daa75f3c092382dba9be26e3d3c",
+    "json_output": "evidence/typed-base-info/batch.json",
+    "json_sha256": "6f163901535a64462eac50e319ceef33c303d174d64019256001bc5d55874ea3"
+  },
+  {
+    "addr": "0x18d788",
+    "name": "CCanCcH1Wc::DealBaseInfo",
+    "symbols": [
+      "_ZN10CCanCcH1Wc12DealBaseInfoEPh"
+    ],
+    "dependencies": {
+      "_ZN10CCanCcH1Wc10CallRCamerEi": {
+        "addr": "0x18d778",
+        "name": "CCanCcH1Wc::CallRCamer(int)",
+        "symbol": "_ZN10CCanCcH1Wc10CallRCamerEi",
+        "types": [
+          "void*",
+          "int"
+        ],
+        "return": "void",
+        "member": true,
+        "inferred_kuna_return": "void"
+      },
+      "_ZN4CCan15HandleKeyDirectEi": {
+        "addr": "0xc500c",
+        "name": "CCan::HandleKeyDirect(int)",
+        "symbol": "_ZN4CCan15HandleKeyDirectEi",
+        "types": [
+          "void*",
+          "int"
+        ],
+        "return": "unsigned int",
+        "member": true,
+        "inferred_kuna_return": "unsigned int"
+      }
+    },
+    "types": [
+      "void*",
+      "unsigned char*"
+    ],
+    "return": "void",
+    "source": "abi/base_info.cpp",
+    "output": "evidence/typed-base-info/18d788.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-base-info/batch.assertions",
+    "assertions_sha256": "d25910641ff603d19a7f3dc866cb4bc114f4bfb89776f00fd1805bd444d27218",
+    "output_sha256": "be0467a34dd56873d0850e40be35d4c4f190cd03eed6c45588988ad5913f8a50",
+    "json_output": "evidence/typed-base-info/batch.json",
+    "json_sha256": "6f163901535a64462eac50e319ceef33c303d174d64019256001bc5d55874ea3"
+  },
+  {
+    "addr": "0x18d8ac",
+    "name": "CCanGeelyVisionWc::DealBaseInfo",
+    "symbols": [
+      "_ZN17CCanGeelyVisionWc12DealBaseInfoEPh"
+    ],
+    "dependencies": {
+      "_ZN4CCan15HandleKeyDirectEi": {
+        "addr": "0xc500c",
+        "name": "CCan::HandleKeyDirect(int)",
+        "symbol": "_ZN4CCan15HandleKeyDirectEi",
+        "types": [
+          "void*",
+          "int"
+        ],
+        "return": "unsigned int",
+        "member": true,
+        "inferred_kuna_return": "unsigned int"
+      },
+      "_ZN4CCan9GetBtInfoEv": {
+        "addr": "0xc4f9c",
+        "name": "CCan::GetBtInfo()",
+        "symbol": "_ZN4CCan9GetBtInfoEv",
+        "types": [
+          "void*"
+        ],
+        "return": "unsigned int",
+        "member": true,
+        "inferred_kuna_return": "unsigned int"
+      }
+    },
+    "types": [
+      "void*",
+      "unsigned char*"
+    ],
+    "return": "void",
+    "source": "abi/base_info.cpp",
+    "output": "evidence/typed-base-info/18d8ac.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-base-info/batch.assertions",
+    "assertions_sha256": "d25910641ff603d19a7f3dc866cb4bc114f4bfb89776f00fd1805bd444d27218",
+    "output_sha256": "57e96c3758a4ec5c6808d73d31f1c2e6d928e4de8d43a2fc42d07b715a393d32",
+    "json_output": "evidence/typed-base-info/batch.json",
+    "json_sha256": "6f163901535a64462eac50e319ceef33c303d174d64019256001bc5d55874ea3"
+  },
+  {
+    "addr": "0x18db5c",
+    "name": "CCanB502013Wc::DealBaseInfo",
+    "symbols": [
+      "_ZN13CCanB502013Wc12DealBaseInfoEPh"
+    ],
+    "dependencies": {
+      "_ZN4CCan15HandleKeyDirectEi": {
+        "addr": "0xc500c",
+        "name": "CCan::HandleKeyDirect(int)",
+        "symbol": "_ZN4CCan15HandleKeyDirectEi",
+        "types": [
+          "void*",
+          "int"
+        ],
+        "return": "unsigned int",
+        "member": true,
+        "inferred_kuna_return": "unsigned int"
+      }
+    },
+    "types": [
+      "void*",
+      "unsigned char*"
+    ],
+    "return": "void",
+    "source": "abi/base_info.cpp",
+    "output": "evidence/typed-base-info/18db5c.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-base-info/batch.assertions",
+    "assertions_sha256": "d25910641ff603d19a7f3dc866cb4bc114f4bfb89776f00fd1805bd444d27218",
+    "output_sha256": "a609bfebc516ac7c35c1a882bad9786068f61aad8d709144da5c2208d1ea8991",
+    "json_output": "evidence/typed-base-info/batch.json",
+    "json_sha256": "6f163901535a64462eac50e319ceef33c303d174d64019256001bc5d55874ea3"
+  },
+  {
+    "addr": "0x18de04",
+    "name": "CCanX802013Wc::DealBaseInfo",
+    "symbols": [
+      "_ZN13CCanX802013Wc12DealBaseInfoEPh"
+    ],
+    "dependencies": {
+      "_Z12GetTickCountv": {
+        "addr": "0xc8034",
+        "name": "GetTickCount()",
+        "symbol": "_Z12GetTickCountv",
+        "types": [],
+        "return": "unsigned int",
+        "member": false,
+        "inferred_kuna_return": "int4"
+      },
+      "_ZN13CCanX802013Wc9CalcRadarEh": {
+        "addr": "0x18dde4",
+        "name": "CCanX802013Wc::CalcRadar(unsigned char)",
+        "symbol": "_ZN13CCanX802013Wc9CalcRadarEh",
+        "types": [
+          "void*",
+          "unsigned char"
+        ],
+        "return": "unsigned char",
+        "member": true,
+        "inferred_kuna_return": "char"
+      },
+      "_ZN4CCan11HandleRadarEi": {
+        "addr": "0xc48e4",
+        "name": "CCan::HandleRadar(int)",
+        "symbol": "_ZN4CCan11HandleRadarEi",
+        "types": [
+          "void*",
+          "int"
+        ],
+        "return": "unsigned int",
+        "member": true,
+        "inferred_kuna_return": "unsigned int"
+      },
+      "_ZN4CCan15HandleKeyDirectEi": {
+        "addr": "0xc500c",
+        "name": "CCan::HandleKeyDirect(int)",
+        "symbol": "_ZN4CCan15HandleKeyDirectEi",
+        "types": [
+          "void*",
+          "int"
+        ],
+        "return": "unsigned int",
+        "member": true,
+        "inferred_kuna_return": "unsigned int"
+      }
+    },
+    "types": [
+      "void*",
+      "unsigned char*"
+    ],
+    "return": "void",
+    "source": "abi/base_info.cpp",
+    "output": "evidence/typed-base-info/18de04.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-base-info/batch.assertions",
+    "assertions_sha256": "d25910641ff603d19a7f3dc866cb4bc114f4bfb89776f00fd1805bd444d27218",
+    "output_sha256": "2a6a63c3769f2886c35b389326edd457e36135d6f340d6b26213a0822abfefca",
+    "json_output": "evidence/typed-base-info/batch.json",
+    "json_sha256": "6f163901535a64462eac50e319ceef33c303d174d64019256001bc5d55874ea3"
+  },
+  {
+    "addr": "0x18e380",
+    "name": "CCanX40Wc::DealBaseInfo",
+    "symbols": [
+      "_ZN9CCanX40Wc12DealBaseInfoEPh"
+    ],
+    "dependencies": {
+      "_ZN4CCan15HandleKeyDirectEi": {
+        "addr": "0xc500c",
+        "name": "CCan::HandleKeyDirect(int)",
+        "symbol": "_ZN4CCan15HandleKeyDirectEi",
+        "types": [
+          "void*",
+          "int"
+        ],
+        "return": "unsigned int",
+        "member": true,
+        "inferred_kuna_return": "unsigned int"
+      }
+    },
+    "types": [
+      "void*",
+      "unsigned char*"
+    ],
+    "return": "void",
+    "source": "abi/base_info.cpp",
+    "output": "evidence/typed-base-info/18e380.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-base-info/batch.assertions",
+    "assertions_sha256": "d25910641ff603d19a7f3dc866cb4bc114f4bfb89776f00fd1805bd444d27218",
+    "output_sha256": "6ab82a1269d5455d36664966d829fb74c72f5ed799f5ea3eef58554ed169122d",
+    "json_output": "evidence/typed-base-info/batch.json",
+    "json_sha256": "6f163901535a64462eac50e319ceef33c303d174d64019256001bc5d55874ea3"
+  },
+  {
+    "addr": "0x18e58c",
+    "name": "CCanB502016Wc::DealBaseInfo",
+    "symbols": [
+      "_ZN13CCanB502016Wc12DealBaseInfoEPh"
+    ],
+    "dependencies": {
+      "_Z12GetTickCountv": {
+        "addr": "0xc8034",
+        "name": "GetTickCount()",
+        "symbol": "_Z12GetTickCountv",
+        "types": [],
+        "return": "unsigned int",
+        "member": false,
+        "inferred_kuna_return": "int4"
+      },
+      "_ZN4CCan15HandleKeyDirectEi": {
+        "addr": "0xc500c",
+        "name": "CCan::HandleKeyDirect(int)",
+        "symbol": "_ZN4CCan15HandleKeyDirectEi",
+        "types": [
+          "void*",
+          "int"
+        ],
+        "return": "unsigned int",
+        "member": true,
+        "inferred_kuna_return": "unsigned int"
+      }
+    },
+    "types": [
+      "void*",
+      "unsigned char*"
+    ],
+    "return": "void",
+    "source": "abi/base_info.cpp",
+    "output": "evidence/typed-base-info/18e58c.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-base-info/batch.assertions",
+    "assertions_sha256": "d25910641ff603d19a7f3dc866cb4bc114f4bfb89776f00fd1805bd444d27218",
+    "output_sha256": "7f1bd4e136bb85b266caa97d8ede6e2d2329bed942220d3ac0e7f10174da58d5",
+    "json_output": "evidence/typed-base-info/batch.json",
+    "json_sha256": "6f163901535a64462eac50e319ceef33c303d174d64019256001bc5d55874ea3"
+  },
+  {
+    "addr": "0x18eaf8",
+    "name": "CCanX802017Wc::DealBaseInfo",
+    "symbols": [
+      "_ZN13CCanX802017Wc12DealBaseInfoEPh"
+    ],
+    "dependencies": {
+      "_Z12GetTickCountv": {
+        "addr": "0xc8034",
+        "name": "GetTickCount()",
+        "symbol": "_Z12GetTickCountv",
+        "types": [],
+        "return": "unsigned int",
+        "member": false,
+        "inferred_kuna_return": "int4"
+      },
+      "_ZN4CCan15HandleKeyDirectEi": {
+        "addr": "0xc500c",
+        "name": "CCan::HandleKeyDirect(int)",
+        "symbol": "_ZN4CCan15HandleKeyDirectEi",
+        "types": [
+          "void*",
+          "int"
+        ],
+        "return": "unsigned int",
+        "member": true,
+        "inferred_kuna_return": "unsigned int"
+      }
+    },
+    "types": [
+      "void*",
+      "unsigned char*"
+    ],
+    "return": "void",
+    "source": "abi/base_info.cpp",
+    "output": "evidence/typed-base-info/18eaf8.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-base-info/batch.assertions",
+    "assertions_sha256": "d25910641ff603d19a7f3dc866cb4bc114f4bfb89776f00fd1805bd444d27218",
+    "output_sha256": "3e08adaf88387db423cb4c489c9b2bdca7963e184239c232b3581fcdaea15187",
+    "json_output": "evidence/typed-base-info/batch.json",
+    "json_sha256": "6f163901535a64462eac50e319ceef33c303d174d64019256001bc5d55874ea3"
+  },
+  {
+    "addr": "0x18f0ec",
+    "name": "CCanZtDmX5Wc::DealBaseInfo",
+    "symbols": [
+      "_ZN12CCanZtDmX5Wc12DealBaseInfoEPh"
+    ],
+    "dependencies": {
+      "_Z12GetTickCountv": {
+        "addr": "0xc8034",
+        "name": "GetTickCount()",
+        "symbol": "_Z12GetTickCountv",
+        "types": [],
+        "return": "unsigned int",
+        "member": false,
+        "inferred_kuna_return": "int4"
+      },
+      "_ZN4CCan15HandleKeyDirectEi": {
+        "addr": "0xc500c",
+        "name": "CCan::HandleKeyDirect(int)",
+        "symbol": "_ZN4CCan15HandleKeyDirectEi",
+        "types": [
+          "void*",
+          "int"
+        ],
+        "return": "unsigned int",
+        "member": true,
+        "inferred_kuna_return": "unsigned int"
+      }
+    },
+    "types": [
+      "void*",
+      "unsigned char*"
+    ],
+    "return": "void",
+    "source": "abi/base_info.cpp",
+    "output": "evidence/typed-base-info/18f0ec.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-base-info/batch.assertions",
+    "assertions_sha256": "d25910641ff603d19a7f3dc866cb4bc114f4bfb89776f00fd1805bd444d27218",
+    "output_sha256": "ef6bc6a33577a17af7d7fd0d676ef67a44abcf34057670bfebe486a192aa10a3",
+    "json_output": "evidence/typed-base-info/batch.json",
+    "json_sha256": "6f163901535a64462eac50e319ceef33c303d174d64019256001bc5d55874ea3"
+  },
+  {
+    "addr": "0x18f618",
+    "name": "CCanHmV70Wc::DealBaseInfo",
+    "symbols": [
+      "_ZN11CCanHmV70Wc12DealBaseInfoEPh"
+    ],
+    "dependencies": {
+      "_Z12GetTickCountv": {
+        "addr": "0xc8034",
+        "name": "GetTickCount()",
+        "symbol": "_Z12GetTickCountv",
+        "types": [],
+        "return": "unsigned int",
+        "member": false,
+        "inferred_kuna_return": "int4"
+      },
+      "_ZN4CCan15HandleKeyDirectEi": {
+        "addr": "0xc500c",
+        "name": "CCan::HandleKeyDirect(int)",
+        "symbol": "_ZN4CCan15HandleKeyDirectEi",
+        "types": [
+          "void*",
+          "int"
+        ],
+        "return": "unsigned int",
+        "member": true,
+        "inferred_kuna_return": "unsigned int"
+      }
+    },
+    "types": [
+      "void*",
+      "unsigned char*"
+    ],
+    "return": "void",
+    "source": "abi/base_info.cpp",
+    "output": "evidence/typed-base-info/18f618.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-base-info/batch.assertions",
+    "assertions_sha256": "d25910641ff603d19a7f3dc866cb4bc114f4bfb89776f00fd1805bd444d27218",
+    "output_sha256": "7f6aee8c7af4228f075e504f6c594a3b14b9c4b6c4bd37ca79ab882654edb48c",
+    "json_output": "evidence/typed-base-info/batch.json",
+    "json_sha256": "6f163901535a64462eac50e319ceef33c303d174d64019256001bc5d55874ea3"
+  },
+  {
+    "addr": "0x18fa1c",
+    "name": "CCanHmFmlWc::DealBaseInfo",
+    "symbols": [
+      "_ZN11CCanHmFmlWc12DealBaseInfoEPh"
+    ],
+    "dependencies": {
+      "_ZN4CCan15HandleKeyDirectEi": {
+        "addr": "0xc500c",
+        "name": "CCan::HandleKeyDirect(int)",
+        "symbol": "_ZN4CCan15HandleKeyDirectEi",
+        "types": [
+          "void*",
+          "int"
+        ],
+        "return": "unsigned int",
+        "member": true,
+        "inferred_kuna_return": "unsigned int"
+      }
+    },
+    "types": [
+      "void*",
+      "unsigned char*"
+    ],
+    "return": "void",
+    "source": "abi/base_info.cpp",
+    "output": "evidence/typed-base-info/18fa1c.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-base-info/batch.assertions",
+    "assertions_sha256": "d25910641ff603d19a7f3dc866cb4bc114f4bfb89776f00fd1805bd444d27218",
+    "output_sha256": "4edaa6698dcab9482ade28f61ae15af948acad3cb801fe96430bf13d71cf5c6d",
+    "json_output": "evidence/typed-base-info/batch.json",
+    "json_sha256": "6f163901535a64462eac50e319ceef33c303d174d64019256001bc5d55874ea3"
+  },
+  {
+    "addr": "0x18fda8",
+    "name": "CCanFordMondeo2013Wc::DealBaseInfo",
+    "symbols": [
+      "_ZN20CCanFordMondeo2013Wc12DealBaseInfoEPh"
+    ],
+    "dependencies": {
+      "_Z12GetTickCountv": {
+        "addr": "0xc8034",
+        "name": "GetTickCount()",
+        "symbol": "_Z12GetTickCountv",
+        "types": [],
+        "return": "unsigned int",
+        "member": false,
+        "inferred_kuna_return": "int4"
+      },
+      "_ZN4CCan15HandleKeyDirectEi": {
+        "addr": "0xc500c",
+        "name": "CCan::HandleKeyDirect(int)",
+        "symbol": "_ZN4CCan15HandleKeyDirectEi",
+        "types": [
+          "void*",
+          "int"
+        ],
+        "return": "unsigned int",
+        "member": true,
+        "inferred_kuna_return": "unsigned int"
+      },
+      "_ZN4CCan9GetBtInfoEv": {
+        "addr": "0xc4f9c",
+        "name": "CCan::GetBtInfo()",
+        "symbol": "_ZN4CCan9GetBtInfoEv",
+        "types": [
+          "void*"
+        ],
+        "return": "unsigned int",
+        "member": true,
+        "inferred_kuna_return": "unsigned int"
+      }
+    },
+    "types": [
+      "void*",
+      "unsigned char*"
+    ],
+    "return": "void",
+    "source": "abi/base_info.cpp",
+    "output": "evidence/typed-base-info/18fda8.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-base-info/batch.assertions",
+    "assertions_sha256": "d25910641ff603d19a7f3dc866cb4bc114f4bfb89776f00fd1805bd444d27218",
+    "output_sha256": "6ec164128a337ebbf6a3cee939285483f87be5bb56384df377c718e47898e86e",
+    "json_output": "evidence/typed-base-info/batch.json",
+    "json_sha256": "6f163901535a64462eac50e319ceef33c303d174d64019256001bc5d55874ea3"
+  },
+  {
+    "addr": "0x190b70",
+    "name": "CCanHmM3S7Wc::DealBaseInfo",
+    "symbols": [
+      "_ZN12CCanHmM3S7Wc12DealBaseInfoEPh"
+    ],
+    "dependencies": {
+      "_ZN12CCanHmM3S7Wc8Temp2StrEih": {
+        "addr": "0x190b18",
+        "name": "CCanHmM3S7Wc::Temp2Str(int, unsigned char)",
+        "symbol": "_ZN12CCanHmM3S7Wc8Temp2StrEih",
+        "types": [
+          "void*",
+          "int",
+          "unsigned char"
+        ],
+        "return": "unsigned int",
+        "member": true,
+        "inferred_kuna_return": "unsigned int"
+      },
+      "_ZN4CCan8HandleACEv": {
+        "addr": "0xc5550",
+        "name": "CCan::HandleAC()",
+        "symbol": "_ZN4CCan8HandleACEv",
+        "types": [
+          "void*"
+        ],
+        "return": "unsigned int",
+        "member": true,
+        "inferred_kuna_return": "unsigned int"
+      }
+    },
+    "types": [
+      "void*",
+      "unsigned char*"
+    ],
+    "return": "void",
+    "source": "abi/base_info.cpp",
+    "output": "evidence/typed-base-info/190b70.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-base-info/batch.assertions",
+    "assertions_sha256": "d25910641ff603d19a7f3dc866cb4bc114f4bfb89776f00fd1805bd444d27218",
+    "output_sha256": "8707a21d9167dc9ef83a42aa2f55047c4efe23042fbc77846d26dda53acb55ce",
+    "json_output": "evidence/typed-base-info/batch.json",
+    "json_sha256": "6f163901535a64462eac50e319ceef33c303d174d64019256001bc5d55874ea3"
+  },
+  {
+    "addr": "0x190dc0",
+    "name": "CCanHondaAccord9Wc::DealBaseInfo",
+    "symbols": [
+      "_ZN18CCanHondaAccord9Wc12DealBaseInfoEPh"
+    ],
+    "dependencies": {
+      "_Z12GetTickCountv": {
+        "addr": "0xc8034",
+        "name": "GetTickCount()",
+        "symbol": "_Z12GetTickCountv",
+        "types": [],
+        "return": "unsigned int",
+        "member": false,
+        "inferred_kuna_return": "int4"
+      },
+      "_ZN4CCan15HandleKeyDirectEi": {
+        "addr": "0xc500c",
+        "name": "CCan::HandleKeyDirect(int)",
+        "symbol": "_ZN4CCan15HandleKeyDirectEi",
+        "types": [
+          "void*",
+          "int"
+        ],
+        "return": "unsigned int",
+        "member": true,
+        "inferred_kuna_return": "unsigned int"
+      }
+    },
+    "types": [
+      "void*",
+      "unsigned char*"
+    ],
+    "return": "void",
+    "source": "abi/base_info.cpp",
+    "output": "evidence/typed-base-info/190dc0.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-base-info/batch.assertions",
+    "assertions_sha256": "d25910641ff603d19a7f3dc866cb4bc114f4bfb89776f00fd1805bd444d27218",
+    "output_sha256": "2adf2570c4651edca3ee4cdce2035fe9671aef3970dec70c2232ca8f5ce693ff",
+    "json_output": "evidence/typed-base-info/batch.json",
+    "json_sha256": "6f163901535a64462eac50e319ceef33c303d174d64019256001bc5d55874ea3"
+  },
+  {
+    "addr": "0x1915ac",
+    "name": "CCanBaicHsS6Wc::DealBaseInfo",
+    "symbols": [
+      "_ZN14CCanBaicHsS6Wc12DealBaseInfoEPh"
+    ],
+    "dependencies": {
+      "_Z12GetTickCountv": {
+        "addr": "0xc8034",
+        "name": "GetTickCount()",
+        "symbol": "_Z12GetTickCountv",
+        "types": [],
+        "return": "unsigned int",
+        "member": false,
+        "inferred_kuna_return": "int4"
+      },
+      "_ZN4CCan15HandleKeyDirectEi": {
+        "addr": "0xc500c",
+        "name": "CCan::HandleKeyDirect(int)",
+        "symbol": "_ZN4CCan15HandleKeyDirectEi",
+        "types": [
+          "void*",
+          "int"
+        ],
+        "return": "unsigned int",
+        "member": true,
+        "inferred_kuna_return": "unsigned int"
+      }
+    },
+    "types": [
+      "void*",
+      "unsigned char*"
+    ],
+    "return": "void",
+    "source": "abi/base_info.cpp",
+    "output": "evidence/typed-base-info/1915ac.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-base-info/batch.assertions",
+    "assertions_sha256": "d25910641ff603d19a7f3dc866cb4bc114f4bfb89776f00fd1805bd444d27218",
+    "output_sha256": "94b109343bcb3e904ab712fd6b3f443f2ebd351aa048800346b7fe495a63f57b",
+    "json_output": "evidence/typed-base-info/batch.json",
+    "json_sha256": "6f163901535a64462eac50e319ceef33c303d174d64019256001bc5d55874ea3"
+  },
+  {
+    "addr": "0x195b10",
+    "name": "CCanSciLz::DealBaseInfo",
+    "symbols": [
+      "_ZN9CCanSciLz12DealBaseInfoEPh"
+    ],
+    "dependencies": {
+      "_ZN4CCan8HandleACEv": {
+        "addr": "0xc5550",
+        "name": "CCan::HandleAC()",
+        "symbol": "_ZN4CCan8HandleACEv",
+        "types": [
+          "void*"
+        ],
+        "return": "unsigned int",
+        "member": true,
+        "inferred_kuna_return": "unsigned int"
+      },
+      "_ZN9CCanSciLz8Temp2StrEihh": {
+        "addr": "0x195aac",
+        "name": "CCanSciLz::Temp2Str(int, unsigned char, unsigned char)",
+        "symbol": "_ZN9CCanSciLz8Temp2StrEihh",
+        "types": [
+          "void*",
+          "int",
+          "unsigned char",
+          "unsigned char"
+        ],
+        "return": "unsigned int",
+        "member": true,
+        "inferred_kuna_return": "unsigned int"
+      }
+    },
+    "types": [
+      "void*",
+      "unsigned char*"
+    ],
+    "return": "void",
+    "source": "abi/base_info.cpp",
+    "output": "evidence/typed-base-info/195b10.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-base-info/batch.assertions",
+    "assertions_sha256": "d25910641ff603d19a7f3dc866cb4bc114f4bfb89776f00fd1805bd444d27218",
+    "output_sha256": "6c6b2bf5f76d8fbf41b3acaa2b7724062dc7495bc88fc86eeb74c1a5aa61fa49",
+    "json_output": "evidence/typed-base-info/batch.json",
+    "json_sha256": "6f163901535a64462eac50e319ceef33c303d174d64019256001bc5d55874ea3"
+  },
+  {
+    "addr": "0x196bc0",
+    "name": "CCanRw550Wc::DealBaseInfo",
+    "symbols": [
+      "_ZN11CCanRw550Wc12DealBaseInfoEPh"
+    ],
+    "dependencies": {
+      "_ZN4CCan15HandleKeyDirectEi": {
+        "addr": "0xc500c",
+        "name": "CCan::HandleKeyDirect(int)",
+        "symbol": "_ZN4CCan15HandleKeyDirectEi",
+        "types": [
+          "void*",
+          "int"
+        ],
+        "return": "unsigned int",
+        "member": true,
+        "inferred_kuna_return": "unsigned int"
+      }
+    },
+    "types": [
+      "void*",
+      "unsigned char*"
+    ],
+    "return": "void",
+    "source": "abi/base_info.cpp",
+    "output": "evidence/typed-base-info/196bc0.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-base-info/batch.assertions",
+    "assertions_sha256": "d25910641ff603d19a7f3dc866cb4bc114f4bfb89776f00fd1805bd444d27218",
+    "output_sha256": "1aa408d6568317782624eaad42dc50918283355f239e67f4d1fb53642bcc1692",
+    "json_output": "evidence/typed-base-info/batch.json",
+    "json_sha256": "6f163901535a64462eac50e319ceef33c303d174d64019256001bc5d55874ea3"
+  },
+  {
+    "addr": "0x197304",
+    "name": "CCanLexus_ZMYT::DealBaseInfo",
+    "symbols": [
+      "_ZN14CCanLexus_ZMYT12DealBaseInfoEPh"
+    ],
+    "dependencies": {
+      "_ZN4CCan7GotoWinEi": {
+        "addr": "0xc48d0",
+        "name": "CCan::GotoWin(int)",
+        "symbol": "_ZN4CCan7GotoWinEi",
+        "types": [
+          "void*",
+          "int"
+        ],
+        "return": "unsigned int",
+        "member": true,
+        "inferred_kuna_return": "unsigned int"
+      }
+    },
+    "types": [
+      "void*",
+      "unsigned char*"
+    ],
+    "return": "void",
+    "source": "abi/base_info.cpp",
+    "output": "evidence/typed-base-info/197304.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-base-info/batch.assertions",
+    "assertions_sha256": "d25910641ff603d19a7f3dc866cb4bc114f4bfb89776f00fd1805bd444d27218",
+    "output_sha256": "9d6b8963b12cc4c534db8158977af92b8c84d4a48b11d492e728b75fb62629ac",
+    "json_output": "evidence/typed-base-info/batch.json",
+    "json_sha256": "6f163901535a64462eac50e319ceef33c303d174d64019256001bc5d55874ea3"
+  },
+  {
+    "addr": "0x19b948",
+    "name": "CCanChanAWc::DealBaseInfo",
+    "symbols": [
+      "_ZN11CCanChanAWc12DealBaseInfoEPh"
+    ],
+    "dependencies": {
+      "_Z12GetTickCountv": {
+        "addr": "0xc8034",
+        "name": "GetTickCount()",
+        "symbol": "_Z12GetTickCountv",
+        "types": [],
+        "return": "unsigned int",
+        "member": false,
+        "inferred_kuna_return": "int4"
+      },
+      "_ZN4CCan15HandleKeyDirectEi": {
+        "addr": "0xc500c",
+        "name": "CCan::HandleKeyDirect(int)",
+        "symbol": "_ZN4CCan15HandleKeyDirectEi",
+        "types": [
+          "void*",
+          "int"
+        ],
+        "return": "unsigned int",
+        "member": true,
+        "inferred_kuna_return": "unsigned int"
+      }
+    },
+    "types": [
+      "void*",
+      "unsigned char*"
+    ],
+    "return": "void",
+    "source": "abi/base_info.cpp",
+    "output": "evidence/typed-base-info/19b948.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-base-info/batch.assertions",
+    "assertions_sha256": "d25910641ff603d19a7f3dc866cb4bc114f4bfb89776f00fd1805bd444d27218",
+    "output_sha256": "862400c2b309a7f34b753e98488d4f9a317db17005e08340818cf8a7eaeeaa20",
+    "json_output": "evidence/typed-base-info/batch.json",
+    "json_sha256": "6f163901535a64462eac50e319ceef33c303d174d64019256001bc5d55874ea3"
+  },
+  {
+    "addr": "0x19c9f0",
+    "name": "CCanRenaultWc::DealBaseInfo",
+    "symbols": [
+      "_ZN13CCanRenaultWc12DealBaseInfoEPh"
+    ],
+    "dependencies": {
+      "_Z11Can_MuteSeth": {
+        "addr": "0xc8c18",
+        "name": "Can_MuteSet(unsigned char)",
+        "symbol": "_Z11Can_MuteSeth",
+        "types": [
+          "unsigned char"
+        ],
+        "return": "unsigned int",
+        "member": false,
+        "inferred_kuna_return": "unsigned int"
+      },
+      "_Z12GetTickCountv": {
+        "addr": "0xc8034",
+        "name": "GetTickCount()",
+        "symbol": "_Z12GetTickCountv",
+        "types": [],
+        "return": "unsigned int",
+        "member": false,
+        "inferred_kuna_return": "int4"
+      },
+      "_ZN4CCan15HandleKeyDirectEi": {
+        "addr": "0xc500c",
+        "name": "CCan::HandleKeyDirect(int)",
+        "symbol": "_ZN4CCan15HandleKeyDirectEi",
+        "types": [
+          "void*",
+          "int"
+        ],
+        "return": "unsigned int",
+        "member": true,
+        "inferred_kuna_return": "unsigned int"
+      },
+      "_ZN4CCan9GetBtInfoEv": {
+        "addr": "0xc4f9c",
+        "name": "CCan::GetBtInfo()",
+        "symbol": "_ZN4CCan9GetBtInfoEv",
+        "types": [
+          "void*"
+        ],
+        "return": "unsigned int",
+        "member": true,
+        "inferred_kuna_return": "unsigned int"
+      },
+      "_ZNK4CCan13GetCanSubTypeEv": {
+        "addr": "0xc48ca",
+        "name": "CCan::GetCanSubType() const",
+        "symbol": "_ZNK4CCan13GetCanSubTypeEv",
+        "types": [
+          "void*"
+        ],
+        "return": "unsigned int",
+        "member": true,
+        "inferred_kuna_return": "unsigned int"
+      }
+    },
+    "types": [
+      "void*",
+      "unsigned char*"
+    ],
+    "return": "void",
+    "source": "abi/base_info.cpp",
+    "output": "evidence/typed-base-info/19c9f0.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-base-info/batch.assertions",
+    "assertions_sha256": "d25910641ff603d19a7f3dc866cb4bc114f4bfb89776f00fd1805bd444d27218",
+    "output_sha256": "fde940dd33e08ec2bec6b60cc25b061fd2680be3466cf4b71e2b4b2677bccf9c",
+    "json_output": "evidence/typed-base-info/batch.json",
+    "json_sha256": "6f163901535a64462eac50e319ceef33c303d174d64019256001bc5d55874ea3"
+  },
+  {
+    "addr": "0x19dbd4",
+    "name": "CCanVenuciaM50vWc::DealBaseInfo",
+    "symbols": [
+      "_ZN17CCanVenuciaM50vWc12DealBaseInfoEPh"
+    ],
+    "dependencies": {
+      "_ZN4CCan15HandleKeyDirectEi": {
+        "addr": "0xc500c",
+        "name": "CCan::HandleKeyDirect(int)",
+        "symbol": "_ZN4CCan15HandleKeyDirectEi",
+        "types": [
+          "void*",
+          "int"
+        ],
+        "return": "unsigned int",
+        "member": true,
+        "inferred_kuna_return": "unsigned int"
+      }
+    },
+    "types": [
+      "void*",
+      "unsigned char*"
+    ],
+    "return": "void",
+    "source": "abi/base_info.cpp",
+    "output": "evidence/typed-base-info/19dbd4.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-base-info/batch.assertions",
+    "assertions_sha256": "d25910641ff603d19a7f3dc866cb4bc114f4bfb89776f00fd1805bd444d27218",
+    "output_sha256": "5c19faba91c585b6fe064b61cac9bdb9579715552a5e11ddd3768c3afae55d93",
+    "json_output": "evidence/typed-base-info/batch.json",
+    "json_sha256": "6f163901535a64462eac50e319ceef33c303d174d64019256001bc5d55874ea3"
+  },
+  {
+    "addr": "0x19ddfc",
+    "name": "CCanVenuciaM50fWc::DealBaseInfo",
+    "symbols": [
+      "_ZN17CCanVenuciaM50fWc12DealBaseInfoEPh"
+    ],
+    "dependencies": {
+      "_Z12GetTickCountv": {
+        "addr": "0xc8034",
+        "name": "GetTickCount()",
+        "symbol": "_Z12GetTickCountv",
+        "types": [],
+        "return": "unsigned int",
+        "member": false,
+        "inferred_kuna_return": "int4"
+      },
+      "_ZN4CCan15HandleKeyDirectEi": {
+        "addr": "0xc500c",
+        "name": "CCan::HandleKeyDirect(int)",
+        "symbol": "_ZN4CCan15HandleKeyDirectEi",
+        "types": [
+          "void*",
+          "int"
+        ],
+        "return": "unsigned int",
+        "member": true,
+        "inferred_kuna_return": "unsigned int"
+      },
+      "_ZN4CCan9GetBtInfoEv": {
+        "addr": "0xc4f9c",
+        "name": "CCan::GetBtInfo()",
+        "symbol": "_ZN4CCan9GetBtInfoEv",
+        "types": [
+          "void*"
+        ],
+        "return": "unsigned int",
+        "member": true,
+        "inferred_kuna_return": "unsigned int"
+      },
+      "_ZNK4CCan13GetCanSubTypeEv": {
+        "addr": "0xc48ca",
+        "name": "CCan::GetCanSubType() const",
+        "symbol": "_ZNK4CCan13GetCanSubTypeEv",
+        "types": [
+          "void*"
+        ],
+        "return": "unsigned int",
+        "member": true,
+        "inferred_kuna_return": "unsigned int"
+      }
+    },
+    "types": [
+      "void*",
+      "unsigned char*"
+    ],
+    "return": "void",
+    "source": "abi/base_info.cpp",
+    "output": "evidence/typed-base-info/19ddfc.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-base-info/batch.assertions",
+    "assertions_sha256": "d25910641ff603d19a7f3dc866cb4bc114f4bfb89776f00fd1805bd444d27218",
+    "output_sha256": "3638d111ab34bf08dadc4a7bcf23b3f2fc00a076759153945cd60c6cbe06040b",
+    "json_output": "evidence/typed-base-info/batch.json",
+    "json_sha256": "6f163901535a64462eac50e319ceef33c303d174d64019256001bc5d55874ea3"
+  },
+  {
+    "addr": "0x19e5d8",
+    "name": "CCanChanACx70Wc::DealBaseInfo",
+    "symbols": [
+      "_ZN15CCanChanACx70Wc12DealBaseInfoEPh"
+    ],
+    "dependencies": {
+      "_Z12GetTickCountv": {
+        "addr": "0xc8034",
+        "name": "GetTickCount()",
+        "symbol": "_Z12GetTickCountv",
+        "types": [],
+        "return": "unsigned int",
+        "member": false,
+        "inferred_kuna_return": "int4"
+      },
+      "_ZN4CCan15HandleKeyDirectEi": {
+        "addr": "0xc500c",
+        "name": "CCan::HandleKeyDirect(int)",
+        "symbol": "_ZN4CCan15HandleKeyDirectEi",
+        "types": [
+          "void*",
+          "int"
+        ],
+        "return": "unsigned int",
+        "member": true,
+        "inferred_kuna_return": "unsigned int"
+      }
+    },
+    "types": [
+      "void*",
+      "unsigned char*"
+    ],
+    "return": "void",
+    "source": "abi/base_info.cpp",
+    "output": "evidence/typed-base-info/19e5d8.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-base-info/batch.assertions",
+    "assertions_sha256": "d25910641ff603d19a7f3dc866cb4bc114f4bfb89776f00fd1805bd444d27218",
+    "output_sha256": "8a39d5da8d32bbfb5d4fb26d141dd9e909bacb07511c0e7b062af1ef19a12302",
+    "json_output": "evidence/typed-base-info/batch.json",
+    "json_sha256": "6f163901535a64462eac50e319ceef33c303d174d64019256001bc5d55874ea3"
+  },
+  {
+    "addr": "0x1a26b4",
+    "name": "CCanFlatWc::DealBaseInfo",
+    "symbols": [
+      "_ZN10CCanFlatWc12DealBaseInfoEPh"
+    ],
+    "dependencies": {
+      "_ZN4CCan15HandleKeyDirectEi": {
+        "addr": "0xc500c",
+        "name": "CCan::HandleKeyDirect(int)",
+        "symbol": "_ZN4CCan15HandleKeyDirectEi",
+        "types": [
+          "void*",
+          "int"
+        ],
+        "return": "unsigned int",
+        "member": true,
+        "inferred_kuna_return": "unsigned int"
+      }
+    },
+    "types": [
+      "void*",
+      "unsigned char*"
+    ],
+    "return": "void",
+    "source": "abi/base_info.cpp",
+    "output": "evidence/typed-base-info/1a26b4.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-base-info/batch.assertions",
+    "assertions_sha256": "d25910641ff603d19a7f3dc866cb4bc114f4bfb89776f00fd1805bd444d27218",
+    "output_sha256": "9474f07b594a806bd9a13f35c0b95ab3d4e709455d7a8166e3918da235aaaeeb",
+    "json_output": "evidence/typed-base-info/batch.json",
+    "json_sha256": "6f163901535a64462eac50e319ceef33c303d174d64019256001bc5d55874ea3"
+  },
+  {
+    "addr": "0x1a2774",
+    "name": "CCan_SGMW_Wc::DealBaseInfo",
+    "symbols": [
+      "_ZN12CCan_SGMW_Wc12DealBaseInfoEPh"
+    ],
+    "dependencies": {
+      "_ZN4CCan15HandleKeyDirectEi": {
+        "addr": "0xc500c",
+        "name": "CCan::HandleKeyDirect(int)",
+        "symbol": "_ZN4CCan15HandleKeyDirectEi",
+        "types": [
+          "void*",
+          "int"
+        ],
+        "return": "unsigned int",
+        "member": true,
+        "inferred_kuna_return": "unsigned int"
+      }
+    },
+    "types": [
+      "void*",
+      "unsigned char*"
+    ],
+    "return": "void",
+    "source": "abi/base_info.cpp",
+    "output": "evidence/typed-base-info/1a2774.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-base-info/batch.assertions",
+    "assertions_sha256": "d25910641ff603d19a7f3dc866cb4bc114f4bfb89776f00fd1805bd444d27218",
+    "output_sha256": "3ee86329c1b4757f579a9b022ab2e103f23f4a6eb7d65c00487d899403864fb4",
+    "json_output": "evidence/typed-base-info/batch.json",
+    "json_sha256": "6f163901535a64462eac50e319ceef33c303d174d64019256001bc5d55874ea3"
+  },
+  {
+    "addr": "0x1a2a6e",
+    "name": "CCanLieBaoWc::DealBaseInfo",
+    "symbols": [
+      "_ZN12CCanLieBaoWc12DealBaseInfoEPh"
+    ],
+    "dependencies": {
+      "_Z12GetTickCountv": {
+        "addr": "0xc8034",
+        "name": "GetTickCount()",
+        "symbol": "_Z12GetTickCountv",
+        "types": [],
+        "return": "unsigned int",
+        "member": false,
+        "inferred_kuna_return": "int4"
+      },
+      "_ZN12CCanLieBaoWc9CalcRadarEh": {
+        "addr": "0x1a2a50",
+        "name": "CCanLieBaoWc::CalcRadar(unsigned char)",
+        "symbol": "_ZN12CCanLieBaoWc9CalcRadarEh",
+        "types": [
+          "void*",
+          "unsigned char"
+        ],
+        "return": "unsigned char",
+        "member": true,
+        "inferred_kuna_return": "char"
+      },
+      "_ZN4CCan11HandleRadarEi": {
+        "addr": "0xc48e4",
+        "name": "CCan::HandleRadar(int)",
+        "symbol": "_ZN4CCan11HandleRadarEi",
+        "types": [
+          "void*",
+          "int"
+        ],
+        "return": "unsigned int",
+        "member": true,
+        "inferred_kuna_return": "unsigned int"
+      }
+    },
+    "types": [
+      "void*",
+      "unsigned char*"
+    ],
+    "return": "void",
+    "source": "abi/base_info.cpp",
+    "output": "evidence/typed-base-info/1a2a6e.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-base-info/batch.assertions",
+    "assertions_sha256": "d25910641ff603d19a7f3dc866cb4bc114f4bfb89776f00fd1805bd444d27218",
+    "output_sha256": "8285fb308fe4293da76b6ece0e0b6ff79ce5416a813db8bb8e51f526e2e570e3",
+    "json_output": "evidence/typed-base-info/batch.json",
+    "json_sha256": "6f163901535a64462eac50e319ceef33c303d174d64019256001bc5d55874ea3"
+  },
+  {
+    "addr": "0x1a2d00",
+    "name": "CCanZHWc::DealBaseInfo",
+    "symbols": [
+      "_ZN8CCanZHWc12DealBaseInfoEPh"
+    ],
+    "dependencies": {
+      "_Z12GetTickCountv": {
+        "addr": "0xc8034",
+        "name": "GetTickCount()",
+        "symbol": "_Z12GetTickCountv",
+        "types": [],
+        "return": "unsigned int",
+        "member": false,
+        "inferred_kuna_return": "int4"
+      },
+      "_ZN4CCan15HandleKeyDirectEi": {
+        "addr": "0xc500c",
+        "name": "CCan::HandleKeyDirect(int)",
+        "symbol": "_ZN4CCan15HandleKeyDirectEi",
+        "types": [
+          "void*",
+          "int"
+        ],
+        "return": "unsigned int",
+        "member": true,
+        "inferred_kuna_return": "unsigned int"
+      },
+      "_ZN4CCan9GetBtInfoEv": {
+        "addr": "0xc4f9c",
+        "name": "CCan::GetBtInfo()",
+        "symbol": "_ZN4CCan9GetBtInfoEv",
+        "types": [
+          "void*"
+        ],
+        "return": "unsigned int",
+        "member": true,
+        "inferred_kuna_return": "unsigned int"
+      }
+    },
+    "types": [
+      "void*",
+      "unsigned char*"
+    ],
+    "return": "void",
+    "source": "abi/base_info.cpp",
+    "output": "evidence/typed-base-info/1a2d00.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-base-info/batch.assertions",
+    "assertions_sha256": "d25910641ff603d19a7f3dc866cb4bc114f4bfb89776f00fd1805bd444d27218",
+    "output_sha256": "58edce88ed86e617ec76d7d8080c9c18f918a45e5c8a3fb358b767abb45cc234",
+    "json_output": "evidence/typed-base-info/batch.json",
+    "json_sha256": "6f163901535a64462eac50e319ceef33c303d174d64019256001bc5d55874ea3"
+  },
+  {
+    "addr": "0x1a3820",
+    "name": "CCanNissanRich6Wc::DealBaseInfo",
+    "symbols": [
+      "_ZN17CCanNissanRich6Wc12DealBaseInfoEPh"
+    ],
+    "dependencies": {
+      "_ZN4CCan15HandleKeyDirectEi": {
+        "addr": "0xc500c",
+        "name": "CCan::HandleKeyDirect(int)",
+        "symbol": "_ZN4CCan15HandleKeyDirectEi",
+        "types": [
+          "void*",
+          "int"
+        ],
+        "return": "unsigned int",
+        "member": true,
+        "inferred_kuna_return": "unsigned int"
+      }
+    },
+    "types": [
+      "void*",
+      "unsigned char*"
+    ],
+    "return": "void",
+    "source": "abi/base_info.cpp",
+    "output": "evidence/typed-base-info/1a3820.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-base-info/batch.assertions",
+    "assertions_sha256": "d25910641ff603d19a7f3dc866cb4bc114f4bfb89776f00fd1805bd444d27218",
+    "output_sha256": "4c2678c0547ab4db1b0e86a51ccfa003f1b6f4b73f7ecd796696cdf718b4c3d6",
+    "json_output": "evidence/typed-base-info/batch.json",
+    "json_sha256": "6f163901535a64462eac50e319ceef33c303d174d64019256001bc5d55874ea3"
+  },
+  {
+    "addr": "0x1a72f0",
+    "name": "CCanLuxgenWc::DealBaseInfo",
+    "symbols": [
+      "_ZN12CCanLuxgenWc12DealBaseInfoEPh"
+    ],
+    "dependencies": {
+      "_ZN4CCan15HandleKeyDirectEi": {
+        "addr": "0xc500c",
+        "name": "CCan::HandleKeyDirect(int)",
+        "symbol": "_ZN4CCan15HandleKeyDirectEi",
+        "types": [
+          "void*",
+          "int"
+        ],
+        "return": "unsigned int",
+        "member": true,
+        "inferred_kuna_return": "unsigned int"
+      }
+    },
+    "types": [
+      "void*",
+      "unsigned char*"
+    ],
+    "return": "void",
+    "source": "abi/base_info.cpp",
+    "output": "evidence/typed-base-info/1a72f0.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-base-info/batch.assertions",
+    "assertions_sha256": "d25910641ff603d19a7f3dc866cb4bc114f4bfb89776f00fd1805bd444d27218",
+    "output_sha256": "20b2e8d41c010a9698d07ad246599646d18bb5abbf8d9c7120c548811df54104",
+    "json_output": "evidence/typed-base-info/batch.json",
+    "json_sha256": "6f163901535a64462eac50e319ceef33c303d174d64019256001bc5d55874ea3"
+  },
+  {
+    "addr": "0x1a7e0c",
+    "name": "CCanMgZsWc::DealBaseInfo",
+    "symbols": [
+      "_ZN10CCanMgZsWc12DealBaseInfoEPh"
+    ],
+    "dependencies": {
+      "_Z12GetTickCountv": {
+        "addr": "0xc8034",
+        "name": "GetTickCount()",
+        "symbol": "_Z12GetTickCountv",
+        "types": [],
+        "return": "unsigned int",
+        "member": false,
+        "inferred_kuna_return": "int4"
+      },
+      "_ZN4CCan15HandleKeyDirectEi": {
+        "addr": "0xc500c",
+        "name": "CCan::HandleKeyDirect(int)",
+        "symbol": "_ZN4CCan15HandleKeyDirectEi",
+        "types": [
+          "void*",
+          "int"
+        ],
+        "return": "unsigned int",
+        "member": true,
+        "inferred_kuna_return": "unsigned int"
+      }
+    },
+    "types": [
+      "void*",
+      "unsigned char*"
+    ],
+    "return": "void",
+    "source": "abi/base_info.cpp",
+    "output": "evidence/typed-base-info/1a7e0c.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-base-info/batch.assertions",
+    "assertions_sha256": "d25910641ff603d19a7f3dc866cb4bc114f4bfb89776f00fd1805bd444d27218",
+    "output_sha256": "be52ef6027b5fa36a434c13b173fbec4acd3460512d14d8566bf5607588dee4f",
+    "json_output": "evidence/typed-base-info/batch.json",
+    "json_sha256": "6f163901535a64462eac50e319ceef33c303d174d64019256001bc5d55874ea3"
+  },
+  {
+    "addr": "0x1a92c0",
+    "name": "CCanChanACos1Wc::DealBaseInfo",
+    "symbols": [
+      "_ZN15CCanChanACos1Wc12DealBaseInfoEPh"
+    ],
+    "dependencies": {
+      "_Z12GetTickCountv": {
+        "addr": "0xc8034",
+        "name": "GetTickCount()",
+        "symbol": "_Z12GetTickCountv",
+        "types": [],
+        "return": "unsigned int",
+        "member": false,
+        "inferred_kuna_return": "int4"
+      },
+      "_ZN4CCan15HandleKeyDirectEi": {
+        "addr": "0xc500c",
+        "name": "CCan::HandleKeyDirect(int)",
+        "symbol": "_ZN4CCan15HandleKeyDirectEi",
+        "types": [
+          "void*",
+          "int"
+        ],
+        "return": "unsigned int",
+        "member": true,
+        "inferred_kuna_return": "unsigned int"
+      },
+      "_ZN4CCan9GetBtInfoEv": {
+        "addr": "0xc4f9c",
+        "name": "CCan::GetBtInfo()",
+        "symbol": "_ZN4CCan9GetBtInfoEv",
+        "types": [
+          "void*"
+        ],
+        "return": "unsigned int",
+        "member": true,
+        "inferred_kuna_return": "unsigned int"
+      },
+      "_ZNK4CCan13GetCanSubTypeEv": {
+        "addr": "0xc48ca",
+        "name": "CCan::GetCanSubType() const",
+        "symbol": "_ZNK4CCan13GetCanSubTypeEv",
+        "types": [
+          "void*"
+        ],
+        "return": "unsigned int",
+        "member": true,
+        "inferred_kuna_return": "unsigned int"
+      }
+    },
+    "types": [
+      "void*",
+      "unsigned char*"
+    ],
+    "return": "void",
+    "source": "abi/base_info.cpp",
+    "output": "evidence/typed-base-info/1a92c0.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-base-info/batch.assertions",
+    "assertions_sha256": "d25910641ff603d19a7f3dc866cb4bc114f4bfb89776f00fd1805bd444d27218",
+    "output_sha256": "2daa71b5dea6234219ec7643daf2f718e9c9ab2bd9a631611f02264de7262597",
+    "json_output": "evidence/typed-base-info/batch.json",
+    "json_sha256": "6f163901535a64462eac50e319ceef33c303d174d64019256001bc5d55874ea3"
+  },
+  {
+    "addr": "0x1ab524",
+    "name": "CCanDfJyX5Wc::DealBaseInfo",
+    "symbols": [
+      "_ZN12CCanDfJyX5Wc12DealBaseInfoEPh"
+    ],
+    "dependencies": {
+      "_Z12GetTickCountv": {
+        "addr": "0xc8034",
+        "name": "GetTickCount()",
+        "symbol": "_Z12GetTickCountv",
+        "types": [],
+        "return": "unsigned int",
+        "member": false,
+        "inferred_kuna_return": "int4"
+      },
+      "_ZN4CCan15HandleKeyDirectEi": {
+        "addr": "0xc500c",
+        "name": "CCan::HandleKeyDirect(int)",
+        "symbol": "_ZN4CCan15HandleKeyDirectEi",
+        "types": [
+          "void*",
+          "int"
+        ],
+        "return": "unsigned int",
+        "member": true,
+        "inferred_kuna_return": "unsigned int"
+      }
+    },
+    "types": [
+      "void*",
+      "unsigned char*"
+    ],
+    "return": "void",
+    "source": "abi/base_info.cpp",
+    "output": "evidence/typed-base-info/1ab524.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-base-info/batch.assertions",
+    "assertions_sha256": "d25910641ff603d19a7f3dc866cb4bc114f4bfb89776f00fd1805bd444d27218",
+    "output_sha256": "ee1fd2655ae4bba4ebd6f19d875b80ca3d47dafd41be5d76b8015e82aceee56f",
+    "json_output": "evidence/typed-base-info/batch.json",
+    "json_sha256": "6f163901535a64462eac50e319ceef33c303d174d64019256001bc5d55874ea3"
+  },
+  {
+    "addr": "0x1adf88",
+    "name": "CCanOldFiestaWc::DealBaseInfo",
+    "symbols": [
+      "_ZN15CCanOldFiestaWc12DealBaseInfoEPh"
+    ],
+    "dependencies": {
+      "_ZN4CCan15HandleKeyDirectEi": {
+        "addr": "0xc500c",
+        "name": "CCan::HandleKeyDirect(int)",
+        "symbol": "_ZN4CCan15HandleKeyDirectEi",
+        "types": [
+          "void*",
+          "int"
+        ],
+        "return": "unsigned int",
+        "member": true,
+        "inferred_kuna_return": "unsigned int"
+      }
+    },
+    "types": [
+      "void*",
+      "unsigned char*"
+    ],
+    "return": "void",
+    "source": "abi/base_info.cpp",
+    "output": "evidence/typed-base-info/1adf88.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-base-info/batch.assertions",
+    "assertions_sha256": "d25910641ff603d19a7f3dc866cb4bc114f4bfb89776f00fd1805bd444d27218",
+    "output_sha256": "a0e74d658507b0dfe9a34dd1d8fccf0493d99927178a7664afc2d7092d04636b",
+    "json_output": "evidence/typed-base-info/batch.json",
+    "json_sha256": "6f163901535a64462eac50e319ceef33c303d174d64019256001bc5d55874ea3"
+  },
+  {
+    "addr": "0x1ae43c",
+    "name": "CCanFiatAllWc::DealBaseInfo",
+    "symbols": [
+      "_ZN13CCanFiatAllWc12DealBaseInfoEPh"
+    ],
+    "dependencies": {
+      "_Z12GetTickCountv": {
+        "addr": "0xc8034",
+        "name": "GetTickCount()",
+        "symbol": "_Z12GetTickCountv",
+        "types": [],
+        "return": "unsigned int",
+        "member": false,
+        "inferred_kuna_return": "int4"
+      },
+      "_ZN4CCan15HandleKeyDirectEi": {
+        "addr": "0xc500c",
+        "name": "CCan::HandleKeyDirect(int)",
+        "symbol": "_ZN4CCan15HandleKeyDirectEi",
+        "types": [
+          "void*",
+          "int"
+        ],
+        "return": "unsigned int",
+        "member": true,
+        "inferred_kuna_return": "unsigned int"
+      }
+    },
+    "types": [
+      "void*",
+      "unsigned char*"
+    ],
+    "return": "void",
+    "source": "abi/base_info.cpp",
+    "output": "evidence/typed-base-info/1ae43c.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-base-info/batch.assertions",
+    "assertions_sha256": "d25910641ff603d19a7f3dc866cb4bc114f4bfb89776f00fd1805bd444d27218",
+    "output_sha256": "12eb6ccc302067ceda888b6d3407134a45003f5cc69067fac400e6dbe365a541",
+    "json_output": "evidence/typed-base-info/batch.json",
+    "json_sha256": "6f163901535a64462eac50e319ceef33c303d174d64019256001bc5d55874ea3"
+  },
+  {
+    "addr": "0x1b523c",
+    "name": "CCanBmw2_Lz::DealBaseInfo",
+    "symbols": [
+      "_ZN11CCanBmw2_Lz12DealBaseInfoEPh"
+    ],
+    "dependencies": {
+      "_ZN4CCan7GotoWinEi": {
+        "addr": "0xc48d0",
+        "name": "CCan::GotoWin(int)",
+        "symbol": "_ZN4CCan7GotoWinEi",
+        "types": [
+          "void*",
+          "int"
+        ],
+        "return": "unsigned int",
+        "member": true,
+        "inferred_kuna_return": "unsigned int"
+      }
+    },
+    "types": [
+      "void*",
+      "unsigned char*"
+    ],
+    "return": "void",
+    "source": "abi/base_info.cpp",
+    "output": "evidence/typed-base-info/1b523c.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-base-info/batch.assertions",
+    "assertions_sha256": "d25910641ff603d19a7f3dc866cb4bc114f4bfb89776f00fd1805bd444d27218",
+    "output_sha256": "0866fde64a9dc045775f5ce4aae306a3b270f306dde9821cdc540da4f4b51873",
+    "json_output": "evidence/typed-base-info/batch.json",
+    "json_sha256": "6f163901535a64462eac50e319ceef33c303d174d64019256001bc5d55874ea3"
+  },
+  {
+    "addr": "0x1b56b0",
+    "name": "CCanTaTaWc::DealBaseInfo",
+    "symbols": [
+      "_ZN10CCanTaTaWc12DealBaseInfoEPh"
+    ],
+    "dependencies": {
+      "_Z12GetTickCountv": {
+        "addr": "0xc8034",
+        "name": "GetTickCount()",
+        "symbol": "_Z12GetTickCountv",
+        "types": [],
+        "return": "unsigned int",
+        "member": false,
+        "inferred_kuna_return": "int4"
+      },
+      "_ZN4CCan15HandleKeyDirectEi": {
+        "addr": "0xc500c",
+        "name": "CCan::HandleKeyDirect(int)",
+        "symbol": "_ZN4CCan15HandleKeyDirectEi",
+        "types": [
+          "void*",
+          "int"
+        ],
+        "return": "unsigned int",
+        "member": true,
+        "inferred_kuna_return": "unsigned int"
+      },
+      "_ZN4CCan9GetBtInfoEv": {
+        "addr": "0xc4f9c",
+        "name": "CCan::GetBtInfo()",
+        "symbol": "_ZN4CCan9GetBtInfoEv",
+        "types": [
+          "void*"
+        ],
+        "return": "unsigned int",
+        "member": true,
+        "inferred_kuna_return": "unsigned int"
+      }
+    },
+    "types": [
+      "void*",
+      "unsigned char*"
+    ],
+    "return": "void",
+    "source": "abi/base_info.cpp",
+    "output": "evidence/typed-base-info/1b56b0.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-base-info/batch.assertions",
+    "assertions_sha256": "d25910641ff603d19a7f3dc866cb4bc114f4bfb89776f00fd1805bd444d27218",
+    "output_sha256": "2f824ae8c8a77eb60d481ab8549001fd88e71619269fc5dba95f22f59c25eac5",
+    "json_output": "evidence/typed-base-info/batch.json",
+    "json_sha256": "6f163901535a64462eac50e319ceef33c303d174d64019256001bc5d55874ea3"
+  },
+  {
+    "addr": "0x1b60a4",
+    "name": "CCanMahindraWc::DealBaseInfo",
+    "symbols": [
+      "_ZN14CCanMahindraWc12DealBaseInfoEPh"
+    ],
+    "dependencies": {
+      "_Z12GetTickCountv": {
+        "addr": "0xc8034",
+        "name": "GetTickCount()",
+        "symbol": "_Z12GetTickCountv",
+        "types": [],
+        "return": "unsigned int",
+        "member": false,
+        "inferred_kuna_return": "int4"
+      },
+      "_ZN4CCan15HandleKeyDirectEi": {
+        "addr": "0xc500c",
+        "name": "CCan::HandleKeyDirect(int)",
+        "symbol": "_ZN4CCan15HandleKeyDirectEi",
+        "types": [
+          "void*",
+          "int"
+        ],
+        "return": "unsigned int",
+        "member": true,
+        "inferred_kuna_return": "unsigned int"
+      },
+      "_ZN4CCan9GetBtInfoEv": {
+        "addr": "0xc4f9c",
+        "name": "CCan::GetBtInfo()",
+        "symbol": "_ZN4CCan9GetBtInfoEv",
+        "types": [
+          "void*"
+        ],
+        "return": "unsigned int",
+        "member": true,
+        "inferred_kuna_return": "unsigned int"
+      }
+    },
+    "types": [
+      "void*",
+      "unsigned char*"
+    ],
+    "return": "void",
+    "source": "abi/base_info.cpp",
+    "output": "evidence/typed-base-info/1b60a4.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-base-info/batch.assertions",
+    "assertions_sha256": "d25910641ff603d19a7f3dc866cb4bc114f4bfb89776f00fd1805bd444d27218",
+    "output_sha256": "a604bbd5d462197dfa8fca48ff703e3d0ee7649e86280eff3940ea9bb85ea890",
+    "json_output": "evidence/typed-base-info/batch.json",
+    "json_sha256": "6f163901535a64462eac50e319ceef33c303d174d64019256001bc5d55874ea3"
+  },
+  {
+    "addr": "0x1b8e7c",
+    "name": "CCanKaWeiWc::DealBaseInfo",
+    "symbols": [
+      "_ZN11CCanKaWeiWc12DealBaseInfoEPh"
+    ],
+    "dependencies": {
+      "_ZN4CCan15HandleKeyDirectEi": {
+        "addr": "0xc500c",
+        "name": "CCan::HandleKeyDirect(int)",
+        "symbol": "_ZN4CCan15HandleKeyDirectEi",
+        "types": [
+          "void*",
+          "int"
+        ],
+        "return": "unsigned int",
+        "member": true,
+        "inferred_kuna_return": "unsigned int"
+      }
+    },
+    "types": [
+      "void*",
+      "unsigned char*"
+    ],
+    "return": "void",
+    "source": "abi/base_info.cpp",
+    "output": "evidence/typed-base-info/1b8e7c.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-base-info/batch.assertions",
+    "assertions_sha256": "d25910641ff603d19a7f3dc866cb4bc114f4bfb89776f00fd1805bd444d27218",
+    "output_sha256": "38a0383c77278fdd8c1b4e313db4c19e70ae51b3fdf8fde6bf183e6af06b523b",
+    "json_output": "evidence/typed-base-info/batch.json",
+    "json_sha256": "6f163901535a64462eac50e319ceef33c303d174d64019256001bc5d55874ea3"
+  },
+  {
+    "addr": "0x1bbbe0",
+    "name": "CCanWeiChaiWc::DealBaseInfo",
+    "symbols": [
+      "_ZN13CCanWeiChaiWc12DealBaseInfoEPh"
+    ],
+    "dependencies": {
+      "_ZN4CCan15HandleKeyDirectEi": {
+        "addr": "0xc500c",
+        "name": "CCan::HandleKeyDirect(int)",
+        "symbol": "_ZN4CCan15HandleKeyDirectEi",
+        "types": [
+          "void*",
+          "int"
+        ],
+        "return": "unsigned int",
+        "member": true,
+        "inferred_kuna_return": "unsigned int"
+      }
+    },
+    "types": [
+      "void*",
+      "unsigned char*"
+    ],
+    "return": "void",
+    "source": "abi/base_info.cpp",
+    "output": "evidence/typed-base-info/1bbbe0.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-base-info/batch.assertions",
+    "assertions_sha256": "d25910641ff603d19a7f3dc866cb4bc114f4bfb89776f00fd1805bd444d27218",
+    "output_sha256": "768f669f85bd099f1b96981c51618a90fceb44dfbc2ac5bba3e0f7f7c42fd6ff",
+    "json_output": "evidence/typed-base-info/batch.json",
+    "json_sha256": "6f163901535a64462eac50e319ceef33c303d174d64019256001bc5d55874ea3"
+  },
+  {
+    "addr": "0x1be018",
+    "name": "CCanGmExcelleWc::DealBaseInfo",
+    "symbols": [
+      "_ZN15CCanGmExcelleWc12DealBaseInfoEPh"
+    ],
+    "dependencies": {
+      "_Z12GetTickCountv": {
+        "addr": "0xc8034",
+        "name": "GetTickCount()",
+        "symbol": "_Z12GetTickCountv",
+        "types": [],
+        "return": "unsigned int",
+        "member": false,
+        "inferred_kuna_return": "int4"
+      },
+      "_ZN4CCan15HandleKeyDirectEi": {
+        "addr": "0xc500c",
+        "name": "CCan::HandleKeyDirect(int)",
+        "symbol": "_ZN4CCan15HandleKeyDirectEi",
+        "types": [
+          "void*",
+          "int"
+        ],
+        "return": "unsigned int",
+        "member": true,
+        "inferred_kuna_return": "unsigned int"
+      }
+    },
+    "types": [
+      "void*",
+      "unsigned char*"
+    ],
+    "return": "void",
+    "source": "abi/base_info.cpp",
+    "output": "evidence/typed-base-info/1be018.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-base-info/batch.assertions",
+    "assertions_sha256": "d25910641ff603d19a7f3dc866cb4bc114f4bfb89776f00fd1805bd444d27218",
+    "output_sha256": "b56d6a66424d27d36ed9749deede6a351a2ebbb8514c7a78e61f87facec98703",
+    "json_output": "evidence/typed-base-info/batch.json",
+    "json_sha256": "6f163901535a64462eac50e319ceef33c303d174d64019256001bc5d55874ea3"
+  },
+  {
+    "addr": "0x1bf6e0",
+    "name": "CCanGmEnclaveWc::DealBaseInfo",
+    "symbols": [
+      "_ZN15CCanGmEnclaveWc12DealBaseInfoEPh"
+    ],
+    "dependencies": {
+      "_Z12GetTickCountv": {
+        "addr": "0xc8034",
+        "name": "GetTickCount()",
+        "symbol": "_Z12GetTickCountv",
+        "types": [],
+        "return": "unsigned int",
+        "member": false,
+        "inferred_kuna_return": "int4"
+      },
+      "_ZN4CCan15HandleKeyDirectEi": {
+        "addr": "0xc500c",
+        "name": "CCan::HandleKeyDirect(int)",
+        "symbol": "_ZN4CCan15HandleKeyDirectEi",
+        "types": [
+          "void*",
+          "int"
+        ],
+        "return": "unsigned int",
+        "member": true,
+        "inferred_kuna_return": "unsigned int"
+      },
+      "_ZN4CCan9GetBtInfoEv": {
+        "addr": "0xc4f9c",
+        "name": "CCan::GetBtInfo()",
+        "symbol": "_ZN4CCan9GetBtInfoEv",
+        "types": [
+          "void*"
+        ],
+        "return": "unsigned int",
+        "member": true,
+        "inferred_kuna_return": "unsigned int"
+      }
+    },
+    "types": [
+      "void*",
+      "unsigned char*"
+    ],
+    "return": "void",
+    "source": "abi/base_info.cpp",
+    "output": "evidence/typed-base-info/1bf6e0.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-base-info/batch.assertions",
+    "assertions_sha256": "d25910641ff603d19a7f3dc866cb4bc114f4bfb89776f00fd1805bd444d27218",
+    "output_sha256": "1755478abbe880473d3cdfb81e9cd3a391e124e434609892d41dfe97114dc251",
+    "json_output": "evidence/typed-base-info/batch.json",
+    "json_sha256": "6f163901535a64462eac50e319ceef33c303d174d64019256001bc5d55874ea3"
+  },
+  {
+    "addr": "0x1c0894",
+    "name": "CCanCrownhWc::DealBaseInfo",
+    "symbols": [
+      "_ZN12CCanCrownhWc12DealBaseInfoEPh"
+    ],
+    "dependencies": {
+      "_ZN4CCan15HandleKeyDirectEi": {
+        "addr": "0xc500c",
+        "name": "CCan::HandleKeyDirect(int)",
+        "symbol": "_ZN4CCan15HandleKeyDirectEi",
+        "types": [
+          "void*",
+          "int"
+        ],
+        "return": "unsigned int",
+        "member": true,
+        "inferred_kuna_return": "unsigned int"
+      },
+      "_ZN4CCan8HandleACEv": {
+        "addr": "0xc5550",
+        "name": "CCan::HandleAC()",
+        "symbol": "_ZN4CCan8HandleACEv",
+        "types": [
+          "void*"
+        ],
+        "return": "unsigned int",
+        "member": true,
+        "inferred_kuna_return": "unsigned int"
+      }
+    },
+    "types": [
+      "void*",
+      "unsigned char*"
+    ],
+    "return": "void",
+    "source": "abi/base_info.cpp",
+    "output": "evidence/typed-base-info/1c0894.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-base-info/batch.assertions",
+    "assertions_sha256": "d25910641ff603d19a7f3dc866cb4bc114f4bfb89776f00fd1805bd444d27218",
+    "output_sha256": "ae23d4f95ce5d6bae352d9b1c5ad1a2361629ab54fb4ce145f9ef166ff0bed53",
+    "json_output": "evidence/typed-base-info/batch.json",
+    "json_sha256": "6f163901535a64462eac50e319ceef33c303d174d64019256001bc5d55874ea3"
+  },
+  {
+    "addr": "0x1c1034",
+    "name": "CCanAudiWithCdXbs::DealBaseInfo",
+    "symbols": [
+      "_ZN17CCanAudiWithCdXbs12DealBaseInfoEPh"
+    ],
+    "dependencies": {
+      "_ZN4CCan7GotoWinEi": {
+        "addr": "0xc48d0",
+        "name": "CCan::GotoWin(int)",
+        "symbol": "_ZN4CCan7GotoWinEi",
+        "types": [
+          "void*",
+          "int"
+        ],
+        "return": "unsigned int",
+        "member": true,
+        "inferred_kuna_return": "unsigned int"
+      }
+    },
+    "types": [
+      "void*",
+      "unsigned char*"
+    ],
+    "return": "void",
+    "source": "abi/base_info.cpp",
+    "output": "evidence/typed-base-info/1c1034.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-base-info/batch.assertions",
+    "assertions_sha256": "d25910641ff603d19a7f3dc866cb4bc114f4bfb89776f00fd1805bd444d27218",
+    "output_sha256": "69779e4ec10cbbe3a02072a500188cc669cf09850f6059945de4f7a191abaad9",
+    "json_output": "evidence/typed-base-info/batch.json",
+    "json_sha256": "6f163901535a64462eac50e319ceef33c303d174d64019256001bc5d55874ea3"
+  },
+  {
+    "addr": "0x1c19bc",
+    "name": "CCanMitSubishiOutLanderWc::DealBaseInfo",
+    "symbols": [
+      "_ZN25CCanMitSubishiOutLanderWc12DealBaseInfoEPh"
+    ],
+    "dependencies": {
+      "_Z12GetTickCountv": {
+        "addr": "0xc8034",
+        "name": "GetTickCount()",
+        "symbol": "_Z12GetTickCountv",
+        "types": [],
+        "return": "unsigned int",
+        "member": false,
+        "inferred_kuna_return": "int4"
+      },
+      "_ZN4CCan15HandleKeyDirectEi": {
+        "addr": "0xc500c",
+        "name": "CCan::HandleKeyDirect(int)",
+        "symbol": "_ZN4CCan15HandleKeyDirectEi",
+        "types": [
+          "void*",
+          "int"
+        ],
+        "return": "unsigned int",
+        "member": true,
+        "inferred_kuna_return": "unsigned int"
+      }
+    },
+    "types": [
+      "void*",
+      "unsigned char*"
+    ],
+    "return": "void",
+    "source": "abi/base_info.cpp",
+    "output": "evidence/typed-base-info/1c19bc.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-base-info/batch.assertions",
+    "assertions_sha256": "d25910641ff603d19a7f3dc866cb4bc114f4bfb89776f00fd1805bd444d27218",
+    "output_sha256": "6942d6866ee088e20dacaa73050ce96675c53550ea27d27fbf1307ab9508d21d",
+    "json_output": "evidence/typed-base-info/batch.json",
+    "json_sha256": "6f163901535a64462eac50e319ceef33c303d174d64019256001bc5d55874ea3"
+  },
+  {
+    "addr": "0x1c479c",
+    "name": "CCanInfinitiWc::DealBaseInfo",
+    "symbols": [
+      "_ZN14CCanInfinitiWc12DealBaseInfoEPh"
+    ],
+    "dependencies": {
+      "_Z12GetTickCountv": {
+        "addr": "0xc8034",
+        "name": "GetTickCount()",
+        "symbol": "_Z12GetTickCountv",
+        "types": [],
+        "return": "unsigned int",
+        "member": false,
+        "inferred_kuna_return": "int4"
+      },
+      "_ZN4CCan15HandleKeyDirectEi": {
+        "addr": "0xc500c",
+        "name": "CCan::HandleKeyDirect(int)",
+        "symbol": "_ZN4CCan15HandleKeyDirectEi",
+        "types": [
+          "void*",
+          "int"
+        ],
+        "return": "unsigned int",
+        "member": true,
+        "inferred_kuna_return": "unsigned int"
+      },
+      "_ZN4CCan9GetBtInfoEv": {
+        "addr": "0xc4f9c",
+        "name": "CCan::GetBtInfo()",
+        "symbol": "_ZN4CCan9GetBtInfoEv",
+        "types": [
+          "void*"
+        ],
+        "return": "unsigned int",
+        "member": true,
+        "inferred_kuna_return": "unsigned int"
+      }
+    },
+    "types": [
+      "void*",
+      "unsigned char*"
+    ],
+    "return": "void",
+    "source": "abi/base_info.cpp",
+    "output": "evidence/typed-base-info/1c479c.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-base-info/batch.assertions",
+    "assertions_sha256": "d25910641ff603d19a7f3dc866cb4bc114f4bfb89776f00fd1805bd444d27218",
+    "output_sha256": "c98d5ceeac51e2e40cee7803d1a19530d60d3f027e545d7686b6b216b7b2341c",
+    "json_output": "evidence/typed-base-info/batch.json",
+    "json_sha256": "6f163901535a64462eac50e319ceef33c303d174d64019256001bc5d55874ea3"
+  },
+  {
+    "addr": "0x1c6708",
+    "name": "CCanSaicAllWc::DealBaseInfo",
+    "symbols": [
+      "_ZN13CCanSaicAllWc12DealBaseInfoEPh"
+    ],
+    "dependencies": {
+      "_Z12GetTickCountv": {
+        "addr": "0xc8034",
+        "name": "GetTickCount()",
+        "symbol": "_Z12GetTickCountv",
+        "types": [],
+        "return": "unsigned int",
+        "member": false,
+        "inferred_kuna_return": "int4"
+      },
+      "_ZN4CCan15HandleKeyDirectEi": {
+        "addr": "0xc500c",
+        "name": "CCan::HandleKeyDirect(int)",
+        "symbol": "_ZN4CCan15HandleKeyDirectEi",
+        "types": [
+          "void*",
+          "int"
+        ],
+        "return": "unsigned int",
+        "member": true,
+        "inferred_kuna_return": "unsigned int"
+      }
+    },
+    "types": [
+      "void*",
+      "unsigned char*"
+    ],
+    "return": "void",
+    "source": "abi/base_info.cpp",
+    "output": "evidence/typed-base-info/1c6708.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-base-info/batch.assertions",
+    "assertions_sha256": "d25910641ff603d19a7f3dc866cb4bc114f4bfb89776f00fd1805bd444d27218",
+    "output_sha256": "479cbdf4abff0237f361a8ecf4f03a9fc060b5e75770f7e77a6620352d765371",
+    "json_output": "evidence/typed-base-info/batch.json",
+    "json_sha256": "6f163901535a64462eac50e319ceef33c303d174d64019256001bc5d55874ea3"
+  },
+  {
+    "addr": "0x1cbf90",
+    "name": "CCanOpelWc::DealBaseInfo",
+    "symbols": [
+      "_ZN10CCanOpelWc12DealBaseInfoEPh"
+    ],
+    "dependencies": {
+      "_Z12GetTickCountv": {
+        "addr": "0xc8034",
+        "name": "GetTickCount()",
+        "symbol": "_Z12GetTickCountv",
+        "types": [],
+        "return": "unsigned int",
+        "member": false,
+        "inferred_kuna_return": "int4"
+      },
+      "_ZN4CCan15HandleKeyDirectEi": {
+        "addr": "0xc500c",
+        "name": "CCan::HandleKeyDirect(int)",
+        "symbol": "_ZN4CCan15HandleKeyDirectEi",
+        "types": [
+          "void*",
+          "int"
+        ],
+        "return": "unsigned int",
+        "member": true,
+        "inferred_kuna_return": "unsigned int"
+      },
+      "_ZN4CCan7GotoWinEi": {
+        "addr": "0xc48d0",
+        "name": "CCan::GotoWin(int)",
+        "symbol": "_ZN4CCan7GotoWinEi",
+        "types": [
+          "void*",
+          "int"
+        ],
+        "return": "unsigned int",
+        "member": true,
+        "inferred_kuna_return": "unsigned int"
+      },
+      "_ZN4CCan8HandleACEv": {
+        "addr": "0xc5550",
+        "name": "CCan::HandleAC()",
+        "symbol": "_ZN4CCan8HandleACEv",
+        "types": [
+          "void*"
+        ],
+        "return": "unsigned int",
+        "member": true,
+        "inferred_kuna_return": "unsigned int"
+      }
+    },
+    "types": [
+      "void*",
+      "unsigned char*"
+    ],
+    "return": "void",
+    "source": "abi/base_info.cpp",
+    "output": "evidence/typed-base-info/1cbf90.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-base-info/batch.assertions",
+    "assertions_sha256": "d25910641ff603d19a7f3dc866cb4bc114f4bfb89776f00fd1805bd444d27218",
+    "output_sha256": "f5f7a4642498184ca8c73f31b5160dca8f7a99baf4503bbe63038784c626148b",
+    "json_output": "evidence/typed-base-info/batch.json",
+    "json_sha256": "6f163901535a64462eac50e319ceef33c303d174d64019256001bc5d55874ea3"
+  },
+  {
+    "addr": "0x1cc658",
+    "name": "CCanFordEdgeExplorerWc::DealBaseInfo",
+    "symbols": [
+      "_ZN22CCanFordEdgeExplorerWc12DealBaseInfoEPh"
+    ],
+    "dependencies": {
+      "_Z12GetTickCountv": {
+        "addr": "0xc8034",
+        "name": "GetTickCount()",
+        "symbol": "_Z12GetTickCountv",
+        "types": [],
+        "return": "unsigned int",
+        "member": false,
+        "inferred_kuna_return": "int4"
+      },
+      "_ZN4CCan15HandleKeyDirectEi": {
+        "addr": "0xc500c",
+        "name": "CCan::HandleKeyDirect(int)",
+        "symbol": "_ZN4CCan15HandleKeyDirectEi",
+        "types": [
+          "void*",
+          "int"
+        ],
+        "return": "unsigned int",
+        "member": true,
+        "inferred_kuna_return": "unsigned int"
+      }
+    },
+    "types": [
+      "void*",
+      "unsigned char*"
+    ],
+    "return": "void",
+    "source": "abi/base_info.cpp",
+    "output": "evidence/typed-base-info/1cc658.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-base-info/batch.assertions",
+    "assertions_sha256": "d25910641ff603d19a7f3dc866cb4bc114f4bfb89776f00fd1805bd444d27218",
+    "output_sha256": "8a055afcdfd63f113b0669fd25bb921e7380b6834ec13191da10c0c9ab5a3e89",
+    "json_output": "evidence/typed-base-info/batch.json",
+    "json_sha256": "6f163901535a64462eac50e319ceef33c303d174d64019256001bc5d55874ea3"
+  },
+  {
+    "addr": "0x1ce774",
+    "name": "CCanVolvoWc::DealBaseInfo",
+    "symbols": [
+      "_ZN11CCanVolvoWc12DealBaseInfoEPh"
+    ],
+    "dependencies": {
+      "_Z12GetTickCountv": {
+        "addr": "0xc8034",
+        "name": "GetTickCount()",
+        "symbol": "_Z12GetTickCountv",
+        "types": [],
+        "return": "unsigned int",
+        "member": false,
+        "inferred_kuna_return": "int4"
+      },
+      "_ZN4CCan15HandleKeyDirectEi": {
+        "addr": "0xc500c",
+        "name": "CCan::HandleKeyDirect(int)",
+        "symbol": "_ZN4CCan15HandleKeyDirectEi",
+        "types": [
+          "void*",
+          "int"
+        ],
+        "return": "unsigned int",
+        "member": true,
+        "inferred_kuna_return": "unsigned int"
+      },
+      "_ZN4CCan9GetBtInfoEv": {
+        "addr": "0xc4f9c",
+        "name": "CCan::GetBtInfo()",
+        "symbol": "_ZN4CCan9GetBtInfoEv",
+        "types": [
+          "void*"
+        ],
+        "return": "unsigned int",
+        "member": true,
+        "inferred_kuna_return": "unsigned int"
+      }
+    },
+    "types": [
+      "void*",
+      "unsigned char*"
+    ],
+    "return": "void",
+    "source": "abi/base_info.cpp",
+    "output": "evidence/typed-base-info/1ce774.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-base-info/batch.assertions",
+    "assertions_sha256": "d25910641ff603d19a7f3dc866cb4bc114f4bfb89776f00fd1805bd444d27218",
+    "output_sha256": "f7ab35e99e84eb396df855b74adfff99b59d2d8c3259dfdb7bf1cb526a13588f",
+    "json_output": "evidence/typed-base-info/batch.json",
+    "json_sha256": "6f163901535a64462eac50e319ceef33c303d174d64019256001bc5d55874ea3"
+  },
+  {
+    "addr": "0x1d2884",
+    "name": "CCanSAABWc::DealBaseInfo",
+    "symbols": [
+      "_ZN10CCanSAABWc12DealBaseInfoEPh"
+    ],
+    "dependencies": {
+      "_Z11Can_MuteSeth": {
+        "addr": "0xc8c18",
+        "name": "Can_MuteSet(unsigned char)",
+        "symbol": "_Z11Can_MuteSeth",
+        "types": [
+          "unsigned char"
+        ],
+        "return": "unsigned int",
+        "member": false,
+        "inferred_kuna_return": "unsigned int"
+      },
+      "_Z12GetTickCountv": {
+        "addr": "0xc8034",
+        "name": "GetTickCount()",
+        "symbol": "_Z12GetTickCountv",
+        "types": [],
+        "return": "unsigned int",
+        "member": false,
+        "inferred_kuna_return": "int4"
+      },
+      "_ZN4CCan15HandleKeyDirectEi": {
+        "addr": "0xc500c",
+        "name": "CCan::HandleKeyDirect(int)",
+        "symbol": "_ZN4CCan15HandleKeyDirectEi",
+        "types": [
+          "void*",
+          "int"
+        ],
+        "return": "unsigned int",
+        "member": true,
+        "inferred_kuna_return": "unsigned int"
+      }
+    },
+    "types": [
+      "void*",
+      "unsigned char*"
+    ],
+    "return": "void",
+    "source": "abi/base_info.cpp",
+    "output": "evidence/typed-base-info/1d2884.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-base-info/batch.assertions",
+    "assertions_sha256": "d25910641ff603d19a7f3dc866cb4bc114f4bfb89776f00fd1805bd444d27218",
+    "output_sha256": "3d34d9022781cf663d4f602cdcede316fced17dabd5197caf33b0d1b680c018a",
+    "json_output": "evidence/typed-base-info/batch.json",
+    "json_sha256": "6f163901535a64462eac50e319ceef33c303d174d64019256001bc5d55874ea3"
+  },
+  {
+    "addr": "0x1d4f18",
+    "name": "CCanUazWc::DealBaseInfo",
+    "symbols": [
+      "_ZN9CCanUazWc12DealBaseInfoEPh"
+    ],
+    "dependencies": {
+      "_Z11Can_MuteSeth": {
+        "addr": "0xc8c18",
+        "name": "Can_MuteSet(unsigned char)",
+        "symbol": "_Z11Can_MuteSeth",
+        "types": [
+          "unsigned char"
+        ],
+        "return": "unsigned int",
+        "member": false,
+        "inferred_kuna_return": "unsigned int"
+      },
+      "_Z12GetTickCountv": {
+        "addr": "0xc8034",
+        "name": "GetTickCount()",
+        "symbol": "_Z12GetTickCountv",
+        "types": [],
+        "return": "unsigned int",
+        "member": false,
+        "inferred_kuna_return": "int4"
+      },
+      "_ZN4CCan15HandleKeyDirectEi": {
+        "addr": "0xc500c",
+        "name": "CCan::HandleKeyDirect(int)",
+        "symbol": "_ZN4CCan15HandleKeyDirectEi",
+        "types": [
+          "void*",
+          "int"
+        ],
+        "return": "unsigned int",
+        "member": true,
+        "inferred_kuna_return": "unsigned int"
+      },
+      "_ZN4CCan9GetBtInfoEv": {
+        "addr": "0xc4f9c",
+        "name": "CCan::GetBtInfo()",
+        "symbol": "_ZN4CCan9GetBtInfoEv",
+        "types": [
+          "void*"
+        ],
+        "return": "unsigned int",
+        "member": true,
+        "inferred_kuna_return": "unsigned int"
+      }
+    },
+    "types": [
+      "void*",
+      "unsigned char*"
+    ],
+    "return": "void",
+    "source": "abi/base_info.cpp",
+    "output": "evidence/typed-base-info/1d4f18.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-base-info/batch.assertions",
+    "assertions_sha256": "d25910641ff603d19a7f3dc866cb4bc114f4bfb89776f00fd1805bd444d27218",
+    "output_sha256": "4fdd950ee3a7c2039acd610835059a66a150b58cc77cdce14008b5175cd4bb0b",
+    "json_output": "evidence/typed-base-info/batch.json",
+    "json_sha256": "6f163901535a64462eac50e319ceef33c303d174d64019256001bc5d55874ea3"
+  },
+  {
+    "addr": "0x1dd420",
+    "name": "CCanYuTongFl::DealBaseInfo",
+    "symbols": [
+      "_ZN12CCanYuTongFl12DealBaseInfoEPh"
+    ],
+    "dependencies": {},
+    "types": [
+      "void*",
+      "unsigned char*"
+    ],
+    "return": "void",
+    "source": "abi/base_info.cpp",
+    "output": "evidence/typed-base-info/1dd420.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-base-info/batch.assertions",
+    "assertions_sha256": "d25910641ff603d19a7f3dc866cb4bc114f4bfb89776f00fd1805bd444d27218",
+    "output_sha256": "4ddc43545a7d55a1c0e1758a4589c48ed8e360ee095a996da1cf7f35b0d9c041",
+    "json_output": "evidence/typed-base-info/batch.json",
+    "json_sha256": "6f163901535a64462eac50e319ceef33c303d174d64019256001bc5d55874ea3"
+  },
+  {
+    "addr": "0x1eb284",
+    "name": "CCanPeroduaWc::DealBaseInfo",
+    "symbols": [
+      "_ZN13CCanPeroduaWc12DealBaseInfoEPh"
+    ],
+    "dependencies": {
+      "_Z12GetTickCountv": {
+        "addr": "0xc8034",
+        "name": "GetTickCount()",
+        "symbol": "_Z12GetTickCountv",
+        "types": [],
+        "return": "unsigned int",
+        "member": false,
+        "inferred_kuna_return": "int4"
+      },
+      "_ZN4CCan15HandleKeyDirectEi": {
+        "addr": "0xc500c",
+        "name": "CCan::HandleKeyDirect(int)",
+        "symbol": "_ZN4CCan15HandleKeyDirectEi",
+        "types": [
+          "void*",
+          "int"
+        ],
+        "return": "unsigned int",
+        "member": true,
+        "inferred_kuna_return": "unsigned int"
+      },
+      "_ZN4CCan7GotoWinEi": {
+        "addr": "0xc48d0",
+        "name": "CCan::GotoWin(int)",
+        "symbol": "_ZN4CCan7GotoWinEi",
+        "types": [
+          "void*",
+          "int"
+        ],
+        "return": "unsigned int",
+        "member": true,
+        "inferred_kuna_return": "unsigned int"
+      }
+    },
+    "types": [
+      "void*",
+      "unsigned char*"
+    ],
+    "return": "void",
+    "source": "abi/base_info.cpp",
+    "output": "evidence/typed-base-info/1eb284.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-base-info/batch.assertions",
+    "assertions_sha256": "d25910641ff603d19a7f3dc866cb4bc114f4bfb89776f00fd1805bd444d27218",
+    "output_sha256": "727e71b85c6cf5cdd27762604bcb75a5661926258ec0fd344dbc5a018ae8d7ff",
+    "json_output": "evidence/typed-base-info/batch.json",
+    "json_sha256": "6f163901535a64462eac50e319ceef33c303d174d64019256001bc5d55874ea3"
+  },
+  {
+    "addr": "0x1f407c",
+    "name": "CCanAudiWc::DealBaseInfo",
+    "symbols": [
+      "_ZN10CCanAudiWc12DealBaseInfoEPh"
+    ],
+    "dependencies": {
+      "_Z12GetTickCountv": {
+        "addr": "0xc8034",
+        "name": "GetTickCount()",
+        "symbol": "_Z12GetTickCountv",
+        "types": [],
+        "return": "unsigned int",
+        "member": false,
+        "inferred_kuna_return": "int4"
+      },
+      "_ZN10CCanAudiWc9CalcRadarEh": {
+        "addr": "0x1f405c",
+        "name": "CCanAudiWc::CalcRadar(unsigned char)",
+        "symbol": "_ZN10CCanAudiWc9CalcRadarEh",
+        "types": [
+          "void*",
+          "unsigned char"
+        ],
+        "return": "unsigned char",
+        "member": true,
+        "inferred_kuna_return": "char"
+      },
+      "_ZN4CCan11HandleRadarEi": {
+        "addr": "0xc48e4",
+        "name": "CCan::HandleRadar(int)",
+        "symbol": "_ZN4CCan11HandleRadarEi",
+        "types": [
+          "void*",
+          "int"
+        ],
+        "return": "unsigned int",
+        "member": true,
+        "inferred_kuna_return": "unsigned int"
+      },
+      "_ZN4CCan15HandleKeyDirectEi": {
+        "addr": "0xc500c",
+        "name": "CCan::HandleKeyDirect(int)",
+        "symbol": "_ZN4CCan15HandleKeyDirectEi",
+        "types": [
+          "void*",
+          "int"
+        ],
+        "return": "unsigned int",
+        "member": true,
+        "inferred_kuna_return": "unsigned int"
+      }
+    },
+    "types": [
+      "void*",
+      "unsigned char*"
+    ],
+    "return": "void",
+    "source": "abi/base_info.cpp",
+    "output": "evidence/typed-base-info/1f407c.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-base-info/batch.assertions",
+    "assertions_sha256": "d25910641ff603d19a7f3dc866cb4bc114f4bfb89776f00fd1805bd444d27218",
+    "output_sha256": "d959e1434d812357ec6b76ff198e9ac6410496f82e01661532fe8b283daa0162",
+    "json_output": "evidence/typed-base-info/batch.json",
+    "json_sha256": "6f163901535a64462eac50e319ceef33c303d174d64019256001bc5d55874ea3"
+  },
+  {
+    "addr": "0x1f5ed8",
+    "name": "CCanSubuarWc::DealBaseInfo",
+    "symbols": [
+      "_ZN12CCanSubuarWc12DealBaseInfoEPh"
+    ],
+    "dependencies": {
+      "_Z12GetTickCountv": {
+        "addr": "0xc8034",
+        "name": "GetTickCount()",
+        "symbol": "_Z12GetTickCountv",
+        "types": [],
+        "return": "unsigned int",
+        "member": false,
+        "inferred_kuna_return": "int4"
+      },
+      "_ZN4CCan15HandleKeyDirectEi": {
+        "addr": "0xc500c",
+        "name": "CCan::HandleKeyDirect(int)",
+        "symbol": "_ZN4CCan15HandleKeyDirectEi",
+        "types": [
+          "void*",
+          "int"
+        ],
+        "return": "unsigned int",
+        "member": true,
+        "inferred_kuna_return": "unsigned int"
+      },
+      "_ZN4CCan7GotoWinEi": {
+        "addr": "0xc48d0",
+        "name": "CCan::GotoWin(int)",
+        "symbol": "_ZN4CCan7GotoWinEi",
+        "types": [
+          "void*",
+          "int"
+        ],
+        "return": "unsigned int",
+        "member": true,
+        "inferred_kuna_return": "unsigned int"
+      }
+    },
+    "types": [
+      "void*",
+      "unsigned char*"
+    ],
+    "return": "void",
+    "source": "abi/base_info.cpp",
+    "output": "evidence/typed-base-info/1f5ed8.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-base-info/batch.assertions",
+    "assertions_sha256": "d25910641ff603d19a7f3dc866cb4bc114f4bfb89776f00fd1805bd444d27218",
+    "output_sha256": "2d4946327dc54d656e4f7a49e503a4b6b89bc57245c931d14b763e812ca84ad8",
+    "json_output": "evidence/typed-base-info/batch.json",
+    "json_sha256": "6f163901535a64462eac50e319ceef33c303d174d64019256001bc5d55874ea3"
+  },
+  {
+    "addr": "0x1fb24c",
+    "name": "CCanG2Ts::DealBaseInfo",
+    "symbols": [
+      "_ZN8CCanG2Ts12DealBaseInfoEPh"
+    ],
+    "dependencies": {
+      "_ZN4CCan7GotoWinEi": {
+        "addr": "0xc48d0",
+        "name": "CCan::GotoWin(int)",
+        "symbol": "_ZN4CCan7GotoWinEi",
+        "types": [
+          "void*",
+          "int"
+        ],
+        "return": "unsigned int",
+        "member": true,
+        "inferred_kuna_return": "unsigned int"
+      }
+    },
+    "types": [
+      "void*",
+      "unsigned char*"
+    ],
+    "return": "void",
+    "source": "abi/base_info.cpp",
+    "output": "evidence/typed-base-info/1fb24c.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-base-info/batch.assertions",
+    "assertions_sha256": "d25910641ff603d19a7f3dc866cb4bc114f4bfb89776f00fd1805bd444d27218",
+    "output_sha256": "6482506b59a87cd1f18051040251bf3c65bec5b9893163ecc78b6fb8c799a2f1",
+    "json_output": "evidence/typed-base-info/batch.json",
+    "json_sha256": "6f163901535a64462eac50e319ceef33c303d174d64019256001bc5d55874ea3"
+  },
+  {
+    "addr": "0x1fc494",
+    "name": "CCanBaoTengWc::DealBaseInfo",
+    "symbols": [
+      "_ZN13CCanBaoTengWc12DealBaseInfoEPh"
+    ],
+    "dependencies": {
+      "_Z12GetTickCountv": {
+        "addr": "0xc8034",
+        "name": "GetTickCount()",
+        "symbol": "_Z12GetTickCountv",
+        "types": [],
+        "return": "unsigned int",
+        "member": false,
+        "inferred_kuna_return": "int4"
+      },
+      "_ZN4CCan15HandleKeyDirectEi": {
+        "addr": "0xc500c",
+        "name": "CCan::HandleKeyDirect(int)",
+        "symbol": "_ZN4CCan15HandleKeyDirectEi",
+        "types": [
+          "void*",
+          "int"
+        ],
+        "return": "unsigned int",
+        "member": true,
+        "inferred_kuna_return": "unsigned int"
+      },
+      "_ZN4CCan9GetBtInfoEv": {
+        "addr": "0xc4f9c",
+        "name": "CCan::GetBtInfo()",
+        "symbol": "_ZN4CCan9GetBtInfoEv",
+        "types": [
+          "void*"
+        ],
+        "return": "unsigned int",
+        "member": true,
+        "inferred_kuna_return": "unsigned int"
+      },
+      "_ZNK4CCan13GetCanSubTypeEv": {
+        "addr": "0xc48ca",
+        "name": "CCan::GetCanSubType() const",
+        "symbol": "_ZNK4CCan13GetCanSubTypeEv",
+        "types": [
+          "void*"
+        ],
+        "return": "unsigned int",
+        "member": true,
+        "inferred_kuna_return": "unsigned int"
+      }
+    },
+    "types": [
+      "void*",
+      "unsigned char*"
+    ],
+    "return": "void",
+    "source": "abi/base_info.cpp",
+    "output": "evidence/typed-base-info/1fc494.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-base-info/batch.assertions",
+    "assertions_sha256": "d25910641ff603d19a7f3dc866cb4bc114f4bfb89776f00fd1805bd444d27218",
+    "output_sha256": "10669f4d288c9a843dde5df8c06c77656a2bafec2e3b85494c2c180f3e1b598f",
+    "json_output": "evidence/typed-base-info/batch.json",
+    "json_sha256": "6f163901535a64462eac50e319ceef33c303d174d64019256001bc5d55874ea3"
+  }
+]

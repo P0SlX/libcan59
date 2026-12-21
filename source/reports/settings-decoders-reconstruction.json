@@ -1,0 +1,31 @@
+{
+  "functions": 35,
+  "source": "abi/settings_decoders.cpp",
+  "header": "include/can59/abi/SettingsDecoders.hpp",
+  "abi": "ARM32 Android Thumb; all void methods with this and mutable unsigned-byte input pointers.",
+  "globals": {
+    "count": 4,
+    "bytes": 13,
+    "width_evidence": "settings-decoders-global-widths.json",
+    "resolved_accesses": 8,
+    "shared_with_prior_abi_sources": false
+  },
+  "callback": {
+    "function": "0x12cd84",
+    "offset": "0x1000",
+    "type": "void(*)(unsigned char*)",
+    "evidence": [
+      "0x12cf92",
+      "0x12cf96",
+      "0x12cf98",
+      "0x12cf9a",
+      "0x12cf9c"
+    ],
+    "order": "Called after packet selector handling and state writes; null pointer skips callback; passes the input packet pointer only."
+  },
+  "input_extent": {
+    "largest_direct_index": 18,
+    "loop": "1bc99c copies eight consecutive bytes to word-sized fields; advancing self changes only the local this pointer."
+  },
+  "test_scope": "Compare packet selector/value pairs, independent input-byte sweeps, object boundary states, duplicate calls, complete objects and all global bytes. Callback receives input and observes a digest of the updated profile fields, and can mutate input/object state. Dependency boundaries are recorded; no hardware operations."
+}

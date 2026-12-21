@@ -1,0 +1,29 @@
+{
+  "functions": 43,
+  "constructors": 33,
+  "helpers": 10,
+  "trials_per_function": 816,
+  "comparisons": 35088,
+  "returncode": 0,
+  "stdout": "PASS: conditional constructor/helper state, dependency order, vtables and returns match original ARM\n",
+  "stderr": "",
+  "scope": "Complete conditional constructors and option helpers versus ARM. 34 subtypes (0..31 and unsigned extremes), 12 factory selections, two initial-memory patterns; compare allocation plus canary bytes, constructor returns and relocated vtables. Reconstructed base/profile constructor chains and helpers execute; CCan base constructor, type/subtype accessors, clock and OldFiesta persistence are recording doubles.",
+  "source_sha256": {
+    "../libcan59.so": "2b2b7f57833299ce909706a4e23549bcfe0f1d106ef3204243a0fc4098e45a84",
+    "../reverse-engineering/recovered/index.json": "7852b78f9e76af7d9d7b2dcdf6b82eb92a8d782e9da8106342f30c7caeda02ac",
+    "../reverse-engineering/scripts/inventory.py": "3e0d6f0f5af8b921d15ee902aed0e13ceb7c4ff3965ee3f6407729552b6c0240",
+    "abi/constructors.cpp": "779eaf674a04815bcce15fa07012b8bb6d608693cac707fd645ca1f894f34ff1",
+    "abi/leaf_functions.cpp": "f993fbb5077542f3ef11297e90d061ce91f72b82621aef3f1f2a2d1174e7361a",
+    "abi/profile_initializers.cpp": "a02609af8f19e3aeb306cd3e7e8aea9e75b6944c9b1d9ed87f67d962afe4d3c0",
+    "abi/state_functions.cpp": "3cdb67fa4c7884c1d05909970d2ecfe1a94f137dc47cc8e8ba2712118f3a772a",
+    "include/can59/abi/Constructors.hpp": "e45652e30300f73cd4ed67f18f4465f8be4899a84d512fb6c5e1b4c326d602bf",
+    "include/can59/abi/ProfileInitializers.hpp": "3976a7a3d53bdc8a4ea5572e10c906283fac1e74ec3c2d6b18883f30a8208eca",
+    "include/can59/abi/Vtables.hpp": "b11f86c87fc3d9361b18055565aba4f567c09119d045eb7f8156b5f62b19c66e",
+    "reports/profile-initializers.json": "8e60941dfffdf183069798371a1ddbeeb611fbca9cee3c9d457279562a5e7a68",
+    "reports/vtables.json": "0e310fb0bab79a58cbf4bf8da1b2c94efc1e3f94cf9c83b51630d0aad6442afa",
+    "tests/support/legacy_symbols.hpp": "122fbb4a0acb8908e20ddf59b02134c6052b84bb9962091f1faf5e5e34926f76",
+    "tools/test_profile_initializers_arm.py": "e6bb0b6c95d11db73ffa83c06626b5b6d16a7e3b0770169a59cc4b0e176d2471",
+    "tools/test_provenance.py": "a3f50e9681685ddcbec00b70afe27d0838b5a59346caf37f287c621e5e9a9ebb",
+    "tools/toolchain.py": "ea525fa4ab4b06c3fc3c2c41c3f3ca70de20e403104288cc658a43c309c50120"
+  }
+}

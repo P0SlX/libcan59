@@ -1,0 +1,25 @@
+{
+  "functions": 6,
+  "cases_per_function": 73728,
+  "repeats": 3,
+  "start_case": 0,
+  "debug_address": null,
+  "comparisons": 1327104,
+  "returncode": 0,
+  "stdout": "PASS: six GM Wc/Enclave methods, state remapping, text wire format, callbacks and exact memory match original ARM\n",
+  "stderr": "",
+  "source_sha256": {
+    "../libcan59.so": "2b2b7f57833299ce909706a4e23549bcfe0f1d106ef3204243a0fc4098e45a84",
+    "../reverse-engineering/recovered/index.json": "7852b78f9e76af7d9d7b2dcdf6b82eb92a8d782e9da8106342f30c7caeda02ac",
+    "../reverse-engineering/scripts/inventory.py": "3e0d6f0f5af8b921d15ee902aed0e13ceb7c4ff3965ee3f6407729552b6c0240",
+    "abi/gm_wc_profile.cpp": "1b31dd2548277be51f186bc7ec4234aaae9e340e23814cdf30e6c62d03080dce",
+    "include/can59/abi/GmRzcProfile.hpp": "9b0d84216f0364ed554d296f46ffb30b82ab5aa417a492564ee8db5d7d4a110f",
+    "include/can59/abi/GmWcProfile.hpp": "5d35d7b19b85bae647f84396057eab8829fe3242db8175fb383b789a67f36b56",
+    "reports/gm-wc-profile.json": "9708c027f5037b8287206f4436430fcf12897a472b9a3d949f39260c37e2925d",
+    "tests/support/legacy_symbols.hpp": "122fbb4a0acb8908e20ddf59b02134c6052b84bb9962091f1faf5e5e34926f76",
+    "tools/test_gm_wc_profile_arm.py": "28a10f47c692034e44716b52ba6649cff7a3a2fc3e56940a33363d7a108fe144",
+    "tools/test_provenance.py": "a3f50e9681685ddcbec00b70afe27d0838b5a59346caf37f287c621e5e9a9ebb",
+    "tools/toolchain.py": "ea525fa4ab4b06c3fc3c2c41c3f3ca70de20e403104288cc658a43c309c50120"
+  },
+  "scope": "Six GM Wc/Enclave OnStar methods. All65536 incoming-byte/old-state byte pairs plus full32-bit signed state edges. Map raw1/2/3/4 to2/3/4/1, others0. Different status, phone and callback offsets for Wc and Enclave. Callback records old status and complete44-byte phone record, then mutates memory/input/callback before captured new state commits. Raw phone copies with32-byte limit and termination positions0..32; full32-byte nonterminated records are compared as fixed storage only. Dial null or terminated input length0..63, signed state edges,32-byte textual command0xbb, zero padding and input narrowing. Full16-KiB object, packet and ordered traces over three calls; bounded aliases. Dial string copies do not overlap. No VM or hardware."
+}

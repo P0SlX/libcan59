@@ -1,0 +1,12 @@
+[
+  {
+    "addr": "0x190930",
+    "name": "CCanFordMondeo2013Wc::SendTime",
+    "reason": "ARM packet byte 6 is written only for year > 2000 (0x190986..0x19098a); earlier years transmit an unspecified incoming stack byte. No invented initialization."
+  },
+  {
+    "addr": "0x1c2184",
+    "name": "CCanMitSubishiOutLanderWc::TimeSet",
+    "reason": "ARM transmits ten bytes at SP+0x10; bytes 1 and 2 are never initialized (0x1c21bc..0x1c21f4). No invented initialization."
+  }
+]

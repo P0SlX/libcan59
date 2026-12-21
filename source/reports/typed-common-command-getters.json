@@ -1,0 +1,86 @@
+[
+  {
+    "index": "1904",
+    "table_vma": "0x258944",
+    "name": "CanCmdGetRecevieData",
+    "signature": "(Lcom/lgb/canmodule/CanDataInfo$Can_Recevie;)V",
+    "pointer": "0x1110e5",
+    "addr": "0x1110e4",
+    "thumb": "True",
+    "symbols": "CanCmdGetRecevieData",
+    "return": "void",
+    "arguments": [
+      {
+        "type": "void*",
+        "jni_type": "jobject",
+        "name": "arg0",
+        "signature": "Lcom/lgb/canmodule/CanDataInfo$Can_Recevie;"
+      }
+    ],
+    "source": "abi/common_command_getters.cpp",
+    "returncode": 0,
+    "error": null,
+    "output": "evidence/typed-common-command-getters/1110e4.c",
+    "assertions": "evidence/typed-common-command-getters/batch.assertions",
+    "assertions_sha256": "7203ef3f1794632f77c777ee4e2e4bb7c182ec4e74ef7eb8f339b15f4d1499af",
+    "output_sha256": "91ba745581ab1db8829c0eb6a3654096835b5a2151985ad363b1a7f5b7fa87ab",
+    "json_output": "evidence/typed-common-command-getters/batch.json",
+    "json_sha256": "8bb37d0561a4d5f16dbe35170b847b8eeb5d7d10e6c424cd30be384b81bd5fcb"
+  },
+  {
+    "index": "1907",
+    "table_vma": "0x258968",
+    "name": "CanCmdGetAmpInfo",
+    "signature": "(Lcom/lgb/canmodule/CanDataInfo$CanAMPInfo;)V",
+    "pointer": "0x111241",
+    "addr": "0x111240",
+    "thumb": "True",
+    "symbols": "CanCmdGetAmpInfo",
+    "return": "void",
+    "arguments": [
+      {
+        "type": "void*",
+        "jni_type": "jobject",
+        "name": "arg0",
+        "signature": "Lcom/lgb/canmodule/CanDataInfo$CanAMPInfo;"
+      }
+    ],
+    "source": "abi/common_command_getters.cpp",
+    "returncode": 0,
+    "error": null,
+    "output": "evidence/typed-common-command-getters/111240.c",
+    "assertions": "evidence/typed-common-command-getters/batch.assertions",
+    "assertions_sha256": "7203ef3f1794632f77c777ee4e2e4bb7c182ec4e74ef7eb8f339b15f4d1499af",
+    "output_sha256": "f49afa3745ef74007666605cb8fbe66b8c8c80890901d37718ef086fded049d4",
+    "json_output": "evidence/typed-common-command-getters/batch.json",
+    "json_sha256": "8bb37d0561a4d5f16dbe35170b847b8eeb5d7d10e6c424cd30be384b81bd5fcb"
+  },
+  {
+    "index": "1909",
+    "table_vma": "0x258980",
+    "name": "CanCmdGetAvmInfo",
+    "signature": "(Lcom/lgb/canmodule/CanDataInfo$CanAVMInfo;)V",
+    "pointer": "0x11145d",
+    "addr": "0x11145c",
+    "thumb": "True",
+    "symbols": "CanCmdGetAvmInfo",
+    "return": "void",
+    "arguments": [
+      {
+        "type": "void*",
+        "jni_type": "jobject",
+        "name": "arg0",
+        "signature": "Lcom/lgb/canmodule/CanDataInfo$CanAVMInfo;"
+      }
+    ],
+    "source": "abi/common_command_getters.cpp",
+    "returncode": 0,
+    "error": null,
+    "output": "evidence/typed-common-command-getters/11145c.c",
+    "assertions": "evidence/typed-common-command-getters/batch.assertions",
+    "assertions_sha256": "7203ef3f1794632f77c777ee4e2e4bb7c182ec4e74ef7eb8f339b15f4d1499af",
+    "output_sha256": "84be5c640635c77bcef999e1fda4835772851e8b8a867d4ce846e90290fea1a3",
+    "json_output": "evidence/typed-common-command-getters/batch.json",
+    "json_sha256": "8bb37d0561a4d5f16dbe35170b847b8eeb5d7d10e6c424cd30be384b81bd5fcb"
+  }
+]

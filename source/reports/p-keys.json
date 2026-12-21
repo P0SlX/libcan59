@@ -1,0 +1,1735 @@
+[
+  {
+    "addr": "0x123b40",
+    "name": "CCanGM::DealPKey",
+    "symbols": [
+      "_ZN6CCanGM8DealPKeyEhh"
+    ],
+    "source": "abi/p_keys.cpp",
+    "return": "void",
+    "types": [
+      "void*",
+      "unsigned char",
+      "unsigned char"
+    ],
+    "output": "evidence/typed-p-keys/123b40.c",
+    "output_sha256": "3be52a3848d1f1217f25ab6e330fb2919539991e3656790a2e358a9f3c3ca1fd",
+    "assertions": "evidence/typed-p-keys/batch.assertions",
+    "assertions_sha256": "2d56e2065124b8945ec9786c3a6ccd5592ba1117f9eacfedfadd8d7d01ae5096",
+    "json_output": "evidence/typed-p-keys/batch.json",
+    "json_sha256": "da9c8912e6f59fef1b42b0e44e56ba024975c17949088804c00c8b3588ee7712",
+    "global_addresses": [],
+    "evidence": "evidence/p-keys.asm",
+    "assembly_corrections": [],
+    "dependencies": [
+      "_ZN6CCanGM12DealPKey_GL8Ehh",
+      "_ZN6CCanGM13DealPKey_CommEhh",
+      "_ZN6CCanGM13DealPKey_LacrEhh",
+      "_ZN6CCanGM14DealPKey_CD600Ehh",
+      "_ZN6CCanGM15DealPKey_EncoreEhh",
+      "_ZN6CCanGM16DealPKey_Navi950Ehh",
+      "_ZNK4CCan13GetCanSubTypeEv"
+    ]
+  },
+  {
+    "addr": "0x124ac4",
+    "name": "CCanGM::DealPKey_Comm",
+    "symbols": [
+      "_ZN6CCanGM13DealPKey_CommEhh"
+    ],
+    "source": "abi/p_keys.cpp",
+    "return": "void",
+    "types": [
+      "void*",
+      "unsigned char",
+      "unsigned char"
+    ],
+    "output": "evidence/typed-p-keys/124ac4.c",
+    "output_sha256": "aecc1cf968af32ed7332c5fd8e1cc67269f71da45640ab5233090c5141621866",
+    "assertions": "evidence/typed-p-keys/batch.assertions",
+    "assertions_sha256": "2d56e2065124b8945ec9786c3a6ccd5592ba1117f9eacfedfadd8d7d01ae5096",
+    "json_output": "evidence/typed-p-keys/batch.json",
+    "json_sha256": "da9c8912e6f59fef1b42b0e44e56ba024975c17949088804c00c8b3588ee7712",
+    "global_addresses": [],
+    "evidence": "evidence/p-keys.asm",
+    "assembly_corrections": [],
+    "dependencies": [
+      "_ZN4CCan15HandleKeyDirectEi",
+      "_ZN4CCan16DealLongPressKeyEiiiii",
+      "_ZN6CCanGM14DealTelMuteKeyEv",
+      "_ZNK4CCan13GetCanSubTypeEv"
+    ]
+  },
+  {
+    "addr": "0x124d5c",
+    "name": "CCanGM::DealPKey_Lacr",
+    "symbols": [
+      "_ZN6CCanGM13DealPKey_LacrEhh"
+    ],
+    "source": "abi/p_keys.cpp",
+    "return": "void",
+    "types": [
+      "void*",
+      "unsigned char",
+      "unsigned char"
+    ],
+    "output": "evidence/typed-p-keys/124d5c.c",
+    "output_sha256": "48c73a1556ab568169bfc172f25462126cd0b5b3e71a62e60fd78fc21191bf70",
+    "assertions": "evidence/typed-p-keys/batch.assertions",
+    "assertions_sha256": "2d56e2065124b8945ec9786c3a6ccd5592ba1117f9eacfedfadd8d7d01ae5096",
+    "json_output": "evidence/typed-p-keys/batch.json",
+    "json_sha256": "da9c8912e6f59fef1b42b0e44e56ba024975c17949088804c00c8b3588ee7712",
+    "global_addresses": [],
+    "evidence": "evidence/p-keys.asm",
+    "assembly_corrections": [],
+    "dependencies": [
+      "_ZN4CCan15HandleKeyDirectEi",
+      "_ZN6CCanGM14DealTelMuteKeyEv"
+    ]
+  },
+  {
+    "addr": "0x124eb8",
+    "name": "CCanGM::DealPKey_GL8",
+    "symbols": [
+      "_ZN6CCanGM12DealPKey_GL8Ehh"
+    ],
+    "source": "abi/p_keys.cpp",
+    "return": "void",
+    "types": [
+      "void*",
+      "unsigned char",
+      "unsigned char"
+    ],
+    "output": "evidence/typed-p-keys/124eb8.c",
+    "output_sha256": "2f5aab9359a748e313f5dd2b67bae076e1dd3b5219dc41230e3e613b30fc0900",
+    "assertions": "evidence/typed-p-keys/batch.assertions",
+    "assertions_sha256": "2d56e2065124b8945ec9786c3a6ccd5592ba1117f9eacfedfadd8d7d01ae5096",
+    "json_output": "evidence/typed-p-keys/batch.json",
+    "json_sha256": "da9c8912e6f59fef1b42b0e44e56ba024975c17949088804c00c8b3588ee7712",
+    "global_addresses": [],
+    "evidence": "evidence/p-keys.asm",
+    "assembly_corrections": [],
+    "dependencies": [
+      "_ZN4CCan15HandleKeyDirectEi"
+    ]
+  },
+  {
+    "addr": "0x125084",
+    "name": "CCanGM::DealPKey_Encore",
+    "symbols": [
+      "_ZN6CCanGM15DealPKey_EncoreEhh"
+    ],
+    "source": "abi/p_keys.cpp",
+    "return": "void",
+    "types": [
+      "void*",
+      "unsigned char",
+      "unsigned char"
+    ],
+    "output": "evidence/typed-p-keys/125084.c",
+    "output_sha256": "d36c36efdbcc1e0830b934854d9f7eeac09344af3f685515cca47f8408aeb347",
+    "assertions": "evidence/typed-p-keys/batch.assertions",
+    "assertions_sha256": "2d56e2065124b8945ec9786c3a6ccd5592ba1117f9eacfedfadd8d7d01ae5096",
+    "json_output": "evidence/typed-p-keys/batch.json",
+    "json_sha256": "da9c8912e6f59fef1b42b0e44e56ba024975c17949088804c00c8b3588ee7712",
+    "global_addresses": [],
+    "evidence": "evidence/p-keys.asm",
+    "assembly_corrections": [],
+    "dependencies": [
+      "_ZN4CCan15HandleKeyDirectEi",
+      "_ZN6CCanGM14DealTelMuteKeyEv"
+    ]
+  },
+  {
+    "addr": "0x125214",
+    "name": "CCanGM::DealPKey_Navi950",
+    "symbols": [
+      "_ZN6CCanGM16DealPKey_Navi950Ehh"
+    ],
+    "source": "abi/p_keys.cpp",
+    "return": "void",
+    "types": [
+      "void*",
+      "unsigned char",
+      "unsigned char"
+    ],
+    "output": "evidence/typed-p-keys/125214.c",
+    "output_sha256": "a11065d69ffb6ee1046e90f0527af2cfd9ecd078c3acf136c91271703083e9d2",
+    "assertions": "evidence/typed-p-keys/batch.assertions",
+    "assertions_sha256": "2d56e2065124b8945ec9786c3a6ccd5592ba1117f9eacfedfadd8d7d01ae5096",
+    "json_output": "evidence/typed-p-keys/batch.json",
+    "json_sha256": "da9c8912e6f59fef1b42b0e44e56ba024975c17949088804c00c8b3588ee7712",
+    "global_addresses": [],
+    "evidence": "evidence/p-keys.asm",
+    "assembly_corrections": [],
+    "dependencies": [
+      "_ZN4CCan15HandleKeyDirectEi",
+      "_ZN6CCanGM13DealPKey_CommEhh"
+    ]
+  },
+  {
+    "addr": "0x12522c",
+    "name": "CCanGM::DealPKey_CD600",
+    "symbols": [
+      "_ZN6CCanGM14DealPKey_CD600Ehh"
+    ],
+    "source": "abi/p_keys.cpp",
+    "return": "void",
+    "types": [
+      "void*",
+      "unsigned char",
+      "unsigned char"
+    ],
+    "output": "evidence/typed-p-keys/12522c.c",
+    "output_sha256": "934ec3a6a38f6dbee89953e6dac425ca9cf4d9fb21de071a825f96d50c3380aa",
+    "assertions": "evidence/typed-p-keys/batch.assertions",
+    "assertions_sha256": "2d56e2065124b8945ec9786c3a6ccd5592ba1117f9eacfedfadd8d7d01ae5096",
+    "json_output": "evidence/typed-p-keys/batch.json",
+    "json_sha256": "da9c8912e6f59fef1b42b0e44e56ba024975c17949088804c00c8b3588ee7712",
+    "global_addresses": [],
+    "evidence": "evidence/p-keys.asm",
+    "assembly_corrections": [],
+    "dependencies": [
+      "_ZN4CCan15HandleKeyDirectEi"
+    ]
+  },
+  {
+    "addr": "0x129d80",
+    "name": "CCanFord::DealPKey",
+    "symbols": [
+      "_ZN8CCanFord8DealPKeyEhh"
+    ],
+    "source": "abi/p_keys.cpp",
+    "return": "void",
+    "types": [
+      "void*",
+      "unsigned char",
+      "unsigned char"
+    ],
+    "output": "evidence/typed-p-keys/129d80.c",
+    "output_sha256": "7ccddc75cf6592595d41388aba3f65c3352eb1b7f7909946b084617b4b54e757",
+    "assertions": "evidence/typed-p-keys/batch.assertions",
+    "assertions_sha256": "2d56e2065124b8945ec9786c3a6ccd5592ba1117f9eacfedfadd8d7d01ae5096",
+    "json_output": "evidence/typed-p-keys/batch.json",
+    "json_sha256": "da9c8912e6f59fef1b42b0e44e56ba024975c17949088804c00c8b3588ee7712",
+    "global_addresses": [],
+    "evidence": "evidence/p-keys.asm",
+    "assembly_corrections": [],
+    "dependencies": [
+      "_Z13Can_GetUIModev",
+      "_ZN4CCan15HandleKeyDirectEi",
+      "_ZN4CCan9GetBtInfoEv",
+      "_ZN8CCanFord7SendCmdEh"
+    ]
+  },
+  {
+    "addr": "0x131444",
+    "name": "CCanJACRefine::DealPKey",
+    "symbols": [
+      "_ZN13CCanJACRefine8DealPKeyEhh"
+    ],
+    "source": "abi/p_keys.cpp",
+    "return": "void",
+    "types": [
+      "void*",
+      "unsigned char",
+      "unsigned char"
+    ],
+    "output": "evidence/typed-p-keys/131444.c",
+    "output_sha256": "89464765f2625ca69ca26fa5f7c66394354f8df966ecfa9ce37b7b593db4cdc9",
+    "assertions": "evidence/typed-p-keys/batch.assertions",
+    "assertions_sha256": "2d56e2065124b8945ec9786c3a6ccd5592ba1117f9eacfedfadd8d7d01ae5096",
+    "json_output": "evidence/typed-p-keys/batch.json",
+    "json_sha256": "da9c8912e6f59fef1b42b0e44e56ba024975c17949088804c00c8b3588ee7712",
+    "global_addresses": [],
+    "evidence": "evidence/p-keys.asm",
+    "assembly_corrections": [
+      "Replace absolute read-only table addresses by byte-exact C++ arrays with the original index guards; see p-keys-tables.json."
+    ],
+    "dependencies": [
+      "_ZN4CCan15HandleKeyDirectEi"
+    ]
+  },
+  {
+    "addr": "0x135a0c",
+    "name": "CCanChrOthRZ::DealPKey",
+    "symbols": [
+      "_ZN12CCanChrOthRZ8DealPKeyEhh"
+    ],
+    "source": "abi/p_keys.cpp",
+    "return": "void",
+    "types": [
+      "void*",
+      "unsigned char",
+      "unsigned char"
+    ],
+    "output": "evidence/typed-p-keys/135a0c.c",
+    "output_sha256": "8039fd5998ccae4198366930406d817861d1446082ab13f11279a1b56a0cbb89",
+    "assertions": "evidence/typed-p-keys/batch.assertions",
+    "assertions_sha256": "2d56e2065124b8945ec9786c3a6ccd5592ba1117f9eacfedfadd8d7d01ae5096",
+    "json_output": "evidence/typed-p-keys/batch.json",
+    "json_sha256": "da9c8912e6f59fef1b42b0e44e56ba024975c17949088804c00c8b3588ee7712",
+    "global_addresses": [],
+    "evidence": "evidence/p-keys.asm",
+    "assembly_corrections": [],
+    "dependencies": [
+      "_ZN4CCan15HandleKeyDirectEi",
+      "_ZN4CCan7GotoWinEi"
+    ]
+  },
+  {
+    "addr": "0x13b23c",
+    "name": "CCanSenova::DealPKey",
+    "symbols": [
+      "_ZN10CCanSenova8DealPKeyEhh"
+    ],
+    "source": "abi/p_keys.cpp",
+    "return": "void",
+    "types": [
+      "void*",
+      "unsigned char",
+      "unsigned char"
+    ],
+    "output": "evidence/typed-p-keys/13b23c.c",
+    "output_sha256": "a42d9f0d17a1e0b8807727c0b210777c798983cda12cc20df801a1b40a60176b",
+    "assertions": "evidence/typed-p-keys/batch.assertions",
+    "assertions_sha256": "2d56e2065124b8945ec9786c3a6ccd5592ba1117f9eacfedfadd8d7d01ae5096",
+    "json_output": "evidence/typed-p-keys/batch.json",
+    "json_sha256": "da9c8912e6f59fef1b42b0e44e56ba024975c17949088804c00c8b3588ee7712",
+    "global_addresses": [],
+    "evidence": "evidence/p-keys.asm",
+    "assembly_corrections": [],
+    "dependencies": [
+      "_ZN4CCan11CurrenPowerEv",
+      "_ZN4CCan15HandleKeyDirectEi"
+    ]
+  },
+  {
+    "addr": "0x13d134",
+    "name": "CCanFengshenAX7::DealPKey",
+    "symbols": [
+      "_ZN15CCanFengshenAX78DealPKeyEhh"
+    ],
+    "source": "abi/p_keys.cpp",
+    "return": "void",
+    "types": [
+      "void*",
+      "unsigned char",
+      "unsigned char"
+    ],
+    "output": "evidence/typed-p-keys/13d134.c",
+    "output_sha256": "8e7097731f5886185995589fc4c72303bee26620996edb74710f655e7b2e00a0",
+    "assertions": "evidence/typed-p-keys/batch.assertions",
+    "assertions_sha256": "2d56e2065124b8945ec9786c3a6ccd5592ba1117f9eacfedfadd8d7d01ae5096",
+    "json_output": "evidence/typed-p-keys/batch.json",
+    "json_sha256": "da9c8912e6f59fef1b42b0e44e56ba024975c17949088804c00c8b3588ee7712",
+    "global_addresses": [],
+    "evidence": "evidence/p-keys.asm",
+    "assembly_corrections": [],
+    "dependencies": [
+      "_ZN4CCan10DealVolKeyEiiii",
+      "_ZN4CCan15HandleKeyDirectEi",
+      "_ZNK4CCan13GetCanSubTypeEv"
+    ]
+  },
+  {
+    "addr": "0x13eb38",
+    "name": "CCanKadjar::DealPKey",
+    "symbols": [
+      "_ZN10CCanKadjar8DealPKeyEhh"
+    ],
+    "source": "abi/p_keys.cpp",
+    "return": "void",
+    "types": [
+      "void*",
+      "unsigned char",
+      "unsigned char"
+    ],
+    "output": "evidence/typed-p-keys/13eb38.c",
+    "output_sha256": "c4d1f863004b4d57532ff6449e8a9c4cca29678a0822bb86bd12d6b27ca6bffc",
+    "assertions": "evidence/typed-p-keys/batch.assertions",
+    "assertions_sha256": "2d56e2065124b8945ec9786c3a6ccd5592ba1117f9eacfedfadd8d7d01ae5096",
+    "json_output": "evidence/typed-p-keys/batch.json",
+    "json_sha256": "da9c8912e6f59fef1b42b0e44e56ba024975c17949088804c00c8b3588ee7712",
+    "global_addresses": [],
+    "evidence": "evidence/p-keys.asm",
+    "assembly_corrections": [],
+    "dependencies": [
+      "_ZN4CCan15HandleKeyDirectEi"
+    ]
+  },
+  {
+    "addr": "0x14afbc",
+    "name": "CCanLifanAll::DealPKey",
+    "symbols": [
+      "_ZN12CCanLifanAll8DealPKeyEhh"
+    ],
+    "source": "abi/p_keys.cpp",
+    "return": "void",
+    "types": [
+      "void*",
+      "unsigned char",
+      "unsigned char"
+    ],
+    "output": "evidence/typed-p-keys/14afbc.c",
+    "output_sha256": "40ee6d9dd7b624d8911b4d69cd8d595455d1aa1cc88c04179d2c69bac3ae5b02",
+    "assertions": "evidence/typed-p-keys/batch.assertions",
+    "assertions_sha256": "2d56e2065124b8945ec9786c3a6ccd5592ba1117f9eacfedfadd8d7d01ae5096",
+    "json_output": "evidence/typed-p-keys/batch.json",
+    "json_sha256": "da9c8912e6f59fef1b42b0e44e56ba024975c17949088804c00c8b3588ee7712",
+    "global_addresses": [],
+    "evidence": "evidence/p-keys.asm",
+    "assembly_corrections": [],
+    "dependencies": [
+      "_ZN4CCan15HandleKeyDirectEi"
+    ]
+  },
+  {
+    "addr": "0x15284c",
+    "name": "CCanDfJyX5::DealPKey",
+    "symbols": [
+      "_ZN10CCanDfJyX58DealPKeyEhh"
+    ],
+    "source": "abi/p_keys.cpp",
+    "return": "void",
+    "types": [
+      "void*",
+      "unsigned char",
+      "unsigned char"
+    ],
+    "output": "evidence/typed-p-keys/15284c.c",
+    "output_sha256": "16fb5546c6fad8e349a51a90e04fdf6c6738ab3c88543933c38fd9b2a8a739f9",
+    "assertions": "evidence/typed-p-keys/batch.assertions",
+    "assertions_sha256": "2d56e2065124b8945ec9786c3a6ccd5592ba1117f9eacfedfadd8d7d01ae5096",
+    "json_output": "evidence/typed-p-keys/batch.json",
+    "json_sha256": "da9c8912e6f59fef1b42b0e44e56ba024975c17949088804c00c8b3588ee7712",
+    "global_addresses": [],
+    "evidence": "evidence/p-keys.asm",
+    "assembly_corrections": [],
+    "dependencies": [
+      "_Z13Can_GetUIModev",
+      "_ZN4CCan15HandleKeyDirectEi",
+      "_ZNK4CCan13GetCanSubTypeEv"
+    ]
+  },
+  {
+    "addr": "0x15566c",
+    "name": "CCanAlsvinV7::DealPKey",
+    "symbols": [
+      "_ZN12CCanAlsvinV78DealPKeyEhh"
+    ],
+    "source": "abi/p_keys.cpp",
+    "return": "void",
+    "types": [
+      "void*",
+      "unsigned char",
+      "unsigned char"
+    ],
+    "output": "evidence/typed-p-keys/15566c.c",
+    "output_sha256": "9b850ebc98d6f9b56e6b5210cdf9e6e19a30109897e503c82d3cc23e82e66a4b",
+    "assertions": "evidence/typed-p-keys/batch.assertions",
+    "assertions_sha256": "2d56e2065124b8945ec9786c3a6ccd5592ba1117f9eacfedfadd8d7d01ae5096",
+    "json_output": "evidence/typed-p-keys/batch.json",
+    "json_sha256": "da9c8912e6f59fef1b42b0e44e56ba024975c17949088804c00c8b3588ee7712",
+    "global_addresses": [],
+    "evidence": "evidence/p-keys.asm",
+    "assembly_corrections": [],
+    "dependencies": [
+      "_ZN4CCan15HandleKeyDirectEi"
+    ]
+  },
+  {
+    "addr": "0x16702c",
+    "name": "CCanAlsvinV7Wc::DealPKey",
+    "symbols": [
+      "_ZN14CCanAlsvinV7Wc8DealPKeyEhh"
+    ],
+    "source": "abi/p_keys.cpp",
+    "return": "void",
+    "types": [
+      "void*",
+      "unsigned char",
+      "unsigned char"
+    ],
+    "output": "evidence/typed-p-keys/16702c.c",
+    "output_sha256": "374fc6d9f220efa144292b636d520b04e8b3ebab220384b7732fe77145df856f",
+    "assertions": "evidence/typed-p-keys/batch.assertions",
+    "assertions_sha256": "2d56e2065124b8945ec9786c3a6ccd5592ba1117f9eacfedfadd8d7d01ae5096",
+    "json_output": "evidence/typed-p-keys/batch.json",
+    "json_sha256": "da9c8912e6f59fef1b42b0e44e56ba024975c17949088804c00c8b3588ee7712",
+    "global_addresses": [
+      "0x25bd20"
+    ],
+    "evidence": "evidence/p-keys.asm",
+    "assembly_corrections": [
+      "Replace absolute read-only table addresses by byte-exact C++ arrays with the original index guards; see p-keys-tables.json."
+    ],
+    "dependencies": [
+      "_ZN4CCan15HandleKeyDirectEi"
+    ]
+  },
+  {
+    "addr": "0x16c57c",
+    "name": "CCanHyundaiXbs::DealPKey",
+    "symbols": [
+      "_ZN14CCanHyundaiXbs8DealPKeyEhh"
+    ],
+    "source": "abi/p_keys.cpp",
+    "return": "void",
+    "types": [
+      "void*",
+      "unsigned char",
+      "unsigned char"
+    ],
+    "output": "evidence/typed-p-keys/16c57c.c",
+    "output_sha256": "54b1e87d64a2a978dc283af0c1f1cc5dc86542c7818681f9d15016f632fd03f0",
+    "assertions": "evidence/typed-p-keys/batch.assertions",
+    "assertions_sha256": "2d56e2065124b8945ec9786c3a6ccd5592ba1117f9eacfedfadd8d7d01ae5096",
+    "json_output": "evidence/typed-p-keys/batch.json",
+    "json_sha256": "da9c8912e6f59fef1b42b0e44e56ba024975c17949088804c00c8b3588ee7712",
+    "global_addresses": [],
+    "evidence": "evidence/p-keys.asm",
+    "assembly_corrections": [
+      "Replace absolute read-only table addresses by byte-exact C++ arrays with the original index guards; see p-keys-tables.json."
+    ],
+    "dependencies": [
+      "_ZN4CCan15HandleKeyDirectEi"
+    ]
+  },
+  {
+    "addr": "0x17303c",
+    "name": "CCanFordRzc::DealPKey",
+    "symbols": [
+      "_ZN11CCanFordRzc8DealPKeyEhh"
+    ],
+    "source": "abi/p_keys.cpp",
+    "return": "void",
+    "types": [
+      "void*",
+      "unsigned char",
+      "unsigned char"
+    ],
+    "output": "evidence/typed-p-keys/17303c.c",
+    "output_sha256": "a3fbdcf14f5446475d9fb4510a2c4b5f9e4c71479ff0addc51470d76a8434a6b",
+    "assertions": "evidence/typed-p-keys/batch.assertions",
+    "assertions_sha256": "2d56e2065124b8945ec9786c3a6ccd5592ba1117f9eacfedfadd8d7d01ae5096",
+    "json_output": "evidence/typed-p-keys/batch.json",
+    "json_sha256": "da9c8912e6f59fef1b42b0e44e56ba024975c17949088804c00c8b3588ee7712",
+    "global_addresses": [
+      "0x25bd64"
+    ],
+    "evidence": "evidence/p-keys.asm",
+    "assembly_corrections": [],
+    "dependencies": [
+      "_Z13Can_GetUIModev",
+      "_ZN11CCanFordRzc6CarSetEhh",
+      "_ZN11CCanFordRzc7SendCmdEh",
+      "_ZN4CCan15HandleKeyDirectEi",
+      "_ZN4CCan9GetBtInfoEv"
+    ]
+  },
+  {
+    "addr": "0x175cc0",
+    "name": "CCanPsaWc::DealPKey_Ds5_HiVer",
+    "symbols": [
+      "_ZN9CCanPsaWc18DealPKey_Ds5_HiVerEhh"
+    ],
+    "source": "abi/p_keys.cpp",
+    "return": "void",
+    "types": [
+      "void*",
+      "unsigned char",
+      "unsigned char"
+    ],
+    "output": "evidence/typed-p-keys/175cc0.c",
+    "output_sha256": "8133c2cc112c030fde11b4dcc2328d9a2c89d0ac506633d95626192b2d5f7bb9",
+    "assertions": "evidence/typed-p-keys/batch.assertions",
+    "assertions_sha256": "2d56e2065124b8945ec9786c3a6ccd5592ba1117f9eacfedfadd8d7d01ae5096",
+    "json_output": "evidence/typed-p-keys/batch.json",
+    "json_sha256": "da9c8912e6f59fef1b42b0e44e56ba024975c17949088804c00c8b3588ee7712",
+    "global_addresses": [
+      "0x25bd6c"
+    ],
+    "evidence": "evidence/p-keys.asm",
+    "assembly_corrections": [],
+    "dependencies": [
+      "_ZN4CCan15HandleKeyDirectEi",
+      "_ZN4CCan7GotoWinEi"
+    ]
+  },
+  {
+    "addr": "0x175dd0",
+    "name": "CCanPsaWc::DealPKey_Ds5_LoVer",
+    "symbols": [
+      "_ZN9CCanPsaWc18DealPKey_Ds5_LoVerEhh"
+    ],
+    "source": "abi/p_keys.cpp",
+    "return": "void",
+    "types": [
+      "void*",
+      "unsigned char",
+      "unsigned char"
+    ],
+    "output": "evidence/typed-p-keys/175dd0.c",
+    "output_sha256": "9d733400b251482562c47c36df899dcf8527a0fa8bf54761b42fc67497ad3edf",
+    "assertions": "evidence/typed-p-keys/batch.assertions",
+    "assertions_sha256": "2d56e2065124b8945ec9786c3a6ccd5592ba1117f9eacfedfadd8d7d01ae5096",
+    "json_output": "evidence/typed-p-keys/batch.json",
+    "json_sha256": "da9c8912e6f59fef1b42b0e44e56ba024975c17949088804c00c8b3588ee7712",
+    "global_addresses": [
+      "0x25bd6c"
+    ],
+    "evidence": "evidence/p-keys.asm",
+    "assembly_corrections": [],
+    "dependencies": [
+      "_ZN4CCan15HandleKeyDirectEi",
+      "_ZN4CCan7GotoWinEi"
+    ]
+  },
+  {
+    "addr": "0x175ee0",
+    "name": "CCanPsaWc::DealPKey_Ds5Ls_HiVer",
+    "symbols": [
+      "_ZN9CCanPsaWc20DealPKey_Ds5Ls_HiVerEhh"
+    ],
+    "source": "abi/p_keys.cpp",
+    "return": "void",
+    "types": [
+      "void*",
+      "unsigned char",
+      "unsigned char"
+    ],
+    "output": "evidence/typed-p-keys/175ee0.c",
+    "output_sha256": "906e2bd7329c5f3fedde1796071137cda4f9aac3d379bd287c6e4d7abcf4fef3",
+    "assertions": "evidence/typed-p-keys/batch.assertions",
+    "assertions_sha256": "2d56e2065124b8945ec9786c3a6ccd5592ba1117f9eacfedfadd8d7d01ae5096",
+    "json_output": "evidence/typed-p-keys/batch.json",
+    "json_sha256": "da9c8912e6f59fef1b42b0e44e56ba024975c17949088804c00c8b3588ee7712",
+    "global_addresses": [
+      "0x25bd6c"
+    ],
+    "evidence": "evidence/p-keys.asm",
+    "assembly_corrections": [],
+    "dependencies": [
+      "_ZN4CCan15HandleKeyDirectEi",
+      "_ZN4CCan7GotoWinEi"
+    ]
+  },
+  {
+    "addr": "0x175ff0",
+    "name": "CCanPsaWc::DealPKey_Ds5Ls_LoVer",
+    "symbols": [
+      "_ZN9CCanPsaWc20DealPKey_Ds5Ls_LoVerEhh"
+    ],
+    "source": "abi/p_keys.cpp",
+    "return": "void",
+    "types": [
+      "void*",
+      "unsigned char",
+      "unsigned char"
+    ],
+    "output": "evidence/typed-p-keys/175ff0.c",
+    "output_sha256": "8c3421818b2c44cc9233b77c89ca111e90f044859ad6744e05de5d367fb2bee9",
+    "assertions": "evidence/typed-p-keys/batch.assertions",
+    "assertions_sha256": "2d56e2065124b8945ec9786c3a6ccd5592ba1117f9eacfedfadd8d7d01ae5096",
+    "json_output": "evidence/typed-p-keys/batch.json",
+    "json_sha256": "da9c8912e6f59fef1b42b0e44e56ba024975c17949088804c00c8b3588ee7712",
+    "global_addresses": [
+      "0x25bd6c"
+    ],
+    "evidence": "evidence/p-keys.asm",
+    "assembly_corrections": [],
+    "dependencies": [
+      "_ZN4CCan15HandleKeyDirectEi",
+      "_ZN4CCan7GotoWinEi"
+    ]
+  },
+  {
+    "addr": "0x176100",
+    "name": "CCanPsaWc::DealPKey_Ds4_HiVer",
+    "symbols": [
+      "_ZN9CCanPsaWc18DealPKey_Ds4_HiVerEhh"
+    ],
+    "source": "abi/p_keys.cpp",
+    "return": "void",
+    "types": [
+      "void*",
+      "unsigned char",
+      "unsigned char"
+    ],
+    "output": "evidence/typed-p-keys/176100.c",
+    "output_sha256": "71d339844af80e23b8fb1482f03993e4e7570abe2b566d3841cb3854bbd385fa",
+    "assertions": "evidence/typed-p-keys/batch.assertions",
+    "assertions_sha256": "2d56e2065124b8945ec9786c3a6ccd5592ba1117f9eacfedfadd8d7d01ae5096",
+    "json_output": "evidence/typed-p-keys/batch.json",
+    "json_sha256": "da9c8912e6f59fef1b42b0e44e56ba024975c17949088804c00c8b3588ee7712",
+    "global_addresses": [
+      "0x25bd6c"
+    ],
+    "evidence": "evidence/p-keys.asm",
+    "assembly_corrections": [],
+    "dependencies": [
+      "_ZN4CCan15HandleKeyDirectEi",
+      "_ZN4CCan7GotoWinEi"
+    ]
+  },
+  {
+    "addr": "0x176214",
+    "name": "CCanPsaWc::DealPKey_Ds4_LoVer",
+    "symbols": [
+      "_ZN9CCanPsaWc18DealPKey_Ds4_LoVerEhh"
+    ],
+    "source": "abi/p_keys.cpp",
+    "return": "void",
+    "types": [
+      "void*",
+      "unsigned char",
+      "unsigned char"
+    ],
+    "output": "evidence/typed-p-keys/176214.c",
+    "output_sha256": "6ac491a64dd7a9b18d17d0e1c118e43801d1030bbb98fd292e95bed0d85f11d2",
+    "assertions": "evidence/typed-p-keys/batch.assertions",
+    "assertions_sha256": "2d56e2065124b8945ec9786c3a6ccd5592ba1117f9eacfedfadd8d7d01ae5096",
+    "json_output": "evidence/typed-p-keys/batch.json",
+    "json_sha256": "da9c8912e6f59fef1b42b0e44e56ba024975c17949088804c00c8b3588ee7712",
+    "global_addresses": [
+      "0x25bd6c"
+    ],
+    "evidence": "evidence/p-keys.asm",
+    "assembly_corrections": [],
+    "dependencies": [
+      "_ZN4CCan15HandleKeyDirectEi",
+      "_ZN4CCan7GotoWinEi"
+    ]
+  },
+  {
+    "addr": "0x176328",
+    "name": "CCanPsaWc::DealPKey_4008_2014",
+    "symbols": [
+      "_ZN9CCanPsaWc18DealPKey_4008_2014Ehh"
+    ],
+    "source": "abi/p_keys.cpp",
+    "return": "void",
+    "types": [
+      "void*",
+      "unsigned char",
+      "unsigned char"
+    ],
+    "output": "evidence/typed-p-keys/176328.c",
+    "output_sha256": "def38a0572ebd8474363b7bd2fa96129991ad42d3a56e3f72ad2fb68a7d52d03",
+    "assertions": "evidence/typed-p-keys/batch.assertions",
+    "assertions_sha256": "2d56e2065124b8945ec9786c3a6ccd5592ba1117f9eacfedfadd8d7d01ae5096",
+    "json_output": "evidence/typed-p-keys/batch.json",
+    "json_sha256": "da9c8912e6f59fef1b42b0e44e56ba024975c17949088804c00c8b3588ee7712",
+    "global_addresses": [
+      "0x25bd6c"
+    ],
+    "evidence": "evidence/p-keys.asm",
+    "assembly_corrections": [],
+    "dependencies": [
+      "_ZN4CCan15HandleKeyDirectEi"
+    ]
+  },
+  {
+    "addr": "0x176360",
+    "name": "CCanPsaWc::DealPKey_508_HiVer",
+    "symbols": [
+      "_ZN9CCanPsaWc18DealPKey_508_HiVerEhh"
+    ],
+    "source": "abi/p_keys.cpp",
+    "return": "void",
+    "types": [
+      "void*",
+      "unsigned char",
+      "unsigned char"
+    ],
+    "output": "evidence/typed-p-keys/176360.c",
+    "output_sha256": "9af5a58db56b62202312f78203b1390033da02526903ea2bea2d7f1065479e15",
+    "assertions": "evidence/typed-p-keys/batch.assertions",
+    "assertions_sha256": "2d56e2065124b8945ec9786c3a6ccd5592ba1117f9eacfedfadd8d7d01ae5096",
+    "json_output": "evidence/typed-p-keys/batch.json",
+    "json_sha256": "da9c8912e6f59fef1b42b0e44e56ba024975c17949088804c00c8b3588ee7712",
+    "global_addresses": [
+      "0x25bd6c"
+    ],
+    "evidence": "evidence/p-keys.asm",
+    "assembly_corrections": [],
+    "dependencies": [
+      "_ZN4CCan15HandleKeyDirectEi",
+      "_ZN4CCan7GotoWinEi"
+    ]
+  },
+  {
+    "addr": "0x176498",
+    "name": "CCanPsaWc::DealPKey_508_LoVer",
+    "symbols": [
+      "_ZN9CCanPsaWc18DealPKey_508_LoVerEhh"
+    ],
+    "source": "abi/p_keys.cpp",
+    "return": "void",
+    "types": [
+      "void*",
+      "unsigned char",
+      "unsigned char"
+    ],
+    "output": "evidence/typed-p-keys/176498.c",
+    "output_sha256": "a104978dc32daad81268b71ec1ee0d0ecf9e4435b63a935429f571d0fddfd989",
+    "assertions": "evidence/typed-p-keys/batch.assertions",
+    "assertions_sha256": "2d56e2065124b8945ec9786c3a6ccd5592ba1117f9eacfedfadd8d7d01ae5096",
+    "json_output": "evidence/typed-p-keys/batch.json",
+    "json_sha256": "da9c8912e6f59fef1b42b0e44e56ba024975c17949088804c00c8b3588ee7712",
+    "global_addresses": [
+      "0x25bd6c"
+    ],
+    "evidence": "evidence/p-keys.asm",
+    "assembly_corrections": [],
+    "dependencies": [
+      "_ZN4CCan15HandleKeyDirectEi",
+      "_ZN4CCan7GotoWinEi"
+    ]
+  },
+  {
+    "addr": "0x176594",
+    "name": "CCanPsaWc::DealPKey_C4l",
+    "symbols": [
+      "_ZN9CCanPsaWc12DealPKey_C4lEhh"
+    ],
+    "source": "abi/p_keys.cpp",
+    "return": "void",
+    "types": [
+      "void*",
+      "unsigned char",
+      "unsigned char"
+    ],
+    "output": "evidence/typed-p-keys/176594.c",
+    "output_sha256": "fd10292963ba0e56cc745655485bc1023e4be2efd8343485d090a052f690add2",
+    "assertions": "evidence/typed-p-keys/batch.assertions",
+    "assertions_sha256": "2d56e2065124b8945ec9786c3a6ccd5592ba1117f9eacfedfadd8d7d01ae5096",
+    "json_output": "evidence/typed-p-keys/batch.json",
+    "json_sha256": "da9c8912e6f59fef1b42b0e44e56ba024975c17949088804c00c8b3588ee7712",
+    "global_addresses": [
+      "0x25bd6c"
+    ],
+    "evidence": "evidence/p-keys.asm",
+    "assembly_corrections": [],
+    "dependencies": [
+      "_ZN4CCan15HandleKeyDirectEi",
+      "_ZN4CCan7GotoWinEi"
+    ]
+  },
+  {
+    "addr": "0x17669c",
+    "name": "CCanPsaWc::DealPKey_4008_HiVer",
+    "symbols": [
+      "_ZN9CCanPsaWc19DealPKey_4008_HiVerEhh"
+    ],
+    "source": "abi/p_keys.cpp",
+    "return": "void",
+    "types": [
+      "void*",
+      "unsigned char",
+      "unsigned char"
+    ],
+    "output": "evidence/typed-p-keys/17669c.c",
+    "output_sha256": "207eda2d7ec09bac04eec56a59d56e8ee22bc7c579eaf58a5ba5080ec0d3c234",
+    "assertions": "evidence/typed-p-keys/batch.assertions",
+    "assertions_sha256": "2d56e2065124b8945ec9786c3a6ccd5592ba1117f9eacfedfadd8d7d01ae5096",
+    "json_output": "evidence/typed-p-keys/batch.json",
+    "json_sha256": "da9c8912e6f59fef1b42b0e44e56ba024975c17949088804c00c8b3588ee7712",
+    "global_addresses": [
+      "0x25bd6c"
+    ],
+    "evidence": "evidence/p-keys.asm",
+    "assembly_corrections": [],
+    "dependencies": [
+      "_ZN4CCan15HandleKeyDirectEi",
+      "_ZN4CCan8HandleACEv"
+    ]
+  },
+  {
+    "addr": "0x176720",
+    "name": "CCanPsaWc::DealPKey_508_WithAmp",
+    "symbols": [
+      "_ZN9CCanPsaWc20DealPKey_508_WithAmpEhh"
+    ],
+    "source": "abi/p_keys.cpp",
+    "return": "void",
+    "types": [
+      "void*",
+      "unsigned char",
+      "unsigned char"
+    ],
+    "output": "evidence/typed-p-keys/176720.c",
+    "output_sha256": "d8bd82e56c5e71d3a90911d478e1ee74e980b4e2d0c653c042d6fdda261d4fd1",
+    "assertions": "evidence/typed-p-keys/batch.assertions",
+    "assertions_sha256": "2d56e2065124b8945ec9786c3a6ccd5592ba1117f9eacfedfadd8d7d01ae5096",
+    "json_output": "evidence/typed-p-keys/batch.json",
+    "json_sha256": "da9c8912e6f59fef1b42b0e44e56ba024975c17949088804c00c8b3588ee7712",
+    "global_addresses": [
+      "0x25bd6c"
+    ],
+    "evidence": "evidence/p-keys.asm",
+    "assembly_corrections": [],
+    "dependencies": [
+      "_ZN4CCan15HandleKeyDirectEi",
+      "_ZN4CCan7GotoWinEi"
+    ]
+  },
+  {
+    "addr": "0x176810",
+    "name": "CCanPsaWc::DealPKey_TyC5",
+    "symbols": [
+      "_ZN9CCanPsaWc13DealPKey_TyC5Ehh"
+    ],
+    "source": "abi/p_keys.cpp",
+    "return": "void",
+    "types": [
+      "void*",
+      "unsigned char",
+      "unsigned char"
+    ],
+    "output": "evidence/typed-p-keys/176810.c",
+    "output_sha256": "0db38424e4fc225d0dc1469f23ed46a354665091210694622695c88a61622585",
+    "assertions": "evidence/typed-p-keys/batch.assertions",
+    "assertions_sha256": "2d56e2065124b8945ec9786c3a6ccd5592ba1117f9eacfedfadd8d7d01ae5096",
+    "json_output": "evidence/typed-p-keys/batch.json",
+    "json_sha256": "da9c8912e6f59fef1b42b0e44e56ba024975c17949088804c00c8b3588ee7712",
+    "global_addresses": [
+      "0x25bd6c"
+    ],
+    "evidence": "evidence/p-keys.asm",
+    "assembly_corrections": [],
+    "dependencies": [
+      "_ZN4CCan15HandleKeyDirectEi",
+      "_ZN4CCan8HandleACEv"
+    ]
+  },
+  {
+    "addr": "0x176888",
+    "name": "CCanPsaWc::DealPKey_407_2006",
+    "symbols": [
+      "_ZN9CCanPsaWc17DealPKey_407_2006Ehh"
+    ],
+    "source": "abi/p_keys.cpp",
+    "return": "void",
+    "types": [
+      "void*",
+      "unsigned char",
+      "unsigned char"
+    ],
+    "output": "evidence/typed-p-keys/176888.c",
+    "output_sha256": "cb56dc1400aee34b3190542262f398641660575db707e06ddc62baf8d20412b0",
+    "assertions": "evidence/typed-p-keys/batch.assertions",
+    "assertions_sha256": "2d56e2065124b8945ec9786c3a6ccd5592ba1117f9eacfedfadd8d7d01ae5096",
+    "json_output": "evidence/typed-p-keys/batch.json",
+    "json_sha256": "da9c8912e6f59fef1b42b0e44e56ba024975c17949088804c00c8b3588ee7712",
+    "global_addresses": [
+      "0x25bd6c"
+    ],
+    "evidence": "evidence/p-keys.asm",
+    "assembly_corrections": [],
+    "dependencies": [
+      "_ZN4CCan15HandleKeyDirectEi",
+      "_ZN4CCan7GotoWinEi"
+    ]
+  },
+  {
+    "addr": "0x1858a4",
+    "name": "CCanCrownWc::DealPKey",
+    "symbols": [
+      "_ZN11CCanCrownWc8DealPKeyEhh"
+    ],
+    "source": "abi/p_keys.cpp",
+    "return": "void",
+    "types": [
+      "void*",
+      "unsigned char",
+      "unsigned char"
+    ],
+    "output": "evidence/typed-p-keys/1858a4.c",
+    "output_sha256": "d91b7b25ba8deb91979af651c4219c38c4d1d523b4505ac9d15a032fbd587cb9",
+    "assertions": "evidence/typed-p-keys/batch.assertions",
+    "assertions_sha256": "2d56e2065124b8945ec9786c3a6ccd5592ba1117f9eacfedfadd8d7d01ae5096",
+    "json_output": "evidence/typed-p-keys/batch.json",
+    "json_sha256": "da9c8912e6f59fef1b42b0e44e56ba024975c17949088804c00c8b3588ee7712",
+    "global_addresses": [
+      "0x25be04"
+    ],
+    "evidence": "evidence/p-keys.asm",
+    "assembly_corrections": [
+      "1858a4..1858e4: restore original CMP/IT branches; the cache stores the raw KEY in R1 at 1858f0, not the event. Preserve key 0x24 -> 0x10057 and the store before dispatch at 18590e."
+    ],
+    "dependencies": [
+      "_ZN4CCan15HandleKeyDirectEi"
+    ]
+  },
+  {
+    "addr": "0x189af0",
+    "name": "CCanBMW_ZMYT::DealPKey",
+    "symbols": [
+      "_ZN12CCanBMW_ZMYT8DealPKeyEhh"
+    ],
+    "source": "abi/p_keys.cpp",
+    "return": "void",
+    "types": [
+      "void*",
+      "unsigned char",
+      "unsigned char"
+    ],
+    "output": "evidence/typed-p-keys/189af0.c",
+    "output_sha256": "3ff35a0e460030c8db24e3d6c0f5adb1bd094f65e350ed7a34ab9dfab2a9aee0",
+    "assertions": "evidence/typed-p-keys/batch.assertions",
+    "assertions_sha256": "2d56e2065124b8945ec9786c3a6ccd5592ba1117f9eacfedfadd8d7d01ae5096",
+    "json_output": "evidence/typed-p-keys/batch.json",
+    "json_sha256": "da9c8912e6f59fef1b42b0e44e56ba024975c17949088804c00c8b3588ee7712",
+    "global_addresses": [],
+    "evidence": "evidence/p-keys.asm",
+    "assembly_corrections": [],
+    "dependencies": [
+      "_Z13Can_GetUIModev",
+      "_Z14Can_TurnToModei",
+      "_ZN4CCan15HandleKeyDirectEi",
+      "_ZN4CCan7GotoWinEi",
+      "_ZN4CCan9GetBtInfoEv"
+    ]
+  },
+  {
+    "addr": "0x18c2e4",
+    "name": "CCanHondaOd::DealPKey",
+    "symbols": [
+      "_ZN11CCanHondaOd8DealPKeyEhh"
+    ],
+    "source": "abi/p_keys.cpp",
+    "return": "void",
+    "types": [
+      "void*",
+      "unsigned char",
+      "unsigned char"
+    ],
+    "output": "evidence/typed-p-keys/18c2e4.c",
+    "output_sha256": "6f82c82ebbb280bd0f1d8c8aba31d6eb988ab0015fd824e3333cf0df41c4b981",
+    "assertions": "evidence/typed-p-keys/batch.assertions",
+    "assertions_sha256": "2d56e2065124b8945ec9786c3a6ccd5592ba1117f9eacfedfadd8d7d01ae5096",
+    "json_output": "evidence/typed-p-keys/batch.json",
+    "json_sha256": "da9c8912e6f59fef1b42b0e44e56ba024975c17949088804c00c8b3588ee7712",
+    "global_addresses": [],
+    "evidence": "evidence/p-keys.asm",
+    "assembly_corrections": [],
+    "dependencies": [
+      "_Z13Can_GetUIModev",
+      "_ZN4CCan15HandleKeyDirectEi"
+    ]
+  },
+  {
+    "addr": "0x197038",
+    "name": "CCanLexus_ZMYT::DealPKey",
+    "symbols": [
+      "_ZN14CCanLexus_ZMYT8DealPKeyEhh"
+    ],
+    "source": "abi/p_keys.cpp",
+    "return": "void",
+    "types": [
+      "void*",
+      "unsigned char",
+      "unsigned char"
+    ],
+    "output": "evidence/typed-p-keys/197038.c",
+    "output_sha256": "f2bba0132f79c7268efdc46404a7ccc8bb591080cf5115a650c65732fb0641aa",
+    "assertions": "evidence/typed-p-keys/batch.assertions",
+    "assertions_sha256": "2d56e2065124b8945ec9786c3a6ccd5592ba1117f9eacfedfadd8d7d01ae5096",
+    "json_output": "evidence/typed-p-keys/batch.json",
+    "json_sha256": "da9c8912e6f59fef1b42b0e44e56ba024975c17949088804c00c8b3588ee7712",
+    "global_addresses": [],
+    "evidence": "evidence/p-keys.asm",
+    "assembly_corrections": [],
+    "dependencies": [
+      "_ZN4CCan15HandleKeyDirectEi"
+    ]
+  },
+  {
+    "addr": "0x198114",
+    "name": "CCanGM_Rzc::DealPKey_Comm",
+    "symbols": [
+      "_ZN10CCanGM_Rzc13DealPKey_CommEhh"
+    ],
+    "source": "abi/p_keys.cpp",
+    "return": "void",
+    "types": [
+      "void*",
+      "unsigned char",
+      "unsigned char"
+    ],
+    "output": "evidence/typed-p-keys/198114.c",
+    "output_sha256": "77ea20673080265e0554a6d8bca1bc533fff0893a43218eb920824e08e6395e7",
+    "assertions": "evidence/typed-p-keys/batch.assertions",
+    "assertions_sha256": "2d56e2065124b8945ec9786c3a6ccd5592ba1117f9eacfedfadd8d7d01ae5096",
+    "json_output": "evidence/typed-p-keys/batch.json",
+    "json_sha256": "da9c8912e6f59fef1b42b0e44e56ba024975c17949088804c00c8b3588ee7712",
+    "global_addresses": [],
+    "evidence": "evidence/p-keys.asm",
+    "assembly_corrections": [],
+    "dependencies": [
+      "_Z14Can_TurnToModei",
+      "_ZN10CCanGM_Rzc14DealTelMuteKeyEv",
+      "_ZN4CCan15HandleKeyDirectEi",
+      "_ZN4CCan16DealLongPressKeyEiiiii"
+    ]
+  },
+  {
+    "addr": "0x1983a0",
+    "name": "CCanGM_Rzc::DealPKey_GL8",
+    "symbols": [
+      "_ZN10CCanGM_Rzc12DealPKey_GL8Ehh"
+    ],
+    "source": "abi/p_keys.cpp",
+    "return": "void",
+    "types": [
+      "void*",
+      "unsigned char",
+      "unsigned char"
+    ],
+    "output": "evidence/typed-p-keys/1983a0.c",
+    "output_sha256": "746ffa68121b3fe03f7751788fa253da085d6fb20abf169ebb5ef3622bdf2c20",
+    "assertions": "evidence/typed-p-keys/batch.assertions",
+    "assertions_sha256": "2d56e2065124b8945ec9786c3a6ccd5592ba1117f9eacfedfadd8d7d01ae5096",
+    "json_output": "evidence/typed-p-keys/batch.json",
+    "json_sha256": "da9c8912e6f59fef1b42b0e44e56ba024975c17949088804c00c8b3588ee7712",
+    "global_addresses": [],
+    "evidence": "evidence/p-keys.asm",
+    "assembly_corrections": [],
+    "dependencies": [
+      "_ZN4CCan15HandleKeyDirectEi"
+    ]
+  },
+  {
+    "addr": "0x19857c",
+    "name": "CCanGM_Rzc::DealPKey_Encore",
+    "symbols": [
+      "_ZN10CCanGM_Rzc15DealPKey_EncoreEhh"
+    ],
+    "source": "abi/p_keys.cpp",
+    "return": "void",
+    "types": [
+      "void*",
+      "unsigned char",
+      "unsigned char"
+    ],
+    "output": "evidence/typed-p-keys/19857c.c",
+    "output_sha256": "af6e67be45c6571768f75fb7ffeb7a809c451c99c8bd3223b4d137c9b44624cd",
+    "assertions": "evidence/typed-p-keys/batch.assertions",
+    "assertions_sha256": "2d56e2065124b8945ec9786c3a6ccd5592ba1117f9eacfedfadd8d7d01ae5096",
+    "json_output": "evidence/typed-p-keys/batch.json",
+    "json_sha256": "da9c8912e6f59fef1b42b0e44e56ba024975c17949088804c00c8b3588ee7712",
+    "global_addresses": [],
+    "evidence": "evidence/p-keys.asm",
+    "assembly_corrections": [],
+    "dependencies": [
+      "_ZN10CCanGM_Rzc14DealTelMuteKeyEv",
+      "_ZN4CCan15HandleKeyDirectEi"
+    ]
+  },
+  {
+    "addr": "0x19870c",
+    "name": "CCanGM_Rzc::DealPKey",
+    "symbols": [
+      "_ZN10CCanGM_Rzc8DealPKeyEhh"
+    ],
+    "source": "abi/p_keys.cpp",
+    "return": "void",
+    "types": [
+      "void*",
+      "unsigned char",
+      "unsigned char"
+    ],
+    "output": "evidence/typed-p-keys/19870c.c",
+    "output_sha256": "af99f380f7771c76d43ecf3f3e99ac1edba15f1fd9cb7866e64bf29319f73d24",
+    "assertions": "evidence/typed-p-keys/batch.assertions",
+    "assertions_sha256": "2d56e2065124b8945ec9786c3a6ccd5592ba1117f9eacfedfadd8d7d01ae5096",
+    "json_output": "evidence/typed-p-keys/batch.json",
+    "json_sha256": "da9c8912e6f59fef1b42b0e44e56ba024975c17949088804c00c8b3588ee7712",
+    "global_addresses": [],
+    "evidence": "evidence/p-keys.asm",
+    "assembly_corrections": [],
+    "dependencies": [
+      "_ZN10CCanGM_Rzc12DealPKey_GL8Ehh",
+      "_ZN10CCanGM_Rzc13DealPKey_CommEhh",
+      "_ZN10CCanGM_Rzc15DealPKey_EncoreEhh",
+      "_ZNK4CCan13GetCanSubTypeEv"
+    ]
+  },
+  {
+    "addr": "0x1a0f64",
+    "name": "CCanVolvoXfy::DealPKey",
+    "symbols": [
+      "_ZN12CCanVolvoXfy8DealPKeyEhh"
+    ],
+    "source": "abi/p_keys.cpp",
+    "return": "void",
+    "types": [
+      "void*",
+      "unsigned char",
+      "unsigned char"
+    ],
+    "output": "evidence/typed-p-keys/1a0f64.c",
+    "output_sha256": "f547f69a6bb5822e3d308e5a18311e86bde80fa9a4889ed339cbae45bdbd1844",
+    "assertions": "evidence/typed-p-keys/batch.assertions",
+    "assertions_sha256": "2d56e2065124b8945ec9786c3a6ccd5592ba1117f9eacfedfadd8d7d01ae5096",
+    "json_output": "evidence/typed-p-keys/batch.json",
+    "json_sha256": "da9c8912e6f59fef1b42b0e44e56ba024975c17949088804c00c8b3588ee7712",
+    "global_addresses": [],
+    "evidence": "evidence/p-keys.asm",
+    "assembly_corrections": [],
+    "dependencies": [
+      "_ZN4CCan10DealVolKeyEiiii",
+      "_ZN4CCan15HandleKeyDirectEi"
+    ]
+  },
+  {
+    "addr": "0x1aae5c",
+    "name": "CCanVolvoXc60Lz::DealPKey",
+    "symbols": [
+      "_ZN15CCanVolvoXc60Lz8DealPKeyEhh"
+    ],
+    "source": "abi/p_keys.cpp",
+    "return": "void",
+    "types": [
+      "void*",
+      "unsigned char",
+      "unsigned char"
+    ],
+    "output": "evidence/typed-p-keys/1aae5c.c",
+    "output_sha256": "1521b0296a6d855f1876a0a3c602081a4ebe055e37a05c2436ea63e60e005a25",
+    "assertions": "evidence/typed-p-keys/batch.assertions",
+    "assertions_sha256": "2d56e2065124b8945ec9786c3a6ccd5592ba1117f9eacfedfadd8d7d01ae5096",
+    "json_output": "evidence/typed-p-keys/batch.json",
+    "json_sha256": "da9c8912e6f59fef1b42b0e44e56ba024975c17949088804c00c8b3588ee7712",
+    "global_addresses": [],
+    "evidence": "evidence/p-keys.asm",
+    "assembly_corrections": [],
+    "dependencies": [
+      "_ZN4CCan15HandleKeyDirectEi"
+    ]
+  },
+  {
+    "addr": "0x1abf2c",
+    "name": "CCanBlsuOd::DealPKey",
+    "symbols": [
+      "_ZN10CCanBlsuOd8DealPKeyEhh"
+    ],
+    "source": "abi/p_keys.cpp",
+    "return": "void",
+    "types": [
+      "void*",
+      "unsigned char",
+      "unsigned char"
+    ],
+    "output": "evidence/typed-p-keys/1abf2c.c",
+    "output_sha256": "a37672ba6ae07603e241d04c6ca8c19628c39f079d84d2ae9e15af4f0a57f671",
+    "assertions": "evidence/typed-p-keys/batch.assertions",
+    "assertions_sha256": "2d56e2065124b8945ec9786c3a6ccd5592ba1117f9eacfedfadd8d7d01ae5096",
+    "json_output": "evidence/typed-p-keys/batch.json",
+    "json_sha256": "da9c8912e6f59fef1b42b0e44e56ba024975c17949088804c00c8b3588ee7712",
+    "global_addresses": [],
+    "evidence": "evidence/p-keys.asm",
+    "assembly_corrections": [],
+    "dependencies": [
+      "_ZN4CCan10DealVolKeyEiiii",
+      "_ZN4CCan15HandleKeyDirectEi",
+      "_ZN4CCan7GotoWinEi",
+      "_ZN4CCan9GetBtInfoEv"
+    ]
+  },
+  {
+    "addr": "0x1b08b0",
+    "name": "CCanFengshenAX7_Od::DealPKey",
+    "symbols": [
+      "_ZN18CCanFengshenAX7_Od8DealPKeyEhh"
+    ],
+    "source": "abi/p_keys.cpp",
+    "return": "void",
+    "types": [
+      "void*",
+      "unsigned char",
+      "unsigned char"
+    ],
+    "output": "evidence/typed-p-keys/1b08b0.c",
+    "output_sha256": "cb70740707d30fb3ab860d6a3d63454d970131fc6eb05585e65e967cce3fbeda",
+    "assertions": "evidence/typed-p-keys/batch.assertions",
+    "assertions_sha256": "2d56e2065124b8945ec9786c3a6ccd5592ba1117f9eacfedfadd8d7d01ae5096",
+    "json_output": "evidence/typed-p-keys/batch.json",
+    "json_sha256": "da9c8912e6f59fef1b42b0e44e56ba024975c17949088804c00c8b3588ee7712",
+    "global_addresses": [],
+    "evidence": "evidence/p-keys.asm",
+    "assembly_corrections": [],
+    "dependencies": [
+      "_ZN4CCan10DealVolKeyEiiii",
+      "_ZN4CCan15HandleKeyDirectEi"
+    ]
+  },
+  {
+    "addr": "0x1bc3f4",
+    "name": "CCanFordDj::DealPKey",
+    "symbols": [
+      "_ZN10CCanFordDj8DealPKeyEhh"
+    ],
+    "source": "abi/p_keys.cpp",
+    "return": "void",
+    "types": [
+      "void*",
+      "unsigned char",
+      "unsigned char"
+    ],
+    "output": "evidence/typed-p-keys/1bc3f4.c",
+    "output_sha256": "7674ecfca61c79492ced38e389d7aa1a94ff2b7e49be4001b9401a0b9a3935f9",
+    "assertions": "evidence/typed-p-keys/batch.assertions",
+    "assertions_sha256": "2d56e2065124b8945ec9786c3a6ccd5592ba1117f9eacfedfadd8d7d01ae5096",
+    "json_output": "evidence/typed-p-keys/batch.json",
+    "json_sha256": "da9c8912e6f59fef1b42b0e44e56ba024975c17949088804c00c8b3588ee7712",
+    "global_addresses": [],
+    "evidence": "evidence/p-keys.asm",
+    "assembly_corrections": [
+      "Replace absolute read-only table addresses by byte-exact C++ arrays with the original index guards; see p-keys-tables.json."
+    ],
+    "dependencies": [
+      "_ZN4CCan15HandleKeyDirectEi"
+    ]
+  },
+  {
+    "addr": "0x1bcfd0",
+    "name": "CCanTeanaOldXc::DealPKey",
+    "symbols": [
+      "_ZN14CCanTeanaOldXc8DealPKeyEhh"
+    ],
+    "source": "abi/p_keys.cpp",
+    "return": "void",
+    "types": [
+      "void*",
+      "unsigned char",
+      "unsigned char"
+    ],
+    "output": "evidence/typed-p-keys/1bcfd0.c",
+    "output_sha256": "0925912effb6fd3874a54ec3cc796e2fdc32f9b502261e35f6bddec946c1352b",
+    "assertions": "evidence/typed-p-keys/batch.assertions",
+    "assertions_sha256": "2d56e2065124b8945ec9786c3a6ccd5592ba1117f9eacfedfadd8d7d01ae5096",
+    "json_output": "evidence/typed-p-keys/batch.json",
+    "json_sha256": "da9c8912e6f59fef1b42b0e44e56ba024975c17949088804c00c8b3588ee7712",
+    "global_addresses": [],
+    "evidence": "evidence/p-keys.asm",
+    "assembly_corrections": [
+      "Replace absolute read-only table addresses by byte-exact C++ arrays with the original index guards; see p-keys-tables.json."
+    ],
+    "dependencies": [
+      "_ZN4CCan15HandleKeyDirectEi"
+    ]
+  },
+  {
+    "addr": "0x1c2494",
+    "name": "CCanVolvoRzc::DealPKey",
+    "symbols": [
+      "_ZN12CCanVolvoRzc8DealPKeyEhh"
+    ],
+    "source": "abi/p_keys.cpp",
+    "return": "void",
+    "types": [
+      "void*",
+      "unsigned char",
+      "unsigned char"
+    ],
+    "output": "evidence/typed-p-keys/1c2494.c",
+    "output_sha256": "ca64d7851535cc4f3d03e5b3af574a6d8a8b1a7e6fc6d3671c7c662eb9d271f2",
+    "assertions": "evidence/typed-p-keys/batch.assertions",
+    "assertions_sha256": "2d56e2065124b8945ec9786c3a6ccd5592ba1117f9eacfedfadd8d7d01ae5096",
+    "json_output": "evidence/typed-p-keys/batch.json",
+    "json_sha256": "da9c8912e6f59fef1b42b0e44e56ba024975c17949088804c00c8b3588ee7712",
+    "global_addresses": [],
+    "evidence": "evidence/p-keys.asm",
+    "assembly_corrections": [],
+    "dependencies": [
+      "_Z14Can_TurnToModei",
+      "_ZN4CCan10DealVolKeyEiiii",
+      "_ZN4CCan15HandleKeyDirectEi"
+    ]
+  },
+  {
+    "addr": "0x1c7e0c",
+    "name": "CCanTeanaOld5Xc::DealPKey",
+    "symbols": [
+      "_ZN15CCanTeanaOld5Xc8DealPKeyEhh"
+    ],
+    "source": "abi/p_keys.cpp",
+    "return": "void",
+    "types": [
+      "void*",
+      "unsigned char",
+      "unsigned char"
+    ],
+    "output": "evidence/typed-p-keys/1c7e0c.c",
+    "output_sha256": "b56f4a14890b0ce3a61f29bcd728bfb46a427e022a2489dc0a4e604e3fd36ba5",
+    "assertions": "evidence/typed-p-keys/batch.assertions",
+    "assertions_sha256": "2d56e2065124b8945ec9786c3a6ccd5592ba1117f9eacfedfadd8d7d01ae5096",
+    "json_output": "evidence/typed-p-keys/batch.json",
+    "json_sha256": "da9c8912e6f59fef1b42b0e44e56ba024975c17949088804c00c8b3588ee7712",
+    "global_addresses": [],
+    "evidence": "evidence/p-keys.asm",
+    "assembly_corrections": [],
+    "dependencies": [
+      "_ZN4CCan15HandleKeyDirectEi",
+      "_ZN4CCan7GotoWinEi"
+    ]
+  },
+  {
+    "addr": "0x1c8e58",
+    "name": "CCanFordXc::DealPKey",
+    "symbols": [
+      "_ZN10CCanFordXc8DealPKeyEhh"
+    ],
+    "source": "abi/p_keys.cpp",
+    "return": "void",
+    "types": [
+      "void*",
+      "unsigned char",
+      "unsigned char"
+    ],
+    "output": "evidence/typed-p-keys/1c8e58.c",
+    "output_sha256": "29ee17a646edb28e4ee047472fe44de24da85a61686e7c03ff7d4893ed3621bf",
+    "assertions": "evidence/typed-p-keys/batch.assertions",
+    "assertions_sha256": "2d56e2065124b8945ec9786c3a6ccd5592ba1117f9eacfedfadd8d7d01ae5096",
+    "json_output": "evidence/typed-p-keys/batch.json",
+    "json_sha256": "da9c8912e6f59fef1b42b0e44e56ba024975c17949088804c00c8b3588ee7712",
+    "global_addresses": [],
+    "evidence": "evidence/p-keys.asm",
+    "assembly_corrections": [
+      "Replace absolute read-only table addresses by byte-exact C++ arrays with the original index guards; see p-keys-tables.json."
+    ],
+    "dependencies": [
+      "_ZN4CCan15HandleKeyDirectEi"
+    ]
+  },
+  {
+    "addr": "0x1cac5c",
+    "name": "CCanNissanQuestOd::DealPKey",
+    "symbols": [
+      "_ZN17CCanNissanQuestOd8DealPKeyEhh"
+    ],
+    "source": "abi/p_keys.cpp",
+    "return": "unsigned int",
+    "types": [
+      "void*",
+      "unsigned char",
+      "unsigned char"
+    ],
+    "output": "evidence/typed-p-keys/1cac5c.c",
+    "output_sha256": "cac3180b3f085c2b9ae8a3bee52d06288ddb2dfd6fd88f941c319d13e79f645a",
+    "assertions": "evidence/typed-p-keys/batch.assertions",
+    "assertions_sha256": "2d56e2065124b8945ec9786c3a6ccd5592ba1117f9eacfedfadd8d7d01ae5096",
+    "json_output": "evidence/typed-p-keys/batch.json",
+    "json_sha256": "da9c8912e6f59fef1b42b0e44e56ba024975c17949088804c00c8b3588ee7712",
+    "global_addresses": [],
+    "evidence": "evidence/p-keys.asm",
+    "assembly_corrections": [],
+    "dependencies": [
+      "_ZN4CCan15HandleKeyDirectEi"
+    ]
+  },
+  {
+    "addr": "0x1cfda8",
+    "name": "CCanOpelAntaraLz::DealPKey",
+    "symbols": [
+      "_ZN16CCanOpelAntaraLz8DealPKeyEhh"
+    ],
+    "source": "abi/p_keys.cpp",
+    "return": "void",
+    "types": [
+      "void*",
+      "unsigned char",
+      "unsigned char"
+    ],
+    "output": "evidence/typed-p-keys/1cfda8.c",
+    "output_sha256": "18a751bd7215336416799748685972e8f372a8ce0d1e6daa8fc9788b3cd1e5ed",
+    "assertions": "evidence/typed-p-keys/batch.assertions",
+    "assertions_sha256": "2d56e2065124b8945ec9786c3a6ccd5592ba1117f9eacfedfadd8d7d01ae5096",
+    "json_output": "evidence/typed-p-keys/batch.json",
+    "json_sha256": "da9c8912e6f59fef1b42b0e44e56ba024975c17949088804c00c8b3588ee7712",
+    "global_addresses": [],
+    "evidence": "evidence/p-keys.asm",
+    "assembly_corrections": [],
+    "dependencies": [
+      "_ZN4CCan15HandleKeyDirectEi"
+    ]
+  },
+  {
+    "addr": "0x1d21f8",
+    "name": "CCanFreemontXc::DealPKey",
+    "symbols": [
+      "_ZN14CCanFreemontXc8DealPKeyEhh"
+    ],
+    "source": "abi/p_keys.cpp",
+    "return": "void",
+    "types": [
+      "void*",
+      "unsigned char",
+      "unsigned char"
+    ],
+    "output": "evidence/typed-p-keys/1d21f8.c",
+    "output_sha256": "1ae23ce31d4f099b9f88c4fa1861b2d112204aec1ee0d611cd3fbf131bc7c1c3",
+    "assertions": "evidence/typed-p-keys/batch.assertions",
+    "assertions_sha256": "2d56e2065124b8945ec9786c3a6ccd5592ba1117f9eacfedfadd8d7d01ae5096",
+    "json_output": "evidence/typed-p-keys/batch.json",
+    "json_sha256": "da9c8912e6f59fef1b42b0e44e56ba024975c17949088804c00c8b3588ee7712",
+    "global_addresses": [],
+    "evidence": "evidence/p-keys.asm",
+    "assembly_corrections": [
+      "Replace absolute read-only table addresses by byte-exact C++ arrays with the original index guards; see p-keys-tables.json."
+    ],
+    "dependencies": [
+      "_ZN4CCan15HandleKeyDirectEi"
+    ]
+  },
+  {
+    "addr": "0x1d574c",
+    "name": "CCanCadillacEscaladeOd::DealPKey",
+    "symbols": [
+      "_ZN22CCanCadillacEscaladeOd8DealPKeyEhh"
+    ],
+    "source": "abi/p_keys.cpp",
+    "return": "void",
+    "types": [
+      "void*",
+      "unsigned char",
+      "unsigned char"
+    ],
+    "output": "evidence/typed-p-keys/1d574c.c",
+    "output_sha256": "758f04cbef0706cde817e9da23407b4f1b6426b00e36c5bc932c446e1a4c87c6",
+    "assertions": "evidence/typed-p-keys/batch.assertions",
+    "assertions_sha256": "2d56e2065124b8945ec9786c3a6ccd5592ba1117f9eacfedfadd8d7d01ae5096",
+    "json_output": "evidence/typed-p-keys/batch.json",
+    "json_sha256": "da9c8912e6f59fef1b42b0e44e56ba024975c17949088804c00c8b3588ee7712",
+    "global_addresses": [],
+    "evidence": "evidence/p-keys.asm",
+    "assembly_corrections": [],
+    "dependencies": [
+      "_ZN4CCan10DealVolKeyEiiii",
+      "_ZN4CCan15HandleKeyDirectEi"
+    ]
+  },
+  {
+    "addr": "0x1da6d4",
+    "name": "CCanFiatDj::DealPKey",
+    "symbols": [
+      "_ZN10CCanFiatDj8DealPKeyEhh"
+    ],
+    "source": "abi/p_keys.cpp",
+    "return": "void",
+    "types": [
+      "void*",
+      "unsigned char",
+      "unsigned char"
+    ],
+    "output": "evidence/typed-p-keys/1da6d4.c",
+    "output_sha256": "d4954ee949cecb326175433c50d5c78e2b393f4ac0c16d7e2865f5dc2e9b7823",
+    "assertions": "evidence/typed-p-keys/batch.assertions",
+    "assertions_sha256": "2d56e2065124b8945ec9786c3a6ccd5592ba1117f9eacfedfadd8d7d01ae5096",
+    "json_output": "evidence/typed-p-keys/batch.json",
+    "json_sha256": "da9c8912e6f59fef1b42b0e44e56ba024975c17949088804c00c8b3588ee7712",
+    "global_addresses": [],
+    "evidence": "evidence/p-keys.asm",
+    "assembly_corrections": [
+      "Replace absolute read-only table addresses by byte-exact C++ arrays with the original index guards; see p-keys-tables.json."
+    ],
+    "dependencies": [
+      "_ZN4CCan15HandleKeyDirectEi"
+    ]
+  },
+  {
+    "addr": "0x1db15c",
+    "name": "CCanToyotaPriusLz::DealPKey",
+    "symbols": [
+      "_ZN17CCanToyotaPriusLz8DealPKeyEhh"
+    ],
+    "source": "abi/p_keys.cpp",
+    "return": "void",
+    "types": [
+      "void*",
+      "unsigned char",
+      "unsigned char"
+    ],
+    "output": "evidence/typed-p-keys/1db15c.c",
+    "output_sha256": "9c76563bda109a51cda8a4a96f8e8ce6d4803693a8fab34171da5e5e5dc2c7e4",
+    "assertions": "evidence/typed-p-keys/batch.assertions",
+    "assertions_sha256": "2d56e2065124b8945ec9786c3a6ccd5592ba1117f9eacfedfadd8d7d01ae5096",
+    "json_output": "evidence/typed-p-keys/batch.json",
+    "json_sha256": "da9c8912e6f59fef1b42b0e44e56ba024975c17949088804c00c8b3588ee7712",
+    "global_addresses": [],
+    "evidence": "evidence/p-keys.asm",
+    "assembly_corrections": [],
+    "dependencies": [
+      "_ZN4CCan15HandleKeyDirectEi",
+      "_ZN4CCan7GotoWinEi",
+      "_ZN4CCan8HandleACEv"
+    ]
+  },
+  {
+    "addr": "0x1df61c",
+    "name": "CCanFordRp3Xp::DealPKey",
+    "symbols": [
+      "_ZN13CCanFordRp3Xp8DealPKeyEhh"
+    ],
+    "source": "abi/p_keys.cpp",
+    "return": "void",
+    "types": [
+      "void*",
+      "unsigned char",
+      "unsigned char"
+    ],
+    "output": "evidence/typed-p-keys/1df61c.c",
+    "output_sha256": "6ab57ab9e0f9388294dd872f6ed65ecda39424c8595d50e96ebb967147953d48",
+    "assertions": "evidence/typed-p-keys/batch.assertions",
+    "assertions_sha256": "2d56e2065124b8945ec9786c3a6ccd5592ba1117f9eacfedfadd8d7d01ae5096",
+    "json_output": "evidence/typed-p-keys/batch.json",
+    "json_sha256": "da9c8912e6f59fef1b42b0e44e56ba024975c17949088804c00c8b3588ee7712",
+    "global_addresses": [],
+    "evidence": "evidence/p-keys.asm",
+    "assembly_corrections": [],
+    "dependencies": [
+      "_ZN4CCan15HandleKeyDirectEi",
+      "_ZN4CCan9GetBtInfoEv"
+    ]
+  },
+  {
+    "addr": "0x1e6828",
+    "name": "CCanGeelyBoyOd::DealPKey",
+    "symbols": [
+      "_ZN14CCanGeelyBoyOd8DealPKeyEhh"
+    ],
+    "source": "abi/p_keys.cpp",
+    "return": "void",
+    "types": [
+      "void*",
+      "unsigned char",
+      "unsigned char"
+    ],
+    "output": "evidence/typed-p-keys/1e6828.c",
+    "output_sha256": "d54b35e08ad5bc49e637333ec644425f622d1ea1ab2db4f0814b6d73eb7174fc",
+    "assertions": "evidence/typed-p-keys/batch.assertions",
+    "assertions_sha256": "2d56e2065124b8945ec9786c3a6ccd5592ba1117f9eacfedfadd8d7d01ae5096",
+    "json_output": "evidence/typed-p-keys/batch.json",
+    "json_sha256": "da9c8912e6f59fef1b42b0e44e56ba024975c17949088804c00c8b3588ee7712",
+    "global_addresses": [],
+    "evidence": "evidence/p-keys.asm",
+    "assembly_corrections": [],
+    "dependencies": [
+      "_Z14Can_TurnToModei",
+      "_ZN4CCan15HandleKeyDirectEi"
+    ]
+  },
+  {
+    "addr": "0x1e7b2c",
+    "name": "CCanLincolnOd::DealPKey",
+    "symbols": [
+      "_ZN13CCanLincolnOd8DealPKeyEhh"
+    ],
+    "source": "abi/p_keys.cpp",
+    "return": "void",
+    "types": [
+      "void*",
+      "unsigned char",
+      "unsigned char"
+    ],
+    "output": "evidence/typed-p-keys/1e7b2c.c",
+    "output_sha256": "c1a58e9cc80d3adba2353280ed99c4c1c2834d999c28bcc5b86f646db7cc54fd",
+    "assertions": "evidence/typed-p-keys/batch.assertions",
+    "assertions_sha256": "2d56e2065124b8945ec9786c3a6ccd5592ba1117f9eacfedfadd8d7d01ae5096",
+    "json_output": "evidence/typed-p-keys/batch.json",
+    "json_sha256": "da9c8912e6f59fef1b42b0e44e56ba024975c17949088804c00c8b3588ee7712",
+    "global_addresses": [],
+    "evidence": "evidence/p-keys.asm",
+    "assembly_corrections": [],
+    "dependencies": [
+      "_ZN4CCan15HandleKeyDirectEi",
+      "_ZN4CCan8HandleACEv"
+    ]
+  },
+  {
+    "addr": "0x1ecb64",
+    "name": "CCanFordMustangLz::DealPKey",
+    "symbols": [
+      "_ZN17CCanFordMustangLz8DealPKeyEhh"
+    ],
+    "source": "abi/p_keys.cpp",
+    "return": "void",
+    "types": [
+      "void*",
+      "unsigned char",
+      "unsigned char"
+    ],
+    "output": "evidence/typed-p-keys/1ecb64.c",
+    "output_sha256": "eacf8582ffeb0a0e6a43ecd08bd7921c1a932279d223681b0e286e7876440aa6",
+    "assertions": "evidence/typed-p-keys/batch.assertions",
+    "assertions_sha256": "2d56e2065124b8945ec9786c3a6ccd5592ba1117f9eacfedfadd8d7d01ae5096",
+    "json_output": "evidence/typed-p-keys/batch.json",
+    "json_sha256": "da9c8912e6f59fef1b42b0e44e56ba024975c17949088804c00c8b3588ee7712",
+    "global_addresses": [],
+    "evidence": "evidence/p-keys.asm",
+    "assembly_corrections": [],
+    "dependencies": [
+      "_Z13Can_GetUIModev",
+      "_ZN17CCanFordMustangLz7SendCmdEh",
+      "_ZN4CCan15HandleKeyDirectEi",
+      "_ZN4CCan9GetBtInfoEv"
+    ]
+  },
+  {
+    "addr": "0x1ee8d8",
+    "name": "CCanBaicYxX5Ts::DealPKey",
+    "symbols": [
+      "_ZN14CCanBaicYxX5Ts8DealPKeyEhh"
+    ],
+    "source": "abi/p_keys.cpp",
+    "return": "void",
+    "types": [
+      "void*",
+      "unsigned char",
+      "unsigned char"
+    ],
+    "output": "evidence/typed-p-keys/1ee8d8.c",
+    "output_sha256": "a7dde18ce10c44958131732f2efaed98b3f5cbada16d42785f6dc5f1b88096db",
+    "assertions": "evidence/typed-p-keys/batch.assertions",
+    "assertions_sha256": "2d56e2065124b8945ec9786c3a6ccd5592ba1117f9eacfedfadd8d7d01ae5096",
+    "json_output": "evidence/typed-p-keys/batch.json",
+    "json_sha256": "da9c8912e6f59fef1b42b0e44e56ba024975c17949088804c00c8b3588ee7712",
+    "global_addresses": [],
+    "evidence": "evidence/p-keys.asm",
+    "assembly_corrections": [],
+    "dependencies": [
+      "_ZN4CCan11CurrenPowerEv",
+      "_ZN4CCan15HandleKeyDirectEi"
+    ]
+  },
+  {
+    "addr": "0x1fd414",
+    "name": "CCanFotonOd::DealPKey",
+    "symbols": [
+      "_ZN11CCanFotonOd8DealPKeyEhh"
+    ],
+    "source": "abi/p_keys.cpp",
+    "return": "void",
+    "types": [
+      "void*",
+      "unsigned char",
+      "unsigned char"
+    ],
+    "output": "evidence/typed-p-keys/1fd414.c",
+    "output_sha256": "1d671fa05f770b81d19757b171fac1e14f7673bfb263c0ffc246726ed6fd15c6",
+    "assertions": "evidence/typed-p-keys/batch.assertions",
+    "assertions_sha256": "2d56e2065124b8945ec9786c3a6ccd5592ba1117f9eacfedfadd8d7d01ae5096",
+    "json_output": "evidence/typed-p-keys/batch.json",
+    "json_sha256": "da9c8912e6f59fef1b42b0e44e56ba024975c17949088804c00c8b3588ee7712",
+    "global_addresses": [],
+    "evidence": "evidence/p-keys.asm",
+    "assembly_corrections": [],
+    "dependencies": [
+      "_ZN4CCan10DealVolKeyEiiii",
+      "_ZN4CCan15HandleKeyDirectEi"
+    ]
+  }
+]

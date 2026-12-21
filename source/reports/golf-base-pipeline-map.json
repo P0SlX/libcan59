@@ -1,0 +1,323 @@
+[
+  {
+    "decoder": "0x11bbb4",
+    "getter": "TeramontGetRearAir",
+    "selectors": []
+  },
+  {
+    "decoder": "0x11bd22",
+    "getter": "GolfGetNlhs",
+    "selectors": [
+      0,
+      16,
+      17
+    ]
+  },
+  {
+    "decoder": "0x11bf74",
+    "getter": "GolfGetRadarVol",
+    "selectors": []
+  },
+  {
+    "decoder": "0x11bfae",
+    "getter": "GolfGetTime",
+    "selectors": []
+  },
+  {
+    "decoder": "0x11c0a8",
+    "getter": "GolfGetLang",
+    "selectors": [
+      0
+    ]
+  },
+  {
+    "decoder": "0x11c0a8",
+    "getter": "GolfGetEscSys",
+    "selectors": [
+      16
+    ]
+  },
+  {
+    "decoder": "0x11c0a8",
+    "getter": "GolfGetTyres",
+    "selectors": [
+      32
+    ]
+  },
+  {
+    "decoder": "0x11c0a8",
+    "getter": "GolfGetDriverAss",
+    "selectors": [
+      48,
+      49
+    ]
+  },
+  {
+    "decoder": "0x11c0a8",
+    "getter": "GolfGetParkMan",
+    "selectors": [
+      64
+    ]
+  },
+  {
+    "decoder": "0x11c0a8",
+    "getter": "GolfGetLight",
+    "selectors": [
+      80,
+      81
+    ]
+  },
+  {
+    "decoder": "0x11c0a8",
+    "getter": "GolfGetMirrorWiper",
+    "selectors": [
+      96
+    ]
+  },
+  {
+    "decoder": "0x11c0a8",
+    "getter": "GolfGetOpenClose",
+    "selectors": [
+      112
+    ]
+  },
+  {
+    "decoder": "0x11c0a8",
+    "getter": "GolfGetMFD",
+    "selectors": [
+      128
+    ]
+  },
+  {
+    "decoder": "0x11c0a8",
+    "getter": "GolfGetUnits",
+    "selectors": [
+      144
+    ]
+  },
+  {
+    "decoder": "0x11c0a8",
+    "getter": "GolfGetSeatDriveProfile",
+    "selectors": [
+      160
+    ]
+  },
+  {
+    "decoder": "0x11c0a8",
+    "getter": "GolfGetEleSet",
+    "selectors": [
+      192
+    ]
+  },
+  {
+    "decoder": "0x11c0a8",
+    "getter": "GolfGetIndividualData",
+    "selectors": [
+      178
+    ]
+  },
+  {
+    "decoder": "0x11c0a8",
+    "getter": "GolfGetMeterSet",
+    "selectors": [
+      193
+    ]
+  },
+  {
+    "decoder": "0x11c0a8",
+    "getter": "GolfGetOtherSet",
+    "selectors": [
+      16
+    ]
+  },
+  {
+    "decoder": "0x11c0a8",
+    "getter": "MagotenGetBackgroundlight2",
+    "selectors": [
+      83
+    ]
+  },
+  {
+    "decoder": "0x11c702",
+    "getter": "GolfGetAdtEsc",
+    "selectors": [
+      16
+    ]
+  },
+  {
+    "decoder": "0x11c702",
+    "getter": "GolfGetAdtTyres",
+    "selectors": [
+      32
+    ]
+  },
+  {
+    "decoder": "0x11c702",
+    "getter": "GolfGetAdtDriverAssist",
+    "selectors": [
+      48,
+      49
+    ]
+  },
+  {
+    "decoder": "0x11c702",
+    "getter": "GolfGetAdtPM",
+    "selectors": [
+      64
+    ]
+  },
+  {
+    "decoder": "0x11c702",
+    "getter": "GolfGetAdtLight",
+    "selectors": [
+      80,
+      81
+    ]
+  },
+  {
+    "decoder": "0x11c702",
+    "getter": "GolfGetAdtMW",
+    "selectors": [
+      96
+    ]
+  },
+  {
+    "decoder": "0x11c702",
+    "getter": "GolfGetAdtOC",
+    "selectors": [
+      112
+    ]
+  },
+  {
+    "decoder": "0x11c702",
+    "getter": "GolfGetAdtMFD",
+    "selectors": [
+      128
+    ]
+  },
+  {
+    "decoder": "0x11c702",
+    "getter": "GolfGetAdtUntis",
+    "selectors": [
+      144
+    ]
+  },
+  {
+    "decoder": "0x11c702",
+    "getter": "GolfGetAdtChair",
+    "selectors": [
+      176
+    ]
+  },
+  {
+    "decoder": "0x11c702",
+    "getter": "GolfGetIndividualAdt",
+    "selectors": [
+      177
+    ]
+  },
+  {
+    "decoder": "0x11c9fa",
+    "getter": "GolfGetDrivingRange",
+    "selectors": [
+      16
+    ]
+  },
+  {
+    "decoder": "0x11c9fa",
+    "getter": "GolfGetDrivingSinSatrt",
+    "selectors": [
+      32,
+      48,
+      64,
+      80
+    ]
+  },
+  {
+    "decoder": "0x11c9fa",
+    "getter": "GolfGetDrivingSinRefu",
+    "selectors": [
+      33,
+      49,
+      65,
+      81
+    ]
+  },
+  {
+    "decoder": "0x11c9fa",
+    "getter": "GolfGetDrivingLongTerm",
+    "selectors": [
+      34,
+      50,
+      66,
+      82
+    ]
+  },
+  {
+    "decoder": "0x11c9fa",
+    "getter": "GolfGetDrivingConvConsumers",
+    "selectors": [
+      96
+    ]
+  },
+  {
+    "decoder": "0x11c9fa",
+    "getter": "GolfGetElefRangeData",
+    "selectors": [
+      17,
+      18
+    ]
+  },
+  {
+    "decoder": "0x11c9fa",
+    "getter": "GolfGetAveEleConData",
+    "selectors": [
+      112,
+      113,
+      114
+    ]
+  },
+  {
+    "decoder": "0x11c9fa",
+    "getter": "GolfGetOilInfo",
+    "selectors": [
+      128
+    ]
+  },
+  {
+    "decoder": "0x11cc10",
+    "getter": "GolfGetCarTip",
+    "selectors": []
+  },
+  {
+    "decoder": "0x11cc68",
+    "getter": "GolfGetReports",
+    "selectors": []
+  },
+  {
+    "decoder": "0x11ccbc",
+    "getter": "GolfGetConvConsumersInfo",
+    "selectors": []
+  },
+  {
+    "decoder": "0x11ccfe",
+    "getter": "GolfGetService",
+    "selectors": [
+      0,
+      16,
+      17,
+      32,
+      33
+    ]
+  },
+  {
+    "decoder": "0x11d30a",
+    "getter": "GolfRzcGetEleManageInfo",
+    "selectors": [
+      0,
+      1,
+      2,
+      3
+    ]
+  }
+]

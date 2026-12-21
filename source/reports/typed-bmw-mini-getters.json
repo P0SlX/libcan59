@@ -1,0 +1,114 @@
+[
+  {
+    "index": "319",
+    "table_vma": "0x253ef8",
+    "name": "MiniGetCarEngineOil",
+    "signature": "(Lcom/lgb/canmodule/CanDataInfo$MiniEngineOil;)V",
+    "pointer": "0xddcc5",
+    "addr": "0xddcc4",
+    "thumb": "True",
+    "symbols": "MiniGetCarEngineOil",
+    "return": "void",
+    "arguments": [
+      {
+        "type": "void*",
+        "jni_type": "jobject",
+        "name": "arg0",
+        "signature": "Lcom/lgb/canmodule/CanDataInfo$MiniEngineOil;"
+      }
+    ],
+    "source": "abi/bmw_mini_getters.cpp",
+    "returncode": 0,
+    "error": null,
+    "output": "evidence/typed-bmw-mini-getters/ddcc4.c",
+    "assertions": "evidence/typed-bmw-mini-getters/batch.assertions",
+    "assertions_sha256": "713df4e002976bc9100bbbe113276c63bb34930ebdcafab86754d8a615e9c2e0",
+    "output_sha256": "ece7f631cc1ddceb4ec988e1869e99b3323d1a1b415bc5a9e53bfeace9694e63",
+    "json_output": "evidence/typed-bmw-mini-getters/batch.json",
+    "json_sha256": "66e8e69baf12ef421ef938740e3abf40de258190946745f4720fc8a32c59caeb"
+  },
+  {
+    "index": "320",
+    "table_vma": "0x253f04",
+    "name": "MiniGetCarService",
+    "signature": "(Lcom/lgb/canmodule/CanDataInfo$MiniService;)V",
+    "pointer": "0xddd59",
+    "addr": "0xddd58",
+    "thumb": "True",
+    "symbols": "MiniGetCarService",
+    "return": "void",
+    "arguments": [
+      {
+        "type": "void*",
+        "jni_type": "jobject",
+        "name": "arg0",
+        "signature": "Lcom/lgb/canmodule/CanDataInfo$MiniService;"
+      }
+    ],
+    "source": "abi/bmw_mini_getters.cpp",
+    "returncode": 0,
+    "error": null,
+    "output": "evidence/typed-bmw-mini-getters/ddd58.c",
+    "assertions": "evidence/typed-bmw-mini-getters/batch.assertions",
+    "assertions_sha256": "713df4e002976bc9100bbbe113276c63bb34930ebdcafab86754d8a615e9c2e0",
+    "output_sha256": "81101f5c0addf5cdf948fd43560a05145817598c1bb7a0a44a26e51fd8fe809f",
+    "json_output": "evidence/typed-bmw-mini-getters/batch.json",
+    "json_sha256": "66e8e69baf12ef421ef938740e3abf40de258190946745f4720fc8a32c59caeb"
+  },
+  {
+    "index": "321",
+    "table_vma": "0x253f10",
+    "name": "MiniGetCarCheck",
+    "signature": "(Lcom/lgb/canmodule/CanDataInfo$MiniCheck;)V",
+    "pointer": "0xdde85",
+    "addr": "0xdde84",
+    "thumb": "True",
+    "symbols": "MiniGetCarCheck",
+    "return": "void",
+    "arguments": [
+      {
+        "type": "void*",
+        "jni_type": "jobject",
+        "name": "arg0",
+        "signature": "Lcom/lgb/canmodule/CanDataInfo$MiniCheck;"
+      }
+    ],
+    "source": "abi/bmw_mini_getters.cpp",
+    "returncode": 0,
+    "error": null,
+    "output": "evidence/typed-bmw-mini-getters/dde84.c",
+    "assertions": "evidence/typed-bmw-mini-getters/batch.assertions",
+    "assertions_sha256": "713df4e002976bc9100bbbe113276c63bb34930ebdcafab86754d8a615e9c2e0",
+    "output_sha256": "8fae8a8e80f8c887438e0669e22277a9b76c50fde9a1bad023d35dbe138a140d",
+    "json_output": "evidence/typed-bmw-mini-getters/batch.json",
+    "json_sha256": "66e8e69baf12ef421ef938740e3abf40de258190946745f4720fc8a32c59caeb"
+  },
+  {
+    "index": "324",
+    "table_vma": "0x253f34",
+    "name": "MiniGetCarTime",
+    "signature": "(Lcom/lgb/canmodule/CanDataInfo$MiniTime;)V",
+    "pointer": "0xde189",
+    "addr": "0xde188",
+    "thumb": "True",
+    "symbols": "MiniGetCarTime",
+    "return": "void",
+    "arguments": [
+      {
+        "type": "void*",
+        "jni_type": "jobject",
+        "name": "arg0",
+        "signature": "Lcom/lgb/canmodule/CanDataInfo$MiniTime;"
+      }
+    ],
+    "source": "abi/bmw_mini_getters.cpp",
+    "returncode": 0,
+    "error": null,
+    "output": "evidence/typed-bmw-mini-getters/de188.c",
+    "assertions": "evidence/typed-bmw-mini-getters/batch.assertions",
+    "assertions_sha256": "713df4e002976bc9100bbbe113276c63bb34930ebdcafab86754d8a615e9c2e0",
+    "output_sha256": "e60da54684b1aa413f4f0b2a486d66f01e33603ca417e72d314b0ffd0d9b3ee9",
+    "json_output": "evidence/typed-bmw-mini-getters/batch.json",
+    "json_sha256": "66e8e69baf12ef421ef938740e3abf40de258190946745f4720fc8a32c59caeb"
+  }
+]

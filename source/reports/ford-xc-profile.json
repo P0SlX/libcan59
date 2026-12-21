@@ -1,0 +1,161 @@
+[
+  {
+    "addr": "0x1c911a",
+    "name": "CCanFordXc::DealRadioMen",
+    "symbols": [
+      "_ZN10CCanFordXc12DealRadioMenEPh"
+    ],
+    "dependencies": {},
+    "types": [
+      "void*",
+      "unsigned char*"
+    ],
+    "return": "void",
+    "source": "abi/ford_xc_profile.cpp",
+    "output": "evidence/typed-ford-xc-profile/1c911a.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-ford-xc-profile/batch.assertions",
+    "assertions_sha256": "98aa0963b81a4a0b588190e4706e8857745486b4b11fdc79e4014a80f1be9aad",
+    "output_sha256": "94a949c0142b54bac7ab92d6ce1839db07e2e4eea876b858b98b4410e188d863",
+    "json_output": "evidence/typed-ford-xc-profile/batch.json",
+    "json_sha256": "368c747d22d13c4603b40f6108564ca8142ba1436fcbf7ab6a38c23e6a44dd6b",
+    "evidence": "evidence/ford-xc-profile.asm",
+    "assembly_corrections": [
+      "Three independent 32-bit shared UI snapshots at 0x25c000/4/8 are exposed through fordXcUiState. Snapshot writes precede callbacks; DealModeInfo reloads object source mode and signed radio band after callbacks.",
+      "Preserve original input reload order for bounded overlapping packet/state storage."
+    ]
+  },
+  {
+    "addr": "0x1c9320",
+    "name": "CCanFordXc::DealChairInfo",
+    "symbols": [
+      "_ZN10CCanFordXc13DealChairInfoEPh"
+    ],
+    "dependencies": {
+      "_ZN4CCan7GotoWinEi": {
+        "addr": "0xc48d0",
+        "name": "CCan::GotoWin(int)",
+        "symbol": "_ZN4CCan7GotoWinEi",
+        "types": [
+          "void*",
+          "int"
+        ],
+        "return": "unsigned int",
+        "member": true,
+        "inferred_kuna_return": "unsigned int"
+      }
+    },
+    "types": [
+      "void*",
+      "unsigned char*"
+    ],
+    "return": "void",
+    "source": "abi/ford_xc_profile.cpp",
+    "output": "evidence/typed-ford-xc-profile/1c9320.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-ford-xc-profile/batch.assertions",
+    "assertions_sha256": "98aa0963b81a4a0b588190e4706e8857745486b4b11fdc79e4014a80f1be9aad",
+    "output_sha256": "9118a21d2334cfe03451f8a357143e9e8a1f6ab8a54550d50ad0f926e92de79d",
+    "json_output": "evidence/typed-ford-xc-profile/batch.json",
+    "json_sha256": "368c747d22d13c4603b40f6108564ca8142ba1436fcbf7ab6a38c23e6a44dd6b",
+    "evidence": "evidence/ford-xc-profile.asm",
+    "assembly_corrections": [
+      "Three independent 32-bit shared UI snapshots at 0x25c000/4/8 are exposed through fordXcUiState. Snapshot writes precede callbacks; DealModeInfo reloads object source mode and signed radio band after callbacks.",
+      "Preserve original input reload order for bounded overlapping packet/state storage."
+    ]
+  },
+  {
+    "addr": "0x1c93a8",
+    "name": "CCanFordXc::DealActivePark",
+    "symbols": [
+      "_ZN10CCanFordXc14DealActiveParkEPh"
+    ],
+    "dependencies": {
+      "_ZN4CCan7GotoWinEi": {
+        "addr": "0xc48d0",
+        "name": "CCan::GotoWin(int)",
+        "symbol": "_ZN4CCan7GotoWinEi",
+        "types": [
+          "void*",
+          "int"
+        ],
+        "return": "unsigned int",
+        "member": true,
+        "inferred_kuna_return": "unsigned int"
+      }
+    },
+    "types": [
+      "void*",
+      "unsigned char*"
+    ],
+    "return": "void",
+    "source": "abi/ford_xc_profile.cpp",
+    "output": "evidence/typed-ford-xc-profile/1c93a8.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-ford-xc-profile/batch.assertions",
+    "assertions_sha256": "98aa0963b81a4a0b588190e4706e8857745486b4b11fdc79e4014a80f1be9aad",
+    "output_sha256": "1809188d7f28b92909ddccc083f7d312c3fb778b051efb9bd6ea85245c017166",
+    "json_output": "evidence/typed-ford-xc-profile/batch.json",
+    "json_sha256": "368c747d22d13c4603b40f6108564ca8142ba1436fcbf7ab6a38c23e6a44dd6b",
+    "evidence": "evidence/ford-xc-profile.asm",
+    "assembly_corrections": [
+      "Three independent 32-bit shared UI snapshots at 0x25c000/4/8 are exposed through fordXcUiState. Snapshot writes precede callbacks; DealModeInfo reloads object source mode and signed radio band after callbacks.",
+      "Preserve original input reload order for bounded overlapping packet/state storage."
+    ]
+  },
+  {
+    "addr": "0x1c93d4",
+    "name": "CCanFordXc::DealModeInfo",
+    "symbols": [
+      "_ZN10CCanFordXc12DealModeInfoEPh"
+    ],
+    "dependencies": {
+      "_Z7SetCanshh": {
+        "addr": "0xc83e8",
+        "name": "SetCans(unsigned char, unsigned char)",
+        "symbol": "_Z7SetCanshh",
+        "types": [
+          "unsigned char",
+          "unsigned char"
+        ],
+        "return": "void",
+        "member": false,
+        "inferred_kuna_return": "void"
+      },
+      "_ZN4CCan7GotoWinEi": {
+        "addr": "0xc48d0",
+        "name": "CCan::GotoWin(int)",
+        "symbol": "_ZN4CCan7GotoWinEi",
+        "types": [
+          "void*",
+          "int"
+        ],
+        "return": "unsigned int",
+        "member": true,
+        "inferred_kuna_return": "unsigned int"
+      }
+    },
+    "types": [
+      "void*",
+      "unsigned char*"
+    ],
+    "return": "void",
+    "source": "abi/ford_xc_profile.cpp",
+    "output": "evidence/typed-ford-xc-profile/1c93d4.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-ford-xc-profile/batch.assertions",
+    "assertions_sha256": "98aa0963b81a4a0b588190e4706e8857745486b4b11fdc79e4014a80f1be9aad",
+    "output_sha256": "7ed7c2146701c88afcfa414cfbf7a02082aab0c47cc7fe5df63469cbf53675aa",
+    "json_output": "evidence/typed-ford-xc-profile/batch.json",
+    "json_sha256": "368c747d22d13c4603b40f6108564ca8142ba1436fcbf7ab6a38c23e6a44dd6b",
+    "evidence": "evidence/ford-xc-profile.asm",
+    "assembly_corrections": [
+      "Three independent 32-bit shared UI snapshots at 0x25c000/4/8 are exposed through fordXcUiState. Snapshot writes precede callbacks; DealModeInfo reloads object source mode and signed radio band after callbacks.",
+      "Preserve original input reload order for bounded overlapping packet/state storage."
+    ]
+  }
+]

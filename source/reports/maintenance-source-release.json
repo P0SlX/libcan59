@@ -1,0 +1,188 @@
+{
+  "schema_version": 1,
+  "status": "pass",
+  "scope": "Verification of the extracted source distribution, independent of proprietary binaries and research fixtures.",
+  "verified_at_utc": "2026-10-04T13:33:40.015238+00:00",
+  "archive": "dist/libcan59-0.1.0.tar.gz",
+  "archive_path_base": "repository root",
+  "archive_sha256": "564ed4859ce8794af909fdcf18ee0c3815bc9b4f6deac7c25ee812142334b562",
+  "archive_bytes": 1459012,
+  "source_date_epoch": 0,
+  "source_files": 390,
+  "archive_file_entries": 391,
+  "manifest": "libcan59-0.1.0/SHA256SUMS",
+  "manifest_sha256": "0c66341412581c38cb5e249d745c62cd7d65e359dc47487c587a888bb930b6fd",
+  "integrity": {
+    "manifest_hashes_match": true,
+    "manifest_covers_archive_files": true,
+    "archive_matches_current_inputs": true,
+    "metadata_normalized": true,
+    "forbidden_artifacts": [],
+    "documents_checked": 10,
+    "local_links_checked": 171,
+    "broken_links": [],
+    "archive_matches_current_inputs_after_tests": true
+  },
+  "packaging": {
+    "argv": [
+      "python3",
+      "source/tools/package_source.py"
+    ],
+    "environment": {
+      "SOURCE_DATE_EPOCH": "0"
+    },
+    "returncode": 0
+  },
+  "environment": {
+    "python": "3.14.5",
+    "cmake": "cmake version 3.31.11",
+    "ndk_version": "27.1.12297006",
+    "android_abi": "armeabi-v7a",
+    "android_api": 21,
+    "format_major": 18,
+    "CAN59_HW_LIBRARY": ""
+  },
+  "checks": [
+    {
+      "check": "host_jni",
+      "cwd": "/tmp/can59-release-final-n2wveyx0/libcan59-0.1.0",
+      "commands": [
+        {
+          "argv": [
+            "cmake",
+            "-S",
+            "source",
+            "-B",
+            "build-host-jni",
+            "-DCMAKE_BUILD_TYPE=Release",
+            "-DCAN59_BUILD_JNI=ON",
+            "-DCAN59_WARNINGS_AS_ERRORS=ON"
+          ],
+          "returncode": 0,
+          "seconds": 0.367,
+          "output_sha256": "28003d6d18a0384f288df476250263b8d78fdb36d2173fe5c2b71cf11bf2c4ae"
+        },
+        {
+          "argv": [
+            "cmake",
+            "--build",
+            "build-host-jni",
+            "--parallel",
+            "2"
+          ],
+          "returncode": 0,
+          "seconds": 4.139,
+          "output_sha256": "2047a183b12601c27f55a8b79c41f6e95fde03b347d2f976752ebbcc394167d6"
+        },
+        {
+          "argv": [
+            "ctest",
+            "--test-dir",
+            "build-host-jni",
+            "--output-on-failure"
+          ],
+          "returncode": 0,
+          "seconds": 0.706,
+          "output_sha256": "6366910c557cb3713ff556b1e6bb50ae8a89ea4603c68a331bdaa3ca532e31a4"
+        }
+      ],
+      "status": "pass",
+      "ctest": {
+        "passed": 4,
+        "failed": 0
+      }
+    },
+    {
+      "check": "arm_archives",
+      "cwd": "/tmp/can59-release-final-n2wveyx0/libcan59-0.1.0/source",
+      "commands": [
+        {
+          "argv": [
+            "cmake",
+            "--preset",
+            "android-arm32-archives"
+          ],
+          "returncode": 0,
+          "seconds": 0.313,
+          "output_sha256": "a28a0e2f5718a876b9f324a714bc74a54d95a0e17241f02e54cef4a7e926f8c0"
+        },
+        {
+          "argv": [
+            "cmake",
+            "--build",
+            "--preset",
+            "android-arm32-archives",
+            "--parallel",
+            "2"
+          ],
+          "returncode": 0,
+          "seconds": 14.326,
+          "output_sha256": "75849f27d0fd1207c0e84e54b76e6c21603f0695e182cf3fe4dd0ca90923a438"
+        }
+      ],
+      "status": "pass",
+      "build_steps": 338,
+      "hardware_library_used": false
+    },
+    {
+      "check": "format",
+      "cwd": "/tmp/can59-release-final-n2wveyx0/libcan59-0.1.0",
+      "commands": [
+        {
+          "argv": [
+            "/usr/bin/python3",
+            "source/tools/check_format.py",
+            "--clang-format",
+            "/home/fsavoure/Android/Sdk/ndk/27.1.12297006/toolchains/llvm/prebuilt/linux-x86_64/bin/clang-format"
+          ],
+          "returncode": 0,
+          "seconds": 7.264,
+          "output_sha256": "3f99533b8421a7617ca4030bf337773ee0cdd46a5e4047f9cf0321ec3be89651"
+        }
+      ],
+      "status": "pass",
+      "output": "Android (12285214, +pgo, +bolt, +lto, +mlgo, based on r522817b) clang-format version 18.0.2 (https://android.googlesource.com/toolchain/llvm-project d8003a456d14a3deb8054cdaa529ffbf02d9b262)\nChecking 364 C++ files.\nC++ formatting is consistent."
+    },
+    {
+      "check": "reproducibility",
+      "cwd": "/tmp/can59-release-final-n2wveyx0/libcan59-0.1.0",
+      "commands": [
+        {
+          "argv": [
+            "/usr/bin/python3",
+            "source/tools/package_source.py",
+            "--output",
+            "/tmp/can59-release-final-n2wveyx0/repeat-1.tar.gz"
+          ],
+          "returncode": 0,
+          "seconds": 0.321,
+          "output_sha256": "02e728a9a819d1e49f94b7c89ed6eb2cef4c78349ec0ad123aba94e4d8e48bf2"
+        },
+        {
+          "argv": [
+            "/usr/bin/python3",
+            "source/tools/package_source.py",
+            "--output",
+            "/tmp/can59-release-final-n2wveyx0/repeat-2.tar.gz"
+          ],
+          "returncode": 0,
+          "seconds": 0.319,
+          "output_sha256": "1080992ead2ec6f13cd61dd343b6d15ec452784ac6c48719b9030ac3c565cee3"
+        }
+      ],
+      "status": "pass",
+      "sha256": [
+        "564ed4859ce8794af909fdcf18ee0c3815bc9b4f6deac7c25ee812142334b562",
+        "564ed4859ce8794af909fdcf18ee0c3815bc9b4f6deac7c25ee812142334b562"
+      ],
+      "matches_release": true
+    }
+  ],
+  "limitations": [
+    "This audit does not run the differential suite; that suite requires separately supplied reference binaries and research fixtures.",
+    "The ARM32 archive build does not link the complete shared library; that requires the external hardware dependency.",
+    "JNI checks use test doubles; target-device loading and actual hardware/JVM integration remain unverified.",
+    "Historical Git content is not part of this source archive.",
+    "Byte-for-byte archive reproducibility was verified with identical source contents, SOURCE_DATE_EPOCH, and the same Python/zlib toolchain."
+  ]
+}

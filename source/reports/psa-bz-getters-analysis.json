@@ -1,0 +1,89 @@
+{
+  "functions": 19,
+  "jni_registration_verified": 19,
+  "complete_registered_families": {
+    "PSAGet": 13,
+    "BZGet": 7
+  },
+  "shared_cache_slots": [
+    "0x25aeb0",
+    "0x25af04",
+    "0x25afe0",
+    "0x25b02c",
+    "0x25b1c8"
+  ],
+  "argument_shapes": {
+    "jobject,jobject,jobject,jobject,jobject": 2,
+    "jobject": 15,
+    "jint,jobject": 1,
+    "jint,jint,jobject": 1
+  },
+  "jni_helper_call_sites": {
+    "InitDataClass": 25,
+    "SetIntField": 156,
+    "SetIntArrayField": 16,
+    "SetByteArrayField": 1
+  },
+  "reconstruction_notes": [
+    "The remaining 19 PSAGet/BZGet JNI readers complement the previously reconstructed PSAGetWarn. Five-object PSAGetPage and BZGetPage preserve the exact ARM32 stacked destination arguments.",
+    "PSAGetPage chooses among four native caches and profile-dependent offsets; all five cache identities across this module share the existing nativeCache registry.",
+    "PSAGetFunc copies 80 integers and PSAGetCheck copies 200. Full arrays and source offsets, including mutation between callbacks, are compared.",
+    "BZ log selector 0x85 uses 168 records starting at 0xf78, selector 0x86 uses 9 at 0x4694, and selector 0x87 uses 177 at 0x4ac2. Every record has an 82-byte stride with two flag bytes and an 80-byte text field.",
+    "These table sizes and record layouts are independently corroborated by original CCanBZ::DealWarnInfo, DealFuncInfo and DealCheckInfo, not just inferred from the getters.",
+    "BZGetLogInfo caches four byte values and clears its update byte before calling InitDataClass; it emits the saved values regardless of InitDataClass return. Its source explicitly marks unsupported selectors outside the original initialized domain instead of inventing field values.",
+    "BZGetLogData returns zero for an empty text record, otherwise emits both flags and strlen bytes with Java capacity 80, clears Update, and returns one. Existing branch logic is retained.",
+    "BZGetAdt is an original no-op, confirmed by assembly; its source intentionally returns without reading the cache or invoking JNI.",
+    "The offline fixture checks whole banks, exact ordered JNI field/array calls, destinations, return values, shared cache changes and three repeated calls. No Android VM or vehicle hardware is used; evidence does not prove universal equivalence."
+  ],
+  "domain_preconditions": [
+    {
+      "functions": [
+        "BZGetLogInfo",
+        "BZGetLogData"
+      ],
+      "selectors": [
+        "0x85",
+        "0x86",
+        "0x87"
+      ],
+      "data_indices": [
+        "0..167",
+        "0..8",
+        "0..176"
+      ],
+      "text": "NUL-terminated within 80 bytes; lengths 0..79 are tested. Unsupported selectors/indices are outside the original defined call domain; no new error return is introduced. Native callback mutation preserves the selected string terminator; array callbacks can mutate copied characters."
+    }
+  ],
+  "validation_design": {
+    "trials_per_function": 16384,
+    "repeats": 3,
+    "native_bank_bytes": 36864,
+    "banks_per_cache": 2,
+    "maximum_cache_presence_combinations": 16,
+    "init_results": [
+      0,
+      1,
+      -1,
+      2
+    ],
+    "word_patterns": 32,
+    "populated_cache_log_indices_covered": [
+      168,
+      9,
+      177
+    ],
+    "log_indices_with_nonempty_text_covered": [
+      168,
+      9,
+      177
+    ]
+  },
+  "evidence": [
+    "reports/typed-psa-bz-getters.json",
+    "reports/psa-bz-getters.json",
+    "../reverse-engineering/evidence/psa-bz-getters.asm",
+    "../reverse-engineering/inventory/jni-methods.tsv",
+    "../reverse-engineering/kuna/libcan59.so.c"
+  ],
+  "differential_report": "reports/arm-psa-bz-getters-differential.json"
+}

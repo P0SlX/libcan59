@@ -1,0 +1,327 @@
+[
+  {
+    "addr": "0xc88b4",
+    "name": "Can_GetUiVer",
+    "size": 72,
+    "c_offset": 3059288,
+    "c_len": 479,
+    "contracts": [
+      "Can_GetUiVer(CanUiVer&)"
+    ],
+    "symbols": [
+      "_Z12Can_GetUiVerR8CanUiVer"
+    ]
+  },
+  {
+    "addr": "0xc8b38",
+    "name": "Can_GetFad",
+    "size": 12,
+    "c_offset": 3063975,
+    "c_len": 349,
+    "contracts": [
+      "Can_GetFad()"
+    ],
+    "symbols": [
+      "_Z10Can_GetFadv"
+    ]
+  },
+  {
+    "addr": "0xc8b44",
+    "name": "Can_GetBal",
+    "size": 12,
+    "c_offset": 3064324,
+    "c_len": 349,
+    "contracts": [
+      "Can_GetBal()"
+    ],
+    "symbols": [
+      "_Z10Can_GetBalv"
+    ]
+  },
+  {
+    "addr": "0xc8b50",
+    "name": "Can_GetTre",
+    "size": 12,
+    "c_offset": 3064673,
+    "c_len": 349,
+    "contracts": [
+      "Can_GetTre()"
+    ],
+    "symbols": [
+      "_Z10Can_GetTrev"
+    ]
+  },
+  {
+    "addr": "0xc8b5c",
+    "name": "Can_GetMid",
+    "size": 12,
+    "c_offset": 3065022,
+    "c_len": 349,
+    "contracts": [
+      "Can_GetMid()"
+    ],
+    "symbols": [
+      "_Z10Can_GetMidv"
+    ]
+  },
+  {
+    "addr": "0xc8b68",
+    "name": "Can_GetBass",
+    "size": 12,
+    "c_offset": 3065371,
+    "c_len": 353,
+    "contracts": [
+      "Can_GetBass()"
+    ],
+    "symbols": [
+      "_Z11Can_GetBassv"
+    ]
+  },
+  {
+    "addr": "0xc8b74",
+    "name": "Can_DisableBalFad",
+    "size": 24,
+    "c_offset": 3065724,
+    "c_len": 450,
+    "contracts": [
+      "Can_DisableBalFad(unsigned char)"
+    ],
+    "symbols": [
+      "_Z17Can_DisableBalFadh"
+    ]
+  },
+  {
+    "addr": "0xc8b8c",
+    "name": "Can_DisableTreBass",
+    "size": 24,
+    "c_offset": 3066174,
+    "c_len": 454,
+    "contracts": [
+      "Can_DisableTreBass(unsigned char)"
+    ],
+    "symbols": [
+      "_Z18Can_DisableTreBassh"
+    ]
+  },
+  {
+    "addr": "0xc8ba4",
+    "name": "Can_ExdPopMuteClr",
+    "size": 12,
+    "c_offset": 3066628,
+    "c_len": 377,
+    "contracts": [
+      "Can_ExdPopMuteClr()"
+    ],
+    "symbols": [
+      "_Z17Can_ExdPopMuteClrv"
+    ]
+  },
+  {
+    "addr": "0xc8bb0",
+    "name": "Can_ExdPopMuteSet",
+    "size": 12,
+    "c_offset": 3067005,
+    "c_len": 377,
+    "contracts": [
+      "Can_ExdPopMuteSet()"
+    ],
+    "symbols": [
+      "_Z17Can_ExdPopMuteSetv"
+    ]
+  },
+  {
+    "addr": "0xc8bbc",
+    "name": "Can_GetDiscSta",
+    "size": 12,
+    "c_offset": 3067382,
+    "c_len": 365,
+    "contracts": [
+      "Can_GetDiscSta()"
+    ],
+    "symbols": [
+      "_Z14Can_GetDiscStav"
+    ]
+  },
+  {
+    "addr": "0xc8bc8",
+    "name": "Can_SetEvcAmp",
+    "size": 12,
+    "c_offset": 3067747,
+    "c_len": 361,
+    "contracts": [
+      "Can_SetEvcAmp()"
+    ],
+    "symbols": [
+      "_Z13Can_SetEvcAmpv"
+    ]
+  },
+  {
+    "addr": "0xc8bd4",
+    "name": "Can_UpdateOutTemp",
+    "size": 12,
+    "c_offset": 3068108,
+    "c_len": 377,
+    "contracts": [
+      "Can_UpdateOutTemp()"
+    ],
+    "symbols": [
+      "_Z17Can_UpdateOutTempv"
+    ]
+  },
+  {
+    "addr": "0xc8be0",
+    "name": "Can_IsCamMode",
+    "size": 12,
+    "c_offset": 3068485,
+    "c_len": 361,
+    "contracts": [
+      "Can_IsCamMode()"
+    ],
+    "symbols": [
+      "_Z13Can_IsCamModev"
+    ]
+  },
+  {
+    "addr": "0xc8bec",
+    "name": "Can_GetGpsAngle",
+    "size": 12,
+    "c_offset": 3068846,
+    "c_len": 369,
+    "contracts": [
+      "Can_GetGpsAngle()"
+    ],
+    "symbols": [
+      "_Z15Can_GetGpsAnglev"
+    ]
+  },
+  {
+    "addr": "0xc8bf8",
+    "name": "Can_IsAvmCamMode",
+    "size": 12,
+    "c_offset": 3069215,
+    "c_len": 373,
+    "contracts": [
+      "Can_IsAvmCamMode()"
+    ],
+    "symbols": [
+      "_Z16Can_IsAvmCamModev"
+    ]
+  },
+  {
+    "addr": "0xc8c04",
+    "name": "Can_IsCarplayMode",
+    "size": 12,
+    "c_offset": 3069588,
+    "c_len": 377,
+    "contracts": [
+      "Can_IsCarplayMode()"
+    ],
+    "symbols": [
+      "_Z17Can_IsCarplayModev"
+    ]
+  },
+  {
+    "addr": "0xc8c18",
+    "name": "Can_MuteSet",
+    "size": 24,
+    "c_offset": 3070137,
+    "c_len": 427,
+    "contracts": [
+      "Can_MuteSet(unsigned char)"
+    ],
+    "symbols": [
+      "_Z11Can_MuteSeth"
+    ]
+  },
+  {
+    "addr": "0xc8c90",
+    "name": "Can_CoreVer",
+    "size": 12,
+    "c_offset": 3070989,
+    "c_len": 353,
+    "contracts": [
+      "Can_CoreVer()"
+    ],
+    "symbols": [
+      "_Z11Can_CoreVerv"
+    ]
+  },
+  {
+    "addr": "0xc8c9c",
+    "name": "Can_TimeFormat",
+    "size": 12,
+    "c_offset": 3071342,
+    "c_len": 365,
+    "contracts": [
+      "Can_TimeFormat()"
+    ],
+    "symbols": [
+      "_Z14Can_TimeFormatv"
+    ]
+  },
+  {
+    "addr": "0xc8d88",
+    "name": "Can_SoToArmCmd",
+    "size": 48,
+    "c_offset": 3083210,
+    "c_len": 417,
+    "contracts": [
+      "Can_SoToArmCmd(int, int, int)"
+    ],
+    "symbols": [
+      "_Z14Can_SoToArmCmdiii"
+    ]
+  },
+  {
+    "addr": "0xc8db8",
+    "name": "Can_SoToArmClock",
+    "size": 64,
+    "c_offset": 3083627,
+    "c_len": 380,
+    "contracts": [
+      "Can_SoToArmClock(int, int, int, int, int, int)"
+    ],
+    "symbols": [
+      "_Z16Can_SoToArmClockiiiiii"
+    ]
+  },
+  {
+    "addr": "0xc8df8",
+    "name": "Can_SoSync",
+    "size": 40,
+    "c_offset": 3084007,
+    "c_len": 356,
+    "contracts": [
+      "Can_SoSync(int)"
+    ],
+    "symbols": [
+      "_Z10Can_SoSynci"
+    ]
+  },
+  {
+    "addr": "0xc8e20",
+    "name": "Can_DataCallBack",
+    "size": 44,
+    "c_offset": 3084363,
+    "c_len": 463,
+    "contracts": [
+      "Can_DataCallBack(unsigned char*, int)"
+    ],
+    "symbols": [
+      "_Z16Can_DataCallBackPhi"
+    ]
+  },
+  {
+    "addr": "0xcaafc",
+    "name": "TestCallBack",
+    "size": 196,
+    "c_offset": 9185524,
+    "c_len": 923,
+    "contracts": [
+      "TestCallBack()"
+    ],
+    "symbols": [
+      "_Z12TestCallBackv"
+    ]
+  }
+]

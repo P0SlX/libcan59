@@ -1,0 +1,16 @@
+[
+  {"addr":"0x14f4bc","name":"CCanHT_X7::_DealKey","symbols":["_ZN9CCanHT_X78_DealKeyEhh"],"types":["void*","unsigned char","unsigned char"],"return":"unsigned int","source":"abi/singleton_profiles_chunk_d.cpp"},
+  {"addr":"0x147228","name":"CCanDffg::SendCarType","symbols":["_ZN8CCanDffg11SendCarTypeEv"],"types":["void*"],"return":"void","source":"abi/singleton_profiles_chunk_d.cpp"},
+  {"addr":"0x1710d0","name":"CCanTypeFDFC::CheckCmd","symbols":["_ZN12CCanTypeFDFC8CheckCmdEPh"],"types":["void*","unsigned char*"],"return":"int","source":"abi/singleton_profiles_chunk_d.cpp"},
+  {"addr":"0x183b14","name":"CCanMzdWc::DealCDInfo","symbols":["_ZN9CCanMzdWc10DealCDInfoEPh"],"types":["void*","unsigned char*"],"return":"void","source":"abi/singleton_profiles_chunk_d.cpp"},
+  {"addr":"0x1f6a48","name":"CCan_Naveco_Ts::DealTimeInfo","symbols":["_ZN14CCan_Naveco_Ts12DealTimeInfoEPh"],"types":["void*","unsigned char*"],"return":"void","source":"abi/singleton_profiles_chunk_d.cpp"},
+  {"addr":"0x1d787e","name":"CCanJiMaiFl::DealTimeInfo","symbols":["_ZN11CCanJiMaiFl12DealTimeInfoEPh"],"types":["void*","unsigned char*"],"return":"void","source":"abi/singleton_profiles_chunk_d.cpp"},
+  {"addr":"0x168bd8","name":"CCanHanT_OD::_DealKey","symbols":["_ZN11CCanHanT_OD8_DealKeyEhh"],"types":["void*","unsigned char","unsigned char"],"return":"unsigned int","source":"abi/singleton_profiles_chunk_d.cpp"},
+  {"addr":"0x17118e","name":"CCanTypeFDFC::MakeCmd","symbols":["_ZN12CCanTypeFDFC7MakeCmdEjPhjS0_Pj"],"types":["void*","unsigned int","unsigned char*","unsigned int","unsigned char*","unsigned int*"],"return":"unsigned int","source":"abi/singleton_profiles_chunk_d.cpp"},
+  {"addr":"0x12c9b0","name":"CCanTrumpchi::DealRAC","symbols":["_ZN12CCanTrumpchi7DealRACEPh"],"types":["void*","unsigned char*"],"return":"void","source":"abi/singleton_profiles_chunk_d.cpp"},
+  {"addr":"0x14d398","name":"CCanCC_H6::CarSetInfo","symbols":["_ZN9CCanCC_H610CarSetInfoEPh"],"types":["void*","unsigned char*"],"return":"void","source":"abi/singleton_profiles_chunk_d.cpp"},
+  {"addr":"0x1625d0","name":"CCanTypeFD2::MakeCmd","symbols":["_ZN11CCanTypeFD27MakeCmdEjPhjS0_Pj"],"types":["void*","unsigned int","unsigned char*","unsigned int","unsigned char*","unsigned int*"],"return":"unsigned int","source":"abi/singleton_profiles_chunk_d.cpp"},
+  {"addr":"0x126080","name":"CCanAccord::RadioCtrl","symbols":["_ZN10CCanAccord9RadioCtrlEhh"],"types":["void*","unsigned char","unsigned char"],"return":"void","source":"abi/singleton_profiles_chunk_d.cpp"},
+  {"addr":"0x136612","name":"CCanChrOthRZ::DealAmpInfo","symbols":["_ZN12CCanChrOthRZ11DealAmpInfoEPh"],"types":["void*","unsigned char*"],"return":"void","source":"abi/singleton_profiles_chunk_d.cpp"},
+  {"addr":"0x1b28bc","name":"CCanAccord_Bnr::RadioCtrl","symbols":["_ZN14CCanAccord_Bnr9RadioCtrlEhh"],"types":["void*","unsigned char","unsigned char"],"return":"void","source":"abi/singleton_profiles_chunk_d.cpp"}
+]

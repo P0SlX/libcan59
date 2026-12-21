@@ -1,0 +1,705 @@
+[
+  {
+    "addr": "0x144466",
+    "name": "CCanBMW_Mini::DealCarStatus",
+    "symbols": [
+      "_ZN12CCanBMW_Mini13DealCarStatusEPh"
+    ],
+    "dependencies": {},
+    "types": [
+      "void*",
+      "unsigned char*"
+    ],
+    "return": "void",
+    "source": "abi/bmw_mini_profile.cpp",
+    "output": "evidence/typed-bmw-mini-profile/144466.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-bmw-mini-profile/batch.assertions",
+    "assertions_sha256": "234b826f26a10ff5ea3d46c9e27a002e0c7d03bbd56c7e11b023606d420522b8",
+    "output_sha256": "e8aabfa072507594c807bd1e1f5ac7a7c283724f6017d4297b0f142f22ba4823",
+    "json_output": "evidence/typed-bmw-mini-profile/batch.json",
+    "json_sha256": "07c8043cf96d9705515c89468bb87df2dcbec88e0013479190faf297777ff6b2"
+  },
+  {
+    "addr": "0x1444c4",
+    "name": "CCanBMW_Mini::DealCircleLight",
+    "symbols": [
+      "_ZN12CCanBMW_Mini15DealCircleLightEPh"
+    ],
+    "dependencies": {},
+    "types": [
+      "void*",
+      "unsigned char*"
+    ],
+    "return": "void",
+    "source": "abi/bmw_mini_profile.cpp",
+    "output": "evidence/typed-bmw-mini-profile/1444c4.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-bmw-mini-profile/batch.assertions",
+    "assertions_sha256": "234b826f26a10ff5ea3d46c9e27a002e0c7d03bbd56c7e11b023606d420522b8",
+    "output_sha256": "1e0bef671633151e20165712b2afe34870671a00267f2a49f2a2d2801d901b2c",
+    "json_output": "evidence/typed-bmw-mini-profile/batch.json",
+    "json_sha256": "07c8043cf96d9705515c89468bb87df2dcbec88e0013479190faf297777ff6b2"
+  },
+  {
+    "addr": "0x144560",
+    "name": "CCanBMW_Mini::DealCarEvent",
+    "symbols": [
+      "_ZN12CCanBMW_Mini12DealCarEventEPh"
+    ],
+    "dependencies": {
+      "_ZN4CCan7GotoWinEi": {
+        "addr": "0xc48d0",
+        "name": "CCan::GotoWin(int)",
+        "symbol": "_ZN4CCan7GotoWinEi",
+        "types": [
+          "void*",
+          "int"
+        ],
+        "return": "unsigned int",
+        "member": true,
+        "inferred_kuna_return": "unsigned int"
+      }
+    },
+    "types": [
+      "void*",
+      "unsigned char*"
+    ],
+    "return": "void",
+    "source": "abi/bmw_mini_profile.cpp",
+    "output": "evidence/typed-bmw-mini-profile/144560.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-bmw-mini-profile/batch.assertions",
+    "assertions_sha256": "234b826f26a10ff5ea3d46c9e27a002e0c7d03bbd56c7e11b023606d420522b8",
+    "output_sha256": "9144bd9083888f1cc7278b1e2cbaaa4f02a8d2301d5e9f5f75b711e924aa76a6",
+    "json_output": "evidence/typed-bmw-mini-profile/batch.json",
+    "json_sha256": "07c8043cf96d9705515c89468bb87df2dcbec88e0013479190faf297777ff6b2"
+  },
+  {
+    "addr": "0x144570",
+    "name": "CCanBMW_Mini::DealDate",
+    "symbols": [
+      "_ZN12CCanBMW_Mini8DealDateEPh"
+    ],
+    "dependencies": {},
+    "types": [
+      "void*",
+      "unsigned char*"
+    ],
+    "return": "void",
+    "source": "abi/bmw_mini_profile.cpp",
+    "output": "evidence/typed-bmw-mini-profile/144570.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-bmw-mini-profile/batch.assertions",
+    "assertions_sha256": "234b826f26a10ff5ea3d46c9e27a002e0c7d03bbd56c7e11b023606d420522b8",
+    "output_sha256": "23a19cd3721afc84f114df6fa3a9120c46baa2e60807c622e2007b69486137aa",
+    "json_output": "evidence/typed-bmw-mini-profile/batch.json",
+    "json_sha256": "07c8043cf96d9705515c89468bb87df2dcbec88e0013479190faf297777ff6b2"
+  },
+  {
+    "addr": "0x14459e",
+    "name": "CCanBMW_Mini::DealTime",
+    "symbols": [
+      "_ZN12CCanBMW_Mini8DealTimeEPh"
+    ],
+    "dependencies": {},
+    "types": [
+      "void*",
+      "unsigned char*"
+    ],
+    "return": "void",
+    "source": "abi/bmw_mini_profile.cpp",
+    "output": "evidence/typed-bmw-mini-profile/14459e.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-bmw-mini-profile/batch.assertions",
+    "assertions_sha256": "234b826f26a10ff5ea3d46c9e27a002e0c7d03bbd56c7e11b023606d420522b8",
+    "output_sha256": "9044fbb84bf94be5f1e682a35c07f5ac8486c03c772cec6429a3962b9a6787f6",
+    "json_output": "evidence/typed-bmw-mini-profile/batch.json",
+    "json_sha256": "07c8043cf96d9705515c89468bb87df2dcbec88e0013479190faf297777ff6b2"
+  },
+  {
+    "addr": "0x14460e",
+    "name": "CCanBMW_Mini::DealOtherInfo",
+    "symbols": [
+      "_ZN12CCanBMW_Mini13DealOtherInfoEPh"
+    ],
+    "dependencies": {},
+    "types": [
+      "void*",
+      "unsigned char*"
+    ],
+    "return": "void",
+    "source": "abi/bmw_mini_profile.cpp",
+    "output": "evidence/typed-bmw-mini-profile/14460e.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-bmw-mini-profile/batch.assertions",
+    "assertions_sha256": "234b826f26a10ff5ea3d46c9e27a002e0c7d03bbd56c7e11b023606d420522b8",
+    "output_sha256": "6a2b6787fbefb912aca8b19fda542b6ac4c4028fc16ed53000590c89ec61730a",
+    "json_output": "evidence/typed-bmw-mini-profile/batch.json",
+    "json_sha256": "07c8043cf96d9705515c89468bb87df2dcbec88e0013479190faf297777ff6b2"
+  },
+  {
+    "addr": "0x144698",
+    "name": "CCanBMW_Mini::CircleLightSet",
+    "symbols": [
+      "_ZN12CCanBMW_Mini14CircleLightSetEm"
+    ],
+    "dependencies": {},
+    "types": [
+      "void*",
+      "unsigned long"
+    ],
+    "return": "void",
+    "source": "abi/bmw_mini_profile.cpp",
+    "output": "evidence/typed-bmw-mini-profile/144698.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-bmw-mini-profile/batch.assertions",
+    "assertions_sha256": "234b826f26a10ff5ea3d46c9e27a002e0c7d03bbd56c7e11b023606d420522b8",
+    "output_sha256": "3662786c54ddc74590ba1f86a9f8696a44520e777ca0a6af700e6ee12e80eb46",
+    "json_output": "evidence/typed-bmw-mini-profile/batch.json",
+    "json_sha256": "07c8043cf96d9705515c89468bb87df2dcbec88e0013479190faf297777ff6b2"
+  },
+  {
+    "addr": "0x1446a8",
+    "name": "CCanBMW_Mini::SWKeySend",
+    "symbols": [
+      "_ZN12CCanBMW_Mini9SWKeySendEhh"
+    ],
+    "dependencies": {
+      "_Z5Sleepi": {
+        "addr": "0xc8ca8",
+        "name": "Sleep(int)",
+        "symbol": "_Z5Sleepi",
+        "types": [
+          "int"
+        ],
+        "return": "unsigned int",
+        "member": false,
+        "inferred_kuna_return": "cxa_finalize(void)"
+      }
+    },
+    "types": [
+      "void*",
+      "unsigned char",
+      "unsigned char"
+    ],
+    "return": "void",
+    "source": "abi/bmw_mini_profile.cpp",
+    "output": "evidence/typed-bmw-mini-profile/1446a8.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-bmw-mini-profile/batch.assertions",
+    "assertions_sha256": "234b826f26a10ff5ea3d46c9e27a002e0c7d03bbd56c7e11b023606d420522b8",
+    "output_sha256": "93816745bf059ed6cf3e37213d6d593d67724e5041adbc6f4dd223c0a669c616",
+    "json_output": "evidence/typed-bmw-mini-profile/batch.json",
+    "json_sha256": "07c8043cf96d9705515c89468bb87df2dcbec88e0013479190faf297777ff6b2"
+  },
+  {
+    "addr": "0x1446cc",
+    "name": "CCanBMW_Mini::iDriverKeySend",
+    "symbols": [
+      "_ZN12CCanBMW_Mini14iDriverKeySendEhh"
+    ],
+    "dependencies": {
+      "_Z5Sleepi": {
+        "addr": "0xc8ca8",
+        "name": "Sleep(int)",
+        "symbol": "_Z5Sleepi",
+        "types": [
+          "int"
+        ],
+        "return": "unsigned int",
+        "member": false,
+        "inferred_kuna_return": "cxa_finalize(void)"
+      }
+    },
+    "types": [
+      "void*",
+      "unsigned char",
+      "unsigned char"
+    ],
+    "return": "void",
+    "source": "abi/bmw_mini_profile.cpp",
+    "output": "evidence/typed-bmw-mini-profile/1446cc.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-bmw-mini-profile/batch.assertions",
+    "assertions_sha256": "234b826f26a10ff5ea3d46c9e27a002e0c7d03bbd56c7e11b023606d420522b8",
+    "output_sha256": "b2764f6fccec69500d24408f6cda26e2920ecc738d034433e4e692cd601730ce",
+    "json_output": "evidence/typed-bmw-mini-profile/batch.json",
+    "json_sha256": "07c8043cf96d9705515c89468bb87df2dcbec88e0013479190faf297777ff6b2"
+  },
+  {
+    "addr": "0x1446f0",
+    "name": "CCanBMW_Mini::PankeySend",
+    "symbols": [
+      "_ZN12CCanBMW_Mini10PankeySendEhh"
+    ],
+    "dependencies": {
+      "_Z5Sleepi": {
+        "addr": "0xc8ca8",
+        "name": "Sleep(int)",
+        "symbol": "_Z5Sleepi",
+        "types": [
+          "int"
+        ],
+        "return": "unsigned int",
+        "member": false,
+        "inferred_kuna_return": "cxa_finalize(void)"
+      }
+    },
+    "types": [
+      "void*",
+      "unsigned char",
+      "unsigned char"
+    ],
+    "return": "void",
+    "source": "abi/bmw_mini_profile.cpp",
+    "output": "evidence/typed-bmw-mini-profile/1446f0.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-bmw-mini-profile/batch.assertions",
+    "assertions_sha256": "234b826f26a10ff5ea3d46c9e27a002e0c7d03bbd56c7e11b023606d420522b8",
+    "output_sha256": "e5ba72220fb868a68193700354bfe74a853178fdf61e4cb6dfca1b15c61547b7",
+    "json_output": "evidence/typed-bmw-mini-profile/batch.json",
+    "json_sha256": "07c8043cf96d9705515c89468bb87df2dcbec88e0013479190faf297777ff6b2"
+  },
+  {
+    "addr": "0x144714",
+    "name": "CCanBMW_Mini::ComAnswer",
+    "symbols": [
+      "_ZN12CCanBMW_Mini9ComAnswerEh"
+    ],
+    "dependencies": {},
+    "types": [
+      "void*",
+      "unsigned char"
+    ],
+    "return": "void",
+    "source": "abi/bmw_mini_profile.cpp",
+    "output": "evidence/typed-bmw-mini-profile/144714.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-bmw-mini-profile/batch.assertions",
+    "assertions_sha256": "234b826f26a10ff5ea3d46c9e27a002e0c7d03bbd56c7e11b023606d420522b8",
+    "output_sha256": "b919ced864a12b2a2f09ed793e1164e99023120a63bcd5f0fdd595cf382e8eb1",
+    "json_output": "evidence/typed-bmw-mini-profile/batch.json",
+    "json_sha256": "07c8043cf96d9705515c89468bb87df2dcbec88e0013479190faf297777ff6b2"
+  },
+  {
+    "addr": "0x14474c",
+    "name": "CCanBMW_Mini::DealComCheck",
+    "symbols": [
+      "_ZN12CCanBMW_Mini12DealComCheckEPh"
+    ],
+    "dependencies": {
+      "_ZN12CCanBMW_Mini9ComAnswerEh": {
+        "addr": "0x144714",
+        "name": "CCanBMW_Mini::ComAnswer(unsigned char)",
+        "symbol": "_ZN12CCanBMW_Mini9ComAnswerEh",
+        "types": [
+          "void*",
+          "unsigned char"
+        ],
+        "return": "void",
+        "member": true,
+        "inferred_kuna_return": "void"
+      }
+    },
+    "types": [
+      "void*",
+      "unsigned char*"
+    ],
+    "return": "void",
+    "source": "abi/bmw_mini_profile.cpp",
+    "output": "evidence/typed-bmw-mini-profile/14474c.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-bmw-mini-profile/batch.assertions",
+    "assertions_sha256": "234b826f26a10ff5ea3d46c9e27a002e0c7d03bbd56c7e11b023606d420522b8",
+    "output_sha256": "a217f0e399bc99688966217a58ddc67defb40d30637b643fb1b258fdf66af856",
+    "json_output": "evidence/typed-bmw-mini-profile/batch.json",
+    "json_sha256": "07c8043cf96d9705515c89468bb87df2dcbec88e0013479190faf297777ff6b2"
+  },
+  {
+    "addr": "0x144754",
+    "name": "CCanBMW_Mini::IsCarSrcMode",
+    "symbols": [
+      "_ZN12CCanBMW_Mini12IsCarSrcModeEv"
+    ],
+    "dependencies": {
+      "_ZN4CCan10IsRadioWinEv": {
+        "addr": "0xc48a0",
+        "name": "CCan::IsRadioWin()",
+        "symbol": "_ZN4CCan10IsRadioWinEv",
+        "types": [
+          "void*"
+        ],
+        "return": "unsigned int",
+        "member": true,
+        "inferred_kuna_return": "unsigned int"
+      }
+    },
+    "types": [
+      "void*"
+    ],
+    "return": "unsigned int",
+    "source": "abi/bmw_mini_profile.cpp",
+    "output": "evidence/typed-bmw-mini-profile/144754.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-bmw-mini-profile/batch.assertions",
+    "assertions_sha256": "234b826f26a10ff5ea3d46c9e27a002e0c7d03bbd56c7e11b023606d420522b8",
+    "output_sha256": "c5530a49cdb3d8eb14427f19a682a3bcf3baf67ae908d2cc39a78baf56298336",
+    "json_output": "evidence/typed-bmw-mini-profile/batch.json",
+    "json_sha256": "07c8043cf96d9705515c89468bb87df2dcbec88e0013479190faf297777ff6b2"
+  },
+  {
+    "addr": "0x144770",
+    "name": "CCanBMW_Mini::DealiDriverKey",
+    "symbols": [
+      "_ZN12CCanBMW_Mini14DealiDriverKeyEhh"
+    ],
+    "dependencies": {
+      "_Z13Can_GetUIModev": {
+        "addr": "0xc8b08",
+        "name": "Can_GetUIMode()",
+        "symbol": "_Z13Can_GetUIModev",
+        "types": [],
+        "return": "unsigned int",
+        "member": false,
+        "inferred_kuna_return": "unsigned int"
+      },
+      "_ZN12CCanBMW_Mini12IsCarSrcModeEv": {
+        "addr": "0x144754",
+        "name": "CCanBMW_Mini::IsCarSrcMode()",
+        "symbol": "_ZN12CCanBMW_Mini12IsCarSrcModeEv",
+        "types": [
+          "void*"
+        ],
+        "return": "unsigned int",
+        "member": true,
+        "inferred_kuna_return": "bool"
+      },
+      "_ZN4CCan15HandleKeyDirectEi": {
+        "addr": "0xc500c",
+        "name": "CCan::HandleKeyDirect(int)",
+        "symbol": "_ZN4CCan15HandleKeyDirectEi",
+        "types": [
+          "void*",
+          "int"
+        ],
+        "return": "unsigned int",
+        "member": true,
+        "inferred_kuna_return": "unsigned int"
+      },
+      "_ZN4CCan9GetBtInfoEv": {
+        "addr": "0xc4f9c",
+        "name": "CCan::GetBtInfo()",
+        "symbol": "_ZN4CCan9GetBtInfoEv",
+        "types": [
+          "void*"
+        ],
+        "return": "unsigned int",
+        "member": true,
+        "inferred_kuna_return": "unsigned int"
+      }
+    },
+    "types": [
+      "void*",
+      "unsigned char",
+      "unsigned char"
+    ],
+    "return": "void",
+    "source": "abi/bmw_mini_profile.cpp",
+    "output": "evidence/typed-bmw-mini-profile/144770.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-bmw-mini-profile/batch.assertions",
+    "assertions_sha256": "234b826f26a10ff5ea3d46c9e27a002e0c7d03bbd56c7e11b023606d420522b8",
+    "output_sha256": "2ceefebf3fcc0a2b4d3ad1aaf838b9ad8f7eb4c2517d4d265b040d6e268b897a",
+    "json_output": "evidence/typed-bmw-mini-profile/batch.json",
+    "json_sha256": "07c8043cf96d9705515c89468bb87df2dcbec88e0013479190faf297777ff6b2"
+  },
+  {
+    "addr": "0x144c50",
+    "name": "CCanBMW_Mini::LightData2UL",
+    "symbols": [
+      "_ZN12CCanBMW_Mini12LightData2ULER18CanMiniCircleLight"
+    ],
+    "dependencies": {},
+    "types": [
+      "void*",
+      "void*"
+    ],
+    "return": "unsigned int",
+    "source": "abi/bmw_mini_profile.cpp",
+    "output": "evidence/typed-bmw-mini-profile/144c50.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-bmw-mini-profile/batch.assertions",
+    "assertions_sha256": "234b826f26a10ff5ea3d46c9e27a002e0c7d03bbd56c7e11b023606d420522b8",
+    "output_sha256": "aac89531ce5f5ce734fc5aa56db0d9e6e9503283f94672b359283fb8a25f50e8",
+    "json_output": "evidence/typed-bmw-mini-profile/batch.json",
+    "json_sha256": "07c8043cf96d9705515c89468bb87df2dcbec88e0013479190faf297777ff6b2"
+  },
+  {
+    "addr": "0x144ca8",
+    "name": "CCanBMW_Mini::CircleLightSet",
+    "symbols": [
+      "_ZN12CCanBMW_Mini14CircleLightSetER18CanMiniCircleLight"
+    ],
+    "dependencies": {
+      "_ZN12CCanBMW_Mini12LightData2ULER18CanMiniCircleLight": {
+        "addr": "0x144c50",
+        "name": "CCanBMW_Mini::LightData2UL(CanMiniCircleLight&)",
+        "symbol": "_ZN12CCanBMW_Mini12LightData2ULER18CanMiniCircleLight",
+        "types": [
+          "void*",
+          "void*"
+        ],
+        "return": "unsigned int",
+        "member": true,
+        "inferred_kuna_return": "uint4"
+      },
+      "_ZN12CCanBMW_Mini14CircleLightSetEm": {
+        "addr": "0x144698",
+        "name": "CCanBMW_Mini::CircleLightSet(unsigned long)",
+        "symbol": "_ZN12CCanBMW_Mini14CircleLightSetEm",
+        "types": [
+          "void*",
+          "unsigned long"
+        ],
+        "return": "void",
+        "member": true,
+        "inferred_kuna_return": "void"
+      }
+    },
+    "types": [
+      "void*",
+      "void*"
+    ],
+    "return": "void",
+    "source": "abi/bmw_mini_profile.cpp",
+    "output": "evidence/typed-bmw-mini-profile/144ca8.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-bmw-mini-profile/batch.assertions",
+    "assertions_sha256": "234b826f26a10ff5ea3d46c9e27a002e0c7d03bbd56c7e11b023606d420522b8",
+    "output_sha256": "0632f2712fd79e168e2bcba512e9b9dd1b4c31caa23b3d9007aa81caada4092e",
+    "json_output": "evidence/typed-bmw-mini-profile/batch.json",
+    "json_sha256": "07c8043cf96d9705515c89468bb87df2dcbec88e0013479190faf297777ff6b2"
+  },
+  {
+    "addr": "0x144cbc",
+    "name": "CCanBMW_Mini::DealUpdateZmyt",
+    "symbols": [
+      "_ZN12CCanBMW_Mini14DealUpdateZmytEPh"
+    ],
+    "dependencies": {},
+    "types": [
+      "void*",
+      "unsigned char*"
+    ],
+    "return": "void",
+    "source": "abi/bmw_mini_profile.cpp",
+    "output": "evidence/typed-bmw-mini-profile/144cbc.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-bmw-mini-profile/batch.assertions",
+    "assertions_sha256": "234b826f26a10ff5ea3d46c9e27a002e0c7d03bbd56c7e11b023606d420522b8",
+    "output_sha256": "26bd0fac1aeb8b00f1feaea3261a23504c4f0043ef4526b7a7bdccdf64b54e4b",
+    "json_output": "evidence/typed-bmw-mini-profile/batch.json",
+    "json_sha256": "07c8043cf96d9705515c89468bb87df2dcbec88e0013479190faf297777ff6b2"
+  },
+  {
+    "addr": "0x144e18",
+    "name": "CCanBMW_Mini::DealCarPC",
+    "symbols": [
+      "_ZN12CCanBMW_Mini9DealCarPCEPh"
+    ],
+    "dependencies": {},
+    "types": [
+      "void*",
+      "unsigned char*"
+    ],
+    "return": "void",
+    "source": "abi/bmw_mini_profile.cpp",
+    "output": "evidence/typed-bmw-mini-profile/144e18.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-bmw-mini-profile/batch.assertions",
+    "assertions_sha256": "234b826f26a10ff5ea3d46c9e27a002e0c7d03bbd56c7e11b023606d420522b8",
+    "output_sha256": "7c0fc04df7948fbfdc47508c1c5f8aee054047f7fc2097dac6b88ff09fb0d3a7",
+    "json_output": "evidence/typed-bmw-mini-profile/batch.json",
+    "json_sha256": "07c8043cf96d9705515c89468bb87df2dcbec88e0013479190faf297777ff6b2"
+  },
+  {
+    "addr": "0x144e5a",
+    "name": "CCanBMW_Mini::DealRPA",
+    "symbols": [
+      "_ZN12CCanBMW_Mini7DealRPAEPh"
+    ],
+    "dependencies": {},
+    "types": [
+      "void*",
+      "unsigned char*"
+    ],
+    "return": "void",
+    "source": "abi/bmw_mini_profile.cpp",
+    "output": "evidence/typed-bmw-mini-profile/144e5a.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-bmw-mini-profile/batch.assertions",
+    "assertions_sha256": "234b826f26a10ff5ea3d46c9e27a002e0c7d03bbd56c7e11b023606d420522b8",
+    "output_sha256": "18c0a6e162d783eceffa0a3e35ca140fa80aa5329f6df3a7dcf2e9a624315543",
+    "json_output": "evidence/typed-bmw-mini-profile/batch.json",
+    "json_sha256": "07c8043cf96d9705515c89468bb87df2dcbec88e0013479190faf297777ff6b2"
+  },
+  {
+    "addr": "0x144f22",
+    "name": "CCanBMW_Mini::DealEngineOil",
+    "symbols": [
+      "_ZN12CCanBMW_Mini13DealEngineOilEPh"
+    ],
+    "dependencies": {},
+    "types": [
+      "void*",
+      "unsigned char*"
+    ],
+    "return": "void",
+    "source": "abi/bmw_mini_profile.cpp",
+    "output": "evidence/typed-bmw-mini-profile/144f22.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-bmw-mini-profile/batch.assertions",
+    "assertions_sha256": "234b826f26a10ff5ea3d46c9e27a002e0c7d03bbd56c7e11b023606d420522b8",
+    "output_sha256": "a17b0d557eba80d4478494df36c00ca87e85076c1a2262d0e3753e5c5ef23fd3",
+    "json_output": "evidence/typed-bmw-mini-profile/batch.json",
+    "json_sha256": "07c8043cf96d9705515c89468bb87df2dcbec88e0013479190faf297777ff6b2"
+  },
+  {
+    "addr": "0x144f56",
+    "name": "CCanBMW_Mini::DealService",
+    "symbols": [
+      "_ZN12CCanBMW_Mini11DealServiceEPh"
+    ],
+    "dependencies": {},
+    "types": [
+      "void*",
+      "unsigned char*"
+    ],
+    "return": "void",
+    "source": "abi/bmw_mini_profile.cpp",
+    "output": "evidence/typed-bmw-mini-profile/144f56.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-bmw-mini-profile/batch.assertions",
+    "assertions_sha256": "234b826f26a10ff5ea3d46c9e27a002e0c7d03bbd56c7e11b023606d420522b8",
+    "output_sha256": "99020c2cb6b14b33039dfc394a89c17b30eaf0113960682b9b31f03640222b7c",
+    "json_output": "evidence/typed-bmw-mini-profile/batch.json",
+    "json_sha256": "07c8043cf96d9705515c89468bb87df2dcbec88e0013479190faf297777ff6b2"
+  },
+  {
+    "addr": "0x145060",
+    "name": "CCanBMW_Mini::DealCheck",
+    "symbols": [
+      "_ZN12CCanBMW_Mini9DealCheckEPh"
+    ],
+    "dependencies": {},
+    "types": [
+      "void*",
+      "unsigned char*"
+    ],
+    "return": "void",
+    "source": "abi/bmw_mini_profile.cpp",
+    "output": "evidence/typed-bmw-mini-profile/145060.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-bmw-mini-profile/batch.assertions",
+    "assertions_sha256": "234b826f26a10ff5ea3d46c9e27a002e0c7d03bbd56c7e11b023606d420522b8",
+    "output_sha256": "1234cd11b325695f4ce07307f4f821a3eae7488a16b6a5f0daabacf9d70e3113",
+    "json_output": "evidence/typed-bmw-mini-profile/batch.json",
+    "json_sha256": "07c8043cf96d9705515c89468bb87df2dcbec88e0013479190faf297777ff6b2"
+  },
+  {
+    "addr": "0x145200",
+    "name": "CCanBMW_Mini::SyncStart",
+    "symbols": [
+      "_ZN12CCanBMW_Mini9SyncStartEv"
+    ],
+    "dependencies": {
+      "_Z12GetTickCountv": {
+        "addr": "0xc8034",
+        "name": "GetTickCount()",
+        "symbol": "_Z12GetTickCountv",
+        "types": [],
+        "return": "unsigned int",
+        "member": false,
+        "inferred_kuna_return": "int4"
+      }
+    },
+    "types": [
+      "void*"
+    ],
+    "return": "void",
+    "source": "abi/bmw_mini_profile.cpp",
+    "output": "evidence/typed-bmw-mini-profile/145200.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-bmw-mini-profile/batch.assertions",
+    "assertions_sha256": "234b826f26a10ff5ea3d46c9e27a002e0c7d03bbd56c7e11b023606d420522b8",
+    "output_sha256": "86618d6ccade22ebf8772e6aaa91d20eab30040c3e55d2990c00bf811532bc54",
+    "json_output": "evidence/typed-bmw-mini-profile/batch.json",
+    "json_sha256": "07c8043cf96d9705515c89468bb87df2dcbec88e0013479190faf297777ff6b2"
+  },
+  {
+    "addr": "0x145290",
+    "name": "CCanBMW_Mini::SyncTime",
+    "symbols": [
+      "_ZN12CCanBMW_Mini8SyncTimeEv"
+    ],
+    "dependencies": {
+      "_Z12GetLocalTimeP11_SYSTEMTIME": {
+        "addr": "0xc8058",
+        "name": "GetLocalTime(_SYSTEMTIME*)",
+        "symbol": "_Z12GetLocalTimeP11_SYSTEMTIME",
+        "types": [
+          "void*"
+        ],
+        "return": "void",
+        "member": false,
+        "inferred_kuna_return": "void"
+      },
+      "_Z12GetTickCountv": {
+        "addr": "0xc8034",
+        "name": "GetTickCount()",
+        "symbol": "_Z12GetTickCountv",
+        "types": [],
+        "return": "unsigned int",
+        "member": false,
+        "inferred_kuna_return": "int4"
+      }
+    },
+    "types": [
+      "void*"
+    ],
+    "return": "void",
+    "source": "abi/bmw_mini_profile.cpp",
+    "output": "evidence/typed-bmw-mini-profile/145290.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-bmw-mini-profile/batch.assertions",
+    "assertions_sha256": "234b826f26a10ff5ea3d46c9e27a002e0c7d03bbd56c7e11b023606d420522b8",
+    "output_sha256": "654cc507d5f7eadec8777e64e9721fe60f45cef5247b832feb090874c3e5b2cb",
+    "json_output": "evidence/typed-bmw-mini-profile/batch.json",
+    "json_sha256": "07c8043cf96d9705515c89468bb87df2dcbec88e0013479190faf297777ff6b2"
+  }
+]

@@ -1,0 +1,41 @@
+{
+  "functions": 29,
+  "source": "abi/out_temperatures.cpp",
+  "abi": "ARM32 Android Thumb; all void methods with this and mutable unsigned-byte packet pointers.",
+  "algorithms": [
+    "Single-byte sign-magnitude and signed two-complement encodings.",
+    "Signed 16-bit values in the observed byte order, with unit flag retained.",
+    "Per-profile offsets, multipliers, range clipping and -1000 sentinel.",
+    "Preserve profiles that intentionally leave the previous unit word unchanged."
+  ],
+  "corrections": [
+    {
+      "functions": [
+        "0x143a18",
+        "0x14fa18",
+        "0x169124",
+        "0x1b7188"
+      ],
+      "description": "Restore temperature value carried in R3 as fourth log argument; omitted by the lifted veneer call.",
+      "store_instructions": [
+        "0x143a30",
+        "0x14fa4e",
+        "0x16915a",
+        "0x1b71a4"
+      ],
+      "branch_instructions": [
+        "0x143a3a",
+        "0x14fa56",
+        "0x169162",
+        "0x1b71ae"
+      ]
+    },
+    {
+      "description": "Explicit int8_t and -1 comparisons preserve signed byte conditions despite ARM unsigned plain char."
+    }
+  ],
+  "globals": 0,
+  "tables": 0,
+  "dependency": "Can_UpdateOutTemp; logging through Android log import.",
+  "evidence": "../reverse-engineering/evidence/out-temperatures.asm"
+}

@@ -1,0 +1,115 @@
+[
+  {
+    "index": "1892",
+    "table_vma": "0x2588b4",
+    "name": "CanCmdCarSet",
+    "signature": "(III)V",
+    "pointer": "0x10ffc9",
+    "addr": "0x10ffc8",
+    "thumb": "True",
+    "symbols": "CanCmdCarSet",
+    "arguments": [
+      {
+        "jni_type": "jint",
+        "type": "int",
+        "name": "arg0"
+      },
+      {
+        "jni_type": "jint",
+        "type": "int",
+        "name": "arg1"
+      },
+      {
+        "jni_type": "jint",
+        "type": "int",
+        "name": "arg2"
+      }
+    ],
+    "return": "void",
+    "source": "abi/common_car_commands.cpp",
+    "returncode": 0,
+    "output": "evidence/typed-common-car-commands/10ffc8.c",
+    "output_sha256": "fb2626bf97e009ac51d04da10bde49fd0f37556de76a68fe86fc2d19c227a2a8",
+    "assertions": "evidence/typed-common-car-commands/batch.assertions",
+    "assertions_sha256": "e7e9bfdeb4b0dda92d693d9f1208f632e1930a68a571a16f817f7d2ba4759df1",
+    "json_output": "evidence/typed-common-car-commands/batch.json",
+    "json_sha256": "28d5e7c5470c0124acb4fdb28f258db7022ba27062042f5d6e5820542e4e9e29"
+  },
+  {
+    "index": "1893",
+    "table_vma": "0x2588c0",
+    "name": "CanCmdCarSet4",
+    "signature": "(IIII)V",
+    "pointer": "0x110465",
+    "addr": "0x110464",
+    "thumb": "True",
+    "symbols": "CanCmdCarSet4",
+    "arguments": [
+      {
+        "jni_type": "jint",
+        "type": "int",
+        "name": "arg0"
+      },
+      {
+        "jni_type": "jint",
+        "type": "int",
+        "name": "arg1"
+      },
+      {
+        "jni_type": "jint",
+        "type": "int",
+        "name": "arg2"
+      },
+      {
+        "jni_type": "jint",
+        "type": "int",
+        "name": "arg3"
+      }
+    ],
+    "return": "void",
+    "source": "abi/common_car_commands.cpp",
+    "returncode": 0,
+    "output": "evidence/typed-common-car-commands/110464.c",
+    "output_sha256": "3fb37d0062d0e6ac3706e81914ab272ea6f8b0d174f5b001682b10b2bd5569bd",
+    "assertions": "evidence/typed-common-car-commands/batch.assertions",
+    "assertions_sha256": "e7e9bfdeb4b0dda92d693d9f1208f632e1930a68a571a16f817f7d2ba4759df1",
+    "json_output": "evidence/typed-common-car-commands/batch.json",
+    "json_sha256": "28d5e7c5470c0124acb4fdb28f258db7022ba27062042f5d6e5820542e4e9e29"
+  },
+  {
+    "index": "1901",
+    "table_vma": "0x258920",
+    "name": "CanCmdCarTouchCmd",
+    "signature": "(III)V",
+    "pointer": "0x110eb1",
+    "addr": "0x110eb0",
+    "thumb": "True",
+    "symbols": "CanCmdCarTouchCmd",
+    "arguments": [
+      {
+        "jni_type": "jint",
+        "type": "int",
+        "name": "arg0"
+      },
+      {
+        "jni_type": "jint",
+        "type": "int",
+        "name": "arg1"
+      },
+      {
+        "jni_type": "jint",
+        "type": "int",
+        "name": "arg2"
+      }
+    ],
+    "return": "void",
+    "source": "abi/common_car_commands.cpp",
+    "returncode": 0,
+    "output": "evidence/typed-common-car-commands/110eb0.c",
+    "output_sha256": "419fece19764f518dcd6dafc69e1c676d6d035f4bea6fc42c8c80c23a18d5101",
+    "assertions": "evidence/typed-common-car-commands/batch.assertions",
+    "assertions_sha256": "e7e9bfdeb4b0dda92d693d9f1208f632e1930a68a571a16f817f7d2ba4759df1",
+    "json_output": "evidence/typed-common-car-commands/batch.json",
+    "json_sha256": "28d5e7c5470c0124acb4fdb28f258db7022ba27062042f5d6e5820542e4e9e29"
+  }
+]

@@ -1,0 +1,84 @@
+{
+  "functions": 27,
+  "shared_cache_slots": [
+    "0x25ae98",
+    "0x25aea0",
+    "0x25aea8",
+    "0x25afb8",
+    "0x25afe4",
+    "0x25b038",
+    "0x25b0ec",
+    "0x25b1d8",
+    "0x25b208",
+    "0x25b254",
+    "0x25b260",
+    "0x25b290",
+    "0x25b2b4",
+    "0x25b2c0",
+    "0x25b2c8",
+    "0x25b364",
+    "0x25b394"
+  ],
+  "argument_shapes": {
+    "jobject": 23,
+    "(none)": 1,
+    "jobject,jobject": 2,
+    "jobject,jobject,jobject": 1
+  },
+  "return_types": {
+    "void": 26,
+    "int": 1
+  },
+  "jni_helper_call_sites": {
+    "InitDataClass": 30,
+    "SetIntField": 427,
+    "SetByteArrayField": 3
+  },
+  "jni_registration_verified": 27,
+  "complete_registered_families": {
+    "ToyotaGet": 10,
+    "HondaDAGet": 7,
+    "HondaDaGet": 1,
+    "GMGet": 17
+  },
+  "reconstruction_notes": [
+    "Twenty-seven remaining JNI getters complete these prefix families together with eight earlier implementations. Exact Java signatures include GMGetGps with three destinations, GMGetOnStar and GMGetAdtCarSet with two, and integer-returning ToyotaGetGear with no Java destination.",
+    "All 17 native cache identities are shared with CanStart and existing getters. Toyota selects among up to eight profiles, with original priority and differing record offsets retained.",
+    "ToyotaGetGear preserves incoming R0 when both caches are absent, rather than synthesizing zero. As a JNI entry this is the low ARM32 word of env. Cached paths return the signed word at native offset 0x1168.",
+    "HondaDAGetCarSet emits 95 scalar fields after one InitDataClass call and clears multiple update groups between field calls. It ignores InitDataClass failure in the same way as the original. The fixture compares the ordered 96-event trace and full state across three calls.",
+    "GM OnStar phone storage differs by profile: data starts at 0x1090, 0x127c or 0xfc0. GM GPS strings start at 0x10d8 and 0x1108; the third destination receives trip fields.",
+    "Byte-array capacity and strlen-derived copied length are distinct arguments and are preserved. Field spellings, init success checks and update clears follow the original.",
+    "The test compares native banks, exact ordered JNI event traces, return values, byte contents, source offsets and native cache pointers. It exercises non-null cache swaps and state/array mutation during callbacks.",
+    "Offline QEMU comparison uses the original ARM functions and reconstructed sources with recording JNI boundaries and an actual strlen implementation. No Android VM or vehicle hardware is used; this is not proof of universal equivalence."
+  ],
+  "domain_preconditions": [
+    {
+      "functions": [
+        "GMGetOnStar",
+        "GMGetGps"
+      ],
+      "domain": "NUL-terminated strings within their native 32-byte phone and 40-byte GPS fields. Lengths 0..31 and 0..39 and high-byte contents are exercised. Native callback mutation skips string regions to preserve terminators; array callbacks can mutate copied bytes. Original strlen behavior is unchanged."
+    }
+  ],
+  "validation_design": {
+    "trials_per_function": 32768,
+    "repeats": 3,
+    "maximum_cache_presence_combinations": 256,
+    "bank_bytes": 8192,
+    "banks_per_cache": 2,
+    "init_results": [
+      0,
+      1,
+      -1,
+      2
+    ],
+    "word_patterns": 32
+  },
+  "evidence": [
+    "reports/typed-toyota-honda-gm-getters.json",
+    "reports/toyota-honda-gm-getters.json",
+    "../reverse-engineering/evidence/toyota-honda-gm-getters.asm",
+    "../reverse-engineering/inventory/jni-methods.tsv"
+  ],
+  "differential_report": "reports/arm-toyota-honda-gm-getters-differential.json"
+}

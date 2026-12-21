@@ -1,0 +1,7 @@
+[
+  {
+    "addr": "0x1dac9c",
+    "name": "CCanFiatDj::DealCarType",
+    "reason": "FiatDj subtype cases 0..3 define the complete payload; other subtype paths leave output bytes dependent on prior stack contents. Keep pending rather than claim deterministic C++ equivalence; evidence/source-control.asm."
+  }
+]

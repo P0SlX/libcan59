@@ -1,0 +1,31 @@
+{
+  "executed_test": "tools/test_singleton_profiles_chunk_n_arm.py",
+  "functions": 20,
+  "selected_functions": 20,
+  "shard_count": 1,
+  "shard_index": 0,
+  "trials_per_function": 65536,
+  "start_case": 0,
+  "repeats": 3,
+  "comparisons": 3932160,
+  "returncode": 0,
+  "stdout": "PASS: 20 chunk N exports match original ARM\n",
+  "stderr": "",
+  "source_sha256": {
+    "../libcan59.so": "2b2b7f57833299ce909706a4e23549bcfe0f1d106ef3204243a0fc4098e45a84",
+    "../reverse-engineering/recovered/index.json": "7852b78f9e76af7d9d7b2dcdf6b82eb92a8d782e9da8106342f30c7caeda02ac",
+    "../reverse-engineering/scripts/inventory.py": "3e0d6f0f5af8b921d15ee902aed0e13ceb7c4ff3965ee3f6407729552b6c0240",
+    "abi/singleton_profiles_chunk_n.cpp": "019ece84d0f5b77669c94801911da091c115afa6641b6be60a8d2e165281607c",
+    "include/can59/NativeState.hpp": "b4e66ce0b3147261f7190efa1cd2327bd5590fe60158a540da6153f0664d8ad2",
+    "include/can59/abi/CCan.hpp": "fd6fc65fc413e86b11ca92f407d78328ef0d83a46e555df35c8cfcd0e1fa79b3",
+    "include/can59/abi/CommonBridge.hpp": "d12e715231b90b258fa784e54ef4e1c766f26b89b061b52b1db9160ddfc35a3c",
+    "include/can59/abi/Runtime.hpp": "719a0450b0e628272a36245d42b4b7172c44432c88837d0c9594e49dff26ac1f",
+    "include/can59/abi/SingletonProfilesChunkN.hpp": "233362930c88608e5a4cf73bf0b3ed74c11254dff92de9f1a2e61b91948de78a",
+    "reports/singleton-profiles-chunk-n.json": "b37c7a2e05895d43e4f4b60a03ab42f4e4d66c4be85b3c5fd9a254b37a92dacd",
+    "tests/support/legacy_symbols.hpp": "122fbb4a0acb8908e20ddf59b02134c6052b84bb9962091f1faf5e5e34926f76",
+    "tools/test_provenance.py": "a3f50e9681685ddcbec00b70afe27d0838b5a59346caf37f287c621e5e9a9ebb",
+    "tools/test_singleton_profiles_chunk_n_arm.py": "1003943159871b4c416e9927ab1364c6072842e8c01cfb734cee780c9fe86c1a",
+    "tools/toolchain.py": "ea525fa4ab4b06c3fc3c2c41c3f3ca70de20e403104288cc658a43c309c50120"
+  },
+  "scope": "20 support/JNI exports; return values, call order, arguments, null profile paths, persistent setting storage and update clearing."
+}

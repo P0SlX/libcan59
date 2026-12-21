@@ -1,0 +1,113 @@
+{
+  "0xc8b14": {
+    "addr": "0xc8b14",
+    "name": "Can_GetVol()",
+    "symbol": "_Z10Can_GetVolv",
+    "types": [],
+    "return": "unsigned int",
+    "member": false,
+    "inferred_kuna_return": "unsigned int"
+  },
+  "0xc8034": {
+    "addr": "0xc8034",
+    "name": "GetTickCount()",
+    "symbol": "_Z12GetTickCountv",
+    "types": [],
+    "return": "unsigned int",
+    "member": false,
+    "inferred_kuna_return": "int4"
+  },
+  "0xc8418": {
+    "addr": "0xc8418",
+    "name": "Can_GetBtInfo(CanBTInfo&)",
+    "symbol": "_Z13Can_GetBtInfoR9CanBTInfo",
+    "types": [
+      "void*"
+    ],
+    "return": "unsigned int",
+    "member": false,
+    "inferred_kuna_return": "unsigned int"
+  },
+  "0xc8b08": {
+    "addr": "0xc8b08",
+    "name": "Can_GetUIMode()",
+    "symbol": "_Z13Can_GetUIModev",
+    "types": [],
+    "return": "unsigned int",
+    "member": false,
+    "inferred_kuna_return": "unsigned int"
+  },
+  "0xc8b20": {
+    "addr": "0xc8b20",
+    "name": "Can_IsVolShow()",
+    "symbol": "_Z13Can_IsVolShowv",
+    "types": [],
+    "return": "unsigned int",
+    "member": false,
+    "inferred_kuna_return": "unsigned int"
+  },
+  "0xc8b2c": {
+    "addr": "0xc8b2c",
+    "name": "Gan_IsVolMute()",
+    "symbol": "_Z13Gan_IsVolMutev",
+    "types": [],
+    "return": "unsigned int",
+    "member": false,
+    "inferred_kuna_return": "unsigned int"
+  },
+  "0xc86bc": {
+    "addr": "0xc86bc",
+    "name": "Can_GetMediaInfo(Can_MediaInfo&)",
+    "symbol": "_Z16Can_GetMediaInfoR13Can_MediaInfo",
+    "types": [
+      "void*"
+    ],
+    "return": "unsigned int",
+    "member": false,
+    "inferred_kuna_return": "unsigned int"
+  },
+  "0xc83d4": {
+    "addr": "0xc83d4",
+    "name": "GetCans(unsigned char)",
+    "symbol": "_Z7GetCansh",
+    "types": [
+      "unsigned char"
+    ],
+    "return": "unsigned char",
+    "member": false,
+    "inferred_kuna_return": "char"
+  },
+  "0xc4fbe": {
+    "addr": "0xc4fbe",
+    "name": "CCan::GetMediaInfo()",
+    "symbol": "_ZN4CCan12GetMediaInfoEv",
+    "types": [
+      "void*"
+    ],
+    "return": "unsigned int",
+    "member": true,
+    "inferred_kuna_return": "unsigned int"
+  },
+  "0xc4fb4": {
+    "addr": "0xc4fb4",
+    "name": "CCan::GetRadioInfo()",
+    "symbol": "_ZN4CCan12GetRadioInfoEv",
+    "types": [
+      "void*"
+    ],
+    "return": "void",
+    "member": true,
+    "inferred_kuna_return": "void"
+  },
+  "0xc48ca": {
+    "addr": "0xc48ca",
+    "name": "CCan::GetCanSubType() const",
+    "symbol": "_ZNK4CCan13GetCanSubTypeEv",
+    "types": [
+      "void*"
+    ],
+    "return": "unsigned int",
+    "member": true,
+    "inferred_kuna_return": "unsigned int"
+  }
+}

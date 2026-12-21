@@ -1,0 +1,25 @@
+[
+  {
+    "addr": "0xe5934",
+    "name": "ToyotaSpyGetCarInfo2",
+    "signature": "(Lcom/lgb/canmodule/CanDataInfo$ToyotaSpyCarInfo2;)V",
+    "return": "void",
+    "arguments": [
+      {
+        "type": "void*",
+        "jni_type": "jobject",
+        "name": "arg0",
+        "signature": "Lcom/lgb/canmodule/CanDataInfo$ToyotaSpyCarInfo2;"
+      }
+    ],
+    "source": "abi/toyota_spy_getters.cpp",
+    "returncode": 0,
+    "error": null,
+    "output": "evidence/typed-toyota-spy-getters/e5934.c",
+    "assertions": "evidence/typed-toyota-spy-getters/batch.assertions",
+    "assertions_sha256": "53d178e0729c955c202ec557a82ce39d1b31554012ea25eefbc6e7d9eb378806",
+    "output_sha256": "864418974b0eae70c27e057a6ee0fda4b1bea25f2453a23628aa2a9f3b233aaf",
+    "json_output": "evidence/typed-toyota-spy-getters/batch.json",
+    "json_sha256": "cbd07c1bdab1e8070600ead002b891b1cf71894842a6389707b3c3cc602bd60e"
+  }
+]

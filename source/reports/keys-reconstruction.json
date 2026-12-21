@@ -1,0 +1,102 @@
+{
+  "functions": 73,
+  "source": "abi/keys.cpp",
+  "header": "include/can59/abi/Keys.hpp",
+  "assembly": "evidence/keys.asm",
+  "original_interface_counts": {
+    "two_unsigned_bytes": 65,
+    "one_unsigned_byte": 2,
+    "self_only_periodic": 5,
+    "pointer_to_unsigned_byte": 1
+  },
+  "data": {
+    "globals": [
+      {
+        "addr": "0x25adbc",
+        "symbol": "keyState_25adbc",
+        "type": "uint8_t",
+        "size": 1,
+        "initial": 255,
+        "external": false
+      },
+      {
+        "addr": "0x25bc8c",
+        "symbol": "keyState_25bc8c",
+        "type": "uint8_t",
+        "size": 1,
+        "initial": 0,
+        "external": false
+      },
+      {
+        "addr": "0x25c04d",
+        "symbol": "keyState_25c04d",
+        "type": "uint8_t",
+        "size": 1,
+        "initial": 0,
+        "external": false
+      }
+    ],
+    "access_width_evidence": "reports/keys-global-widths.json",
+    "int32_lookup_tables": 10,
+    "table_evidence": "reports/keys-tables.json"
+  },
+  "special_cases": [
+    {
+      "addr": "0x1a1e3c",
+      "name": "CCanBYDS6S7::DealKey",
+      "behavior": "SendCmd1 is called through vtable offset 0x30. Keep self, command 9, byte value 0/0x40/0x80 and original subtype/camera query order; no direct global sender replaces the virtual call.",
+      "instructions": [
+        "0x1a1ec6",
+        "0x1a1ed8",
+        "0x1a1eea"
+      ]
+    },
+    {
+      "addr": "0x122d7c",
+      "name": "CCanNissan::DealKey",
+      "behavior": "Unsigned-byte return and last selected source byte initialized to 255 are preserved. Source selections update object fields, open the original window and set mute in original order."
+    },
+    {
+      "addr": "0x1492cc",
+      "name": "CCanGeelyEC7::DealKey",
+      "behavior": "Shared one-byte long-press counter saturates at 255. Preserve subtype selection, repeated key 7 and release with key 0; original counter reads/stores are independently resolved in the width report."
+    },
+    {
+      "addr": "0x1cf928",
+      "name": "CCanBenzLht::DealKey",
+      "behavior": "Input is a byte pointer. The first byte is compared with the last-key cache and stored before dispatch; the caller buffer remains intact."
+    },
+    {
+      "addr": "0x1bee90",
+      "name": "CCanT3Fl::DealKey",
+      "behavior": "Preserve the original R0 self-pointer return value."
+    }
+  ],
+  "periodic_methods": [
+    {
+      "addr": "0x163d6a",
+      "name": "CCanToyotaRzc::DealKey"
+    },
+    {
+      "addr": "0x18025c",
+      "name": "CCanDFWc::DealKey"
+    },
+    {
+      "addr": "0x1895f6",
+      "name": "CCanCcH2Wc::DealKey"
+    },
+    {
+      "addr": "0x18f548",
+      "name": "CCanZtDmX5Wc::DealKey"
+    },
+    {
+      "addr": "0x1c62fc",
+      "name": "CCanAcuraOd::DealKey"
+    }
+  ],
+  "validation": [
+    "reports/arm-keys-differential.json",
+    "reports/arm-keys-integrated-differential.json"
+  ],
+  "scope": "Compilable ARM32 source and original exported symbols, with explicit data and virtual-call contracts. Component tests use observable dependency doubles; integration links four actual CCan methods. No claim of complete-library replacement or universal equivalence."
+}

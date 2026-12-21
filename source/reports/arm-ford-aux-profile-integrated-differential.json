@@ -1,0 +1,33 @@
+{
+  "executed_test": "tools/test_ford_aux_profile_integrated_arm.py",
+  "functions": 2,
+  "trials_per_function": 65536,
+  "start_case": 0,
+  "debug_address": null,
+  "repeats": 3,
+  "comparisons": 393216,
+  "returncode": 0,
+  "stdout": "PASS: Escort gear decode and Old Fiesta Wc JNI-to-native sender, four distinct bytes and complete state match original ARM\n",
+  "stderr": "",
+  "source_sha256": {
+    "../libcan59.so": "2b2b7f57833299ce909706a4e23549bcfe0f1d106ef3204243a0fc4098e45a84",
+    "../reverse-engineering/recovered/index.json": "7852b78f9e76af7d9d7b2dcdf6b82eb92a8d782e9da8106342f30c7caeda02ac",
+    "../reverse-engineering/scripts/inventory.py": "3e0d6f0f5af8b921d15ee902aed0e13ceb7c4ff3965ee3f6407729552b6c0240",
+    "abi/ford_aux_profile.cpp": "bc6a2441676983bc4133212ec617f7db9277acb8fba75e15a4797c1a1c353689",
+    "abi/jni_getters.cpp": "6e134e1f0cde98d0fa1bc9f7d367a5caafe1bd2acb210ce406d4c28bffc5a8c6",
+    "abi/native_commands.cpp": "c52d7479a460abd1330a9f73d64aedb9e425c69064dbf5899ae081fb1e7cd468",
+    "abi/startup.cpp": "1284cf0ebadb99a1d22e6a639fa2bd4d45def1aa74c2c1625ba460d0afe6040e",
+    "include/can59/abi/CJNIHandler.hpp": "5c9b6bb321f2d66baffd604324d84762da9e855e93782413e56639defcded60a",
+    "include/can59/abi/FordAuxProfile.hpp": "3d59717eb416a5611efe276d44745045bbfddbcdc62a0c931ae2559f01dd5eba",
+    "include/can59/abi/JniGetters.hpp": "d81b0f2ba63013e3c6622797d73fe091b9dd74b6717e8d16e1d1f0f3daf8ffec",
+    "include/can59/abi/JniMethods.hpp": "42386520b6988c5110c9860fd6a3d1c7473f1437de06e022187a23c3f6dd358f",
+    "include/can59/abi/NativeCommands.hpp": "b01d7d8cd2ae24340a0ce428db034d8b63a216ae2915f20140f1e2af749ebb56",
+    "reports/factory.json": "b763fe0802d2842bb6da0242eb9a3c5c74592360bed5a9edebcffdd6c749f7f0",
+    "reports/ford-aux-profile.json": "8bbd09331fc7bea0cbdca5c1e2dd5f9a5d331b50fbe057eb4dabd32753de98b4",
+    "tests/support/legacy_symbols.hpp": "122fbb4a0acb8908e20ddf59b02134c6052b84bb9962091f1faf5e5e34926f76",
+    "tools/test_ford_aux_profile_integrated_arm.py": "582931647a72ef72bdbfd732b240fc7f1d85246ce2dba4843057f7b349d7d770",
+    "tools/test_provenance.py": "a3f50e9681685ddcbec00b70afe27d0838b5a59346caf37f287c621e5e9a9ebb",
+    "tools/toolchain.py": "ea525fa4ab4b06c3fc3c2c41c3f3ca70de20e403104288cc658a43c309c50120"
+  },
+  "scope": "Escort gear decoder0x1a86ac and Old Fiesta Wc JNI command0x102d58 through actual native sender0x1ae2f8.65536 trials and three repetitions each. Byte gear selectors include all256 values, bounded aliases test flags-before-input order. Four independent signed Java arguments narrow to four distinct unsigned payload bytes; stacked arg2/arg3 checked against Thumb and original execution. Null/present cache0x25b180, ignored env/class, original sender command0xa2 and vtable slot0x2c, payload mutation, receiver identity, callback cache removal/replacement/vtable swaps, full bounded state and packet comparison. Factory253/262 allocations3912 verified. No hardware or JVM. Common GetCarInfo readers remain pending; no decoder-to-JNI claim."
+}

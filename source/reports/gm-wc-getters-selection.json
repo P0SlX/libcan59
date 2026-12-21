@@ -1,0 +1,82 @@
+[
+  {
+    "index": "815",
+    "table_vma": "0x255638",
+    "name": "GmWcGetCarAcSetAdt",
+    "signature": "(Lcom/lgb/canmodule/CanDataInfo$GmWc_ACData;)V",
+    "pointer": "0xefef9",
+    "addr": "0xefef8",
+    "thumb": "True",
+    "symbols": "GmWcGetCarAcSetAdt"
+  },
+  {
+    "index": "816",
+    "table_vma": "0x255644",
+    "name": "GmWcGetCarAcSet",
+    "signature": "(Lcom/lgb/canmodule/CanDataInfo$GmWc_ACData;)V",
+    "pointer": "0xf0055",
+    "addr": "0xf0054",
+    "thumb": "True",
+    "symbols": "GmWcGetCarAcSet"
+  },
+  {
+    "index": "818",
+    "table_vma": "0x25565c",
+    "name": "GmWcGetCarCheckSet",
+    "signature": "(Lcom/lgb/canmodule/CanDataInfo$GmWc_CheckData;)V",
+    "pointer": "0xf026d",
+    "addr": "0xf026c",
+    "thumb": "True",
+    "symbols": "GmWcGetCarCheckSet"
+  },
+  {
+    "index": "819",
+    "table_vma": "0x255668",
+    "name": "GmWcGetCarCheckSet2Adt",
+    "signature": "(Lcom/lgb/canmodule/CanDataInfo$GmWc_CheckData2;)V",
+    "pointer": "0xf0321",
+    "addr": "0xf0320",
+    "thumb": "True",
+    "symbols": "GmWcGetCarCheckSet2Adt"
+  },
+  {
+    "index": "823",
+    "table_vma": "0x255698",
+    "name": "GmWcGetCarConvenSet2Adt",
+    "signature": "(Lcom/lgb/canmodule/CanDataInfo$GmWc_ConvenData2;)V",
+    "pointer": "0xf05fd",
+    "addr": "0xf05fc",
+    "thumb": "True",
+    "symbols": "GmWcGetCarConvenSet2Adt"
+  },
+  {
+    "index": "825",
+    "table_vma": "0x2556b0",
+    "name": "GmWcGetCarDoorLockSetAdt",
+    "signature": "(Lcom/lgb/canmodule/CanDataInfo$GmWc_DoorLock;)V",
+    "pointer": "0xf06e1",
+    "addr": "0xf06e0",
+    "thumb": "True",
+    "symbols": "GmWcGetCarDoorLockSetAdt"
+  },
+  {
+    "index": "826",
+    "table_vma": "0x2556bc",
+    "name": "GmWcGetCarDoorLockSet",
+    "signature": "(Lcom/lgb/canmodule/CanDataInfo$GmWc_DoorLock;)V",
+    "pointer": "0xf0795",
+    "addr": "0xf0794",
+    "thumb": "True",
+    "symbols": "GmWcGetCarDoorLockSet"
+  },
+  {
+    "index": "827",
+    "table_vma": "0x2556c8",
+    "name": "GmWcGetCarRemoteSetAdt",
+    "signature": "(Lcom/lgb/canmodule/CanDataInfo$GmWc_RemoteData;)V",
+    "pointer": "0xf0849",
+    "addr": "0xf0848",
+    "thumb": "True",
+    "symbols": "GmWcGetCarRemoteSetAdt"
+  }
+]

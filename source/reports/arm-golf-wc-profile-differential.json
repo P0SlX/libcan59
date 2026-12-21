@@ -1,0 +1,24 @@
+{
+  "functions": 11,
+  "cases_per_function": 73728,
+  "repeats": 3,
+  "start_case": 0,
+  "debug_address": null,
+  "comparisons": 2433024,
+  "returncode": 0,
+  "stdout": "PASS: remaining GolfWc pages, time, ID and alerts, full double bits, native packets and 64-bit result match original ARM\n",
+  "stderr": "",
+  "source_sha256": {
+    "../libcan59.so": "2b2b7f57833299ce909706a4e23549bcfe0f1d106ef3204243a0fc4098e45a84",
+    "../reverse-engineering/recovered/index.json": "7852b78f9e76af7d9d7b2dcdf6b82eb92a8d782e9da8106342f30c7caeda02ac",
+    "../reverse-engineering/scripts/inventory.py": "3e0d6f0f5af8b921d15ee902aed0e13ceb7c4ff3965ee3f6407729552b6c0240",
+    "abi/golf_wc_profile.cpp": "8785c42f9bac78f42db8b144ea7e19975334c35c69f8d77712e41401deaf698d",
+    "include/can59/abi/GolfWcProfile.hpp": "7a636e0ce3a4402783b0a249a780f3474b68f1849ed56dd14691374a591cceab",
+    "reports/golf-wc-profile.json": "30bff248438ddbdd718570e7267798370ed887961dca9a3b26a264118579d3da",
+    "tests/support/legacy_symbols.hpp": "122fbb4a0acb8908e20ddf59b02134c6052b84bb9962091f1faf5e5e34926f76",
+    "tools/test_golf_wc_profile_arm.py": "676dbb86b04e10851eea6c5f7b9b90c957a55662adda09f0ba8fa21932c4b231",
+    "tools/test_provenance.py": "a3f50e9681685ddcbec00b70afe27d0838b5a59346caf37f287c621e5e9a9ebb",
+    "tools/toolchain.py": "ea525fa4ab4b06c3fc3c2c41c3f3ca70de20e403104288cc658a43c309c50120"
+  },
+  "scope": "Eleven remaining CCanGolfWc native methods. All 16-bit page input values and time years, signed page-4 conversions, 0xffff validity markers, all byte warning counts and ID lengths, halfword input edges, bounded object/packet aliases (nonoverlapping memcpy), two virtual transmitter implementations and callback packet mutation. Complete native object, input, emitted packet and 64-bit observable SetCarTime return compared over three calls. Common libc fixture implementations and recording transmission; no hardware."
+}

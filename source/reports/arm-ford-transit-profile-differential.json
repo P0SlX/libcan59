@@ -1,0 +1,29 @@
+{
+  "functions": 2,
+  "cases_per_function": 73728,
+  "repeats": 12,
+  "start_case": 0,
+  "debug_address": null,
+  "comparisons": 1769472,
+  "returncode": 0,
+  "stdout": "PASS: Ford Transit key/VIN, actual volume and Bluetooth helpers, return values, traces and bounded memory match original ARM\n",
+  "stderr": "",
+  "source_sha256": {
+    "../libcan59.so": "2b2b7f57833299ce909706a4e23549bcfe0f1d106ef3204243a0fc4098e45a84",
+    "../reverse-engineering/recovered/index.json": "7852b78f9e76af7d9d7b2dcdf6b82eb92a8d782e9da8106342f30c7caeda02ac",
+    "../reverse-engineering/scripts/inventory.py": "3e0d6f0f5af8b921d15ee902aed0e13ceb7c4ff3965ee3f6407729552b6c0240",
+    "abi/base_control.cpp": "12eba14c10fefe68e4cb23826737e86d6a5e526e4f84f7a9a89a2d0cc087bfb1",
+    "abi/ford_transit_profile.cpp": "6e020ba1f0b9d56dd97fe78daf27958bfb6c2b9884113758095bc7c7bd247dc6",
+    "include/can59/NativeState.hpp": "b4e66ce0b3147261f7190efa1cd2327bd5590fe60158a540da6153f0664d8ad2",
+    "include/can59/abi/CCan.hpp": "fd6fc65fc413e86b11ca92f407d78328ef0d83a46e555df35c8cfcd0e1fa79b3",
+    "include/can59/abi/FordTransitProfile.hpp": "28aa43b21f7127f684c4a6c00dd4acbf889d4b92addcb982c0fc07a115f4bebb",
+    "include/can59/abi/Runtime.hpp": "719a0450b0e628272a36245d42b4b7172c44432c88837d0c9594e49dff26ac1f",
+    "reports/factory.json": "b763fe0802d2842bb6da0242eb9a3c5c74592360bed5a9edebcffdd6c749f7f0",
+    "reports/ford-transit-profile.json": "a504b36cd50f47aa21fc46ebaea9b5747a729e450ca6736313bd19c545f518ba",
+    "tests/support/legacy_symbols.hpp": "122fbb4a0acb8908e20ddf59b02134c6052b84bb9962091f1faf5e5e34926f76",
+    "tools/test_ford_transit_profile_arm.py": "1eb595a7ac488258cc4706c97a999f1a70235714c0cf1e60b0a0048b89dfa01f",
+    "tools/test_provenance.py": "a3f50e9681685ddcbec00b70afe27d0838b5a59346caf37f287c621e5e9a9ebb",
+    "tools/toolchain.py": "ea525fa4ab4b06c3fc3c2c41c3f3ca70de20e403104288cc658a43c309c50120"
+  },
+  "scope": "Two Ford Transit native functions with actual base_control DealVolKey and GetBtInfo, external callback boundaries recorded.65536 byte key/event combinations plus8192 valid overlapping VIN ranges;12 call sequence exercises press, eight repeats, release and invalid events, volume thresholds/wrap, subtype edges, all latch and Bluetooth bytes, ordered callback observations/mutations, return values and complete4000-byte factory-sized object plus256-byte packet. VIN17-byte input widens to17words after flags; no VM or hardware."
+}

@@ -1,0 +1,252 @@
+[
+  {
+    "addr": "0x1227fc",
+    "name": "CCanNissan::DealMode",
+    "symbols": [
+      "_ZN10CCanNissan8DealModeEh"
+    ],
+    "dependencies": {
+      "_Z14Can_TurnToModei": {
+        "addr": "0xc8d38",
+        "name": "Can_TurnToMode(int)",
+        "symbol": "_Z14Can_TurnToModei",
+        "types": [
+          "int"
+        ],
+        "return": "unsigned int",
+        "member": false,
+        "inferred_kuna_return": "unsigned int"
+      },
+      "_ZN4CCan15HandleKeyDirectEi": {
+        "addr": "0xc500c",
+        "name": "CCan::HandleKeyDirect(int)",
+        "symbol": "_ZN4CCan15HandleKeyDirectEi",
+        "types": [
+          "void*",
+          "int"
+        ],
+        "return": "unsigned int",
+        "member": true,
+        "inferred_kuna_return": "unsigned int"
+      }
+    },
+    "types": [
+      "void*",
+      "unsigned char"
+    ],
+    "return": "void",
+    "source": "abi/nissan_profile.cpp",
+    "output": "evidence/typed-nissan-profile/1227fc.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-nissan-profile/batch.assertions",
+    "assertions_sha256": "1d461c9d28ed6dfd8a833507bf79c3e90924b27abb598832f38a548a8ab01a89",
+    "output_sha256": "2f11336b0d8d79f13597a3e5ce02d8be68d9ebe996cfbbea56211e7c5d99aed4",
+    "json_output": "evidence/typed-nissan-profile/batch.json",
+    "json_sha256": "2aad0692232832e839a100a0003a6909a11dc6dcdb2e44ac954944736d6184af"
+  },
+  {
+    "addr": "0x122b5e",
+    "name": "CCanNissan::DealEraGlonass",
+    "symbols": [
+      "_ZN10CCanNissan14DealEraGlonassEPh"
+    ],
+    "dependencies": {
+      "_Z11Can_MuteSeth": {
+        "addr": "0xc8c18",
+        "name": "Can_MuteSet(unsigned char)",
+        "symbol": "_Z11Can_MuteSeth",
+        "types": [
+          "unsigned char"
+        ],
+        "return": "unsigned int",
+        "member": false,
+        "inferred_kuna_return": "unsigned int"
+      }
+    },
+    "types": [
+      "void*",
+      "unsigned char*"
+    ],
+    "return": "void",
+    "source": "abi/nissan_profile.cpp",
+    "output": "evidence/typed-nissan-profile/122b5e.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-nissan-profile/batch.assertions",
+    "assertions_sha256": "1d461c9d28ed6dfd8a833507bf79c3e90924b27abb598832f38a548a8ab01a89",
+    "output_sha256": "41e0f39210a50747060fcf239292984b4ef53b597c47a55d43a5c4b0beed8526",
+    "json_output": "evidence/typed-nissan-profile/batch.json",
+    "json_sha256": "2aad0692232832e839a100a0003a6909a11dc6dcdb2e44ac954944736d6184af"
+  },
+  {
+    "addr": "0x122d24",
+    "name": "CCanNissan::SendCameraKey",
+    "symbols": [
+      "_ZN10CCanNissan13SendCameraKeyEh"
+    ],
+    "dependencies": {
+      "_ZNK4CCan13GetCanSubTypeEv": {
+        "addr": "0xc48ca",
+        "name": "CCan::GetCanSubType() const",
+        "symbol": "_ZNK4CCan13GetCanSubTypeEv",
+        "types": [
+          "void*"
+        ],
+        "return": "unsigned int",
+        "member": true,
+        "inferred_kuna_return": "unsigned int"
+      }
+    },
+    "types": [
+      "void*",
+      "unsigned char"
+    ],
+    "return": "void",
+    "source": "abi/nissan_profile.cpp",
+    "output": "evidence/typed-nissan-profile/122d24.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-nissan-profile/batch.assertions",
+    "assertions_sha256": "1d461c9d28ed6dfd8a833507bf79c3e90924b27abb598832f38a548a8ab01a89",
+    "output_sha256": "4e5c3a89dddeedf7286d14317b152681b6b087247bf66cdd1e925033720104ec",
+    "json_output": "evidence/typed-nissan-profile/batch.json",
+    "json_sha256": "2aad0692232832e839a100a0003a6909a11dc6dcdb2e44ac954944736d6184af"
+  },
+  {
+    "addr": "0x123346",
+    "name": "CCanNissan::EuropaCmd",
+    "symbols": [
+      "_ZN10CCanNissan9EuropaCmdEhh"
+    ],
+    "dependencies": {
+      "_Z5Sleepi": {
+        "addr": "0xc8ca8",
+        "name": "Sleep(int)",
+        "symbol": "_Z5Sleepi",
+        "types": [
+          "int"
+        ],
+        "return": "unsigned int",
+        "member": false,
+        "inferred_kuna_return": "cxa_finalize(void)"
+      }
+    },
+    "types": [
+      "void*",
+      "unsigned char",
+      "unsigned char"
+    ],
+    "return": "void",
+    "source": "abi/nissan_profile.cpp",
+    "output": "evidence/typed-nissan-profile/123346.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-nissan-profile/batch.assertions",
+    "assertions_sha256": "1d461c9d28ed6dfd8a833507bf79c3e90924b27abb598832f38a548a8ab01a89",
+    "output_sha256": "e4f3231f52746f1277ead77ae82ac9f7e087635c6b826005d91f1b3a1335cdf9",
+    "json_output": "evidence/typed-nissan-profile/batch.json",
+    "json_sha256": "2aad0692232832e839a100a0003a6909a11dc6dcdb2e44ac954944736d6184af"
+  },
+  {
+    "addr": "0x123364",
+    "name": "CCanNissan::SendPowMode",
+    "symbols": [
+      "_ZN10CCanNissan11SendPowModeEv"
+    ],
+    "dependencies": {
+      "_Z12GetTickCountv": {
+        "addr": "0xc8034",
+        "name": "GetTickCount()",
+        "symbol": "_Z12GetTickCountv",
+        "types": [],
+        "return": "unsigned int",
+        "member": false,
+        "inferred_kuna_return": "int4"
+      },
+      "_ZN10CCanNissan9EuropaCmdEhh": {
+        "addr": "0x123346",
+        "name": "CCanNissan::EuropaCmd(unsigned char, unsigned char)",
+        "symbol": "_ZN10CCanNissan9EuropaCmdEhh",
+        "types": [
+          "void*",
+          "unsigned char",
+          "unsigned char"
+        ],
+        "return": "void",
+        "member": true,
+        "inferred_kuna_return": "void"
+      },
+      "_ZN4CCan11CurrenPowerEv": {
+        "addr": "0xc5384",
+        "name": "CCan::CurrenPower()",
+        "symbol": "_ZN4CCan11CurrenPowerEv",
+        "types": [
+          "void*"
+        ],
+        "return": "unsigned int",
+        "member": true,
+        "inferred_kuna_return": "unsigned int"
+      },
+      "_ZNK4CCan13GetCanSubTypeEv": {
+        "addr": "0xc48ca",
+        "name": "CCan::GetCanSubType() const",
+        "symbol": "_ZNK4CCan13GetCanSubTypeEv",
+        "types": [
+          "void*"
+        ],
+        "return": "unsigned int",
+        "member": true,
+        "inferred_kuna_return": "unsigned int"
+      }
+    },
+    "types": [
+      "void*"
+    ],
+    "return": "void",
+    "source": "abi/nissan_profile.cpp",
+    "output": "evidence/typed-nissan-profile/123364.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-nissan-profile/batch.assertions",
+    "assertions_sha256": "1d461c9d28ed6dfd8a833507bf79c3e90924b27abb598832f38a548a8ab01a89",
+    "output_sha256": "c9dd7294428bd1a9acfd799c9788b2b29cf351f5ce883f118bab59ee015f19c9",
+    "json_output": "evidence/typed-nissan-profile/batch.json",
+    "json_sha256": "2aad0692232832e839a100a0003a6909a11dc6dcdb2e44ac954944736d6184af"
+  },
+  {
+    "addr": "0x1235fc",
+    "name": "CCanNissan::AirCmd",
+    "symbols": [
+      "_ZN10CCanNissan6AirCmdEhh"
+    ],
+    "dependencies": {
+      "_Z5Sleepi": {
+        "addr": "0xc8ca8",
+        "name": "Sleep(int)",
+        "symbol": "_Z5Sleepi",
+        "types": [
+          "int"
+        ],
+        "return": "unsigned int",
+        "member": false,
+        "inferred_kuna_return": "cxa_finalize(void)"
+      }
+    },
+    "types": [
+      "void*",
+      "unsigned char",
+      "unsigned char"
+    ],
+    "return": "void",
+    "source": "abi/nissan_profile.cpp",
+    "output": "evidence/typed-nissan-profile/1235fc.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-nissan-profile/batch.assertions",
+    "assertions_sha256": "1d461c9d28ed6dfd8a833507bf79c3e90924b27abb598832f38a548a8ab01a89",
+    "output_sha256": "273a05b1f7b3f8d9fe1d4c85a8dd0d8cff231238a8d6346f6a9e20b56eed0436",
+    "json_output": "evidence/typed-nissan-profile/batch.json",
+    "json_sha256": "2aad0692232832e839a100a0003a6909a11dc6dcdb2e44ac954944736d6184af"
+  }
+]

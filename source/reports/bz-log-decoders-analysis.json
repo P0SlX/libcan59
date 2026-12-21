@@ -1,0 +1,50 @@
+{
+  "module": "bz-log-decoders",
+  "functions": 2,
+  "source": "abi/bz_log_decoders.cpp",
+  "header": "include/can59/abi/BzLogDecoders.hpp",
+  "evidence": "../reverse-engineering/evidence/bz-log-decoders.asm",
+  "findings": [
+    "DealFuncInfo uses a four-byte header at 0x4690 and nine records at 0x4694; DealCheckInfo uses a header at 0x4abe and 177 records at 0x4ac2. Records are 82 bytes: update, valid, 80 text bytes.",
+    "Count is accepted from zero through capacity inclusive. Header update and validity are written before count is reloaded; the saved index is written before count. An invalid record index still leaves those header changes.",
+    "The original CheckInfo test for indices 252 and 253 is redundant after requiring index below 177.",
+    "Clearing a record precedes loading the stored length at 0x865a. The original byte-wrapped subtraction permits only 3..65 and copies 1..63 bytes. No executable mapping of the original image is used by the production source."
+  ],
+  "differential": {
+    "report": "reports/arm-bz-log-decoders-differential.json",
+    "comparisons": 811008,
+    "count_index_pairs": 65536,
+    "index_length_pairs": 65536,
+    "counts_at_length_sweep": [
+      "capacity - 1",
+      "capacity",
+      "capacity + 1"
+    ],
+    "alias_trials": 4096,
+    "repeats": 3
+  },
+  "integration": {
+    "report": "reports/arm-bz-logs-integrated-differential.json",
+    "comparisons": 589824,
+    "pipelines": 3,
+    "decoders": [
+      "0x1391c8",
+      "0x13933e",
+      "0x1393b8"
+    ],
+    "getters": [
+      "0xda730",
+      "0xda808"
+    ],
+    "cache": "0x25af04",
+    "factory_type": 44,
+    "factory_startup_evidence": "Factory type and CanStart cache assignment are statically checked by the harness; constructors and startup are not executed by this integration test.",
+    "execution": "Real original/source decoders, BZGetLogInfo and BZGetLogData; shared recording JNI and libc fixture implementations."
+  },
+  "limitations": [
+    "Differential evidence covers the documented input sets, not all possible states.",
+    "The standalone alias cases preserve nonoverlapping memcpy ranges.",
+    "JNI integration uses valid selectors and indices and text terminated within the original 80-byte record field.",
+    "No Android VM or physical vehicle/hardware is involved."
+  ]
+}

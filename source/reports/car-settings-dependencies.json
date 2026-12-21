@@ -1,0 +1,192 @@
+{
+  "0xc82e0": {
+    "addr": "0xc82e0",
+    "name": "Can_SaveLang(int)",
+    "symbol": "_Z12Can_SaveLangi",
+    "types": [
+      "int"
+    ],
+    "return": "unsigned int",
+    "member": false,
+    "inferred_kuna_return": "unsigned int"
+  },
+  "0xc8034": {
+    "addr": "0xc8034",
+    "name": "GetTickCount()",
+    "symbol": "_Z12GetTickCountv",
+    "types": [],
+    "return": "unsigned int",
+    "member": false,
+    "inferred_kuna_return": "int4"
+  },
+  "0xc8ca8": {
+    "addr": "0xc8ca8",
+    "name": "Sleep(int)",
+    "symbol": "_Z5Sleepi",
+    "types": [
+      "int"
+    ],
+    "return": "unsigned int",
+    "member": false,
+    "inferred_kuna_return": "cxa_finalize(void)"
+  },
+  "0x125830": {
+    "addr": "0x125830",
+    "name": "CCanAccord::ScrLightSave(int)",
+    "symbol": "_ZN10CCanAccord12ScrLightSaveEi",
+    "types": [
+      "void*",
+      "int"
+    ],
+    "return": "void",
+    "member": true,
+    "inferred_kuna_return": "void"
+  },
+  "0x199bc2": {
+    "addr": "0x199bc2",
+    "name": "CCanGM_Rzc::DealCarType(unsigned char)",
+    "symbol": "_ZN10CCanGM_Rzc11DealCarTypeEh",
+    "types": [
+      "void*",
+      "unsigned char"
+    ],
+    "return": "void",
+    "member": true,
+    "inferred_kuna_return": "void"
+  },
+  "0x11f9f6": {
+    "addr": "0x11f9f6",
+    "name": "CCanToyota::SaveLang(int)",
+    "symbol": "_ZN10CCanToyota8SaveLangEi",
+    "types": [
+      "void*",
+      "int"
+    ],
+    "return": "void",
+    "member": true,
+    "inferred_kuna_return": "void"
+  },
+  "0x1b1bb8": {
+    "addr": "0x1b1bb8",
+    "name": "CCanChanAOd::CarType(unsigned char, unsigned char)",
+    "symbol": "_ZN11CCanChanAOd7CarTypeEhh",
+    "types": [
+      "void*",
+      "unsigned char",
+      "unsigned char"
+    ],
+    "return": "void",
+    "member": true,
+    "inferred_kuna_return": "void"
+  },
+  "0x145fd2": {
+    "addr": "0x145fd2",
+    "name": "CCanDfFg580::CarType(unsigned char, unsigned char)",
+    "symbol": "_ZN11CCanDfFg5807CarTypeEhh",
+    "types": [
+      "void*",
+      "unsigned char",
+      "unsigned char"
+    ],
+    "return": "unsigned int",
+    "member": true,
+    "inferred_kuna_return": "void"
+  },
+  "0x1f84fe": {
+    "addr": "0x1f84fe",
+    "name": "CCanToyotaTd::SaveLang(int)",
+    "symbol": "_ZN12CCanToyotaTd8SaveLangEi",
+    "types": [
+      "void*",
+      "int"
+    ],
+    "return": "void",
+    "member": true,
+    "inferred_kuna_return": "void"
+  },
+  "0x1dcfea": {
+    "addr": "0x1dcfea",
+    "name": "CCanToyotaBnr::SaveLang(int)",
+    "symbol": "_ZN13CCanToyotaBnr8SaveLangEi",
+    "types": [
+      "void*",
+      "int"
+    ],
+    "return": "void",
+    "member": true,
+    "inferred_kuna_return": "void"
+  },
+  "0x1b2080": {
+    "addr": "0x1b2080",
+    "name": "CCanAccord_Bnr::ScrLightSave(int)",
+    "symbol": "_ZN14CCanAccord_Bnr12ScrLightSaveEi",
+    "types": [
+      "void*",
+      "int"
+    ],
+    "return": "void",
+    "member": true,
+    "inferred_kuna_return": "void"
+  },
+  "0x127bf2": {
+    "addr": "0x127bf2",
+    "name": "CCanPSA::SaveLang(int)",
+    "symbol": "_ZN7CCanPSA8SaveLangEi",
+    "types": [
+      "void*",
+      "int"
+    ],
+    "return": "void",
+    "member": true,
+    "inferred_kuna_return": "void"
+  },
+  "0x17b9bc": {
+    "addr": "0x17b9bc",
+    "name": "CCanCCWc::CarType(unsigned char, unsigned char)",
+    "symbol": "_ZN8CCanCCWc7CarTypeEhh",
+    "types": [
+      "void*",
+      "unsigned char",
+      "unsigned char"
+    ],
+    "return": "void",
+    "member": true,
+    "inferred_kuna_return": "void"
+  },
+  "0x14ad86": {
+    "addr": "0x14ad86",
+    "name": "CCanCS75::CarType(unsigned char, unsigned char)",
+    "symbol": "_ZN8CCanCS757CarTypeEhh",
+    "types": [
+      "void*",
+      "unsigned char",
+      "unsigned char"
+    ],
+    "return": "void",
+    "member": true,
+    "inferred_kuna_return": "void"
+  },
+  "0x138658": {
+    "addr": "0x138658",
+    "name": "CCanBMWHc::CarSet(BMW_Settings&)",
+    "symbol": "_ZN9CCanBMWHc6CarSetER12BMW_Settings",
+    "types": [
+      "void*",
+      "void*"
+    ],
+    "return": "void",
+    "member": true,
+    "inferred_kuna_return": "void"
+  },
+  "0xc48ca": {
+    "addr": "0xc48ca",
+    "name": "CCan::GetCanSubType() const",
+    "symbol": "_ZNK4CCan13GetCanSubTypeEv",
+    "types": [
+      "void*"
+    ],
+    "return": "unsigned int",
+    "member": true,
+    "inferred_kuna_return": "unsigned int"
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "functions": 19,
+  "cases_per_function": 73728,
+  "repeats": 3,
+  "start_case": 0,
+  "debug_address": null,
+  "comparisons": 4202496,
+  "returncode": 0,
+  "stdout": "PASS: Ford native methods, comparator, SYNC callbacks, exact packets, warnings, climate and complete memory match original ARM\n",
+  "stderr": "",
+  "source_sha256": {
+    "../libcan59.so": "2b2b7f57833299ce909706a4e23549bcfe0f1d106ef3204243a0fc4098e45a84",
+    "../reverse-engineering/recovered/index.json": "7852b78f9e76af7d9d7b2dcdf6b82eb92a8d782e9da8106342f30c7caeda02ac",
+    "../reverse-engineering/scripts/inventory.py": "3e0d6f0f5af8b921d15ee902aed0e13ceb7c4ff3965ee3f6407729552b6c0240",
+    "abi/base_control.cpp": "12eba14c10fefe68e4cb23826737e86d6a5e526e4f84f7a9a89a2d0cc087bfb1",
+    "abi/ford_profile.cpp": "f2ba112ab1cb786b37e99df6a5d7b9b26e1779ed2d57ff348d14084a82ffa837",
+    "abi/native_commands.cpp": "c52d7479a460abd1330a9f73d64aedb9e425c69064dbf5899ae081fb1e7cd468",
+    "abi/temperature_aux.cpp": "acbe57155cbc295b8cfca9d33c043d62c19aa999914876823addac218bfafbf4",
+    "include/can59/NativeState.hpp": "b4e66ce0b3147261f7190efa1cd2327bd5590fe60158a540da6153f0664d8ad2",
+    "include/can59/abi/CCan.hpp": "fd6fc65fc413e86b11ca92f407d78328ef0d83a46e555df35c8cfcd0e1fa79b3",
+    "include/can59/abi/FordProfile.hpp": "d1d89f577e45b46f9ffa139cc686e6189b710e9b5e1c33bbc73d284a2a7b77ea",
+    "include/can59/abi/MediaBridge.hpp": "24f9a2f5b43a84d9626ee2aeb2807d92ed6b8119832dda477e0f97ce75fc86a6",
+    "include/can59/abi/Runtime.hpp": "719a0450b0e628272a36245d42b4b7172c44432c88837d0c9594e49dff26ac1f",
+    "include/can59/abi/TemperatureAux.hpp": "06f2808b72a0ad28f3a6883f5c69642fd328d02057d15bd241e9a2378f59c6db",
+    "reports/ford-profile.json": "b75904091f8d5f50613ef48cfed5ea62e3156873eb641bdd98549027eb87d247",
+    "tests/support/legacy_symbols.hpp": "122fbb4a0acb8908e20ddf59b02134c6052b84bb9962091f1faf5e5e34926f76",
+    "tools/test_ford_profile_arm.py": "9b5eedd677d4201893ff18d3edab30b21ab9b2fc02db3425b6e85620fbc209b2",
+    "tools/test_provenance.py": "a3f50e9681685ddcbec00b70afe27d0838b5a59346caf37f287c621e5e9a9ebb",
+    "tools/toolchain.py": "ea525fa4ab4b06c3fc3c2c41c3f3ca70de20e403104288cc658a43c309c50120"
+  },
+  "scope": "Nineteen Ford functions including internal warning comparator. Complete 16-bit EPS input and selector/payload pairs, bounded 18-item menu text records, warning bit masks and length gates, tick rollover, negative/UI mode edges, full state, input and shared video BSS. Exact ordered callback/log/virtual-output/formatting traces and reentrant state changes. Actual GetRadioInfo, GetMediaInfo, OtherTemp2Str, SendCmd, IsWarnValid and warning comparator. External UI/time/subtype/formatting/qsort boundaries recorded; qsort calls each actual comparator, formatting records exact integer/IEEE754 varargs and writes bounded markers. No VM or hardware."
+}

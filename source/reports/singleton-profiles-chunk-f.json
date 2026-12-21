@@ -1,0 +1,16 @@
+[
+  {"addr":"0x1459d4","name":"CCanType5AA5::MakeCmd","symbols":["_ZN12CCanType5AA57MakeCmdEjPhjS0_Pj"],"types":["void*","unsigned int","unsigned char*","unsigned int","unsigned char*","unsigned int*"],"return":"unsigned int","source":"abi/singleton_profiles_chunk_f.cpp"},
+  {"addr":"0x16a986","name":"CCanTypeWcAA55::MakeCmd","symbols":["_ZN14CCanTypeWcAA557MakeCmdEjPhjS0_Pj"],"types":["void*","unsigned int","unsigned char*","unsigned int","unsigned char*","unsigned int*"],"return":"unsigned int","source":"abi/singleton_profiles_chunk_f.cpp"},
+  {"addr":"0x1ad06a","name":"CCanMZD_Rzc::CdCtrl","symbols":["_ZN11CCanMZD_Rzc6CdCtrlEh"],"types":["void*","unsigned char"],"return":"void","source":"abi/singleton_profiles_chunk_f.cpp"},
+  {"addr":"0x175b28","name":"CCanPsaWc::MemTabSet","symbols":["_ZN9CCanPsaWc9MemTabSetER12PeugWcMemTabi"],"types":["void*","void*","int"],"return":"void","source":"abi/singleton_profiles_chunk_f.cpp"},
+  {"addr":"0x175bc8","name":"CCanPsaWc::CruiseSpeedSet","symbols":["_ZN9CCanPsaWc14CruiseSpeedSetER12PeugWcMemTabi"],"types":["void*","void*","int"],"return":"void","source":"abi/singleton_profiles_chunk_f.cpp"},
+  {"addr":"0x1aa136","name":"CCanType2E_S::MakeCmd","symbols":["_ZN12CCanType2E_S7MakeCmdEjPhjS0_Pj"],"types":["void*","unsigned int","unsigned char*","unsigned int","unsigned char*","unsigned int*"],"return":"unsigned int","source":"abi/singleton_profiles_chunk_f.cpp"},
+  {"addr":"0x16c324","name":"CCanBC_ZMYT::DevCmd","symbols":["_ZN11CCanBC_ZMYT6DevCmdEhhhhhhhhhhhhhhhh"],"types":["void*","unsigned char","unsigned char","unsigned char","unsigned char","unsigned char","unsigned char","unsigned char","unsigned char","unsigned char","unsigned char","unsigned char","unsigned char","unsigned char","unsigned char","unsigned char","unsigned char"],"return":"void","source":"abi/singleton_profiles_chunk_f.cpp"},
+  {"addr":"0x179ae0","name":"CCanAudi_ZMYT::DealEKey","symbols":["_ZN13CCanAudi_ZMYT8DealEKeyEhh"],"types":["void*","unsigned char","unsigned char"],"return":"void","source":"abi/singleton_profiles_chunk_f.cpp"},
+  {"addr":"0x17d488","name":"CCanHondaWc::SendIcon","symbols":["_ZN11CCanHondaWc8SendIconEv"],"types":["void*"],"return":"void","source":"abi/singleton_profiles_chunk_f.cpp"},
+  {"addr":"0x1c0f90","name":"CCanAudiWithCdXbs::DealEKey","symbols":["_ZN17CCanAudiWithCdXbs8DealEKeyEhh"],"types":["void*","unsigned char","unsigned char"],"return":"void","source":"abi/singleton_profiles_chunk_f.cpp"},
+  {"addr":"0x1210d0","name":"CCanHondaDA::DealOdysseyMenu","symbols":["_ZN11CCanHondaDA15DealOdysseyMenuEPhh"],"types":["void*","unsigned char*","unsigned char"],"return":"void","source":"abi/singleton_profiles_chunk_f.cpp"},
+  {"addr":"0x1a5094","name":"CCanSitechDevCw::HandleCanCmd","symbols":["_ZN15CCanSitechDevCw12HandleCanCmdEPh"],"types":["void*","unsigned char*"],"return":"void","source":"abi/singleton_profiles_chunk_f.cpp"},
+  {"addr":"0x189ec2","name":"CCanBMW_ZMYT::DealDynmaicMsg","symbols":["_ZN12CCanBMW_ZMYT14DealDynmaicMsgEPh"],"types":["void*","unsigned char*"],"return":"void","source":"abi/singleton_profiles_chunk_f.cpp"},
+  {"addr":"0x19aff8","name":"CCanBencRzc::DealMouseInfo","symbols":["_ZN11CCanBencRzc13DealMouseInfoEPh"],"types":["void*","unsigned char*"],"return":"void","source":"abi/singleton_profiles_chunk_f.cpp"}
+]

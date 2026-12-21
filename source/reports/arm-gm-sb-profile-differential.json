@@ -1,0 +1,30 @@
+{
+  "functions": 13,
+  "cases_per_function": 73728,
+  "repeats": 3,
+  "start_case": 0,
+  "debug_address": null,
+  "comparisons": 2875392,
+  "returncode": 0,
+  "stdout": "PASS: thirteen GM Sb/GMC/Captiva methods, exact byte packets, panel keys, subtype sequences and memory match original ARM\n",
+  "stderr": "",
+  "source_sha256": {
+    "../libcan59.so": "2b2b7f57833299ce909706a4e23549bcfe0f1d106ef3204243a0fc4098e45a84",
+    "../reverse-engineering/recovered/index.json": "7852b78f9e76af7d9d7b2dcdf6b82eb92a8d782e9da8106342f30c7caeda02ac",
+    "../reverse-engineering/scripts/inventory.py": "3e0d6f0f5af8b921d15ee902aed0e13ceb7c4ff3965ee3f6407729552b6c0240",
+    "abi/base_control.cpp": "12eba14c10fefe68e4cb23826737e86d6a5e526e4f84f7a9a89a2d0cc087bfb1",
+    "abi/gm_sb_profile.cpp": "b241340dc7b1650ae3a619ac456a09b1c009684b2a534c578d2df1ff85a01948",
+    "include/can59/NativeState.hpp": "b4e66ce0b3147261f7190efa1cd2327bd5590fe60158a540da6153f0664d8ad2",
+    "include/can59/abi/CCan.hpp": "fd6fc65fc413e86b11ca92f407d78328ef0d83a46e555df35c8cfcd0e1fa79b3",
+    "include/can59/abi/GmRzcProfile.hpp": "9b0d84216f0364ed554d296f46ffb30b82ab5aa417a492564ee8db5d7d4a110f",
+    "include/can59/abi/GmSbProfile.hpp": "9380e9d5dbf0f677c6b2a89edcbac9b66a5d627bb7be8c0c837ef36c89eeab2b",
+    "include/can59/abi/MediaBridge.hpp": "24f9a2f5b43a84d9626ee2aeb2807d92ed6b8119832dda477e0f97ce75fc86a6",
+    "include/can59/abi/Runtime.hpp": "719a0450b0e628272a36245d42b4b7172c44432c88837d0c9594e49dff26ac1f",
+    "reports/gm-sb-profile.json": "5a669b24691740c9ebc6aab87f02237a79eb6418574374baaa68f0cdcee780b3",
+    "tests/support/legacy_symbols.hpp": "122fbb4a0acb8908e20ddf59b02134c6052b84bb9962091f1faf5e5e34926f76",
+    "tools/test_gm_sb_profile_arm.py": "74e0413038962aaab9e3f1befbae613f4fbed895abc4939ca4e76c0c2673a724",
+    "tools/test_provenance.py": "a3f50e9681685ddcbec00b70afe27d0838b5a59346caf37f287c621e5e9a9ebb",
+    "tools/toolchain.py": "ea525fa4ab4b06c3fc3c2c41c3f3ca70de20e403104288cc658a43c309c50120"
+  },
+  "scope": "Thirteen GM Sb/GMC/Captiva native methods. All65536 panel-key/event byte pairs, full16-bit touch coordinates plus signed/high-word argument edges, power-dependent three-byte mode packets and masked radar command. All byte status/previous-status pairs and subtype short-circuit sequences with callback mutation; exact log priority/tag/format/integer argument and post-log status reload. Version copies34 bytes after clearing80. All16-bit update progress and Captiva values, packed settings and byte aliases over16-KiB backing state. Actual GetBtInfo and CurrenPower; UI/key/subtype/Bluetooth/log and virtual output recorded. Three repeated calls compare full state/input and ordered trace. No VM or hardware."
+}

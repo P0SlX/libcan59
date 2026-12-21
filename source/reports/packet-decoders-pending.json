@@ -1,0 +1,722 @@
+[
+  {
+    "addr": "0x11f218",
+    "name": "CCanToyota::DealCarInfo",
+    "reason": "complex or unresolved body"
+  },
+  {
+    "addr": "0x12afec",
+    "name": "CCanHyundai::DealBaseInfo",
+    "reason": "complex or unresolved body"
+  },
+  {
+    "addr": "0x126590",
+    "name": "CCanSailWc::DealCarInfo",
+    "reason": "unknown call {'_ZN10CCanSailWc9DealSWKeyEhh'}"
+  },
+  {
+    "addr": "0x126e90",
+    "name": "CCanPSA::DealOutTemp",
+    "reason": "complex or unresolved body"
+  },
+  {
+    "addr": "0x12e144",
+    "name": "CCanCrosstour14::DealCarInfo",
+    "reason": "complex or unresolved body"
+  },
+  {
+    "addr": "0x12c282",
+    "name": "CCanBaojun::DealBaseInfo",
+    "reason": "unknown call {'_ZN10CCanBaojun12DealCommDoorEPh', '_ZN10CCanBaojun11Deal730DoorEPh'}"
+  },
+  {
+    "addr": "0x138ce0",
+    "name": "CCanAudiA3::DealBaseInfo",
+    "reason": "unknown call {'_ZN10CCanAudiA37DealKeyEh'}"
+  },
+  {
+    "addr": "0x143a18",
+    "name": "CCanBZC200::DealOutTemp",
+    "reason": "complex or unresolved body"
+  },
+  {
+    "addr": "0x142428",
+    "name": "CCanZtDMx5::DealBaseInfo",
+    "reason": "complex or unresolved body"
+  },
+  {
+    "addr": "0x139168",
+    "name": "CCanBZ::DealOutTemp",
+    "reason": "complex or unresolved body"
+  },
+  {
+    "addr": "0x145b18",
+    "name": "CCanDfFg580::DealBaseInfo",
+    "reason": "complex or unresolved body"
+  },
+  {
+    "addr": "0x140f90",
+    "name": "CCanCheryAiRuize::DealOutTemp",
+    "reason": "complex or unresolved body"
+  },
+  {
+    "addr": "0x14c892",
+    "name": "CCanCcH2::DealBaseInfo",
+    "reason": "unknown call {'_ZN8CCanCcH29RevCamSetEh', '_Z5Sleepi'}"
+  },
+  {
+    "addr": "0x14eb14",
+    "name": "CCanRwRx5::DealBaseInfo",
+    "reason": "missing argument _ZN4CCan15HandleKeyDirectEi"
+  },
+  {
+    "addr": "0x14fa18",
+    "name": "CCanHT_X7::DealOutTemp",
+    "reason": "complex or unresolved body"
+  },
+  {
+    "addr": "0x159854",
+    "name": "CCanJACRefineWc::DealBaseInfo",
+    "reason": "complex or unresolved body"
+  },
+  {
+    "addr": "0x154f54",
+    "name": "CCanBaicEC180::DealCarInfo",
+    "reason": "complex or unresolved body"
+  },
+  {
+    "addr": "0x15d54c",
+    "name": "CCanRenaul::DealOutTemp",
+    "reason": "complex or unresolved body"
+  },
+  {
+    "addr": "0x162db4",
+    "name": "CCanPSARzc::DealOutTemp",
+    "reason": "complex or unresolved body"
+  },
+  {
+    "addr": "0x169124",
+    "name": "CCanHanT_OD::DealOutTemp",
+    "reason": "complex or unresolved body"
+  },
+  {
+    "addr": "0x166eb4",
+    "name": "CCanAlsvinV7Wc::DealBaseInfo",
+    "reason": "complex or unresolved body"
+  },
+  {
+    "addr": "0x1680f0",
+    "name": "CCanRenaulKoleos::DealOutTemp",
+    "reason": "complex or unresolved body"
+  },
+  {
+    "addr": "0x16a298",
+    "name": "CCanBmwWithCD::DealBaseInfo",
+    "reason": "complex or unresolved body"
+  },
+  {
+    "addr": "0x16aadc",
+    "name": "CCanMondeoChiaxWc::DealBaseInfo",
+    "reason": "complex or unresolved body"
+  },
+  {
+    "addr": "0x166000",
+    "name": "CCanTouaregWc::DealBaseInfo",
+    "reason": "complex or unresolved body"
+  },
+  {
+    "addr": "0x16cd00",
+    "name": "CCanGolfWc::DealBaseInfo",
+    "reason": "complex or unresolved body"
+  },
+  {
+    "addr": "0x171314",
+    "name": "CCanSciRzc::DealBaseInfo",
+    "reason": "complex or unresolved body"
+  },
+  {
+    "addr": "0x16f094",
+    "name": "CCanVwWc::DealBaseInfo",
+    "reason": "complex or unresolved body"
+  },
+  {
+    "addr": "0x16fafc",
+    "name": "CCanToyotaWc::DealBaseInfo",
+    "reason": "complex or unresolved body"
+  },
+  {
+    "addr": "0x178704",
+    "name": "CCanGmWc::DealBaseInfo",
+    "reason": "complex or unresolved body"
+  },
+  {
+    "addr": "0x179b84",
+    "name": "CCanAudi_ZMYT::DealBaseInfo",
+    "reason": "complex or unresolved body"
+  },
+  {
+    "addr": "0x17a00c",
+    "name": "CCanAudi_ZMYT::DealOutTemp",
+    "reason": "complex or unresolved body"
+  },
+  {
+    "addr": "0x176de0",
+    "name": "CCanNissanWc::DealBaseInfo",
+    "reason": "complex or unresolved body"
+  },
+  {
+    "addr": "0x17a620",
+    "name": "CCanHyundaiWc::DealBaseInfo",
+    "reason": "complex or unresolved body"
+  },
+  {
+    "addr": "0x17b39c",
+    "name": "CCanCCWc::DealBaseInfo",
+    "reason": "complex or unresolved body"
+  },
+  {
+    "addr": "0x17c184",
+    "name": "CCanHondaWc::DealBaseInfo",
+    "reason": "complex or unresolved body"
+  },
+  {
+    "addr": "0x17da74",
+    "name": "CCanFordWc::DealBaseInfo",
+    "reason": "complex or unresolved body"
+  },
+  {
+    "addr": "0x17f694",
+    "name": "CCanBJ20Wc::DealBaseInfo",
+    "reason": "complex or unresolved body"
+  },
+  {
+    "addr": "0x17fbc4",
+    "name": "CCanDFWc::DealBaseInfo",
+    "reason": "complex or unresolved body"
+  },
+  {
+    "addr": "0x1803bc",
+    "name": "CCanChanACs75Wc::DealBaseInfo",
+    "reason": "complex or unresolved body"
+  },
+  {
+    "addr": "0x180b54",
+    "name": "CCanTrumpchiWc::DealBaseInfo",
+    "reason": "complex or unresolved body"
+  },
+  {
+    "addr": "0x18167c",
+    "name": "CCanChryslerWc::DealBaseInfo",
+    "reason": "complex or unresolved body"
+  },
+  {
+    "addr": "0x174610",
+    "name": "CCanPsaWc::DealBaseInfo",
+    "reason": "complex or unresolved body"
+  },
+  {
+    "addr": "0x182a54",
+    "name": "CCanBmwX1Wc::DealBaseInfo",
+    "reason": "unknown call {'_ZN11CCanBmwX1Wc9CalcRadarEh'}"
+  },
+  {
+    "addr": "0x183218",
+    "name": "CCanMzdWc::DealBaseInfo",
+    "reason": "complex or unresolved body"
+  },
+  {
+    "addr": "0x1840d0",
+    "name": "CCanBenzWc::DealBaseInfo",
+    "reason": "complex or unresolved body"
+  },
+  {
+    "addr": "0x184d34",
+    "name": "CCanVenuciaWc::DealBaseInfo",
+    "reason": "complex or unresolved body"
+  },
+  {
+    "addr": "0x185864",
+    "name": "CCanCrownWc::DealBaseInfo",
+    "reason": "missing argument _ZN4CCan15HandleKeyDirectEi"
+  },
+  {
+    "addr": "0x185d08",
+    "name": "CCanCrownWc::DealCarInfo",
+    "reason": "unknown identifier {'long'}"
+  },
+  {
+    "addr": "0x186148",
+    "name": "CCanJeepWc::DealBaseInfo",
+    "reason": "missing argument _ZN4CCan15HandleKeyDirectEi"
+  },
+  {
+    "addr": "0x18e380",
+    "name": "CCanX40Wc::DealBaseInfo",
+    "reason": "complex or unresolved body"
+  },
+  {
+    "addr": "0x18e58c",
+    "name": "CCanB502016Wc::DealBaseInfo",
+    "reason": "complex or unresolved body"
+  },
+  {
+    "addr": "0x18eaf8",
+    "name": "CCanX802017Wc::DealBaseInfo",
+    "reason": "complex or unresolved body"
+  },
+  {
+    "addr": "0x18f0ec",
+    "name": "CCanZtDmX5Wc::DealBaseInfo",
+    "reason": "complex or unresolved body"
+  },
+  {
+    "addr": "0x18d124",
+    "name": "CCanTeanaOldWc::DealBaseInfo",
+    "reason": "complex or unresolved body"
+  },
+  {
+    "addr": "0x18d788",
+    "name": "CCanCcH1Wc::DealBaseInfo",
+    "reason": "complex or unresolved body"
+  },
+  {
+    "addr": "0x18d8ac",
+    "name": "CCanGeelyVisionWc::DealBaseInfo",
+    "reason": "complex or unresolved body"
+  },
+  {
+    "addr": "0x18db5c",
+    "name": "CCanB502013Wc::DealBaseInfo",
+    "reason": "missing argument _ZN4CCan15HandleKeyDirectEi"
+  },
+  {
+    "addr": "0x18de04",
+    "name": "CCanX802013Wc::DealBaseInfo",
+    "reason": "unknown call {'_ZN13CCanX802013Wc9CalcRadarEh'}"
+  },
+  {
+    "addr": "0x186558",
+    "name": "CCanElysionWc::DealBaseInfo",
+    "reason": "complex or unresolved body"
+  },
+  {
+    "addr": "0x1870d0",
+    "name": "CCanHondaOldSysWc::DealBaseInfo",
+    "reason": "unknown call {'_ZN17CCanHondaOldSysWc8MediaCmdEhh', '_Z13Can_GetUIModev'}"
+  },
+  {
+    "addr": "0x1872c0",
+    "name": "CCanCcH6Wc::DealBaseInfo",
+    "reason": "complex or unresolved body"
+  },
+  {
+    "addr": "0x1884d4",
+    "name": "CCanChryslerCompassWc::DealBaseInfo",
+    "reason": "complex or unresolved body"
+  },
+  {
+    "addr": "0x188fc8",
+    "name": "CCanCcH2Wc::DealBaseInfo",
+    "reason": "complex or unresolved body"
+  },
+  {
+    "addr": "0x18f618",
+    "name": "CCanHmV70Wc::DealBaseInfo",
+    "reason": "complex or unresolved body"
+  },
+  {
+    "addr": "0x18fa1c",
+    "name": "CCanHmFmlWc::DealBaseInfo",
+    "reason": "complex or unresolved body"
+  },
+  {
+    "addr": "0x18fda8",
+    "name": "CCanFordMondeo2013Wc::DealBaseInfo",
+    "reason": "complex or unresolved body"
+  },
+  {
+    "addr": "0x190b70",
+    "name": "CCanHmM3S7Wc::DealBaseInfo",
+    "reason": "unknown call {'_ZN12CCanHmM3S7Wc8Temp2StrEih'}"
+  },
+  {
+    "addr": "0x190dc0",
+    "name": "CCanHondaAccord9Wc::DealBaseInfo",
+    "reason": "complex or unresolved body"
+  },
+  {
+    "addr": "0x189c44",
+    "name": "CCanBMW_ZMYT::DealBaseInfo",
+    "reason": "complex or unresolved body"
+  },
+  {
+    "addr": "0x18a368",
+    "name": "CCanSailRwMgWc::DealBaseInfo",
+    "reason": "complex or unresolved body"
+  },
+  {
+    "addr": "0x18ab84",
+    "name": "CCanB50OldWc::DealBaseInfo",
+    "reason": "missing argument _ZN4CCan15HandleKeyDirectEi"
+  },
+  {
+    "addr": "0x18b2bc",
+    "name": "CCanBydWc::DealBaseInfo",
+    "reason": "complex or unresolved body"
+  },
+  {
+    "addr": "0x18b510",
+    "name": "CCanCheryWc::DealBaseInfo",
+    "reason": "complex or unresolved body"
+  },
+  {
+    "addr": "0x18c668",
+    "name": "CCanBaoJunWc::DealBaseInfo",
+    "reason": "complex or unresolved body"
+  },
+  {
+    "addr": "0x195b10",
+    "name": "CCanSciLz::DealBaseInfo",
+    "reason": "complex or unresolved body"
+  },
+  {
+    "addr": "0x196bc0",
+    "name": "CCanRw550Wc::DealBaseInfo",
+    "reason": "complex or unresolved body"
+  },
+  {
+    "addr": "0x197304",
+    "name": "CCanLexus_ZMYT::DealBaseInfo",
+    "reason": "complex or unresolved body"
+  },
+  {
+    "addr": "0x1915ac",
+    "name": "CCanBaicHsS6Wc::DealBaseInfo",
+    "reason": "complex or unresolved body"
+  },
+  {
+    "addr": "0x19ac84",
+    "name": "CCanBencRzc::DealCarInfo",
+    "reason": "complex or unresolved body"
+  },
+  {
+    "addr": "0x19b948",
+    "name": "CCanChanAWc::DealBaseInfo",
+    "reason": "complex or unresolved body"
+  },
+  {
+    "addr": "0x19c0cc",
+    "name": "CCanDffg_Od::DealOutTemp",
+    "reason": "complex or unresolved body"
+  },
+  {
+    "addr": "0x19c9f0",
+    "name": "CCanRenaultWc::DealBaseInfo",
+    "reason": "complex or unresolved body"
+  },
+  {
+    "addr": "0x19dbd4",
+    "name": "CCanVenuciaM50vWc::DealBaseInfo",
+    "reason": "complex or unresolved body"
+  },
+  {
+    "addr": "0x19ddfc",
+    "name": "CCanVenuciaM50fWc::DealBaseInfo",
+    "reason": "complex or unresolved body"
+  },
+  {
+    "addr": "0x19e5d8",
+    "name": "CCanChanACx70Wc::DealBaseInfo",
+    "reason": "complex or unresolved body"
+  },
+  {
+    "addr": "0x1a26b4",
+    "name": "CCanFlatWc::DealBaseInfo",
+    "reason": "missing argument _ZN4CCan15HandleKeyDirectEi"
+  },
+  {
+    "addr": "0x1a2774",
+    "name": "CCan_SGMW_Wc::DealBaseInfo",
+    "reason": "complex or unresolved body"
+  },
+  {
+    "addr": "0x1a2a6e",
+    "name": "CCanLieBaoWc::DealBaseInfo",
+    "reason": "unknown call {'_ZN12CCanLieBaoWc9CalcRadarEh'}"
+  },
+  {
+    "addr": "0x1a2d00",
+    "name": "CCanZHWc::DealBaseInfo",
+    "reason": "complex or unresolved body"
+  },
+  {
+    "addr": "0x1a3820",
+    "name": "CCanNissanRich6Wc::DealBaseInfo",
+    "reason": "complex or unresolved body"
+  },
+  {
+    "addr": "0x1a72f0",
+    "name": "CCanLuxgenWc::DealBaseInfo",
+    "reason": "complex or unresolved body"
+  },
+  {
+    "addr": "0x1a4ed0",
+    "name": "CCanSitechDevCw::DealCarInfo",
+    "reason": "complex or unresolved body"
+  },
+  {
+    "addr": "0x1a7e0c",
+    "name": "CCanMgZsWc::DealBaseInfo",
+    "reason": "complex or unresolved body"
+  },
+  {
+    "addr": "0x1a92c0",
+    "name": "CCanChanACos1Wc::DealBaseInfo",
+    "reason": "complex or unresolved body"
+  },
+  {
+    "addr": "0x1ab524",
+    "name": "CCanDfJyX5Wc::DealBaseInfo",
+    "reason": "complex or unresolved body"
+  },
+  {
+    "addr": "0x1acb14",
+    "name": "CCanMZD_Rzc::DealCarInfo",
+    "reason": "complex or unresolved body"
+  },
+  {
+    "addr": "0x1adf88",
+    "name": "CCanOldFiestaWc::DealBaseInfo",
+    "reason": "complex or unresolved body"
+  },
+  {
+    "addr": "0x1ae43c",
+    "name": "CCanFiatAllWc::DealBaseInfo",
+    "reason": "complex or unresolved body"
+  },
+  {
+    "addr": "0x1af9a8",
+    "name": "CCanMitSubishiRzc::DealOutTemp",
+    "reason": "complex or unresolved body"
+  },
+  {
+    "addr": "0x1b523c",
+    "name": "CCanBmw2_Lz::DealBaseInfo",
+    "reason": "complex or unresolved body"
+  },
+  {
+    "addr": "0x1b56b0",
+    "name": "CCanTaTaWc::DealBaseInfo",
+    "reason": "complex or unresolved body"
+  },
+  {
+    "addr": "0x1b60a4",
+    "name": "CCanMahindraWc::DealBaseInfo",
+    "reason": "complex or unresolved body"
+  },
+  {
+    "addr": "0x1b46a8",
+    "name": "CCanLexusH_ZMYT::DealCarInfo",
+    "reason": "complex or unresolved body"
+  },
+  {
+    "addr": "0x1b8c98",
+    "name": "CCanB30T3::DealOutTemp",
+    "reason": "complex or unresolved body"
+  },
+  {
+    "addr": "0x1b8e7c",
+    "name": "CCanKaWeiWc::DealBaseInfo",
+    "reason": "complex or unresolved body"
+  },
+  {
+    "addr": "0x1bd578",
+    "name": "CCanAudiRzc::DealCarInfo",
+    "reason": "unknown identifier {'float8'}"
+  },
+  {
+    "addr": "0x1b7188",
+    "name": "CCanSwmRzc::DealOutTemp",
+    "reason": "complex or unresolved body"
+  },
+  {
+    "addr": "0x1b7b24",
+    "name": "CCanPsaScrRzc::DealOutTemp",
+    "reason": "complex or unresolved body"
+  },
+  {
+    "addr": "0x1bbbe0",
+    "name": "CCanWeiChaiWc::DealBaseInfo",
+    "reason": "complex or unresolved body"
+  },
+  {
+    "addr": "0x146b18",
+    "name": "CCanDffg::DealOutTemp",
+    "reason": "complex or unresolved body"
+  },
+  {
+    "addr": "0x147be0",
+    "name": "CCanB50_2016::DealBaseInfo",
+    "reason": "complex or unresolved body"
+  },
+  {
+    "addr": "0x1be018",
+    "name": "CCanGmExcelleWc::DealBaseInfo",
+    "reason": "complex or unresolved body"
+  },
+  {
+    "addr": "0x1be9b8",
+    "name": "CCanAudiWithCd_Lz::DealOutTemp",
+    "reason": "complex or unresolved body"
+  },
+  {
+    "addr": "0x1bf6e0",
+    "name": "CCanGmEnclaveWc::DealBaseInfo",
+    "reason": "complex or unresolved body"
+  },
+  {
+    "addr": "0x1c06e4",
+    "name": "CCanCrownhWc::DealCarInfo",
+    "reason": "unknown identifier {'long'}"
+  },
+  {
+    "addr": "0x1c0894",
+    "name": "CCanCrownhWc::DealBaseInfo",
+    "reason": "missing argument _ZN4CCan15HandleKeyDirectEi"
+  },
+  {
+    "addr": "0x1c1034",
+    "name": "CCanAudiWithCdXbs::DealBaseInfo",
+    "reason": "complex or unresolved body"
+  },
+  {
+    "addr": "0x1c1468",
+    "name": "CCanAudiWithCdXbs::DealOutTemp",
+    "reason": "complex or unresolved body"
+  },
+  {
+    "addr": "0x1c19bc",
+    "name": "CCanMitSubishiOutLanderWc::DealBaseInfo",
+    "reason": "complex or unresolved body"
+  },
+  {
+    "addr": "0x1c6708",
+    "name": "CCanSaicAllWc::DealBaseInfo",
+    "reason": "complex or unresolved body"
+  },
+  {
+    "addr": "0x1c2ac0",
+    "name": "CCanRenaulKoleosBaogu::DealOutTemp",
+    "reason": "complex or unresolved body"
+  },
+  {
+    "addr": "0x1c479c",
+    "name": "CCanInfinitiWc::DealBaseInfo",
+    "reason": "complex or unresolved body"
+  },
+  {
+    "addr": "0x1cc658",
+    "name": "CCanFordEdgeExplorerWc::DealBaseInfo",
+    "reason": "complex or unresolved body"
+  },
+  {
+    "addr": "0x1ce774",
+    "name": "CCanVolvoWc::DealBaseInfo",
+    "reason": "complex or unresolved body"
+  },
+  {
+    "addr": "0x1cbf90",
+    "name": "CCanOpelWc::DealBaseInfo",
+    "reason": "complex or unresolved body"
+  },
+  {
+    "addr": "0x1d2884",
+    "name": "CCanSAABWc::DealBaseInfo",
+    "reason": "complex or unresolved body"
+  },
+  {
+    "addr": "0x1d00e8",
+    "name": "CCanOpelAntaraLz::DealOutTemp",
+    "reason": "complex or unresolved body"
+  },
+  {
+    "addr": "0x1d4f18",
+    "name": "CCanUazWc::DealBaseInfo",
+    "reason": "complex or unresolved body"
+  },
+  {
+    "addr": "0x1dd420",
+    "name": "CCanYuTongFl::DealBaseInfo",
+    "reason": "complex or unresolved body"
+  },
+  {
+    "addr": "0x1de128",
+    "name": "CCanBzC200Lz::DealOutTemp",
+    "reason": "complex or unresolved body"
+  },
+  {
+    "addr": "0x1e7120",
+    "name": "CCanBaicEleOd::DealCarInfo",
+    "reason": "complex or unresolved body"
+  },
+  {
+    "addr": "0x1e1f7c",
+    "name": "CCanToyotaAlphaTy::DealOutTemp",
+    "reason": "complex or unresolved body"
+  },
+  {
+    "addr": "0x1e28a0",
+    "name": "CCanAudi2Lz::DealOutTemp",
+    "reason": "complex or unresolved body"
+  },
+  {
+    "addr": "0x1e9310",
+    "name": "CCanPorscheMrw::DealOutTemp",
+    "reason": "complex or unresolved body"
+  },
+  {
+    "addr": "0x1eb284",
+    "name": "CCanPeroduaWc::DealBaseInfo",
+    "reason": "complex or unresolved body"
+  },
+  {
+    "addr": "0x11d0f8",
+    "name": "CCanGolfBase::DealCarInfo",
+    "reason": "unknown call {'_Z16Can_IsAvmCamModev', '_Z13Can_IsCamModev'}"
+  },
+  {
+    "addr": "0x1f407c",
+    "name": "CCanAudiWc::DealBaseInfo",
+    "reason": "complex or unresolved body"
+  },
+  {
+    "addr": "0x1fb24c",
+    "name": "CCanG2Ts::DealBaseInfo",
+    "reason": "complex or unresolved body"
+  },
+  {
+    "addr": "0x1f5ed8",
+    "name": "CCanSubuarWc::DealBaseInfo",
+    "reason": "complex or unresolved body"
+  },
+  {
+    "addr": "0x1fc494",
+    "name": "CCanBaoTengWc::DealBaseInfo",
+    "reason": "complex or unresolved body"
+  },
+  {
+    "addr": "0x13dfc4",
+    "name": "CCanOldFiesta::DealCarInfo",
+    "reason": "complex or unresolved body"
+  },
+  {
+    "addr": "0x13ecf8",
+    "name": "CCanKadjar::DealBaseInfo",
+    "reason": "complex or unresolved body"
+  },
+  {
+    "addr": "0xc9f18",
+    "name": "CCanVolkswagen::DealCarInfo",
+    "reason": "complex or unresolved body"
+  }
+]

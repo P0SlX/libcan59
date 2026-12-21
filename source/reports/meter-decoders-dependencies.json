@@ -1,0 +1,32 @@
+{
+  "0xc8324": {
+    "addr": "0xc8324",
+    "name": "GetLgb1()",
+    "symbol": "_Z7GetLgb1v",
+    "types": [],
+    "return": "unsigned int",
+    "member": false,
+    "inferred_kuna_return": "unsigned int"
+  },
+  "0xc8334": {
+    "addr": "0xc8334",
+    "name": "GetLgb2()",
+    "symbol": "_Z7GetLgb2v",
+    "types": [],
+    "return": "unsigned int",
+    "member": false,
+    "inferred_kuna_return": "unsigned int"
+  },
+  "0xc48d0": {
+    "addr": "0xc48d0",
+    "name": "CCan::GotoWin(int)",
+    "symbol": "_ZN4CCan7GotoWinEi",
+    "types": [
+      "void*",
+      "int"
+    ],
+    "return": "unsigned int",
+    "member": true,
+    "inferred_kuna_return": "unsigned int"
+  }
+}

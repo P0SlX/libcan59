@@ -1,0 +1,213 @@
+{
+  "functions": 22,
+  "storage": "reports/audio-aux-globals.json",
+  "width_evidence": "reports/audio-aux-global-widths.json",
+  "storage_bytes": 11,
+  "instruction_repairs": [
+    {
+      "function": "0x14714c",
+      "reason": "Cmd1 consumes the mute result in R2, including the zero branch; timer stores only 16 bits.",
+      "evidence": [
+        "147158: 881a         \tldrh\tr2, [r3]",
+        "14715a: f502 727a    \tadd.w\tr2, r2, #0x3e8",
+        "14715e: 4290         \tcmp\tr0, r2",
+        "147160: d90c         \tbls\t0x14717c <_ZN8CCanDffg7SendVolEv+0x30> @ imm = #0x18",
+        "147162: 8018         \tstrh\tr0, [r3]",
+        "147164: f781 fce2    \tbl\t0xc8b2c <_Z13Gan_IsVolMutev> @ imm = #-0x7e63c",
+        "147168: 6823         \tldr\tr3, [r4]",
+        "14716a: 2199         \tmovs\tr1, #0x99",
+        "14716c: 6b1b         \tldr\tr3, [r3, #0x30]",
+        "14716e: 4602         \tmov\tr2, r0",
+        "147170: 4620         \tmov\tr0, r4",
+        "147172: b112         \tcbz\tr2, 0x14717a <_ZN8CCanDffg7SendVolEv+0x2e> @ imm = #0x4",
+        "147174: 2201         \tmovs\tr2, #0x1",
+        "147176: 4798         \tblx\tr3",
+        "147178: bd10         \tpop\t{r4, pc}",
+        "14717a: 4798         \tblx\tr3"
+      ]
+    },
+    {
+      "function": "0x172e74",
+      "reason": "One-byte volume packet is written at entry-SP-17 before sending. The stack-passed saved-register word is outside the four-argument SendCanData contract.",
+      "evidence": [
+        "172e8c: f755 fe42    \tbl\t0xc8b14 <_Z10Can_GetVolv> @ imm = #-0xaa37c",
+        "172e90: 682b         \tldr\tr3, [r5]",
+        "172e92: aa02         \tadd\tr2, sp, #0x8",
+        "172e94: 21c2         \tmovs\tr1, #0xc2",
+        "172e96: 6adc         \tldr\tr4, [r3, #0x2c]",
+        "172e98: 2301         \tmovs\tr3, #0x1",
+        "172e9a: f802 0d01    \tstrb\tr0, [r2, #-1]!",
+        "172e9e: 4628         \tmov\tr0, r5"
+      ]
+    }
+  ],
+  "functions_detail": [
+    {
+      "addr": "0x11fe4c",
+      "name": "CCanToyota::SendVolInfo",
+      "corrections": [
+        "Use int8_t for recovered signed-byte arithmetic/branches (LDRSB/SXTB); byte stores retain the same low eight bits."
+      ]
+    },
+    {
+      "addr": "0x125c86",
+      "name": "CCanAccord::SendVolInfo",
+      "corrections": [
+        "Use int8_t for recovered signed-byte arithmetic/branches (LDRSB/SXTB); byte stores retain the same low eight bits."
+      ]
+    },
+    {
+      "addr": "0x1278dc",
+      "name": "CCanPSA::SendVol",
+      "corrections": [
+        "Initialize discarded saved-register bits; all bytes in the sent packet are explicitly written before use.",
+        "Recreate contiguous scratch storage using original offsets; initialize unused padding so partial-word updates do not read indeterminate bits. Payload bytes follow the original explicit stores."
+      ]
+    },
+    {
+      "addr": "0x136e1c",
+      "name": "CCanChrOthRZ::RZCDCtrl",
+      "corrections": []
+    },
+    {
+      "addr": "0x13e818",
+      "name": "CCanCheryTiggo::SendVolInfo",
+      "corrections": [
+        "Use int8_t for recovered signed-byte arithmetic/branches (LDRSB/SXTB); byte stores retain the same low eight bits."
+      ]
+    },
+    {
+      "addr": "0x14714c",
+      "name": "CCanDffg::SendVol",
+      "corrections": [
+        "Restore R2=0 on the mute-zero virtual Cmd1 branch at 14717a, retained from MOV R2,R0 at 14716e."
+      ]
+    },
+    {
+      "addr": "0x14d904",
+      "name": "CCanCC_H6::SendVolInfo",
+      "corrections": [
+        "Use int8_t for recovered signed-byte arithmetic/branches (LDRSB/SXTB); byte stores retain the same low eight bits."
+      ]
+    },
+    {
+      "addr": "0x14fc40",
+      "name": "CCanHT_X7::SendVolInfo",
+      "corrections": [
+        "Use int8_t for recovered signed-byte arithmetic/branches (LDRSB/SXTB); byte stores retain the same low eight bits."
+      ]
+    },
+    {
+      "addr": "0x150108",
+      "name": "CCanChryslerOne::SendRadioInfo",
+      "corrections": [
+        "Initialize discarded saved-register bits; all bytes in the sent packet are explicitly written before use.",
+        "Recreate contiguous scratch storage using original offsets; initialize unused padding so partial-word updates do not read indeterminate bits. Payload bytes follow the original explicit stores.",
+        "Use int8_t for recovered signed-byte arithmetic/branches (LDRSB/SXTB); byte stores retain the same low eight bits."
+      ]
+    },
+    {
+      "addr": "0x1501a6",
+      "name": "CCanChryslerOne::SendDiscInfo",
+      "corrections": [
+        "Recreate contiguous scratch storage using original offsets; initialize unused padding so partial-word updates do not read indeterminate bits. Payload bytes follow the original explicit stores.",
+        "Use int8_t for recovered signed-byte arithmetic/branches (LDRSB/SXTB); byte stores retain the same low eight bits."
+      ]
+    },
+    {
+      "addr": "0x163778",
+      "name": "CCanPSARzc::SendVol",
+      "corrections": [
+        "Initialize discarded saved-register bits; all bytes in the sent packet are explicitly written before use.",
+        "Recreate contiguous scratch storage using original offsets; initialize unused padding so partial-word updates do not read indeterminate bits. Payload bytes follow the original explicit stores."
+      ]
+    },
+    {
+      "addr": "0x167c94",
+      "name": "CCanQorosBnr::SendVolInfo",
+      "corrections": [
+        "Initialize discarded saved-register bits; all bytes in the sent packet are explicitly written before use.",
+        "Recreate contiguous scratch storage using original offsets; initialize unused padding so partial-word updates do not read indeterminate bits. Payload bytes follow the original explicit stores.",
+        "Use int8_t for recovered signed-byte arithmetic/branches (LDRSB/SXTB); byte stores retain the same low eight bits."
+      ]
+    },
+    {
+      "addr": "0x169396",
+      "name": "CCanHanT_OD::SendVolInfo",
+      "corrections": [
+        "Use int8_t for recovered signed-byte arithmetic/branches (LDRSB/SXTB); byte stores retain the same low eight bits."
+      ]
+    },
+    {
+      "addr": "0x172e74",
+      "name": "CCanFordRzc::SendVol",
+      "corrections": [
+        "Restore byte written by STRB at 172e9a to entry-SP-17 and sent from that exact address at 172e9e.",
+        "Use int8_t for recovered signed-byte arithmetic/branches (LDRSB/SXTB); byte stores retain the same low eight bits."
+      ]
+    },
+    {
+      "addr": "0x1a34ca",
+      "name": "CCanChryslerOneHc::SendRadioInfo",
+      "corrections": [
+        "Initialize discarded saved-register bits; all bytes in the sent packet are explicitly written before use.",
+        "Recreate contiguous scratch storage using original offsets; initialize unused padding so partial-word updates do not read indeterminate bits. Payload bytes follow the original explicit stores.",
+        "Use int8_t for recovered signed-byte arithmetic/branches (LDRSB/SXTB); byte stores retain the same low eight bits."
+      ]
+    },
+    {
+      "addr": "0x1a3568",
+      "name": "CCanChryslerOneHc::SendDiscInfo",
+      "corrections": [
+        "Recreate contiguous scratch storage using original offsets; initialize unused padding so partial-word updates do not read indeterminate bits. Payload bytes follow the original explicit stores.",
+        "Use int8_t for recovered signed-byte arithmetic/branches (LDRSB/SXTB); byte stores retain the same low eight bits."
+      ]
+    },
+    {
+      "addr": "0x1b24ba",
+      "name": "CCanAccord_Bnr::SendVolInfo",
+      "corrections": [
+        "Use int8_t for recovered signed-byte arithmetic/branches (LDRSB/SXTB); byte stores retain the same low eight bits."
+      ]
+    },
+    {
+      "addr": "0x1c0508",
+      "name": "CCanCheryTiggoXp::SendVolInfo",
+      "corrections": [
+        "Use int8_t for recovered signed-byte arithmetic/branches (LDRSB/SXTB); byte stores retain the same low eight bits."
+      ]
+    },
+    {
+      "addr": "0x1dc0da",
+      "name": "CCanHondaSpiriorLz::SendVolInfo",
+      "corrections": [
+        "Use int8_t for recovered signed-byte arithmetic/branches (LDRSB/SXTB); byte stores retain the same low eight bits."
+      ]
+    },
+    {
+      "addr": "0x1df0b0",
+      "name": "CCanAudiXp::SendVolInfo",
+      "corrections": [
+        "Use int8_t for recovered signed-byte arithmetic/branches (LDRSB/SXTB); byte stores retain the same low eight bits."
+      ]
+    },
+    {
+      "addr": "0x1e1714",
+      "name": "CCanSubaruForesterXbs::SendVol",
+      "corrections": [
+        "Initialize discarded saved-register bits; all bytes in the sent packet are explicitly written before use.",
+        "Recreate contiguous scratch storage using original offsets; initialize unused padding so partial-word updates do not read indeterminate bits. Payload bytes follow the original explicit stores.",
+        "Use int8_t for recovered signed-byte arithmetic/branches (LDRSB/SXTB); byte stores retain the same low eight bits."
+      ]
+    },
+    {
+      "addr": "0x1f2dd8",
+      "name": "CCanToyotaTs::SendVolInfo",
+      "corrections": [
+        "Use int8_t for recovered signed-byte arithmetic/branches (LDRSB/SXTB); byte stores retain the same low eight bits."
+      ]
+    }
+  ],
+  "validation": "reports/arm-source-selectors-differential.json",
+  "integration": "Five auxiliary methods execute as real internal dependencies of source selectors; each auxiliary method also has a direct entry comparison."
+}

@@ -1,0 +1,784 @@
+{
+  "schema_version": 2,
+  "result": "pass",
+  "inputs": {
+    "original": "../libcan59.so",
+    "reconstructed": "build-arm/reconstructed/libcan59.so",
+    "hardware": "../libts59xhw.so"
+  },
+  "build": {
+    "command": [
+      "cmake",
+      "--build",
+      "/home/fsavoure/Documents/BMW/libcan59/source/build-arm",
+      "--target",
+      "can59_reconstructed",
+      "-j",
+      "4"
+    ],
+    "returncode": 0,
+    "output": "[1/10] Building CXX object CMakeFiles/can59_profile_initializers.dir/abi/profile_initializers.cpp.o\n[2/10] Building CXX object CMakeFiles/can59_abi_leaf.dir/abi/leaf_functions.cpp.o\n[3/10] Linking CXX static library libcan59_profile_initializers.a\n[4/10] Building CXX object CMakeFiles/can59_native_commands.dir/abi/native_commands.cpp.o\n[5/10] Linking CXX static library libcan59_native_commands.a\n[6/10] Building CXX object CMakeFiles/can59_jni_getters.dir/abi/jni_getters.cpp.o\n[7/10] Linking CXX static library libcan59_jni_getters.a\n[8/10] Building CXX object CMakeFiles/can59_state_functions.dir/abi/state_functions.cpp.o\n[9/10] Linking CXX static library libcan59_state_functions.a\n[10/10] Linking CXX shared library reconstructed/libcan59.so\n",
+    "cache": "build-arm/CMakeCache.txt"
+  },
+  "source_sha256": {
+    "CMakeLists.txt": "1313c550756511f329cd5ad0df1208a9ca6ce087ff6be7463d53095ff2df249f",
+    "abi/amplifier.cpp": "cba2f26cc7657de08164d30d0850687c9fe71cdbf964ef1d637655db3a0b29a1",
+    "abi/arm_sender.cpp": "bec7bdf790094860ace12dab14ee32661ee7b94d4376b2119341f4e90be400f6",
+    "abi/audio_aux.cpp": "282bc5392152940612f7e8ac21aa0c08eaa5767bd71e1120410e9f8557961db7",
+    "abi/base_control.cpp": "12eba14c10fefe68e4cb23826737e86d6a5e526e4f84f7a9a89a2d0cc087bfb1",
+    "abi/base_info.cpp": "884884611fc97c9f91c8b85e06134b87e78173d1ede51f62cbc4bcfcba1ae8c4",
+    "abi/bcd_converters.cpp": "903fce894d84247a35f5cc0e1ce45ba8afc465e2ebe398f6b0b3f21b54890b79",
+    "abi/bmw_mini_getters.cpp": "69bab552fada0086933d78d2ebcdd7053553092b3973a7718316d69d647556be",
+    "abi/bmw_mini_profile.cpp": "ea7ec50527659e4340d17bf2e491aeda18d2d68d5a0c1bad9fdf97b36ae3fa81",
+    "abi/bz_log_decoders.cpp": "f28541b4ae846d9f736b98051f03cb5fe94a420b4ef940b72a899814665f0ae1",
+    "abi/bz_memory_jni.cpp": "1133a89d892feb5823d5dde75a4b91be861f3d4353c2ea4acc43c73368eceb19",
+    "abi/bz_profile.cpp": "642bac5bffbaf4a5d8d208ac024e39570ef28cb6a66634662cc0e6ada4601e75",
+    "abi/callbacks.cpp": "dded0527900097a1d568b3cfba2e0f709e7bd149e4a1707c387648179bbd70c8",
+    "abi/car_info_getters.cpp": "6c477dceb5656cea9ba632585f3d03f1791bd915fa353b4f785b041536f030aa",
+    "abi/car_settings.cpp": "49a7aa0bef2e8262ce1659e46a96e21720b9da054c130cd249a52c3be60c9d39",
+    "abi/climate_decoders.cpp": "8f3d0b5b8f5c2e5736ce3d701e9a8d106f075fd39930c39cc4d3daafd8583eb1",
+    "abi/common_bridge.cpp": "da24d3a9940d3cbd7aaf6352476bd7c95931c408c705e90136b6b8e9d67922cd",
+    "abi/common_car_aux.cpp": "cc1eb9eee413cd693611cb2575906ca91bc41544ff15816b2b1141b332174dfd",
+    "abi/common_car_commands.cpp": "3781730901c2a0af2d09bb4f4504b3715becb76a59d56e60049669060085eaaa",
+    "abi/common_command_getters.cpp": "505254e746935b460c593358f334e107977f1ad1796ee85c082bdd6499867d82",
+    "abi/constructors.cpp": "779eaf674a04815bcce15fa07012b8bb6d608693cac707fd645ca1f894f34ff1",
+    "abi/core_jni_getters.cpp": "a7a07baab4f902ee862397da98c86bc05a67138d83babc8d494e583646c880a9",
+    "abi/core_module.cpp": "85444f0a4144fdede921523eda840e09aba350945840a7149aad9dc0ad217a50",
+    "abi/destructors.cpp": "10da907078201f0e26f0276e9a11b264e120c2c1a169a1224429bf28dcfd562c",
+    "abi/door_state.cpp": "9bdd37d3a31aa971537dc9cefdb57d72f3cb97b2c2cd334253339581af953940",
+    "abi/ecd_keys.cpp": "f62f25c2643f162dfed64c9a32ed4e418b059a05f9706c3f117558d2a0ee7988",
+    "abi/equalizer.cpp": "1e27b4907bff5603ae970a2bd731f9ac756a2b16e6accd4797d2bba13f92bfbc",
+    "abi/extended_car_aux.cpp": "dfa6463b7edd6ee112e23bf557d9274f643188dc52bbc571186b6d4d2a2475fb",
+    "abi/extended_car_commands.cpp": "cab34218d2c65194a034593c2bea0703cddb568f77f28cf4cb710e685b8d1a8a",
+    "abi/factory.cpp": "778fecde61cd1cf7c857ec83d5048025b2033de381f53a9e1a63a9a39dc4fbd0",
+    "abi/fiesta_persistence.cpp": "c336846a6df9b57cda3f518d6ac86eb48ebc1edc038af9a908703145d97f003a",
+    "abi/ford_aux_profile.cpp": "bc6a2441676983bc4133212ec617f7db9277acb8fba75e15a4797c1a1c353689",
+    "abi/ford_getters.cpp": "cda5bcbd630b55d14c3745be81c5ff52d0e26db402be5152f8b7d1a7d1ed47b4",
+    "abi/ford_mustang_profile.cpp": "bf9c5c90691e62d151380b40a23feb027510583859cc8e9906e2194e4821859d",
+    "abi/ford_profile.cpp": "f2ba112ab1cb786b37e99df6a5d7b9b26e1779ed2d57ff348d14084a82ffa837",
+    "abi/ford_rp3_xp_getters.cpp": "70f539631f2064b00a2b882da6a4cee1d97cb5ae5b7592a1abbffc203c556479",
+    "abi/ford_rp3_xp_profile.cpp": "a47385e374c1a6b2b9fe252990031384274f7c701a06c21c60c973f0fa63b14d",
+    "abi/ford_rzc_getters.cpp": "a6db850a95f11ad84c84d27980ee7a039679615be8ed0f7000408cab7d6a8528",
+    "abi/ford_rzc_profile.cpp": "c336f2ad46a30b15c29aa8b2a59b627242288622c651bb5691274aaa1321b444",
+    "abi/ford_transit_profile.cpp": "6e020ba1f0b9d56dd97fe78daf27958bfb6c2b9884113758095bc7c7bd247dc6",
+    "abi/ford_wc_commands.cpp": "7d1571574882d78b374eb2e23945b46470a2802eefff9f265b8c048693e053a4",
+    "abi/ford_wc_getters.cpp": "cacf8a70f1f8528a2e100a9d2df4c7510f3aed927108e6029d58ebb21475732f",
+    "abi/ford_wc_profile.cpp": "0fff5ebf8ce4944d8ff968737a2ce3152e6e3089f9a9613fb2cb5ffbabc42c0a",
+    "abi/ford_xc_commands.cpp": "25e2b1e6d99ead991d8e039446d3f8e7eb3e3727806b496c6de2654b0e4691cd",
+    "abi/ford_xc_getters.cpp": "7f0b5c4922a7bd5e3a3d6af56cdeea2512dc8ef1f0430f218871e39ee012d986",
+    "abi/ford_xc_profile.cpp": "8ba9bc4ded96c9cfeb3c85fd9bf7d306bbaf0dca8cc6217a426d3ebaf11a2211",
+    "abi/ford_xfy_profile.cpp": "4be3c3f0b8d35997a0aa1038d6e5723652d1be34f6baaee81d775375cca8d793",
+    "abi/formatted_sources.cpp": "76cdaf5dae3f7180dfcba41271b63d8a151bfde52a88182f2cc300177b8efe83",
+    "abi/gm_onstar_jni.cpp": "f26688bb28c2e6b7d096ac6b2ff351ad54472756d4a9e8ee96df010b5a479ad2",
+    "abi/gm_profile.cpp": "789e61a4fd07bda79e30dc7592d724c676f09052e0548938fe789edb9c70f9ee",
+    "abi/gm_rzc_getters.cpp": "d2b8a03d1e50058a7626efd622314b5db566e5f4482030dd0db1ec830a1d0f35",
+    "abi/gm_rzc_jni.cpp": "b24dabb5ddfa79a37cdc473fb8144326d16a159666428329472ff0bfaaf49e29",
+    "abi/gm_rzc_profile.cpp": "9ce4ab6a3bdbf12e282e2ebfca9c0bd02302b468cdbab58f59089b3558121a7f",
+    "abi/gm_sb_profile.cpp": "b241340dc7b1650ae3a619ac456a09b1c009684b2a534c578d2df1ff85a01948",
+    "abi/gm_wc_getters.cpp": "deabb3b2c4cfadf51fb2e3d22e5b7883ace6672588901dce391c698df2baf6b6",
+    "abi/gm_wc_jni.cpp": "51d1484cabebd68a2058348153252dd68eb3d7ae6c85a98f65f9fa8e09915073",
+    "abi/gm_wc_profile.cpp": "1b31dd2548277be51f186bc7ec4234aaae9e340e23814cdf30e6c62d03080dce",
+    "abi/golf_aux_getters.cpp": "53bf900684ae223e987b7719f2eb7ce7b5b4f0ff4971474ef6f01302d7969a98",
+    "abi/golf_base_profile.cpp": "ade814fb5d12fa140daedeaf79c842ae23894d07b2d600c1bf69a28847178258",
+    "abi/golf_base_xp_profile.cpp": "319649d977e71ab1a78eb580c435a3b615c9fc8a3b1f6e538de0fb694e7e2025",
+    "abi/golf_getters.cpp": "979e0b243553a0db67fde96a417974fe9a9b6be0e47b2285bf90be6c85abcd77",
+    "abi/golf_wc_driving.cpp": "494ebd0abeea7e4be0c2449a684433a15fbafd44e5305b51a51c6c1d38cb8874",
+    "abi/golf_wc_getters.cpp": "c70fe4c78edcda841533ab97f4fdf03152678f2c36dfe8f05d5348962f207119",
+    "abi/golf_wc_profile.cpp": "8785c42f9bac78f42db8b144ea7e19975334c35c69f8d77712e41401deaf698d",
+    "abi/handler.cpp": "6deced42f6db982dcd6b85e24422a6e8687ffeea01d0f4572070443006d0f2c1",
+    "abi/host_compass.cpp": "98f454c0b41951a51e95d8eddd3b05021f44f3ca7db748692c3b56255aabe882",
+    "abi/id3_senders.cpp": "f3f0e7961c7777621d0d47d51db74c09d3d793628ffec063093973a8996f92e8",
+    "abi/id3_text.cpp": "e6485c7e7fd0de9a55c773a98fd764270133e064350175bf66d096fc881441b9",
+    "abi/jni_commands.cpp": "8d9dd6720ec0c19cee327ff58bed827d0fc8f1e2a201d6d23cad77bb838f92f3",
+    "abi/jni_getters.cpp": "6e134e1f0cde98d0fa1bc9f7d367a5caafe1bd2acb210ce406d4c28bffc5a8c6",
+    "abi/jni_onload.cpp": "49fce91fe20678f31c925695be8b98ef65802c967cfc8313bd7ae1e43adb5575",
+    "abi/jni_query_bridge.cpp": "0b39c687dd985387a7415dd417f139936a9f04c3a10d2447cc209afd9a6989a0",
+    "abi/jni_registry.cpp": "e8ebfc07abef4bf4ce605bae918397644767fb8ae54af83a616d80742e5d4fe5",
+    "abi/jni_unload.cpp": "3ea7daee83741587fffc4e16d2314470201294a33ac5b0d5cbd4068d91ac8391",
+    "abi/key_translation.cpp": "d08e8b05604f69f743e098e3b5e3fbfa04876332d0e0831fd88a3dce05f6e263",
+    "abi/keys.cpp": "fcff576ff242f03f4fb62ab422ecca99452c771a3c10f603c5623dd976d75c72",
+    "abi/leaf_functions.cpp": "f993fbb5077542f3ef11297e90d061ce91f72b82621aef3f1f2a2d1174e7361a",
+    "abi/lifecycle.cpp": "94b268825bd8bdfeef499c7fb36e14d4b11056e5002068504b4f5ce8337e2c66",
+    "abi/magoten_getters.cpp": "565c2727d508e7d0dd0f6c072ad1f65c683af06c126963b9505890ca220ddc90",
+    "abi/main_loop.cpp": "ed018b97fb5ed72b3d5eab974b5c05e15b65b7de55d8d9d51060dba73d2abd6e",
+    "abi/media_bridge.cpp": "c511740e79ce7c8dc33f5c8996a1061ef4548134b471f494734f8e095da073d4",
+    "abi/media_decoders.cpp": "1a56e3aff3abfd7a3ded773f4f1efae3a66527217fab649ad8f253ca5fa20da4",
+    "abi/media_details.cpp": "8045c60fde0b8f00097bdb12025dd826b7efa2c6504e0e461fc8afeae5595822",
+    "abi/media_getters.cpp": "f4b2189361ecd75ae1b6c738a76c4014ccf475b176038d839e4a128e38df6f79",
+    "abi/media_state.cpp": "1b27b4d02537f033be28d463b5f02710ea379bdd3ced8a71adb6ebf6fd58cfa8",
+    "abi/message_dispatchers.cpp": "9341fc3c51242cf61b869fe54559e45d01177f006b223d2c4d553b3365e81228",
+    "abi/meter_decoders.cpp": "4de7977516786a6833c7128fe1fefb7df415c1ab2e8a587f8a843c6beaf443e1",
+    "abi/native_can.cpp": "613327e3eeeb370240ec0918a1390e4f13ffaf4a37111811a7ae54492916407f",
+    "abi/native_can_destructor.cpp": "ecc8add68f92f290481802c5d45e0465bbf646483940668d4c42d81ed630f9fe",
+    "abi/native_can_iap.cpp": "f869ea48b991f7511246f7172932e53f93a5433ca12780eb8c275c661fee9d66",
+    "abi/native_commands.cpp": "c52d7479a460abd1330a9f73d64aedb9e425c69064dbf5899ae081fb1e7cd468",
+    "abi/navigation_bridge.cpp": "ad0f3e509d1d49bf1f54fcbb2486e15d449850f385f14c13e8732b51a9ecce9f",
+    "abi/navigation_senders.cpp": "7c0d3d015c956b42dfb7043eb43bed050aa2991bd0185b6b6cc09b06f1866a9e",
+    "abi/nissan_getters.cpp": "3558c6d57a1d8045f91deb95e2306304b1024deb21bc8102939f44127c993bd3",
+    "abi/nissan_profile.cpp": "37725fbb7839bea8b3f9e3ce3d6a4b5298667236282f0b266c8bdfca027a2fa6",
+    "abi/nissan_rzc_jni.cpp": "fd466bff2e9719b99efe6aab592632ce17e6bdb8b741f6b9975511eb94698bad",
+    "abi/nissan_rzc_profile.cpp": "49d399d65f3f76c61f11c81d4cb5b7477d2462f16b4599c394f271939bc1cf14",
+    "abi/old_fiesta_remaining.cpp": "fcd74d6b132f6de224bd381d1291b2e86560fbe24e5fa043b059124d705e9bce",
+    "abi/out_temperatures.cpp": "23da8d19592b76bf3d625e659886675d0394b8a950b8f9a73ad98cb47b4e952f",
+    "abi/p_keys.cpp": "644627a7ca19fa20fdc45e475c106dd2bb4bded1699b53ccf2a20c6fdf4052af",
+    "abi/packet_decoders.cpp": "c997d2047fba73d6a62f60bf8fed4dbde1401a90158d00ebdcae4ba2a467b3ef",
+    "abi/pan_keys.cpp": "d3a189e21f3976a500018d6aa4231b9204aec8da5253b39c81272ab14c7dbb3b",
+    "abi/phone_senders.cpp": "ce6e79c1ed654b351e2f63f0ea3e5463f1208a163be42fe78171b136af6cdfc9",
+    "abi/profile_initializers.cpp": "a02609af8f19e3aeb306cd3e7e8aea9e75b6944c9b1d9ed87f67d962afe4d3c0",
+    "abi/profile_lifecycle.cpp": "e9a1b33fc6112b30851f45d7291c9b661e6b0b85e656ebc54a04231899c0efa3",
+    "abi/psa_bz_getters.cpp": "29e2fc56b58b904d0cf2bbb1b0219746deaf9c8a2e1ac5230defc36d7ec30549",
+    "abi/psa_memory_jni.cpp": "390975f22b9322434796bd274f2e44bf70c5e3fe01c5585621a4e8ecdaba5792",
+    "abi/psa_profile.cpp": "843ef5fcbae03dd7e3728f848defb34ba293eb64d02d7721a12d276c6c65ab0e",
+    "abi/psa_rzc_profile.cpp": "f2f1b264d6c8e1283a649d9ec3c40d3daac9f35fbb1a4bb7a44fc4d5b6b65b97",
+    "abi/psa_source_jni.cpp": "6c7ec33ea37f5b939da45dfdd518c4bb64b98e55cc730ead09b43ffa6ba7207f",
+    "abi/psa_source_profile.cpp": "381186a524545b80ae4c4dfce4a8818d7027ff2407188405bedc15e59cedaff1",
+    "abi/psa_wc_jni.cpp": "cc46f90be9dc7c9d645a895b3415ffe03a4ba86b0c645684ea82feeb7c8d5aec",
+    "abi/psa_wc_profile.cpp": "455924546fea4e2620980929776856563c57cf6d9de8c073a34ec1ff63cfe4db",
+    "abi/query_aux.cpp": "b4796cc983f2d9e033a3cbffb3f2bece5bb90b970d62128769eef92b61cdff0e",
+    "abi/query_senders.cpp": "e0f44fac62975d6ccde5da1bb0f47d0916212d019c28e192d716209fd65fc35b",
+    "abi/radar_aux.cpp": "d461918720db665839374f9a678ca4908a2bb3a34c23ed8047d67079ed1781fd",
+    "abi/radar_conversions.cpp": "997e46e49b3c4df149bcaffb4560e9f86d3942fec271d6a9176c32a76bc836bc",
+    "abi/radar_decoders.cpp": "5b615deaae3c177ae75b9e6f5df1db430ef3cc085104d5dce4200dae37e8459c",
+    "abi/runtime.cpp": "4cf6c7ba55387ba6c80594cf1e8a36ee23f68169117047c3bdd632b9dd3ab484",
+    "abi/runtime_sleep.cpp": "5b034c77ef28f323f02df1ae42641855f780d03c197f22bffe51b647f34d682b",
+    "abi/runtime_time.cpp": "8aacfc4f4ad28138cfadd9510386ac9a5fdf5c6f38f3c8dabf7598536797b9dc",
+    "abi/settings_decoders.cpp": "a4980fc3b630d58565d4dab03918eddb45bdc6092a1d77cbb62698b9ce5719c0",
+    "abi/singleton_profiles.cpp": "b5bb7d90cba3f35e266cb2c0ff37593c9ae837e89fbd596f1b3be8e6deb86b07",
+    "abi/singleton_profiles_chunk_b.cpp": "dc36062eade72ca63d6aef9937b98aa18403c33d06649adf38a7a68de50eeef4",
+    "abi/singleton_profiles_chunk_c.cpp": "9f96cb2617c2aee9c18290af5e6dbf1060003609914ded1f413cef9be50559ab",
+    "abi/singleton_profiles_chunk_d.cpp": "0275943ad0ac15661de85819e0e8de93bebcd959a01ae58a4df19b5f44549c52",
+    "abi/singleton_profiles_chunk_e.cpp": "aa613f5ff396fbde3b2ff40f906f21ba6b36e9dd911ede980b590fd0f4344e2f",
+    "abi/singleton_profiles_chunk_f.cpp": "a6859caff57d0eba4b3d2fb6dda3d556245dea53e7c10cf712917782067999e5",
+    "abi/singleton_profiles_chunk_g.cpp": "26d568eaaeb2563d6ffd817c766cad188af652bcae1b79e693b4e1d90ad499e0",
+    "abi/singleton_profiles_chunk_h.cpp": "6804d56dda9ba257e86f24e1433a6c9575c772093208b4ddad2bdc0ace784a04",
+    "abi/singleton_profiles_chunk_i.cpp": "d4b2f9731ffca78d83b2ea4be202a5b6e326d5d0fb56e67c44ebe9271ce2cef6",
+    "abi/singleton_profiles_chunk_j.cpp": "83b0abcc454b36cafaaf9e85b5072aface6c744b3bf2de0d094df162ea2999bc",
+    "abi/singleton_profiles_chunk_k.cpp": "a6c44a0c78b326c9d5de5628ce5de6a3314b751be68fc79bab59367735a12f4b",
+    "abi/singleton_profiles_chunk_l.cpp": "f2885d695590429371ecc4409dca4b45d55f923f045df50785a25e774a2d9b8c",
+    "abi/singleton_profiles_chunk_m.cpp": "2753ed6820a01c5d8533d265c3e1c08a15c69586ad721f5554dc85990e144d20",
+    "abi/singleton_profiles_chunk_n.cpp": "019ece84d0f5b77669c94801911da091c115afa6641b6be60a8d2e165281607c",
+    "abi/singleton_profiles_chunk_o.cpp": "bc198acd6ab43549a4101eca5438dbc20865da3cc5c1419e953c6f1a7704d95f",
+    "abi/singleton_profiles_chunk_p.cpp": "ab37e582ebea50c3cbe54c43c2f2d6a0cfbb79ae951d05e4a983e67de98c827c",
+    "abi/singleton_profiles_chunk_q.cpp": "a61666032c896efd8b5df6319a8555ad20d534036df99eb2700ceb2baa245c81",
+    "abi/singleton_profiles_chunk_r.cpp": "97a1f405f3517957d4c01a73f60795a41d9deef83185f0b63b37dca73d3041bc",
+    "abi/singleton_profiles_chunk_s.cpp": "bb65b1d9b2299db2c6f6ed618f2a9fa2b47311301e9a362ab538d26d01659e05",
+    "abi/singleton_profiles_chunk_t.cpp": "9ac3ed6e2f52b5ff9cd4cfd9fd509aedc135ef42da6a7a7441e09fbe00041691",
+    "abi/singleton_profiles_chunk_u.cpp": "a6a704d458c27908f8d2b856aaa872edf5fc6194fa83dc9063821e16716b2121",
+    "abi/singleton_profiles_chunk_v.cpp": "6b65b19c61ae659d4b69f4ef3468e567e7279852cf816deb9c672dbafbc01549",
+    "abi/source_control.cpp": "dea3e9dbb59b70d544e3f837d87cca7f2b3441d59f52a88d49d5783bc8f49eea",
+    "abi/source_packets.cpp": "668aba57bb7a14b7a7953cd0c3f9daa5de8878b7ac0ed6246a262d35336031b9",
+    "abi/source_selectors.cpp": "1f8eac63cf9cbde2f7de4873b71cb7c206fbf0a434855ce02a1e259ab098f367",
+    "abi/source_senders.cpp": "9e2e6cb5451985a6a0323bb46f50c77fd45ca14fdd8795b2df6b0f5935e8e4b7",
+    "abi/startup.cpp": "1284cf0ebadb99a1d22e6a639fa2bd4d45def1aa74c2c1625ba460d0afe6040e",
+    "abi/state_functions.cpp": "3cdb67fa4c7884c1d05909970d2ecfe1a94f137dc47cc8e8ba2712118f3a772a",
+    "abi/sw_keys.cpp": "8d702af517827c62b15e469ec88f99713f50a85d2c67ada0626016d617d1d458",
+    "abi/temperature_aux.cpp": "acbe57155cbc295b8cfca9d33c043d62c19aa999914876823addac218bfafbf4",
+    "abi/temperature_conversions.cpp": "1343438f0d53afd9ab7ddd699f2a2f7b089416b757f3711d2430cf64ea95ff4d",
+    "abi/time_senders.cpp": "8f132170dfcfba3ca1a4a9702d8744282a26c02986a900a71f4f1875eba521df",
+    "abi/touch_camera.cpp": "cc7d5f812670cd77c5106ab29594133ac4efb712a11079755aa7446ca419cbbe",
+    "abi/toyota_bnr_profile.cpp": "a8acfdc247a1a08614a40c9fd49f77abf60745ce5b972772d070a98892fd55bc",
+    "abi/toyota_dj_getters.cpp": "d10581a35fe59622f48d385fbda47e244fe771bcb708cb90aef4bc1e39f2ec79",
+    "abi/toyota_dj_profile.cpp": "856eee1fd5e1e8e9010e9a5094e55ce36eac5931d68dc635f3f5d31aac0ad8cb",
+    "abi/toyota_honda_gm_getters.cpp": "9ed154188c04d5393622378f50f19654ee5770634cecca9e083a29cc17e6dcd8",
+    "abi/toyota_profile.cpp": "afe9c17ae7fb20dd6c1f88609191ef2b64e36eeb861893d5f4a0a65a4eedb1c2",
+    "abi/toyota_rzc_commands.cpp": "325dd215a9703bc0e7b12a9ebacda1d6b19c1adebda193aa1e2715a4a67541d7",
+    "abi/toyota_rzc_getters.cpp": "e1a3a7414b2324446ebd5feae977c8f9389e4b5df37f8d7b43ccdc9f70ba4967",
+    "abi/toyota_rzc_profile.cpp": "5aa665c9267cbeeb3e879459fb7c8e0b1f32ff4fbdd99cc9c4405a3e15714ca9",
+    "abi/toyota_spy_getters.cpp": "1033b272eaac9fd875f1527a11ff6b6dab233cafef2865e245590d2b03b918fb",
+    "abi/toyota_spy_profile.cpp": "a67ad4bc0037314285b849a42cf8f9326e915af287f7f88f5305a527523d8791",
+    "abi/toyota_td_profile.cpp": "7e65818c84626f447fd3d96d2d6d037909fafac59b04591a69e7e77be8aca647",
+    "abi/toyota_ts_getters.cpp": "b55704bce05b03083390cfa4ecf41a2f631e78030ad466580a9ab4b96ef87523",
+    "abi/toyota_ts_profile.cpp": "abccc72322cf94d02011d30e98959482988c66089de76d77df6c5c10b43c9ada",
+    "abi/toyota_wc_getters.cpp": "dd4616ff32091004a3e4210e9ba1d5a806411452b740667a386f8267f4f3e10c",
+    "abi/toyota_wc_profile.cpp": "4b7105cec01ee3c0a2cf5798bc6c1b9883292cb82f231130868dff6fe9ff026f",
+    "abi/toyota_xc_profile.cpp": "ccbf1af7fb096c3e5586cebefa3d3054d4a2acf392219b4aa3c14faa318d8cd6",
+    "abi/toyota_xfy_rdw_commands.cpp": "5341d571536c076adc07fd6d9529f642e947a4aab71c2bacf131562d87b4414f",
+    "abi/toyota_xfy_rdw_profile.cpp": "fc22e95e5ff0257279e8bf3878bf023c1633cbcdb9c3d0e81259f26724f5e3d3",
+    "abi/tpms_decoders.cpp": "705d876523ca1313fc27b18f7532d9a6806da63a429744b9ce06bb3364251c7e",
+    "abi/tpms_getters.cpp": "4e5d71820e74e5647837e9b984ee8084b06a018e7804ef0bd6019ece9931190d",
+    "abi/trip_data.cpp": "a683a4ff3d6e418ce48389de8f5e3b9e93c73c1f30986927a9c816bf95cc74e6",
+    "abi/trip_warning_getters.cpp": "7e79798e504c67bd6b485c5840ae9b092ecbde05a47070d4e48580034ace1a07",
+    "abi/type_table.cpp": "c6619e2f7fa246cb030cd0af1247dd25a8e54722edc58fdeb1aa09b617c872aa",
+    "abi/ui_bridge.cpp": "9caa0a8d57c730fe5b3ad0dfbff4a62205e83b756df1f163f05fe4bc4df8ae08",
+    "abi/vehicle_info.cpp": "29e8780e74854ac9a0d2b7aa1f2485560f07fe7fb7c5c16744171104b15aaf49",
+    "abi/version_decoders.cpp": "ff2b17b4917edd321aaf43c4f0b0a1cb05366e51e768cacdceb1ced76472858b",
+    "abi/version_messages.cpp": "220f69b5d21ada41cf7598c21f7ef9fdae35444f124921591669bdbbb3064489",
+    "abi/vtables.cpp": "8bd45477f1d55294ce51ba483f5715a12596cf64315c7a2422dfe2ad9ccaf08b",
+    "abi/warning_lights.cpp": "c9f11688fb0704e997716414eeac1921e604b9a283f20fbe7729d5fb076a1f07",
+    "cmake/ArmAbiTargets.cmake": "09c26dc2d548b40d3a154d77774972df6f6d71838d60a258d55fb74a11fde724",
+    "cmake/JniTargets.cmake": "80bfafbb7d61ef1516d9652f7706d2e7c0e7e242ccff3e54984ab2656dc33875",
+    "cmake/SharedTargets.cmake": "65c8fc48858dc17317ac546a652a67bdd58af21cc82054392cfe0c385d63a9d6",
+    "cmake/TargetDefaults.cmake": "6f3637cc2a3c90ec77ca498885356b22ae80bacecb31b79d8f234f9e5818faa4",
+    "cmake/TestInstalledPackage.cmake": "77c104cccf63dc1262df48d4c591cec65376fee0c61ba8f2cf31750bdaef13d8",
+    "cmake/can59Config.cmake.in": "763822d502732ec15f45832591c9ba39ff9066af8f6027769ffba198a624733f",
+    "include/can59/CCan.hpp": "4565531ece7f481b69e92f78d6319d1503e8052990dddf94323a6833465c568f",
+    "include/can59/CCanBMWX1.hpp": "ba6c606fbb18c6aee3f38f90ac2fe1f7fe2f5b93141031d7443979b9b28328b3",
+    "include/can59/NativeState.hpp": "b4e66ce0b3147261f7190efa1cd2327bd5590fe60158a540da6153f0664d8ad2",
+    "include/can59/abi/Amplifier.hpp": "b8a77cb9ee5919866b9c2497dc930f8a607d7866b251165fc50ec2a1fef7140f",
+    "include/can59/abi/ArmSender.hpp": "459c58cd14e3e6061fc28192290d8cd1597062ef0fee7dd86e2df437068c102c",
+    "include/can59/abi/AudioAux.hpp": "bc05dfb121024ebbf046ed68fab49210d32d869140349a9180b970ca85a8d669",
+    "include/can59/abi/BaseInfo.hpp": "18b5e67b3593e5bdbad10459bb01d53f86985e54fb7d515327cefbca3717c670",
+    "include/can59/abi/BcdConverters.hpp": "aa6863aee31268239817a9e78ba2492649e485bb5528341dacb93d7347b9c602",
+    "include/can59/abi/BmwMiniGetters.hpp": "cd290a9df71d72378787c49eff83284942756ea48af855754b9e7de27fdd5e80",
+    "include/can59/abi/BmwMiniProfile.hpp": "70fad7f9b57812478be2806ba8f2b2b012a40e441688218e324bf62f9c1c51a0",
+    "include/can59/abi/BzLogDecoders.hpp": "cb14cb208b6e2028ed2057900d17eea32b8e00d8ad1fed3fcda664fde0312959",
+    "include/can59/abi/BzMemoryJni.hpp": "611d24fde895f85f4150d6180a462fbfbbb3035c9761de52289e3f55d9f1065a",
+    "include/can59/abi/BzProfile.hpp": "d6fd4a5273297ac063f4cfaf4864393b6db43ff9f501a65ad840ec3d778ff65c",
+    "include/can59/abi/CCan.hpp": "fd6fc65fc413e86b11ca92f407d78328ef0d83a46e555df35c8cfcd0e1fa79b3",
+    "include/can59/abi/CCanEQ.hpp": "2f628951ef2fd19f4be4f9eaefc67372fa0e257f821ad338da2e9e23b2dbb016",
+    "include/can59/abi/CCanOldFiesta.hpp": "afa80e20f0e383ea2297d4e75b82c57ae0b75392c2ccc9c8bd15eed5a0f4e778",
+    "include/can59/abi/CJNIHandler.hpp": "5c9b6bb321f2d66baffd604324d84762da9e855e93782413e56639defcded60a",
+    "include/can59/abi/CJNIUIHandler.hpp": "680fbdfe5cb3ddb3e54276cc37603424f00079b75b0b32ce7b0c7d0dc6e06ba2",
+    "include/can59/abi/Callbacks.hpp": "9273d64331f143dccbe716ee8949ef1684ce685ebadad9872038c11ee50185e6",
+    "include/can59/abi/CarInfoGetters.hpp": "3c8382e621cffcea610ecd732fe6d214330b56e83684d4999d72e9d588ba391b",
+    "include/can59/abi/CarSettings.hpp": "20644a3381cdd9e847138f503a9de2a5529249e46e46110d43e6b0ae46638666",
+    "include/can59/abi/ClimateDecoders.hpp": "09245e2321d2051ddc25e726395283147bbea5da07cba5e2c3500252e8068cd2",
+    "include/can59/abi/CommonBridge.hpp": "d12e715231b90b258fa784e54ef4e1c766f26b89b061b52b1db9160ddfc35a3c",
+    "include/can59/abi/CommonCarAux.hpp": "79e4acff0585347869491b67e3a28ff7b4c9807437b71b86ca81fa99b3ac0058",
+    "include/can59/abi/CommonCarCommands.hpp": "a98d632fd5ba1f13a70a6f707cc5c3ae1c3e3318aa2c8eb62ef13373b1eef367",
+    "include/can59/abi/CommonCommandGetters.hpp": "1c43cfd614af1f0cb7e2737671d9a74ce35def699f34f06685f40bf281fc89cb",
+    "include/can59/abi/Constructors.hpp": "e45652e30300f73cd4ed67f18f4465f8be4899a84d512fb6c5e1b4c326d602bf",
+    "include/can59/abi/CoreJniGetters.hpp": "4e4b682c17809e27e2f8e8fa5080d9ecf6a0c940f4d0e263ad504e338b6e3a98",
+    "include/can59/abi/Destructors.hpp": "36ae4182321884c1c7ee4a6fd21022ad5af345896ef677e99608d6b78ddae8fc",
+    "include/can59/abi/DoorState.hpp": "1badf4aa3e2e943caad88f2bd32497edd0a22008ad9cffb725d8207edfde2b74",
+    "include/can59/abi/EcdKeys.hpp": "921d47c79e7d1d3172af11fe56aede70bde4705cceb095e818373d30ba736267",
+    "include/can59/abi/ExtendedCarAux.hpp": "e7c4f9d40b2e5f7f45ac48e926c7a8eab1fb23c2f9ce89ca21cb5fe1987b6eca",
+    "include/can59/abi/ExtendedCarCommands.hpp": "388e404276e2fdcee8b2ca61ee6383fa72ffb3a5af5fa4779ce8f05b0ce4651b",
+    "include/can59/abi/Factory.hpp": "05c14b403c259ba1a649bb978c5598618534b7127bb33fb94817c94636359529",
+    "include/can59/abi/FordAuxProfile.hpp": "3d59717eb416a5611efe276d44745045bbfddbcdc62a0c931ae2559f01dd5eba",
+    "include/can59/abi/FordGetters.hpp": "90c63a721ae90c6d95d3f65d208847f70a7b49265dd2802bd4a8c3778990e5e7",
+    "include/can59/abi/FordMustangProfile.hpp": "dbe919722eecda6a69f44cad7924b08e39eb74061e4b27058a579194edc719c3",
+    "include/can59/abi/FordProfile.hpp": "d1d89f577e45b46f9ffa139cc686e6189b710e9b5e1c33bbc73d284a2a7b77ea",
+    "include/can59/abi/FordRp3XpGetters.hpp": "efa17d5651dcb71a9581c67ac793188938bfe6ddda00e349c9613dbbccd25d09",
+    "include/can59/abi/FordRp3XpProfile.hpp": "eb94d810699b392f9450ae79a340ada0d7100af7d1c989ed8ed66bf06eae2914",
+    "include/can59/abi/FordRzcGetters.hpp": "65226244d71bc7735633af34fa8adba712b256905cac027daa6e1911bbf622fc",
+    "include/can59/abi/FordRzcProfile.hpp": "7e85d1c45733616b5f415a16dfbd27d647c9e93b90fd3d0125d23da54879495a",
+    "include/can59/abi/FordTransitProfile.hpp": "28aa43b21f7127f684c4a6c00dd4acbf889d4b92addcb982c0fc07a115f4bebb",
+    "include/can59/abi/FordWcCommands.hpp": "ed592dbc3f98100f38f5f68f18b1c99d2c26d566c03609235f5f014f3a129f6c",
+    "include/can59/abi/FordWcGetters.hpp": "af2a7d6a8b3d3a32da7ac916989cb9557bd070479f2cc3fa430e6b5430547b2d",
+    "include/can59/abi/FordWcProfile.hpp": "f4026d1e3d211aa4d675f91c99db8a11a3fb341038eb9f9e651ea2c12ebf78eb",
+    "include/can59/abi/FordXcCommands.hpp": "ec630ce249f5ea39a0844018592e1608b579cab2581ea21b4a022e3dcd31fa07",
+    "include/can59/abi/FordXcGetters.hpp": "82d3bfb04e5bd6003a20efb17130fdc7b867ce8b825f03b257b910935bc592d3",
+    "include/can59/abi/FordXcProfile.hpp": "15b0dcc7f88eb7eef409f73742827f97c3713e6fca673ae4f0b60df58c50fddb",
+    "include/can59/abi/FordXfyProfile.hpp": "434f47ce0b45619ce14615e4ea45346a2a82395b6620acbfc65f1b3d25c2595f",
+    "include/can59/abi/FormattedSources.hpp": "ce36aefecd3c28be829ba9a4b74eec713c1828a2b2d3200c0202c2a1aeb465fc",
+    "include/can59/abi/GmOnStarJni.hpp": "5cfe34fe9ea69b6a3459cbec1dc21a8b3ddd18be1bd0e7efef054c6500b66e5d",
+    "include/can59/abi/GmProfile.hpp": "9781dde7c1f68c351ce10ffddca4facb29c06b9fd874c8bc0b0edd4cb6e430be",
+    "include/can59/abi/GmRzcGetters.hpp": "2bfb61eb0e19788120a52ad6aa60c8bbc375712ff8262567646c917a3e034825",
+    "include/can59/abi/GmRzcJni.hpp": "98d0d8a605170320c318b72b2424c5d69a2e2fd8a2d6e467867c747ff7ef6613",
+    "include/can59/abi/GmRzcProfile.hpp": "9b0d84216f0364ed554d296f46ffb30b82ab5aa417a492564ee8db5d7d4a110f",
+    "include/can59/abi/GmSbProfile.hpp": "9380e9d5dbf0f677c6b2a89edcbac9b66a5d627bb7be8c0c837ef36c89eeab2b",
+    "include/can59/abi/GmWcGetters.hpp": "956d80fef90c66dcc96eb514eed60e831998ad2d4030918afded7b4878a7e648",
+    "include/can59/abi/GmWcJni.hpp": "219f0fb980e0160b45f84d2320709df8d0dcba6915da424b627b0cbd24efa315",
+    "include/can59/abi/GmWcProfile.hpp": "5d35d7b19b85bae647f84396057eab8829fe3242db8175fb383b789a67f36b56",
+    "include/can59/abi/GolfAuxGetters.hpp": "f8ed137fb6d275416cdb8c65c171be8c611bb94d174f1e1f1db95dd1dde64e48",
+    "include/can59/abi/GolfBaseProfile.hpp": "43ce63bbf42844d7f9f61070609cafe8d8a2ce928b2e1e52e5c09632fc25e1f9",
+    "include/can59/abi/GolfBaseXpProfile.hpp": "48a07ebffcdb75f809c2015d4324fa56266341971161e9f54b6fddbd378a640f",
+    "include/can59/abi/GolfGetters.hpp": "61f327ac1a98ddef5a8fac27e07087e11a5f264c54f6f04e2b686c74f8bac083",
+    "include/can59/abi/GolfWcDriving.hpp": "3bb0e3ddb07d0e7e06569b7b98826240c5627f61cfdc119b44ebe3010eb4ad88",
+    "include/can59/abi/GolfWcGetters.hpp": "1b7a593f5a18fc982d59b1d78a6ddcad9b488d94b10062fb42e894a19582c91c",
+    "include/can59/abi/GolfWcProfile.hpp": "7a636e0ce3a4402783b0a249a780f3474b68f1849ed56dd14691374a591cceab",
+    "include/can59/abi/HostCompass.hpp": "e70045b43707216d57f2a855e3ec6aeab0d90d07aa3c09968f085984a5d1ccc3",
+    "include/can59/abi/Id3Senders.hpp": "2b5b2ce4ba1826ad7bb86110edb2d15005e3c0551707791b424e72801ba5cb7c",
+    "include/can59/abi/Id3Text.hpp": "32e20f597ad295bab48404d5539f6e4f21c629c76e4612c5ce00474004dd5263",
+    "include/can59/abi/JniCommands.hpp": "5112ae7e9f23d2d029938bca7eb5d0753b4f5545a0884301d52b2e8d48042cba",
+    "include/can59/abi/JniGetters.hpp": "d81b0f2ba63013e3c6622797d73fe091b9dd74b6717e8d16e1d1f0f3daf8ffec",
+    "include/can59/abi/JniMethods.hpp": "42386520b6988c5110c9860fd6a3d1c7473f1437de06e022187a23c3f6dd358f",
+    "include/can59/abi/JniRegistry.hpp": "8ce524b8e7dad0cc2bd0c7d8bbd40f4df716915db643b0d0015cf9e635cf081f",
+    "include/can59/abi/JniUnload.hpp": "fe03748706aeb0526eaa7ae431fd863eb1b1e09878fe2577b43fa96461ea5a79",
+    "include/can59/abi/Keys.hpp": "5e5c590e5fe8ca3cb5c3488c4546b7f7ef40fd6e2ee8797fffee53226c5374d6",
+    "include/can59/abi/Lifecycle.hpp": "3a857688bd9ed4b911555d640a640cad25853aa7c2bf0c2b06081ae140999e13",
+    "include/can59/abi/MagotenGetters.hpp": "2fc1d45866b79b441a54bc98b572b6c8c69d6eaa0f54af6b11170bcc84376c6e",
+    "include/can59/abi/MediaBridge.hpp": "24f9a2f5b43a84d9626ee2aeb2807d92ed6b8119832dda477e0f97ce75fc86a6",
+    "include/can59/abi/MediaDecoders.hpp": "3f7218da9404193fdd1efed022fb7bc272895096fd47684d6529660815ce2955",
+    "include/can59/abi/MediaDetails.hpp": "bd0c1fbe534525bb637b87038dc641dbe7b6009ea03f86d0f6da466c7ac1d766",
+    "include/can59/abi/MediaGetters.hpp": "cb5c5d8668fc959d638742474a78eabc1249daadafd2b2139b0909f06ed62b4a",
+    "include/can59/abi/MediaState.hpp": "c94d2c45c99de7d100221e33fadf8ad5c310b6db43f5882e0f73d982ed70f663",
+    "include/can59/abi/MessageDispatchers.hpp": "a669f8ba0507fc14ef03e6cb1a3ec2858c4b01b8d25517f1e96288198e48c762",
+    "include/can59/abi/MeterDecoders.hpp": "b6082dd69faf84919878b295787635b2b91fe7b0f03e5f05d4a3e712f0673ef2",
+    "include/can59/abi/NativeCommands.hpp": "b01d7d8cd2ae24340a0ce428db034d8b63a216ae2915f20140f1e2af749ebb56",
+    "include/can59/abi/NavigationSenders.hpp": "fa9c16533fea2588cb41d43c49c26a054569c9e0fb197dfffd8fca2b9d6a1cd1",
+    "include/can59/abi/NissanGetters.hpp": "4955c555a01f43cdfa15f7fc43d1643e5b527b63593e978600b17cad92be44a5",
+    "include/can59/abi/NissanProfile.hpp": "a81cd76a0c4bd869982ea01da3833bda9514ed6e2dfb1665ba175c3493198c3a",
+    "include/can59/abi/NissanRzcJni.hpp": "3701d402a2ac86fef0d7f640e6af29c2349585f3d4e4468695d2df641381cfe0",
+    "include/can59/abi/NissanRzcProfile.hpp": "a4bbbdbb89de839d5f6971e570046b49f1074f6269333f5acefe7e3b827d1430",
+    "include/can59/abi/OldFiestaRemaining.hpp": "6fded72d77a031b2f66137ad38ff0769b9b390801d893f14d637b19bc2282825",
+    "include/can59/abi/OutTemperatures.hpp": "cb41c8f8de473024b4ff40c9df71874be0421021de18778e6abf0934cdc77d76",
+    "include/can59/abi/PKeys.hpp": "ce77865432eb27f2e5ef6297ac525f750ac01579751d58eaf328c9e848d49d66",
+    "include/can59/abi/PacketDecoders.hpp": "ae1d591064c512fc60e83f1a2ca130a965a47fb9325c840241d92de1096de8b7",
+    "include/can59/abi/PanKeys.hpp": "593090047dfe6e27bc0c086ff5c5b97618077d4d05f1b5b726e80d4dbc42b2dc",
+    "include/can59/abi/PhoneSenders.hpp": "edd5b8eca91e4d37324927247ab10770bd2e84c33f4a1fdc2a1bfa4161b4d07b",
+    "include/can59/abi/ProfileInitializers.hpp": "3976a7a3d53bdc8a4ea5572e10c906283fac1e74ec3c2d6b18883f30a8208eca",
+    "include/can59/abi/ProfileLifecycle.hpp": "dbeecf1d669f90c489f5de6bc4f32d238667b90376e205cf4e9d023a2bdd5e05",
+    "include/can59/abi/PsaBzGetters.hpp": "dabff8637c345f15e502ca6333304b005598bd9a0ceed910873af8edc0ee336b",
+    "include/can59/abi/PsaMemoryJni.hpp": "4b4ce498cc0238500549d4a7bc14867592b2a7337d8a6c5ea8791fcc663763d6",
+    "include/can59/abi/PsaProfile.hpp": "29c04e065bcec017526461fbe8171dcbd8f73a5b8d49e2bcfb6502a9637c57cd",
+    "include/can59/abi/PsaRzcProfile.hpp": "ede7ffaf61b38eedd7fb476eec927a888b6f02ad45985061b22ebfbf1b72a92a",
+    "include/can59/abi/PsaSourceJni.hpp": "d60ce5c196a42e63a9b3a8398b89553d9ab281c682c16c31d2e52fcf2fd5142a",
+    "include/can59/abi/PsaSourceProfile.hpp": "ece30cc256052d6e918a3b93f310a429a410160c1a1ce52109f5ff05d5d5c918",
+    "include/can59/abi/PsaWcData.hpp": "b357d6878defb73d2d09527681e4fc17c4e6fb3e45d8595bffc7d38bd25161ea",
+    "include/can59/abi/PsaWcJni.hpp": "209af8f6af7ef10621088a0c2105a29de816619df832d8bebcc95aa5022dde6b",
+    "include/can59/abi/PsaWcProfile.hpp": "b98e24c6370e45fad83a8a18cad4722d32f24daf5fab2debb83b36a651f1b990",
+    "include/can59/abi/QueryAux.hpp": "2036d41b16bfd446893d77f2834a83cae417dab8d83ac3e6a337f7f47662c1d5",
+    "include/can59/abi/QuerySenders.hpp": "0d9350426b6ec375c4673752236767f1d6e95e772e4185170fbc42cfed54b466",
+    "include/can59/abi/RadarAux.hpp": "5f67890212b74adede0ff2c6b58c900aafda6d192688a74605b62bf272c8d41b",
+    "include/can59/abi/RadarDecoders.hpp": "315fdccad3f000920f58b2e14c2a791ec5811cfb39151da038f36815407059cc",
+    "include/can59/abi/Runtime.hpp": "719a0450b0e628272a36245d42b4b7172c44432c88837d0c9594e49dff26ac1f",
+    "include/can59/abi/SWKeys.hpp": "a93736b194e7faee80be47e632144cb8a69f16da114238d9cc8ca61ccb84fec0",
+    "include/can59/abi/SettingsDecoders.hpp": "7f222ad5fd9b130d87fafe19a43010ed3040f3357e4971a57a5252d18c1d9315",
+    "include/can59/abi/SingletonProfiles.hpp": "6288ce82e81833bfbcc501624c5db668d535652a0d014764760fc656c052575a",
+    "include/can59/abi/SingletonProfilesChunkB.hpp": "8b15d729d11de52f65eab75fa632cf8563cbadb471892c5d65c5b647e95fce34",
+    "include/can59/abi/SingletonProfilesChunkC.hpp": "bbc1e3b9ff40e2fc7d8cdeef9e0a716a71d557a00303d0ef28f3de15e0e799ca",
+    "include/can59/abi/SingletonProfilesChunkD.hpp": "06d2719e66a2bb6e4c4937a1961349d2995eacff93e5d0306fdde622b2ad0145",
+    "include/can59/abi/SingletonProfilesChunkE.hpp": "840f5df65ad6cddee62a8d4797b2adf071619f4c9c5512c86f809f0c77d9f8bb",
+    "include/can59/abi/SingletonProfilesChunkF.hpp": "2b90177f68b438c5a4de6ee0f969b19d4e4390685f085b8f746f978b1ecbcf6c",
+    "include/can59/abi/SingletonProfilesChunkG.hpp": "b778794c4139d170ea4217c9c589fd7e602ab278648a35da0b2c3c28247b3bbe",
+    "include/can59/abi/SingletonProfilesChunkH.hpp": "d2e861876138ef82c0632fa556257d5b850aadf3cf73b615a01088bece0d8902",
+    "include/can59/abi/SingletonProfilesChunkI.hpp": "bc203687da612c30b3a7b3ddfa3ae9a3434623ec663952c188ea04ba31167a87",
+    "include/can59/abi/SingletonProfilesChunkJ.hpp": "35ad0fe17553467c9ce7e0146188731d4cf8cd6878adf71f4a216e1e743e2170",
+    "include/can59/abi/SingletonProfilesChunkK.hpp": "7d3ba24e8aefef3a6ee018ff61b8c06dcd05cb28116070e099ebc678df576f81",
+    "include/can59/abi/SingletonProfilesChunkL.hpp": "99012430aa596e783493f31a0237c5bce13ecc5c6c5948fbba08738e7c77257a",
+    "include/can59/abi/SingletonProfilesChunkM.hpp": "81170322e2d329e7481815c597d90bc2a02be863315d709945c346ec161de19b",
+    "include/can59/abi/SingletonProfilesChunkN.hpp": "233362930c88608e5a4cf73bf0b3ed74c11254dff92de9f1a2e61b91948de78a",
+    "include/can59/abi/SingletonProfilesChunkO.hpp": "1a049b15635d6aaeaa58eda4aa998225531da29381520a4b125c5adb5da2b67b",
+    "include/can59/abi/SingletonProfilesChunkP.hpp": "7ba87ebfd4979bdf3b5a5c913211d730d425c5d03a12f2a3f041e082fea6dfc2",
+    "include/can59/abi/SingletonProfilesChunkQ.hpp": "84ec628466f17a0ebc51b4f5880881e541b9111ba719c6f555be006abf0e1a1a",
+    "include/can59/abi/SingletonProfilesChunkR.hpp": "eedc2411d8a56093535d3c94981d5828c83f77c33f2c2709aa370ea71d7b8100",
+    "include/can59/abi/SingletonProfilesChunkS.hpp": "2c4e9db299ff41587715161255cfa4651ce909bff5c4a618a0704a5b147f02d0",
+    "include/can59/abi/SingletonProfilesChunkT.hpp": "008fab1eaa05299c6c8896b5035d275ddadaecfcbcb8d02b7f1217f0e850f000",
+    "include/can59/abi/SingletonProfilesChunkU.hpp": "985a31d0f6ef630f4eb41d01f4db7e8c5f1c5bc74827a51ed7f9ff3a5c5a78ef",
+    "include/can59/abi/SingletonProfilesChunkV.hpp": "ab70d10aac8c65686b1080ed103636868f83ffad477e0792899d3c621bdd1740",
+    "include/can59/abi/SourceControl.hpp": "36c53117cfc7cbc090d6da71836fc4880a666fa83eed90940d79a12c2ad56749",
+    "include/can59/abi/SourcePackets.hpp": "c5949cd5f047d4e3d8f250fd6148b2ac7574bfd66549267f1001adab6d006ad1",
+    "include/can59/abi/SourceSelectors.hpp": "b21efc6453d351b352fff7c693ce5427af353c65fc0a84097536578e5f8881cb",
+    "include/can59/abi/SourceSenders.hpp": "d573a1bf491b58c25c609a91f243ce719a832a98621fa42df9011259247d9915",
+    "include/can59/abi/StateFunctions.hpp": "a8ee7c618165ff5b97c801876250e523cb9024034195027de1b6dba41127108c",
+    "include/can59/abi/TemperatureAux.hpp": "06f2808b72a0ad28f3a6883f5c69642fd328d02057d15bd241e9a2378f59c6db",
+    "include/can59/abi/TemperatureConversions.hpp": "c270afbf121ee2580bc7661ab907fd7e17e21816ae169b41c9cc3808badfd609",
+    "include/can59/abi/TimeSenders.hpp": "3db0dfcf808810ac4d81eb51fd5a6ddcadcae6f28162dd702d90cb81c166918b",
+    "include/can59/abi/TouchCamera.hpp": "f9c43c02f36b951ff3e816b81c8396cfa2e0d5593db65ba3e088f82b1126ad62",
+    "include/can59/abi/ToyotaBnrProfile.hpp": "f1cad8b557d7a6accd5d535362378f804a8f2123494826155a1863accb8713c5",
+    "include/can59/abi/ToyotaDjGetters.hpp": "3ee453911cfc1583bf744700f90809dceca0ae8f1915df2d786aa07df3187084",
+    "include/can59/abi/ToyotaDjProfile.hpp": "501d81ec1065eacc26e5f3d95a2fad1f3dcccd3131c1ff1ffdb5fbcc4df680cf",
+    "include/can59/abi/ToyotaHondaGmGetters.hpp": "a42eab43307a4101dc341c40330d272d355a6efedb7035cb274e3f113fa2d972",
+    "include/can59/abi/ToyotaProfile.hpp": "2231d133dda40b9fb0a2580784b2b80a7d7752c828d76f29c6e62171f43631cc",
+    "include/can59/abi/ToyotaRzcCommands.hpp": "8eeed27e46cab1e9ac8b344a7185081c17b9e95b4c332a4b8f6f69e9e7199044",
+    "include/can59/abi/ToyotaRzcGetters.hpp": "9ce1bddb7442950cc26485c7216915d041f05f5f7749f536b7c3751f6cfd6db5",
+    "include/can59/abi/ToyotaRzcProfile.hpp": "a73da762be9207120c5db90e473b9eab8d2ac43a2b86f8bc2267a754209c3211",
+    "include/can59/abi/ToyotaSpyGetters.hpp": "2500f24b8d8fff820dd781ca3b582de9cf60cb080576a689887106f107e528a8",
+    "include/can59/abi/ToyotaSpyProfile.hpp": "42db8010a2059b12d966d7b4697a9d0f96c6cc8f4d2b515bb733e0921daa869c",
+    "include/can59/abi/ToyotaTdProfile.hpp": "800c19634a7d068b083d5a870b8cfe2f59c0c3afa429184eae0cfb31ed4f9563",
+    "include/can59/abi/ToyotaTsGetters.hpp": "bf72915190e2e06262f36367b62a03784a4a27345fc2956be9bde5dfc504eb3c",
+    "include/can59/abi/ToyotaTsProfile.hpp": "bbc39adb41d4cd9f8416a0bc2e96eee0f874c0ed56e6ecd1581292f52cc5d584",
+    "include/can59/abi/ToyotaWcGetters.hpp": "6089473919ff67429a447e71cc79c8c23b964afecc7513c56d72deb9a452517d",
+    "include/can59/abi/ToyotaWcProfile.hpp": "a9041af0cad4a64d3b2525573b49c344351342a410152287afe4cf70cf79bc24",
+    "include/can59/abi/ToyotaXcProfile.hpp": "948abd456b68aa9bb96b295e366e4517777ec2fc35758ecc27b00dbf654bdd9d",
+    "include/can59/abi/ToyotaXfyRdwCommands.hpp": "48e8ad261446a7fdbfaf22ab9900c981d19dbcd526c6c239b342748c88c8c217",
+    "include/can59/abi/ToyotaXfyRdwProfile.hpp": "6d086c233ad22e0a981a1464cbe7a1124495dc9d2e223cd87d17023e70cc2497",
+    "include/can59/abi/TpmsDecoders.hpp": "31137796eb1365c238f3174808c6e92db6eee1c42cc3e755d0dead82781bd6a5",
+    "include/can59/abi/TpmsGetters.hpp": "75e4644b2b73ddbe0b04b23f1ef16479c3b5a95a674a9ee3056c4060703c2c61",
+    "include/can59/abi/TripData.hpp": "792ae940d3a9d26f6f85bf19e00b478119998c2dbd26a0be5e8dd9987d3d165e",
+    "include/can59/abi/TripWarningGetters.hpp": "015a9aadf744be43d5a06bd8864e5fea998324bb52f5d5363d84f18d88ce2a16",
+    "include/can59/abi/UIBridge.hpp": "febdb60ff7ff74d1f37eec31ba2f9756353a02c277707276378200ed7703329b",
+    "include/can59/abi/VehicleInfo.hpp": "6f9a3d20a1bcebe384b6ae836ebf77e40ca31cd8e505e55225bde2a2babc5272",
+    "include/can59/abi/VersionDecoders.hpp": "baad5a397194c660029c0f9ce41e364d04d811182ebd00c7f594fea62db0e632",
+    "include/can59/abi/VersionMessages.hpp": "5ce467550242e19ecfa42839101e5073e0bee0be5a20c3d00b547cb3eee0722c",
+    "include/can59/abi/Vtables.hpp": "b11f86c87fc3d9361b18055565aba4f567c09119d045eb7f8156b5f62b19c66e",
+    "include/can59/abi/WarningLights.hpp": "53830bc87b51c7ee85f39d73198acdf32dd25631c0e9a1ab984bc1554185396d",
+    "reports/external-runtime-functions.json": "8881986dafaf18b9c67ef0509eb9b475114202e218c855edf6164d8f7e5a6949",
+    "src/CCan.cpp": "4a39b7af79d17e678b45b8de18c895ecee808aeb0bf0cf83eb710f1747460046",
+    "src/CCanBMWX1.cpp": "8182ecdf142b6d631e2f563bf1985bf9093da6202e08e9c169e379260133904d",
+    "src/CJNIHandler.cpp": "07958fa64ea92edb37215cffeb66b1849127c3ac98899f537989100c1c72eba4",
+    "src/CJNIUIHandler.cpp": "fc594589d26932b4d5e563a7c444d002662f24a827adb8a81dc7038581f277d8",
+    "tests/jni_tests.cpp": "0c27a5224167d39fdb9f38e904209ed3d19d471815e45172ce34432e5705e374",
+    "tests/source_tests.cpp": "1c00efc9858a3304a6ccefaf66d73b345f314b5c995f374a0002289209a65e4d",
+    "tools/audit_release.py": "1f6d1733bbd377f89204dfd9109153d639aade0ee95180f8cce9b0504c24889f"
+  },
+  "artifact_sha256": {
+    "../libcan59.so": "2b2b7f57833299ce909706a4e23549bcfe0f1d106ef3204243a0fc4098e45a84",
+    "build-arm/reconstructed/libcan59.so": "f05a6307bbb5c26e36908ecc2877e836ff88994d213aaab9d45956fe24c88bb9",
+    "../libts59xhw.so": "2c58eef4d5acf216a4550a13dec5f236d61db53b35c01292ddf5024bb1da1fc8",
+    "build-arm/CMakeCache.txt": "6bcd8f285823159b8801fdedb239f8522c90ee1a0fba25669dcbf6c456d3cab0",
+    "../../../../Android/Sdk/ndk/27.1.12297006/toolchains/llvm/prebuilt/linux-x86_64/sysroot/usr/lib/arm-linux-androideabi/21/liblog.so": "411c395c2cc8a9bdd35618d96a85c3db96de869be115f27a690073ad690d7cd6",
+    "../../../../Android/Sdk/ndk/27.1.12297006/toolchains/llvm/prebuilt/linux-x86_64/sysroot/usr/lib/arm-linux-androideabi/21/libm.so": "6a2b9cbb0cf22e0b9d7e9b04a2366e39a4c23c56d3eb43c0930c3358b1ce6414",
+    "../../../../Android/Sdk/ndk/27.1.12297006/toolchains/llvm/prebuilt/linux-x86_64/sysroot/usr/lib/arm-linux-androideabi/21/libdl.so": "0b9215cb53c4ecd58d82dabb3df6683aded0eb3d1da6c02fba377bde144fa206",
+    "../../../../Android/Sdk/ndk/27.1.12297006/toolchains/llvm/prebuilt/linux-x86_64/sysroot/usr/lib/arm-linux-androideabi/21/libc.so": "19bbbcd469f76a4b2ff94fb2d03d86049a13784af5d32cc03816f5b547c240c7",
+    "build-host/CMakeCache.txt": "e1ea23c475f1783b98345ed033236708126e76eede5119776401c5a824c02e3f",
+    "build-host/can59_jni_tests": "c2a52ceb7175bbcd3350efe7a29e7f7f1fac904648f7eb459e8f87b562e4930c"
+  },
+  "sources_unchanged_during_audit": true,
+  "abi_symbols": {
+    "application_function_symbols": {
+      "expected": 12897,
+      "present": 12897,
+      "missing": [],
+      "mismatches": [],
+      "ok": true
+    },
+    "application_object_symbols": {
+      "expected": 437,
+      "present": 437,
+      "missing": [],
+      "mismatches": [],
+      "ok": true
+    },
+    "duplicate_dynamic_symbols": {}
+  },
+  "vtables": {
+    "tables": 430,
+    "slots": 9036,
+    "mismatches": [],
+    "ok": true
+  },
+  "jni_structural": {
+    "result": "pass",
+    "expected_symbols": [
+      "_ZN11CJNIHandler11GetIntFieldEPKc",
+      "_ZN11CJNIHandler11SetIntFieldEPKci",
+      "_ZN11CJNIHandler13FindDataClassEPKc",
+      "_ZN11CJNIHandler13InitDataClassEP7_JNIEnvP8_jobjectPKc",
+      "_ZN11CJNIHandler16GetIntArrayFieldEPKcPii",
+      "_ZN11CJNIHandler16SetIntArrayFieldEPKcPii",
+      "_ZN11CJNIHandler17SetByteArrayFieldEPKciS1_i",
+      "_ZN11CJNIHandler18SetStringCharFieldEPKcS1_",
+      "_ZN11CJNIHandler6SetEnvEP7_JNIEnv",
+      "_ZN11CJNIHandler6SetObjEP8_jobject",
+      "_ZN11CJNIHandler7ReleaseEv",
+      "_ZN11CJNIHandler9FindClassEPKc",
+      "_ZN11CJNIHandler9SetEnvObjEP7_JNIEnvP8_jobject",
+      "_ZN11CJNIHandlerC1Ev",
+      "_ZN11CJNIHandlerC2Ev",
+      "_ZN11CJNIHandlerD1Ev",
+      "_ZN11CJNIHandlerD2Ev",
+      "_ZN13CJNIUIHandler11GetIntFieldEPKc",
+      "_ZN13CJNIUIHandler11GetUCSFieldEPKcPti",
+      "_ZN13CJNIUIHandler12jstring2charEP8_jstringPci",
+      "_ZN13CJNIUIHandler13GetIntFuncValEPKc",
+      "_ZN13CJNIUIHandler14GetStringFieldEPKcPci",
+      "_ZN13CJNIUIHandler15CallIntParaFuncEPKci",
+      "_ZN13CJNIUIHandler15CallIntParaFuncEPKciii",
+      "_ZN13CJNIUIHandler15CallIntParaFuncEPKciiiiii",
+      "_ZN13CJNIUIHandler17CallByteParaArrayEPKcPhi",
+      "_ZN13CJNIUIHandler4mEnvE",
+      "_ZN13CJNIUIHandler6SetEnvEP7_JNIEnv",
+      "_ZN13CJNIUIHandler7InitObjEPKcS1_",
+      "_ZN13CJNIUIHandler7ReleaseEv",
+      "_ZN13CJNIUIHandlerC1Ev",
+      "_ZN13CJNIUIHandlerC2Ev",
+      "_ZN13CJNIUIHandlerD1Ev",
+      "_ZN13CJNIUIHandlerD2Ev"
+    ],
+    "missing_symbols": [],
+    "build": {
+      "command": [
+        "cmake",
+        "--build",
+        "/home/fsavoure/Documents/BMW/libcan59/source/build-host",
+        "--target",
+        "can59_jni_tests",
+        "-j",
+        "4"
+      ],
+      "returncode": 0,
+      "output": "ninja: no work to do.\n"
+    },
+    "test": {
+      "command": [
+        "ctest",
+        "--test-dir",
+        "/home/fsavoure/Documents/BMW/libcan59/source/build-host",
+        "-R",
+        "^jni_semantics$",
+        "--no-tests=error",
+        "--output-on-failure"
+      ],
+      "returncode": 0,
+      "output": "Internal ctest changing into directory: /home/fsavoure/Documents/BMW/libcan59/source/build-host\nTest project /home/fsavoure/Documents/BMW/libcan59/source/build-host\n    Start 2: jni_semantics\n1/1 Test #2: jni_semantics ....................   Passed    0.00 sec\n\n100% tests passed, 0 tests failed out of 1\n\nTotal Test time (real) =   0.00 sec\n"
+    }
+  },
+  "dynamic_imports": {
+    "providers": {
+      "__cxa_finalize": [
+        "libc.so"
+      ],
+      "__cxa_atexit": [
+        "libc.so"
+      ],
+      "__memcpy_chk": [
+        "libc.so"
+      ],
+      "__stack_chk_fail": [
+        "libc.so"
+      ],
+      "__stack_chk_guard": [
+        "libc.so"
+      ],
+      "__memset_chk": [
+        "libc.so"
+      ],
+      "__vsnprintf_chk": [
+        "libc.so"
+      ],
+      "abort": [
+        "libc.so"
+      ],
+      "__android_log_print": [
+        "liblog.so"
+      ],
+      "__vsprintf_chk": [
+        "libc.so"
+      ],
+      "clock_gettime": [
+        "libc.so"
+      ],
+      "mcucan": [
+        "libts59xhw.so"
+      ],
+      "c_SendCanMsg": [
+        "libts59xhw.so"
+      ],
+      "usleep": [
+        "libc.so"
+      ],
+      "mcukey": [
+        "libts59xhw.so"
+      ],
+      "ftsetting": [
+        "libts59xhw.so"
+      ],
+      "c_MetaZoneFlush": [
+        "libts59xhw.so"
+      ],
+      "armpara1": [
+        "libts59xhw.so"
+      ],
+      "c_SendDisp": [
+        "libts59xhw.so"
+      ],
+      "__aeabi_uidiv": [
+        "libts59xhw.so"
+      ],
+      "opendir": [
+        "libc.so"
+      ],
+      "closedir": [
+        "libc.so"
+      ],
+      "mkdir": [
+        "libc.so"
+      ],
+      "chmod": [
+        "libc.so"
+      ],
+      "fopen": [
+        "libc.so"
+      ],
+      "fwrite": [
+        "libc.so"
+      ],
+      "fclose": [
+        "libc.so"
+      ],
+      "fseek": [
+        "libc.so"
+      ],
+      "ftell": [
+        "libc.so"
+      ],
+      "fread": [
+        "libc.so"
+      ],
+      "__aeabi_idiv": [
+        "libts59xhw.so"
+      ],
+      "memcmp": [
+        "libc.so"
+      ],
+      "__strchr_chk": [
+        "libc.so"
+      ],
+      "strchr": [
+        "libc.so"
+      ],
+      "__strcpy_chk": [
+        "libc.so"
+      ],
+      "strstr": [
+        "libc.so"
+      ],
+      "__strlen_chk": [
+        "libc.so"
+      ],
+      "c_SendCanMsgConfig": [
+        "libts59xhw.so"
+      ],
+      "c_SendClock": [
+        "libts59xhw.so"
+      ],
+      "c_SendCan360Msg": [
+        "libts59xhw.so"
+      ],
+      "c_GetCarLang": [
+        "libts59xhw.so"
+      ],
+      "c_SetCarLang": [
+        "libts59xhw.so"
+      ],
+      "c_IIc_1_SendOneByte": [
+        "libts59xhw.so"
+      ],
+      "time": [
+        "libc.so"
+      ],
+      "localtime": [
+        "libc.so"
+      ],
+      "__strcat_chk": [
+        "libc.so"
+      ],
+      "qsort": [
+        "libc.so"
+      ],
+      "__strncpy_chk": [
+        "libc.so"
+      ],
+      "__strncpy_chk2": [
+        "libc.so"
+      ],
+      "strcmp": [
+        "libc.so"
+      ],
+      "_Unwind_DeleteException": [
+        "libts59xhw.so"
+      ],
+      "_Unwind_VRS_Get": [
+        "libts59xhw.so"
+      ],
+      "_Unwind_VRS_Set": [
+        "libts59xhw.so"
+      ],
+      "_Unwind_RaiseException": [
+        "libts59xhw.so"
+      ],
+      "_Unwind_Resume": [
+        "libts59xhw.so"
+      ],
+      "__gnu_unwind_frame": [
+        "libts59xhw.so"
+      ],
+      "_Unwind_GetRegionStart": [
+        "libts59xhw.so"
+      ],
+      "_Unwind_GetLanguageSpecificData": [
+        "libts59xhw.so"
+      ],
+      "free": [
+        "libc.so"
+      ],
+      "vfprintf": [
+        "libc.so"
+      ],
+      "fputc": [
+        "libc.so"
+      ],
+      "vasprintf": [
+        "libc.so"
+      ],
+      "android_set_abort_message": [
+        "libc.so"
+      ],
+      "openlog": [
+        "libc.so"
+      ],
+      "syslog": [
+        "libc.so"
+      ],
+      "closelog": [
+        "libc.so"
+      ],
+      "__sF": [
+        "libc.so"
+      ],
+      "strlen": [
+        "libc.so"
+      ],
+      "malloc": [
+        "libc.so"
+      ],
+      "realloc": [
+        "libc.so"
+      ],
+      "fprintf": [
+        "libc.so"
+      ],
+      "fputs": [
+        "libc.so"
+      ],
+      "memchr": [
+        "libc.so"
+      ],
+      "snprintf": [
+        "libc.so"
+      ],
+      "posix_memalign": [
+        "libc.so"
+      ],
+      "pthread_mutex_lock": [
+        "libc.so"
+      ],
+      "pthread_mutex_unlock": [
+        "libc.so"
+      ],
+      "calloc": [
+        "libc.so"
+      ],
+      "__assert2": [
+        "libc.so"
+      ],
+      "pthread_getspecific": [
+        "libc.so"
+      ],
+      "memset": [
+        "libc.so"
+      ],
+      "pthread_once": [
+        "libc.so"
+      ],
+      "pthread_setspecific": [
+        "libc.so"
+      ],
+      "memcpy": [
+        "libc.so"
+      ],
+      "pthread_key_delete": [
+        "libc.so"
+      ],
+      "pthread_key_create": [
+        "libc.so"
+      ],
+      "memmove": [
+        "libc.so"
+      ]
+    },
+    "missing_providers": [],
+    "unresolved": []
+  },
+  "elf": {
+    "elf32_arm_little_endian": true,
+    "eabi": 5,
+    "type": 3,
+    "soname": "libcan59.so",
+    "needed": [
+      "libts59xhw.so",
+      "liblog.so",
+      "libm.so",
+      "libdl.so",
+      "libc.so"
+    ],
+    "ok": true
+  },
+  "limitations": [
+    "Target-device loading and hardware/JVM integration remain untested.",
+    "Symbol and vtable checks do not prove all runtime behaviors."
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "functions": 283,
+  "integrated_scalar_converters": 252,
+  "trials_per_function": 32768,
+  "comparisons": 9273344,
+  "recording_dependencies": 17,
+  "reference_call_sites": 735,
+  "returncode": 0,
+  "stdout": "PASS: radar decoders, full objects, mutable payloads, retained caches, formatting and ordered dependencies match original ARM\n",
+  "stderr": "",
+  "scope": "All 256 byte values, four side selectors, 16 subtype/length/state configurations distributed across four payload matrices (varying bytes, uniform bytes, walking byte with boundary values, alternating bytes) and two successive calls per case. Compare non-void return values, full allocated object plus guards, input mutations, the process-wide BMW radar display status byte, ordered dependency calls and typed arguments, copied strings and exact integer formatting arguments. Recording doubles can mutate the input and object; the clock advances between calls and includes uint32 wraparound cases. A bounded seven-byte marker models sprintf output; decimal formatting itself is outside this test. All 252 reconstructed scalar radar converters are linked, and calls into them execute real source implementations with their recovered constant tables. Other dependencies remain recording doubles. SWM distance-scale packets use a positive scale; zero is outside the conversion domain. Original call sites are patched; original decoder instructions execute unchanged.",
+  "source_sha256": {
+    "../libcan59.so": "2b2b7f57833299ce909706a4e23549bcfe0f1d106ef3204243a0fc4098e45a84",
+    "../reverse-engineering/recovered/index.json": "7852b78f9e76af7d9d7b2dcdf6b82eb92a8d782e9da8106342f30c7caeda02ac",
+    "../reverse-engineering/scripts/inventory.py": "3e0d6f0f5af8b921d15ee902aed0e13ceb7c4ff3965ee3f6407729552b6c0240",
+    "abi/radar_aux.cpp": "d461918720db665839374f9a678ca4908a2bb3a34c23ed8047d67079ed1781fd",
+    "abi/radar_conversions.cpp": "997e46e49b3c4df149bcaffb4560e9f86d3942fec271d6a9176c32a76bc836bc",
+    "abi/radar_decoders.cpp": "5b615deaae3c177ae75b9e6f5df1db430ef3cc085104d5dce4200dae37e8459c",
+    "include/can59/abi/RadarAux.hpp": "5f67890212b74adede0ff2c6b58c900aafda6d192688a74605b62bf272c8d41b",
+    "include/can59/abi/RadarDecoders.hpp": "315fdccad3f000920f58b2e14c2a791ec5811cfb39151da038f36815407059cc",
+    "reports/radar-aux-dependencies.json": "8fcf664670c57166eeec41f6022cc2fbf6aae063ad2c534220b38eaafc3c5ac7",
+    "reports/radar-aux.json": "1fd15b9e418f600da1a8f2309830cac3c0bcedf56ef9ecf69f03f508e4762a11",
+    "reports/radar-conversions.json": "2cde39f9620a97b843bec0f6b5e655685f3e787bb3d48a49215ce355eedebcad",
+    "reports/radar-decoders.json": "9765f3e7867a4afaadacb282256ff34ac999347ee19cf53261b52711d34a122d",
+    "reports/radar-dependencies.json": "0248193f90c8e79c92bbe59d58ac42e86999db7e632fae4b648503131f7c6f06",
+    "tests/support/legacy_symbols.hpp": "122fbb4a0acb8908e20ddf59b02134c6052b84bb9962091f1faf5e5e34926f76",
+    "tools/test_provenance.py": "a3f50e9681685ddcbec00b70afe27d0838b5a59346caf37f287c621e5e9a9ebb",
+    "tools/test_radar_integrated_arm.py": "0fa3b5762bf0436161ed29bcedb877da53879333ae945e09e5630de20730265a",
+    "tools/toolchain.py": "ea525fa4ab4b06c3fc3c2c41c3f3ca70de20e403104288cc658a43c309c50120"
+  }
+}

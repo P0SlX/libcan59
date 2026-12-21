@@ -1,0 +1,113 @@
+{
+  "executed_test": "tools/test_golf_wc_profile_integrated_arm.py",
+  "pipelines": 15,
+  "decoder_functions": 9,
+  "getter_functions": 12,
+  "cases_per_pipeline": 65536,
+  "repeats": 3,
+  "comparisons": 2949120,
+  "returncode": 0,
+  "stdout": "PASS: fifteen GolfWc reception-to-JNI paths, pages, time, ID, warnings, arrays and complete memory effects match original ARM\n",
+  "stderr": "",
+  "source_sha256": {
+    "../libcan59.so": "2b2b7f57833299ce909706a4e23549bcfe0f1d106ef3204243a0fc4098e45a84",
+    "../reverse-engineering/recovered/index.json": "7852b78f9e76af7d9d7b2dcdf6b82eb92a8d782e9da8106342f30c7caeda02ac",
+    "../reverse-engineering/scripts/inventory.py": "3e0d6f0f5af8b921d15ee902aed0e13ceb7c4ff3965ee3f6407729552b6c0240",
+    "abi/golf_getters.cpp": "979e0b243553a0db67fde96a417974fe9a9b6be0e47b2285bf90be6c85abcd77",
+    "abi/golf_wc_profile.cpp": "8785c42f9bac78f42db8b144ea7e19975334c35c69f8d77712e41401deaf698d",
+    "abi/jni_getters.cpp": "6e134e1f0cde98d0fa1bc9f7d367a5caafe1bd2acb210ce406d4c28bffc5a8c6",
+    "abi/trip_warning_getters.cpp": "7e79798e504c67bd6b485c5840ae9b092ecbde05a47070d4e48580034ace1a07",
+    "include/can59/abi/CJNIHandler.hpp": "5c9b6bb321f2d66baffd604324d84762da9e855e93782413e56639defcded60a",
+    "include/can59/abi/GolfGetters.hpp": "61f327ac1a98ddef5a8fac27e07087e11a5f264c54f6f04e2b686c74f8bac083",
+    "include/can59/abi/GolfWcProfile.hpp": "7a636e0ce3a4402783b0a249a780f3474b68f1849ed56dd14691374a591cceab",
+    "include/can59/abi/JniGetters.hpp": "d81b0f2ba63013e3c6622797d73fe091b9dd74b6717e8d16e1d1f0f3daf8ffec",
+    "include/can59/abi/Runtime.hpp": "719a0450b0e628272a36245d42b4b7172c44432c88837d0c9594e49dff26ac1f",
+    "include/can59/abi/TripWarningGetters.hpp": "015a9aadf744be43d5a06bd8864e5fea998324bb52f5d5363d84f18d88ce2a16",
+    "reports/golf-getters.json": "33b9a39fee8c9591b66132e34d268a5ec63da4b2eee373cb74bca1f0c2718d41",
+    "reports/golf-wc-profile.json": "30bff248438ddbdd718570e7267798370ed887961dca9a3b26a264118579d3da",
+    "reports/trip-warning-getters.json": "09ddaa18d100c01361ec86f2aaaf142b321de4e1d32f92e4a5f7089cce3ba0de",
+    "tests/support/legacy_symbols.hpp": "122fbb4a0acb8908e20ddf59b02134c6052b84bb9962091f1faf5e5e34926f76",
+    "tools/test_golf_getters_arm.py": "119a0e0ecd917c01bcf88fb840c73083429696e48c3a90896878725fe31fb2d7",
+    "tools/test_golf_wc_profile_integrated_arm.py": "f15126d7b61adcc5a057f3e91bfd6489031d032ee1796ea73adad6970260a649",
+    "tools/test_provenance.py": "a3f50e9681685ddcbec00b70afe27d0838b5a59346caf37f287c621e5e9a9ebb",
+    "tools/toolchain.py": "ea525fa4ab4b06c3fc3c2c41c3f3ca70de20e403104288cc658a43c309c50120"
+  },
+  "links": [
+    {
+      "decoder": "0x16ceb8",
+      "getter": "0xcf108",
+      "cache": "0x25b014"
+    },
+    {
+      "decoder": "0x16ceb8",
+      "getter": "0xcf198",
+      "cache": "0x25b014"
+    },
+    {
+      "decoder": "0x16ceb8",
+      "getter": "0x100530",
+      "cache": "0x25b014"
+    },
+    {
+      "decoder": "0x16cf78",
+      "getter": "0xcf5fc",
+      "cache": "0x25b014"
+    },
+    {
+      "decoder": "0x16cf78",
+      "getter": "0x100828",
+      "cache": "0x25b014"
+    },
+    {
+      "decoder": "0x16d028",
+      "getter": "0xcf3c8",
+      "cache": "0x25b014"
+    },
+    {
+      "decoder": "0x16d028",
+      "getter": "0x1006a4",
+      "cache": "0x25b014"
+    },
+    {
+      "decoder": "0x16d0d2",
+      "getter": "0x100530",
+      "cache": "0x25b014"
+    },
+    {
+      "decoder": "0x16d0d2",
+      "getter": "0x1006a4",
+      "cache": "0x25b014"
+    },
+    {
+      "decoder": "0x16d0d2",
+      "getter": "0x100828",
+      "cache": "0x25b014"
+    },
+    {
+      "decoder": "0x16d1ea",
+      "getter": "0xcf98c",
+      "cache": "0x25b014"
+    },
+    {
+      "decoder": "0x16e14a",
+      "getter": "0xce2b4",
+      "cache": "0x25b014"
+    },
+    {
+      "decoder": "0x16e1f8",
+      "getter": "0xecb94",
+      "cache": "0x25b014"
+    },
+    {
+      "decoder": "0x16e23c",
+      "getter": "0xecc0c",
+      "cache": "0x25b014"
+    },
+    {
+      "decoder": "0x16e28a",
+      "getter": "0xecc8c",
+      "cache": "0x25b014"
+    }
+  ],
+  "scope": "Nine GolfWc decoders followed by twelve real JNI readers across fifteen paths. All 16-bit page inputs, byte warning counts and car-ID lengths, all byte values of each time field, two 8-KiB banks, present/absent GolfWc cache (alternative Golf caches absent), callback native-state mutation/cache swaps, init results 0/1/-1/2, full arrays/strings, update clears, packet and state across three calls. Service strings remain NUL-terminated within 64 bytes. JNI/libc recording boundaries, no Android VM or hardware."
+}

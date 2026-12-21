@@ -1,0 +1,30 @@
+{
+  "functions": 30,
+  "cases_per_function": 106496,
+  "repeats": 4,
+  "comparisons": 12779520,
+  "runtime_sleep_comparisons": 112,
+  "recording_dependencies": 2,
+  "reference_call_sites": 6,
+  "returncode": 0,
+  "stdout": "PASS: amplifier commands/decoders with actual internal helpers, packet bytes, virtual dispatch, return values and object state match original ARM\n",
+  "stderr": "",
+  "scope": "30 amplifier decoder/command/equalizer methods with actual native AmpScrSet, Byd AmpSet, both Hyundai GetEQ helpers and Sleep. All command/value byte pairs and packet selector/value pairs, per-byte sweeps and word/timer edges. Four calls compare packets, guarded full objects, input mutations, returned values and ordered boundary calls. Two eight-byte AmpSet payloads include stack arguments. Clock, UI transition and transmission are recording boundaries.",
+  "source_sha256": {
+    "../libcan59.so": "2b2b7f57833299ce909706a4e23549bcfe0f1d106ef3204243a0fc4098e45a84",
+    "../reverse-engineering/recovered/index.json": "7852b78f9e76af7d9d7b2dcdf6b82eb92a8d782e9da8106342f30c7caeda02ac",
+    "../reverse-engineering/scripts/inventory.py": "3e0d6f0f5af8b921d15ee902aed0e13ceb7c4ff3965ee3f6407729552b6c0240",
+    "abi/amplifier.cpp": "cba2f26cc7657de08164d30d0850687c9fe71cdbf964ef1d637655db3a0b29a1",
+    "abi/leaf_functions.cpp": "f993fbb5077542f3ef11297e90d061ce91f72b82621aef3f1f2a2d1174e7361a",
+    "abi/native_commands.cpp": "c52d7479a460abd1330a9f73d64aedb9e425c69064dbf5899ae081fb1e7cd468",
+    "abi/runtime_sleep.cpp": "5b034c77ef28f323f02df1ae42641855f780d03c197f22bffe51b647f34d682b",
+    "include/can59/abi/Amplifier.hpp": "b8a77cb9ee5919866b9c2497dc930f8a607d7866b251165fc50ec2a1fef7140f",
+    "include/can59/abi/Runtime.hpp": "719a0450b0e628272a36245d42b4b7172c44432c88837d0c9594e49dff26ac1f",
+    "reports/amplifier-dependencies.json": "e791b03937f97edeb99c91a8381515e1d6363fafbacf7afb0eb7b568578a4d01",
+    "reports/amplifier.json": "fe1e0cc7674d7778e6b3f022368a0b2263d31e334e7f5c1322bc8e2f1438ad9a",
+    "tests/support/legacy_symbols.hpp": "122fbb4a0acb8908e20ddf59b02134c6052b84bb9962091f1faf5e5e34926f76",
+    "tools/test_amplifier_arm.py": "1d5bfa7469bf6c72763a07fbd37283b3b6af6e0611af1d5525bdfa6ae39464cd",
+    "tools/test_provenance.py": "a3f50e9681685ddcbec00b70afe27d0838b5a59346caf37f287c621e5e9a9ebb",
+    "tools/toolchain.py": "ea525fa4ab4b06c3fc3c2c41c3f3ca70de20e403104288cc658a43c309c50120"
+  }
+}

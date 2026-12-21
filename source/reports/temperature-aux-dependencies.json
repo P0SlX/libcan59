@@ -1,0 +1,20 @@
+{
+  "_Z6GetYw3v": {
+    "addr": "0xc8384",
+    "name": "GetYw3()",
+    "symbol": "_Z6GetYw3v",
+    "types": [],
+    "return": "unsigned int",
+    "member": false,
+    "inferred_kuna_return": "unsigned int"
+  },
+  "_Z7GetLgb2v": {
+    "addr": "0xc8334",
+    "name": "GetLgb2()",
+    "symbol": "_Z7GetLgb2v",
+    "types": [],
+    "return": "unsigned int",
+    "member": false,
+    "inferred_kuna_return": "unsigned int"
+  }
+}

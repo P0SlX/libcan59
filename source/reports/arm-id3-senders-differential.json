@@ -1,0 +1,38 @@
+{
+  "functions": 79,
+  "cases_per_function": 32768,
+  "repeats": 12,
+  "comparisons": 31064064,
+  "runtime_sleep_comparisons": 112,
+  "linked_text_helpers": 4,
+  "text_helper_comparisons": 1114112,
+  "recording_dependencies": 7,
+  "reference_call_sites": 145,
+  "returncode": 0,
+  "stdout": "PASS: ID3 senders, packet bytes, virtual dispatch, return values and object state match original ARM\n",
+  "stderr": "",
+  "limitations": [
+    "ChrOthRZ input strings are bounded to fit the original conversion scratch area; overflow fault behavior is not claimed.",
+    "HondaWc mode-exit payload bytes 25..27 are uninitialized in the original and normalized in comparison. Source initializes them to zero. The remaining bytes, including the stored guard, are compared."
+  ],
+  "scope": "79 ID3 senders and state methods. Real internal senders, text helpers and Sleep. Bounded UTF-16 input lengths 0..64, all selector bytes, code-unit width boundaries, timer/cache/repeat state, 12 sequential calls. Full object, input and transmitted bytes compared. Media, UI, clock and radio dependencies are recording boundaries. No hardware effects.",
+  "source_sha256": {
+    "../libcan59.so": "2b2b7f57833299ce909706a4e23549bcfe0f1d106ef3204243a0fc4098e45a84",
+    "../reverse-engineering/recovered/index.json": "7852b78f9e76af7d9d7b2dcdf6b82eb92a8d782e9da8106342f30c7caeda02ac",
+    "../reverse-engineering/scripts/inventory.py": "3e0d6f0f5af8b921d15ee902aed0e13ceb7c4ff3965ee3f6407729552b6c0240",
+    "abi/id3_senders.cpp": "f3f0e7961c7777621d0d47d51db74c09d3d793628ffec063093973a8996f92e8",
+    "abi/id3_text.cpp": "e6485c7e7fd0de9a55c773a98fd764270133e064350175bf66d096fc881441b9",
+    "abi/runtime_sleep.cpp": "5b034c77ef28f323f02df1ae42641855f780d03c197f22bffe51b647f34d682b",
+    "include/can59/abi/Id3Senders.hpp": "2b5b2ce4ba1826ad7bb86110edb2d15005e3c0551707791b424e72801ba5cb7c",
+    "include/can59/abi/Id3Text.hpp": "32e20f597ad295bab48404d5539f6e4f21c629c76e4612c5ce00474004dd5263",
+    "include/can59/abi/Runtime.hpp": "719a0450b0e628272a36245d42b4b7172c44432c88837d0c9594e49dff26ac1f",
+    "reports/id3-senders-dependencies.json": "5490c552d566b64b376ead8639b688c742e4a809948333cd3087d771a15e5069",
+    "reports/id3-senders-domain.json": "bfe00499fb30185c7e88f37b0e386f60cec9fbcaae1efde07deab1212ad64629",
+    "reports/id3-senders.json": "78f8fdd2cefddff33f2fc23a840867b6ccbbe96d7e60b5ad9274c133bc8922eb",
+    "reports/id3-text.json": "57e1a029c1a226bc15485501ad843f8eefffd55282e36a31bd5b56e224379be9",
+    "tests/support/legacy_symbols.hpp": "122fbb4a0acb8908e20ddf59b02134c6052b84bb9962091f1faf5e5e34926f76",
+    "tools/test_id3_senders_arm.py": "1b1c2e8a327c8970784d948b83f5b4d307ae81c29fdbb7cfa075c0ece898c424",
+    "tools/test_provenance.py": "a3f50e9681685ddcbec00b70afe27d0838b5a59346caf37f287c621e5e9a9ebb",
+    "tools/toolchain.py": "ea525fa4ab4b06c3fc3c2c41c3f3ca70de20e403104288cc658a43c309c50120"
+  }
+}

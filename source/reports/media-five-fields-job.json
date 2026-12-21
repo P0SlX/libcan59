@@ -1,0 +1,77 @@
+{
+  "addr": "0x1904f0",
+  "name": "CCanFordMondeo2013Wc::SendSrcInfo",
+  "symbols": [
+    "_ZN20CCanFordMondeo2013Wc11SendSrcInfoEv"
+  ],
+  "assertions": "evidence/typed-media-five-fields/1904f0.assertions",
+  "output": "evidence/typed-media-five-fields/1904f0.c",
+  "dependencies": {
+    "_Z12GetTickCountv": {
+      "addr": "0xc8034",
+      "name": "GetTickCount()",
+      "symbol": "_Z12GetTickCountv",
+      "types": [],
+      "return": "unsigned int",
+      "member": false,
+      "inferred_kuna_return": "int4"
+    },
+    "_Z13Can_GetBtInfoR9CanBTInfo": {
+      "addr": "0xc8418",
+      "name": "Can_GetBtInfo(CanBTInfo&)",
+      "symbol": "_Z13Can_GetBtInfoR9CanBTInfo",
+      "types": [
+        "void*"
+      ],
+      "return": "unsigned int",
+      "member": false,
+      "inferred_kuna_return": "unsigned int"
+    },
+    "_Z13Can_GetUIModev": {
+      "addr": "0xc8b08",
+      "name": "Can_GetUIMode()",
+      "symbol": "_Z13Can_GetUIModev",
+      "types": [],
+      "return": "unsigned int",
+      "member": false,
+      "inferred_kuna_return": "unsigned int"
+    },
+    "_ZN4CCan12GetMediaInfoEv": {
+      "addr": "0xc4fbe",
+      "name": "CCan::GetMediaInfo()",
+      "symbol": "_ZN4CCan12GetMediaInfoEv",
+      "types": [
+        "void*"
+      ],
+      "return": "unsigned int",
+      "member": true,
+      "inferred_kuna_return": "unsigned int"
+    },
+    "_ZN4CCan12GetRadioInfoEv": {
+      "addr": "0xc4fb4",
+      "name": "CCan::GetRadioInfo()",
+      "symbol": "_ZN4CCan12GetRadioInfoEv",
+      "types": [
+        "void*"
+      ],
+      "return": "void",
+      "member": true,
+      "inferred_kuna_return": "void"
+    }
+  },
+  "types": [
+    "void*"
+  ],
+  "return": "unsigned int",
+  "assertions_sha256": "791cd2f7c40289c58c8c750d467eb720eecef908fbffa6bd2bc985e60ffd99c5",
+  "source": "abi/formatted_sources.cpp",
+  "returncode": 0,
+  "output_sha256": "f060bced6c3c90d72a2fbbe6e2f9749e8c496866706fa80dd2ec2ad7e390fefc",
+  "follow_up": {
+    "status": "reconstructed",
+    "source": "abi/media_details.cpp",
+    "validation": "reports/arm-media-details-differential.json",
+    "fifth_format_argument": "Track count at self+0x7c2; ARM 0x190660/0x19066a stores it at SP+8 before sprintf.",
+    "assembly": "evidence/media-details-1904f0.asm"
+  }
+}

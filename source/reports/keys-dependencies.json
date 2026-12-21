@@ -1,0 +1,313 @@
+{
+  "0xc531c": {
+    "addr": "0xc531c",
+    "name": "CCan::DealVolKey(int, int, int, int)",
+    "symbol": "_ZN4CCan10DealVolKeyEiiii",
+    "types": [
+      "void*",
+      "int",
+      "int",
+      "int",
+      "int"
+    ],
+    "return": "void",
+    "member": true,
+    "inferred_kuna_return": "void"
+  },
+  "0xc500c": {
+    "addr": "0xc500c",
+    "name": "CCan::HandleKeyDirect(int)",
+    "symbol": "_ZN4CCan15HandleKeyDirectEi",
+    "types": [
+      "void*",
+      "int"
+    ],
+    "return": "unsigned int",
+    "member": true,
+    "inferred_kuna_return": "unsigned int"
+  },
+  "0xc8c18": {
+    "addr": "0xc8c18",
+    "name": "Can_MuteSet(unsigned char)",
+    "symbol": "_Z11Can_MuteSeth",
+    "types": [
+      "unsigned char"
+    ],
+    "return": "unsigned int",
+    "member": false,
+    "inferred_kuna_return": "unsigned int"
+  },
+  "0x122d24": {
+    "addr": "0x122d24",
+    "name": "CCanNissan::SendCameraKey(unsigned char)",
+    "symbol": "_ZN10CCanNissan13SendCameraKeyEh",
+    "types": [
+      "void*",
+      "unsigned char"
+    ],
+    "return": "void",
+    "member": true,
+    "inferred_kuna_return": "void"
+  },
+  "0xc5384": {
+    "addr": "0xc5384",
+    "name": "CCan::CurrenPower()",
+    "symbol": "_ZN4CCan11CurrenPowerEv",
+    "types": [
+      "void*"
+    ],
+    "return": "unsigned int",
+    "member": true,
+    "inferred_kuna_return": "unsigned int"
+  },
+  "0xc48d0": {
+    "addr": "0xc48d0",
+    "name": "CCan::GotoWin(int)",
+    "symbol": "_ZN4CCan7GotoWinEi",
+    "types": [
+      "void*",
+      "int"
+    ],
+    "return": "unsigned int",
+    "member": true,
+    "inferred_kuna_return": "unsigned int"
+  },
+  "0xc4f9c": {
+    "addr": "0xc4f9c",
+    "name": "CCan::GetBtInfo()",
+    "symbol": "_ZN4CCan9GetBtInfoEv",
+    "types": [
+      "void*"
+    ],
+    "return": "unsigned int",
+    "member": true,
+    "inferred_kuna_return": "unsigned int"
+  },
+  "0xc48ca": {
+    "addr": "0xc48ca",
+    "name": "CCan::GetCanSubType() const",
+    "symbol": "_ZNK4CCan13GetCanSubTypeEv",
+    "types": [
+      "void*"
+    ],
+    "return": "unsigned int",
+    "member": true,
+    "inferred_kuna_return": "unsigned int"
+  },
+  "0xc5550": {
+    "addr": "0xc5550",
+    "name": "CCan::HandleAC()",
+    "symbol": "_ZN4CCan8HandleACEv",
+    "types": [
+      "void*"
+    ],
+    "return": "unsigned int",
+    "member": true,
+    "inferred_kuna_return": "unsigned int"
+  },
+  "0xc52be": {
+    "addr": "0xc52be",
+    "name": "CCan::DealLongPressKey(int, int, int, int, int)",
+    "symbol": "_ZN4CCan16DealLongPressKeyEiiiii",
+    "types": [
+      "void*",
+      "int",
+      "int",
+      "int",
+      "int",
+      "int"
+    ],
+    "return": "void",
+    "member": true,
+    "inferred_kuna_return": "void"
+  },
+  "0xc48a0": {
+    "addr": "0xc48a0",
+    "name": "CCan::IsRadioWin()",
+    "symbol": "_ZN4CCan10IsRadioWinEv",
+    "types": [
+      "void*"
+    ],
+    "return": "unsigned int",
+    "member": true,
+    "inferred_kuna_return": "unsigned int"
+  },
+  "0xc8be0": {
+    "addr": "0xc8be0",
+    "name": "Can_IsCamMode()",
+    "symbol": "_Z13Can_IsCamModev",
+    "types": [],
+    "return": "unsigned int",
+    "member": false,
+    "inferred_kuna_return": "unsigned int"
+  },
+  "0x1482ae": {
+    "addr": "0x1482ae",
+    "name": "CCanGeelyEC7::CallSlideCam(int)",
+    "symbol": "_ZN12CCanGeelyEC712CallSlideCamEi",
+    "types": [
+      "void*",
+      "int"
+    ],
+    "return": "void",
+    "member": true,
+    "inferred_kuna_return": "void"
+  },
+  "0x1492b0": {
+    "addr": "0x1492b0",
+    "name": "CCanGeelyEC7::CarCameraSet(unsigned char)",
+    "symbol": "_ZN12CCanGeelyEC712CarCameraSetEh",
+    "types": [
+      "void*",
+      "unsigned char"
+    ],
+    "return": "void",
+    "member": true,
+    "inferred_kuna_return": "void"
+  },
+  "0x14e5f6": {
+    "addr": "0x14e5f6",
+    "name": "CCanHM_FML::CarSet(unsigned char)",
+    "symbol": "_ZN10CCanHM_FML6CarSetEh",
+    "types": [
+      "void*",
+      "unsigned char"
+    ],
+    "return": "void",
+    "member": true,
+    "inferred_kuna_return": "void"
+  },
+  "0x156ef0": {
+    "addr": "0x156ef0",
+    "name": "CCanKrSeries::DealSWKey(unsigned char)",
+    "symbol": "_ZN12CCanKrSeries9DealSWKeyEh",
+    "types": [
+      "void*",
+      "unsigned char"
+    ],
+    "return": "unsigned int",
+    "member": true,
+    "inferred_kuna_return": "unsigned int"
+  },
+  "0xc8b08": {
+    "addr": "0xc8b08",
+    "name": "Can_GetUIMode()",
+    "symbol": "_Z13Can_GetUIModev",
+    "types": [],
+    "return": "unsigned int",
+    "member": false,
+    "inferred_kuna_return": "unsigned int"
+  },
+  "0xc8d38": {
+    "addr": "0xc8d38",
+    "name": "Can_TurnToMode(int)",
+    "symbol": "_Z14Can_TurnToModei",
+    "types": [
+      "int"
+    ],
+    "return": "unsigned int",
+    "member": false,
+    "inferred_kuna_return": "unsigned int"
+  },
+  "0xc8334": {
+    "addr": "0xc8334",
+    "name": "GetLgb2()",
+    "symbol": "_Z7GetLgb2v",
+    "types": [],
+    "return": "unsigned int",
+    "member": false,
+    "inferred_kuna_return": "unsigned int"
+  },
+  "0xc8364": {
+    "addr": "0xc8364",
+    "name": "GetLgb5()",
+    "symbol": "_Z7GetLgb5v",
+    "types": [],
+    "return": "unsigned int",
+    "member": false,
+    "inferred_kuna_return": "unsigned int"
+  },
+  "0xc8354": {
+    "addr": "0xc8354",
+    "name": "GetLgb4()",
+    "symbol": "_Z7GetLgb4v",
+    "types": [],
+    "return": "unsigned int",
+    "member": false,
+    "inferred_kuna_return": "unsigned int"
+  },
+  "0x18024a": {
+    "addr": "0x18024a",
+    "name": "CCanDFWc::CameraSet(unsigned char, unsigned char)",
+    "symbol": "_ZN8CCanDFWc9CameraSetEhh",
+    "types": [
+      "void*",
+      "unsigned char",
+      "unsigned char"
+    ],
+    "return": "void",
+    "member": true,
+    "inferred_kuna_return": "void"
+  },
+  "0x1895e4": {
+    "addr": "0x1895e4",
+    "name": "CCanCcH2Wc::CameraSet(unsigned char, unsigned char)",
+    "symbol": "_ZN10CCanCcH2Wc9CameraSetEhh",
+    "types": [
+      "void*",
+      "unsigned char",
+      "unsigned char"
+    ],
+    "return": "void",
+    "member": true,
+    "inferred_kuna_return": "void"
+  },
+  "0x18f536": {
+    "addr": "0x18f536",
+    "name": "CCanZtDmX5Wc::CameraSet(unsigned char, unsigned char)",
+    "symbol": "_ZN12CCanZtDmX5Wc9CameraSetEhh",
+    "types": [
+      "void*",
+      "unsigned char",
+      "unsigned char"
+    ],
+    "return": "void",
+    "member": true,
+    "inferred_kuna_return": "void"
+  },
+  "0x193cac": {
+    "addr": "0x193cac",
+    "name": "CCanNissanRzc::SendCameraKey(unsigned char)",
+    "symbol": "_ZN13CCanNissanRzc13SendCameraKeyEh",
+    "types": [
+      "void*",
+      "unsigned char"
+    ],
+    "return": "void",
+    "member": true,
+    "inferred_kuna_return": "void"
+  },
+  "0x1a5536": {
+    "addr": "0x1a5536",
+    "name": "CCanBydM6Dj::CallRCamer(int)",
+    "symbol": "_ZN11CCanBydM6Dj10CallRCamerEi",
+    "types": [
+      "void*",
+      "int"
+    ],
+    "return": "void",
+    "member": true,
+    "inferred_kuna_return": "void"
+  },
+  "0xc83d4": {
+    "addr": "0xc83d4",
+    "name": "GetCans(unsigned char)",
+    "symbol": "_Z7GetCansh",
+    "types": [
+      "unsigned char"
+    ],
+    "return": "unsigned char",
+    "member": false,
+    "inferred_kuna_return": "char"
+  }
+}

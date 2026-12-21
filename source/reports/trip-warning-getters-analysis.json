@@ -1,0 +1,98 @@
+{
+  "functions": 28,
+  "shared_cache_slots": [
+    "0x25ae98",
+    "0x25aea0",
+    "0x25aea8",
+    "0x25aeac",
+    "0x25aeb0",
+    "0x25aeb8",
+    "0x25aec8",
+    "0x25aee8",
+    "0x25af10",
+    "0x25af48",
+    "0x25af84",
+    "0x25af98",
+    "0x25afb8",
+    "0x25afe0",
+    "0x25afe4",
+    "0x25b014",
+    "0x25b04c",
+    "0x25b050",
+    "0x25b064",
+    "0x25b06c",
+    "0x25b0bc",
+    "0x25b0ec",
+    "0x25b128",
+    "0x25b13c",
+    "0x25b168",
+    "0x25b178",
+    "0x25b180",
+    "0x25b1a0",
+    "0x25b1d8",
+    "0x25b230",
+    "0x25b234",
+    "0x25b254",
+    "0x25b25c",
+    "0x25b260",
+    "0x25b290",
+    "0x25b2b0",
+    "0x25b2b4",
+    "0x25b2c8",
+    "0x25b364",
+    "0x25b394"
+  ],
+  "return_types": {
+    "void": 28
+  },
+  "argument_shapes": {
+    "jobject,jobject,jobject": 1,
+    "jobject": 23,
+    "jobject,jobject": 2,
+    "jobject,jobject,jobject,jobject": 2
+  },
+  "jni_helper_call_sites": {
+    "InitDataClass": 38,
+    "SetIntField": 233,
+    "SetIntArrayField": 26
+  },
+  "jni_registration_verified": 28,
+  "reconstruction_notes": [
+    "Exact JNI registration signatures are retained. ToyotaGetTripPerMin fills three Java destinations; ChrOthGetTripAFuel and ChrOthGetTripBFuel fill four, including the final two object arguments passed on the ARM32 stack.",
+    "All cache identities refer to the shared nativeCache registry initialized by CanStart; the existing dataHandler instance is reused.",
+    "Toyota getter selection preserves the eleven-cache priority and differing record layouts. Honda DA selects among seven caches, with Crosstour records at offsets 0x10bc/0x10f4 instead of 0xf18/0xf50.",
+    "Toyota, Honda DA and PSA getters gate their field updates on InitDataClass success. Other getters ignore its return as in the original. No uniform success guard was added.",
+    "Chrysler functions reload the shared cache between destination records. Saved pointers within records and subsequent cache reloads are preserved and exercised by callback cache swaps.",
+    "PSAGetWarn copies 200 integers. FordGetWarn copies separate 128-integer Color and Value arrays. Both are compared in full, with exact field order and source pointer offsets.",
+    "GolfWc, FordWc, SaicDtV80 and OpelAntaraOd warning headers use byte loads/clears where the original does, rather than imposing a uniform word-based record.",
+    "Update fields are cleared at the original points while UpdateOnce gating remains unchanged. Three consecutive calls compare persistent native state and repeated JNI outputs.",
+    "The offline ARM fixture compares native memory and ordered JNI boundary calls. It does not exercise an Android VM or vehicle hardware and does not prove universal equivalence."
+  ],
+  "validation_design": {
+    "trials_per_function": 32768,
+    "repeats": 3,
+    "cache_masks": "All presence combinations up to 11 slots across 16 contexts; two 16-KiB memory banks per cache support non-null swaps during callbacks.",
+    "state_patterns": "32 constant word edges including signed boundaries, plus distinct bank/word patterns.",
+    "init_results": [
+      0,
+      1,
+      -1,
+      2
+    ],
+    "observables": [
+      "JNI environment and Java destination per event",
+      "ordered field names and values",
+      "complete arrays and source offsets",
+      "full memory of every participating bank",
+      "cache pointers after callbacks",
+      "ABI argument passing"
+    ]
+  },
+  "evidence": [
+    "reports/typed-trip-warning-getters.json",
+    "reports/trip-warning-getters.json",
+    "../reverse-engineering/evidence/trip-warning-getters.asm",
+    "../reverse-engineering/inventory/jni-methods.tsv"
+  ],
+  "differential_report": "reports/arm-trip-warning-getters-differential.json"
+}

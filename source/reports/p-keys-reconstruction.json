@@ -1,0 +1,57 @@
+{
+  "functions": 62,
+  "source": "abi/p_keys.cpp",
+  "header": "include/can59/abi/PKeys.hpp",
+  "assembly": "evidence/p-keys.asm",
+  "interfaces": "All 62 functions take a self pointer and two unsigned bytes, with original exported mangled names. Nine internal variant calls execute reconstructed implementations.",
+  "data": {
+    "globals": [
+      {
+        "addr": "0x25bd20",
+        "size": 4,
+        "meaning": "Alsvin last raw key"
+      },
+      {
+        "addr": "0x25bd64",
+        "size": 1,
+        "meaning": "FordRzc selection counter: increment as byte; values at least 6 become 1"
+      },
+      {
+        "addr": "0x25bd6c",
+        "size": 4,
+        "meaning": "One event cache shared by all fourteen PSA variants"
+      },
+      {
+        "addr": "0x25be04",
+        "size": 4,
+        "meaning": "Crown last raw key"
+      }
+    ],
+    "total_bytes": 13,
+    "int32_tables": 8,
+    "byte_validity_tables": 1
+  },
+  "corrections": [
+    {
+      "addr": "0x1858a4",
+      "behavior": "Restore original conditional branches lost by Kuna; compare and store raw KEY at 1858ea..1858f0, then dispatch only when the event is 1. Input key 0x24 maps to 0x10057, distinct from Crownh panel mapping 0x10055.",
+      "mapping": {
+        "0x1": "0x10014",
+        "0x20": "0x1001b",
+        "0x24": "0x10057",
+        "0x2f": "0x10047",
+        "0x30": "0x10003",
+        "0x39": "0x10039",
+        "0x42": "0x1001c"
+      }
+    },
+    {
+      "addr": "0x17303c",
+      "behavior": "FordRzc counter must occupy a single byte. LDRB 1732f4, STRB 1732fa, STRB 173302 and LDRB 17330a prove its access width; do not widen it to the other word-sized caches."
+    }
+  ],
+  "component_validation": "reports/arm-p-keys-differential.json",
+  "integration_validation": "reports/arm-psa-keys-integrated-differential.json",
+  "scope": "Original key mapping, counters, shared state and internal variant dispatch are reconstructed. Remaining external dependency calls are linked elsewhere or represented by recording doubles only in tests; this is not a full-library replacement claim.",
+  "ford_validation": "Independently vary activation byte at 0x3404, amplifier word at 0x162c, option word at 0x213c and UI mode. Additionally exhaust all 256 keys against all 256 initial counter bytes in the selection-cycling mode (UI=12, activation=1, amplifier=0)."
+}

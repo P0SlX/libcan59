@@ -1,0 +1,31 @@
+{
+  "functions": 6,
+  "linked_query_functions": 5,
+  "trials_per_function": 16384,
+  "comparisons": 98304,
+  "returncode": 0,
+  "stdout": "PASS: six JNI query bridges, five real query callees, 98304 comparisons\n",
+  "stderr": "",
+  "source_sha256": {
+    "../libcan59.so": "2b2b7f57833299ce909706a4e23549bcfe0f1d106ef3204243a0fc4098e45a84",
+    "../reverse-engineering/recovered/index.json": "7852b78f9e76af7d9d7b2dcdf6b82eb92a8d782e9da8106342f30c7caeda02ac",
+    "../reverse-engineering/scripts/inventory.py": "3e0d6f0f5af8b921d15ee902aed0e13ceb7c4ff3965ee3f6407729552b6c0240",
+    "abi/jni_query_bridge.cpp": "0b39c687dd985387a7415dd417f139936a9f04c3a10d2447cc209afd9a6989a0",
+    "abi/native_commands.cpp": "c52d7479a460abd1330a9f73d64aedb9e425c69064dbf5899ae081fb1e7cd468",
+    "abi/query_aux.cpp": "b4796cc983f2d9e033a3cbffb3f2bece5bb90b970d62128769eef92b61cdff0e",
+    "abi/query_senders.cpp": "e0f44fac62975d6ccde5da1bb0f47d0916212d019c28e192d716209fd65fc35b",
+    "abi/runtime_sleep.cpp": "5b034c77ef28f323f02df1ae42641855f780d03c197f22bffe51b647f34d682b",
+    "include/can59/abi/CJNIHandler.hpp": "5c9b6bb321f2d66baffd604324d84762da9e855e93782413e56639defcded60a",
+    "include/can59/abi/JniGetters.hpp": "d81b0f2ba63013e3c6622797d73fe091b9dd74b6717e8d16e1d1f0f3daf8ffec",
+    "include/can59/abi/JniMethods.hpp": "42386520b6988c5110c9860fd6a3d1c7473f1437de06e022187a23c3f6dd358f",
+    "include/can59/abi/QueryAux.hpp": "2036d41b16bfd446893d77f2834a83cae417dab8d83ac3e6a337f7f47662c1d5",
+    "include/can59/abi/QuerySenders.hpp": "0d9350426b6ec375c4673752236767f1d6e95e772e4185170fbc42cfed54b466",
+    "include/can59/abi/Runtime.hpp": "719a0450b0e628272a36245d42b4b7172c44432c88837d0c9594e49dff26ac1f",
+    "reports/jni-query-bridge.json": "eb0aa526cd510f538e8839ec38dcbf65c27b33491d41b8bdf3ca0fab10359a00",
+    "tests/support/legacy_symbols.hpp": "122fbb4a0acb8908e20ddf59b02134c6052b84bb9962091f1faf5e5e34926f76",
+    "tools/test_jni_query_bridge_arm.py": "b4d453456b8248a9b361b7941026e8af0ef3fccbf3994854357ca839a9fe701f",
+    "tools/test_provenance.py": "a3f50e9681685ddcbec00b70afe27d0838b5a59346caf37f287c621e5e9a9ebb",
+    "tools/toolchain.py": "ea525fa4ab4b06c3fc3c2c41c3f3ca70de20e403104288cc658a43c309c50120"
+  },
+  "scope": "Six JNI registry entry points versus unchanged original ARM bodies, with five actual native query callees and actual Sleep linked. Compare full guarded objects, all transmitted payload bytes, virtual slot 0x58 selection and slots 0x2c/0x34/0x3c, ordered calls and exact log text. JNI env/class are deliberately inert pointers. Four jint values vary independently across low-byte cycles and signed 32-bit edges, including incoming/outgoing ARM stack arguments. Cache guards, distinct TaTa guard/receiver slots, two receivers/tables, VW type 1 and nonmatching signed/unsigned type boundaries, first-query state and payload mutation are exercised. Non-null guards require valid receiver objects for native callees; undefined null receiver paths are excluded. Cache access, handler reads, virtual hardware boundaries and usleep use recording doubles. JNI void returns are not compared."
+}

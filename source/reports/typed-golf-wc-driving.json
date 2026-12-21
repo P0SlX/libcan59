@@ -1,0 +1,37 @@
+[
+  {
+    "addr": "0x16df3a",
+    "name": "CCanGolfWc::DealDrivingMode2Selection",
+    "symbols": [
+      "_ZN10CCanGolfWc25DealDrivingMode2SelectionEPh"
+    ],
+    "dependencies": {
+      "_ZN4CCan7GotoWinEi": {
+        "addr": "0xc48d0",
+        "name": "CCan::GotoWin(int)",
+        "symbol": "_ZN4CCan7GotoWinEi",
+        "types": [
+          "void*",
+          "int"
+        ],
+        "return": "unsigned int",
+        "member": true,
+        "inferred_kuna_return": "unsigned int"
+      }
+    },
+    "types": [
+      "void*",
+      "unsigned char*"
+    ],
+    "return": "void",
+    "source": "abi/golf_wc_driving.cpp",
+    "output": "evidence/typed-golf-wc-driving/16df3a.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-golf-wc-driving/batch.assertions",
+    "assertions_sha256": "18617f1379f2860199848e91fa726afd283761831f0afab0ae5cdc6149384257",
+    "output_sha256": "dd520f0a682a6d64b0a3b99289cae89f12cb5dc39b48b945c4e3f10bc6ac00f7",
+    "json_output": "evidence/typed-golf-wc-driving/batch.json",
+    "json_sha256": "cadf0c43e89024d79b7dbafd7b3608f5aa9871b78ffb749108c964e02e201113"
+  }
+]

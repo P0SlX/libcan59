@@ -1,0 +1,342 @@
+{
+  "0xc8d38": {
+    "addr": "0xc8d38",
+    "name": "Can_TurnToMode(int)",
+    "symbol": "_Z14Can_TurnToModei",
+    "types": [
+      "int"
+    ],
+    "return": "unsigned int",
+    "member": false,
+    "inferred_kuna_return": "unsigned int"
+  },
+  "0xc48d0": {
+    "addr": "0xc48d0",
+    "name": "CCan::GotoWin(int)",
+    "symbol": "_ZN4CCan7GotoWinEi",
+    "types": [
+      "void*",
+      "int"
+    ],
+    "return": "unsigned int",
+    "member": true,
+    "inferred_kuna_return": "unsigned int"
+  },
+  "0x12c1e0": {
+    "addr": "0x12c1e0",
+    "name": "CCanBaojun::Deal730Door(unsigned char*)",
+    "symbol": "_ZN10CCanBaojun11Deal730DoorEPh",
+    "types": [
+      "void*",
+      "unsigned char*"
+    ],
+    "return": "void",
+    "member": true,
+    "inferred_kuna_return": "void"
+  },
+  "0x12c22a": {
+    "addr": "0x12c22a",
+    "name": "CCanBaojun::DealCommDoor(unsigned char*)",
+    "symbol": "_ZN10CCanBaojun12DealCommDoorEPh",
+    "types": [
+      "void*",
+      "unsigned char*"
+    ],
+    "return": "void",
+    "member": true,
+    "inferred_kuna_return": "void"
+  },
+  "0xc48ca": {
+    "addr": "0xc48ca",
+    "name": "CCan::GetCanSubType() const",
+    "symbol": "_ZNK4CCan13GetCanSubTypeEv",
+    "types": [
+      "void*"
+    ],
+    "return": "unsigned int",
+    "member": true,
+    "inferred_kuna_return": "unsigned int"
+  },
+  "0x138c88": {
+    "addr": "0x138c88",
+    "name": "CCanAudiA3::DealKey(unsigned char)",
+    "symbol": "_ZN10CCanAudiA37DealKeyEh",
+    "types": [
+      "void*",
+      "unsigned char"
+    ],
+    "return": "void",
+    "member": true,
+    "inferred_kuna_return": "void"
+  },
+  "0xc5550": {
+    "addr": "0xc5550",
+    "name": "CCan::HandleAC()",
+    "symbol": "_ZN4CCan8HandleACEv",
+    "types": [
+      "void*"
+    ],
+    "return": "unsigned int",
+    "member": true,
+    "inferred_kuna_return": "unsigned int"
+  },
+  "0xc8034": {
+    "addr": "0xc8034",
+    "name": "GetTickCount()",
+    "symbol": "_Z12GetTickCountv",
+    "types": [],
+    "return": "unsigned int",
+    "member": false,
+    "inferred_kuna_return": "int4"
+  },
+  "0xc500c": {
+    "addr": "0xc500c",
+    "name": "CCan::HandleKeyDirect(int)",
+    "symbol": "_ZN4CCan15HandleKeyDirectEi",
+    "types": [
+      "void*",
+      "int"
+    ],
+    "return": "unsigned int",
+    "member": true,
+    "inferred_kuna_return": "unsigned int"
+  },
+  "0xc8ca8": {
+    "addr": "0xc8ca8",
+    "name": "Sleep(int)",
+    "symbol": "_Z5Sleepi",
+    "types": [
+      "int"
+    ],
+    "return": "unsigned int",
+    "member": false,
+    "inferred_kuna_return": "cxa_finalize(void)"
+  },
+  "0x14c888": {
+    "addr": "0x14c888",
+    "name": "CCanCcH2::RevCamSet(unsigned char)",
+    "symbol": "_ZN8CCanCcH29RevCamSetEh",
+    "types": [
+      "void*",
+      "unsigned char"
+    ],
+    "return": "void",
+    "member": true,
+    "inferred_kuna_return": "void"
+  },
+  "0xc82b0": {
+    "addr": "0xc82b0",
+    "name": "Can_GetFsCanTp()",
+    "symbol": "_Z14Can_GetFsCanTpv",
+    "types": [],
+    "return": "unsigned int",
+    "member": false,
+    "inferred_kuna_return": "unsigned int"
+  },
+  "0xc4f9c": {
+    "addr": "0xc4f9c",
+    "name": "CCan::GetBtInfo()",
+    "symbol": "_ZN4CCan9GetBtInfoEv",
+    "types": [
+      "void*"
+    ],
+    "return": "unsigned int",
+    "member": true,
+    "inferred_kuna_return": "unsigned int"
+  },
+  "0x16aab8": {
+    "addr": "0x16aab8",
+    "name": "CCanMondeoChiaxWc::CalcRadar(unsigned char, unsigned char)",
+    "symbol": "_ZN17CCanMondeoChiaxWc9CalcRadarEhh",
+    "types": [
+      "void*",
+      "unsigned char",
+      "unsigned char"
+    ],
+    "return": "unsigned char",
+    "member": true,
+    "inferred_kuna_return": "char"
+  },
+  "0xc48e4": {
+    "addr": "0xc48e4",
+    "name": "CCan::HandleRadar(int)",
+    "symbol": "_ZN4CCan11HandleRadarEi",
+    "types": [
+      "void*",
+      "int"
+    ],
+    "return": "unsigned int",
+    "member": true,
+    "inferred_kuna_return": "unsigned int"
+  },
+  "0x16f074": {
+    "addr": "0x16f074",
+    "name": "CCanVwWc::CalcRadar(unsigned char)",
+    "symbol": "_ZN8CCanVwWc9CalcRadarEh",
+    "types": [
+      "void*",
+      "unsigned char"
+    ],
+    "return": "unsigned char",
+    "member": true,
+    "inferred_kuna_return": "char"
+  },
+  "0xc8c18": {
+    "addr": "0xc8c18",
+    "name": "Can_MuteSet(unsigned char)",
+    "symbol": "_Z11Can_MuteSeth",
+    "types": [
+      "unsigned char"
+    ],
+    "return": "unsigned int",
+    "member": false,
+    "inferred_kuna_return": "unsigned int"
+  },
+  "0xc50a4": {
+    "addr": "0xc50a4",
+    "name": "CCan::SwStudying(int, int)",
+    "symbol": "_ZN4CCan10SwStudyingEii",
+    "types": [
+      "void*",
+      "int",
+      "int"
+    ],
+    "return": "unsigned int",
+    "member": true,
+    "inferred_kuna_return": "unsigned int"
+  },
+  "0x1712bc": {
+    "addr": "0x1712bc",
+    "name": "CCanSciRzc::Temp2Str(int, unsigned char)",
+    "symbol": "_ZN10CCanSciRzc8Temp2StrEih",
+    "types": [
+      "void*",
+      "int",
+      "unsigned char"
+    ],
+    "return": "unsigned int",
+    "member": true,
+    "inferred_kuna_return": "unsigned int"
+  },
+  "0x182a34": {
+    "addr": "0x182a34",
+    "name": "CCanBmwX1Wc::CalcRadar(unsigned char)",
+    "symbol": "_ZN11CCanBmwX1Wc9CalcRadarEh",
+    "types": [
+      "void*",
+      "unsigned char"
+    ],
+    "return": "unsigned char",
+    "member": true,
+    "inferred_kuna_return": "char"
+  },
+  "0xc8b08": {
+    "addr": "0xc8b08",
+    "name": "Can_GetUIMode()",
+    "symbol": "_Z13Can_GetUIModev",
+    "types": [],
+    "return": "unsigned int",
+    "member": false,
+    "inferred_kuna_return": "unsigned int"
+  },
+  "0x1870a6": {
+    "addr": "0x1870a6",
+    "name": "CCanHondaOldSysWc::MediaCmd(unsigned char, unsigned char)",
+    "symbol": "_ZN17CCanHondaOldSysWc8MediaCmdEhh",
+    "types": [
+      "void*",
+      "unsigned char",
+      "unsigned char"
+    ],
+    "return": "void",
+    "member": true,
+    "inferred_kuna_return": "void"
+  },
+  "0x18b2ae": {
+    "addr": "0x18b2ae",
+    "name": "CCanBydWc::CallRCamer(int)",
+    "symbol": "_ZN9CCanBydWc10CallRCamerEi",
+    "types": [
+      "void*",
+      "int"
+    ],
+    "return": "void",
+    "member": true,
+    "inferred_kuna_return": "void"
+  },
+  "0x18d778": {
+    "addr": "0x18d778",
+    "name": "CCanCcH1Wc::CallRCamer(int)",
+    "symbol": "_ZN10CCanCcH1Wc10CallRCamerEi",
+    "types": [
+      "void*",
+      "int"
+    ],
+    "return": "void",
+    "member": true,
+    "inferred_kuna_return": "void"
+  },
+  "0x18dde4": {
+    "addr": "0x18dde4",
+    "name": "CCanX802013Wc::CalcRadar(unsigned char)",
+    "symbol": "_ZN13CCanX802013Wc9CalcRadarEh",
+    "types": [
+      "void*",
+      "unsigned char"
+    ],
+    "return": "unsigned char",
+    "member": true,
+    "inferred_kuna_return": "char"
+  },
+  "0x190b18": {
+    "addr": "0x190b18",
+    "name": "CCanHmM3S7Wc::Temp2Str(int, unsigned char)",
+    "symbol": "_ZN12CCanHmM3S7Wc8Temp2StrEih",
+    "types": [
+      "void*",
+      "int",
+      "unsigned char"
+    ],
+    "return": "unsigned int",
+    "member": true,
+    "inferred_kuna_return": "unsigned int"
+  },
+  "0x195aac": {
+    "addr": "0x195aac",
+    "name": "CCanSciLz::Temp2Str(int, unsigned char, unsigned char)",
+    "symbol": "_ZN9CCanSciLz8Temp2StrEihh",
+    "types": [
+      "void*",
+      "int",
+      "unsigned char",
+      "unsigned char"
+    ],
+    "return": "unsigned int",
+    "member": true,
+    "inferred_kuna_return": "unsigned int"
+  },
+  "0x1a2a50": {
+    "addr": "0x1a2a50",
+    "name": "CCanLieBaoWc::CalcRadar(unsigned char)",
+    "symbol": "_ZN12CCanLieBaoWc9CalcRadarEh",
+    "types": [
+      "void*",
+      "unsigned char"
+    ],
+    "return": "unsigned char",
+    "member": true,
+    "inferred_kuna_return": "char"
+  },
+  "0x1f405c": {
+    "addr": "0x1f405c",
+    "name": "CCanAudiWc::CalcRadar(unsigned char)",
+    "symbol": "_ZN10CCanAudiWc9CalcRadarEh",
+    "types": [
+      "void*",
+      "unsigned char"
+    ],
+    "return": "unsigned char",
+    "member": true,
+    "inferred_kuna_return": "char"
+  }
+}

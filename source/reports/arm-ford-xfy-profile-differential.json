@@ -1,0 +1,31 @@
+{
+  "functions": 8,
+  "trials_per_function": 73728,
+  "start_case": 0,
+  "debug_address": null,
+  "repeats": 3,
+  "comparisons": 1769472,
+  "returncode": 0,
+  "stdout": "PASS: eight Ford Xfy methods, real nested control handlers and BT/radio bridges, callbacks, timer edges and bounded aliases match original ARM\n",
+  "stderr": "",
+  "source_sha256": {
+    "../libcan59.so": "2b2b7f57833299ce909706a4e23549bcfe0f1d106ef3204243a0fc4098e45a84",
+    "../reverse-engineering/recovered/index.json": "7852b78f9e76af7d9d7b2dcdf6b82eb92a8d782e9da8106342f30c7caeda02ac",
+    "../reverse-engineering/scripts/inventory.py": "3e0d6f0f5af8b921d15ee902aed0e13ceb7c4ff3965ee3f6407729552b6c0240",
+    "abi/base_control.cpp": "12eba14c10fefe68e4cb23826737e86d6a5e526e4f84f7a9a89a2d0cc087bfb1",
+    "abi/ford_xfy_profile.cpp": "4be3c3f0b8d35997a0aa1038d6e5723652d1be34f6baaee81d775375cca8d793",
+    "include/can59/NativeState.hpp": "b4e66ce0b3147261f7190efa1cd2327bd5590fe60158a540da6153f0664d8ad2",
+    "include/can59/abi/CCan.hpp": "fd6fc65fc413e86b11ca92f407d78328ef0d83a46e555df35c8cfcd0e1fa79b3",
+    "include/can59/abi/FordXfyProfile.hpp": "434f47ce0b45619ce14615e4ea45346a2a82395b6620acbfc65f1b3d25c2595f",
+    "include/can59/abi/Runtime.hpp": "719a0450b0e628272a36245d42b4b7172c44432c88837d0c9594e49dff26ac1f",
+    "reports/ford-mustang-profile.json": "e69e312a40579aadf0399e6714e813bb243d457eac4757fc079a3c98b63b86b7",
+    "reports/ford-xfy-profile.json": "b0c326323bbc468b22fff35968327fb9312b9128d9f5de7866ee331f33ef218f",
+    "tests/support/legacy_symbols.hpp": "122fbb4a0acb8908e20ddf59b02134c6052b84bb9962091f1faf5e5e34926f76",
+    "tools/test_ford_mustang_profile_arm.py": "6f51873c664116fae4af038368bf80afca2abb114cddac9f6c24c9e0c78932ff",
+    "tools/test_ford_xfy_profile_arm.py": "196a77b7d2e10758266b871dff7fa9c334cb0bfd08cae09f306f441aa495fe8a",
+    "tools/test_provenance.py": "a3f50e9681685ddcbec00b70afe27d0838b5a59346caf37f287c621e5e9a9ebb",
+    "tools/toolchain.py": "ea525fa4ab4b06c3fc3c2c41c3f3ca70de20e403104288cc658a43c309c50120"
+  },
+  "executed_test": "tools/test_ford_xfy_profile_arm.py",
+  "scope": "Eight Ford Xfy native methods; actual nested Tune/Mode/Track handlers and actual CCan GetBtInfo/GetRadioInfo bridges on both sides. All command-byte pairs, supported and rejected dispatcher selectors and lengths, exact payload pointer and argument traces, PRE/NEXT guards, two successive tick calls and unsigned1200ms wrap/threshold, all Bluetooth states/radio bands, BE16 truncation of five radio presets, all AC bytes and previous-toggle bytes, real virtual transmission slots with callback vtable/state/input/payload mutations, bounded packet/object aliases and full state comparisons. Dispatcher DealBaseInfo/DealAC/DealVer/DealSWKey bodies remain recorded boundaries in this test. System UI/key/media/time boundaries recorded; no VM or hardware."
+}

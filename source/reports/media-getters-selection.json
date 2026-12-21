@@ -1,0 +1,915 @@
+[
+  {
+    "index": "81",
+    "table_vma": "0x2533d0",
+    "name": "HondaOldGetMediaDev",
+    "signature": "(Lcom/lgb/canmodule/CanDataInfo$HondaMediaDev;)V",
+    "pointer": "0xd1595",
+    "addr": "0xd1594",
+    "thumb": "True",
+    "symbols": "HondaOldGetMediaDev",
+    "dependencies": [
+      "_ZN11CJNIHandler11SetIntFieldEPKci",
+      "_ZN11CJNIHandler13InitDataClassEP7_JNIEnvP8_jobjectPKc"
+    ]
+  },
+  {
+    "index": "124",
+    "table_vma": "0x2535d4",
+    "name": "AccordGetRadCurFreq",
+    "signature": "(Lcom/lgb/canmodule/CanDataInfo$AccordRadCurFreq;)V",
+    "pointer": "0xd3f0d",
+    "addr": "0xd3f0c",
+    "thumb": "True",
+    "symbols": "AccordGetRadCurFreq",
+    "dependencies": [
+      "_ZN11CJNIHandler11SetIntFieldEPKci",
+      "_ZN11CJNIHandler13InitDataClassEP7_JNIEnvP8_jobjectPKc"
+    ]
+  },
+  {
+    "index": "125",
+    "table_vma": "0x2535e0",
+    "name": "AccordGetRadPresetFm",
+    "signature": "(Lcom/lgb/canmodule/CanDataInfo$AccordRadPreset;)V",
+    "pointer": "0xd3ffd",
+    "addr": "0xd3ffc",
+    "thumb": "True",
+    "symbols": "AccordGetRadPresetFm",
+    "dependencies": [
+      "_ZN11CJNIHandler11SetIntFieldEPKci",
+      "_ZN11CJNIHandler13InitDataClassEP7_JNIEnvP8_jobjectPKc",
+      "_ZN11CJNIHandler16SetIntArrayFieldEPKcPii"
+    ]
+  },
+  {
+    "index": "126",
+    "table_vma": "0x2535ec",
+    "name": "AccordGetRadPresetAm",
+    "signature": "(Lcom/lgb/canmodule/CanDataInfo$AccordRadPreset;)V",
+    "pointer": "0xd408d",
+    "addr": "0xd408c",
+    "thumb": "True",
+    "symbols": "AccordGetRadPresetAm",
+    "dependencies": [
+      "_ZN11CJNIHandler11SetIntFieldEPKci",
+      "_ZN11CJNIHandler13InitDataClassEP7_JNIEnvP8_jobjectPKc",
+      "_ZN11CJNIHandler16SetIntArrayFieldEPKcPii"
+    ]
+  },
+  {
+    "index": "127",
+    "table_vma": "0x2535f8",
+    "name": "AccordGetRadListFm",
+    "signature": "(Lcom/lgb/canmodule/CanDataInfo$AccordRadList;)V",
+    "pointer": "0xd4121",
+    "addr": "0xd4120",
+    "thumb": "True",
+    "symbols": "AccordGetRadListFm",
+    "dependencies": [
+      "_ZN11CJNIHandler11SetIntFieldEPKci",
+      "_ZN11CJNIHandler13InitDataClassEP7_JNIEnvP8_jobjectPKc",
+      "_ZN11CJNIHandler16SetIntArrayFieldEPKcPii"
+    ]
+  },
+  {
+    "index": "128",
+    "table_vma": "0x253604",
+    "name": "AccordGetRadListAm",
+    "signature": "(Lcom/lgb/canmodule/CanDataInfo$AccordRadList;)V",
+    "pointer": "0xd41c5",
+    "addr": "0xd41c4",
+    "thumb": "True",
+    "symbols": "AccordGetRadListAm",
+    "dependencies": [
+      "_ZN11CJNIHandler11SetIntFieldEPKci",
+      "_ZN11CJNIHandler13InitDataClassEP7_JNIEnvP8_jobjectPKc",
+      "_ZN11CJNIHandler16SetIntArrayFieldEPKcPii"
+    ]
+  },
+  {
+    "index": "224",
+    "table_vma": "0x253a84",
+    "name": "ChrOthGetID3",
+    "signature": "(Lcom/lgb/canmodule/CanDataInfo$ChrOthText;Lcom/lgb/canmodule/CanDataInfo$ChrOthText;Lcom/lgb/canmodule/CanDataInfo$ChrOthText;)V",
+    "pointer": "0xd9371",
+    "addr": "0xd9370",
+    "thumb": "True",
+    "symbols": "ChrOthGetID3",
+    "dependencies": [
+      "_ZN11CJNIHandler11SetIntFieldEPKci",
+      "_ZN11CJNIHandler13InitDataClassEP7_JNIEnvP8_jobjectPKc",
+      "_ZN11CJNIHandler17SetByteArrayFieldEPKciS1_i"
+    ]
+  },
+  {
+    "index": "238",
+    "table_vma": "0x253b2c",
+    "name": "AxelaGetCdSta",
+    "signature": "()I",
+    "pointer": "0xd9fd1",
+    "addr": "0xd9fd0",
+    "thumb": "True",
+    "symbols": "AxelaGetCdSta",
+    "dependencies": []
+  },
+  {
+    "index": "239",
+    "table_vma": "0x253b38",
+    "name": "AxelaGetCdInfo",
+    "signature": "(Lcom/lgb/canmodule/CanDataInfo$Axela_Cd_Sta;Lcom/lgb/canmodule/CanDataInfo$Axela_Cd_PlayInfo;Lcom/lgb/canmodule/CanDataInfo$Axela_Cd_Id3;)V",
+    "pointer": "0xd9fe5",
+    "addr": "0xd9fe4",
+    "thumb": "True",
+    "symbols": "AxelaGetCdInfo",
+    "dependencies": [
+      "_ZN11CJNIHandler11SetIntFieldEPKci",
+      "_ZN11CJNIHandler13InitDataClassEP7_JNIEnvP8_jobjectPKc",
+      "_ZN11CJNIHandler17SetByteArrayFieldEPKciS1_i"
+    ]
+  },
+  {
+    "index": "347",
+    "table_vma": "0x254048",
+    "name": "MzdCx4GetCdPlayInfo",
+    "signature": "(Lcom/lgb/canmodule/CanDataInfo$Cx4_Cd_PlayInfo;)V",
+    "pointer": "0xdeec9",
+    "addr": "0xdeec8",
+    "thumb": "True",
+    "symbols": "MzdCx4GetCdPlayInfo",
+    "dependencies": [
+      "_ZN11CJNIHandler11SetIntFieldEPKci",
+      "_ZN11CJNIHandler13InitDataClassEP7_JNIEnvP8_jobjectPKc"
+    ]
+  },
+  {
+    "index": "348",
+    "table_vma": "0x254054",
+    "name": "MzdCx4GetCdId3",
+    "signature": "(Lcom/lgb/canmodule/CanDataInfo$Cx4_Cd_Id3;)V",
+    "pointer": "0xdefd1",
+    "addr": "0xdefd0",
+    "thumb": "True",
+    "symbols": "MzdCx4GetCdId3",
+    "dependencies": [
+      "_ZN11CJNIHandler11SetIntFieldEPKci",
+      "_ZN11CJNIHandler13InitDataClassEP7_JNIEnvP8_jobjectPKc",
+      "_ZN11CJNIHandler17SetByteArrayFieldEPKciS1_i"
+    ]
+  },
+  {
+    "index": "355",
+    "table_vma": "0x2540a8",
+    "name": "MzdCx4GetCdSta",
+    "signature": "()I",
+    "pointer": "0xdf47d",
+    "addr": "0xdf47c",
+    "thumb": "True",
+    "symbols": "MzdCx4GetCdSta",
+    "dependencies": []
+  },
+  {
+    "index": "468",
+    "table_vma": "0x2545f4",
+    "name": "TeanOldGetRadSta",
+    "signature": "(Lcom/lgb/canmodule/CanDataInfo$TeanaRadSta;)V",
+    "pointer": "0xe3539",
+    "addr": "0xe3538",
+    "thumb": "True",
+    "symbols": "TeanOldGetRadSta",
+    "dependencies": [
+      "_ZN11CJNIHandler11SetIntFieldEPKci",
+      "_ZN11CJNIHandler13InitDataClassEP7_JNIEnvP8_jobjectPKc"
+    ]
+  },
+  {
+    "index": "469",
+    "table_vma": "0x254600",
+    "name": "TeanOldGetRadInfo",
+    "signature": "(Lcom/lgb/canmodule/CanDataInfo$TeanaRadInfo;)V",
+    "pointer": "0xe35f5",
+    "addr": "0xe35f4",
+    "thumb": "True",
+    "symbols": "TeanOldGetRadInfo",
+    "dependencies": [
+      "_ZN11CJNIHandler11SetIntFieldEPKci",
+      "_ZN11CJNIHandler13InitDataClassEP7_JNIEnvP8_jobjectPKc"
+    ]
+  },
+  {
+    "index": "470",
+    "table_vma": "0x25460c",
+    "name": "TeanOldGetRadText",
+    "signature": "(Lcom/lgb/canmodule/CanDataInfo$TeanaRadText;)V",
+    "pointer": "0xe36a1",
+    "addr": "0xe36a0",
+    "thumb": "True",
+    "symbols": "TeanOldGetRadText",
+    "dependencies": [
+      "_ZN11CJNIHandler11SetIntFieldEPKci",
+      "_ZN11CJNIHandler13InitDataClassEP7_JNIEnvP8_jobjectPKc",
+      "_ZN11CJNIHandler17SetByteArrayFieldEPKciS1_i"
+    ]
+  },
+  {
+    "index": "471",
+    "table_vma": "0x254618",
+    "name": "TeanOldGetCdSta",
+    "signature": "(Lcom/lgb/canmodule/CanDataInfo$TeanaCdSta;)V",
+    "pointer": "0xe371d",
+    "addr": "0xe371c",
+    "thumb": "True",
+    "symbols": "TeanOldGetCdSta",
+    "dependencies": [
+      "_ZN11CJNIHandler11SetIntFieldEPKci",
+      "_ZN11CJNIHandler13InitDataClassEP7_JNIEnvP8_jobjectPKc",
+      "_ZN11CJNIHandler17SetByteArrayFieldEPKciS1_i"
+    ]
+  },
+  {
+    "index": "472",
+    "table_vma": "0x254624",
+    "name": "TeanOldGetCdInfo",
+    "signature": "(Lcom/lgb/canmodule/CanDataInfo$TeanaCdInfo;)V",
+    "pointer": "0xe37fd",
+    "addr": "0xe37fc",
+    "thumb": "True",
+    "symbols": "TeanOldGetCdInfo",
+    "dependencies": [
+      "_ZN11CJNIHandler11SetIntFieldEPKci",
+      "_ZN11CJNIHandler13InitDataClassEP7_JNIEnvP8_jobjectPKc"
+    ]
+  },
+  {
+    "index": "473",
+    "table_vma": "0x254630",
+    "name": "TeanOldGetCdText",
+    "signature": "(Lcom/lgb/canmodule/CanDataInfo$TeanaCdText;)V",
+    "pointer": "0xe38b5",
+    "addr": "0xe38b4",
+    "thumb": "True",
+    "symbols": "TeanOldGetCdText",
+    "dependencies": [
+      "_ZN11CJNIHandler11SetIntFieldEPKci",
+      "_ZN11CJNIHandler13InitDataClassEP7_JNIEnvP8_jobjectPKc",
+      "_ZN11CJNIHandler17SetByteArrayFieldEPKciS1_i"
+    ]
+  },
+  {
+    "index": "544",
+    "table_vma": "0x254984",
+    "name": "Accord8GetRadioInfo",
+    "signature": "(Lcom/lgb/canmodule/CanDataInfo$Accord8_RadioInfo;)V",
+    "pointer": "0xe66ad",
+    "addr": "0xe66ac",
+    "thumb": "True",
+    "symbols": "Accord8GetRadioInfo",
+    "dependencies": [
+      "_ZN11CJNIHandler11SetIntFieldEPKci",
+      "_ZN11CJNIHandler13InitDataClassEP7_JNIEnvP8_jobjectPKc"
+    ]
+  },
+  {
+    "index": "545",
+    "table_vma": "0x254990",
+    "name": "Accord8GetMediaInfo",
+    "signature": "(Lcom/lgb/canmodule/CanDataInfo$Accord8_MediaInfo;)V",
+    "pointer": "0xe6769",
+    "addr": "0xe6768",
+    "thumb": "True",
+    "symbols": "Accord8GetMediaInfo",
+    "dependencies": [
+      "_ZN11CJNIHandler11SetIntFieldEPKci",
+      "_ZN11CJNIHandler13InitDataClassEP7_JNIEnvP8_jobjectPKc"
+    ]
+  },
+  {
+    "index": "546",
+    "table_vma": "0x25499c",
+    "name": "Accord8GetDiscInfo",
+    "signature": "(Lcom/lgb/canmodule/CanDataInfo$Accord8_DiscInfo;)V",
+    "pointer": "0xe6855",
+    "addr": "0xe6854",
+    "thumb": "True",
+    "symbols": "Accord8GetDiscInfo",
+    "dependencies": [
+      "_ZN11CJNIHandler11SetIntFieldEPKci",
+      "_ZN11CJNIHandler13InitDataClassEP7_JNIEnvP8_jobjectPKc"
+    ]
+  },
+  {
+    "index": "547",
+    "table_vma": "0x2549a8",
+    "name": "Accord8GetCdTextInfo",
+    "signature": "(Lcom/lgb/canmodule/CanDataInfo$Accord8_CdTextInfo;)V",
+    "pointer": "0xe691d",
+    "addr": "0xe691c",
+    "thumb": "True",
+    "symbols": "Accord8GetCdTextInfo",
+    "dependencies": [
+      "_ZN11CJNIHandler11SetIntFieldEPKci",
+      "_ZN11CJNIHandler13InitDataClassEP7_JNIEnvP8_jobjectPKc",
+      "_ZN11CJNIHandler17SetByteArrayFieldEPKciS1_i"
+    ]
+  },
+  {
+    "index": "741",
+    "table_vma": "0x2552c0",
+    "name": "CcHfH9GetCdId3Info",
+    "signature": "(ILcom/lgb/canmodule/CanDataInfo$CcRzcCdText;)V",
+    "pointer": "0xed845",
+    "addr": "0xed844",
+    "thumb": "True",
+    "symbols": "CcHfH9GetCdId3Info",
+    "dependencies": [
+      "_ZN11CJNIHandler11SetIntFieldEPKci",
+      "_ZN11CJNIHandler13InitDataClassEP7_JNIEnvP8_jobjectPKc",
+      "_ZN11CJNIHandler17SetByteArrayFieldEPKciS1_i"
+    ]
+  },
+  {
+    "index": "757",
+    "table_vma": "0x255380",
+    "name": "ToyotaWcGetCdcInfo",
+    "signature": "(Lcom/lgb/canmodule/CanDataInfo$ToyotaWcCdcInfo;)V",
+    "pointer": "0xee0c1",
+    "addr": "0xee0c0",
+    "thumb": "True",
+    "symbols": "ToyotaWcGetCdcInfo",
+    "dependencies": [
+      "_ZN11CJNIHandler11SetIntFieldEPKci",
+      "_ZN11CJNIHandler13InitDataClassEP7_JNIEnvP8_jobjectPKc",
+      "_ZN11CJNIHandler16SetIntArrayFieldEPKcPii"
+    ]
+  },
+  {
+    "index": "758",
+    "table_vma": "0x25538c",
+    "name": "ToyotaWcGetId3Info",
+    "signature": "(Lcom/lgb/canmodule/CanDataInfo$ToyotaWcId3Info;)V",
+    "pointer": "0xee1d9",
+    "addr": "0xee1d8",
+    "thumb": "True",
+    "symbols": "ToyotaWcGetId3Info",
+    "dependencies": [
+      "_ZN11CJNIHandler11SetIntFieldEPKci",
+      "_ZN11CJNIHandler13InitDataClassEP7_JNIEnvP8_jobjectPKc",
+      "_ZN11CJNIHandler17SetByteArrayFieldEPKciS1_i"
+    ]
+  },
+  {
+    "index": "792",
+    "table_vma": "0x255524",
+    "name": "PsaWcGetDiscInfo",
+    "signature": "(Lcom/lgb/canmodule/CanDataInfo$PsaWcDiscInfo;)V",
+    "pointer": "0xef78d",
+    "addr": "0xef78c",
+    "thumb": "True",
+    "symbols": "PsaWcGetDiscInfo",
+    "dependencies": [
+      "_ZN11CJNIHandler11SetIntFieldEPKci",
+      "_ZN11CJNIHandler13InitDataClassEP7_JNIEnvP8_jobjectPKc"
+    ]
+  },
+  {
+    "index": "888",
+    "table_vma": "0x2559a4",
+    "name": "HondaWcGetMediaInfo",
+    "signature": "(Lcom/lgb/canmodule/CanDataInfo$HondaWcMedia;)V",
+    "pointer": "0xf23bd",
+    "addr": "0xf23bc",
+    "thumb": "True",
+    "symbols": "HondaWcGetMediaInfo",
+    "dependencies": [
+      "_ZN11CJNIHandler11SetIntFieldEPKci",
+      "_ZN11CJNIHandler13InitDataClassEP7_JNIEnvP8_jobjectPKc"
+    ]
+  },
+  {
+    "index": "921",
+    "table_vma": "0x255b30",
+    "name": "FordWcGetRadioListInfo",
+    "signature": "(Lcom/lgb/canmodule/CanDataInfo$FordWcRadioListInfo;)V",
+    "pointer": "0xf303d",
+    "addr": "0xf303c",
+    "thumb": "True",
+    "symbols": "FordWcGetRadioListInfo",
+    "dependencies": [
+      "_ZN11CJNIHandler11SetIntFieldEPKci",
+      "_ZN11CJNIHandler13InitDataClassEP7_JNIEnvP8_jobjectPKc",
+      "_ZN11CJNIHandler16SetIntArrayFieldEPKcPii"
+    ]
+  },
+  {
+    "index": "923",
+    "table_vma": "0x255b48",
+    "name": "FordWcGetCdId3Info",
+    "signature": "(Lcom/lgb/canmodule/CanDataInfo$FordWcCdId3Info;)V",
+    "pointer": "0xf3191",
+    "addr": "0xf3190",
+    "thumb": "True",
+    "symbols": "FordWcGetCdId3Info",
+    "dependencies": [
+      "_ZN11CJNIHandler11SetIntFieldEPKci",
+      "_ZN11CJNIHandler13InitDataClassEP7_JNIEnvP8_jobjectPKc",
+      "_ZN11CJNIHandler17SetByteArrayFieldEPKciS1_i"
+    ]
+  },
+  {
+    "index": "962",
+    "table_vma": "0x255d1c",
+    "name": "ChryslerWcGetCDId3",
+    "signature": "(Lcom/lgb/canmodule/CanDataInfo$ChrWcCD_Id3;)V",
+    "pointer": "0xf4379",
+    "addr": "0xf4378",
+    "thumb": "True",
+    "symbols": "ChryslerWcGetCDId3",
+    "dependencies": [
+      "_ZN11CJNIHandler11SetIntFieldEPKci",
+      "_ZN11CJNIHandler13InitDataClassEP7_JNIEnvP8_jobjectPKc",
+      "_ZN11CJNIHandler16SetIntArrayFieldEPKcPii",
+      "_ZN11CJNIHandler17SetByteArrayFieldEPKciS1_i"
+    ]
+  },
+  {
+    "index": "988",
+    "table_vma": "0x255e54",
+    "name": "MzdWcGetCDId3",
+    "signature": "(Lcom/lgb/canmodule/CanDataInfo$MzdWcCD_Id3;)V",
+    "pointer": "0xf5379",
+    "addr": "0xf5378",
+    "thumb": "True",
+    "symbols": "MzdWcGetCDId3",
+    "dependencies": [
+      "_ZN11CJNIHandler11SetIntFieldEPKci",
+      "_ZN11CJNIHandler13InitDataClassEP7_JNIEnvP8_jobjectPKc",
+      "_ZN11CJNIHandler16SetIntArrayFieldEPKcPii",
+      "_ZN11CJNIHandler17SetByteArrayFieldEPKciS1_i"
+    ]
+  },
+  {
+    "index": "1009",
+    "table_vma": "0x255f50",
+    "name": "CrownWcGetCdInfo",
+    "signature": "(Lcom/lgb/canmodule/CanDataInfo$CrownWcCdInfo;)V",
+    "pointer": "0xf5fed",
+    "addr": "0xf5fec",
+    "thumb": "True",
+    "symbols": "CrownWcGetCdInfo",
+    "dependencies": [
+      "_ZN11CJNIHandler11SetIntFieldEPKci",
+      "_ZN11CJNIHandler13InitDataClassEP7_JNIEnvP8_jobjectPKc"
+    ]
+  },
+  {
+    "index": "1073",
+    "table_vma": "0x256250",
+    "name": "TeanaOldWcGetRadioText",
+    "signature": "(Lcom/lgb/canmodule/CanDataInfo$TeanaOldWcRadioText;)V",
+    "pointer": "0xf7b0d",
+    "addr": "0xf7b0c",
+    "thumb": "True",
+    "symbols": "TeanaOldWcGetRadioText",
+    "dependencies": [
+      "_ZN11CJNIHandler11SetIntFieldEPKci",
+      "_ZN11CJNIHandler13InitDataClassEP7_JNIEnvP8_jobjectPKc",
+      "_ZN11CJNIHandler17SetByteArrayFieldEPKciS1_i"
+    ]
+  },
+  {
+    "index": "1074",
+    "table_vma": "0x25625c",
+    "name": "TeanaOldWcGetCdInfo",
+    "signature": "(Lcom/lgb/canmodule/CanDataInfo$TeanaOldWcCdInfo;)V",
+    "pointer": "0xf7b79",
+    "addr": "0xf7b78",
+    "thumb": "True",
+    "symbols": "TeanaOldWcGetCdInfo",
+    "dependencies": [
+      "_ZN11CJNIHandler11SetIntFieldEPKci",
+      "_ZN11CJNIHandler13InitDataClassEP7_JNIEnvP8_jobjectPKc",
+      "_ZN11CJNIHandler16SetIntArrayFieldEPKcPii"
+    ]
+  },
+  {
+    "index": "1076",
+    "table_vma": "0x256274",
+    "name": "TeanaOldWcGetCdText",
+    "signature": "(Lcom/lgb/canmodule/CanDataInfo$TeanaOldWcCdText;)V",
+    "pointer": "0xf7d25",
+    "addr": "0xf7d24",
+    "thumb": "True",
+    "symbols": "TeanaOldWcGetCdText",
+    "dependencies": [
+      "_ZN11CJNIHandler11SetIntFieldEPKci",
+      "_ZN11CJNIHandler13InitDataClassEP7_JNIEnvP8_jobjectPKc",
+      "_ZN11CJNIHandler17SetByteArrayFieldEPKciS1_i"
+    ]
+  },
+  {
+    "index": "1162",
+    "table_vma": "0x25667c",
+    "name": "LexusLzGetDiscInfo",
+    "signature": "(Lcom/lgb/canmodule/CanDataInfo$LexusLz_DiscInfo;)V",
+    "pointer": "0xfa3f1",
+    "addr": "0xfa3f0",
+    "thumb": "True",
+    "symbols": "LexusLzGetDiscInfo",
+    "dependencies": [
+      "_ZN11CJNIHandler11SetIntFieldEPKci",
+      "_ZN11CJNIHandler13InitDataClassEP7_JNIEnvP8_jobjectPKc"
+    ]
+  },
+  {
+    "index": "1163",
+    "table_vma": "0x256688",
+    "name": "LexusLzGetMediaInfo",
+    "signature": "(Lcom/lgb/canmodule/CanDataInfo$LexusLz_MediaInfo;)V",
+    "pointer": "0xfa481",
+    "addr": "0xfa480",
+    "thumb": "True",
+    "symbols": "LexusLzGetMediaInfo",
+    "dependencies": [
+      "_ZN11CJNIHandler11SetIntFieldEPKci",
+      "_ZN11CJNIHandler13InitDataClassEP7_JNIEnvP8_jobjectPKc",
+      "_ZN11CJNIHandler16SetIntArrayFieldEPKcPii"
+    ]
+  },
+  {
+    "index": "1180",
+    "table_vma": "0x256754",
+    "name": "HondaWcSpiriorGetRadioMenInfo",
+    "signature": "(Lcom/lgb/canmodule/CanDataInfo$HondaWcRadioMenInfo;)V",
+    "pointer": "0xfaf11",
+    "addr": "0xfaf10",
+    "thumb": "True",
+    "symbols": "HondaWcSpiriorGetRadioMenInfo",
+    "dependencies": [
+      "_ZN11CJNIHandler11SetIntFieldEPKci",
+      "_ZN11CJNIHandler13InitDataClassEP7_JNIEnvP8_jobjectPKc",
+      "_ZN11CJNIHandler16SetIntArrayFieldEPKcPii"
+    ]
+  },
+  {
+    "index": "1181",
+    "table_vma": "0x256760",
+    "name": "HondaWcSpiriorGetRadioFmListInfo",
+    "signature": "(Lcom/lgb/canmodule/CanDataInfo$HondaWcRadioFmListInfo;)V",
+    "pointer": "0xfaf8d",
+    "addr": "0xfaf8c",
+    "thumb": "True",
+    "symbols": "HondaWcSpiriorGetRadioFmListInfo",
+    "dependencies": [
+      "_ZN11CJNIHandler11SetIntFieldEPKci",
+      "_ZN11CJNIHandler13InitDataClassEP7_JNIEnvP8_jobjectPKc",
+      "_ZN11CJNIHandler16SetIntArrayFieldEPKcPii"
+    ]
+  },
+  {
+    "index": "1182",
+    "table_vma": "0x25676c",
+    "name": "HondaWcSpiriorGetRadioAmListInfo",
+    "signature": "(Lcom/lgb/canmodule/CanDataInfo$HondaWcRadioAmListInfo;)V",
+    "pointer": "0xfaff1",
+    "addr": "0xfaff0",
+    "thumb": "True",
+    "symbols": "HondaWcSpiriorGetRadioAmListInfo",
+    "dependencies": [
+      "_ZN11CJNIHandler11SetIntFieldEPKci",
+      "_ZN11CJNIHandler13InitDataClassEP7_JNIEnvP8_jobjectPKc",
+      "_ZN11CJNIHandler16SetIntArrayFieldEPKcPii"
+    ]
+  },
+  {
+    "index": "1217",
+    "table_vma": "0x256910",
+    "name": "GmRzcGetCarCdDeviceInfo",
+    "signature": "(Lcom/lgb/canmodule/CanDataInfo$GM_Rzc_CdDevice_Info;)V",
+    "pointer": "0xfbe45",
+    "addr": "0xfbe44",
+    "thumb": "True",
+    "symbols": "GmRzcGetCarCdDeviceInfo",
+    "dependencies": [
+      "_ZN11CJNIHandler11SetIntFieldEPKci",
+      "_ZN11CJNIHandler13InitDataClassEP7_JNIEnvP8_jobjectPKc",
+      "_ZN11CJNIHandler17SetByteArrayFieldEPKciS1_i"
+    ]
+  },
+  {
+    "index": "1312",
+    "table_vma": "0x256d84",
+    "name": "ToyotaRzcGetDiscInfo",
+    "signature": "(Lcom/lgb/canmodule/CanDataInfo$ToyotaRzc_DiscInfo;)V",
+    "pointer": "0xfe4e9",
+    "addr": "0xfe4e8",
+    "thumb": "True",
+    "symbols": "ToyotaRzcGetDiscInfo",
+    "dependencies": [
+      "_ZN11CJNIHandler11SetIntFieldEPKci",
+      "_ZN11CJNIHandler13InitDataClassEP7_JNIEnvP8_jobjectPKc",
+      "_ZN11CJNIHandler16SetIntArrayFieldEPKcPii"
+    ]
+  },
+  {
+    "index": "1313",
+    "table_vma": "0x256d90",
+    "name": "ToyotaRzcGetMediaInfo",
+    "signature": "(Lcom/lgb/canmodule/CanDataInfo$ToyotaRzc_MediaInfo;)V",
+    "pointer": "0xfe595",
+    "addr": "0xfe594",
+    "thumb": "True",
+    "symbols": "ToyotaRzcGetMediaInfo",
+    "dependencies": [
+      "_ZN11CJNIHandler11SetIntFieldEPKci",
+      "_ZN11CJNIHandler13InitDataClassEP7_JNIEnvP8_jobjectPKc",
+      "_ZN11CJNIHandler16SetIntArrayFieldEPKcPii",
+      "_ZN11CJNIHandler17SetByteArrayFieldEPKciS1_i"
+    ]
+  },
+  {
+    "index": "1418",
+    "table_vma": "0x25727c",
+    "name": "MzdRzcGetCarRadioList",
+    "signature": "(Lcom/lgb/canmodule/CanDataInfo$Mzd_Rzc_RadioList;)V",
+    "pointer": "0x1019d9",
+    "addr": "0x1019d8",
+    "thumb": "True",
+    "symbols": "MzdRzcGetCarRadioList",
+    "dependencies": [
+      "_ZN11CJNIHandler11SetIntFieldEPKci",
+      "_ZN11CJNIHandler13InitDataClassEP7_JNIEnvP8_jobjectPKc",
+      "_ZN11CJNIHandler16SetIntArrayFieldEPKcPii"
+    ]
+  },
+  {
+    "index": "1498",
+    "table_vma": "0x25763c",
+    "name": "ToyotaDjGetRadioListInfo",
+    "signature": "(Lcom/lgb/canmodule/CanDataInfo$ToyotaDj_RadioListInfo;)V",
+    "pointer": "0x1048ad",
+    "addr": "0x1048ac",
+    "thumb": "True",
+    "symbols": "ToyotaDjGetRadioListInfo",
+    "dependencies": [
+      "_ZN11CJNIHandler11SetIntFieldEPKci",
+      "_ZN11CJNIHandler13InitDataClassEP7_JNIEnvP8_jobjectPKc",
+      "_ZN11CJNIHandler16SetIntArrayFieldEPKcPii"
+    ]
+  },
+  {
+    "index": "1499",
+    "table_vma": "0x257648",
+    "name": "ToyotaDjGetDiscInfo",
+    "signature": "(Lcom/lgb/canmodule/CanDataInfo$ToyotaDj_DiscInfo;)V",
+    "pointer": "0x104999",
+    "addr": "0x104998",
+    "thumb": "True",
+    "symbols": "ToyotaDjGetDiscInfo",
+    "dependencies": [
+      "_ZN11CJNIHandler11SetIntFieldEPKci",
+      "_ZN11CJNIHandler13InitDataClassEP7_JNIEnvP8_jobjectPKc",
+      "_ZN11CJNIHandler16SetIntArrayFieldEPKcPii"
+    ]
+  },
+  {
+    "index": "1560",
+    "table_vma": "0x257924",
+    "name": "FordRzcGetRadioListInfo",
+    "signature": "(Lcom/lgb/canmodule/CanDataInfo$FordRzcHostListText;I)V",
+    "pointer": "0x10692d",
+    "addr": "0x10692c",
+    "thumb": "True",
+    "symbols": "FordRzcGetRadioListInfo",
+    "dependencies": [
+      "_ZN11CJNIHandler11SetIntFieldEPKci",
+      "_ZN11CJNIHandler13InitDataClassEP7_JNIEnvP8_jobjectPKc",
+      "_ZN11CJNIHandler17SetByteArrayFieldEPKciS1_i"
+    ]
+  },
+  {
+    "index": "1561",
+    "table_vma": "0x257930",
+    "name": "FordRzcGetCdId3Info",
+    "signature": "(Lcom/lgb/canmodule/CanDataInfo$FordRzcHostListText;I)V",
+    "pointer": "0x1069bd",
+    "addr": "0x1069bc",
+    "thumb": "True",
+    "symbols": "FordRzcGetCdId3Info",
+    "dependencies": [
+      "_ZN11CJNIHandler11SetIntFieldEPKci",
+      "_ZN11CJNIHandler13InitDataClassEP7_JNIEnvP8_jobjectPKc",
+      "_ZN11CJNIHandler17SetByteArrayFieldEPKciS1_i"
+    ]
+  },
+  {
+    "index": "1562",
+    "table_vma": "0x25793c",
+    "name": "FordRzcGetCdListInfo",
+    "signature": "(Lcom/lgb/canmodule/CanDataInfo$FordRzcHostListText;I)V",
+    "pointer": "0x106a4d",
+    "addr": "0x106a4c",
+    "thumb": "True",
+    "symbols": "FordRzcGetCdListInfo",
+    "dependencies": [
+      "_ZN11CJNIHandler11SetIntFieldEPKci",
+      "_ZN11CJNIHandler13InitDataClassEP7_JNIEnvP8_jobjectPKc",
+      "_ZN11CJNIHandler17SetByteArrayFieldEPKciS1_i"
+    ]
+  },
+  {
+    "index": "1674",
+    "table_vma": "0x257e7c",
+    "name": "B70DjGetRadioInfo",
+    "signature": "(Lcom/lgb/canmodule/CanDataInfo$B70_Dj_RadioInfo;)V",
+    "pointer": "0x109829",
+    "addr": "0x109828",
+    "thumb": "True",
+    "symbols": "B70DjGetRadioInfo",
+    "dependencies": [
+      "_ZN11CJNIHandler11SetIntFieldEPKci",
+      "_ZN11CJNIHandler13InitDataClassEP7_JNIEnvP8_jobjectPKc",
+      "_ZN11CJNIHandler16SetIntArrayFieldEPKcPii"
+    ]
+  },
+  {
+    "index": "1749",
+    "table_vma": "0x258200",
+    "name": "OpelAntaraOdGetCdInfo",
+    "signature": "(Lcom/lgb/canmodule/CanDataInfo$OpelAntaraOd_CdText;)V",
+    "pointer": "0x10b5e9",
+    "addr": "0x10b5e8",
+    "thumb": "True",
+    "symbols": "OpelAntaraOdGetCdInfo",
+    "dependencies": [
+      "_ZN11CJNIHandler11SetIntFieldEPKci",
+      "_ZN11CJNIHandler13InitDataClassEP7_JNIEnvP8_jobjectPKc",
+      "_ZN11CJNIHandler17SetByteArrayFieldEPKciS1_i"
+    ]
+  },
+  {
+    "index": "1769",
+    "table_vma": "0x2582f0",
+    "name": "TeanaOld5XcGetRadioMen",
+    "signature": "(Lcom/lgb/canmodule/CanDataInfo$TeanaOld5Xc_RadioMen;)V",
+    "pointer": "0x10c1dd",
+    "addr": "0x10c1dc",
+    "thumb": "True",
+    "symbols": "TeanaOld5XcGetRadioMen",
+    "dependencies": [
+      "_ZN11CJNIHandler11SetIntFieldEPKci",
+      "_ZN11CJNIHandler13InitDataClassEP7_JNIEnvP8_jobjectPKc",
+      "_ZN11CJNIHandler16SetIntArrayFieldEPKcPii"
+    ]
+  },
+  {
+    "index": "1770",
+    "table_vma": "0x2582fc",
+    "name": "TeanaOld5XcGetDiscInfo",
+    "signature": "(Lcom/lgb/canmodule/CanDataInfo$TeanaOld5Xc_Disc;)V",
+    "pointer": "0x10c271",
+    "addr": "0x10c270",
+    "thumb": "True",
+    "symbols": "TeanaOld5XcGetDiscInfo",
+    "dependencies": [
+      "_ZN11CJNIHandler11SetIntFieldEPKci",
+      "_ZN11CJNIHandler13InitDataClassEP7_JNIEnvP8_jobjectPKc",
+      "_ZN11CJNIHandler16SetIntArrayFieldEPKcPii"
+    ]
+  },
+  {
+    "index": "1782",
+    "table_vma": "0x25838c",
+    "name": "FordXcGetRadioMen",
+    "signature": "(Lcom/lgb/canmodule/CanDataInfo$FordXcRadioMen;)V",
+    "pointer": "0x10c58d",
+    "addr": "0x10c58c",
+    "thumb": "True",
+    "symbols": "FordXcGetRadioMen",
+    "dependencies": [
+      "_ZN11CJNIHandler11SetIntFieldEPKci",
+      "_ZN11CJNIHandler13InitDataClassEP7_JNIEnvP8_jobjectPKc",
+      "_ZN11CJNIHandler16SetIntArrayFieldEPKcPii"
+    ]
+  },
+  {
+    "index": "1846",
+    "table_vma": "0x25868c",
+    "name": "OpelAntaraLzGetMediaInfo",
+    "signature": "(Lcom/lgb/canmodule/CanDataInfo$OpelAntaraLz_MediaInfo;)V",
+    "pointer": "0x10eb05",
+    "addr": "0x10eb04",
+    "thumb": "True",
+    "symbols": "OpelAntaraLzGetMediaInfo",
+    "dependencies": [
+      "_ZN11CJNIHandler11SetIntFieldEPKci",
+      "_ZN11CJNIHandler13InitDataClassEP7_JNIEnvP8_jobjectPKc",
+      "_ZN11CJNIHandler17SetByteArrayFieldEPKciS1_i"
+    ]
+  },
+  {
+    "index": "1913",
+    "table_vma": "0x2589b0",
+    "name": "SubuarLzGetMediaInfo",
+    "signature": "(Lcom/lgb/canmodule/CanDataInfo$SubuarLz_MediaInfo;)V",
+    "pointer": "0x111751",
+    "addr": "0x111750",
+    "thumb": "True",
+    "symbols": "SubuarLzGetMediaInfo",
+    "dependencies": [
+      "_ZN11CJNIHandler11SetIntFieldEPKci",
+      "_ZN11CJNIHandler13InitDataClassEP7_JNIEnvP8_jobjectPKc",
+      "_ZN11CJNIHandler16SetIntArrayFieldEPKcPii"
+    ]
+  },
+  {
+    "index": "1946",
+    "table_vma": "0x258b3c",
+    "name": "ToyotaLzGetMediaInfo",
+    "signature": "(Lcom/lgb/canmodule/CanDataInfo$ToyotaLz_MediaInfo;)V",
+    "pointer": "0x113819",
+    "addr": "0x113818",
+    "thumb": "True",
+    "symbols": "ToyotaLzGetMediaInfo",
+    "dependencies": [
+      "_ZN11CJNIHandler11SetIntFieldEPKci",
+      "_ZN11CJNIHandler13InitDataClassEP7_JNIEnvP8_jobjectPKc",
+      "_ZN11CJNIHandler16SetIntArrayFieldEPKcPii"
+    ]
+  },
+  {
+    "index": "1976",
+    "table_vma": "0x258ca4",
+    "name": "LincolnOdGetRadioMen",
+    "signature": "(Lcom/lgb/canmodule/CanDataInfo$LincolnOdRadioMen;)V",
+    "pointer": "0x115399",
+    "addr": "0x115398",
+    "thumb": "True",
+    "symbols": "LincolnOdGetRadioMen",
+    "dependencies": [
+      "_ZN11CJNIHandler11SetIntFieldEPKci",
+      "_ZN11CJNIHandler13InitDataClassEP7_JNIEnvP8_jobjectPKc",
+      "_ZN11CJNIHandler16SetIntArrayFieldEPKcPii"
+    ]
+  },
+  {
+    "index": "1987",
+    "table_vma": "0x258d28",
+    "name": "ToyotaLandcruiserLzGetMediaInfo",
+    "signature": "(Lcom/lgb/canmodule/CanDataInfo$ToyotaLandQCruiserLz_MediaInfo;)V",
+    "pointer": "0x115c51",
+    "addr": "0x115c50",
+    "thumb": "True",
+    "symbols": "ToyotaLandcruiserLzGetMediaInfo",
+    "dependencies": [
+      "_ZN11CJNIHandler11SetIntFieldEPKci",
+      "_ZN11CJNIHandler13InitDataClassEP7_JNIEnvP8_jobjectPKc",
+      "_ZN11CJNIHandler16SetIntArrayFieldEPKcPii"
+    ]
+  },
+  {
+    "index": "1990",
+    "table_vma": "0x258d4c",
+    "name": "FordMustangLzGetRadioMenInfo",
+    "signature": "(Lcom/lgb/canmodule/CanDataInfo$FordMustangLz_RadioMen;II)V",
+    "pointer": "0x116115",
+    "addr": "0x116114",
+    "thumb": "True",
+    "symbols": "FordMustangLzGetRadioMenInfo",
+    "dependencies": [
+      "_ZN11CJNIHandler11SetIntFieldEPKci",
+      "_ZN11CJNIHandler13InitDataClassEP7_JNIEnvP8_jobjectPKc",
+      "_ZN11CJNIHandler17SetByteArrayFieldEPKciS1_i"
+    ]
+  },
+  {
+    "index": "2033",
+    "table_vma": "0x258f50",
+    "name": "NissanTeanaLzGetMediaInfo",
+    "signature": "(Lcom/lgb/canmodule/CanDataInfo$TeanaOldLzMediaInfo;)V",
+    "pointer": "0x1188f5",
+    "addr": "0x1188f4",
+    "thumb": "True",
+    "symbols": "NissanTeanaLzGetMediaInfo",
+    "dependencies": [
+      "_ZN11CJNIHandler11SetIntFieldEPKci",
+      "_ZN11CJNIHandler13InitDataClassEP7_JNIEnvP8_jobjectPKc",
+      "_ZN11CJNIHandler16SetIntArrayFieldEPKcPii",
+      "_ZN11CJNIHandler17SetByteArrayFieldEPKciS1_i"
+    ]
+  },
+  {
+    "index": "2034",
+    "table_vma": "0x258f5c",
+    "name": "NissanTeanaLzGetTwMediaInfo",
+    "signature": "(Lcom/lgb/canmodule/CanDataInfo$TeanaOldLzTwMediaInfo;)V",
+    "pointer": "0x1189a1",
+    "addr": "0x1189a0",
+    "thumb": "True",
+    "symbols": "NissanTeanaLzGetTwMediaInfo",
+    "dependencies": [
+      "_ZN11CJNIHandler11SetIntFieldEPKci",
+      "_ZN11CJNIHandler13InitDataClassEP7_JNIEnvP8_jobjectPKc",
+      "_ZN11CJNIHandler16SetIntArrayFieldEPKcPii"
+    ]
+  }
+]

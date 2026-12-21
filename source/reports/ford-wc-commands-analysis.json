@@ -1,0 +1,65 @@
+{
+  "functions": 3,
+  "jni_contract": "(IIII)V",
+  "source": "abi/ford_wc_commands.cpp",
+  "header": "include/can59/abi/FordWcCommands.hpp",
+  "typed_evidence": "typed-ford-wc-commands.json",
+  "assembly": "../reverse-engineering/evidence/ford-wc-commands.asm",
+  "paths": [
+    {
+      "jni": "FordWcCarSet",
+      "addr": "0xf3380",
+      "cache": "0x25b050",
+      "native": "0x17f59c",
+      "source": "abi/car_settings.cpp",
+      "command": "0x6f"
+    },
+    {
+      "jni": "FordWcCarRadioCmd",
+      "addr": "0xf33c0",
+      "cache": "0x25b050",
+      "native": "0x17f5ca",
+      "source": "abi/ford_wc_profile.cpp",
+      "command": "0xf1"
+    },
+    {
+      "jni": "FordWcMondeo2013CarSet",
+      "addr": "0xf86a8",
+      "cache": "0x25b0b8",
+      "native": "0x190a8e",
+      "source": "abi/car_settings.cpp",
+      "command": "0x6f"
+    }
+  ],
+  "abi_evidence": {
+    "java_arguments": "JNIEnv*,jclass,int32_t,int32_t,int32_t,int32_t",
+    "native_arguments": "this,unsigned char,unsigned char,unsigned char,unsigned char",
+    "send_arguments": "this,command,unsigned char,unsigned char,unsigned char,unsigned char",
+    "virtual_offset": "0x3c",
+    "stack_slot_correction": "After push {r4,r5,lr}, original arg2 is loaded from sp+12 into r5, and original arg3 from sp+16 into r4. Narrowed arg3 overwrites sp+12 for the native tail call, while r3 receives narrowed r5. Kuna incorrectly conflates arg2 with this reused stack slot, producing repeated arg3. Sources preserve all four independent values."
+  },
+  "behavior": [
+    "Absent cache is a no-op; JNIEnv and class are ignored.",
+    "Cache object is captured once and routed to its native sender without a handler or Java callback.",
+    "All four Java integers narrow modulo256; command and byte argument order are preserved.",
+    "Native implementations are executed during differential testing; only the ultimate virtual transport call is captured."
+  ],
+  "bounds": "Offline two8-KiB state banks, callback state mutations limited below original smallest4392-byte allocation; no malformed buffer or hardware tests.",
+  "factory": [
+    {
+      "type": 157,
+      "size": 6932,
+      "constructor": "_ZN10CCanFordWcC1Ev"
+    },
+    {
+      "type": 194,
+      "size": 4392,
+      "constructor": "_ZN20CCanFordMondeo2013WcC1Ev"
+    }
+  ],
+  "validation": "arm-ford-wc-commands-integrated-differential.json",
+  "limitations": [
+    "These JNI entry points require a valid registered native object when the cache is non-null.",
+    "No physical vehicle or Android VM executed; tests execute ARM machine code in qemu-arm."
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "functions": 20,
+  "cases_per_function": 73728,
+  "repeats": 3,
+  "start_case": 0,
+  "debug_address": null,
+  "comparisons": 4423680,
+  "returncode": 0,
+  "stdout": "PASS: twenty GolfBase methods, command remapping, time, selectors, arrays, EPS, real QueryData and exact memory match original ARM\n",
+  "stderr": "",
+  "source_sha256": {
+    "../libcan59.so": "2b2b7f57833299ce909706a4e23549bcfe0f1d106ef3204243a0fc4098e45a84",
+    "../reverse-engineering/recovered/index.json": "7852b78f9e76af7d9d7b2dcdf6b82eb92a8d782e9da8106342f30c7caeda02ac",
+    "../reverse-engineering/scripts/inventory.py": "3e0d6f0f5af8b921d15ee902aed0e13ceb7c4ff3965ee3f6407729552b6c0240",
+    "abi/golf_base_profile.cpp": "ade814fb5d12fa140daedeaf79c842ae23894d07b2d600c1bf69a28847178258",
+    "abi/native_commands.cpp": "c52d7479a460abd1330a9f73d64aedb9e425c69064dbf5899ae081fb1e7cd468",
+    "abi/runtime.cpp": "4cf6c7ba55387ba6c80594cf1e8a36ee23f68169117047c3bdd632b9dd3ab484",
+    "include/can59/abi/CJNIUIHandler.hpp": "680fbdfe5cb3ddb3e54276cc37603424f00079b75b0b32ce7b0c7d0dc6e06ba2",
+    "include/can59/abi/GolfBaseProfile.hpp": "43ce63bbf42844d7f9f61070609cafe8d8a2ce928b2e1e52e5c09632fc25e1f9",
+    "include/can59/abi/GolfWcProfile.hpp": "7a636e0ce3a4402783b0a249a780f3474b68f1849ed56dd14691374a591cceab",
+    "include/can59/abi/Runtime.hpp": "719a0450b0e628272a36245d42b4b7172c44432c88837d0c9594e49dff26ac1f",
+    "reports/golf-base-profile.json": "1a83f9fdb464dbb880e660bc60736cc9a2c71c8a6ded8e42747eb2c9c2016fda",
+    "tests/support/legacy_symbols.hpp": "122fbb4a0acb8908e20ddf59b02134c6052b84bb9962091f1faf5e5e34926f76",
+    "tools/test_golf_base_profile_arm.py": "cd8ebe5fb6d506ba617697cef65deee43feba8a13ed70b40f0c8185e7ce7e5fa",
+    "tools/test_provenance.py": "a3f50e9681685ddcbec00b70afe27d0838b5a59346caf37f287c621e5e9a9ebb",
+    "tools/toolchain.py": "ea525fa4ab4b06c3fc3c2c41c3f3ca70de20e403104288cc658a43c309c50120"
+  },
+  "scope": "Twenty remaining GolfBase native methods, all low-16-bit command IDs plus signed/random word edges, full 16-bit EPS inputs and time years, all byte selectors/lengths, halfword report counts, 0xffff validity markers, unsigned parking-tick wraparound and logging mutation. Eight KiB native state, 256-byte input, repeated calls, bounded aliases with disjoint Service memcpy ranges, actual reconstructed QueryData and GetTickCount, two virtual transmitters and callback mutation. UI, logger, monotonic clock and transmission are recording boundaries; no VM or hardware."
+}

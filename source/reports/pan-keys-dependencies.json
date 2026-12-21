@@ -1,0 +1,393 @@
+{
+  "0xc500c": {
+    "addr": "0xc500c",
+    "name": "CCan::HandleKeyDirect(int)",
+    "symbol": "_ZN4CCan15HandleKeyDirectEi",
+    "types": [
+      "void*",
+      "int"
+    ],
+    "return": "unsigned int",
+    "member": true,
+    "inferred_kuna_return": "unsigned int"
+  },
+  "0xc8b08": {
+    "addr": "0xc8b08",
+    "name": "Can_GetUIMode()",
+    "symbol": "_Z13Can_GetUIModev",
+    "types": [],
+    "return": "unsigned int",
+    "member": false,
+    "inferred_kuna_return": "unsigned int"
+  },
+  "0xc8d38": {
+    "addr": "0xc8d38",
+    "name": "Can_TurnToMode(int)",
+    "symbol": "_Z14Can_TurnToModei",
+    "types": [
+      "int"
+    ],
+    "return": "unsigned int",
+    "member": false,
+    "inferred_kuna_return": "unsigned int"
+  },
+  "0x144754": {
+    "addr": "0x144754",
+    "name": "CCanBMW_Mini::IsCarSrcMode()",
+    "symbol": "_ZN12CCanBMW_Mini12IsCarSrcModeEv",
+    "types": [
+      "void*"
+    ],
+    "return": "unsigned int",
+    "member": true,
+    "inferred_kuna_return": "bool"
+  },
+  "0xc4f9c": {
+    "addr": "0xc4f9c",
+    "name": "CCan::GetBtInfo()",
+    "symbol": "_ZN4CCan9GetBtInfoEv",
+    "types": [
+      "void*"
+    ],
+    "return": "unsigned int",
+    "member": true,
+    "inferred_kuna_return": "unsigned int"
+  },
+  "0xc48ca": {
+    "addr": "0xc48ca",
+    "name": "CCan::GetCanSubType() const",
+    "symbol": "_ZNK4CCan13GetCanSubTypeEv",
+    "types": [
+      "void*"
+    ],
+    "return": "unsigned int",
+    "member": true,
+    "inferred_kuna_return": "unsigned int"
+  },
+  "0xc8be0": {
+    "addr": "0xc8be0",
+    "name": "Can_IsCamMode()",
+    "symbol": "_Z13Can_IsCamModev",
+    "types": [],
+    "return": "unsigned int",
+    "member": false,
+    "inferred_kuna_return": "unsigned int"
+  },
+  "0xc8ca8": {
+    "addr": "0xc8ca8",
+    "name": "Sleep(int)",
+    "symbol": "_Z5Sleepi",
+    "types": [
+      "int"
+    ],
+    "return": "unsigned int",
+    "member": false,
+    "inferred_kuna_return": "cxa_finalize(void)"
+  },
+  "0xc83a4": {
+    "addr": "0xc83a4",
+    "name": "GetYw6()",
+    "symbol": "_Z6GetYw6v",
+    "types": [],
+    "return": "unsigned int",
+    "member": false,
+    "inferred_kuna_return": "unsigned int"
+  },
+  "0xc5384": {
+    "addr": "0xc5384",
+    "name": "CCan::CurrenPower()",
+    "symbol": "_ZN4CCan11CurrenPowerEv",
+    "types": [
+      "void*"
+    ],
+    "return": "unsigned int",
+    "member": true,
+    "inferred_kuna_return": "unsigned int"
+  },
+  "0xc5550": {
+    "addr": "0xc5550",
+    "name": "CCan::HandleAC()",
+    "symbol": "_ZN4CCan8HandleACEv",
+    "types": [
+      "void*"
+    ],
+    "return": "unsigned int",
+    "member": true,
+    "inferred_kuna_return": "unsigned int"
+  },
+  "0x14c86c": {
+    "addr": "0x14c86c",
+    "name": "CCanCcH2::CarSet(unsigned char, unsigned char, unsigned char)",
+    "symbol": "_ZN8CCanCcH26CarSetEhhh",
+    "types": [
+      "void*",
+      "unsigned char",
+      "unsigned char",
+      "unsigned char"
+    ],
+    "return": "void",
+    "member": true,
+    "inferred_kuna_return": "void"
+  },
+  "0x14c888": {
+    "addr": "0x14c888",
+    "name": "CCanCcH2::RevCamSet(unsigned char)",
+    "symbol": "_ZN8CCanCcH29RevCamSetEh",
+    "types": [
+      "void*",
+      "unsigned char"
+    ],
+    "return": "void",
+    "member": true,
+    "inferred_kuna_return": "void"
+  },
+  "0xc531c": {
+    "addr": "0xc531c",
+    "name": "CCan::DealVolKey(int, int, int, int)",
+    "symbol": "_ZN4CCan10DealVolKeyEiiii",
+    "types": [
+      "void*",
+      "int",
+      "int",
+      "int",
+      "int"
+    ],
+    "return": "void",
+    "member": true,
+    "inferred_kuna_return": "void"
+  },
+  "0x176594": {
+    "addr": "0x176594",
+    "name": "CCanPsaWc::DealPKey_C4l(unsigned char, unsigned char)",
+    "symbol": "_ZN9CCanPsaWc12DealPKey_C4lEhh",
+    "types": [
+      "void*",
+      "unsigned char",
+      "unsigned char"
+    ],
+    "return": "void",
+    "member": true,
+    "inferred_kuna_return": "void"
+  },
+  "0x176810": {
+    "addr": "0x176810",
+    "name": "CCanPsaWc::DealPKey_TyC5(unsigned char, unsigned char)",
+    "symbol": "_ZN9CCanPsaWc13DealPKey_TyC5Ehh",
+    "types": [
+      "void*",
+      "unsigned char",
+      "unsigned char"
+    ],
+    "return": "void",
+    "member": true,
+    "inferred_kuna_return": "void"
+  },
+  "0x176888": {
+    "addr": "0x176888",
+    "name": "CCanPsaWc::DealPKey_407_2006(unsigned char, unsigned char)",
+    "symbol": "_ZN9CCanPsaWc17DealPKey_407_2006Ehh",
+    "types": [
+      "void*",
+      "unsigned char",
+      "unsigned char"
+    ],
+    "return": "void",
+    "member": true,
+    "inferred_kuna_return": "void"
+  },
+  "0x176328": {
+    "addr": "0x176328",
+    "name": "CCanPsaWc::DealPKey_4008_2014(unsigned char, unsigned char)",
+    "symbol": "_ZN9CCanPsaWc18DealPKey_4008_2014Ehh",
+    "types": [
+      "void*",
+      "unsigned char",
+      "unsigned char"
+    ],
+    "return": "void",
+    "member": true,
+    "inferred_kuna_return": "void"
+  },
+  "0x176360": {
+    "addr": "0x176360",
+    "name": "CCanPsaWc::DealPKey_508_HiVer(unsigned char, unsigned char)",
+    "symbol": "_ZN9CCanPsaWc18DealPKey_508_HiVerEhh",
+    "types": [
+      "void*",
+      "unsigned char",
+      "unsigned char"
+    ],
+    "return": "void",
+    "member": true,
+    "inferred_kuna_return": "void"
+  },
+  "0x176498": {
+    "addr": "0x176498",
+    "name": "CCanPsaWc::DealPKey_508_LoVer(unsigned char, unsigned char)",
+    "symbol": "_ZN9CCanPsaWc18DealPKey_508_LoVerEhh",
+    "types": [
+      "void*",
+      "unsigned char",
+      "unsigned char"
+    ],
+    "return": "void",
+    "member": true,
+    "inferred_kuna_return": "void"
+  },
+  "0x176100": {
+    "addr": "0x176100",
+    "name": "CCanPsaWc::DealPKey_Ds4_HiVer(unsigned char, unsigned char)",
+    "symbol": "_ZN9CCanPsaWc18DealPKey_Ds4_HiVerEhh",
+    "types": [
+      "void*",
+      "unsigned char",
+      "unsigned char"
+    ],
+    "return": "void",
+    "member": true,
+    "inferred_kuna_return": "void"
+  },
+  "0x176214": {
+    "addr": "0x176214",
+    "name": "CCanPsaWc::DealPKey_Ds4_LoVer(unsigned char, unsigned char)",
+    "symbol": "_ZN9CCanPsaWc18DealPKey_Ds4_LoVerEhh",
+    "types": [
+      "void*",
+      "unsigned char",
+      "unsigned char"
+    ],
+    "return": "void",
+    "member": true,
+    "inferred_kuna_return": "void"
+  },
+  "0x175cc0": {
+    "addr": "0x175cc0",
+    "name": "CCanPsaWc::DealPKey_Ds5_HiVer(unsigned char, unsigned char)",
+    "symbol": "_ZN9CCanPsaWc18DealPKey_Ds5_HiVerEhh",
+    "types": [
+      "void*",
+      "unsigned char",
+      "unsigned char"
+    ],
+    "return": "void",
+    "member": true,
+    "inferred_kuna_return": "void"
+  },
+  "0x175dd0": {
+    "addr": "0x175dd0",
+    "name": "CCanPsaWc::DealPKey_Ds5_LoVer(unsigned char, unsigned char)",
+    "symbol": "_ZN9CCanPsaWc18DealPKey_Ds5_LoVerEhh",
+    "types": [
+      "void*",
+      "unsigned char",
+      "unsigned char"
+    ],
+    "return": "void",
+    "member": true,
+    "inferred_kuna_return": "void"
+  },
+  "0x17669c": {
+    "addr": "0x17669c",
+    "name": "CCanPsaWc::DealPKey_4008_HiVer(unsigned char, unsigned char)",
+    "symbol": "_ZN9CCanPsaWc19DealPKey_4008_HiVerEhh",
+    "types": [
+      "void*",
+      "unsigned char",
+      "unsigned char"
+    ],
+    "return": "void",
+    "member": true,
+    "inferred_kuna_return": "void"
+  },
+  "0x176720": {
+    "addr": "0x176720",
+    "name": "CCanPsaWc::DealPKey_508_WithAmp(unsigned char, unsigned char)",
+    "symbol": "_ZN9CCanPsaWc20DealPKey_508_WithAmpEhh",
+    "types": [
+      "void*",
+      "unsigned char",
+      "unsigned char"
+    ],
+    "return": "void",
+    "member": true,
+    "inferred_kuna_return": "void"
+  },
+  "0x175ee0": {
+    "addr": "0x175ee0",
+    "name": "CCanPsaWc::DealPKey_Ds5Ls_HiVer(unsigned char, unsigned char)",
+    "symbol": "_ZN9CCanPsaWc20DealPKey_Ds5Ls_HiVerEhh",
+    "types": [
+      "void*",
+      "unsigned char",
+      "unsigned char"
+    ],
+    "return": "void",
+    "member": true,
+    "inferred_kuna_return": "void"
+  },
+  "0x175ff0": {
+    "addr": "0x175ff0",
+    "name": "CCanPsaWc::DealPKey_Ds5Ls_LoVer(unsigned char, unsigned char)",
+    "symbol": "_ZN9CCanPsaWc20DealPKey_Ds5Ls_LoVerEhh",
+    "types": [
+      "void*",
+      "unsigned char",
+      "unsigned char"
+    ],
+    "return": "void",
+    "member": true,
+    "inferred_kuna_return": "void"
+  },
+  "0x17ef8c": {
+    "addr": "0x17ef8c",
+    "name": "CCanFordWc::SyncKey(unsigned char, unsigned char, unsigned char)",
+    "symbol": "_ZN10CCanFordWc7SyncKeyEhhh",
+    "types": [
+      "void*",
+      "unsigned char",
+      "unsigned char",
+      "unsigned char"
+    ],
+    "return": "void",
+    "member": true,
+    "inferred_kuna_return": "void"
+  },
+  "0xc48d0": {
+    "addr": "0xc48d0",
+    "name": "CCan::GotoWin(int)",
+    "symbol": "_ZN4CCan7GotoWinEi",
+    "types": [
+      "void*",
+      "int"
+    ],
+    "return": "unsigned int",
+    "member": true,
+    "inferred_kuna_return": "unsigned int"
+  },
+  "0x1ad150": {
+    "addr": "0x1ad150",
+    "name": "CCanMZD_Rzc::AudioSet(unsigned char, unsigned char)",
+    "symbol": "_ZN11CCanMZD_Rzc8AudioSetEhh",
+    "types": [
+      "void*",
+      "unsigned char",
+      "unsigned char"
+    ],
+    "return": "void",
+    "member": true,
+    "inferred_kuna_return": "void"
+  },
+  "0x1ea1ec": {
+    "addr": "0x1ea1ec",
+    "name": "CCanNissanBy::CarSet2(unsigned char, unsigned char)",
+    "symbol": "_ZN12CCanNissanBy7CarSet2Ehh",
+    "types": [
+      "void*",
+      "unsigned char",
+      "unsigned char"
+    ],
+    "return": "void",
+    "member": true,
+    "inferred_kuna_return": "void"
+  }
+}

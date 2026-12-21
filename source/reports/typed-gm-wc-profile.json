@@ -1,0 +1,134 @@
+[
+  {
+    "addr": "0x179468",
+    "name": "CCanGmWc::DealOnStarSta",
+    "symbols": [
+      "_ZN8CCanGmWc13DealOnStarStaEPh"
+    ],
+    "dependencies": {},
+    "types": [
+      "void*",
+      "unsigned char*"
+    ],
+    "return": "void",
+    "source": "abi/gm_wc_profile.cpp",
+    "output": "evidence/typed-gm-wc-profile/179468.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-gm-wc-profile/batch.assertions",
+    "assertions_sha256": "555baef20e2fc9f7d119fc58596c58242f6482b74ba0de46d82c7f6ae43b4d32",
+    "output_sha256": "f166baef2dff96f85f42f1796684ad57d526ccd809ff11f6887a44c9f10661b6",
+    "json_output": "evidence/typed-gm-wc-profile/batch.json",
+    "json_sha256": "5e4fc249f6e2e8a63c9095385a4da5e77ea5cb109a0f48f1302cd79df14c6a9f"
+  },
+  {
+    "addr": "0x1794d8",
+    "name": "CCanGmWc::DealOnStarPhone",
+    "symbols": [
+      "_ZN8CCanGmWc15DealOnStarPhoneEPh"
+    ],
+    "dependencies": {},
+    "types": [
+      "void*",
+      "unsigned char*"
+    ],
+    "return": "void",
+    "source": "abi/gm_wc_profile.cpp",
+    "output": "evidence/typed-gm-wc-profile/1794d8.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-gm-wc-profile/batch.assertions",
+    "assertions_sha256": "555baef20e2fc9f7d119fc58596c58242f6482b74ba0de46d82c7f6ae43b4d32",
+    "output_sha256": "1fc69cbbb9abcbc28583e26a61a57583d3d7ef89721d56a5f2f7656089c76bbc",
+    "json_output": "evidence/typed-gm-wc-profile/batch.json",
+    "json_sha256": "5e4fc249f6e2e8a63c9095385a4da5e77ea5cb109a0f48f1302cd79df14c6a9f"
+  },
+  {
+    "addr": "0x179514",
+    "name": "CCanGmWc::OnStarDial",
+    "symbols": [
+      "_ZN8CCanGmWc10OnStarDialEPKc"
+    ],
+    "dependencies": {},
+    "types": [
+      "void*",
+      "char const*"
+    ],
+    "return": "void",
+    "source": "abi/gm_wc_profile.cpp",
+    "output": "evidence/typed-gm-wc-profile/179514.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-gm-wc-profile/batch.assertions",
+    "assertions_sha256": "555baef20e2fc9f7d119fc58596c58242f6482b74ba0de46d82c7f6ae43b4d32",
+    "output_sha256": "f519764314a11b6354d9b55f5d0aa7843863eab2a34832f87adac6770d0e35d9",
+    "json_output": "evidence/typed-gm-wc-profile/batch.json",
+    "json_sha256": "5e4fc249f6e2e8a63c9095385a4da5e77ea5cb109a0f48f1302cd79df14c6a9f"
+  },
+  {
+    "addr": "0x1796e6",
+    "name": "CCanGmWc::SetOnStarCallBack",
+    "symbols": [
+      "_ZN8CCanGmWc17SetOnStarCallBackEPFimE"
+    ],
+    "dependencies": {},
+    "types": [
+      "void*",
+      "unsigned int"
+    ],
+    "return": "void",
+    "source": "abi/gm_wc_profile.cpp",
+    "output": "evidence/typed-gm-wc-profile/1796e6.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-gm-wc-profile/batch.assertions",
+    "assertions_sha256": "555baef20e2fc9f7d119fc58596c58242f6482b74ba0de46d82c7f6ae43b4d32",
+    "output_sha256": "af43efe9c13ade0cdce60e579b143e316274118d1964aa5bd657560a98bb30f2",
+    "json_output": "evidence/typed-gm-wc-profile/batch.json",
+    "json_sha256": "5e4fc249f6e2e8a63c9095385a4da5e77ea5cb109a0f48f1302cd79df14c6a9f"
+  },
+  {
+    "addr": "0x1bfeda",
+    "name": "CCanGmEnclaveWc::DealOnStarSta",
+    "symbols": [
+      "_ZN15CCanGmEnclaveWc13DealOnStarStaEPh"
+    ],
+    "dependencies": {},
+    "types": [
+      "void*",
+      "unsigned char*"
+    ],
+    "return": "void",
+    "source": "abi/gm_wc_profile.cpp",
+    "output": "evidence/typed-gm-wc-profile/1bfeda.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-gm-wc-profile/batch.assertions",
+    "assertions_sha256": "555baef20e2fc9f7d119fc58596c58242f6482b74ba0de46d82c7f6ae43b4d32",
+    "output_sha256": "8d46481c648b02d5d79bccac058f91f18e312b3469d9e19f67121e693c65d083",
+    "json_output": "evidence/typed-gm-wc-profile/batch.json",
+    "json_sha256": "5e4fc249f6e2e8a63c9095385a4da5e77ea5cb109a0f48f1302cd79df14c6a9f"
+  },
+  {
+    "addr": "0x1bffd4",
+    "name": "CCanGmEnclaveWc::SetOnStarCallBack",
+    "symbols": [
+      "_ZN15CCanGmEnclaveWc17SetOnStarCallBackEPFimE"
+    ],
+    "dependencies": {},
+    "types": [
+      "void*",
+      "unsigned int"
+    ],
+    "return": "void",
+    "source": "abi/gm_wc_profile.cpp",
+    "output": "evidence/typed-gm-wc-profile/1bffd4.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-gm-wc-profile/batch.assertions",
+    "assertions_sha256": "555baef20e2fc9f7d119fc58596c58242f6482b74ba0de46d82c7f6ae43b4d32",
+    "output_sha256": "83bd0f20a4750658a11acdc8c767225a0982de147eefa72db5d42243f34ac8aa",
+    "json_output": "evidence/typed-gm-wc-profile/batch.json",
+    "json_sha256": "5e4fc249f6e2e8a63c9095385a4da5e77ea5cb109a0f48f1302cd79df14c6a9f"
+  }
+]

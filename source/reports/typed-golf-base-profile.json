@@ -1,0 +1,520 @@
+[
+  {
+    "addr": "0x11bb5c",
+    "name": "CCanGolfBase::Deal_SWKey",
+    "symbols": [
+      "_ZN12CCanGolfBase10Deal_SWKeyEhh"
+    ],
+    "dependencies": {
+      "_ZN4CCan15HandleKeyDirectEi": {
+        "addr": "0xc500c",
+        "name": "CCan::HandleKeyDirect(int)",
+        "symbol": "_ZN4CCan15HandleKeyDirectEi",
+        "types": [
+          "void*",
+          "int"
+        ],
+        "return": "unsigned int",
+        "member": true,
+        "inferred_kuna_return": "unsigned int"
+      }
+    },
+    "types": [
+      "void*",
+      "unsigned char",
+      "unsigned char"
+    ],
+    "return": "void",
+    "source": "abi/golf_base_profile.cpp",
+    "output": "evidence/typed-golf-base-profile/11bb5c.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-golf-base-profile/batch.assertions",
+    "assertions_sha256": "c39ebf7ee40505a91aaa583dd3e81b63a245730b53988697a95df1187a83d141",
+    "output_sha256": "5020b6c9fe38924b997bd9036a4ce56bb930466ba0217450ce1e8f8bb2a370c7",
+    "json_output": "evidence/typed-golf-base-profile/batch.json",
+    "json_sha256": "a9745c2e3f0da83a303470347d4a54fe0abdb96d121fabcff35d87f5193affe8"
+  },
+  {
+    "addr": "0x11bbb4",
+    "name": "CCanGolfBase::Deal_RearAC",
+    "symbols": [
+      "_ZN12CCanGolfBase11Deal_RearACEPh"
+    ],
+    "dependencies": {},
+    "types": [
+      "void*",
+      "unsigned char*"
+    ],
+    "return": "void",
+    "source": "abi/golf_base_profile.cpp",
+    "output": "evidence/typed-golf-base-profile/11bbb4.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-golf-base-profile/batch.assertions",
+    "assertions_sha256": "c39ebf7ee40505a91aaa583dd3e81b63a245730b53988697a95df1187a83d141",
+    "output_sha256": "b4b1c7e7239aee3f11a4677a59085419e74d64d899cacbfccc59d3ef870899ab",
+    "json_output": "evidence/typed-golf-base-profile/batch.json",
+    "json_sha256": "a9745c2e3f0da83a303470347d4a54fe0abdb96d121fabcff35d87f5193affe8"
+  },
+  {
+    "addr": "0x11bd22",
+    "name": "CCanGolfBase::Deal_NlhsData",
+    "symbols": [
+      "_ZN12CCanGolfBase13Deal_NlhsDataEPh"
+    ],
+    "dependencies": {},
+    "types": [
+      "void*",
+      "unsigned char*"
+    ],
+    "return": "void",
+    "source": "abi/golf_base_profile.cpp",
+    "output": "evidence/typed-golf-base-profile/11bd22.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-golf-base-profile/batch.assertions",
+    "assertions_sha256": "c39ebf7ee40505a91aaa583dd3e81b63a245730b53988697a95df1187a83d141",
+    "output_sha256": "e55e3db3ec2f244e8ad0eb5aef63475efa20fd22058355257ec92036edb4ea7a",
+    "json_output": "evidence/typed-golf-base-profile/batch.json",
+    "json_sha256": "a9745c2e3f0da83a303470347d4a54fe0abdb96d121fabcff35d87f5193affe8"
+  },
+  {
+    "addr": "0x11be72",
+    "name": "CCanGolfBase::Deal_BaseInfo",
+    "symbols": [
+      "_ZN12CCanGolfBase13Deal_BaseInfoEPh"
+    ],
+    "dependencies": {
+      "_ZN4CCan7GotoWinEi": {
+        "addr": "0xc48d0",
+        "name": "CCan::GotoWin(int)",
+        "symbol": "_ZN4CCan7GotoWinEi",
+        "types": [
+          "void*",
+          "int"
+        ],
+        "return": "unsigned int",
+        "member": true,
+        "inferred_kuna_return": "unsigned int"
+      }
+    },
+    "types": [
+      "void*",
+      "unsigned char*"
+    ],
+    "return": "void",
+    "source": "abi/golf_base_profile.cpp",
+    "output": "evidence/typed-golf-base-profile/11be72.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-golf-base-profile/batch.assertions",
+    "assertions_sha256": "c39ebf7ee40505a91aaa583dd3e81b63a245730b53988697a95df1187a83d141",
+    "output_sha256": "6cb1b084cac4885474d15ad7d106f5f02ecf68d88268d8f114737e73744dc3e5",
+    "json_output": "evidence/typed-golf-base-profile/batch.json",
+    "json_sha256": "a9745c2e3f0da83a303470347d4a54fe0abdb96d121fabcff35d87f5193affe8"
+  },
+  {
+    "addr": "0x11bf24",
+    "name": "CCanGolfBase::Deal_SWCmd",
+    "symbols": [
+      "_ZN12CCanGolfBase10Deal_SWCmdEhh"
+    ],
+    "dependencies": {
+      "_ZN4CCan15HandleKeyDirectEi": {
+        "addr": "0xc500c",
+        "name": "CCan::HandleKeyDirect(int)",
+        "symbol": "_ZN4CCan15HandleKeyDirectEi",
+        "types": [
+          "void*",
+          "int"
+        ],
+        "return": "unsigned int",
+        "member": true,
+        "inferred_kuna_return": "unsigned int"
+      }
+    },
+    "types": [
+      "void*",
+      "unsigned char",
+      "unsigned char"
+    ],
+    "return": "void",
+    "source": "abi/golf_base_profile.cpp",
+    "output": "evidence/typed-golf-base-profile/11bf24.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-golf-base-profile/batch.assertions",
+    "assertions_sha256": "c39ebf7ee40505a91aaa583dd3e81b63a245730b53988697a95df1187a83d141",
+    "output_sha256": "e5b8c32e7114a836fb939cbaa74760f33c54277c89ec46555cc07a78a7aad5b4",
+    "json_output": "evidence/typed-golf-base-profile/batch.json",
+    "json_sha256": "a9745c2e3f0da83a303470347d4a54fe0abdb96d121fabcff35d87f5193affe8"
+  },
+  {
+    "addr": "0x11bf74",
+    "name": "CCanGolfBase::Deal_ParkStatus",
+    "symbols": [
+      "_ZN12CCanGolfBase15Deal_ParkStatusEPh"
+    ],
+    "dependencies": {},
+    "types": [
+      "void*",
+      "unsigned char*"
+    ],
+    "return": "void",
+    "source": "abi/golf_base_profile.cpp",
+    "output": "evidence/typed-golf-base-profile/11bf74.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-golf-base-profile/batch.assertions",
+    "assertions_sha256": "c39ebf7ee40505a91aaa583dd3e81b63a245730b53988697a95df1187a83d141",
+    "output_sha256": "43b632aa6a8806d39587337e139ca281c3149cb36939cb42c6f506fab1620ef0",
+    "json_output": "evidence/typed-golf-base-profile/batch.json",
+    "json_sha256": "a9745c2e3f0da83a303470347d4a54fe0abdb96d121fabcff35d87f5193affe8"
+  },
+  {
+    "addr": "0x11bfae",
+    "name": "CCanGolfBase::Deal_CarTime",
+    "symbols": [
+      "_ZN12CCanGolfBase12Deal_CarTimeEPh"
+    ],
+    "dependencies": {},
+    "types": [
+      "void*",
+      "unsigned char*"
+    ],
+    "return": "void",
+    "source": "abi/golf_base_profile.cpp",
+    "output": "evidence/typed-golf-base-profile/11bfae.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-golf-base-profile/batch.assertions",
+    "assertions_sha256": "c39ebf7ee40505a91aaa583dd3e81b63a245730b53988697a95df1187a83d141",
+    "output_sha256": "8a8d60ed67306ac68fe0f9df9384d6a4af659d336a113ce3ab46c2c910c125f4",
+    "json_output": "evidence/typed-golf-base-profile/batch.json",
+    "json_sha256": "a9745c2e3f0da83a303470347d4a54fe0abdb96d121fabcff35d87f5193affe8"
+  },
+  {
+    "addr": "0x11c0a8",
+    "name": "CCanGolfBase::Deal_CarStatus",
+    "symbols": [
+      "_ZN12CCanGolfBase14Deal_CarStatusEPh"
+    ],
+    "dependencies": {
+      "_ZN4CCan7GotoWinEi": {
+        "addr": "0xc48d0",
+        "name": "CCan::GotoWin(int)",
+        "symbol": "_ZN4CCan7GotoWinEi",
+        "types": [
+          "void*",
+          "int"
+        ],
+        "return": "unsigned int",
+        "member": true,
+        "inferred_kuna_return": "unsigned int"
+      }
+    },
+    "types": [
+      "void*",
+      "unsigned char*"
+    ],
+    "return": "void",
+    "source": "abi/golf_base_profile.cpp",
+    "output": "evidence/typed-golf-base-profile/11c0a8.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-golf-base-profile/batch.assertions",
+    "assertions_sha256": "c39ebf7ee40505a91aaa583dd3e81b63a245730b53988697a95df1187a83d141",
+    "output_sha256": "22e6818b5a9b1e79c58cd6c1e988ffff5469b45f79d70ab5d8ca86f5e4976353",
+    "json_output": "evidence/typed-golf-base-profile/batch.json",
+    "json_sha256": "a9745c2e3f0da83a303470347d4a54fe0abdb96d121fabcff35d87f5193affe8"
+  },
+  {
+    "addr": "0x11c702",
+    "name": "CCanGolfBase::Deal_SelfAdt",
+    "symbols": [
+      "_ZN12CCanGolfBase12Deal_SelfAdtEPh"
+    ],
+    "dependencies": {},
+    "types": [
+      "void*",
+      "unsigned char*"
+    ],
+    "return": "void",
+    "source": "abi/golf_base_profile.cpp",
+    "output": "evidence/typed-golf-base-profile/11c702.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-golf-base-profile/batch.assertions",
+    "assertions_sha256": "c39ebf7ee40505a91aaa583dd3e81b63a245730b53988697a95df1187a83d141",
+    "output_sha256": "93a5f5010821140f5da64a88a64ae192a1c1cd45fb8d2a29894e5f52dd2ea697",
+    "json_output": "evidence/typed-golf-base-profile/batch.json",
+    "json_sha256": "a9745c2e3f0da83a303470347d4a54fe0abdb96d121fabcff35d87f5193affe8"
+  },
+  {
+    "addr": "0x11c9fa",
+    "name": "CCanGolfBase::Deal_DrivingData",
+    "symbols": [
+      "_ZN12CCanGolfBase16Deal_DrivingDataEPh"
+    ],
+    "dependencies": {},
+    "types": [
+      "void*",
+      "unsigned char*"
+    ],
+    "return": "void",
+    "source": "abi/golf_base_profile.cpp",
+    "output": "evidence/typed-golf-base-profile/11c9fa.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-golf-base-profile/batch.assertions",
+    "assertions_sha256": "c39ebf7ee40505a91aaa583dd3e81b63a245730b53988697a95df1187a83d141",
+    "output_sha256": "15bdc33107704e3cd9fbaa4ee0fe290b1713e4e8817a4e3095779575442ead75",
+    "json_output": "evidence/typed-golf-base-profile/batch.json",
+    "json_sha256": "a9745c2e3f0da83a303470347d4a54fe0abdb96d121fabcff35d87f5193affe8"
+  },
+  {
+    "addr": "0x11cc10",
+    "name": "CCanGolfBase::Deal_CarTip",
+    "symbols": [
+      "_ZN12CCanGolfBase11Deal_CarTipEPh"
+    ],
+    "dependencies": {},
+    "types": [
+      "void*",
+      "unsigned char*"
+    ],
+    "return": "void",
+    "source": "abi/golf_base_profile.cpp",
+    "output": "evidence/typed-golf-base-profile/11cc10.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-golf-base-profile/batch.assertions",
+    "assertions_sha256": "c39ebf7ee40505a91aaa583dd3e81b63a245730b53988697a95df1187a83d141",
+    "output_sha256": "df70c43e86727cfbc362859f9e5f69378a043b51d00934a23a413fb9b5f12148",
+    "json_output": "evidence/typed-golf-base-profile/batch.json",
+    "json_sha256": "a9745c2e3f0da83a303470347d4a54fe0abdb96d121fabcff35d87f5193affe8"
+  },
+  {
+    "addr": "0x11cc68",
+    "name": "CCanGolfBase::Deal_CarReports",
+    "symbols": [
+      "_ZN12CCanGolfBase15Deal_CarReportsEPh"
+    ],
+    "dependencies": {},
+    "types": [
+      "void*",
+      "unsigned char*"
+    ],
+    "return": "void",
+    "source": "abi/golf_base_profile.cpp",
+    "output": "evidence/typed-golf-base-profile/11cc68.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-golf-base-profile/batch.assertions",
+    "assertions_sha256": "c39ebf7ee40505a91aaa583dd3e81b63a245730b53988697a95df1187a83d141",
+    "output_sha256": "30b91d8d9581af3049a399fd9fe8d83fe898345897c7663122f4a6873b2613cc",
+    "json_output": "evidence/typed-golf-base-profile/batch.json",
+    "json_sha256": "a9745c2e3f0da83a303470347d4a54fe0abdb96d121fabcff35d87f5193affe8"
+  },
+  {
+    "addr": "0x11ccbc",
+    "name": "CCanGolfBase::Deal_Convconsumers",
+    "symbols": [
+      "_ZN12CCanGolfBase18Deal_ConvconsumersEPh"
+    ],
+    "dependencies": {},
+    "types": [
+      "void*",
+      "unsigned char*"
+    ],
+    "return": "void",
+    "source": "abi/golf_base_profile.cpp",
+    "output": "evidence/typed-golf-base-profile/11ccbc.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-golf-base-profile/batch.assertions",
+    "assertions_sha256": "c39ebf7ee40505a91aaa583dd3e81b63a245730b53988697a95df1187a83d141",
+    "output_sha256": "223605427c9263fd338d03a866765055c7d42a1e52d61fd0e7e0954def561400",
+    "json_output": "evidence/typed-golf-base-profile/batch.json",
+    "json_sha256": "a9745c2e3f0da83a303470347d4a54fe0abdb96d121fabcff35d87f5193affe8"
+  },
+  {
+    "addr": "0x11ccfe",
+    "name": "CCanGolfBase::Deal_Service",
+    "symbols": [
+      "_ZN12CCanGolfBase12Deal_ServiceEPhh"
+    ],
+    "dependencies": {},
+    "types": [
+      "void*",
+      "unsigned char*",
+      "unsigned char"
+    ],
+    "return": "void",
+    "source": "abi/golf_base_profile.cpp",
+    "output": "evidence/typed-golf-base-profile/11ccfe.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-golf-base-profile/batch.assertions",
+    "assertions_sha256": "c39ebf7ee40505a91aaa583dd3e81b63a245730b53988697a95df1187a83d141",
+    "output_sha256": "395733cb34a6480e8a3802534f4634fb8d904fa29b74339d7c5fb13251413272",
+    "json_output": "evidence/typed-golf-base-profile/batch.json",
+    "json_sha256": "a9745c2e3f0da83a303470347d4a54fe0abdb96d121fabcff35d87f5193affe8"
+  },
+  {
+    "addr": "0x11d0d4",
+    "name": "CCanGolfBase::DealInfoRzcUser",
+    "symbols": [
+      "_ZN12CCanGolfBase15DealInfoRzcUserEv"
+    ],
+    "dependencies": {},
+    "types": [
+      "void*"
+    ],
+    "return": "void",
+    "source": "abi/golf_base_profile.cpp",
+    "output": "evidence/typed-golf-base-profile/11d0d4.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-golf-base-profile/batch.assertions",
+    "assertions_sha256": "c39ebf7ee40505a91aaa583dd3e81b63a245730b53988697a95df1187a83d141",
+    "output_sha256": "da877a13a833512d94ac816f690db432c7fdbb772960e1b2e309df1fb3ffeac4",
+    "json_output": "evidence/typed-golf-base-profile/batch.json",
+    "json_sha256": "a9745c2e3f0da83a303470347d4a54fe0abdb96d121fabcff35d87f5193affe8"
+  },
+  {
+    "addr": "0x11d30a",
+    "name": "CCanGolfBase::DealEleManageInfo",
+    "symbols": [
+      "_ZN12CCanGolfBase17DealEleManageInfoEPh"
+    ],
+    "dependencies": {},
+    "types": [
+      "void*",
+      "unsigned char*"
+    ],
+    "return": "void",
+    "source": "abi/golf_base_profile.cpp",
+    "output": "evidence/typed-golf-base-profile/11d30a.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-golf-base-profile/batch.assertions",
+    "assertions_sha256": "c39ebf7ee40505a91aaa583dd3e81b63a245730b53988697a95df1187a83d141",
+    "output_sha256": "ee5dcf8f9d8e4071314bb763703d52b0a6329b3f371c02890693ab08a82abf3f",
+    "json_output": "evidence/typed-golf-base-profile/batch.json",
+    "json_sha256": "a9745c2e3f0da83a303470347d4a54fe0abdb96d121fabcff35d87f5193affe8"
+  },
+  {
+    "addr": "0x11dab8",
+    "name": "CCanGolfBase::SendParaCmd",
+    "symbols": [
+      "_ZN12CCanGolfBase11SendParaCmdEih"
+    ],
+    "dependencies": {},
+    "types": [
+      "void*",
+      "int",
+      "unsigned char"
+    ],
+    "return": "void",
+    "source": "abi/golf_base_profile.cpp",
+    "output": "evidence/typed-golf-base-profile/11dab8.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-golf-base-profile/batch.assertions",
+    "assertions_sha256": "c39ebf7ee40505a91aaa583dd3e81b63a245730b53988697a95df1187a83d141",
+    "output_sha256": "e961cd69a549fb366a65b0b16df825903a75a4d5abdf7c52a85c1592be4f5c8d",
+    "json_output": "evidence/typed-golf-base-profile/batch.json",
+    "json_sha256": "a9745c2e3f0da83a303470347d4a54fe0abdb96d121fabcff35d87f5193affe8"
+  },
+  {
+    "addr": "0x11e13c",
+    "name": "CCanGolfBase::SetCarTime",
+    "symbols": [
+      "_ZN12CCanGolfBase10SetCarTimeER8GolfTime"
+    ],
+    "dependencies": {},
+    "types": [
+      "void*",
+      "void*"
+    ],
+    "return": "void",
+    "source": "abi/golf_base_profile.cpp",
+    "output": "evidence/typed-golf-base-profile/11e13c.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-golf-base-profile/batch.assertions",
+    "assertions_sha256": "c39ebf7ee40505a91aaa583dd3e81b63a245730b53988697a95df1187a83d141",
+    "output_sha256": "f91c0f501c05a2011708f50e4d5237a61428c915f22b25b93c08a76d2fda64ce",
+    "json_output": "evidence/typed-golf-base-profile/batch.json",
+    "json_sha256": "a9745c2e3f0da83a303470347d4a54fe0abdb96d121fabcff35d87f5193affe8"
+  },
+  {
+    "addr": "0x11e270",
+    "name": "CCanGolfBase::Task_ParkStatus",
+    "symbols": [
+      "_ZN12CCanGolfBase15Task_ParkStatusEv"
+    ],
+    "dependencies": {
+      "_ZN12CCanGolfBase9QueryDataEhh": {
+        "addr": "0x11e258",
+        "name": "CCanGolfBase::QueryData(unsigned char, unsigned char)",
+        "symbol": "_ZN12CCanGolfBase9QueryDataEhh",
+        "types": [
+          "void*",
+          "unsigned char",
+          "unsigned char"
+        ],
+        "return": "void",
+        "member": true,
+        "inferred_kuna_return": "void"
+      }
+    },
+    "types": [
+      "void*"
+    ],
+    "return": "void",
+    "source": "abi/golf_base_profile.cpp",
+    "output": "evidence/typed-golf-base-profile/11e270.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-golf-base-profile/batch.assertions",
+    "assertions_sha256": "c39ebf7ee40505a91aaa583dd3e81b63a245730b53988697a95df1187a83d141",
+    "output_sha256": "d0c737a63802655701f0d64ea41afdad2cc738130321dde818af45a22ba89908",
+    "json_output": "evidence/typed-golf-base-profile/batch.json",
+    "json_sha256": "a9745c2e3f0da83a303470347d4a54fe0abdb96d121fabcff35d87f5193affe8"
+  },
+  {
+    "addr": "0x11e61e",
+    "name": "CCanGolfBase::Deal_Eps",
+    "symbols": [
+      "_ZN12CCanGolfBase8Deal_EpsEPh"
+    ],
+    "dependencies": {
+      "_Z12GetTickCountv": {
+        "addr": "0xc8034",
+        "name": "GetTickCount()",
+        "symbol": "_Z12GetTickCountv",
+        "types": [],
+        "return": "unsigned int",
+        "member": false,
+        "inferred_kuna_return": "int4"
+      }
+    },
+    "types": [
+      "void*",
+      "unsigned char*"
+    ],
+    "return": "void",
+    "source": "abi/golf_base_profile.cpp",
+    "output": "evidence/typed-golf-base-profile/11e61e.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-golf-base-profile/batch.assertions",
+    "assertions_sha256": "c39ebf7ee40505a91aaa583dd3e81b63a245730b53988697a95df1187a83d141",
+    "output_sha256": "771b903ae3851e1193b19be2df5422504cdd3bf46c7add42f95c03158bdc85a2",
+    "json_output": "evidence/typed-golf-base-profile/batch.json",
+    "json_sha256": "a9745c2e3f0da83a303470347d4a54fe0abdb96d121fabcff35d87f5193affe8"
+  }
+]

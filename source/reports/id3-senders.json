@@ -1,0 +1,2239 @@
+[
+  {
+    "addr": "0x11d718",
+    "name": "CCanGolfBase::SendID3",
+    "symbols": [
+      "_ZN12CCanGolfBase7SendID3EhPKt"
+    ],
+    "source": "abi/id3_senders.cpp",
+    "return": "unsigned int",
+    "types": [
+      "void*",
+      "unsigned char",
+      "unsigned short const*"
+    ],
+    "output": "evidence/typed-id3-senders/11d718.c",
+    "output_sha256": "d60f0f7138179245a9872dcf22c9d680d370c7fc9c10787b32dfb99b93dbac06",
+    "assertions": "evidence/typed-id3-senders/batch.assertions",
+    "assertions_sha256": "d1fa830d7b0eb9b6b0f5108e732b7e0479d24e0531893f259a2214d98ccceca2",
+    "json_evidence": "evidence/typed-id3-senders/batch.json",
+    "json_evidence_sha256": "5d2cbfb897d2a12d07eeeb3e8ee61bab6113428f76072fb55ce3db95b002f0e9",
+    "evidence": "evidence/id3-senders.asm",
+    "assembly_corrections": [
+      "Restore direct SP-relative field copies using ARM load/store widths and statement addresses; see id3-senders-stack-copies.json.",
+      "Recreate contiguous scratch storage using original offsets; initialize unused padding so partial-word updates do not read indeterminate bits. Payload bytes follow the original explicit stores."
+    ],
+    "dependencies": [
+      "_Z8ucsncpyhPcPKtj",
+      "_ZN4CCan12GetMediaInfoEv"
+    ]
+  },
+  {
+    "addr": "0x11d8bc",
+    "name": "CCanGolfBase::SendID3Info",
+    "symbols": [
+      "_ZN12CCanGolfBase11SendID3InfoEv"
+    ],
+    "source": "abi/id3_senders.cpp",
+    "return": "unsigned int",
+    "types": [
+      "void*"
+    ],
+    "output": "evidence/typed-id3-senders/11d8bc.c",
+    "output_sha256": "da8c0b67cbbbca62a92b2573b79c3dbc5552936f1ae7f5aa5883fd70928e8259",
+    "assertions": "evidence/typed-id3-senders/batch.assertions",
+    "assertions_sha256": "d1fa830d7b0eb9b6b0f5108e732b7e0479d24e0531893f259a2214d98ccceca2",
+    "json_evidence": "evidence/typed-id3-senders/batch.json",
+    "json_evidence_sha256": "5d2cbfb897d2a12d07eeeb3e8ee61bab6113428f76072fb55ce3db95b002f0e9",
+    "evidence": "evidence/id3-senders.asm",
+    "assembly_corrections": [
+      "Recreate contiguous scratch storage using original offsets; initialize unused padding so partial-word updates do not read indeterminate bits. Payload bytes follow the original explicit stores."
+    ],
+    "dependencies": [
+      "_Z12GetTickCountv",
+      "_Z13Can_GetUIModev",
+      "_Z5Sleepi",
+      "_ZN12CCanGolfBase7SendID3EhPKt",
+      "_ZN4CCan12GetMediaInfoEv",
+      "_ZNK4CCan13GetCanSubTypeEv"
+    ]
+  },
+  {
+    "addr": "0x11fb14",
+    "name": "CCanToyota::SendID3",
+    "symbols": [
+      "_ZN10CCanToyota7SendID3EhPKt"
+    ],
+    "source": "abi/id3_senders.cpp",
+    "return": "unsigned int",
+    "types": [
+      "void*",
+      "unsigned char",
+      "unsigned short const*"
+    ],
+    "output": "evidence/typed-id3-senders/11fb14.c",
+    "output_sha256": "c1e6729d784af628c3b3a8dc5eeb1be60c5e7ab2d7e571a168f8afb5562161be",
+    "assertions": "evidence/typed-id3-senders/batch.assertions",
+    "assertions_sha256": "d1fa830d7b0eb9b6b0f5108e732b7e0479d24e0531893f259a2214d98ccceca2",
+    "json_evidence": "evidence/typed-id3-senders/batch.json",
+    "json_evidence_sha256": "5d2cbfb897d2a12d07eeeb3e8ee61bab6113428f76072fb55ce3db95b002f0e9",
+    "evidence": "evidence/id3-senders.asm",
+    "assembly_corrections": [
+      "Recreate contiguous scratch storage using original offsets; initialize unused padding so partial-word updates do not read indeterminate bits. Payload bytes follow the original explicit stores."
+    ],
+    "dependencies": [
+      "_Z6ucslenPKt"
+    ]
+  },
+  {
+    "addr": "0x11fb9c",
+    "name": "CCanToyota::SendID3Info",
+    "symbols": [
+      "_ZN10CCanToyota11SendID3InfoEv"
+    ],
+    "source": "abi/id3_senders.cpp",
+    "return": "unsigned int",
+    "types": [
+      "void*"
+    ],
+    "output": "evidence/typed-id3-senders/11fb9c.c",
+    "output_sha256": "2a03ac16a0cd82af3e511f242de002f1d634d04df954173dd4d214cc8453009d",
+    "assertions": "evidence/typed-id3-senders/batch.assertions",
+    "assertions_sha256": "d1fa830d7b0eb9b6b0f5108e732b7e0479d24e0531893f259a2214d98ccceca2",
+    "json_evidence": "evidence/typed-id3-senders/batch.json",
+    "json_evidence_sha256": "5d2cbfb897d2a12d07eeeb3e8ee61bab6113428f76072fb55ce3db95b002f0e9",
+    "evidence": "evidence/id3-senders.asm",
+    "assembly_corrections": [
+      "Restore AEABI unsigned remainder returned in R1 and consumed by v2; divisor is 3.",
+      "Recreate contiguous scratch storage using original offsets; initialize unused padding so partial-word updates do not read indeterminate bits. Payload bytes follow the original explicit stores."
+    ],
+    "dependencies": [
+      "_Z12GetTickCountv",
+      "_Z13Can_GetUIModev",
+      "_ZN10CCanToyota7SendID3EhPKt",
+      "_ZN4CCan12GetMediaInfoEv"
+    ]
+  },
+  {
+    "addr": "0x12064c",
+    "name": "CCanHondaOldSys::SendID3",
+    "symbols": [
+      "_ZN15CCanHondaOldSys7SendID3EhPKt"
+    ],
+    "source": "abi/id3_senders.cpp",
+    "return": "unsigned int",
+    "types": [
+      "void*",
+      "unsigned char",
+      "unsigned short const*"
+    ],
+    "output": "evidence/typed-id3-senders/12064c.c",
+    "output_sha256": "20767945e2532be6449d2a13d1c21fbdbde76dbf7854146976aeb27f5d57efa1",
+    "assertions": "evidence/typed-id3-senders/batch.assertions",
+    "assertions_sha256": "d1fa830d7b0eb9b6b0f5108e732b7e0479d24e0531893f259a2214d98ccceca2",
+    "json_evidence": "evidence/typed-id3-senders/batch.json",
+    "json_evidence_sha256": "5d2cbfb897d2a12d07eeeb3e8ee61bab6113428f76072fb55ce3db95b002f0e9",
+    "evidence": "evidence/id3-senders.asm",
+    "assembly_corrections": [
+      "Recreate contiguous scratch storage using original offsets; initialize unused padding so partial-word updates do not read indeterminate bits. Payload bytes follow the original explicit stores."
+    ],
+    "dependencies": [
+      "_Z6ucslenPKt"
+    ]
+  },
+  {
+    "addr": "0x122534",
+    "name": "CCanHondaDA::SendID3Info",
+    "symbols": [
+      "_ZN11CCanHondaDA11SendID3InfoEv"
+    ],
+    "source": "abi/id3_senders.cpp",
+    "return": "unsigned int",
+    "types": [
+      "void*"
+    ],
+    "output": "evidence/typed-id3-senders/122534.c",
+    "output_sha256": "1ae47b2781d7c7393e8f20b5aee523e636d9ff0885188427cf1d4990c7acc65b",
+    "assertions": "evidence/typed-id3-senders/batch.assertions",
+    "assertions_sha256": "d1fa830d7b0eb9b6b0f5108e732b7e0479d24e0531893f259a2214d98ccceca2",
+    "json_evidence": "evidence/typed-id3-senders/batch.json",
+    "json_evidence_sha256": "5d2cbfb897d2a12d07eeeb3e8ee61bab6113428f76072fb55ce3db95b002f0e9",
+    "evidence": "evidence/id3-senders.asm",
+    "assembly_corrections": [
+      "Restore AEABI unsigned remainder returned in R1 and consumed by v2; divisor is 3.",
+      "Recreate contiguous scratch storage using original offsets; initialize unused padding so partial-word updates do not read indeterminate bits. Payload bytes follow the original explicit stores."
+    ],
+    "dependencies": [
+      "_Z12GetTickCountv",
+      "_Z13Can_GetUIModev",
+      "_Z7ucsncpyPtPKtj",
+      "_ZN4CCan12GetMediaInfoEv"
+    ]
+  },
+  {
+    "addr": "0x12611a",
+    "name": "CCanAccord::SendID3Info",
+    "symbols": [
+      "_ZN10CCanAccord11SendID3InfoEv"
+    ],
+    "source": "abi/id3_senders.cpp",
+    "return": "unsigned int",
+    "types": [
+      "void*"
+    ],
+    "output": "evidence/typed-id3-senders/12611a.c",
+    "output_sha256": "9720b332407b1a984b43d548ec8dff1ee1e52fa4a0582041bf0c7f6440ce140d",
+    "assertions": "evidence/typed-id3-senders/batch.assertions",
+    "assertions_sha256": "d1fa830d7b0eb9b6b0f5108e732b7e0479d24e0531893f259a2214d98ccceca2",
+    "json_evidence": "evidence/typed-id3-senders/batch.json",
+    "json_evidence_sha256": "5d2cbfb897d2a12d07eeeb3e8ee61bab6113428f76072fb55ce3db95b002f0e9",
+    "evidence": "evidence/id3-senders.asm",
+    "assembly_corrections": [
+      "Recreate contiguous scratch storage using original offsets; initialize unused padding so partial-word updates do not read indeterminate bits. Payload bytes follow the original explicit stores."
+    ],
+    "dependencies": [
+      "_Z12GetTickCountv",
+      "_Z13Can_GetUIModev",
+      "_Z7ucsncpyPtPKtj",
+      "_ZN10CCanAccord9RadioCtrlEhh",
+      "_ZN4CCan12GetMediaInfoEv"
+    ]
+  },
+  {
+    "addr": "0x1368e8",
+    "name": "CCanChrOthRZ::SendID3",
+    "symbols": [
+      "_ZN12CCanChrOthRZ7SendID3EhPKt"
+    ],
+    "source": "abi/id3_senders.cpp",
+    "return": "unsigned int",
+    "types": [
+      "void*",
+      "unsigned char",
+      "unsigned short const*"
+    ],
+    "output": "evidence/typed-id3-senders/1368e8.c",
+    "output_sha256": "9b9a314bbeb1ad3c07650d498aaf27e95572501888634c04b525a091e2a2218f",
+    "assertions": "evidence/typed-id3-senders/batch.assertions",
+    "assertions_sha256": "d1fa830d7b0eb9b6b0f5108e732b7e0479d24e0531893f259a2214d98ccceca2",
+    "json_evidence": "evidence/typed-id3-senders/batch.json",
+    "json_evidence_sha256": "5d2cbfb897d2a12d07eeeb3e8ee61bab6113428f76072fb55ce3db95b002f0e9",
+    "evidence": "evidence/id3-senders.asm",
+    "assembly_corrections": [
+      "Recreate contiguous scratch storage using original offsets; initialize unused padding so partial-word updates do not read indeterminate bits. Payload bytes follow the original explicit stores."
+    ],
+    "dependencies": [
+      "_Z13UnicodeToUtf8PcS_h",
+      "_Z6ucslenPKt"
+    ]
+  },
+  {
+    "addr": "0x13698c",
+    "name": "CCanChrOthRZ::SendID3Info",
+    "symbols": [
+      "_ZN12CCanChrOthRZ11SendID3InfoEv"
+    ],
+    "source": "abi/id3_senders.cpp",
+    "return": "unsigned int",
+    "types": [
+      "void*"
+    ],
+    "output": "evidence/typed-id3-senders/13698c.c",
+    "output_sha256": "efd3a00937b8a38a407718a553c3aba45056ebf901ec790eb80670fb5dba7546",
+    "assertions": "evidence/typed-id3-senders/batch.assertions",
+    "assertions_sha256": "d1fa830d7b0eb9b6b0f5108e732b7e0479d24e0531893f259a2214d98ccceca2",
+    "json_evidence": "evidence/typed-id3-senders/batch.json",
+    "json_evidence_sha256": "5d2cbfb897d2a12d07eeeb3e8ee61bab6113428f76072fb55ce3db95b002f0e9",
+    "evidence": "evidence/id3-senders.asm",
+    "assembly_corrections": [
+      "Restore AEABI unsigned remainder returned in R1 and consumed by v3; divisor is 3.",
+      "Resolve split metadata buffer pointers using original frame size 0x1b0 and branch-specific SP offsets.",
+      "Recreate contiguous scratch storage using original offsets; initialize unused padding so partial-word updates do not read indeterminate bits. Payload bytes follow the original explicit stores."
+    ],
+    "dependencies": [
+      "_Z12GetTickCountv",
+      "_Z13Can_GetUIModev",
+      "_ZN12CCanChrOthRZ7SendID3EhPKt",
+      "_ZN4CCan12GetMediaInfoEv"
+    ]
+  },
+  {
+    "addr": "0x13b964",
+    "name": "CCanSenova::SendID3",
+    "symbols": [
+      "_ZN10CCanSenova7SendID3EhPKt"
+    ],
+    "source": "abi/id3_senders.cpp",
+    "return": "unsigned int",
+    "types": [
+      "void*",
+      "unsigned char",
+      "unsigned short const*"
+    ],
+    "output": "evidence/typed-id3-senders/13b964.c",
+    "output_sha256": "e6b685b1db29cb6354df0b2ff02b98ffc10e2c0422ecd6609429f30b149edd9e",
+    "assertions": "evidence/typed-id3-senders/batch.assertions",
+    "assertions_sha256": "d1fa830d7b0eb9b6b0f5108e732b7e0479d24e0531893f259a2214d98ccceca2",
+    "json_evidence": "evidence/typed-id3-senders/batch.json",
+    "json_evidence_sha256": "5d2cbfb897d2a12d07eeeb3e8ee61bab6113428f76072fb55ce3db95b002f0e9",
+    "evidence": "evidence/id3-senders.asm",
+    "assembly_corrections": [
+      "Restore direct SP-relative field copies using ARM load/store widths and statement addresses; see id3-senders-stack-copies.json.",
+      "Recreate contiguous scratch storage using original offsets; initialize unused padding so partial-word updates do not read indeterminate bits. Payload bytes follow the original explicit stores."
+    ],
+    "dependencies": [
+      "_Z8ucsncpyhPcPKtj",
+      "_ZN4CCan12GetMediaInfoEv"
+    ]
+  },
+  {
+    "addr": "0x13ba28",
+    "name": "CCanSenova::SendID3Info",
+    "symbols": [
+      "_ZN10CCanSenova11SendID3InfoEv"
+    ],
+    "source": "abi/id3_senders.cpp",
+    "return": "unsigned int",
+    "types": [
+      "void*"
+    ],
+    "output": "evidence/typed-id3-senders/13ba28.c",
+    "output_sha256": "6c1168d003b3d38a72ed1453ae83c8b013a8b54b036f3561c4f3b8f2cc8ac924",
+    "assertions": "evidence/typed-id3-senders/batch.assertions",
+    "assertions_sha256": "d1fa830d7b0eb9b6b0f5108e732b7e0479d24e0531893f259a2214d98ccceca2",
+    "json_evidence": "evidence/typed-id3-senders/batch.json",
+    "json_evidence_sha256": "5d2cbfb897d2a12d07eeeb3e8ee61bab6113428f76072fb55ce3db95b002f0e9",
+    "evidence": "evidence/id3-senders.asm",
+    "assembly_corrections": [
+      "Recreate contiguous scratch storage using original offsets; initialize unused padding so partial-word updates do not read indeterminate bits. Payload bytes follow the original explicit stores."
+    ],
+    "dependencies": [
+      "_Z12GetTickCountv",
+      "_Z13Can_GetUIModev",
+      "_ZN10CCanSenova7SendID3EhPKt",
+      "_ZN4CCan12GetMediaInfoEv"
+    ]
+  },
+  {
+    "addr": "0x1400a8",
+    "name": "CCanSLOutLander::SendID3",
+    "symbols": [
+      "_ZN15CCanSLOutLander7SendID3EhPKt"
+    ],
+    "source": "abi/id3_senders.cpp",
+    "return": "unsigned int",
+    "types": [
+      "void*",
+      "unsigned char",
+      "unsigned short const*"
+    ],
+    "output": "evidence/typed-id3-senders/1400a8.c",
+    "output_sha256": "094d3e07f479924fc9c7b7bb58281b57a1738c9d0f2983c27589fa7d7b844412",
+    "assertions": "evidence/typed-id3-senders/batch.assertions",
+    "assertions_sha256": "d1fa830d7b0eb9b6b0f5108e732b7e0479d24e0531893f259a2214d98ccceca2",
+    "json_evidence": "evidence/typed-id3-senders/batch.json",
+    "json_evidence_sha256": "5d2cbfb897d2a12d07eeeb3e8ee61bab6113428f76072fb55ce3db95b002f0e9",
+    "evidence": "evidence/id3-senders.asm",
+    "assembly_corrections": [
+      "Recreate contiguous scratch storage using original offsets; initialize unused padding so partial-word updates do not read indeterminate bits. Payload bytes follow the original explicit stores."
+    ],
+    "dependencies": [
+      "_Z6ucslenPKt",
+      "_Z8ucsncpyhPcPKtj"
+    ]
+  },
+  {
+    "addr": "0x140150",
+    "name": "CCanSLOutLander::SendID3Info",
+    "symbols": [
+      "_ZN15CCanSLOutLander11SendID3InfoEv"
+    ],
+    "source": "abi/id3_senders.cpp",
+    "return": "unsigned int",
+    "types": [
+      "void*"
+    ],
+    "output": "evidence/typed-id3-senders/140150.c",
+    "output_sha256": "9ee219b324ff2ad8e91d9d3e7ba47bdf379b8315d055924a002df485007e6b00",
+    "assertions": "evidence/typed-id3-senders/batch.assertions",
+    "assertions_sha256": "d1fa830d7b0eb9b6b0f5108e732b7e0479d24e0531893f259a2214d98ccceca2",
+    "json_evidence": "evidence/typed-id3-senders/batch.json",
+    "json_evidence_sha256": "5d2cbfb897d2a12d07eeeb3e8ee61bab6113428f76072fb55ce3db95b002f0e9",
+    "evidence": "evidence/id3-senders.asm",
+    "assembly_corrections": [
+      "Restore AEABI unsigned remainder returned in R1 and consumed by v2; divisor is 3.",
+      "Recreate contiguous scratch storage using original offsets; initialize unused padding so partial-word updates do not read indeterminate bits. Payload bytes follow the original explicit stores."
+    ],
+    "dependencies": [
+      "_Z12GetTickCountv",
+      "_Z13Can_GetUIModev",
+      "_ZN15CCanSLOutLander7SendID3EhPKt",
+      "_ZN4CCan12GetMediaInfoEv"
+    ]
+  },
+  {
+    "addr": "0x141488",
+    "name": "CCanCheryAiRuize::SendID3",
+    "symbols": [
+      "_ZN16CCanCheryAiRuize7SendID3EhPKt"
+    ],
+    "source": "abi/id3_senders.cpp",
+    "return": "unsigned int",
+    "types": [
+      "void*",
+      "unsigned char",
+      "unsigned short const*"
+    ],
+    "output": "evidence/typed-id3-senders/141488.c",
+    "output_sha256": "9a63a96c5d218d149431b54c6cf91ade2c66f57add14efe866d7f17a555f6bec",
+    "assertions": "evidence/typed-id3-senders/batch.assertions",
+    "assertions_sha256": "d1fa830d7b0eb9b6b0f5108e732b7e0479d24e0531893f259a2214d98ccceca2",
+    "json_evidence": "evidence/typed-id3-senders/batch.json",
+    "json_evidence_sha256": "5d2cbfb897d2a12d07eeeb3e8ee61bab6113428f76072fb55ce3db95b002f0e9",
+    "evidence": "evidence/id3-senders.asm",
+    "assembly_corrections": [
+      "Recreate contiguous scratch storage using original offsets; initialize unused padding so partial-word updates do not read indeterminate bits. Payload bytes follow the original explicit stores."
+    ],
+    "dependencies": [
+      "_Z13UnicodeToUtf8PcS_h",
+      "_Z8ucsncpyhPcPKtj",
+      "_ZNK4CCan13GetCanSubTypeEv"
+    ]
+  },
+  {
+    "addr": "0x141530",
+    "name": "CCanCheryAiRuize::SendID3Info",
+    "symbols": [
+      "_ZN16CCanCheryAiRuize11SendID3InfoEv"
+    ],
+    "source": "abi/id3_senders.cpp",
+    "return": "unsigned int",
+    "types": [
+      "void*"
+    ],
+    "output": "evidence/typed-id3-senders/141530.c",
+    "output_sha256": "3eb987384a7c90bc9e14e41eb84d5c21b71af14288c6409a9ef70a0ec9e2c546",
+    "assertions": "evidence/typed-id3-senders/batch.assertions",
+    "assertions_sha256": "d1fa830d7b0eb9b6b0f5108e732b7e0479d24e0531893f259a2214d98ccceca2",
+    "json_evidence": "evidence/typed-id3-senders/batch.json",
+    "json_evidence_sha256": "5d2cbfb897d2a12d07eeeb3e8ee61bab6113428f76072fb55ce3db95b002f0e9",
+    "evidence": "evidence/id3-senders.asm",
+    "assembly_corrections": [
+      "Restore AEABI unsigned remainder returned in R1 and consumed by v2; divisor is 3.",
+      "Recreate contiguous scratch storage using original offsets; initialize unused padding so partial-word updates do not read indeterminate bits. Payload bytes follow the original explicit stores."
+    ],
+    "dependencies": [
+      "_Z12GetTickCountv",
+      "_Z13Can_GetUIModev",
+      "_ZN16CCanCheryAiRuize7SendID3EhPKt",
+      "_ZN4CCan12GetMediaInfoEv"
+    ]
+  },
+  {
+    "addr": "0x1637c4",
+    "name": "CCanPSARzc::SendID3",
+    "symbols": [
+      "_ZN10CCanPSARzc7SendID3EhPKt"
+    ],
+    "source": "abi/id3_senders.cpp",
+    "return": "unsigned int",
+    "types": [
+      "void*",
+      "unsigned char",
+      "unsigned short const*"
+    ],
+    "output": "evidence/typed-id3-senders/1637c4.c",
+    "output_sha256": "d0c60ad8d6dd49fe740affe647b353308309d6a037abca1b5720a2422288d85f",
+    "assertions": "evidence/typed-id3-senders/batch.assertions",
+    "assertions_sha256": "d1fa830d7b0eb9b6b0f5108e732b7e0479d24e0531893f259a2214d98ccceca2",
+    "json_evidence": "evidence/typed-id3-senders/batch.json",
+    "json_evidence_sha256": "5d2cbfb897d2a12d07eeeb3e8ee61bab6113428f76072fb55ce3db95b002f0e9",
+    "evidence": "evidence/id3-senders.asm",
+    "assembly_corrections": [
+      "Recreate contiguous scratch storage using original offsets; initialize unused padding so partial-word updates do not read indeterminate bits. Payload bytes follow the original explicit stores."
+    ],
+    "dependencies": [
+      "_Z13UnicodeToUtf8PcS_h",
+      "_Z6ucslenPKt"
+    ]
+  },
+  {
+    "addr": "0x16384c",
+    "name": "CCanPSARzc::SendID3Info",
+    "symbols": [
+      "_ZN10CCanPSARzc11SendID3InfoEv"
+    ],
+    "source": "abi/id3_senders.cpp",
+    "return": "unsigned int",
+    "types": [
+      "void*"
+    ],
+    "output": "evidence/typed-id3-senders/16384c.c",
+    "output_sha256": "65be248160c56e160d443cfa1d90f233e01874f41b806b06a196965536defec8",
+    "assertions": "evidence/typed-id3-senders/batch.assertions",
+    "assertions_sha256": "d1fa830d7b0eb9b6b0f5108e732b7e0479d24e0531893f259a2214d98ccceca2",
+    "json_evidence": "evidence/typed-id3-senders/batch.json",
+    "json_evidence_sha256": "5d2cbfb897d2a12d07eeeb3e8ee61bab6113428f76072fb55ce3db95b002f0e9",
+    "evidence": "evidence/id3-senders.asm",
+    "assembly_corrections": [
+      "Restore AEABI unsigned remainder returned in R1 and consumed by v3; divisor is 3.",
+      "Recreate contiguous scratch storage using original offsets; initialize unused padding so partial-word updates do not read indeterminate bits. Payload bytes follow the original explicit stores."
+    ],
+    "dependencies": [
+      "_Z12GetTickCountv",
+      "_Z13Can_GetUIModev",
+      "_ZN10CCanPSARzc7SendID3EhPKt",
+      "_ZN4CCan12GetMediaInfoEv"
+    ]
+  },
+  {
+    "addr": "0x167ccc",
+    "name": "CCanQorosBnr::SendID3",
+    "symbols": [
+      "_ZN12CCanQorosBnr7SendID3EhPKt"
+    ],
+    "source": "abi/id3_senders.cpp",
+    "return": "unsigned int",
+    "types": [
+      "void*",
+      "unsigned char",
+      "unsigned short const*"
+    ],
+    "output": "evidence/typed-id3-senders/167ccc.c",
+    "output_sha256": "e45e42ef23afcf297854462a67f8d93358b4446cf980688e05d3f13c568d1242",
+    "assertions": "evidence/typed-id3-senders/batch.assertions",
+    "assertions_sha256": "d1fa830d7b0eb9b6b0f5108e732b7e0479d24e0531893f259a2214d98ccceca2",
+    "json_evidence": "evidence/typed-id3-senders/batch.json",
+    "json_evidence_sha256": "5d2cbfb897d2a12d07eeeb3e8ee61bab6113428f76072fb55ce3db95b002f0e9",
+    "evidence": "evidence/id3-senders.asm",
+    "assembly_corrections": [
+      "Recreate contiguous scratch storage using original offsets; initialize unused padding so partial-word updates do not read indeterminate bits. Payload bytes follow the original explicit stores."
+    ],
+    "dependencies": [
+      "_Z6ucslenPKt"
+    ]
+  },
+  {
+    "addr": "0x167d30",
+    "name": "CCanQorosBnr::SendID3Info",
+    "symbols": [
+      "_ZN12CCanQorosBnr11SendID3InfoEv"
+    ],
+    "source": "abi/id3_senders.cpp",
+    "return": "unsigned int",
+    "types": [
+      "void*"
+    ],
+    "output": "evidence/typed-id3-senders/167d30.c",
+    "output_sha256": "9d19d7d3a32155322c4d21375754f9a0bcb03d9de7311bbac90797d7dc414186",
+    "assertions": "evidence/typed-id3-senders/batch.assertions",
+    "assertions_sha256": "d1fa830d7b0eb9b6b0f5108e732b7e0479d24e0531893f259a2214d98ccceca2",
+    "json_evidence": "evidence/typed-id3-senders/batch.json",
+    "json_evidence_sha256": "5d2cbfb897d2a12d07eeeb3e8ee61bab6113428f76072fb55ce3db95b002f0e9",
+    "evidence": "evidence/id3-senders.asm",
+    "assembly_corrections": [
+      "Restore AEABI unsigned remainder returned in R1 and consumed by v2; divisor is 3.",
+      "Recreate contiguous scratch storage using original offsets; initialize unused padding so partial-word updates do not read indeterminate bits. Payload bytes follow the original explicit stores."
+    ],
+    "dependencies": [
+      "_Z12GetTickCountv",
+      "_Z13Can_GetUIModev",
+      "_ZN12CCanQorosBnr7SendID3EhPKt",
+      "_ZN4CCan12GetMediaInfoEv"
+    ]
+  },
+  {
+    "addr": "0x168860",
+    "name": "CCanRenaulKoleos::SendID3",
+    "symbols": [
+      "_ZN16CCanRenaulKoleos7SendID3EhPKt"
+    ],
+    "source": "abi/id3_senders.cpp",
+    "return": "unsigned int",
+    "types": [
+      "void*",
+      "unsigned char",
+      "unsigned short const*"
+    ],
+    "output": "evidence/typed-id3-senders/168860.c",
+    "output_sha256": "2c776aae962a9e7067b6207d20b3f7756e14b344e8b1eb78ec67f887973314e0",
+    "assertions": "evidence/typed-id3-senders/batch.assertions",
+    "assertions_sha256": "d1fa830d7b0eb9b6b0f5108e732b7e0479d24e0531893f259a2214d98ccceca2",
+    "json_evidence": "evidence/typed-id3-senders/batch.json",
+    "json_evidence_sha256": "5d2cbfb897d2a12d07eeeb3e8ee61bab6113428f76072fb55ce3db95b002f0e9",
+    "evidence": "evidence/id3-senders.asm",
+    "assembly_corrections": [
+      "Recreate contiguous scratch storage using original offsets; initialize unused padding so partial-word updates do not read indeterminate bits. Payload bytes follow the original explicit stores."
+    ],
+    "dependencies": [
+      "_Z6ucslenPKt",
+      "_Z8ucsncpyhPcPKtj"
+    ]
+  },
+  {
+    "addr": "0x1688e8",
+    "name": "CCanRenaulKoleos::SendID3Info",
+    "symbols": [
+      "_ZN16CCanRenaulKoleos11SendID3InfoEv"
+    ],
+    "source": "abi/id3_senders.cpp",
+    "return": "unsigned int",
+    "types": [
+      "void*"
+    ],
+    "output": "evidence/typed-id3-senders/1688e8.c",
+    "output_sha256": "f8cfd874b7c6c9c3c42b274b179e391f74b17d5a1be1ae135e0edbcc5e652d76",
+    "assertions": "evidence/typed-id3-senders/batch.assertions",
+    "assertions_sha256": "d1fa830d7b0eb9b6b0f5108e732b7e0479d24e0531893f259a2214d98ccceca2",
+    "json_evidence": "evidence/typed-id3-senders/batch.json",
+    "json_evidence_sha256": "5d2cbfb897d2a12d07eeeb3e8ee61bab6113428f76072fb55ce3db95b002f0e9",
+    "evidence": "evidence/id3-senders.asm",
+    "assembly_corrections": [
+      "Restore AEABI unsigned remainder returned in R1 and consumed by v2; divisor is 3.",
+      "Recreate contiguous scratch storage using original offsets; initialize unused padding so partial-word updates do not read indeterminate bits. Payload bytes follow the original explicit stores."
+    ],
+    "dependencies": [
+      "_Z12GetTickCountv",
+      "_Z13Can_GetUIModev",
+      "_ZN16CCanRenaulKoleos7SendID3EhPKt",
+      "_ZN4CCan12GetMediaInfoEv"
+    ]
+  },
+  {
+    "addr": "0x16e890",
+    "name": "CCanGolfWc::SendID3",
+    "symbols": [
+      "_ZN10CCanGolfWc7SendID3EhPKt"
+    ],
+    "source": "abi/id3_senders.cpp",
+    "return": "unsigned int",
+    "types": [
+      "void*",
+      "unsigned char",
+      "unsigned short const*"
+    ],
+    "output": "evidence/typed-id3-senders/16e890.c",
+    "output_sha256": "10b6bb5f45cd5eb033665195cdb1d9b2d1024a9c85e34c903f14daca197acab1",
+    "assertions": "evidence/typed-id3-senders/batch.assertions",
+    "assertions_sha256": "d1fa830d7b0eb9b6b0f5108e732b7e0479d24e0531893f259a2214d98ccceca2",
+    "json_evidence": "evidence/typed-id3-senders/batch.json",
+    "json_evidence_sha256": "5d2cbfb897d2a12d07eeeb3e8ee61bab6113428f76072fb55ce3db95b002f0e9",
+    "evidence": "evidence/id3-senders.asm",
+    "assembly_corrections": [
+      "Recreate contiguous scratch storage using original offsets; initialize unused padding so partial-word updates do not read indeterminate bits. Payload bytes follow the original explicit stores."
+    ],
+    "dependencies": [
+      "_Z13UnicodeToUtf8PcS_h"
+    ]
+  },
+  {
+    "addr": "0x16e964",
+    "name": "CCanGolfWc::SendID3Info",
+    "symbols": [
+      "_ZN10CCanGolfWc11SendID3InfoEv"
+    ],
+    "source": "abi/id3_senders.cpp",
+    "return": "unsigned int",
+    "types": [
+      "void*"
+    ],
+    "output": "evidence/typed-id3-senders/16e964.c",
+    "output_sha256": "97f22d65a6db46bbd0ac93d99665f124baa4b0e83c4dfee8aef05d3b9ae25c9f",
+    "assertions": "evidence/typed-id3-senders/batch.assertions",
+    "assertions_sha256": "d1fa830d7b0eb9b6b0f5108e732b7e0479d24e0531893f259a2214d98ccceca2",
+    "json_evidence": "evidence/typed-id3-senders/batch.json",
+    "json_evidence_sha256": "5d2cbfb897d2a12d07eeeb3e8ee61bab6113428f76072fb55ce3db95b002f0e9",
+    "evidence": "evidence/id3-senders.asm",
+    "assembly_corrections": [
+      "Restore AEABI unsigned remainder returned in R1 and consumed by v4; divisor is 3.",
+      "Resolve split metadata buffer pointers using original frame size 0x1d4 and branch-specific SP offsets.",
+      "Recreate contiguous scratch storage using original offsets; initialize unused padding so partial-word updates do not read indeterminate bits. Payload bytes follow the original explicit stores."
+    ],
+    "dependencies": [
+      "_Z12GetTickCountv",
+      "_Z13Can_GetUIModev",
+      "_Z5Sleepi",
+      "_ZN10CCanGolfWc7SendID3EhPKt",
+      "_ZN4CCan12GetMediaInfoEv"
+    ]
+  },
+  {
+    "addr": "0x170c38",
+    "name": "CCanToyotaWc::SendID3",
+    "symbols": [
+      "_ZN12CCanToyotaWc7SendID3EhPKt"
+    ],
+    "source": "abi/id3_senders.cpp",
+    "return": "unsigned int",
+    "types": [
+      "void*",
+      "unsigned char",
+      "unsigned short const*"
+    ],
+    "output": "evidence/typed-id3-senders/170c38.c",
+    "output_sha256": "545bc9dcc3b1a7c2689ec201700effce360d447ff9ccf24a567fe4e82bf4d15f",
+    "assertions": "evidence/typed-id3-senders/batch.assertions",
+    "assertions_sha256": "d1fa830d7b0eb9b6b0f5108e732b7e0479d24e0531893f259a2214d98ccceca2",
+    "json_evidence": "evidence/typed-id3-senders/batch.json",
+    "json_evidence_sha256": "5d2cbfb897d2a12d07eeeb3e8ee61bab6113428f76072fb55ce3db95b002f0e9",
+    "evidence": "evidence/id3-senders.asm",
+    "assembly_corrections": [
+      "Recreate contiguous scratch storage using original offsets; initialize unused padding so partial-word updates do not read indeterminate bits. Payload bytes follow the original explicit stores."
+    ],
+    "dependencies": [
+      "_Z7ucsncpyPtPKtj"
+    ]
+  },
+  {
+    "addr": "0x170c92",
+    "name": "CCanToyotaWc::SendID3Info",
+    "symbols": [
+      "_ZN12CCanToyotaWc11SendID3InfoEv"
+    ],
+    "source": "abi/id3_senders.cpp",
+    "return": "unsigned int",
+    "types": [
+      "void*"
+    ],
+    "output": "evidence/typed-id3-senders/170c92.c",
+    "output_sha256": "ba0035ea5cc0a4ad4975be616a1854428fdf402d81e79906d6ea9d335882e9c2",
+    "assertions": "evidence/typed-id3-senders/batch.assertions",
+    "assertions_sha256": "d1fa830d7b0eb9b6b0f5108e732b7e0479d24e0531893f259a2214d98ccceca2",
+    "json_evidence": "evidence/typed-id3-senders/batch.json",
+    "json_evidence_sha256": "5d2cbfb897d2a12d07eeeb3e8ee61bab6113428f76072fb55ce3db95b002f0e9",
+    "evidence": "evidence/id3-senders.asm",
+    "assembly_corrections": [
+      "Restore AEABI unsigned remainder returned in R1 and consumed by v2; divisor is 3.",
+      "Recreate contiguous scratch storage using original offsets; initialize unused padding so partial-word updates do not read indeterminate bits. Payload bytes follow the original explicit stores."
+    ],
+    "dependencies": [
+      "_Z12GetTickCountv",
+      "_Z13Can_GetUIModev",
+      "_ZN12CCanToyotaWc7SendID3EhPKt",
+      "_ZN4CCan12GetMediaInfoEv"
+    ]
+  },
+  {
+    "addr": "0x175730",
+    "name": "CCanPsaWc::SendID3",
+    "symbols": [
+      "_ZN9CCanPsaWc7SendID3EPKt"
+    ],
+    "source": "abi/id3_senders.cpp",
+    "return": "unsigned int",
+    "types": [
+      "void*",
+      "unsigned short const*"
+    ],
+    "output": "evidence/typed-id3-senders/175730.c",
+    "output_sha256": "87ba7dbcf2e89c0d71616056ca12448b2744df05dac001a720afae0c24df13ef",
+    "assertions": "evidence/typed-id3-senders/batch.assertions",
+    "assertions_sha256": "d1fa830d7b0eb9b6b0f5108e732b7e0479d24e0531893f259a2214d98ccceca2",
+    "json_evidence": "evidence/typed-id3-senders/batch.json",
+    "json_evidence_sha256": "5d2cbfb897d2a12d07eeeb3e8ee61bab6113428f76072fb55ce3db95b002f0e9",
+    "evidence": "evidence/id3-senders.asm",
+    "assembly_corrections": [
+      "Recreate contiguous scratch storage using original offsets; initialize unused padding so partial-word updates do not read indeterminate bits. Payload bytes follow the original explicit stores."
+    ],
+    "dependencies": [
+      "_Z13UnicodeToUtf8PcS_h",
+      "_Z6ucslenPKt"
+    ]
+  },
+  {
+    "addr": "0x1757b0",
+    "name": "CCanPsaWc::SendID3Info",
+    "symbols": [
+      "_ZN9CCanPsaWc11SendID3InfoEv"
+    ],
+    "source": "abi/id3_senders.cpp",
+    "return": "unsigned int",
+    "types": [
+      "void*"
+    ],
+    "output": "evidence/typed-id3-senders/1757b0.c",
+    "output_sha256": "ea411fd8b185c2c67a6a0226d713b745a7b12fc26bc5069251f5bedf7b897eb6",
+    "assertions": "evidence/typed-id3-senders/batch.assertions",
+    "assertions_sha256": "d1fa830d7b0eb9b6b0f5108e732b7e0479d24e0531893f259a2214d98ccceca2",
+    "json_evidence": "evidence/typed-id3-senders/batch.json",
+    "json_evidence_sha256": "5d2cbfb897d2a12d07eeeb3e8ee61bab6113428f76072fb55ce3db95b002f0e9",
+    "evidence": "evidence/id3-senders.asm",
+    "assembly_corrections": [
+      "Restore AEABI unsigned remainder returned in R1 and consumed by v3; divisor is 3.",
+      "Recreate contiguous scratch storage using original offsets; initialize unused padding so partial-word updates do not read indeterminate bits. Payload bytes follow the original explicit stores."
+    ],
+    "dependencies": [
+      "_Z12GetTickCountv",
+      "_Z13Can_GetUIModev",
+      "_ZN4CCan12GetMediaInfoEv",
+      "_ZN9CCanPsaWc7SendID3EPKt"
+    ]
+  },
+  {
+    "addr": "0x177760",
+    "name": "CCanNissanWc::SendID3",
+    "symbols": [
+      "_ZN12CCanNissanWc7SendID3EhPKt"
+    ],
+    "source": "abi/id3_senders.cpp",
+    "return": "unsigned int",
+    "types": [
+      "void*",
+      "unsigned char",
+      "unsigned short const*"
+    ],
+    "output": "evidence/typed-id3-senders/177760.c",
+    "output_sha256": "ce50d23fbec35b6aa61e38a49c8737f4c773506282cfc97adc2e802881e241ea",
+    "assertions": "evidence/typed-id3-senders/batch.assertions",
+    "assertions_sha256": "d1fa830d7b0eb9b6b0f5108e732b7e0479d24e0531893f259a2214d98ccceca2",
+    "json_evidence": "evidence/typed-id3-senders/batch.json",
+    "json_evidence_sha256": "5d2cbfb897d2a12d07eeeb3e8ee61bab6113428f76072fb55ce3db95b002f0e9",
+    "evidence": "evidence/id3-senders.asm",
+    "assembly_corrections": [
+      "Recreate contiguous scratch storage using original offsets; initialize unused padding so partial-word updates do not read indeterminate bits. Payload bytes follow the original explicit stores."
+    ],
+    "dependencies": [
+      "_Z6ucslenPKt",
+      "_Z8ucsncpyhPcPKtj"
+    ]
+  },
+  {
+    "addr": "0x1777f0",
+    "name": "CCanNissanWc::SendID3Info",
+    "symbols": [
+      "_ZN12CCanNissanWc11SendID3InfoEv"
+    ],
+    "source": "abi/id3_senders.cpp",
+    "return": "unsigned int",
+    "types": [
+      "void*"
+    ],
+    "output": "evidence/typed-id3-senders/1777f0.c",
+    "output_sha256": "1005d255393b50422b89bbbe13d70656e2bb45d945df60e171420dab86e7aa28",
+    "assertions": "evidence/typed-id3-senders/batch.assertions",
+    "assertions_sha256": "d1fa830d7b0eb9b6b0f5108e732b7e0479d24e0531893f259a2214d98ccceca2",
+    "json_evidence": "evidence/typed-id3-senders/batch.json",
+    "json_evidence_sha256": "5d2cbfb897d2a12d07eeeb3e8ee61bab6113428f76072fb55ce3db95b002f0e9",
+    "evidence": "evidence/id3-senders.asm",
+    "assembly_corrections": [
+      "Restore AEABI unsigned remainder returned in R1 and consumed by v2; divisor is 3.",
+      "Recreate contiguous scratch storage using original offsets; initialize unused padding so partial-word updates do not read indeterminate bits. Payload bytes follow the original explicit stores."
+    ],
+    "dependencies": [
+      "_Z12GetTickCountv",
+      "_Z13Can_GetUIModev",
+      "_ZN12CCanNissanWc7SendID3EhPKt",
+      "_ZN4CCan12GetMediaInfoEv"
+    ]
+  },
+  {
+    "addr": "0x17d098",
+    "name": "CCanHondaWc::SendID3",
+    "symbols": [
+      "_ZN11CCanHondaWc7SendID3EhPKt"
+    ],
+    "source": "abi/id3_senders.cpp",
+    "return": "unsigned int",
+    "types": [
+      "void*",
+      "unsigned char",
+      "unsigned short const*"
+    ],
+    "output": "evidence/typed-id3-senders/17d098.c",
+    "output_sha256": "830989ff8f3f56f168e6fd662033cba45fa23b68d6ac78e3bbbb8ad9e832525e",
+    "assertions": "evidence/typed-id3-senders/batch.assertions",
+    "assertions_sha256": "d1fa830d7b0eb9b6b0f5108e732b7e0479d24e0531893f259a2214d98ccceca2",
+    "json_evidence": "evidence/typed-id3-senders/batch.json",
+    "json_evidence_sha256": "5d2cbfb897d2a12d07eeeb3e8ee61bab6113428f76072fb55ce3db95b002f0e9",
+    "evidence": "evidence/id3-senders.asm",
+    "assembly_corrections": [
+      "Recreate contiguous scratch storage using original offsets; initialize unused padding so partial-word updates do not read indeterminate bits. Payload bytes follow the original explicit stores."
+    ],
+    "dependencies": [
+      "_Z13UnicodeToUtf8PcS_h",
+      "_Z8ucsncpyhPcPKtj",
+      "_ZNK4CCan13GetCanSubTypeEv"
+    ]
+  },
+  {
+    "addr": "0x17d1b4",
+    "name": "CCanHondaWc::SendID3Info",
+    "symbols": [
+      "_ZN11CCanHondaWc11SendID3InfoEv"
+    ],
+    "source": "abi/id3_senders.cpp",
+    "return": "unsigned int",
+    "types": [
+      "void*"
+    ],
+    "output": "evidence/typed-id3-senders/17d1b4.c",
+    "output_sha256": "60301f66007da8f739c39026f47a7d230620ee74a48868d487b05b38e684cdae",
+    "assertions": "evidence/typed-id3-senders/batch.assertions",
+    "assertions_sha256": "d1fa830d7b0eb9b6b0f5108e732b7e0479d24e0531893f259a2214d98ccceca2",
+    "json_evidence": "evidence/typed-id3-senders/batch.json",
+    "json_evidence_sha256": "5d2cbfb897d2a12d07eeeb3e8ee61bab6113428f76072fb55ce3db95b002f0e9",
+    "evidence": "evidence/id3-senders.asm",
+    "assembly_corrections": [
+      "Restore AEABI unsigned remainder returned in R1 and consumed by v4; divisor is 3.",
+      "Resolve split metadata buffer pointers using original frame size 0x1d0 and branch-specific SP offsets.",
+      "17d1f4..17d1fe initializes only 25 bytes, while calls at 17d20c/17d220/17d234/17d248 send 32. Original payload bytes 25..27 are indeterminate; this source defines them as zero. Bytes 28..31 alias the guard at SP+1cc and are preserved. See id3-senders-domain.json.",
+      "Recreate contiguous scratch storage using original offsets; initialize unused padding so partial-word updates do not read indeterminate bits. Payload bytes follow the original explicit stores."
+    ],
+    "dependencies": [
+      "_Z12GetTickCountv",
+      "_Z13Can_GetUIModev",
+      "_Z5Sleepi",
+      "_ZN11CCanHondaWc7SendID3EhPKt",
+      "_ZN4CCan12GetMediaInfoEv"
+    ]
+  },
+  {
+    "addr": "0x17eaf8",
+    "name": "CCanFordWc::SendID3",
+    "symbols": [
+      "_ZN10CCanFordWc7SendID3EhPKt"
+    ],
+    "source": "abi/id3_senders.cpp",
+    "return": "unsigned int",
+    "types": [
+      "void*",
+      "unsigned char",
+      "unsigned short const*"
+    ],
+    "output": "evidence/typed-id3-senders/17eaf8.c",
+    "output_sha256": "4df203131ec628e97d002ac63f821adea0a0fcce8d0db0e08448288633443828",
+    "assertions": "evidence/typed-id3-senders/batch.assertions",
+    "assertions_sha256": "d1fa830d7b0eb9b6b0f5108e732b7e0479d24e0531893f259a2214d98ccceca2",
+    "json_evidence": "evidence/typed-id3-senders/batch.json",
+    "json_evidence_sha256": "5d2cbfb897d2a12d07eeeb3e8ee61bab6113428f76072fb55ce3db95b002f0e9",
+    "evidence": "evidence/id3-senders.asm",
+    "assembly_corrections": [
+      "Recreate contiguous scratch storage using original offsets; initialize unused padding so partial-word updates do not read indeterminate bits. Payload bytes follow the original explicit stores."
+    ],
+    "dependencies": [
+      "_Z8ucsncpyhPcPKtj"
+    ]
+  },
+  {
+    "addr": "0x17eb6c",
+    "name": "CCanFordWc::SendID3Info",
+    "symbols": [
+      "_ZN10CCanFordWc11SendID3InfoEv"
+    ],
+    "source": "abi/id3_senders.cpp",
+    "return": "unsigned int",
+    "types": [
+      "void*"
+    ],
+    "output": "evidence/typed-id3-senders/17eb6c.c",
+    "output_sha256": "7f4df59b35c1a8f5cd1b63cd8bf6dd365d867a550ba9be744363f1e6ddb40521",
+    "assertions": "evidence/typed-id3-senders/batch.assertions",
+    "assertions_sha256": "d1fa830d7b0eb9b6b0f5108e732b7e0479d24e0531893f259a2214d98ccceca2",
+    "json_evidence": "evidence/typed-id3-senders/batch.json",
+    "json_evidence_sha256": "5d2cbfb897d2a12d07eeeb3e8ee61bab6113428f76072fb55ce3db95b002f0e9",
+    "evidence": "evidence/id3-senders.asm",
+    "assembly_corrections": [
+      "Restore AEABI unsigned remainder returned in R1 and consumed by v2; divisor is 3.",
+      "Recreate contiguous scratch storage using original offsets; initialize unused padding so partial-word updates do not read indeterminate bits. Payload bytes follow the original explicit stores."
+    ],
+    "dependencies": [
+      "_Z12GetTickCountv",
+      "_Z13Can_GetUIModev",
+      "_ZN10CCanFordWc7SendID3EhPKt",
+      "_ZN4CCan12GetMediaInfoEv"
+    ]
+  },
+  {
+    "addr": "0x184994",
+    "name": "CCanBenzWc::SendID3",
+    "symbols": [
+      "_ZN10CCanBenzWc7SendID3EhPKt"
+    ],
+    "source": "abi/id3_senders.cpp",
+    "return": "unsigned int",
+    "types": [
+      "void*",
+      "unsigned char",
+      "unsigned short const*"
+    ],
+    "output": "evidence/typed-id3-senders/184994.c",
+    "output_sha256": "c12611147185f06f9b722c86bcd6324cce56c5fc235438ba4d8f50fd5b6edcb4",
+    "assertions": "evidence/typed-id3-senders/batch.assertions",
+    "assertions_sha256": "d1fa830d7b0eb9b6b0f5108e732b7e0479d24e0531893f259a2214d98ccceca2",
+    "json_evidence": "evidence/typed-id3-senders/batch.json",
+    "json_evidence_sha256": "5d2cbfb897d2a12d07eeeb3e8ee61bab6113428f76072fb55ce3db95b002f0e9",
+    "evidence": "evidence/id3-senders.asm",
+    "assembly_corrections": [
+      "Recreate contiguous scratch storage using original offsets; initialize unused padding so partial-word updates do not read indeterminate bits. Payload bytes follow the original explicit stores."
+    ],
+    "dependencies": [
+      "_Z13UnicodeToUtf8PcS_h"
+    ]
+  },
+  {
+    "addr": "0x184a1c",
+    "name": "CCanBenzWc::SendID3Info",
+    "symbols": [
+      "_ZN10CCanBenzWc11SendID3InfoEv"
+    ],
+    "source": "abi/id3_senders.cpp",
+    "return": "unsigned int",
+    "types": [
+      "void*"
+    ],
+    "output": "evidence/typed-id3-senders/184a1c.c",
+    "output_sha256": "41d77d6790b42d90f4be757d7e48d8b5dc104d28eb7715a99d97b08fb6dcd859",
+    "assertions": "evidence/typed-id3-senders/batch.assertions",
+    "assertions_sha256": "d1fa830d7b0eb9b6b0f5108e732b7e0479d24e0531893f259a2214d98ccceca2",
+    "json_evidence": "evidence/typed-id3-senders/batch.json",
+    "json_evidence_sha256": "5d2cbfb897d2a12d07eeeb3e8ee61bab6113428f76072fb55ce3db95b002f0e9",
+    "evidence": "evidence/id3-senders.asm",
+    "assembly_corrections": [
+      "Restore AEABI unsigned remainder returned in R1 and consumed by v2; divisor is 3.",
+      "Recreate contiguous scratch storage using original offsets; initialize unused padding so partial-word updates do not read indeterminate bits. Payload bytes follow the original explicit stores."
+    ],
+    "dependencies": [
+      "_Z12GetTickCountv",
+      "_Z13Can_GetUIModev",
+      "_ZN10CCanBenzWc7SendID3EhPKt",
+      "_ZN4CCan12GetMediaInfoEv"
+    ]
+  },
+  {
+    "addr": "0x186e54",
+    "name": "CCanHondaOldSysWc::SendID3",
+    "symbols": [
+      "_ZN17CCanHondaOldSysWc7SendID3EhPKt"
+    ],
+    "source": "abi/id3_senders.cpp",
+    "return": "unsigned int",
+    "types": [
+      "void*",
+      "unsigned char",
+      "unsigned short const*"
+    ],
+    "output": "evidence/typed-id3-senders/186e54.c",
+    "output_sha256": "228b9c7bb7dd15b74b7a132d58564db5ada87b12cd61664a4866c28ec21808db",
+    "assertions": "evidence/typed-id3-senders/batch.assertions",
+    "assertions_sha256": "d1fa830d7b0eb9b6b0f5108e732b7e0479d24e0531893f259a2214d98ccceca2",
+    "json_evidence": "evidence/typed-id3-senders/batch.json",
+    "json_evidence_sha256": "5d2cbfb897d2a12d07eeeb3e8ee61bab6113428f76072fb55ce3db95b002f0e9",
+    "evidence": "evidence/id3-senders.asm",
+    "assembly_corrections": [
+      "Recreate contiguous scratch storage using original offsets; initialize unused padding so partial-word updates do not read indeterminate bits. Payload bytes follow the original explicit stores."
+    ],
+    "dependencies": [
+      "_Z8ucsncpyhPcPKtj"
+    ]
+  },
+  {
+    "addr": "0x186ec8",
+    "name": "CCanHondaOldSysWc::SendID3Info",
+    "symbols": [
+      "_ZN17CCanHondaOldSysWc11SendID3InfoEv"
+    ],
+    "source": "abi/id3_senders.cpp",
+    "return": "unsigned int",
+    "types": [
+      "void*"
+    ],
+    "output": "evidence/typed-id3-senders/186ec8.c",
+    "output_sha256": "e4a530056966f568cff3e384ed5e0e1b328e381cd3a8d2779e9a5e2289dcbd0d",
+    "assertions": "evidence/typed-id3-senders/batch.assertions",
+    "assertions_sha256": "d1fa830d7b0eb9b6b0f5108e732b7e0479d24e0531893f259a2214d98ccceca2",
+    "json_evidence": "evidence/typed-id3-senders/batch.json",
+    "json_evidence_sha256": "5d2cbfb897d2a12d07eeeb3e8ee61bab6113428f76072fb55ce3db95b002f0e9",
+    "evidence": "evidence/id3-senders.asm",
+    "assembly_corrections": [
+      "Restore AEABI unsigned remainder returned in R1 and consumed by v2; divisor is 3.",
+      "Recreate contiguous scratch storage using original offsets; initialize unused padding so partial-word updates do not read indeterminate bits. Payload bytes follow the original explicit stores."
+    ],
+    "dependencies": [
+      "_Z12GetTickCountv",
+      "_Z13Can_GetUIModev",
+      "_ZN17CCanHondaOldSysWc7SendID3EhPKt",
+      "_ZN4CCan12GetMediaInfoEv"
+    ]
+  },
+  {
+    "addr": "0x187e60",
+    "name": "CCanCcH6Wc::SendID3",
+    "symbols": [
+      "_ZN10CCanCcH6Wc7SendID3EhPKt"
+    ],
+    "source": "abi/id3_senders.cpp",
+    "return": "unsigned int",
+    "types": [
+      "void*",
+      "unsigned char",
+      "unsigned short const*"
+    ],
+    "output": "evidence/typed-id3-senders/187e60.c",
+    "output_sha256": "ce3b49e79b996f9fcfd6d0e07d0ba50bfea489985e6a707b97630fbb7c9a2025",
+    "assertions": "evidence/typed-id3-senders/batch.assertions",
+    "assertions_sha256": "d1fa830d7b0eb9b6b0f5108e732b7e0479d24e0531893f259a2214d98ccceca2",
+    "json_evidence": "evidence/typed-id3-senders/batch.json",
+    "json_evidence_sha256": "5d2cbfb897d2a12d07eeeb3e8ee61bab6113428f76072fb55ce3db95b002f0e9",
+    "evidence": "evidence/id3-senders.asm",
+    "assembly_corrections": [
+      "Recreate contiguous scratch storage using original offsets; initialize unused padding so partial-word updates do not read indeterminate bits. Payload bytes follow the original explicit stores."
+    ],
+    "dependencies": [
+      "_Z13UnicodeToUtf8PcS_h"
+    ]
+  },
+  {
+    "addr": "0x187ee8",
+    "name": "CCanCcH6Wc::SendID3Info",
+    "symbols": [
+      "_ZN10CCanCcH6Wc11SendID3InfoEv"
+    ],
+    "source": "abi/id3_senders.cpp",
+    "return": "unsigned int",
+    "types": [
+      "void*"
+    ],
+    "output": "evidence/typed-id3-senders/187ee8.c",
+    "output_sha256": "48430a0548c710926953dbdf9608fb43b0b33758d3bea11588731015c24a2ca4",
+    "assertions": "evidence/typed-id3-senders/batch.assertions",
+    "assertions_sha256": "d1fa830d7b0eb9b6b0f5108e732b7e0479d24e0531893f259a2214d98ccceca2",
+    "json_evidence": "evidence/typed-id3-senders/batch.json",
+    "json_evidence_sha256": "5d2cbfb897d2a12d07eeeb3e8ee61bab6113428f76072fb55ce3db95b002f0e9",
+    "evidence": "evidence/id3-senders.asm",
+    "assembly_corrections": [
+      "Restore AEABI unsigned remainder returned in R1 and consumed by v2; divisor is 3.",
+      "Recreate contiguous scratch storage using original offsets; initialize unused padding so partial-word updates do not read indeterminate bits. Payload bytes follow the original explicit stores."
+    ],
+    "dependencies": [
+      "_Z12GetTickCountv",
+      "_Z13Can_GetUIModev",
+      "_ZN10CCanCcH6Wc7SendID3EhPKt",
+      "_ZN4CCan12GetMediaInfoEv"
+    ]
+  },
+  {
+    "addr": "0x18bee8",
+    "name": "CCanCheryWc::SendID3",
+    "symbols": [
+      "_ZN11CCanCheryWc7SendID3EhPKt"
+    ],
+    "source": "abi/id3_senders.cpp",
+    "return": "unsigned int",
+    "types": [
+      "void*",
+      "unsigned char",
+      "unsigned short const*"
+    ],
+    "output": "evidence/typed-id3-senders/18bee8.c",
+    "output_sha256": "fe1e8abbd1986c9d5b61d4da434dd30fde47d9177246ecb4c5421ba6073f9c51",
+    "assertions": "evidence/typed-id3-senders/batch.assertions",
+    "assertions_sha256": "d1fa830d7b0eb9b6b0f5108e732b7e0479d24e0531893f259a2214d98ccceca2",
+    "json_evidence": "evidence/typed-id3-senders/batch.json",
+    "json_evidence_sha256": "5d2cbfb897d2a12d07eeeb3e8ee61bab6113428f76072fb55ce3db95b002f0e9",
+    "evidence": "evidence/id3-senders.asm",
+    "assembly_corrections": [
+      "Recreate contiguous scratch storage using original offsets; initialize unused padding so partial-word updates do not read indeterminate bits. Payload bytes follow the original explicit stores."
+    ],
+    "dependencies": [
+      "_Z13UnicodeToUtf8PcS_h"
+    ]
+  },
+  {
+    "addr": "0x18bf6c",
+    "name": "CCanCheryWc::SendID3Info",
+    "symbols": [
+      "_ZN11CCanCheryWc11SendID3InfoEv"
+    ],
+    "source": "abi/id3_senders.cpp",
+    "return": "unsigned int",
+    "types": [
+      "void*"
+    ],
+    "output": "evidence/typed-id3-senders/18bf6c.c",
+    "output_sha256": "bd0300793ed744ef43dfaf719a87ac2a6c5dddf3080f8423b556f15574f5b115",
+    "assertions": "evidence/typed-id3-senders/batch.assertions",
+    "assertions_sha256": "d1fa830d7b0eb9b6b0f5108e732b7e0479d24e0531893f259a2214d98ccceca2",
+    "json_evidence": "evidence/typed-id3-senders/batch.json",
+    "json_evidence_sha256": "5d2cbfb897d2a12d07eeeb3e8ee61bab6113428f76072fb55ce3db95b002f0e9",
+    "evidence": "evidence/id3-senders.asm",
+    "assembly_corrections": [
+      "Restore AEABI unsigned remainder returned in R1 and consumed by v2; divisor is 3.",
+      "Recreate contiguous scratch storage using original offsets; initialize unused padding so partial-word updates do not read indeterminate bits. Payload bytes follow the original explicit stores."
+    ],
+    "dependencies": [
+      "_Z12GetTickCountv",
+      "_Z13Can_GetUIModev",
+      "_ZN11CCanCheryWc7SendID3EhPKt",
+      "_ZN4CCan12GetMediaInfoEv",
+      "_ZNK4CCan13GetCanSubTypeEv"
+    ]
+  },
+  {
+    "addr": "0x18cd48",
+    "name": "CCanBaoJunWc::SendID3",
+    "symbols": [
+      "_ZN12CCanBaoJunWc7SendID3EhPKt"
+    ],
+    "source": "abi/id3_senders.cpp",
+    "return": "unsigned int",
+    "types": [
+      "void*",
+      "unsigned char",
+      "unsigned short const*"
+    ],
+    "output": "evidence/typed-id3-senders/18cd48.c",
+    "output_sha256": "38dd8fee2c43da1e3626fcc56984ea23d0229ad74884b58ae301ff18162996cc",
+    "assertions": "evidence/typed-id3-senders/batch.assertions",
+    "assertions_sha256": "d1fa830d7b0eb9b6b0f5108e732b7e0479d24e0531893f259a2214d98ccceca2",
+    "json_evidence": "evidence/typed-id3-senders/batch.json",
+    "json_evidence_sha256": "5d2cbfb897d2a12d07eeeb3e8ee61bab6113428f76072fb55ce3db95b002f0e9",
+    "evidence": "evidence/id3-senders.asm",
+    "assembly_corrections": [
+      "Recreate contiguous scratch storage using original offsets; initialize unused padding so partial-word updates do not read indeterminate bits. Payload bytes follow the original explicit stores."
+    ],
+    "dependencies": [
+      "_Z13UnicodeToUtf8PcS_h"
+    ]
+  },
+  {
+    "addr": "0x18cdd0",
+    "name": "CCanBaoJunWc::SendID3Info",
+    "symbols": [
+      "_ZN12CCanBaoJunWc11SendID3InfoEv"
+    ],
+    "source": "abi/id3_senders.cpp",
+    "return": "unsigned int",
+    "types": [
+      "void*"
+    ],
+    "output": "evidence/typed-id3-senders/18cdd0.c",
+    "output_sha256": "0bf02806ab0808ea4e4d740df46cf42d686681ebd81ce85dc531a0cbf50cf3a8",
+    "assertions": "evidence/typed-id3-senders/batch.assertions",
+    "assertions_sha256": "d1fa830d7b0eb9b6b0f5108e732b7e0479d24e0531893f259a2214d98ccceca2",
+    "json_evidence": "evidence/typed-id3-senders/batch.json",
+    "json_evidence_sha256": "5d2cbfb897d2a12d07eeeb3e8ee61bab6113428f76072fb55ce3db95b002f0e9",
+    "evidence": "evidence/id3-senders.asm",
+    "assembly_corrections": [
+      "Restore AEABI unsigned remainder returned in R1 and consumed by v2; divisor is 3.",
+      "Recreate contiguous scratch storage using original offsets; initialize unused padding so partial-word updates do not read indeterminate bits. Payload bytes follow the original explicit stores."
+    ],
+    "dependencies": [
+      "_Z12GetTickCountv",
+      "_Z13Can_GetUIModev",
+      "_ZN12CCanBaoJunWc7SendID3EhPKt",
+      "_ZN4CCan12GetMediaInfoEv"
+    ]
+  },
+  {
+    "addr": "0x1907c0",
+    "name": "CCanFordMondeo2013Wc::SendID3",
+    "symbols": [
+      "_ZN20CCanFordMondeo2013Wc7SendID3EhPKt"
+    ],
+    "source": "abi/id3_senders.cpp",
+    "return": "unsigned int",
+    "types": [
+      "void*",
+      "unsigned char",
+      "unsigned short const*"
+    ],
+    "output": "evidence/typed-id3-senders/1907c0.c",
+    "output_sha256": "076c1e38b7f48ecd0eef6d67367f788c67f43c2d6a8e715bcb2a4b4a6dd53442",
+    "assertions": "evidence/typed-id3-senders/batch.assertions",
+    "assertions_sha256": "d1fa830d7b0eb9b6b0f5108e732b7e0479d24e0531893f259a2214d98ccceca2",
+    "json_evidence": "evidence/typed-id3-senders/batch.json",
+    "json_evidence_sha256": "5d2cbfb897d2a12d07eeeb3e8ee61bab6113428f76072fb55ce3db95b002f0e9",
+    "evidence": "evidence/id3-senders.asm",
+    "assembly_corrections": [
+      "Recreate contiguous scratch storage using original offsets; initialize unused padding so partial-word updates do not read indeterminate bits. Payload bytes follow the original explicit stores."
+    ],
+    "dependencies": [
+      "_Z8ucsncpyhPcPKtj"
+    ]
+  },
+  {
+    "addr": "0x190834",
+    "name": "CCanFordMondeo2013Wc::SendID3Info",
+    "symbols": [
+      "_ZN20CCanFordMondeo2013Wc11SendID3InfoEv"
+    ],
+    "source": "abi/id3_senders.cpp",
+    "return": "unsigned int",
+    "types": [
+      "void*"
+    ],
+    "output": "evidence/typed-id3-senders/190834.c",
+    "output_sha256": "0e25024b4d344f2a41a58c342bf0966a631e203600eb5876ba7b93661055d6c1",
+    "assertions": "evidence/typed-id3-senders/batch.assertions",
+    "assertions_sha256": "d1fa830d7b0eb9b6b0f5108e732b7e0479d24e0531893f259a2214d98ccceca2",
+    "json_evidence": "evidence/typed-id3-senders/batch.json",
+    "json_evidence_sha256": "5d2cbfb897d2a12d07eeeb3e8ee61bab6113428f76072fb55ce3db95b002f0e9",
+    "evidence": "evidence/id3-senders.asm",
+    "assembly_corrections": [
+      "Restore AEABI unsigned remainder returned in R1 and consumed by v2; divisor is 3.",
+      "Recreate contiguous scratch storage using original offsets; initialize unused padding so partial-word updates do not read indeterminate bits. Payload bytes follow the original explicit stores."
+    ],
+    "dependencies": [
+      "_Z12GetTickCountv",
+      "_Z13Can_GetUIModev",
+      "_ZN20CCanFordMondeo2013Wc7SendID3EhPKt",
+      "_ZN4CCan12GetMediaInfoEv"
+    ]
+  },
+  {
+    "addr": "0x191ea0",
+    "name": "CCanBaicHsS6Wc::SendID3",
+    "symbols": [
+      "_ZN14CCanBaicHsS6Wc7SendID3EhPKt"
+    ],
+    "source": "abi/id3_senders.cpp",
+    "return": "unsigned int",
+    "types": [
+      "void*",
+      "unsigned char",
+      "unsigned short const*"
+    ],
+    "output": "evidence/typed-id3-senders/191ea0.c",
+    "output_sha256": "821aca249748c336471dedc0d686b9f99fa9b763df58af0f05715ee083bf67b0",
+    "assertions": "evidence/typed-id3-senders/batch.assertions",
+    "assertions_sha256": "d1fa830d7b0eb9b6b0f5108e732b7e0479d24e0531893f259a2214d98ccceca2",
+    "json_evidence": "evidence/typed-id3-senders/batch.json",
+    "json_evidence_sha256": "5d2cbfb897d2a12d07eeeb3e8ee61bab6113428f76072fb55ce3db95b002f0e9",
+    "evidence": "evidence/id3-senders.asm",
+    "assembly_corrections": [
+      "Recreate contiguous scratch storage using original offsets; initialize unused padding so partial-word updates do not read indeterminate bits. Payload bytes follow the original explicit stores."
+    ],
+    "dependencies": [
+      "_Z8ucsncpyhPcPKtj"
+    ]
+  },
+  {
+    "addr": "0x191f0c",
+    "name": "CCanBaicHsS6Wc::SendID3Info",
+    "symbols": [
+      "_ZN14CCanBaicHsS6Wc11SendID3InfoEv"
+    ],
+    "source": "abi/id3_senders.cpp",
+    "return": "unsigned int",
+    "types": [
+      "void*"
+    ],
+    "output": "evidence/typed-id3-senders/191f0c.c",
+    "output_sha256": "f62ffe044ae97285dd4e2603ac5cb4dc8eb92b051c459b486f8704ca5979fe4e",
+    "assertions": "evidence/typed-id3-senders/batch.assertions",
+    "assertions_sha256": "d1fa830d7b0eb9b6b0f5108e732b7e0479d24e0531893f259a2214d98ccceca2",
+    "json_evidence": "evidence/typed-id3-senders/batch.json",
+    "json_evidence_sha256": "5d2cbfb897d2a12d07eeeb3e8ee61bab6113428f76072fb55ce3db95b002f0e9",
+    "evidence": "evidence/id3-senders.asm",
+    "assembly_corrections": [
+      "Restore AEABI unsigned remainder returned in R1 and consumed by v2; divisor is 3.",
+      "Recreate contiguous scratch storage using original offsets; initialize unused padding so partial-word updates do not read indeterminate bits. Payload bytes follow the original explicit stores."
+    ],
+    "dependencies": [
+      "_Z12GetTickCountv",
+      "_Z13Can_GetUIModev",
+      "_ZN14CCanBaicHsS6Wc7SendID3EhPKt",
+      "_ZN4CCan12GetMediaInfoEv"
+    ]
+  },
+  {
+    "addr": "0x193a5c",
+    "name": "CCanNissanRzc::SendID3",
+    "symbols": [
+      "_ZN13CCanNissanRzc7SendID3EhPKt"
+    ],
+    "source": "abi/id3_senders.cpp",
+    "return": "unsigned int",
+    "types": [
+      "void*",
+      "unsigned char",
+      "unsigned short const*"
+    ],
+    "output": "evidence/typed-id3-senders/193a5c.c",
+    "output_sha256": "4e53119cb5050fe1f2af41799b8208fa3c39826110a1daa9bdf78682589c9cf9",
+    "assertions": "evidence/typed-id3-senders/batch.assertions",
+    "assertions_sha256": "d1fa830d7b0eb9b6b0f5108e732b7e0479d24e0531893f259a2214d98ccceca2",
+    "json_evidence": "evidence/typed-id3-senders/batch.json",
+    "json_evidence_sha256": "5d2cbfb897d2a12d07eeeb3e8ee61bab6113428f76072fb55ce3db95b002f0e9",
+    "evidence": "evidence/id3-senders.asm",
+    "assembly_corrections": [
+      "Recreate contiguous scratch storage using original offsets; initialize unused padding so partial-word updates do not read indeterminate bits. Payload bytes follow the original explicit stores."
+    ],
+    "dependencies": []
+  },
+  {
+    "addr": "0x193ad0",
+    "name": "CCanNissanRzc::SendID3Info",
+    "symbols": [
+      "_ZN13CCanNissanRzc11SendID3InfoEv"
+    ],
+    "source": "abi/id3_senders.cpp",
+    "return": "unsigned int",
+    "types": [
+      "void*"
+    ],
+    "output": "evidence/typed-id3-senders/193ad0.c",
+    "output_sha256": "8d3ba8d9fe27c22fafe8b3f24374fae5f589930492da573f96aae461eb7b6604",
+    "assertions": "evidence/typed-id3-senders/batch.assertions",
+    "assertions_sha256": "d1fa830d7b0eb9b6b0f5108e732b7e0479d24e0531893f259a2214d98ccceca2",
+    "json_evidence": "evidence/typed-id3-senders/batch.json",
+    "json_evidence_sha256": "5d2cbfb897d2a12d07eeeb3e8ee61bab6113428f76072fb55ce3db95b002f0e9",
+    "evidence": "evidence/id3-senders.asm",
+    "assembly_corrections": [
+      "Restore AEABI unsigned remainder returned in R1 and consumed by v2; divisor is 3.",
+      "Recreate contiguous scratch storage using original offsets; initialize unused padding so partial-word updates do not read indeterminate bits. Payload bytes follow the original explicit stores."
+    ],
+    "dependencies": [
+      "_Z12GetTickCountv",
+      "_Z13Can_GetUIModev",
+      "_ZN13CCanNissanRzc7SendID3EhPKt",
+      "_ZN4CCan12GetMediaInfoEv"
+    ]
+  },
+  {
+    "addr": "0x19c5e0",
+    "name": "CCanRenaultWc::SendID3",
+    "symbols": [
+      "_ZN13CCanRenaultWc7SendID3EhPKt"
+    ],
+    "source": "abi/id3_senders.cpp",
+    "return": "unsigned int",
+    "types": [
+      "void*",
+      "unsigned char",
+      "unsigned short const*"
+    ],
+    "output": "evidence/typed-id3-senders/19c5e0.c",
+    "output_sha256": "908d14f2d27c644d9ec029928f62473e50d97c84e5fff0e112f2ef6e61e2463f",
+    "assertions": "evidence/typed-id3-senders/batch.assertions",
+    "assertions_sha256": "d1fa830d7b0eb9b6b0f5108e732b7e0479d24e0531893f259a2214d98ccceca2",
+    "json_evidence": "evidence/typed-id3-senders/batch.json",
+    "json_evidence_sha256": "5d2cbfb897d2a12d07eeeb3e8ee61bab6113428f76072fb55ce3db95b002f0e9",
+    "evidence": "evidence/id3-senders.asm",
+    "assembly_corrections": [
+      "Recreate contiguous scratch storage using original offsets; initialize unused padding so partial-word updates do not read indeterminate bits. Payload bytes follow the original explicit stores."
+    ],
+    "dependencies": [
+      "_Z8ucsncpyhPcPKtj"
+    ]
+  },
+  {
+    "addr": "0x19c638",
+    "name": "CCanRenaultWc::SendID3Info",
+    "symbols": [
+      "_ZN13CCanRenaultWc11SendID3InfoEv"
+    ],
+    "source": "abi/id3_senders.cpp",
+    "return": "unsigned int",
+    "types": [
+      "void*"
+    ],
+    "output": "evidence/typed-id3-senders/19c638.c",
+    "output_sha256": "ee2fbfa678e14149dd3e94143cd2baa1ac3dfdf3f8b78b8399b1648b1ad403dc",
+    "assertions": "evidence/typed-id3-senders/batch.assertions",
+    "assertions_sha256": "d1fa830d7b0eb9b6b0f5108e732b7e0479d24e0531893f259a2214d98ccceca2",
+    "json_evidence": "evidence/typed-id3-senders/batch.json",
+    "json_evidence_sha256": "5d2cbfb897d2a12d07eeeb3e8ee61bab6113428f76072fb55ce3db95b002f0e9",
+    "evidence": "evidence/id3-senders.asm",
+    "assembly_corrections": [
+      "Restore AEABI unsigned remainder returned in R1 and consumed by v2; divisor is 3.",
+      "Recreate contiguous scratch storage using original offsets; initialize unused padding so partial-word updates do not read indeterminate bits. Payload bytes follow the original explicit stores."
+    ],
+    "dependencies": [
+      "_Z12GetTickCountv",
+      "_Z13Can_GetUIModev",
+      "_ZN13CCanRenaultWc7SendID3EhPKt",
+      "_ZN4CCan12GetMediaInfoEv"
+    ]
+  },
+  {
+    "addr": "0x1a5cb0",
+    "name": "CCanFordMondeoXfy::SendID3Info",
+    "symbols": [
+      "_ZN17CCanFordMondeoXfy11SendID3InfoEv"
+    ],
+    "source": "abi/id3_senders.cpp",
+    "return": "unsigned int",
+    "types": [
+      "void*"
+    ],
+    "output": "evidence/typed-id3-senders/1a5cb0.c",
+    "output_sha256": "cd507f34e8bbcb3c3f1c3a6ebb95cf6e88b031de50a94d8b98518067e1182a8f",
+    "assertions": "evidence/typed-id3-senders/batch.assertions",
+    "assertions_sha256": "d1fa830d7b0eb9b6b0f5108e732b7e0479d24e0531893f259a2214d98ccceca2",
+    "json_evidence": "evidence/typed-id3-senders/batch.json",
+    "json_evidence_sha256": "5d2cbfb897d2a12d07eeeb3e8ee61bab6113428f76072fb55ce3db95b002f0e9",
+    "evidence": "evidence/id3-senders.asm",
+    "assembly_corrections": [
+      "Recreate contiguous scratch storage using original offsets; initialize unused padding so partial-word updates do not read indeterminate bits. Payload bytes follow the original explicit stores.",
+      "Use int8_t for recovered signed-byte arithmetic/branches (LDRSB/SXTB); byte stores retain the same low eight bits."
+    ],
+    "dependencies": [
+      "_Z12GetTickCountv",
+      "_Z13Can_GetUIModev",
+      "_Z6ucslenPKt",
+      "_Z8ucsncpyhPcPKtj",
+      "_ZN4CCan12GetMediaInfoEv"
+    ]
+  },
+  {
+    "addr": "0x1a6ff0",
+    "name": "CCanRenaulKoleosXfy::SendID3",
+    "symbols": [
+      "_ZN19CCanRenaulKoleosXfy7SendID3EhPKt"
+    ],
+    "source": "abi/id3_senders.cpp",
+    "return": "unsigned int",
+    "types": [
+      "void*",
+      "unsigned char",
+      "unsigned short const*"
+    ],
+    "output": "evidence/typed-id3-senders/1a6ff0.c",
+    "output_sha256": "8c5fbe19057a3226853b7cbdc96e640fda669b315ec233d17a33512357970ab5",
+    "assertions": "evidence/typed-id3-senders/batch.assertions",
+    "assertions_sha256": "d1fa830d7b0eb9b6b0f5108e732b7e0479d24e0531893f259a2214d98ccceca2",
+    "json_evidence": "evidence/typed-id3-senders/batch.json",
+    "json_evidence_sha256": "5d2cbfb897d2a12d07eeeb3e8ee61bab6113428f76072fb55ce3db95b002f0e9",
+    "evidence": "evidence/id3-senders.asm",
+    "assembly_corrections": [
+      "Recreate contiguous scratch storage using original offsets; initialize unused padding so partial-word updates do not read indeterminate bits. Payload bytes follow the original explicit stores."
+    ],
+    "dependencies": [
+      "_Z6ucslenPKt",
+      "_Z8ucsncpyhPcPKtj"
+    ]
+  },
+  {
+    "addr": "0x1a7088",
+    "name": "CCanRenaulKoleosXfy::SendID3Info",
+    "symbols": [
+      "_ZN19CCanRenaulKoleosXfy11SendID3InfoEv"
+    ],
+    "source": "abi/id3_senders.cpp",
+    "return": "unsigned int",
+    "types": [
+      "void*"
+    ],
+    "output": "evidence/typed-id3-senders/1a7088.c",
+    "output_sha256": "ea48ff9424605d5dac9ebe33e8c540e8a390e54f17af194aa4c745ada3dd9c6b",
+    "assertions": "evidence/typed-id3-senders/batch.assertions",
+    "assertions_sha256": "d1fa830d7b0eb9b6b0f5108e732b7e0479d24e0531893f259a2214d98ccceca2",
+    "json_evidence": "evidence/typed-id3-senders/batch.json",
+    "json_evidence_sha256": "5d2cbfb897d2a12d07eeeb3e8ee61bab6113428f76072fb55ce3db95b002f0e9",
+    "evidence": "evidence/id3-senders.asm",
+    "assembly_corrections": [
+      "Restore AEABI unsigned remainder returned in R1 and consumed by v4; divisor is 3.",
+      "Recreate contiguous scratch storage using original offsets; initialize unused padding so partial-word updates do not read indeterminate bits. Payload bytes follow the original explicit stores."
+    ],
+    "dependencies": [
+      "_Z12GetTickCountv",
+      "_Z13Can_GetBtInfoR9CanBTInfo",
+      "_Z13Can_GetUIModev",
+      "_ZN19CCanRenaulKoleosXfy7SendID3EhPKt",
+      "_ZN4CCan12GetMediaInfoEv"
+    ]
+  },
+  {
+    "addr": "0x1a9e50",
+    "name": "CCanChanACos1Wc::SendID3",
+    "symbols": [
+      "_ZN15CCanChanACos1Wc7SendID3EhPKt"
+    ],
+    "source": "abi/id3_senders.cpp",
+    "return": "unsigned int",
+    "types": [
+      "void*",
+      "unsigned char",
+      "unsigned short const*"
+    ],
+    "output": "evidence/typed-id3-senders/1a9e50.c",
+    "output_sha256": "7aebe9b8cf223d1afdcc61b61a02e887c6b3aeebd5ce2f8bdd10963b49673730",
+    "assertions": "evidence/typed-id3-senders/batch.assertions",
+    "assertions_sha256": "d1fa830d7b0eb9b6b0f5108e732b7e0479d24e0531893f259a2214d98ccceca2",
+    "json_evidence": "evidence/typed-id3-senders/batch.json",
+    "json_evidence_sha256": "5d2cbfb897d2a12d07eeeb3e8ee61bab6113428f76072fb55ce3db95b002f0e9",
+    "evidence": "evidence/id3-senders.asm",
+    "assembly_corrections": [
+      "Recreate contiguous scratch storage using original offsets; initialize unused padding so partial-word updates do not read indeterminate bits. Payload bytes follow the original explicit stores."
+    ],
+    "dependencies": [
+      "_Z8ucsncpyhPcPKtj"
+    ]
+  },
+  {
+    "addr": "0x1a9ec4",
+    "name": "CCanChanACos1Wc::SendID3Info",
+    "symbols": [
+      "_ZN15CCanChanACos1Wc11SendID3InfoEv"
+    ],
+    "source": "abi/id3_senders.cpp",
+    "return": "unsigned int",
+    "types": [
+      "void*"
+    ],
+    "output": "evidence/typed-id3-senders/1a9ec4.c",
+    "output_sha256": "ee2583b7727830c7fdaee867bb6236b0b2799572bf578161dadf3311b0070087",
+    "assertions": "evidence/typed-id3-senders/batch.assertions",
+    "assertions_sha256": "d1fa830d7b0eb9b6b0f5108e732b7e0479d24e0531893f259a2214d98ccceca2",
+    "json_evidence": "evidence/typed-id3-senders/batch.json",
+    "json_evidence_sha256": "5d2cbfb897d2a12d07eeeb3e8ee61bab6113428f76072fb55ce3db95b002f0e9",
+    "evidence": "evidence/id3-senders.asm",
+    "assembly_corrections": [
+      "Restore AEABI unsigned remainder returned in R1 and consumed by v2; divisor is 3.",
+      "Recreate contiguous scratch storage using original offsets; initialize unused padding so partial-word updates do not read indeterminate bits. Payload bytes follow the original explicit stores."
+    ],
+    "dependencies": [
+      "_Z12GetTickCountv",
+      "_Z13Can_GetUIModev",
+      "_ZN15CCanChanACos1Wc7SendID3EhPKt",
+      "_ZN4CCan12GetMediaInfoEv"
+    ]
+  },
+  {
+    "addr": "0x1af0c0",
+    "name": "CCanFiatAllWc::SendID3",
+    "symbols": [
+      "_ZN13CCanFiatAllWc7SendID3EhPKt"
+    ],
+    "source": "abi/id3_senders.cpp",
+    "return": "unsigned int",
+    "types": [
+      "void*",
+      "unsigned char",
+      "unsigned short const*"
+    ],
+    "output": "evidence/typed-id3-senders/1af0c0.c",
+    "output_sha256": "603cf926e81157b99a4d64d11ba1bab0f573475dd19917b0886519757204654e",
+    "assertions": "evidence/typed-id3-senders/batch.assertions",
+    "assertions_sha256": "d1fa830d7b0eb9b6b0f5108e732b7e0479d24e0531893f259a2214d98ccceca2",
+    "json_evidence": "evidence/typed-id3-senders/batch.json",
+    "json_evidence_sha256": "5d2cbfb897d2a12d07eeeb3e8ee61bab6113428f76072fb55ce3db95b002f0e9",
+    "evidence": "evidence/id3-senders.asm",
+    "assembly_corrections": [
+      "Recreate contiguous scratch storage using original offsets; initialize unused padding so partial-word updates do not read indeterminate bits. Payload bytes follow the original explicit stores."
+    ],
+    "dependencies": [
+      "_Z8ucsncpyhPcPKtj"
+    ]
+  },
+  {
+    "addr": "0x1af128",
+    "name": "CCanFiatAllWc::SendID3Info",
+    "symbols": [
+      "_ZN13CCanFiatAllWc11SendID3InfoEv"
+    ],
+    "source": "abi/id3_senders.cpp",
+    "return": "unsigned int",
+    "types": [
+      "void*"
+    ],
+    "output": "evidence/typed-id3-senders/1af128.c",
+    "output_sha256": "f70ee1940ac251f3b49381a4df30a483a5e9b637cda00f2d1a19f39f9ad87371",
+    "assertions": "evidence/typed-id3-senders/batch.assertions",
+    "assertions_sha256": "d1fa830d7b0eb9b6b0f5108e732b7e0479d24e0531893f259a2214d98ccceca2",
+    "json_evidence": "evidence/typed-id3-senders/batch.json",
+    "json_evidence_sha256": "5d2cbfb897d2a12d07eeeb3e8ee61bab6113428f76072fb55ce3db95b002f0e9",
+    "evidence": "evidence/id3-senders.asm",
+    "assembly_corrections": [
+      "Restore AEABI unsigned remainder returned in R1 and consumed by v2; divisor is 3.",
+      "Recreate contiguous scratch storage using original offsets; initialize unused padding so partial-word updates do not read indeterminate bits. Payload bytes follow the original explicit stores."
+    ],
+    "dependencies": [
+      "_Z12GetTickCountv",
+      "_Z13Can_GetUIModev",
+      "_ZN13CCanFiatAllWc7SendID3EhPKt",
+      "_ZN4CCan12GetMediaInfoEv"
+    ]
+  },
+  {
+    "addr": "0x1b2956",
+    "name": "CCanAccord_Bnr::SendID3Info",
+    "symbols": [
+      "_ZN14CCanAccord_Bnr11SendID3InfoEv"
+    ],
+    "source": "abi/id3_senders.cpp",
+    "return": "unsigned int",
+    "types": [
+      "void*"
+    ],
+    "output": "evidence/typed-id3-senders/1b2956.c",
+    "output_sha256": "f017324a8236ac850f541be1c1a082874a6b9f586e5b31a9e43374def1d38d7f",
+    "assertions": "evidence/typed-id3-senders/batch.assertions",
+    "assertions_sha256": "d1fa830d7b0eb9b6b0f5108e732b7e0479d24e0531893f259a2214d98ccceca2",
+    "json_evidence": "evidence/typed-id3-senders/batch.json",
+    "json_evidence_sha256": "5d2cbfb897d2a12d07eeeb3e8ee61bab6113428f76072fb55ce3db95b002f0e9",
+    "evidence": "evidence/id3-senders.asm",
+    "assembly_corrections": [
+      "Recreate contiguous scratch storage using original offsets; initialize unused padding so partial-word updates do not read indeterminate bits. Payload bytes follow the original explicit stores."
+    ],
+    "dependencies": [
+      "_Z12GetTickCountv",
+      "_Z13Can_GetUIModev",
+      "_Z7ucsncpyPtPKtj",
+      "_ZN14CCanAccord_Bnr9RadioCtrlEhh",
+      "_ZN4CCan12GetMediaInfoEv"
+    ]
+  },
+  {
+    "addr": "0x1b864c",
+    "name": "CCanSubuarXp::SendID3",
+    "symbols": [
+      "_ZN12CCanSubuarXp7SendID3EhPKt"
+    ],
+    "source": "abi/id3_senders.cpp",
+    "return": "unsigned int",
+    "types": [
+      "void*",
+      "unsigned char",
+      "unsigned short const*"
+    ],
+    "output": "evidence/typed-id3-senders/1b864c.c",
+    "output_sha256": "62e2c5f63100661d1e232054921ef0930613b980993f7361dfb762db8bd234a2",
+    "assertions": "evidence/typed-id3-senders/batch.assertions",
+    "assertions_sha256": "d1fa830d7b0eb9b6b0f5108e732b7e0479d24e0531893f259a2214d98ccceca2",
+    "json_evidence": "evidence/typed-id3-senders/batch.json",
+    "json_evidence_sha256": "5d2cbfb897d2a12d07eeeb3e8ee61bab6113428f76072fb55ce3db95b002f0e9",
+    "evidence": "evidence/id3-senders.asm",
+    "assembly_corrections": [
+      "Recreate contiguous scratch storage using original offsets; initialize unused padding so partial-word updates do not read indeterminate bits. Payload bytes follow the original explicit stores."
+    ],
+    "dependencies": [
+      "_Z6ucslenPKt"
+    ]
+  },
+  {
+    "addr": "0x1b86d0",
+    "name": "CCanSubuarXp::SendID3Info",
+    "symbols": [
+      "_ZN12CCanSubuarXp11SendID3InfoEv"
+    ],
+    "source": "abi/id3_senders.cpp",
+    "return": "unsigned int",
+    "types": [
+      "void*"
+    ],
+    "output": "evidence/typed-id3-senders/1b86d0.c",
+    "output_sha256": "ea60047b262575836ccb531d1be0b290390900d65ea5cf6908ebe16a4c99ff2f",
+    "assertions": "evidence/typed-id3-senders/batch.assertions",
+    "assertions_sha256": "d1fa830d7b0eb9b6b0f5108e732b7e0479d24e0531893f259a2214d98ccceca2",
+    "json_evidence": "evidence/typed-id3-senders/batch.json",
+    "json_evidence_sha256": "5d2cbfb897d2a12d07eeeb3e8ee61bab6113428f76072fb55ce3db95b002f0e9",
+    "evidence": "evidence/id3-senders.asm",
+    "assembly_corrections": [
+      "Restore AEABI unsigned remainder returned in R1 and consumed by v2; divisor is 3.",
+      "Recreate contiguous scratch storage using original offsets; initialize unused padding so partial-word updates do not read indeterminate bits. Payload bytes follow the original explicit stores."
+    ],
+    "dependencies": [
+      "_Z12GetTickCountv",
+      "_Z13Can_GetUIModev",
+      "_ZN12CCanSubuarXp7SendID3EhPKt",
+      "_ZN4CCan12GetMediaInfoEv"
+    ]
+  },
+  {
+    "addr": "0x1ba458",
+    "name": "CCanHondaDARzc::SendID3",
+    "symbols": [
+      "_ZN14CCanHondaDARzc7SendID3EhPKt"
+    ],
+    "source": "abi/id3_senders.cpp",
+    "return": "unsigned int",
+    "types": [
+      "void*",
+      "unsigned char",
+      "unsigned short const*"
+    ],
+    "output": "evidence/typed-id3-senders/1ba458.c",
+    "output_sha256": "70c838e26cd3bfe23a6ffd6dbd46f6517defff1635a00fe059d7ac3a3d249caa",
+    "assertions": "evidence/typed-id3-senders/batch.assertions",
+    "assertions_sha256": "d1fa830d7b0eb9b6b0f5108e732b7e0479d24e0531893f259a2214d98ccceca2",
+    "json_evidence": "evidence/typed-id3-senders/batch.json",
+    "json_evidence_sha256": "5d2cbfb897d2a12d07eeeb3e8ee61bab6113428f76072fb55ce3db95b002f0e9",
+    "evidence": "evidence/id3-senders.asm",
+    "assembly_corrections": [
+      "Recreate contiguous scratch storage using original offsets; initialize unused padding so partial-word updates do not read indeterminate bits. Payload bytes follow the original explicit stores."
+    ],
+    "dependencies": [
+      "_Z13UnicodeToUtf8PcS_h",
+      "_Z6ucslenPKt",
+      "_ZNK4CCan13GetCanSubTypeEv"
+    ]
+  },
+  {
+    "addr": "0x1ba504",
+    "name": "CCanHondaDARzc::SendID3Info",
+    "symbols": [
+      "_ZN14CCanHondaDARzc11SendID3InfoEv"
+    ],
+    "source": "abi/id3_senders.cpp",
+    "return": "unsigned int",
+    "types": [
+      "void*"
+    ],
+    "output": "evidence/typed-id3-senders/1ba504.c",
+    "output_sha256": "b6c97a135a7b59bdadf95e4dd9145f9a8ccb5c549a3291f1f4e80231a7d9067d",
+    "assertions": "evidence/typed-id3-senders/batch.assertions",
+    "assertions_sha256": "d1fa830d7b0eb9b6b0f5108e732b7e0479d24e0531893f259a2214d98ccceca2",
+    "json_evidence": "evidence/typed-id3-senders/batch.json",
+    "json_evidence_sha256": "5d2cbfb897d2a12d07eeeb3e8ee61bab6113428f76072fb55ce3db95b002f0e9",
+    "evidence": "evidence/id3-senders.asm",
+    "assembly_corrections": [
+      "Restore AEABI unsigned remainder returned in R1 and consumed by v2; divisor is 3.",
+      "Recreate contiguous scratch storage using original offsets; initialize unused padding so partial-word updates do not read indeterminate bits. Payload bytes follow the original explicit stores."
+    ],
+    "dependencies": [
+      "_Z12GetTickCountv",
+      "_Z13Can_GetUIModev",
+      "_ZN14CCanHondaDARzc7SendID3EhPKt",
+      "_ZN4CCan12GetMediaInfoEv"
+    ]
+  },
+  {
+    "addr": "0x1c2010",
+    "name": "CCanMitSubishiOutLanderWc::SendID3",
+    "symbols": [
+      "_ZN25CCanMitSubishiOutLanderWc7SendID3EhPKt"
+    ],
+    "source": "abi/id3_senders.cpp",
+    "return": "unsigned int",
+    "types": [
+      "void*",
+      "unsigned char",
+      "unsigned short const*"
+    ],
+    "output": "evidence/typed-id3-senders/1c2010.c",
+    "output_sha256": "0ebd30cb73e0074e2ac9d24736b40549a0f407f0b267dae3919dccd9482ca0fc",
+    "assertions": "evidence/typed-id3-senders/batch.assertions",
+    "assertions_sha256": "d1fa830d7b0eb9b6b0f5108e732b7e0479d24e0531893f259a2214d98ccceca2",
+    "json_evidence": "evidence/typed-id3-senders/batch.json",
+    "json_evidence_sha256": "5d2cbfb897d2a12d07eeeb3e8ee61bab6113428f76072fb55ce3db95b002f0e9",
+    "evidence": "evidence/id3-senders.asm",
+    "assembly_corrections": [
+      "Recreate contiguous scratch storage using original offsets; initialize unused padding so partial-word updates do not read indeterminate bits. Payload bytes follow the original explicit stores."
+    ],
+    "dependencies": [
+      "_Z8ucsncpyhPcPKtj"
+    ]
+  },
+  {
+    "addr": "0x1c2088",
+    "name": "CCanMitSubishiOutLanderWc::SendID3Info",
+    "symbols": [
+      "_ZN25CCanMitSubishiOutLanderWc11SendID3InfoEv"
+    ],
+    "source": "abi/id3_senders.cpp",
+    "return": "unsigned int",
+    "types": [
+      "void*"
+    ],
+    "output": "evidence/typed-id3-senders/1c2088.c",
+    "output_sha256": "2ecf44c946926045ff07ae9ba7641f0671a4af1e16ab0842f16485282d8f062d",
+    "assertions": "evidence/typed-id3-senders/batch.assertions",
+    "assertions_sha256": "d1fa830d7b0eb9b6b0f5108e732b7e0479d24e0531893f259a2214d98ccceca2",
+    "json_evidence": "evidence/typed-id3-senders/batch.json",
+    "json_evidence_sha256": "5d2cbfb897d2a12d07eeeb3e8ee61bab6113428f76072fb55ce3db95b002f0e9",
+    "evidence": "evidence/id3-senders.asm",
+    "assembly_corrections": [
+      "Restore AEABI unsigned remainder returned in R1 and consumed by v2; divisor is 3.",
+      "Recreate contiguous scratch storage using original offsets; initialize unused padding so partial-word updates do not read indeterminate bits. Payload bytes follow the original explicit stores."
+    ],
+    "dependencies": [
+      "_Z12GetTickCountv",
+      "_Z13Can_GetUIModev",
+      "_ZN25CCanMitSubishiOutLanderWc7SendID3EhPKt",
+      "_ZN4CCan12GetMediaInfoEv"
+    ]
+  },
+  {
+    "addr": "0x1c3050",
+    "name": "CCanRenaulKoleosBaogu::SendID3",
+    "symbols": [
+      "_ZN21CCanRenaulKoleosBaogu7SendID3EhPKt"
+    ],
+    "source": "abi/id3_senders.cpp",
+    "return": "unsigned int",
+    "types": [
+      "void*",
+      "unsigned char",
+      "unsigned short const*"
+    ],
+    "output": "evidence/typed-id3-senders/1c3050.c",
+    "output_sha256": "1e9659aacf9215f98d8876812fe83bc43ad400ca507e217582d0c63577a87ed0",
+    "assertions": "evidence/typed-id3-senders/batch.assertions",
+    "assertions_sha256": "d1fa830d7b0eb9b6b0f5108e732b7e0479d24e0531893f259a2214d98ccceca2",
+    "json_evidence": "evidence/typed-id3-senders/batch.json",
+    "json_evidence_sha256": "5d2cbfb897d2a12d07eeeb3e8ee61bab6113428f76072fb55ce3db95b002f0e9",
+    "evidence": "evidence/id3-senders.asm",
+    "assembly_corrections": [
+      "Recreate contiguous scratch storage using original offsets; initialize unused padding so partial-word updates do not read indeterminate bits. Payload bytes follow the original explicit stores."
+    ],
+    "dependencies": [
+      "_Z6ucslenPKt",
+      "_Z8ucsncpyhPcPKtj"
+    ]
+  },
+  {
+    "addr": "0x1c30e8",
+    "name": "CCanRenaulKoleosBaogu::SendID3Info",
+    "symbols": [
+      "_ZN21CCanRenaulKoleosBaogu11SendID3InfoEv"
+    ],
+    "source": "abi/id3_senders.cpp",
+    "return": "unsigned int",
+    "types": [
+      "void*"
+    ],
+    "output": "evidence/typed-id3-senders/1c30e8.c",
+    "output_sha256": "e4ebe29450caa1cae194be8df939fa32deaca26ee8cb18797129c99b35d6dea1",
+    "assertions": "evidence/typed-id3-senders/batch.assertions",
+    "assertions_sha256": "d1fa830d7b0eb9b6b0f5108e732b7e0479d24e0531893f259a2214d98ccceca2",
+    "json_evidence": "evidence/typed-id3-senders/batch.json",
+    "json_evidence_sha256": "5d2cbfb897d2a12d07eeeb3e8ee61bab6113428f76072fb55ce3db95b002f0e9",
+    "evidence": "evidence/id3-senders.asm",
+    "assembly_corrections": [
+      "Restore AEABI unsigned remainder returned in R1 and consumed by v4; divisor is 3.",
+      "Recreate contiguous scratch storage using original offsets; initialize unused padding so partial-word updates do not read indeterminate bits. Payload bytes follow the original explicit stores."
+    ],
+    "dependencies": [
+      "_Z12GetTickCountv",
+      "_Z13Can_GetBtInfoR9CanBTInfo",
+      "_Z13Can_GetUIModev",
+      "_ZN21CCanRenaulKoleosBaogu7SendID3EhPKt",
+      "_ZN4CCan12GetMediaInfoEv"
+    ]
+  },
+  {
+    "addr": "0x1c58fc",
+    "name": "CCanSubuarRzc::SendID3",
+    "symbols": [
+      "_ZN13CCanSubuarRzc7SendID3EhPKt"
+    ],
+    "source": "abi/id3_senders.cpp",
+    "return": "unsigned int",
+    "types": [
+      "void*",
+      "unsigned char",
+      "unsigned short const*"
+    ],
+    "output": "evidence/typed-id3-senders/1c58fc.c",
+    "output_sha256": "709a1367816beb0452a76037996091f81e24400201a65edf1190c330d10d7f8b",
+    "assertions": "evidence/typed-id3-senders/batch.assertions",
+    "assertions_sha256": "d1fa830d7b0eb9b6b0f5108e732b7e0479d24e0531893f259a2214d98ccceca2",
+    "json_evidence": "evidence/typed-id3-senders/batch.json",
+    "json_evidence_sha256": "5d2cbfb897d2a12d07eeeb3e8ee61bab6113428f76072fb55ce3db95b002f0e9",
+    "evidence": "evidence/id3-senders.asm",
+    "assembly_corrections": [
+      "Recreate contiguous scratch storage using original offsets; initialize unused padding so partial-word updates do not read indeterminate bits. Payload bytes follow the original explicit stores."
+    ],
+    "dependencies": [
+      "_Z6ucslenPKt"
+    ]
+  },
+  {
+    "addr": "0x1c5984",
+    "name": "CCanSubuarRzc::SendID3Info",
+    "symbols": [
+      "_ZN13CCanSubuarRzc11SendID3InfoEv"
+    ],
+    "source": "abi/id3_senders.cpp",
+    "return": "unsigned int",
+    "types": [
+      "void*"
+    ],
+    "output": "evidence/typed-id3-senders/1c5984.c",
+    "output_sha256": "f0db0cbb900b854646ba51becb09a61ae7acc9359de278e696a0586698d0cf89",
+    "assertions": "evidence/typed-id3-senders/batch.assertions",
+    "assertions_sha256": "d1fa830d7b0eb9b6b0f5108e732b7e0479d24e0531893f259a2214d98ccceca2",
+    "json_evidence": "evidence/typed-id3-senders/batch.json",
+    "json_evidence_sha256": "5d2cbfb897d2a12d07eeeb3e8ee61bab6113428f76072fb55ce3db95b002f0e9",
+    "evidence": "evidence/id3-senders.asm",
+    "assembly_corrections": [
+      "Restore AEABI unsigned remainder returned in R1 and consumed by v2; divisor is 3.",
+      "Recreate contiguous scratch storage using original offsets; initialize unused padding so partial-word updates do not read indeterminate bits. Payload bytes follow the original explicit stores."
+    ],
+    "dependencies": [
+      "_Z12GetTickCountv",
+      "_Z13Can_GetUIModev",
+      "_ZN13CCanSubuarRzc7SendID3EhPKt",
+      "_ZN4CCan12GetMediaInfoEv"
+    ]
+  },
+  {
+    "addr": "0x1c8354",
+    "name": "CCanChryslerCnbt::SendID3",
+    "symbols": [
+      "_ZN16CCanChryslerCnbt7SendID3EhPKt"
+    ],
+    "source": "abi/id3_senders.cpp",
+    "return": "unsigned int",
+    "types": [
+      "void*",
+      "unsigned char",
+      "unsigned short const*"
+    ],
+    "output": "evidence/typed-id3-senders/1c8354.c",
+    "output_sha256": "3591b6290169386be6f258ce7b5817e25741f03e51930e770fa5348b20f0785b",
+    "assertions": "evidence/typed-id3-senders/batch.assertions",
+    "assertions_sha256": "d1fa830d7b0eb9b6b0f5108e732b7e0479d24e0531893f259a2214d98ccceca2",
+    "json_evidence": "evidence/typed-id3-senders/batch.json",
+    "json_evidence_sha256": "5d2cbfb897d2a12d07eeeb3e8ee61bab6113428f76072fb55ce3db95b002f0e9",
+    "evidence": "evidence/id3-senders.asm",
+    "assembly_corrections": [
+      "Recreate contiguous scratch storage using original offsets; initialize unused padding so partial-word updates do not read indeterminate bits. Payload bytes follow the original explicit stores."
+    ],
+    "dependencies": [
+      "_Z13UnicodeToUtf8PcS_h",
+      "_Z6ucslenPKt"
+    ]
+  },
+  {
+    "addr": "0x1c83e0",
+    "name": "CCanChryslerCnbt::SendID3Info",
+    "symbols": [
+      "_ZN16CCanChryslerCnbt11SendID3InfoEv"
+    ],
+    "source": "abi/id3_senders.cpp",
+    "return": "unsigned int",
+    "types": [
+      "void*"
+    ],
+    "output": "evidence/typed-id3-senders/1c83e0.c",
+    "output_sha256": "8dacb30b1433c9ab83c1d0d80da9f4cae2ab343f143a2f664ea76a04e5081cb3",
+    "assertions": "evidence/typed-id3-senders/batch.assertions",
+    "assertions_sha256": "d1fa830d7b0eb9b6b0f5108e732b7e0479d24e0531893f259a2214d98ccceca2",
+    "json_evidence": "evidence/typed-id3-senders/batch.json",
+    "json_evidence_sha256": "5d2cbfb897d2a12d07eeeb3e8ee61bab6113428f76072fb55ce3db95b002f0e9",
+    "evidence": "evidence/id3-senders.asm",
+    "assembly_corrections": [
+      "Restore AEABI unsigned remainder returned in R1 and consumed by v2; divisor is 3.",
+      "Recreate contiguous scratch storage using original offsets; initialize unused padding so partial-word updates do not read indeterminate bits. Payload bytes follow the original explicit stores."
+    ],
+    "dependencies": [
+      "_Z12GetTickCountv",
+      "_Z13Can_GetUIModev",
+      "_ZN16CCanChryslerCnbt7SendID3EhPKt",
+      "_ZN4CCan12GetMediaInfoEv"
+    ]
+  },
+  {
+    "addr": "0x1e0050",
+    "name": "CCanFordRp3Xp::SendID3",
+    "symbols": [
+      "_ZN13CCanFordRp3Xp7SendID3EhPKt"
+    ],
+    "source": "abi/id3_senders.cpp",
+    "return": "unsigned int",
+    "types": [
+      "void*",
+      "unsigned char",
+      "unsigned short const*"
+    ],
+    "output": "evidence/typed-id3-senders/1e0050.c",
+    "output_sha256": "9b5d9b1a850f2f868e3d80e2f952e661967d6d3dc6f2618a68e5937f2dd5cacb",
+    "assertions": "evidence/typed-id3-senders/batch.assertions",
+    "assertions_sha256": "d1fa830d7b0eb9b6b0f5108e732b7e0479d24e0531893f259a2214d98ccceca2",
+    "json_evidence": "evidence/typed-id3-senders/batch.json",
+    "json_evidence_sha256": "5d2cbfb897d2a12d07eeeb3e8ee61bab6113428f76072fb55ce3db95b002f0e9",
+    "evidence": "evidence/id3-senders.asm",
+    "assembly_corrections": [
+      "Recreate contiguous scratch storage using original offsets; initialize unused padding so partial-word updates do not read indeterminate bits. Payload bytes follow the original explicit stores."
+    ],
+    "dependencies": []
+  },
+  {
+    "addr": "0x1e00c0",
+    "name": "CCanFordRp3Xp::SendID3Info",
+    "symbols": [
+      "_ZN13CCanFordRp3Xp11SendID3InfoEv"
+    ],
+    "source": "abi/id3_senders.cpp",
+    "return": "unsigned int",
+    "types": [
+      "void*"
+    ],
+    "output": "evidence/typed-id3-senders/1e00c0.c",
+    "output_sha256": "4b6908f17502276300f2ee0c5e6f4152fae2116ad8a690d6203285f121b01b57",
+    "assertions": "evidence/typed-id3-senders/batch.assertions",
+    "assertions_sha256": "d1fa830d7b0eb9b6b0f5108e732b7e0479d24e0531893f259a2214d98ccceca2",
+    "json_evidence": "evidence/typed-id3-senders/batch.json",
+    "json_evidence_sha256": "5d2cbfb897d2a12d07eeeb3e8ee61bab6113428f76072fb55ce3db95b002f0e9",
+    "evidence": "evidence/id3-senders.asm",
+    "assembly_corrections": [
+      "Restore AEABI unsigned remainder returned in R1 and consumed by v2; divisor is 3.",
+      "Recreate contiguous scratch storage using original offsets; initialize unused padding so partial-word updates do not read indeterminate bits. Payload bytes follow the original explicit stores."
+    ],
+    "dependencies": [
+      "_Z12GetTickCountv",
+      "_Z13Can_GetUIModev",
+      "_ZN13CCanFordRp3Xp7SendID3EhPKt",
+      "_ZN4CCan12GetMediaInfoEv"
+    ]
+  },
+  {
+    "addr": "0x1e18d4",
+    "name": "CCanSubaruForesterXbs::SendID3",
+    "symbols": [
+      "_ZN21CCanSubaruForesterXbs7SendID3EhPKt"
+    ],
+    "source": "abi/id3_senders.cpp",
+    "return": "unsigned int",
+    "types": [
+      "void*",
+      "unsigned char",
+      "unsigned short const*"
+    ],
+    "output": "evidence/typed-id3-senders/1e18d4.c",
+    "output_sha256": "29d074b788658aa59558884ca8b321ed0da3893ad375bdf93c3c2b69a0b8d98a",
+    "assertions": "evidence/typed-id3-senders/batch.assertions",
+    "assertions_sha256": "d1fa830d7b0eb9b6b0f5108e732b7e0479d24e0531893f259a2214d98ccceca2",
+    "json_evidence": "evidence/typed-id3-senders/batch.json",
+    "json_evidence_sha256": "5d2cbfb897d2a12d07eeeb3e8ee61bab6113428f76072fb55ce3db95b002f0e9",
+    "evidence": "evidence/id3-senders.asm",
+    "assembly_corrections": [
+      "Recreate contiguous scratch storage using original offsets; initialize unused padding so partial-word updates do not read indeterminate bits. Payload bytes follow the original explicit stores."
+    ],
+    "dependencies": [
+      "_Z6ucslenPKt"
+    ]
+  },
+  {
+    "addr": "0x1e1968",
+    "name": "CCanSubaruForesterXbs::SendID3Info",
+    "symbols": [
+      "_ZN21CCanSubaruForesterXbs11SendID3InfoEv"
+    ],
+    "source": "abi/id3_senders.cpp",
+    "return": "unsigned int",
+    "types": [
+      "void*"
+    ],
+    "output": "evidence/typed-id3-senders/1e1968.c",
+    "output_sha256": "916830d82b1698e5f04c1297a5ae0d29cca86fede768340dd3c58b0c83163e52",
+    "assertions": "evidence/typed-id3-senders/batch.assertions",
+    "assertions_sha256": "d1fa830d7b0eb9b6b0f5108e732b7e0479d24e0531893f259a2214d98ccceca2",
+    "json_evidence": "evidence/typed-id3-senders/batch.json",
+    "json_evidence_sha256": "5d2cbfb897d2a12d07eeeb3e8ee61bab6113428f76072fb55ce3db95b002f0e9",
+    "evidence": "evidence/id3-senders.asm",
+    "assembly_corrections": [
+      "Restore AEABI unsigned remainder returned in R1 and consumed by v2; divisor is 3.",
+      "Recreate contiguous scratch storage using original offsets; initialize unused padding so partial-word updates do not read indeterminate bits. Payload bytes follow the original explicit stores."
+    ],
+    "dependencies": [
+      "_Z12GetTickCountv",
+      "_Z13Can_GetUIModev",
+      "_ZN21CCanSubaruForesterXbs7SendID3EhPKt",
+      "_ZN4CCan12GetMediaInfoEv"
+    ]
+  },
+  {
+    "addr": "0x1f2954",
+    "name": "CCanToyotaTs::SendID3",
+    "symbols": [
+      "_ZN12CCanToyotaTs7SendID3EhPKt"
+    ],
+    "source": "abi/id3_senders.cpp",
+    "return": "unsigned int",
+    "types": [
+      "void*",
+      "unsigned char",
+      "unsigned short const*"
+    ],
+    "output": "evidence/typed-id3-senders/1f2954.c",
+    "output_sha256": "9f7f59eb35e1ff6fed9d82e8119a3ae7fb3415d6baf40c27a102bf9d7c18fd46",
+    "assertions": "evidence/typed-id3-senders/batch.assertions",
+    "assertions_sha256": "d1fa830d7b0eb9b6b0f5108e732b7e0479d24e0531893f259a2214d98ccceca2",
+    "json_evidence": "evidence/typed-id3-senders/batch.json",
+    "json_evidence_sha256": "5d2cbfb897d2a12d07eeeb3e8ee61bab6113428f76072fb55ce3db95b002f0e9",
+    "evidence": "evidence/id3-senders.asm",
+    "assembly_corrections": [
+      "Recreate contiguous scratch storage using original offsets; initialize unused padding so partial-word updates do not read indeterminate bits. Payload bytes follow the original explicit stores."
+    ],
+    "dependencies": [
+      "_Z6ucslenPKt"
+    ]
+  },
+  {
+    "addr": "0x1f29dc",
+    "name": "CCanToyotaTs::SendID3Info",
+    "symbols": [
+      "_ZN12CCanToyotaTs11SendID3InfoEv"
+    ],
+    "source": "abi/id3_senders.cpp",
+    "return": "unsigned int",
+    "types": [
+      "void*"
+    ],
+    "output": "evidence/typed-id3-senders/1f29dc.c",
+    "output_sha256": "c3a940e3066f80ccab54ada33c60598e0a89e2fffa45aba65c194895b89be119",
+    "assertions": "evidence/typed-id3-senders/batch.assertions",
+    "assertions_sha256": "d1fa830d7b0eb9b6b0f5108e732b7e0479d24e0531893f259a2214d98ccceca2",
+    "json_evidence": "evidence/typed-id3-senders/batch.json",
+    "json_evidence_sha256": "5d2cbfb897d2a12d07eeeb3e8ee61bab6113428f76072fb55ce3db95b002f0e9",
+    "evidence": "evidence/id3-senders.asm",
+    "assembly_corrections": [
+      "Restore AEABI unsigned remainder returned in R1 and consumed by v2; divisor is 3.",
+      "Recreate contiguous scratch storage using original offsets; initialize unused padding so partial-word updates do not read indeterminate bits. Payload bytes follow the original explicit stores."
+    ],
+    "dependencies": [
+      "_Z12GetTickCountv",
+      "_Z13Can_GetUIModev",
+      "_ZN12CCanToyotaTs7SendID3EhPKt",
+      "_ZN4CCan12GetMediaInfoEv"
+    ]
+  },
+  {
+    "addr": "0x1fcde8",
+    "name": "CCanBaoTengWc::SendID3",
+    "symbols": [
+      "_ZN13CCanBaoTengWc7SendID3EhPKt"
+    ],
+    "source": "abi/id3_senders.cpp",
+    "return": "unsigned int",
+    "types": [
+      "void*",
+      "unsigned char",
+      "unsigned short const*"
+    ],
+    "output": "evidence/typed-id3-senders/1fcde8.c",
+    "output_sha256": "e56dcc4d98dccfcd6978f95832a93b25ed8113521ea0603fa1af0b76544873a8",
+    "assertions": "evidence/typed-id3-senders/batch.assertions",
+    "assertions_sha256": "d1fa830d7b0eb9b6b0f5108e732b7e0479d24e0531893f259a2214d98ccceca2",
+    "json_evidence": "evidence/typed-id3-senders/batch.json",
+    "json_evidence_sha256": "5d2cbfb897d2a12d07eeeb3e8ee61bab6113428f76072fb55ce3db95b002f0e9",
+    "evidence": "evidence/id3-senders.asm",
+    "assembly_corrections": [
+      "Recreate contiguous scratch storage using original offsets; initialize unused padding so partial-word updates do not read indeterminate bits. Payload bytes follow the original explicit stores."
+    ],
+    "dependencies": []
+  },
+  {
+    "addr": "0x1fce5c",
+    "name": "CCanBaoTengWc::SendID3Info",
+    "symbols": [
+      "_ZN13CCanBaoTengWc11SendID3InfoEv"
+    ],
+    "source": "abi/id3_senders.cpp",
+    "return": "unsigned int",
+    "types": [
+      "void*"
+    ],
+    "output": "evidence/typed-id3-senders/1fce5c.c",
+    "output_sha256": "aca65254f3ffa6277cb0d7a31249ac96dad24df2d4027f7e5364b5a98375e797",
+    "assertions": "evidence/typed-id3-senders/batch.assertions",
+    "assertions_sha256": "d1fa830d7b0eb9b6b0f5108e732b7e0479d24e0531893f259a2214d98ccceca2",
+    "json_evidence": "evidence/typed-id3-senders/batch.json",
+    "json_evidence_sha256": "5d2cbfb897d2a12d07eeeb3e8ee61bab6113428f76072fb55ce3db95b002f0e9",
+    "evidence": "evidence/id3-senders.asm",
+    "assembly_corrections": [
+      "Restore AEABI unsigned remainder returned in R1 and consumed by v2; divisor is 3.",
+      "Recreate contiguous scratch storage using original offsets; initialize unused padding so partial-word updates do not read indeterminate bits. Payload bytes follow the original explicit stores."
+    ],
+    "dependencies": [
+      "_Z12GetTickCountv",
+      "_Z13Can_GetUIModev",
+      "_ZN13CCanBaoTengWc7SendID3EhPKt",
+      "_ZN4CCan12GetMediaInfoEv"
+    ]
+  }
+]

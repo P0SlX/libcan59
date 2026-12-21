@@ -1,0 +1,32 @@
+{
+  "new_unique_functions": 43,
+  "manifests": [
+    "ford-wc-profile.json",
+    "ford-wc-getters.json",
+    "ford-wc-commands.json",
+    "ford-rp3-xp-profile.json",
+    "ford-rp3-xp-getters.json",
+    "ford-transit-profile.json",
+    "ford-xc-profile.json",
+    "ford-xc-getters.json",
+    "ford-xc-commands.json",
+    "ford-xfy-profile.json",
+    "ford-aux-profile.json",
+    "old-fiesta-remaining.json"
+  ],
+  "new_lot_differential_comparisons": 13262848,
+  "source_only_year_repair_checks": 4002,
+  "remaining_Ford_or_Fiesta_named_functions": [],
+  "project_counts": {
+    "inventory_functions": 12129,
+    "reconstructed_exports": 10978,
+    "pending": 1151,
+    "differential_verified_functions": 10893,
+    "drop_in_library_ready": false
+  },
+  "current_validation_checks": 156,
+  "validation_ok": true,
+  "unresolved_original_internal_dependencies": 982,
+  "provenance_improvement": "validate --reuse-valid-evidence now requires complete test-script dependencies. Missing harness-header hashes were added and affected tests rerun, including dependent Xfy fixtures. No production behavior changed for this evidence repair.",
+  "scope": "Source coverage and bounded original-vs-source ARM checks, not universal equivalence or a ready full replacement library. SendTime years<=2000 have an explicit deterministic repair."
+}

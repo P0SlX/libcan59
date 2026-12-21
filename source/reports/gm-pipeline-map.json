@@ -1,0 +1,38 @@
+[
+  {
+    "decoder": "0x123bac",
+    "getter": "GMGetACSet"
+  },
+  {
+    "decoder": "0x123ebc",
+    "getter": "GMGetCarSet"
+  },
+  {
+    "decoder": "0x123c7c",
+    "getter": "GMGetHyBridInfo"
+  },
+  {
+    "decoder": "0x124136",
+    "getter": "GMGetAdtAll"
+  },
+  {
+    "decoder": "0x124136",
+    "getter": "GMGetAdtAC"
+  },
+  {
+    "decoder": "0x124136",
+    "getter": "GMGetAdtPzjc"
+  },
+  {
+    "decoder": "0x124136",
+    "getter": "GMGetAdtConv"
+  },
+  {
+    "decoder": "0x124136",
+    "getter": "GMGetAdtLight"
+  },
+  {
+    "decoder": "0x124136",
+    "getter": "GMGetAdtCarSet"
+  }
+]

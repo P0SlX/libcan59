@@ -1,0 +1,26 @@
+{
+  "functions": 11,
+  "cases_per_function": 73728,
+  "repeats": 3,
+  "start_case": 0,
+  "debug_address": null,
+  "comparisons": 2433024,
+  "returncode": 0,
+  "stdout": "PASS: eleven Ford Wc/Mondeo native methods, SYNC, vehicle status, radio/CD/VIN, commands, initialized time output and complete memory match original ARM\n",
+  "stderr": "",
+  "source_sha256": {
+    "../libcan59.so": "2b2b7f57833299ce909706a4e23549bcfe0f1d106ef3204243a0fc4098e45a84",
+    "../reverse-engineering/recovered/index.json": "7852b78f9e76af7d9d7b2dcdf6b82eb92a8d782e9da8106342f30c7caeda02ac",
+    "../reverse-engineering/scripts/inventory.py": "3e0d6f0f5af8b921d15ee902aed0e13ceb7c4ff3965ee3f6407729552b6c0240",
+    "abi/ford_wc_profile.cpp": "0fff5ebf8ce4944d8ff968737a2ce3152e6e3089f9a9613fb2cb5ffbabc42c0a",
+    "include/can59/abi/FordWcProfile.hpp": "f4026d1e3d211aa4d675f91c99db8a11a3fb341038eb9f9e651ea2c12ebf78eb",
+    "include/can59/abi/MediaBridge.hpp": "24f9a2f5b43a84d9626ee2aeb2807d92ed6b8119832dda477e0f97ce75fc86a6",
+    "reports/ford-wc-profile.json": "37d0717f6553bdd1c78a355d7d9aaadad4ede134eff4da629a1d72f26a8ba4da",
+    "tests/support/legacy_symbols.hpp": "122fbb4a0acb8908e20ddf59b02134c6052b84bb9962091f1faf5e5e34926f76",
+    "tools/test_ford_wc_profile_arm.py": "cb22a442ad1d28218bbe0e3007e1c6ef6957543634e1a6aef655eb4b87580364",
+    "tools/test_provenance.py": "a3f50e9681685ddcbec00b70afe27d0838b5a59346caf37f287c621e5e9a9ebb",
+    "tools/toolchain.py": "ea525fa4ab4b06c3fc3c2c41c3f3ca70de20e403104288cc658a43c309c50120"
+  },
+  "source_only_repair_checks": 4002,
+  "scope": "Eleven Ford Wc/Mondeo native methods; full bounded state/input, ordered UI/log/time/callback/virtual-output traces and byte narrowing including stacked arguments. All65536 byte-pair trials plus8192 bounded aliases;10 SYNC rows and3segments, vehicle status gates,17 VIN bytes,36/12 radio words,48-byte CD halves, callback and input reloads. Time comparisons use only year>2000 initialized original outputs; a separate4002 source-only checks verify the documented zero-year repair for years0..2000 and the skipped timer path. No VM or hardware."
+}

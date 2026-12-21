@@ -1,0 +1,124 @@
+[
+  {
+    "index": "1790",
+    "table_vma": "0x2583ec",
+    "name": "FordXcAmpCmd",
+    "signature": "(IIIIIII)V",
+    "pointer": "0x10cc19",
+    "addr": "0x10cc18",
+    "thumb": "True",
+    "symbols": "FordXcAmpCmd",
+    "return": "void",
+    "arguments": [
+      {
+        "type": "int",
+        "jni_type": "jint",
+        "name": "arg0",
+        "signature": "I"
+      },
+      {
+        "type": "int",
+        "jni_type": "jint",
+        "name": "arg1",
+        "signature": "I"
+      },
+      {
+        "type": "int",
+        "jni_type": "jint",
+        "name": "arg2",
+        "signature": "I"
+      },
+      {
+        "type": "int",
+        "jni_type": "jint",
+        "name": "arg3",
+        "signature": "I"
+      },
+      {
+        "type": "int",
+        "jni_type": "jint",
+        "name": "arg4",
+        "signature": "I"
+      },
+      {
+        "type": "int",
+        "jni_type": "jint",
+        "name": "arg5",
+        "signature": "I"
+      },
+      {
+        "type": "int",
+        "jni_type": "jint",
+        "name": "arg6",
+        "signature": "I"
+      }
+    ],
+    "source": "abi/ford_xc_commands.cpp",
+    "returncode": 0,
+    "error": null,
+    "output": "evidence/typed-ford-xc-commands/10cc18.c",
+    "assertions": "evidence/typed-ford-xc-commands/batch.assertions",
+    "assertions_sha256": "fc0fef26071bb46ecafa9168207b794640252d02093097ec4b9f507086a024f1",
+    "output_sha256": "a7f05a69f40cc042810d018b28707879d3ee31c0a0d038a52204c38ee3b865fc",
+    "json_output": "evidence/typed-ford-xc-commands/batch.json",
+    "json_sha256": "53bac1458ef0e2f84540c46e09e217c7b6df1f75366adbc18e1b5d960eec3de5"
+  },
+  {
+    "index": "1797",
+    "table_vma": "0x258440",
+    "name": "FordXcMimaCmd",
+    "signature": "(IIIIII)V",
+    "pointer": "0x10cd6d",
+    "addr": "0x10cd6c",
+    "thumb": "True",
+    "symbols": "FordXcMimaCmd",
+    "return": "void",
+    "arguments": [
+      {
+        "type": "int",
+        "jni_type": "jint",
+        "name": "arg0",
+        "signature": "I"
+      },
+      {
+        "type": "int",
+        "jni_type": "jint",
+        "name": "arg1",
+        "signature": "I"
+      },
+      {
+        "type": "int",
+        "jni_type": "jint",
+        "name": "arg2",
+        "signature": "I"
+      },
+      {
+        "type": "int",
+        "jni_type": "jint",
+        "name": "arg3",
+        "signature": "I"
+      },
+      {
+        "type": "int",
+        "jni_type": "jint",
+        "name": "arg4",
+        "signature": "I"
+      },
+      {
+        "type": "int",
+        "jni_type": "jint",
+        "name": "arg5",
+        "signature": "I"
+      }
+    ],
+    "source": "abi/ford_xc_commands.cpp",
+    "returncode": 0,
+    "error": null,
+    "output": "evidence/typed-ford-xc-commands/10cd6c.c",
+    "assertions": "evidence/typed-ford-xc-commands/batch.assertions",
+    "assertions_sha256": "fc0fef26071bb46ecafa9168207b794640252d02093097ec4b9f507086a024f1",
+    "output_sha256": "bf9523faed493a2cd9ec58547945eed4f7462dcbe99a69a7f62dbbe776102464",
+    "json_output": "evidence/typed-ford-xc-commands/batch.json",
+    "json_sha256": "53bac1458ef0e2f84540c46e09e217c7b6df1f75366adbc18e1b5d960eec3de5"
+  }
+]

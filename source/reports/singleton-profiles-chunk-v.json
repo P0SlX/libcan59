@@ -1,0 +1,18 @@
+[
+  {"addr":"0x119764","name":"ZlzkYjy01GetCarInfo5","symbols":["ZlzkYjy01GetCarInfo5"],"return":"void","source":"abi/singleton_profiles_chunk_v.cpp"},
+  {"addr":"0x119d78","name":"ZlzkYjy01GetCarInfo11","symbols":["ZlzkYjy01GetCarInfo11"],"return":"void","source":"abi/singleton_profiles_chunk_v.cpp"},
+  {"addr":"0x11a0d4","name":"ZlzkYjy01GetCarInfo15","symbols":["ZlzkYjy01GetCarInfo15"],"return":"void","source":"abi/singleton_profiles_chunk_v.cpp"},
+  {"addr":"0x1123b0","name":"JiMaiFlGetFactoryVerInfo","symbols":["JiMaiFlGetFactoryVerInfo"],"return":"void","source":"abi/singleton_profiles_chunk_v.cpp"},
+  {"addr":"0x112780","name":"Jaguar2LzGetSetInfo","symbols":["Jaguar2LzGetSetInfo"],"return":"void","source":"abi/singleton_profiles_chunk_v.cpp"},
+  {"addr":"0x112c14","name":"Jaguar2LzGetBaseInfo","symbols":["Jaguar2LzGetBaseInfo"],"return":"void","source":"abi/singleton_profiles_chunk_v.cpp"},
+  {"addr":"0x1132b8","name":"SgmwFlGetFactorynfo","symbols":["SgmwFlGetFactorynfo"],"return":"void","source":"abi/singleton_profiles_chunk_v.cpp"},
+  {"addr":"0x11b5f8","name":"ShuduTsGetCarInfo3","symbols":["ShuduTsGetCarInfo3"],"return":"void","source":"abi/singleton_profiles_chunk_v.cpp"},
+  {"addr":"0x11b660","name":"ShuduTsGetCarInfo4","symbols":["ShuduTsGetCarInfo4"],"return":"void","source":"abi/singleton_profiles_chunk_v.cpp"},
+  {"addr":"0x11b6e0","name":"ShuduTsGetCarInfo5","symbols":["ShuduTsGetCarInfo5"],"return":"void","source":"abi/singleton_profiles_chunk_v.cpp"},
+  {"addr":"0x11b788","name":"ShuduTsGetCarInfo6","symbols":["ShuduTsGetCarInfo6"],"return":"void","source":"abi/singleton_profiles_chunk_v.cpp"},
+  {"addr":"0x11b7f0","name":"ShuduTsGetCarInfo7","symbols":["ShuduTsGetCarInfo7"],"return":"void","source":"abi/singleton_profiles_chunk_v.cpp"},
+  {"addr":"0xccf34","name":"SendCanMsg","symbols":["SendCanMsg"],"return":"unsigned int","source":"abi/singleton_profiles_chunk_v.cpp"},
+  {"addr":"0xcdd48","name":"GetVwCarInfo1","symbols":["GetVwCarInfo1"],"return":"void","source":"abi/singleton_profiles_chunk_v.cpp"},
+  {"addr":"0xcde40","name":"GetVwCarInfo2","symbols":["GetVwCarInfo2"],"return":"void","source":"abi/singleton_profiles_chunk_v.cpp"},
+  {"addr":"0xc8014","name":"internal_c8014","symbols":["internal_c8014"],"return":"unsigned int","source":"abi/singleton_profiles_chunk_v.cpp"}
+]

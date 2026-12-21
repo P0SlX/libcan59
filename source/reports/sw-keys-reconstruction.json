@@ -1,0 +1,35 @@
+{
+  "functions": 182,
+  "source": "abi/sw_keys.cpp",
+  "header": "include/can59/abi/SWKeys.hpp",
+  "typed_evidence": "../reverse-engineering/evidence/typed-sw-keys/batch.json",
+  "assembly": "../reverse-engineering/evidence/sw-keys.asm",
+  "shared_globals": "sw-keys-globals.json",
+  "lookup_tables": "sw-keys-tables.json",
+  "corrections": [
+    {
+      "kind": "callee_return",
+      "symbol": "_ZN10CCanHanler10GetFsCanTpEv",
+      "caller": "0x13bf64",
+      "detail": "The original handler getter tail-returns a 32-bit factory type. Assert unsigned return before decompilation; the Jiangling handler compares it to 0x4f. The initial void prototype would leave a phantom uninitialized R0 local."
+    },
+    {
+      "kind": "global_widths",
+      "detail": "Six zero-initialized uint32 counters and two byte states. Hyundai state 0x25adcc is a byte initialized to 255 (LDRB at 0x12a700, STRB at 0x12a708). Geely state 0x25bca1 is a zero-initialized saturating byte."
+    },
+    {
+      "kind": "data_tables",
+      "detail": "27 int32 key-mapping tables and two uint8 validity tables are read from ELF into literal C++ arrays. Original bounds checks remain in their callers; no original machine code or runtime absolute data address is used."
+    },
+    {
+      "kind": "callback",
+      "caller": "0x12e080",
+      "detail": "Crosstour14 object slot 0x1130 is an optional void(int) callback, invoked with zero. Preserve its null check and callback arguments."
+    },
+    {
+      "kind": "dead_labels",
+      "detail": "Remove only labels that have no goto references inside their own recovered function."
+    }
+  ],
+  "validation_scope": "Standalone: 182 methods with every byte-valued key/event pair and additional state configurations. Integrated: same methods with four actual reconstructed CCan base methods. Both compare full guarded objects, eight globals, defined returns and ordered observable calls; external effects remain recording fixtures."
+}

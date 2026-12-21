@@ -1,0 +1,151 @@
+{
+  "module": "Remaining CCanGolfWc native methods",
+  "source": "abi/golf_wc_profile.cpp",
+  "functions": 11,
+  "completed_class": {
+    "name": "CCanGolfWc",
+    "distinct_function_addresses": 72,
+    "symbols_including_aliases": 74,
+    "verification": "reports/link-coverage.json"
+  },
+  "evidence": [
+    "../reverse-engineering/evidence/typed-golf-wc-profile/batch.assertions",
+    "../reverse-engineering/evidence/typed-golf-wc-profile/batch.json",
+    "../reverse-engineering/evidence/golf-wc-profile.asm"
+  ],
+  "pages": {
+    "DealVehiclePage1": {
+      "address": "0x16ceb8",
+      "purpose": "since-start page and total range",
+      "fields": [
+        "0xfd0",
+        "0xfd6",
+        "0x1000",
+        "0x1030",
+        "0x1090",
+        "0x10c0"
+      ]
+    },
+    "DealVehiclePage2": {
+      "address": "0x16cf78",
+      "purpose": "long-term page",
+      "fields": [
+        "0xfe2",
+        "0x1020",
+        "0x1050",
+        "0x10b0",
+        "0x10d0"
+      ]
+    },
+    "DealVehiclePage3": {
+      "address": "0x16d028",
+      "purpose": "since-refuelling page",
+      "fields": [
+        "0xfdc",
+        "0x1010",
+        "0x1040",
+        "0x10a0",
+        "0x10c8"
+      ]
+    },
+    "DealVehiclePage4": {
+      "address": "0x16d0d2",
+      "purpose": "complementary data for all three pages",
+      "fields": [
+        "0xfe8",
+        "0xfee",
+        "0xff4",
+        "0x1060",
+        "0x1070",
+        "0x1080"
+      ],
+      "signed_values": "Input byte pairs 0/1, 4/5 and 8/9 are signed 16-bit before exact double conversion."
+    },
+    "semantics": "Preserve object update flags, integer widths, 0xffff invalid markers, zero unit values and fresh input reads after stores. Input and native object may alias; instruction order is retained."
+  },
+  "vehicle_id": {
+    "address": "0x16d1ea",
+    "flags": [
+      "0xfc8",
+      "0xfc9"
+    ],
+    "block": "0xf64",
+    "cleared_bytes": 66,
+    "text": "0xf66",
+    "maximum_copy": 63,
+    "length_argument": "unsigned byte",
+    "termination": "The zeroed 64-byte text area retains a NUL even when the length clamps to 63. Overlapping memcpy is outside the test domain."
+  },
+  "time": {
+    "decoder": "0x16e14a",
+    "encoder": "0x16ef0c",
+    "object_block": "0x12b4",
+    "layout_header": "include/can59/abi/GolfWcProfile.hpp",
+    "layout_size": 38,
+    "fields": "Two leading byte flags, then nine pairs of unsigned halfwords (value, valid): year, month, day, timeMode, hour, minute, second, dateFormat, ast.",
+    "receive": "Clears the entire block. Hour masks five bits; date format masks two. 0xff marks hour, minute, year, month and day invalid. AST derives from the high bit of packet byte 3. Time-mode, AST and date-format valid flags are always set. Second remains zero and invalid.",
+    "send": "Builds an initialized 11-byte buffer and transmits ten bytes through vtable slot 0x2c with command 0xcb. Nonzero AST/timeMode normalize to bits; year below 2000 sends zero, otherwise subtraction is reduced modulo 256.",
+    "return_abi": "Original POP restores R0/R1 from the first eight local packet bytes after the virtual callback. The reconstructed unsigned-long-long result preserves these observed registers, including callback changes. The original C++ return type is not encoded in the symbol and is not claimed recovered.",
+    "stack_guard": "Preserves explicit guard capture and post-callback comparison."
+  },
+  "warnings": [
+    {
+      "decoder": "0x16e1f8",
+      "block": "0x12dc",
+      "cleared_bytes": 72,
+      "maximum_count": 16,
+      "array": "0x12e0",
+      "jni_array_elements": 17
+    },
+    {
+      "decoder": "0x16e23c",
+      "block": "0x1324",
+      "cleared_bytes": 32,
+      "maximum_count": 7,
+      "array": "0x1328",
+      "jni_array_elements": 7
+    },
+    {
+      "decoder": "0x16e28a",
+      "block": "0x1344",
+      "cleared_bytes": 32,
+      "maximum_count": 7,
+      "array": "0x1348",
+      "jni_array_elements": 7
+    }
+  ],
+  "default_command": {
+    "address": "0x16edba",
+    "input": "unsigned byte",
+    "virtual_slot": "0x2c",
+    "command": "0x1a",
+    "length": 1,
+    "correction": "Kuna artificial fifth stack argument discarded based on ARM call registers."
+  },
+  "tests": {
+    "component": {
+      "report": "reports/arm-golf-wc-profile-differential.json",
+      "cases_per_function": 73728,
+      "repeats": 3,
+      "comparisons": 2433024,
+      "scope": "All 16-bit input pairs and years, byte lengths/counts, bounded aliases, complete native memory and input, virtual transmission callback packet mutation, 64-bit result.",
+      "result": "PASS"
+    },
+    "integration": {
+      "report": "reports/arm-golf-wc-profile-integrated-differential.json",
+      "pipelines": 15,
+      "decoder_functions": 9,
+      "getter_functions": 12,
+      "scope": "Actual reconstructed JNI readers and decoders, alternative Golf caches absent, two banks, all 16-bit page values, byte counts/lengths/time fields, callback mutations and cache swaps, arrays and NUL-terminated service strings.",
+      "cases_per_pipeline": 65536,
+      "repeats": 3,
+      "comparisons": 2949120,
+      "result": "PASS"
+    }
+  },
+  "limitations": [
+    "Complete class symbol coverage does not imply complete shared-library linking.",
+    "JNI and virtual transmission remain recording boundaries in these offline tests. No Android VM or hardware is exercised.",
+    "Differential results cover the documented domains and are not a proof of universal equivalence."
+  ]
+}

@@ -1,0 +1,96 @@
+[
+  {
+    "addr": "0x1e6c46",
+    "name": "CCanGeelyBoyOd::AcSet",
+    "symbols": [
+      "_ZN14CCanGeelyBoyOd5AcSetEhhhhhh"
+    ],
+    "types": [
+      "void*",
+      "unsigned char",
+      "unsigned char",
+      "unsigned char",
+      "unsigned char",
+      "unsigned char",
+      "unsigned char"
+    ],
+    "source": "abi/extended_car_aux.cpp",
+    "return_type": "void",
+    "returncode": 0,
+    "evidence": "evidence/extended-car-aux.asm",
+    "output": "evidence/typed-extended-car-aux/1e6c46.c",
+    "output_sha256": "8347be4ac2ac81d37b18202f8b5f85f549944a3c4a934e90caa42f2e8b60916d",
+    "assertions": "evidence/typed-extended-car-aux/batch.assertions",
+    "assertions_sha256": "cfb02692e78839630305fcbbb06eeac236ff95aafb2f918efbd65d70235020d8",
+    "json_output": "evidence/typed-extended-car-aux/batch.json",
+    "json_sha256": "be4630cbc9be46ff69c867a11e5fdf591923ea16e322d5a83b3936de6390b4f2"
+  },
+  {
+    "addr": "0x1c5bac",
+    "name": "CCanSubuarRzc::AirKey",
+    "symbols": [
+      "_ZN13CCanSubuarRzc6AirKeyEhhhhhh"
+    ],
+    "types": [
+      "void*",
+      "unsigned char",
+      "unsigned char",
+      "unsigned char",
+      "unsigned char",
+      "unsigned char",
+      "unsigned char"
+    ],
+    "source": "abi/extended_car_aux.cpp",
+    "return_type": "void",
+    "returncode": 0,
+    "evidence": "evidence/extended-car-aux.asm",
+    "output": "evidence/typed-extended-car-aux/1c5bac.c",
+    "output_sha256": "0d55c576fbc1fc840153e76ca712307401bc8790d3d12fc83ddc5fcc34fd394e",
+    "assertions": "evidence/typed-extended-car-aux/batch.assertions",
+    "assertions_sha256": "cfb02692e78839630305fcbbb06eeac236ff95aafb2f918efbd65d70235020d8",
+    "json_output": "evidence/typed-extended-car-aux/batch.json",
+    "json_sha256": "be4630cbc9be46ff69c867a11e5fdf591923ea16e322d5a83b3936de6390b4f2"
+  },
+  {
+    "addr": "0x1ea42e",
+    "name": "CCanNissanBy::CameraSet",
+    "symbols": [
+      "_ZN12CCanNissanBy9CameraSetEh"
+    ],
+    "types": [
+      "void*",
+      "unsigned char"
+    ],
+    "source": "abi/extended_car_aux.cpp",
+    "return_type": "void",
+    "returncode": 0,
+    "evidence": "evidence/extended-car-aux.asm",
+    "output": "evidence/typed-extended-car-aux/1ea42e.c",
+    "output_sha256": "89968077ec3cff169a99d0be94d2af51277701d433fa77ce6ad6d19cfec69ecc",
+    "assertions": "evidence/typed-extended-car-aux/batch.assertions",
+    "assertions_sha256": "cfb02692e78839630305fcbbb06eeac236ff95aafb2f918efbd65d70235020d8",
+    "json_output": "evidence/typed-extended-car-aux/batch.json",
+    "json_sha256": "be4630cbc9be46ff69c867a11e5fdf591923ea16e322d5a83b3936de6390b4f2"
+  },
+  {
+    "addr": "0x158050",
+    "name": "CCanKrSeries::VolSet",
+    "symbols": [
+      "_ZN12CCanKrSeries6VolSetEh"
+    ],
+    "types": [
+      "void*",
+      "unsigned char"
+    ],
+    "source": "abi/extended_car_aux.cpp",
+    "return_type": "void",
+    "returncode": 0,
+    "evidence": "evidence/extended-car-aux.asm",
+    "output": "evidence/typed-extended-car-aux/158050.c",
+    "output_sha256": "6e06e0398d73a86df6ade662613fb881902ea0d6b5a428d76977de218f293c19",
+    "assertions": "evidence/typed-extended-car-aux/batch.assertions",
+    "assertions_sha256": "cfb02692e78839630305fcbbb06eeac236ff95aafb2f918efbd65d70235020d8",
+    "json_output": "evidence/typed-extended-car-aux/batch.json",
+    "json_sha256": "be4630cbc9be46ff69c867a11e5fdf591923ea16e322d5a83b3936de6390b4f2"
+  }
+]

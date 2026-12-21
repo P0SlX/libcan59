@@ -1,0 +1,402 @@
+[
+  {
+    "addr": "0x25bc64",
+    "symbol": "panKeyState_25bc64",
+    "type": "uint32_t",
+    "size": 4,
+    "initial": 0,
+    "external": false
+  },
+  {
+    "addr": "0x25bd48",
+    "symbol": "panKeyState_25bd48",
+    "type": "uint32_t",
+    "size": 4,
+    "initial": 0,
+    "external": false
+  },
+  {
+    "addr": "0x25bd58",
+    "symbol": "panKeyState_25bd58",
+    "type": "uint32_t",
+    "size": 4,
+    "initial": 0,
+    "external": false
+  },
+  {
+    "addr": "0x25bd88",
+    "symbol": "panKeyState_25bd88",
+    "type": "uint32_t",
+    "size": 4,
+    "initial": 0,
+    "external": false
+  },
+  {
+    "addr": "0x25bd94",
+    "symbol": "panKeyState_25bd94",
+    "type": "uint32_t",
+    "size": 4,
+    "initial": 0,
+    "external": false
+  },
+  {
+    "addr": "0x25bda0",
+    "symbol": "panKeyState_25bda0",
+    "type": "uint32_t",
+    "size": 4,
+    "initial": 0,
+    "external": false
+  },
+  {
+    "addr": "0x25bda8",
+    "symbol": "panKeyState_25bda8",
+    "type": "uint32_t",
+    "size": 4,
+    "initial": 0,
+    "external": false
+  },
+  {
+    "addr": "0x25bdb4",
+    "symbol": "panKeyState_25bdb4",
+    "type": "uint32_t",
+    "size": 4,
+    "initial": 0,
+    "external": false
+  },
+  {
+    "addr": "0x25bdbc",
+    "symbol": "panKeyState_25bdbc",
+    "type": "uint32_t",
+    "size": 4,
+    "initial": 0,
+    "external": false
+  },
+  {
+    "addr": "0x25bdc4",
+    "symbol": "panKeyState_25bdc4",
+    "type": "uint32_t",
+    "size": 4,
+    "initial": 0,
+    "external": false
+  },
+  {
+    "addr": "0x25bdd0",
+    "symbol": "panKeyState_25bdd0",
+    "type": "uint32_t",
+    "size": 4,
+    "initial": 0,
+    "external": false
+  },
+  {
+    "addr": "0x25bdd8",
+    "symbol": "panKeyState_25bdd8",
+    "type": "uint32_t",
+    "size": 4,
+    "initial": 0,
+    "external": false
+  },
+  {
+    "addr": "0x25bde0",
+    "symbol": "panKeyState_25bde0",
+    "type": "uint32_t",
+    "size": 4,
+    "initial": 0,
+    "external": false
+  },
+  {
+    "addr": "0x25bde4",
+    "symbol": "panKeyState_25bde4",
+    "type": "uint32_t",
+    "size": 4,
+    "initial": 0,
+    "external": false
+  },
+  {
+    "addr": "0x25bdec",
+    "symbol": "panKeyState_25bdec",
+    "type": "uint32_t",
+    "size": 4,
+    "initial": 0,
+    "external": false
+  },
+  {
+    "addr": "0x25bdf4",
+    "symbol": "panKeyState_25bdf4",
+    "type": "uint32_t",
+    "size": 4,
+    "initial": 0,
+    "external": false
+  },
+  {
+    "addr": "0x25be00",
+    "symbol": "panKeyState_25be00",
+    "type": "uint32_t",
+    "size": 4,
+    "initial": 0,
+    "external": false
+  },
+  {
+    "addr": "0x25be10",
+    "symbol": "panKeyState_25be10",
+    "type": "uint32_t",
+    "size": 4,
+    "initial": 0,
+    "external": false
+  },
+  {
+    "addr": "0x25be1c",
+    "symbol": "panKeyState_25be1c",
+    "type": "uint32_t",
+    "size": 4,
+    "initial": 0,
+    "external": false
+  },
+  {
+    "addr": "0x25be2c",
+    "symbol": "panKeyState_25be2c",
+    "type": "uint32_t",
+    "size": 4,
+    "initial": 0,
+    "external": false
+  },
+  {
+    "addr": "0x25be34",
+    "symbol": "panKeyState_25be34",
+    "type": "uint32_t",
+    "size": 4,
+    "initial": 0,
+    "external": false
+  },
+  {
+    "addr": "0x25be40",
+    "symbol": "panKeyState_25be40",
+    "type": "uint32_t",
+    "size": 4,
+    "initial": 0,
+    "external": false
+  },
+  {
+    "addr": "0x25be4c",
+    "symbol": "panKeyState_25be4c",
+    "type": "uint32_t",
+    "size": 4,
+    "initial": 0,
+    "external": false
+  },
+  {
+    "addr": "0x25be54",
+    "symbol": "panKeyState_25be54",
+    "type": "uint32_t",
+    "size": 4,
+    "initial": 0,
+    "external": false
+  },
+  {
+    "addr": "0x25be6c",
+    "symbol": "panKeyState_25be6c",
+    "type": "uint32_t",
+    "size": 4,
+    "initial": 0,
+    "external": false
+  },
+  {
+    "addr": "0x25be74",
+    "symbol": "panKeyState_25be74",
+    "type": "uint32_t",
+    "size": 4,
+    "initial": 0,
+    "external": false
+  },
+  {
+    "addr": "0x25be7c",
+    "symbol": "panKeyState_25be7c",
+    "type": "uint32_t",
+    "size": 4,
+    "initial": 0,
+    "external": false
+  },
+  {
+    "addr": "0x25be90",
+    "symbol": "panKeyState_25be90",
+    "type": "uint32_t",
+    "size": 4,
+    "initial": 0,
+    "external": false
+  },
+  {
+    "addr": "0x25be9c",
+    "symbol": "panKeyState_25be9c",
+    "type": "uint32_t",
+    "size": 4,
+    "initial": 0,
+    "external": false
+  },
+  {
+    "addr": "0x25bee8",
+    "symbol": "panKeyState_25bee8",
+    "type": "uint32_t",
+    "size": 4,
+    "initial": 0,
+    "external": false
+  },
+  {
+    "addr": "0x25bf00",
+    "symbol": "panKeyState_25bf00",
+    "type": "uint32_t",
+    "size": 4,
+    "initial": 0,
+    "external": false
+  },
+  {
+    "addr": "0x25bf1c",
+    "symbol": "panKeyState_25bf1c",
+    "type": "uint32_t",
+    "size": 4,
+    "initial": 0,
+    "external": false
+  },
+  {
+    "addr": "0x25bf20",
+    "symbol": "panKeyState_25bf20",
+    "type": "uint32_t",
+    "size": 4,
+    "initial": 0,
+    "external": false
+  },
+  {
+    "addr": "0x25bf30",
+    "symbol": "panKeyState_25bf30",
+    "type": "uint32_t",
+    "size": 4,
+    "initial": 0,
+    "external": false
+  },
+  {
+    "addr": "0x25bf38",
+    "symbol": "panKeyState_25bf38",
+    "type": "uint32_t",
+    "size": 4,
+    "initial": 0,
+    "external": false
+  },
+  {
+    "addr": "0x25bf44",
+    "symbol": "panKeyState_25bf44",
+    "type": "uint32_t",
+    "size": 4,
+    "initial": 0,
+    "external": false
+  },
+  {
+    "addr": "0x25bf54",
+    "symbol": "panKeyState_25bf54",
+    "type": "uint32_t",
+    "size": 4,
+    "initial": 0,
+    "external": false
+  },
+  {
+    "addr": "0x25bf60",
+    "symbol": "panKeyState_25bf60",
+    "type": "uint32_t",
+    "size": 4,
+    "initial": 0,
+    "external": false
+  },
+  {
+    "addr": "0x25bf80",
+    "symbol": "panKeyState_25bf80",
+    "type": "uint32_t",
+    "size": 4,
+    "initial": 0,
+    "external": false
+  },
+  {
+    "addr": "0x25bfac",
+    "symbol": "panKeyState_25bfac",
+    "type": "uint32_t",
+    "size": 4,
+    "initial": 0,
+    "external": false
+  },
+  {
+    "addr": "0x25bfb4",
+    "symbol": "panKeyState_25bfb4",
+    "type": "uint32_t",
+    "size": 4,
+    "initial": 0,
+    "external": false
+  },
+  {
+    "addr": "0x25bfbc",
+    "symbol": "panKeyState_25bfbc",
+    "type": "uint32_t",
+    "size": 4,
+    "initial": 0,
+    "external": false
+  },
+  {
+    "addr": "0x25bfcc",
+    "symbol": "panKeyState_25bfcc",
+    "type": "uint32_t",
+    "size": 4,
+    "initial": 0,
+    "external": false
+  },
+  {
+    "addr": "0x25bfe8",
+    "symbol": "panKeyState_25bfe8",
+    "type": "uint32_t",
+    "size": 4,
+    "initial": 0,
+    "external": false
+  },
+  {
+    "addr": "0x25c030",
+    "symbol": "panKeyState_25c030",
+    "type": "uint32_t",
+    "size": 4,
+    "initial": 0,
+    "external": false
+  },
+  {
+    "addr": "0x25c070",
+    "symbol": "panKeyState_25c070",
+    "type": "uint32_t",
+    "size": 4,
+    "initial": 0,
+    "external": false
+  },
+  {
+    "addr": "0x25c0cc",
+    "symbol": "panKeyState_25c0cc",
+    "type": "uint32_t",
+    "size": 4,
+    "initial": 0,
+    "external": false
+  },
+  {
+    "addr": "0x25c0f8",
+    "symbol": "panKeyState_25c0f8",
+    "type": "uint32_t",
+    "size": 4,
+    "initial": 0,
+    "external": false
+  },
+  {
+    "addr": "0x25c130",
+    "symbol": "panKeyState_25c130",
+    "type": "uint32_t",
+    "size": 4,
+    "initial": 0,
+    "external": false
+  },
+  {
+    "addr": "0x25c13c",
+    "symbol": "panKeyState_25c13c",
+    "type": "uint32_t",
+    "size": 4,
+    "initial": 0,
+    "external": false
+  }
+]

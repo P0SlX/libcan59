@@ -1,0 +1,331 @@
+{
+  "functions": 29,
+  "families": {
+    "Deal_Ver": 23,
+    "DealFactoryVer": 6
+  },
+  "details": [
+    {
+      "addr": "0x11c06e",
+      "name": "CCanGolfBase::Deal_Ver",
+      "clear_offset": "0x34c",
+      "clear_size": 80,
+      "fixed_copy": null,
+      "stops_at_nul": true,
+      "length_parameter": true,
+      "factory_length": null
+    },
+    {
+      "addr": "0x1343f6",
+      "name": "CCanFIAT::Deal_Ver",
+      "clear_offset": "0x34c",
+      "clear_size": 80,
+      "fixed_copy": 9,
+      "stops_at_nul": false,
+      "length_parameter": false,
+      "factory_length": null
+    },
+    {
+      "addr": "0x13f66c",
+      "name": "CCanKadjar::Deal_Ver",
+      "clear_offset": "0x34c",
+      "clear_size": 80,
+      "fixed_copy": null,
+      "stops_at_nul": false,
+      "length_parameter": true,
+      "factory_length": null
+    },
+    {
+      "addr": "0x149228",
+      "name": "CCanGeelyEC7::Deal_Ver",
+      "clear_offset": "0x34c",
+      "clear_size": 80,
+      "fixed_copy": 16,
+      "stops_at_nul": false,
+      "length_parameter": false,
+      "factory_length": null
+    },
+    {
+      "addr": "0x15f4d6",
+      "name": "CCanGolfBaseXp::Deal_Ver",
+      "clear_offset": "0x34c",
+      "clear_size": 80,
+      "fixed_copy": null,
+      "stops_at_nul": true,
+      "length_parameter": true,
+      "factory_length": null
+    },
+    {
+      "addr": "0x169af0",
+      "name": "CCanBenzHz::Deal_Ver",
+      "clear_offset": "0x34c",
+      "clear_size": 80,
+      "fixed_copy": 16,
+      "stops_at_nul": false,
+      "length_parameter": false,
+      "factory_length": null
+    },
+    {
+      "addr": "0x192414",
+      "name": "CCanProscheOd::Deal_Ver",
+      "clear_offset": "0x34c",
+      "clear_size": 80,
+      "fixed_copy": null,
+      "stops_at_nul": true,
+      "length_parameter": true,
+      "factory_length": null
+    },
+    {
+      "addr": "0x19f7d4",
+      "name": "CCanSenovaOd::Deal_Ver",
+      "clear_offset": "0x34c",
+      "clear_size": 80,
+      "fixed_copy": 16,
+      "stops_at_nul": false,
+      "length_parameter": false,
+      "factory_length": null
+    },
+    {
+      "addr": "0x1a8bd0",
+      "name": "CCanFlatRzc::Deal_Ver",
+      "clear_offset": "0x34c",
+      "clear_size": 80,
+      "fixed_copy": 16,
+      "stops_at_nul": false,
+      "length_parameter": false,
+      "factory_length": null
+    },
+    {
+      "addr": "0x1bd1c8",
+      "name": "CCanTeanaOldXc::Deal_Ver",
+      "clear_offset": "0x34c",
+      "clear_size": 80,
+      "fixed_copy": 12,
+      "stops_at_nul": false,
+      "length_parameter": false,
+      "factory_length": null
+    },
+    {
+      "addr": "0x1bd538",
+      "name": "CCanAudiRzc::Deal_Ver",
+      "clear_offset": "0x34c",
+      "clear_size": 80,
+      "fixed_copy": null,
+      "stops_at_nul": true,
+      "length_parameter": true,
+      "factory_length": null
+    },
+    {
+      "addr": "0x1c3f5c",
+      "name": "CCanBmwRzc::Deal_Ver",
+      "clear_offset": "0x34c",
+      "clear_size": 80,
+      "fixed_copy": null,
+      "stops_at_nul": true,
+      "length_parameter": true,
+      "factory_length": null
+    },
+    {
+      "addr": "0x1c6108",
+      "name": "CCanOpelAntaraOd::Deal_Ver",
+      "clear_offset": "0x34c",
+      "clear_size": 80,
+      "fixed_copy": 16,
+      "stops_at_nul": false,
+      "length_parameter": false,
+      "factory_length": null
+    },
+    {
+      "addr": "0x1c7fe2",
+      "name": "CCanTeanaOld5Xc::Deal_Ver",
+      "clear_offset": "0x34c",
+      "clear_size": 80,
+      "fixed_copy": 32,
+      "stops_at_nul": false,
+      "length_parameter": false,
+      "factory_length": null
+    },
+    {
+      "addr": "0x1c9480",
+      "name": "CCanFordXc::Deal_Ver",
+      "clear_offset": "0x34c",
+      "clear_size": 80,
+      "fixed_copy": 12,
+      "stops_at_nul": false,
+      "length_parameter": false,
+      "factory_length": null
+    },
+    {
+      "addr": "0x1d00b8",
+      "name": "CCanOpelAntaraLz::Deal_Ver",
+      "clear_offset": "0x34c",
+      "clear_size": 80,
+      "fixed_copy": 9,
+      "stops_at_nul": false,
+      "length_parameter": false,
+      "factory_length": null
+    },
+    {
+      "addr": "0x1d23f2",
+      "name": "CCanFreemontXc::Deal_Ver",
+      "clear_offset": "0x34c",
+      "clear_size": 80,
+      "fixed_copy": 9,
+      "stops_at_nul": false,
+      "length_parameter": false,
+      "factory_length": null
+    },
+    {
+      "addr": "0x1d6c20",
+      "name": "CCanBmwMiniOd::Deal_Ver",
+      "clear_offset": "0x34c",
+      "clear_size": 80,
+      "fixed_copy": null,
+      "stops_at_nul": false,
+      "length_parameter": true,
+      "factory_length": null
+    },
+    {
+      "addr": "0x1d782e",
+      "name": "CCanJiMaiFl::DealFactoryVer",
+      "clear_offset": "0xfbc",
+      "clear_size": 60,
+      "fixed_copy": null,
+      "stops_at_nul": false,
+      "length_parameter": false,
+      "factory_length": {
+        "source_offset": "0xefc",
+        "signed_clamp": 49,
+        "counter_offset": "0xb20",
+        "flags_after_copy": true
+      }
+    },
+    {
+      "addr": "0x1da436",
+      "name": "CCan_SGMW_Fl::DealFactoryVer",
+      "clear_offset": "0xf80",
+      "clear_size": 60,
+      "fixed_copy": null,
+      "stops_at_nul": false,
+      "length_parameter": false,
+      "factory_length": {
+        "source_offset": "0xefc",
+        "signed_clamp": 49,
+        "counter_offset": "0xb20",
+        "flags_after_copy": true
+      }
+    },
+    {
+      "addr": "0x1defc4",
+      "name": "CCanAudiXp::Deal_Ver",
+      "clear_offset": "0x34c",
+      "clear_size": 80,
+      "fixed_copy": null,
+      "stops_at_nul": true,
+      "length_parameter": true,
+      "factory_length": null
+    },
+    {
+      "addr": "0x1e09c6",
+      "name": "CCanBaicYuanbaoFl::DealFactoryVer",
+      "clear_offset": "0x39c",
+      "clear_size": 60,
+      "fixed_copy": null,
+      "stops_at_nul": false,
+      "length_parameter": false,
+      "factory_length": {
+        "source_offset": "0xefc",
+        "signed_clamp": 49,
+        "counter_offset": "0xb20",
+        "flags_after_copy": true
+      }
+    },
+    {
+      "addr": "0x1e16d4",
+      "name": "CCanSubaruForesterXbs::Deal_Ver",
+      "clear_offset": "0x34c",
+      "clear_size": 80,
+      "fixed_copy": 9,
+      "stops_at_nul": false,
+      "length_parameter": false,
+      "factory_length": null
+    },
+    {
+      "addr": "0x1e6bbe",
+      "name": "CCanGeelyBoyOd::Deal_Ver",
+      "clear_offset": "0x34c",
+      "clear_size": 80,
+      "fixed_copy": 16,
+      "stops_at_nul": false,
+      "length_parameter": false,
+      "factory_length": null
+    },
+    {
+      "addr": "0x1e8156",
+      "name": "CCanLincolnOd::Deal_Ver",
+      "clear_offset": "0x34c",
+      "clear_size": 80,
+      "fixed_copy": 12,
+      "stops_at_nul": false,
+      "length_parameter": false,
+      "factory_length": null
+    },
+    {
+      "addr": "0x1edba4",
+      "name": "CCan_BaicQd_Fl::DealFactoryVer",
+      "clear_offset": "0xf18",
+      "clear_size": 60,
+      "fixed_copy": null,
+      "stops_at_nul": false,
+      "length_parameter": false,
+      "factory_length": {
+        "source_offset": "0xefc",
+        "signed_clamp": 49,
+        "counter_offset": "0xb20",
+        "flags_after_copy": true
+      }
+    },
+    {
+      "addr": "0x1ef2fe",
+      "name": "CCan_WanXiang_Fl::DealFactoryVer",
+      "clear_offset": "0xf80",
+      "clear_size": 60,
+      "fixed_copy": null,
+      "stops_at_nul": false,
+      "length_parameter": false,
+      "factory_length": {
+        "source_offset": "0xefc",
+        "signed_clamp": 49,
+        "counter_offset": "0xb20",
+        "flags_after_copy": true
+      }
+    },
+    {
+      "addr": "0x1f4a04",
+      "name": "CCan_NewGoNow_Fl::DealFactoryVer",
+      "clear_offset": "0x3d8",
+      "clear_size": 60,
+      "fixed_copy": null,
+      "stops_at_nul": false,
+      "length_parameter": false,
+      "factory_length": {
+        "source_offset": "0xefc",
+        "signed_clamp": 49,
+        "counter_offset": "0xb20",
+        "flags_after_copy": true
+      }
+    },
+    {
+      "addr": "0x1f8cfc",
+      "name": "CCanShacManRzc::Deal_Ver",
+      "clear_offset": "0x34c",
+      "clear_size": 80,
+      "fixed_copy": null,
+      "stops_at_nul": true,
+      "length_parameter": true,
+      "factory_length": null
+    }
+  ],
+  "validation": "reports/arm-version-decoders-differential.json",
+  "scope": "Complete decoder bodies; exact clear spans, copy count rules and flag/counter updates retained. The differential test includes valid input aliases within the object; no out-of-bounds inputs are required."
+}

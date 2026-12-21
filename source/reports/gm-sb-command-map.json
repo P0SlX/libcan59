@@ -1,0 +1,150 @@
+[
+  {
+    "index": "393",
+    "table_vma": "0x254270",
+    "name": "GmSbAcSet",
+    "signature": "(II)V",
+    "pointer": "0xe0635",
+    "addr": "0xe0634",
+    "thumb": "True",
+    "symbols": "GmSbAcSet",
+    "caches": [
+      "0x25af6c"
+    ],
+    "arguments": [
+      {
+        "name": "arg0",
+        "jni_type": "jint"
+      },
+      {
+        "name": "arg1",
+        "jni_type": "jint"
+      }
+    ],
+    "return": "void"
+  },
+  {
+    "index": "501",
+    "table_vma": "0x254780",
+    "name": "GmSbCarModeCtl",
+    "signature": "(II)V",
+    "pointer": "0xe5499",
+    "addr": "0xe5498",
+    "thumb": "True",
+    "symbols": "GmSbCarModeCtl",
+    "caches": [
+      "0x25af6c"
+    ],
+    "arguments": [
+      {
+        "name": "arg0",
+        "jni_type": "jint"
+      },
+      {
+        "name": "arg1",
+        "jni_type": "jint"
+      }
+    ],
+    "return": "void"
+  },
+  {
+    "index": "502",
+    "table_vma": "0x25478c",
+    "name": "GmSbCarCameraCtl",
+    "signature": "(II)V",
+    "pointer": "0xe54b1",
+    "addr": "0xe54b0",
+    "thumb": "True",
+    "symbols": "GmSbCarCameraCtl",
+    "caches": [
+      "0x25af6c"
+    ],
+    "arguments": [
+      {
+        "name": "arg0",
+        "jni_type": "jint"
+      },
+      {
+        "name": "arg1",
+        "jni_type": "jint"
+      }
+    ],
+    "return": "void"
+  },
+  {
+    "index": "503",
+    "table_vma": "0x254798",
+    "name": "GmSbCarMoudleCtl",
+    "signature": "(II)V",
+    "pointer": "0xe54c9",
+    "addr": "0xe54c8",
+    "thumb": "True",
+    "symbols": "GmSbCarMoudleCtl",
+    "caches": [
+      "0x25af6c"
+    ],
+    "arguments": [
+      {
+        "name": "arg0",
+        "jni_type": "jint"
+      },
+      {
+        "name": "arg1",
+        "jni_type": "jint"
+      }
+    ],
+    "return": "void"
+  },
+  {
+    "index": "504",
+    "table_vma": "0x2547a4",
+    "name": "GmSbCarTouchCtl",
+    "signature": "(III)V",
+    "pointer": "0xe54e1",
+    "addr": "0xe54e0",
+    "thumb": "True",
+    "symbols": "GmSbCarTouchCtl",
+    "caches": [
+      "0x25af6c"
+    ],
+    "arguments": [
+      {
+        "name": "arg0",
+        "jni_type": "jint"
+      },
+      {
+        "name": "arg1",
+        "jni_type": "jint"
+      },
+      {
+        "name": "arg2",
+        "jni_type": "jint"
+      }
+    ],
+    "return": "void"
+  },
+  {
+    "index": "505",
+    "table_vma": "0x2547b0",
+    "name": "GmSbCarKeyCtl",
+    "signature": "(II)V",
+    "pointer": "0xe54fd",
+    "addr": "0xe54fc",
+    "thumb": "True",
+    "symbols": "GmSbCarKeyCtl",
+    "caches": [
+      "0x25af6c"
+    ],
+    "arguments": [
+      {
+        "name": "arg0",
+        "jni_type": "jint"
+      },
+      {
+        "name": "arg1",
+        "jni_type": "jint"
+      }
+    ],
+    "return": "void"
+  }
+]

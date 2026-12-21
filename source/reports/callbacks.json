@@ -1,0 +1,32 @@
+[
+  {
+    "addr": "0xc8cc0",
+    "name": "WinTrans",
+    "source": "abi/callbacks.cpp"
+  },
+  {
+    "addr": "0xc8ce8",
+    "name": "RightCameraCallBack",
+    "source": "abi/callbacks.cpp"
+  },
+  {
+    "addr": "0xc8d10",
+    "name": "OnStarCallBack",
+    "source": "abi/callbacks.cpp"
+  },
+  {
+    "addr": "0xc8d60",
+    "name": "Can_DebugData",
+    "source": "abi/callbacks.cpp"
+  },
+  {
+    "addr": "0xc87f0",
+    "name": "UpdateID3Info",
+    "source": "abi/callbacks.cpp"
+  },
+  {
+    "addr": "0xc8e4c",
+    "name": "KeyTrans",
+    "source": "abi/key_translation.cpp"
+  }
+]

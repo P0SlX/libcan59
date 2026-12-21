@@ -1,0 +1,650 @@
+{
+  "functions": 52,
+  "storage": "reports/source-selectors-globals.json",
+  "scalar_access_widths": "reports/source-selectors-global-widths.json",
+  "constant_tables": "reports/source-selectors-tables.json",
+  "entry_shims": [
+    {
+      "function": "0x122204",
+      "saved_registers": [
+        "r0",
+        "r1",
+        "r2"
+      ],
+      "original_entry": "122204: e92d 41ff    \tpush.w\t{r0, r1, r2, r3, r4, r5, r6, r7, r8, lr}",
+      "reason": "The iPod scratch contains entry registers. The original Can_GetIpodInfo returns 1 without writing; the Thumb tail branch passes R1/R2 to the C++ implementation without inventing public parameters."
+    },
+    {
+      "function": "0x1ba164",
+      "saved_registers": [
+        "r0",
+        "r1",
+        "r2"
+      ],
+      "original_entry": "1ba164: e92d 41ff    \tpush.w\t{r0, r1, r2, r3, r4, r5, r6, r7, r8, lr}",
+      "reason": "The iPod scratch contains entry registers. The original Can_GetIpodInfo returns 1 without writing; the Thumb tail branch passes R1/R2 to the C++ implementation without inventing public parameters."
+    }
+  ],
+  "restored_divisors": [
+    {
+      "call": "0x1223a6",
+      "evidence": [
+        "122392: f8d4 17d4    \tldr.w\tr1, [r4, #0x7d4]",
+        "122396: b911         \tcbnz\tr1, 0x12239e <_ZN11CCanHondaDA7SendSRCEv+0x19a> @ imm = #0x4",
+        "122398: f884 1a2d    \tstrb.w\tr1, [r4, #0xa2d]",
+        "12239c: e007         \tb\t0x1223ae <_ZN11CCanHondaDA7SendSRCEv+0x1aa> @ imm = #0xe",
+        "12239e: f8d4 37d0    \tldr.w\tr3, [r4, #0x7d0]",
+        "1223a2: 2064         \tmovs\tr0, #0x64",
+        "1223a4: 4358         \tmuls\tr0, r3, r0",
+        "1223a6: f0db ee1a    \tblx\t0x1fdfdc <__divsi3>     @ imm = #0xdbc34"
+      ]
+    },
+    {
+      "call": "0x122460",
+      "evidence": [
+        "122450: 9902         \tldr\tr1, [sp, #0x8]",
+        "122452: 2900         \tcmp\tr1, #0x0",
+        "122454: dd13         \tble\t0x12247e <_ZN11CCanHondaDA7SendSRCEv+0x27a> @ imm = #0x26",
+        "122456: 4288         \tcmp\tr0, r1",
+        "122458: dc11         \tbgt\t0x12247e <_ZN11CCanHondaDA7SendSRCEv+0x27a> @ imm = #0x22",
+        "12245a: 2364         \tmovs\tr3, #0x64",
+        "12245c: b280         \tuxth\tr0, r0",
+        "12245e: 4358         \tmuls\tr0, r3, r0",
+        "122460: f0db edbc    \tblx\t0x1fdfdc <__divsi3>     @ imm = #0xdbb78"
+      ]
+    },
+    {
+      "call": "0x1ba2ea",
+      "evidence": [
+        "1ba2d6: f8d4 17d4    \tldr.w\tr1, [r4, #0x7d4]",
+        "1ba2da: b911         \tcbnz\tr1, 0x1ba2e2 <_ZN14CCanHondaDARzc7SendSRCEv+0x17e> @ imm = #0x4",
+        "1ba2dc: f884 1a2d    \tstrb.w\tr1, [r4, #0xa2d]",
+        "1ba2e0: e007         \tb\t0x1ba2f2 <_ZN14CCanHondaDARzc7SendSRCEv+0x18e> @ imm = #0xe",
+        "1ba2e2: f8d4 37d0    \tldr.w\tr3, [r4, #0x7d0]",
+        "1ba2e6: 2064         \tmovs\tr0, #0x64",
+        "1ba2e8: 4358         \tmuls\tr0, r3, r0",
+        "1ba2ea: f043 ee78    \tblx\t0x1fdfdc <__divsi3>     @ imm = #0x43cf0"
+      ]
+    },
+    {
+      "call": "0x1ba3a4",
+      "evidence": [
+        "1ba394: 9902         \tldr\tr1, [sp, #0x8]",
+        "1ba396: 2900         \tcmp\tr1, #0x0",
+        "1ba398: dd13         \tble\t0x1ba3c2 <_ZN14CCanHondaDARzc7SendSRCEv+0x25e> @ imm = #0x26",
+        "1ba39a: 4288         \tcmp\tr0, r1",
+        "1ba39c: dc11         \tbgt\t0x1ba3c2 <_ZN14CCanHondaDARzc7SendSRCEv+0x25e> @ imm = #0x22",
+        "1ba39e: 2364         \tmovs\tr3, #0x64",
+        "1ba3a0: b280         \tuxth\tr0, r0",
+        "1ba3a2: 4358         \tmuls\tr0, r3, r0",
+        "1ba3a4: f043 ee1a    \tblx\t0x1fdfdc <__divsi3>     @ imm = #0x43c34"
+      ]
+    }
+  ],
+  "restored_format_words": [
+    {
+      "function": "0x136ea4",
+      "evidence": [
+        "136f74: 9000         \tstr\tr0, [sp]",
+        "136f76: 4638         \tmov\tr0, r7",
+        "136f78: f0c7 e820    \tblx\t0x1fdfbc <__aeabi_uidivmod> @ imm = #0xc7040",
+        "136f7c: 9b03         \tldr\tr3, [sp, #0xc]",
+        "136f7e: 4628         \tmov\tr0, r5",
+        "136f80: f853 202a    \tldr.w\tr2, [r3, r10, lsl #2]",
+        "136f84: 464b         \tmov\tr3, r9",
+        "136f86: 9101         \tstr\tr1, [sp, #0x4]",
+        "136f88: 4659         \tmov\tr1, r11",
+        "136f8a: e015         \tb\t0x136fb8 <_ZN12CCanChrOthRZ7SendSrcEv+0x114> @ imm = #0x2a"
+      ]
+    },
+    {
+      "function": "0x1d2584",
+      "evidence": [
+        "1d2608: 44fa         \tadd\tr10, pc",
+        "1d260a: 9000         \tstr\tr0, [sp]",
+        "1d260c: 4648         \tmov\tr0, r9",
+        "1d260e: f02b ecd6    \tblx\t0x1fdfbc <__aeabi_uidivmod> @ imm = #0x2b9ac",
+        "1d2612: 9101         \tstr\tr1, [sp, #0x4]",
+        "1d2614: e00f         \tb\t0x1d2636 <_ZN14CCanFreemontXc7SendSrcEv+0xb2> @ imm = #0x1e"
+      ]
+    }
+  ],
+  "restored_packet_length": {
+    "function": "0x1b7bec",
+    "evidence": [
+      "1b7d3e: f894 3f96    \tldrb.w\tr3, [r4, #0xf96]",
+      "1b7d42: b12b         \tcbz\tr3, 0x1b7d50 <_ZN13CCanPsaScrRzc7SendSrcEv+0x164> @ imm = #0xa",
+      "1b7d44: 6822         \tldr\tr2, [r4]",
+      "1b7d46: 4620         \tmov\tr0, r4",
+      "1b7d48: 2109         \tmovs\tr1, #0x9",
+      "1b7d4a: 6ad5         \tldr\tr5, [r2, #0x2c]",
+      "1b7d4c: 4632         \tmov\tr2, r6",
+      "1b7d4e: 47a8         \tblx\tr5"
+    ]
+  },
+  "packet_cache_region": {
+    "base": "0x25bcb8",
+    "size": 18,
+    "layout": [
+      {
+        "offset": 0,
+        "size": 1,
+        "use": "cached Bluetooth state"
+      },
+      {
+        "offset": 1,
+        "size": 6,
+        "use": "compared/copied packet bytes"
+      },
+      {
+        "offset": 7,
+        "size": 10,
+        "use": "backing gap preserved"
+      },
+      {
+        "offset": 17,
+        "size": 1,
+        "use": "retransmission count"
+      }
+    ],
+    "evidence": [
+      "156d2e: 4c19         \tldr\tr4, [pc, #0x64]         @ 0x156d94 <_ZN12CCanKrSeries7SendSrcEv+0x1a0>",
+      "156d30: a801         \tadd\tr0, sp, #0x4",
+      "156d32: 2206         \tmovs\tr2, #0x6",
+      "156d34: 447c         \tadd\tr4, pc",
+      "156d36: 1c65         \tadds\tr5, r4, #0x1",
+      "156d38: 4629         \tmov\tr1, r5",
+      "156d3a: f76d eade    \tblx\t0xc42f8 <.plt+0x158>    @ imm = #-0x92a44",
+      "156d4e: 4628         \tmov\tr0, r5",
+      "156d50: a901         \tadd\tr1, sp, #0x4",
+      "156d52: 2206         \tmovs\tr2, #0x6",
+      "156d54: f76d ea4c    \tblx\t0xc41f0 <.plt+0x50>     @ imm = #-0x92b68",
+      "156d58: 2300         \tmovs\tr3, #0x0",
+      "156d5a: e00a         \tb\t0x156d72 <_ZN12CCanKrSeries7SendSrcEv+0x17e> @ imm = #0x14",
+      "156d5c: 7c63         \tldrb\tr3, [r4, #0x11]",
+      "156d5e: b94b         \tcbnz\tr3, 0x156d74 <_ZN12CCanKrSeries7SendSrcEv+0x180> @ imm = #0x12",
+      "156d60: 683b         \tldr\tr3, [r7]",
+      "156d62: 4638         \tmov\tr0, r7",
+      "156d64: 2109         \tmovs\tr1, #0x9",
+      "156d66: aa01         \tadd\tr2, sp, #0x4",
+      "156d68: 6add         \tldr\tr5, [r3, #0x2c]",
+      "156d6a: 4643         \tmov\tr3, r8",
+      "156d6c: 47a8         \tblx\tr5",
+      "156d6e: 7c63         \tldrb\tr3, [r4, #0x11]",
+      "156d70: 3301         \tadds\tr3, #0x1",
+      "156d72: 7463         \tstrb\tr3, [r4, #0x11]"
+    ]
+  },
+  "remainder_calls": [
+    {
+      "address": "0x136f78",
+      "instruction": "136f78: f0c7 e820    \tblx\t0x1fdfbc <__aeabi_uidivmod> @ imm = #0xc7040"
+    },
+    {
+      "address": "0x136fa8",
+      "instruction": "136fa8: f0c7 e808    \tblx\t0x1fdfbc <__aeabi_uidivmod> @ imm = #0xc7010"
+    },
+    {
+      "address": "0x1413ec",
+      "instruction": "1413ec: f0bc ee64    \tblx\t0x1fe0b8 <__aeabi_idivmod> @ imm = #0xbccc8"
+    },
+    {
+      "address": "0x156ca8",
+      "instruction": "156ca8: f0a7 e988    \tblx\t0x1fdfbc <__aeabi_uidivmod> @ imm = #0xa7310"
+    },
+    {
+      "address": "0x1826f8",
+      "instruction": "1826f8: f07b ecde    \tblx\t0x1fe0b8 <__aeabi_idivmod> @ imm = #0x7b9bc"
+    },
+    {
+      "address": "0x1b7c94",
+      "instruction": "1b7c94: f046 e992    \tblx\t0x1fdfbc <__aeabi_uidivmod> @ imm = #0x46324"
+    },
+    {
+      "address": "0x1d10a4",
+      "instruction": "1d10a4: f02c ef8a    \tblx\t0x1fdfbc <__aeabi_uidivmod> @ imm = #0x2cf14"
+    },
+    {
+      "address": "0x1d260e",
+      "instruction": "1d260e: f02b ecd6    \tblx\t0x1fdfbc <__aeabi_uidivmod> @ imm = #0x2b9ac"
+    },
+    {
+      "address": "0x1d2630",
+      "instruction": "1d2630: f02b ecc4    \tblx\t0x1fdfbc <__aeabi_uidivmod> @ imm = #0x2b988"
+    }
+  ],
+  "stack_alignment": "Scratch extent is rounded up to 8 before forming aliases so every negative entry-SP offset retains its ARM alignment; particularly the byte at -0x105 and words at -0x104 in CheryAiRuize.",
+  "functions_detail": [
+    {
+      "addr": "0x122204",
+      "name": "CCanHondaDA::SendSRC",
+      "corrections": [
+        "Original PUSH saves R0/R1/R2 in the iPod scratch buffer; a Thumb entry shim preserves incoming R1/R2 for the C++ implementation. Restore R1 division denominators from this+7d4 and scratch word 2.",
+        "Recreate contiguous scratch storage using original offsets; initialize unused padding so partial-word updates do not read indeterminate bits. Payload bytes follow the original explicit stores.",
+        "Use int8_t for recovered signed-byte arithmetic/branches (LDRSB/SXTB); byte stores retain the same low eight bits."
+      ]
+    },
+    {
+      "addr": "0x127a78",
+      "name": "CCanPSA::SendSrc",
+      "corrections": [
+        "Recreate contiguous scratch storage using original offsets; initialize unused padding so partial-word updates do not read indeterminate bits. Payload bytes follow the original explicit stores.",
+        "Use int8_t for recovered signed-byte arithmetic/branches (LDRSB/SXTB); byte stores retain the same low eight bits."
+      ]
+    },
+    {
+      "addr": "0x12bb9c",
+      "name": "CCanChrysler::SendSrc",
+      "corrections": [
+        "Recreate contiguous scratch storage using original offsets; initialize unused padding so partial-word updates do not read indeterminate bits. Payload bytes follow the original explicit stores.",
+        "Use int8_t for recovered signed-byte arithmetic/branches (LDRSB/SXTB); byte stores retain the same low eight bits."
+      ]
+    },
+    {
+      "addr": "0x12d288",
+      "name": "CCanTrumpchi::SendSrc",
+      "corrections": [
+        "Restore direct SP-relative field copies using ARM load/store widths and statement addresses; see source-selectors-stack-copies.json.",
+        "Recreate contiguous scratch storage using original offsets; initialize unused padding so partial-word updates do not read indeterminate bits. Payload bytes follow the original explicit stores.",
+        "Use int8_t for recovered signed-byte arithmetic/branches (LDRSB/SXTB); byte stores retain the same low eight bits."
+      ]
+    },
+    {
+      "addr": "0x12e578",
+      "name": "CCanCrosstour14::SendSrc",
+      "corrections": [
+        "Recreate contiguous scratch storage using original offsets; initialize unused padding so partial-word updates do not read indeterminate bits. Payload bytes follow the original explicit stores."
+      ]
+    },
+    {
+      "addr": "0x131fbc",
+      "name": "CCanChryslerOther::SendSrc",
+      "corrections": [
+        "Recreate contiguous scratch storage using original offsets; initialize unused padding so partial-word updates do not read indeterminate bits. Payload bytes follow the original explicit stores.",
+        "Use int8_t for recovered signed-byte arithmetic/branches (LDRSB/SXTB); byte stores retain the same low eight bits."
+      ]
+    },
+    {
+      "addr": "0x136ea4",
+      "name": "CCanChrOthRZ::SendSrc",
+      "corrections": [
+        "Restore the fourth formatting argument (remainder) stored at SP+4 on preset/FM branches before sprintf.",
+        "Restore signed/unsigned R1 remainder at each AEABI divmod call before its consumer.",
+        "Use int8_t for recovered signed-byte arithmetic/branches (LDRSB/SXTB); byte stores retain the same low eight bits."
+      ]
+    },
+    {
+      "addr": "0x138150",
+      "name": "CCanCayenne::SendSRC",
+      "corrections": [
+        "Recreate contiguous scratch storage using original offsets; initialize unused padding so partial-word updates do not read indeterminate bits. Payload bytes follow the original explicit stores.",
+        "Use int8_t for recovered signed-byte arithmetic/branches (LDRSB/SXTB); byte stores retain the same low eight bits."
+      ]
+    },
+    {
+      "addr": "0x13b004",
+      "name": "CCanSenova::SendSRC",
+      "corrections": [
+        "Recreate contiguous scratch storage using original offsets; initialize unused padding so partial-word updates do not read indeterminate bits. Payload bytes follow the original explicit stores.",
+        "Use int8_t for recovered signed-byte arithmetic/branches (LDRSB/SXTB); byte stores retain the same low eight bits."
+      ]
+    },
+    {
+      "addr": "0x13e734",
+      "name": "CCanCheryTiggo::SendSRC",
+      "corrections": [
+        "Recreate contiguous scratch storage using original offsets; initialize unused padding so partial-word updates do not read indeterminate bits. Payload bytes follow the original explicit stores.",
+        "Use int8_t for recovered signed-byte arithmetic/branches (LDRSB/SXTB); byte stores retain the same low eight bits."
+      ]
+    },
+    {
+      "addr": "0x14120c",
+      "name": "CCanCheryAiRuize::SendSRC",
+      "corrections": [
+        "Restore signed/unsigned R1 remainder at each AEABI divmod call before its consumer.",
+        "Recreate contiguous scratch storage using original offsets; initialize unused padding so partial-word updates do not read indeterminate bits. Payload bytes follow the original explicit stores.",
+        "Use int8_t for recovered signed-byte arithmetic/branches (LDRSB/SXTB); byte stores retain the same low eight bits."
+      ]
+    },
+    {
+      "addr": "0x141e50",
+      "name": "CCanZHV3::SendSrc",
+      "corrections": [
+        "Recreate contiguous scratch storage using original offsets; initialize unused padding so partial-word updates do not read indeterminate bits. Payload bytes follow the original explicit stores.",
+        "Use int8_t for recovered signed-byte arithmetic/branches (LDRSB/SXTB); byte stores retain the same low eight bits."
+      ]
+    },
+    {
+      "addr": "0x148dcc",
+      "name": "CCanGeelyEC7::SendSRC",
+      "corrections": [
+        "Recreate contiguous scratch storage using original offsets; initialize unused padding so partial-word updates do not read indeterminate bits. Payload bytes follow the original explicit stores.",
+        "Use int8_t for recovered signed-byte arithmetic/branches (LDRSB/SXTB); byte stores retain the same low eight bits."
+      ]
+    },
+    {
+      "addr": "0x1497dc",
+      "name": "CCanCS75::SendSrc",
+      "corrections": [
+        "Recreate contiguous scratch storage using original offsets; initialize unused padding so partial-word updates do not read indeterminate bits. Payload bytes follow the original explicit stores.",
+        "Use int8_t for recovered signed-byte arithmetic/branches (LDRSB/SXTB); byte stores retain the same low eight bits."
+      ]
+    },
+    {
+      "addr": "0x14cdd4",
+      "name": "CCanCcH2::SendSrc",
+      "corrections": [
+        "Recreate contiguous scratch storage using original offsets; initialize unused padding so partial-word updates do not read indeterminate bits. Payload bytes follow the original explicit stores.",
+        "Use int8_t for recovered signed-byte arithmetic/branches (LDRSB/SXTB); byte stores retain the same low eight bits."
+      ]
+    },
+    {
+      "addr": "0x14fd08",
+      "name": "CCanHT_X7::SendSRC",
+      "corrections": [
+        "Recreate contiguous scratch storage using original offsets; initialize unused padding so partial-word updates do not read indeterminate bits. Payload bytes follow the original explicit stores.",
+        "Use int8_t for recovered signed-byte arithmetic/branches (LDRSB/SXTB); byte stores retain the same low eight bits."
+      ]
+    },
+    {
+      "addr": "0x150216",
+      "name": "CCanChryslerOne::SendSRC",
+      "corrections": [
+        "Recreate contiguous scratch storage using original offsets; initialize unused padding so partial-word updates do not read indeterminate bits. Payload bytes follow the original explicit stores."
+      ]
+    },
+    {
+      "addr": "0x152410",
+      "name": "CCanGeelyBoy::SendSRC",
+      "corrections": [
+        "Recreate contiguous scratch storage using original offsets; initialize unused padding so partial-word updates do not read indeterminate bits. Payload bytes follow the original explicit stores.",
+        "Use int8_t for recovered signed-byte arithmetic/branches (LDRSB/SXTB); byte stores retain the same low eight bits."
+      ]
+    },
+    {
+      "addr": "0x152e78",
+      "name": "CCanDfJyX5::SendSrc",
+      "corrections": [
+        "Incoming saved scratch bits outside the transmitted extent are discarded; explicit packet stores remain unchanged.",
+        "Incoming saved scratch bits outside the transmitted extent are discarded; explicit packet stores remain unchanged.",
+        "Recreate contiguous scratch storage using original offsets; initialize unused padding so partial-word updates do not read indeterminate bits. Payload bytes follow the original explicit stores.",
+        "Use int8_t for recovered signed-byte arithmetic/branches (LDRSB/SXTB); byte stores retain the same low eight bits."
+      ]
+    },
+    {
+      "addr": "0x156bf4",
+      "name": "CCanKrSeries::SendSrc",
+      "corrections": [
+        "Restore signed/unsigned R1 remainder at each AEABI divmod call before its consumer.",
+        "Recreate contiguous scratch storage using original offsets; initialize unused padding so partial-word updates do not read indeterminate bits. Payload bytes follow the original explicit stores.",
+        "Use int8_t for recovered signed-byte arithmetic/branches (LDRSB/SXTB); byte stores retain the same low eight bits."
+      ]
+    },
+    {
+      "addr": "0x15b26a",
+      "name": "CCanChrOthXbs::SendSrc",
+      "corrections": [
+        "Recreate contiguous scratch storage using original offsets; initialize unused padding so partial-word updates do not read indeterminate bits. Payload bytes follow the original explicit stores.",
+        "Use int8_t for recovered signed-byte arithmetic/branches (LDRSB/SXTB); byte stores retain the same low eight bits."
+      ]
+    },
+    {
+      "addr": "0x169438",
+      "name": "CCanHanT_OD::SendSRC",
+      "corrections": [
+        "Recreate contiguous scratch storage using original offsets; initialize unused padding so partial-word updates do not read indeterminate bits. Payload bytes follow the original explicit stores.",
+        "Use int8_t for recovered signed-byte arithmetic/branches (LDRSB/SXTB); byte stores retain the same low eight bits."
+      ]
+    },
+    {
+      "addr": "0x1726b0",
+      "name": "CCanFordRzc::SendSrc",
+      "corrections": [
+        "Recreate contiguous scratch storage using original offsets; initialize unused padding so partial-word updates do not read indeterminate bits. Payload bytes follow the original explicit stores.",
+        "Use int8_t for recovered signed-byte arithmetic/branches (LDRSB/SXTB); byte stores retain the same low eight bits."
+      ]
+    },
+    {
+      "addr": "0x1825f8",
+      "name": "CCanChryslerWc::SendSrc",
+      "corrections": [
+        "Restore signed/unsigned R1 remainder at each AEABI divmod call before its consumer.",
+        "Recreate contiguous scratch storage using original offsets; initialize unused padding so partial-word updates do not read indeterminate bits. Payload bytes follow the original explicit stores."
+      ]
+    },
+    {
+      "addr": "0x188d30",
+      "name": "CCanChryslerCompassWc::SendSrc",
+      "corrections": [
+        "Recreate contiguous scratch storage using original offsets; initialize unused padding so partial-word updates do not read indeterminate bits. Payload bytes follow the original explicit stores."
+      ]
+    },
+    {
+      "addr": "0x19f30c",
+      "name": "CCanSenovaOd::SendSRC",
+      "corrections": [
+        "Recreate contiguous scratch storage using original offsets; initialize unused padding so partial-word updates do not read indeterminate bits. Payload bytes follow the original explicit stores.",
+        "Use int8_t for recovered signed-byte arithmetic/branches (LDRSB/SXTB); byte stores retain the same low eight bits."
+      ]
+    },
+    {
+      "addr": "0x1a35d8",
+      "name": "CCanChryslerOneHc::SendSRC",
+      "corrections": [
+        "Recreate contiguous scratch storage using original offsets; initialize unused padding so partial-word updates do not read indeterminate bits. Payload bytes follow the original explicit stores."
+      ]
+    },
+    {
+      "addr": "0x1a6278",
+      "name": "CCanChryslerTxb::SendSrc",
+      "corrections": [
+        "Recreate contiguous scratch storage using original offsets; initialize unused padding so partial-word updates do not read indeterminate bits. Payload bytes follow the original explicit stores.",
+        "Use int8_t for recovered signed-byte arithmetic/branches (LDRSB/SXTB); byte stores retain the same low eight bits."
+      ]
+    },
+    {
+      "addr": "0x1a6e88",
+      "name": "CCanRenaulKoleosXfy::SendSrc",
+      "corrections": [
+        "Recreate contiguous scratch storage using original offsets; initialize unused padding so partial-word updates do not read indeterminate bits. Payload bytes follow the original explicit stores.",
+        "Use int8_t for recovered signed-byte arithmetic/branches (LDRSB/SXTB); byte stores retain the same low eight bits."
+      ]
+    },
+    {
+      "addr": "0x1a7bf0",
+      "name": "CCanNissanXfy::SendSrc",
+      "corrections": [
+        "Recreate contiguous scratch storage using original offsets; initialize unused padding so partial-word updates do not read indeterminate bits. Payload bytes follow the original explicit stores.",
+        "Use int8_t for recovered signed-byte arithmetic/branches (LDRSB/SXTB); byte stores retain the same low eight bits."
+      ]
+    },
+    {
+      "addr": "0x1b2f28",
+      "name": "CCanAlfaRomeo::SendSRC",
+      "corrections": [
+        "Recreate contiguous scratch storage using original offsets; initialize unused padding so partial-word updates do not read indeterminate bits. Payload bytes follow the original explicit stores.",
+        "Use int8_t for recovered signed-byte arithmetic/branches (LDRSB/SXTB); byte stores retain the same low eight bits."
+      ]
+    },
+    {
+      "addr": "0x1b385a",
+      "name": "CCanBMW_LZ::SendSrc",
+      "corrections": [
+        "Incoming saved scratch bits outside the transmitted extent are discarded; explicit packet stores remain unchanged.",
+        "Recreate contiguous scratch storage using original offsets; initialize unused padding so partial-word updates do not read indeterminate bits. Payload bytes follow the original explicit stores.",
+        "Use int8_t for recovered signed-byte arithmetic/branches (LDRSB/SXTB); byte stores retain the same low eight bits."
+      ]
+    },
+    {
+      "addr": "0x1b6ac4",
+      "name": "CCan_Iveco_Rzc::SendSRC",
+      "corrections": [
+        "Recreate contiguous scratch storage using original offsets; initialize unused padding so partial-word updates do not read indeterminate bits. Payload bytes follow the original explicit stores.",
+        "Use int8_t for recovered signed-byte arithmetic/branches (LDRSB/SXTB); byte stores retain the same low eight bits."
+      ]
+    },
+    {
+      "addr": "0x1b7440",
+      "name": "CCanSwmRzc::SendSRC",
+      "corrections": [
+        "Recreate contiguous scratch storage using original offsets; initialize unused padding so partial-word updates do not read indeterminate bits. Payload bytes follow the original explicit stores.",
+        "Use int8_t for recovered signed-byte arithmetic/branches (LDRSB/SXTB); byte stores retain the same low eight bits."
+      ]
+    },
+    {
+      "addr": "0x1b7bec",
+      "name": "CCanPsaScrRzc::SendSrc",
+      "corrections": [
+        "Restore SendCanData length retained in R3 by LDRB this+f96 at 1b7d3e through call 1b7d4e.",
+        "Restore signed/unsigned R1 remainder at each AEABI divmod call before its consumer.",
+        "Use int8_t for recovered signed-byte arithmetic/branches (LDRSB/SXTB); byte stores retain the same low eight bits."
+      ]
+    },
+    {
+      "addr": "0x1b8532",
+      "name": "CCanSubuarXp::SendSrc",
+      "corrections": [
+        "Recreate contiguous scratch storage using original offsets; initialize unused padding so partial-word updates do not read indeterminate bits. Payload bytes follow the original explicit stores.",
+        "Use int8_t for recovered signed-byte arithmetic/branches (LDRSB/SXTB); byte stores retain the same low eight bits."
+      ]
+    },
+    {
+      "addr": "0x1ba164",
+      "name": "CCanHondaDARzc::SendSRC",
+      "corrections": [
+        "Original PUSH saves R0/R1/R2 in the iPod scratch buffer; a Thumb entry shim preserves incoming R1/R2 for the C++ implementation. Restore R1 division denominators from this+7d4 and scratch word 2.",
+        "Recreate contiguous scratch storage using original offsets; initialize unused padding so partial-word updates do not read indeterminate bits. Payload bytes follow the original explicit stores.",
+        "Use int8_t for recovered signed-byte arithmetic/branches (LDRSB/SXTB); byte stores retain the same low eight bits."
+      ]
+    },
+    {
+      "addr": "0x1bdd54",
+      "name": "CCan_Iveco2_Rzc::SendSRC",
+      "corrections": [
+        "Recreate contiguous scratch storage using original offsets; initialize unused padding so partial-word updates do not read indeterminate bits. Payload bytes follow the original explicit stores.",
+        "Use int8_t for recovered signed-byte arithmetic/branches (LDRSB/SXTB); byte stores retain the same low eight bits."
+      ]
+    },
+    {
+      "addr": "0x1c0434",
+      "name": "CCanCheryTiggoXp::SendSRC",
+      "corrections": [
+        "Recreate contiguous scratch storage using original offsets; initialize unused padding so partial-word updates do not read indeterminate bits. Payload bytes follow the original explicit stores.",
+        "Use int8_t for recovered signed-byte arithmetic/branches (LDRSB/SXTB); byte stores retain the same low eight bits."
+      ]
+    },
+    {
+      "addr": "0x1c2ebc",
+      "name": "CCanRenaulKoleosBaogu::SendSrc",
+      "corrections": [
+        "Recreate contiguous scratch storage using original offsets; initialize unused padding so partial-word updates do not read indeterminate bits. Payload bytes follow the original explicit stores.",
+        "Use int8_t for recovered signed-byte arithmetic/branches (LDRSB/SXTB); byte stores retain the same low eight bits."
+      ]
+    },
+    {
+      "addr": "0x1c883c",
+      "name": "CCanChryslerCnbt::SendSrc",
+      "corrections": [
+        "Incoming saved scratch bits outside the transmitted extent are discarded; explicit packet stores remain unchanged.",
+        "Incoming saved scratch bits outside the transmitted extent are discarded; explicit packet stores remain unchanged.",
+        "Recreate contiguous scratch storage using original offsets; initialize unused padding so partial-word updates do not read indeterminate bits. Payload bytes follow the original explicit stores.",
+        "Use int8_t for recovered signed-byte arithmetic/branches (LDRSB/SXTB); byte stores retain the same low eight bits."
+      ]
+    },
+    {
+      "addr": "0x1d0fa0",
+      "name": "CCanLandRover_Lz::SendSrc",
+      "corrections": [
+        "Restore signed/unsigned R1 remainder at each AEABI divmod call before its consumer.",
+        "Recreate contiguous scratch storage using original offsets; initialize unused padding so partial-word updates do not read indeterminate bits. Payload bytes follow the original explicit stores."
+      ]
+    },
+    {
+      "addr": "0x1d2584",
+      "name": "CCanFreemontXc::SendSrc",
+      "corrections": [
+        "Initialize an extra formatting word ignored by AM formats; FM branches still overwrite it with the recovered remainder.",
+        "Restore the fourth formatting argument (remainder) stored at SP+4 on preset/FM branches before sprintf.",
+        "Restore signed/unsigned R1 remainder at each AEABI divmod call before its consumer.",
+        "Recreate contiguous scratch storage using original offsets; initialize unused padding so partial-word updates do not read indeterminate bits. Payload bytes follow the original explicit stores."
+      ]
+    },
+    {
+      "addr": "0x1d7b58",
+      "name": "CCanBusESSE::SendSrc",
+      "corrections": [
+        "Recreate contiguous scratch storage using original offsets; initialize unused padding so partial-word updates do not read indeterminate bits. Payload bytes follow the original explicit stores.",
+        "Use int8_t for recovered signed-byte arithmetic/branches (LDRSB/SXTB); byte stores retain the same low eight bits."
+      ]
+    },
+    {
+      "addr": "0x1d891c",
+      "name": "CCanJaguar2Lz::SendSrc",
+      "corrections": [
+        "Recreate contiguous scratch storage using original offsets; initialize unused padding so partial-word updates do not read indeterminate bits. Payload bytes follow the original explicit stores.",
+        "Use int8_t for recovered signed-byte arithmetic/branches (LDRSB/SXTB); byte stores retain the same low eight bits."
+      ]
+    },
+    {
+      "addr": "0x1e2c98",
+      "name": "CCanAudi2Lz::SendSrc",
+      "corrections": [
+        "Incoming saved scratch bits outside the transmitted extent are discarded; explicit packet stores remain unchanged.",
+        "Recreate contiguous scratch storage using original offsets; initialize unused padding so partial-word updates do not read indeterminate bits. Payload bytes follow the original explicit stores.",
+        "Use int8_t for recovered signed-byte arithmetic/branches (LDRSB/SXTB); byte stores retain the same low eight bits."
+      ]
+    },
+    {
+      "addr": "0x1e3690",
+      "name": "CCanMaserati13_19Lz::SendSrc",
+      "corrections": [
+        "Incoming saved scratch bits outside the transmitted extent are discarded; explicit packet stores remain unchanged.",
+        "Recreate contiguous scratch storage using original offsets; initialize unused padding so partial-word updates do not read indeterminate bits. Payload bytes follow the original explicit stores.",
+        "Use int8_t for recovered signed-byte arithmetic/branches (LDRSB/SXTB); byte stores retain the same low eight bits."
+      ]
+    },
+    {
+      "addr": "0x1e3fd6",
+      "name": "CCanMaserati04_12Lz::SendSrc",
+      "corrections": [
+        "Incoming saved scratch bits outside the transmitted extent are discarded; explicit packet stores remain unchanged.",
+        "Recreate contiguous scratch storage using original offsets; initialize unused padding so partial-word updates do not read indeterminate bits. Payload bytes follow the original explicit stores.",
+        "Use int8_t for recovered signed-byte arithmetic/branches (LDRSB/SXTB); byte stores retain the same low eight bits."
+      ]
+    },
+    {
+      "addr": "0x1ee604",
+      "name": "CCanAlfaRomeoLz::SendSrc",
+      "corrections": [
+        "Recreate contiguous scratch storage using original offsets; initialize unused padding so partial-word updates do not read indeterminate bits. Payload bytes follow the original explicit stores.",
+        "Use int8_t for recovered signed-byte arithmetic/branches (LDRSB/SXTB); byte stores retain the same low eight bits."
+      ]
+    },
+    {
+      "addr": "0x1f5c64",
+      "name": "CCanCayenneTd::SendSRC",
+      "corrections": [
+        "Recreate contiguous scratch storage using original offsets; initialize unused padding so partial-word updates do not read indeterminate bits. Payload bytes follow the original explicit stores.",
+        "Use int8_t for recovered signed-byte arithmetic/branches (LDRSB/SXTB); byte stores retain the same low eight bits."
+      ]
+    },
+    {
+      "addr": "0x1f6700",
+      "name": "CCanHondaCivicLz::SendSrc",
+      "corrections": [
+        "Recreate contiguous scratch storage using original offsets; initialize unused padding so partial-word updates do not read indeterminate bits. Payload bytes follow the original explicit stores.",
+        "Use int8_t for recovered signed-byte arithmetic/branches (LDRSB/SXTB); byte stores retain the same low eight bits."
+      ]
+    },
+    {
+      "addr": "0x1f70d4",
+      "name": "CCan_Naveco_Ts::SendSRC",
+      "corrections": [
+        "Recreate contiguous scratch storage using original offsets; initialize unused padding so partial-word updates do not read indeterminate bits. Payload bytes follow the original explicit stores.",
+        "Use int8_t for recovered signed-byte arithmetic/branches (LDRSB/SXTB); byte stores retain the same low eight bits."
+      ]
+    }
+  ],
+  "validation": "reports/arm-source-selectors-differential.json",
+  "scope": "Static evidence for these 52 functions; not proof of whole-library linking or universal behavior of dependencies."
+}

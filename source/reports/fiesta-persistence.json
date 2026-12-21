@@ -1,0 +1,42 @@
+[
+  {
+    "addr": "0x13e0a8",
+    "name": "CCanOldFiesta::IsFolderExist(char const*)",
+    "symbols": [
+      "_ZN13CCanOldFiesta13IsFolderExistEPKc"
+    ],
+    "source": "abi/fiesta_persistence.cpp"
+  },
+  {
+    "addr": "0x13e0bc",
+    "name": "CCanOldFiesta::MakeDir(char const*)",
+    "symbols": [
+      "_ZN13CCanOldFiesta7MakeDirEPKc"
+    ],
+    "source": "abi/fiesta_persistence.cpp"
+  },
+  {
+    "addr": "0x13e0f8",
+    "name": "CCanOldFiesta::CalcDataSum()",
+    "symbols": [
+      "_ZN13CCanOldFiesta11CalcDataSumEv"
+    ],
+    "source": "abi/fiesta_persistence.cpp"
+  },
+  {
+    "addr": "0x13e120",
+    "name": "CCanOldFiesta::SaveData()",
+    "symbols": [
+      "_ZN13CCanOldFiesta8SaveDataEv"
+    ],
+    "source": "abi/fiesta_persistence.cpp"
+  },
+  {
+    "addr": "0x13e18c",
+    "name": "CCanOldFiesta::GetData()",
+    "symbols": [
+      "_ZN13CCanOldFiesta7GetDataEv"
+    ],
+    "source": "abi/fiesta_persistence.cpp"
+  }
+]

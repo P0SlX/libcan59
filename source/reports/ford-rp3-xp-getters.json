@@ -1,0 +1,39 @@
+[
+  {
+    "index": "1956",
+    "table_vma": "0x258bb4",
+    "name": "FordRp3XpGetFrontCamera",
+    "signature": "(Lcom/lgb/canmodule/CanDataInfo$FordRp3XpFrontCamera;)V",
+    "pointer": "0x113edd",
+    "addr": "0x113edc",
+    "thumb": "True",
+    "symbols": [
+      "FordRp3XpGetFrontCamera"
+    ],
+    "return": "void",
+    "arguments": [
+      {
+        "type": "void*",
+        "jni_type": "jobject",
+        "name": "arg0",
+        "signature": "Lcom/lgb/canmodule/CanDataInfo$FordRp3XpFrontCamera;"
+      }
+    ],
+    "source": "abi/ford_rp3_xp_getters.cpp",
+    "returncode": 0,
+    "error": null,
+    "output": "evidence/typed-ford-rp3-xp-getters/113edc.c",
+    "assertions": "evidence/typed-ford-rp3-xp-getters/batch.assertions",
+    "assertions_sha256": "384c9588a4f597c46cfaccd3b26cce4a23cb28017604328718a9afa052be94a0",
+    "output_sha256": "74612fa78f39a491a390a81aafc2dcbeff38512fab395632fc3127b9ab7c104b",
+    "json_output": "evidence/typed-ford-rp3-xp-getters/batch.json",
+    "json_sha256": "596f1a4175546e662b6bcee79f33d37f83b8ef522e7065d1bf2049b4eb3bb4a8",
+    "caches": [
+      "0x25b2d8"
+    ],
+    "evidence": "evidence/ford-rp3-xp-getters.asm",
+    "assembly_corrections": [
+      "Use the shared dataHandler and original nativeCache slot identities; preserve cached pointer selection, scalar/array field order and interleaved update clears."
+    ]
+  }
+]

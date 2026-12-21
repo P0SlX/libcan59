@@ -1,0 +1,24 @@
+{
+  "functions": 856,
+  "trials_per_function": 8,
+  "comparisons": 6848,
+  "returncode": 0,
+  "stdout": "PASS: destructor dependency order, object memory, vtables and returns match original ARM\n",
+  "stderr": "",
+  "scope": "Whole destructor functions versus original ARM, with recording base destructor and external close/free dependencies; derived destructor chains execute fully. Compare all 128 KiB object buffer bytes, relocated vtable identity, ordered calls and r0. Eight initial memory patterns. Vtable entries validated separately; dependency behavior is outside this test.",
+  "source_sha256": {
+    "../libcan59.so": "2b2b7f57833299ce909706a4e23549bcfe0f1d106ef3204243a0fc4098e45a84",
+    "../reverse-engineering/recovered/index.json": "7852b78f9e76af7d9d7b2dcdf6b82eb92a8d782e9da8106342f30c7caeda02ac",
+    "../reverse-engineering/scripts/inventory.py": "3e0d6f0f5af8b921d15ee902aed0e13ceb7c4ff3965ee3f6407729552b6c0240",
+    "abi/destructors.cpp": "10da907078201f0e26f0276e9a11b264e120c2c1a169a1224429bf28dcfd562c",
+    "include/can59/abi/Destructors.hpp": "36ae4182321884c1c7ee4a6fd21022ad5af345896ef677e99608d6b78ddae8fc",
+    "include/can59/abi/Vtables.hpp": "b11f86c87fc3d9361b18055565aba4f567c09119d045eb7f8156b5f62b19c66e",
+    "reports/destructor-dependencies.json": "661ba92cb92ef8eba0ab36a419ed66b4ea1aa55dbe63596ebf08673c4e5a4359",
+    "reports/destructors.json": "be975050009d3d8d49a3ec6bc2a15e6f6c6c78201a7377ddfc6cb2ec82ce6f01",
+    "reports/vtables.json": "0e310fb0bab79a58cbf4bf8da1b2c94efc1e3f94cf9c83b51630d0aad6442afa",
+    "tests/support/legacy_symbols.hpp": "122fbb4a0acb8908e20ddf59b02134c6052b84bb9962091f1faf5e5e34926f76",
+    "tools/test_destructors_arm.py": "0c6def71756114084a5496a93d5a1b2677f9d411ceb19d2757323fbcbd59dbc8",
+    "tools/test_provenance.py": "a3f50e9681685ddcbec00b70afe27d0838b5a59346caf37f287c621e5e9a9ebb",
+    "tools/toolchain.py": "ea525fa4ab4b06c3fc3c2c41c3f3ca70de20e403104288cc658a43c309c50120"
+  }
+}

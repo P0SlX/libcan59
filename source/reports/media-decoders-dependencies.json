@@ -1,0 +1,107 @@
+{
+  "0xc48d0": {
+    "addr": "0xc48d0",
+    "name": "CCan::GotoWin(int)",
+    "symbol": "_ZN4CCan7GotoWinEi",
+    "types": [
+      "void*",
+      "int"
+    ],
+    "return": "unsigned int",
+    "member": true,
+    "inferred_kuna_return": "unsigned int"
+  },
+  "0xc7e16": {
+    "addr": "0xc7e16",
+    "name": "CCanHanler::GetFsCanTp()",
+    "symbol": "_ZN10CCanHanler10GetFsCanTpEv",
+    "types": [],
+    "return": "unsigned int",
+    "member": false,
+    "inferred_kuna_return": "void"
+  },
+  "0x1591e8": {
+    "addr": "0x1591e8",
+    "name": "CCanTeanaOld::BcdToDec(unsigned char)",
+    "symbol": "_ZN12CCanTeanaOld8BcdToDecEh",
+    "types": [
+      "void*",
+      "unsigned char"
+    ],
+    "return": "unsigned int",
+    "member": true,
+    "inferred_kuna_return": "uint4"
+  },
+  "0x15cb5a": {
+    "addr": "0x15cb5a",
+    "name": "CCanAccord8::BcdToDec(unsigned char)",
+    "symbol": "_ZN11CCanAccord88BcdToDecEh",
+    "types": [
+      "void*",
+      "unsigned char"
+    ],
+    "return": "unsigned int",
+    "member": true,
+    "inferred_kuna_return": "uint4"
+  },
+  "0x185c34": {
+    "addr": "0x185c34",
+    "name": "CCanCrownWc::BcdToDec(unsigned char)",
+    "symbol": "_ZN11CCanCrownWc8BcdToDecEh",
+    "types": [
+      "void*",
+      "unsigned char"
+    ],
+    "return": "unsigned int",
+    "member": true,
+    "inferred_kuna_return": "uint4"
+  },
+  "0x1937a2": {
+    "addr": "0x1937a2",
+    "name": "CCanNissanRzc::BcdToDec(unsigned char)",
+    "symbol": "_ZN13CCanNissanRzc8BcdToDecEh",
+    "types": [
+      "void*",
+      "unsigned char"
+    ],
+    "return": "unsigned int",
+    "member": true,
+    "inferred_kuna_return": "uint4"
+  },
+  "0x1ad89c": {
+    "addr": "0x1ad89c",
+    "name": "CCanAccord8_Xbs::BcdToDec(unsigned char)",
+    "symbol": "_ZN15CCanAccord8_Xbs8BcdToDecEh",
+    "types": [
+      "void*",
+      "unsigned char"
+    ],
+    "return": "unsigned int",
+    "member": true,
+    "inferred_kuna_return": "uint4"
+  },
+  "0x1c0af8": {
+    "addr": "0x1c0af8",
+    "name": "CCanCrownhWc::BcdToDec(unsigned char)",
+    "symbol": "_ZN12CCanCrownhWc8BcdToDecEh",
+    "types": [
+      "void*",
+      "unsigned char"
+    ],
+    "return": "unsigned int",
+    "member": true,
+    "inferred_kuna_return": "uint4"
+  },
+  "0xc83e8": {
+    "addr": "0xc83e8",
+    "name": "SetCans(unsigned char, unsigned char)",
+    "symbol": "_Z7SetCanshh",
+    "types": [
+      "unsigned char",
+      "unsigned char"
+    ],
+    "return": "void",
+    "member": false,
+    "inferred_kuna_return": "void"
+  }
+}

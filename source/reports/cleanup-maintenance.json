@@ -1,0 +1,3213 @@
+{
+  "removed": [
+    {
+      "path": "build-differential",
+      "bytes": 318130
+    },
+    {
+      "path": "build-jni-differential",
+      "bytes": 5343372
+    },
+    {
+      "path": "build-native-differential",
+      "bytes": 19313519
+    },
+    {
+      "path": "build-command-differential",
+      "bytes": 5901923
+    },
+    {
+      "path": "build-native-commands-differential",
+      "bytes": 637904
+    },
+    {
+      "path": "build-state-differential",
+      "bytes": 5825711
+    },
+    {
+      "path": "build-lifecycle-differential",
+      "bytes": 4990389
+    },
+    {
+      "path": "build-constructors-differential",
+      "bytes": 5649233
+    },
+    {
+      "path": "build-destructors-differential",
+      "bytes": 5688038
+    },
+    {
+      "path": "build-factory-differential",
+      "bytes": 5639678
+    },
+    {
+      "path": "build-onload-differential",
+      "bytes": 5950159
+    },
+    {
+      "path": "build-startup-differential",
+      "bytes": 5477100
+    },
+    {
+      "path": "build-callbacks-differential",
+      "bytes": 5432427
+    },
+    {
+      "path": "build-base-control-differential",
+      "bytes": 5440730
+    },
+    {
+      "path": "build-version-messages-differential",
+      "bytes": 5491719
+    },
+    {
+      "path": "build-media-bridge-differential",
+      "bytes": 5448694
+    },
+    {
+      "path": "build-arm-sender-differential",
+      "bytes": 5434048
+    },
+    {
+      "path": "build-equalizer-differential",
+      "bytes": 5433890
+    },
+    {
+      "path": "build-handler-differential",
+      "bytes": 5437095
+    },
+    {
+      "path": "build-radar-differential",
+      "bytes": 5466753
+    },
+    {
+      "path": "build-profile-initializers-differential",
+      "bytes": 5968542
+    },
+    {
+      "path": "build-fiesta-persistence-differential",
+      "bytes": 5433575
+    },
+    {
+      "path": "build-profile-lifecycle-differential",
+      "bytes": 5637423
+    },
+    {
+      "path": "build-packet-decoders-differential",
+      "bytes": 5540162
+    },
+    {
+      "path": "build-message-dispatchers-differential",
+      "bytes": 9363887
+    },
+    {
+      "path": "build-temperature-conversions-differential",
+      "bytes": 5632513
+    },
+    {
+      "path": "build-climate-decoders-differential",
+      "bytes": 6094822
+    },
+    {
+      "path": "build-climate-integrated-differential",
+      "bytes": 5882806
+    },
+    {
+      "path": "build-temperature-aux-differential",
+      "bytes": 5453698
+    },
+    {
+      "path": "build-radar-decoders-differential",
+      "bytes": 6426779
+    },
+    {
+      "path": "build-radar-integrated-differential",
+      "bytes": 5897318
+    },
+    {
+      "path": "build-radar-aux-differential",
+      "bytes": 5459720
+    },
+    {
+      "path": "build-source-senders-differential",
+      "bytes": 6155360
+    },
+    {
+      "path": "build-source-packets-differential",
+      "bytes": 5496260
+    },
+    {
+      "path": "build-source-integrated-differential",
+      "bytes": 6191171
+    },
+    {
+      "path": "build-formatted-sources-differential",
+      "bytes": 5505436
+    },
+    {
+      "path": "build-formatted-integrated-differential",
+      "bytes": 6225369
+    },
+    {
+      "path": "build-media-state-differential",
+      "bytes": 5608438
+    },
+    {
+      "path": "build-media-details-differential",
+      "bytes": 5489177
+    },
+    {
+      "path": "build-media-details-integrated-differential",
+      "bytes": 6546274
+    },
+    {
+      "path": "build-source-control-differential",
+      "bytes": 5580566
+    },
+    {
+      "path": "build-time-senders-differential",
+      "bytes": 5641125
+    },
+    {
+      "path": "build-query-senders-differential",
+      "bytes": 5803903
+    },
+    {
+      "path": "build-query-aux-differential",
+      "bytes": 5675656
+    },
+    {
+      "path": "build-ui-bridge-differential",
+      "bytes": 5443114
+    },
+    {
+      "path": "build-jni-query-bridge-differential",
+      "bytes": 5434258
+    },
+    {
+      "path": "build-common-bridge-differential",
+      "bytes": 5444819
+    },
+    {
+      "path": "build-sw-keys-differential",
+      "bytes": 5827323
+    },
+    {
+      "path": "build-sw-keys-integrated-differential",
+      "bytes": 5761640
+    },
+    {
+      "path": "build-ecd-keys-differential",
+      "bytes": 5000188
+    },
+    {
+      "path": "build-pan-keys-differential",
+      "bytes": 5574097
+    },
+    {
+      "path": "build-p-keys-differential",
+      "bytes": 5558485
+    },
+    {
+      "path": "build-psa-keys-integrated-differential",
+      "bytes": 5445189
+    },
+    {
+      "path": "build-keys-differential",
+      "bytes": 5623232
+    },
+    {
+      "path": "build-keys-integrated-differential",
+      "bytes": 5595350
+    },
+    {
+      "path": "build-base-info-differential",
+      "bytes": 5679986
+    },
+    {
+      "path": "build-base-info-integrated-differential",
+      "bytes": 5655920
+    },
+    {
+      "path": "build-out-temperatures-differential",
+      "bytes": 5455739
+    },
+    {
+      "path": "build-car-settings-differential",
+      "bytes": 5692981
+    },
+    {
+      "path": "build-settings-decoders-differential",
+      "bytes": 5482857
+    },
+    {
+      "path": "build-id3-senders-differential",
+      "bytes": 5588135
+    },
+    {
+      "path": "build-host-compass-differential",
+      "bytes": 5626511
+    },
+    {
+      "path": "build-phone-senders-differential",
+      "bytes": 5507727
+    },
+    {
+      "path": "build-source-selectors-differential",
+      "bytes": 5641789
+    },
+    {
+      "path": "build-navigation-senders-differential",
+      "bytes": 5493056
+    },
+    {
+      "path": "build-tpms-decoders-differential",
+      "bytes": 5494623
+    },
+    {
+      "path": "build-tpms-getters-differential",
+      "bytes": 5451645
+    },
+    {
+      "path": "build-touch-camera-differential",
+      "bytes": 5482528
+    },
+    {
+      "path": "build-version-decoders-differential",
+      "bytes": 4979041
+    },
+    {
+      "path": "build-amplifier-differential",
+      "bytes": 5483942
+    },
+    {
+      "path": "build-meter-decoders-differential",
+      "bytes": 5443475
+    },
+    {
+      "path": "build-door-state-differential",
+      "bytes": 5454281
+    },
+    {
+      "path": "build-bcd-converters-differential",
+      "bytes": 4957081
+    },
+    {
+      "path": "build-vehicle-info-differential",
+      "bytes": 5468367
+    },
+    {
+      "path": "build-trip-data-differential",
+      "bytes": 4989660
+    },
+    {
+      "path": "build-media-decoders-differential",
+      "bytes": 5481356
+    },
+    {
+      "path": "build-warning-lights-differential",
+      "bytes": 5814625
+    },
+    {
+      "path": "build-media-getters-differential",
+      "bytes": 5502671
+    },
+    {
+      "path": "build-media-getters-integrated",
+      "bytes": 5616403
+    },
+    {
+      "path": "build-trip-warning-getters-differential",
+      "bytes": 5466451
+    },
+    {
+      "path": "build-golf-getters-differential",
+      "bytes": 5493057
+    },
+    {
+      "path": "build-toyota-honda-gm-getters-differential",
+      "bytes": 5474153
+    },
+    {
+      "path": "build-core-jni-getters-differential",
+      "bytes": 5462268
+    },
+    {
+      "path": "build-psa-bz-getters-differential",
+      "bytes": 5460099
+    },
+    {
+      "path": "build-bz-log-decoders-differential",
+      "bytes": 5434344
+    },
+    {
+      "path": "build-bz-logs-integrated",
+      "bytes": 5446872
+    },
+    {
+      "path": "build-bz-profile-differential",
+      "bytes": 5436870
+    },
+    {
+      "path": "build-bz-profile-integrated",
+      "bytes": 5440152
+    },
+    {
+      "path": "build-bz-memory-jni-differential",
+      "bytes": 5441001
+    },
+    {
+      "path": "build-golf-wc-getters-differential",
+      "bytes": 5452273
+    },
+    {
+      "path": "build-golf-wc-driving-differential",
+      "bytes": 5428399
+    },
+    {
+      "path": "build-golf-wc-integrated",
+      "bytes": 5470562
+    },
+    {
+      "path": "build-golf-wc-profile-differential",
+      "bytes": 5438114
+    },
+    {
+      "path": "build-golf-wc-profile-integrated",
+      "bytes": 5475136
+    },
+    {
+      "path": "build-bmw-mini-profile-differential",
+      "bytes": 5456897
+    },
+    {
+      "path": "build-bmw-mini-getters-differential",
+      "bytes": 5439438
+    },
+    {
+      "path": "build-bmw-mini-profile-integrated",
+      "bytes": 5461115
+    },
+    {
+      "path": "build-golf-base-profile-differential",
+      "bytes": 5456558
+    },
+    {
+      "path": "build-golf-aux-getters-differential",
+      "bytes": 5438090
+    },
+    {
+      "path": "build-golf-base-profile-integrated",
+      "bytes": 5538662
+    },
+    {
+      "path": "build-golf-base-xp-profile-differential",
+      "bytes": 5455793
+    },
+    {
+      "path": "build-magoten-getters-differential",
+      "bytes": 5438719
+    },
+    {
+      "path": "build-golf-base-xp-profile-integrated",
+      "bytes": 5524917
+    },
+    {
+      "path": "build-psa-profile-differential",
+      "bytes": 5460044
+    },
+    {
+      "path": "build-psa-profile-integrated",
+      "bytes": 5463106
+    },
+    {
+      "path": "build-psa-rzc-profile-differential",
+      "bytes": 5453527
+    },
+    {
+      "path": "build-psa-memory-jni-differential",
+      "bytes": 5446710
+    },
+    {
+      "path": "build-psa-rzc-profile-integrated",
+      "bytes": 5460564
+    },
+    {
+      "path": "build-psa-wc-profile-differential",
+      "bytes": 5454612
+    },
+    {
+      "path": "build-psa-wc-jni-differential",
+      "bytes": 5442683
+    },
+    {
+      "path": "build-psa-wc-profile-integrated",
+      "bytes": 5460724
+    },
+    {
+      "path": "build-psa-source-profile-differential",
+      "bytes": 5442768
+    },
+    {
+      "path": "build-psa-source-jni-differential",
+      "bytes": 5453192
+    },
+    {
+      "path": "build-psa-source-profile-integrated",
+      "bytes": 5444818
+    },
+    {
+      "path": "build-gm-rzc-profile-differential",
+      "bytes": 5457955
+    },
+    {
+      "path": "build-gm-rzc-getters-differential",
+      "bytes": 5438918
+    },
+    {
+      "path": "build-gm-rzc-profile-integrated",
+      "bytes": 5447761
+    },
+    {
+      "path": "build-gm-rzc-jni-differential",
+      "bytes": 5440132
+    },
+    {
+      "path": "build-gm-profile-differential",
+      "bytes": 5449476
+    },
+    {
+      "path": "build-gm-onstar-jni-differential",
+      "bytes": 5447020
+    },
+    {
+      "path": "build-gm-profile-integrated",
+      "bytes": 5462713
+    },
+    {
+      "path": "build-gm-wc-getters-differential",
+      "bytes": 5442274
+    },
+    {
+      "path": "build-gm-wc-profile-differential",
+      "bytes": 5438398
+    },
+    {
+      "path": "build-gm-wc-jni-differential",
+      "bytes": 5442774
+    },
+    {
+      "path": "build-gm-wc-settings-integrated",
+      "bytes": 5464238
+    },
+    {
+      "path": "build-gm-sb-profile-differential",
+      "bytes": 5449998
+    },
+    {
+      "path": "build-gm-sb-commands-integrated-differential",
+      "bytes": 5444096
+    },
+    {
+      "path": "build-ford-profile-differential",
+      "bytes": 5471005
+    },
+    {
+      "path": "build-ford-getters-differential",
+      "bytes": 5462832
+    },
+    {
+      "path": "build-ford-profile-integrated",
+      "bytes": 5469689
+    },
+    {
+      "path": "build-ford-rzc-profile-differential",
+      "bytes": 5472074
+    },
+    {
+      "path": "build-ford-rzc-getters-differential",
+      "bytes": 5439490
+    },
+    {
+      "path": "build-ford-rzc-profile-integrated",
+      "bytes": 5482719
+    },
+    {
+      "path": "build-ford-mustang-profile-differential",
+      "bytes": 5463824
+    },
+    {
+      "path": "build-ford-mustang-profile-integrated",
+      "bytes": 5472416
+    },
+    {
+      "path": "build-ford-wc-getters-differential",
+      "bytes": 5439576
+    },
+    {
+      "path": "build-ford-wc-commands-integrated-differential",
+      "bytes": 5442097
+    },
+    {
+      "path": "build-ford-wc-profile-integrated",
+      "bytes": 5455546
+    },
+    {
+      "path": "build-ford-wc-profile-differential",
+      "bytes": 5469269
+    },
+    {
+      "path": "build-ford-xc-getters-differential",
+      "bytes": 5438057
+    },
+    {
+      "path": "build-ford-xc-commands-integrated-differential",
+      "bytes": 5441536
+    },
+    {
+      "path": "build-ford-rp3-xp-profile-differential",
+      "bytes": 5443269
+    },
+    {
+      "path": "build-ford-xc-profile-differential",
+      "bytes": 5435089
+    },
+    {
+      "path": "build-ford-transit-profile-differential",
+      "bytes": 5433153
+    },
+    {
+      "path": "build-ford-xc-profile-integrated-differential",
+      "bytes": 5446544
+    },
+    {
+      "path": "build-ford-xfy-profile-differential",
+      "bytes": 5445530
+    },
+    {
+      "path": "build-ford-aux-profile-integrated-differential",
+      "bytes": 5445834
+    },
+    {
+      "path": "build-old-fiesta-remaining-differential",
+      "bytes": 5440807
+    },
+    {
+      "path": "build-ford-xfy-profile-jni-differential",
+      "bytes": 5441519
+    },
+    {
+      "path": "build-toyota-profile-differential",
+      "bytes": 5448089
+    },
+    {
+      "path": "build-toyota-rzc-getters-differential",
+      "bytes": 5438022
+    },
+    {
+      "path": "build-toyota-rzc-commands-integrated-differential",
+      "bytes": 5440212
+    },
+    {
+      "path": "build-toyota-profile-integrated-differential",
+      "bytes": 5447933
+    },
+    {
+      "path": "build-nissan-rzc-profile-differential",
+      "bytes": 5446561
+    },
+    {
+      "path": "build-toyota-rzc-profile-differential",
+      "bytes": 5454930
+    },
+    {
+      "path": "build-car-info-getters-differential",
+      "bytes": 5448791
+    },
+    {
+      "path": "build-toyota-rzc-profile-integrated-differential",
+      "bytes": 5447557
+    },
+    {
+      "path": "build-car-info-ford-integrated-differential",
+      "bytes": 5452155
+    },
+    {
+      "path": "build-nissan-rzc-jni-integrated-integrated-differential",
+      "bytes": 5443207
+    },
+    {
+      "path": "build-nissan-rzc-jni-integrated-differential",
+      "bytes": 5447541
+    },
+    {
+      "path": "build-nissan-rzc-profile-integrated-differential",
+      "bytes": 5452725
+    },
+    {
+      "path": "build-jni-unload-differential",
+      "bytes": 5437931
+    },
+    {
+      "path": "build-toyota-ts-profile-differential",
+      "bytes": 5445917
+    },
+    {
+      "path": "build-toyota-ts-getters-differential",
+      "bytes": 5439653
+    },
+    {
+      "path": "build-toyota-wc-getters-differential",
+      "bytes": 5438132
+    },
+    {
+      "path": "build-toyota-ts-profile-integrated-differential",
+      "bytes": 5451028
+    },
+    {
+      "path": "build-nissan-profile-differential",
+      "bytes": 5441423
+    },
+    {
+      "path": "build-toyota-wc-profile-differential",
+      "bytes": 5445695
+    },
+    {
+      "path": "build-nissan-getters-differential",
+      "bytes": 5438864
+    },
+    {
+      "path": "build-toyota-wc-profile-integrated-differential",
+      "bytes": 5447631
+    },
+    {
+      "path": "build-nissan-profile-integrated-differential",
+      "bytes": 5450229
+    },
+    {
+      "path": "build-common-car-toyota-ts-integrated-differential",
+      "bytes": 5532942
+    },
+    {
+      "path": "build-common-car-commands-differential",
+      "bytes": 5044398
+    },
+    {
+      "path": "build-common-car-aux-integrated-differential",
+      "bytes": 5536048
+    },
+    {
+      "path": "build-extended-car-commands-differential",
+      "bytes": 5009397
+    },
+    {
+      "path": "build-extended-car-aux-integrated-differential",
+      "bytes": 5488415
+    },
+    {
+      "path": "build-common-command-getters-differential",
+      "bytes": 5445476
+    },
+    {
+      "path": "build-toyota-bnr-profile-differential",
+      "bytes": 5440894
+    },
+    {
+      "path": "build-toyota-bnr-profile-integrated-differential",
+      "bytes": 5446478
+    },
+    {
+      "path": "build-toyota-td-profile-differential",
+      "bytes": 5440943
+    },
+    {
+      "path": "build-toyota-td-profile-integrated-differential",
+      "bytes": 5446528
+    },
+    {
+      "path": "build-toyota-xfy-rdw-profile-differential",
+      "bytes": 5438479
+    },
+    {
+      "path": "build-toyota-xfy-rdw-commands-differential",
+      "bytes": 4965680
+    },
+    {
+      "path": "build-toyota-xfy-rdw-profile-integrated-differential",
+      "bytes": 5440900
+    },
+    {
+      "path": "build-toyota-spy-profile-differential",
+      "bytes": 5437787
+    },
+    {
+      "path": "build-toyota-spy-getters-differential",
+      "bytes": 5445637
+    },
+    {
+      "path": "build-toyota-spy-profile-integrated-differential",
+      "bytes": 5446485
+    },
+    {
+      "path": "build-toyota-dj-profile-differential",
+      "bytes": 5439065
+    },
+    {
+      "path": "build-toyota-dj-getters-differential",
+      "bytes": 5448234
+    },
+    {
+      "path": "build-toyota-dj-profile-integrated-differential",
+      "bytes": 5447588
+    },
+    {
+      "path": "build-toyota-xc-profile-differential",
+      "bytes": 5441603
+    },
+    {
+      "path": "build-toyota-xc-profile-integrated-differential",
+      "bytes": 5448201
+    },
+    {
+      "path": "build-singleton-profiles-differential",
+      "bytes": 5812562
+    },
+    {
+      "path": "build-singleton-profiles-differential-121204",
+      "bytes": 5710414
+    },
+    {
+      "path": "build-singleton-profiles-differential-133710",
+      "bytes": 5710414
+    },
+    {
+      "path": "build-singleton-profiles-differential-133050",
+      "bytes": 5710414
+    },
+    {
+      "path": "build-singleton-profiles-differential-12b4b8",
+      "bytes": 5710414
+    },
+    {
+      "path": "build-singleton-profiles-differential-133efc",
+      "bytes": 5710414
+    },
+    {
+      "path": "build-singleton-profiles-differential-1317f0",
+      "bytes": 5710414
+    },
+    {
+      "path": "build-singleton-profiles-differential-14acd8",
+      "bytes": 5710414
+    },
+    {
+      "path": "build-singleton-profiles-differential-1541ca",
+      "bytes": 5710414
+    },
+    {
+      "path": "build-singleton-profiles-differential-17c674",
+      "bytes": 5710414
+    },
+    {
+      "path": "build-singleton-profiles-differential-192b92",
+      "bytes": 5710414
+    },
+    {
+      "path": "build-singleton-profiles-differential-1b4920",
+      "bytes": 5710414
+    },
+    {
+      "path": "build-singleton-profiles-differential-1bb5ec",
+      "bytes": 5710414
+    },
+    {
+      "path": "build-singleton-profiles-differential-1c1d68",
+      "bytes": 5710414
+    },
+    {
+      "path": "build-singleton-profiles-differential-1fde64",
+      "bytes": 5710414
+    },
+    {
+      "path": "build-singleton-profiles-differential-171878",
+      "bytes": 5722337
+    },
+    {
+      "path": "build-singleton-profiles-differential-1b4e48",
+      "bytes": 5722337
+    },
+    {
+      "path": "build-singleton-profiles-differential-1fdb20",
+      "bytes": 5722337
+    },
+    {
+      "path": "build-singleton-profiles-differential-15eb0e",
+      "bytes": 5722337
+    },
+    {
+      "path": "build-singleton-profiles-differential-125c24",
+      "bytes": 5722337
+    },
+    {
+      "path": "build-singleton-profiles-differential-130952",
+      "bytes": 5722337
+    },
+    {
+      "path": "build-singleton-profiles-differential-16257e",
+      "bytes": 5722337
+    },
+    {
+      "path": "build-singleton-profiles-differential-183e12",
+      "bytes": 5722337
+    },
+    {
+      "path": "build-singleton-profiles-differential-12124c",
+      "bytes": 5722337
+    },
+    {
+      "path": "build-singleton-profiles-differential-19164c",
+      "bytes": 5722337
+    },
+    {
+      "path": "build-singleton-profiles-differential-1a1ddc",
+      "bytes": 5722337
+    },
+    {
+      "path": "build-singleton-profiles-differential-1acd66",
+      "bytes": 5722337
+    },
+    {
+      "path": "build-singleton-profiles-differential-15e3da",
+      "bytes": 5722337
+    },
+    {
+      "path": "build-singleton-profiles-differential-1b3b2c",
+      "bytes": 5722337
+    },
+    {
+      "path": "build-singleton-profiles-differential-shard-0-of-4",
+      "bytes": 5821085
+    },
+    {
+      "path": "build-singleton-profiles-differential-shard-1-of-4",
+      "bytes": 5821085
+    },
+    {
+      "path": "build-singleton-profiles-differential-shard-3-of-4",
+      "bytes": 5821085
+    },
+    {
+      "path": "build-singleton-profiles-differential-shard-2-of-4",
+      "bytes": 5821085
+    },
+    {
+      "path": "build-singleton-profiles-differential-1c7e9c",
+      "bytes": 5730253
+    },
+    {
+      "path": "build-singleton-profiles-differential-15cc8c",
+      "bytes": 5730253
+    },
+    {
+      "path": "build-singleton-profiles-differential-142936",
+      "bytes": 5730253
+    },
+    {
+      "path": "build-singleton-profiles-differential-1cbb30",
+      "bytes": 5730253
+    },
+    {
+      "path": "build-singleton-profiles-differential-185b22",
+      "bytes": 5730253
+    },
+    {
+      "path": "build-singleton-profiles-differential-1da3d6",
+      "bytes": 5730253
+    },
+    {
+      "path": "build-singleton-profiles-differential-1ef2a8",
+      "bytes": 5730253
+    },
+    {
+      "path": "build-singleton-profiles-differential-12c22a",
+      "bytes": 5730253
+    },
+    {
+      "path": "build-singleton-profiles-differential-130cec",
+      "bytes": 5730253
+    },
+    {
+      "path": "build-singleton-profiles-differential-131cc4",
+      "bytes": 5730253
+    },
+    {
+      "path": "build-singleton-profiles-differential-159954",
+      "bytes": 5730253
+    },
+    {
+      "path": "build-singleton-profiles-differential-1aa0de",
+      "bytes": 5730253
+    },
+    {
+      "path": "build-singleton-profiles-differential-1be95c",
+      "bytes": 5730253
+    },
+    {
+      "path": "build-singleton-profiles-differential-1c13f4",
+      "bytes": 5730253
+    },
+    {
+      "path": "build-singleton-profiles-differential-14597a",
+      "bytes": 5742321
+    },
+    {
+      "path": "build-singleton-profiles-differential-12b126",
+      "bytes": 5742321
+    },
+    {
+      "path": "build-singleton-profiles-differential-1f560e",
+      "bytes": 5742321
+    },
+    {
+      "path": "build-singleton-profiles-differential-138916",
+      "bytes": 5742321
+    },
+    {
+      "path": "build-singleton-profiles-differential-1380f4",
+      "bytes": 5742321
+    },
+    {
+      "path": "build-singleton-profiles-differential-15a31a",
+      "bytes": 5742321
+    },
+    {
+      "path": "build-singleton-profiles-differential-16a92a",
+      "bytes": 5742321
+    },
+    {
+      "path": "build-singleton-profiles-differential-179f98",
+      "bytes": 5742321
+    },
+    {
+      "path": "build-singleton-profiles-differential-1a1460",
+      "bytes": 5742321
+    },
+    {
+      "path": "build-singleton-profiles-differential-1a1846",
+      "bytes": 5742321
+    },
+    {
+      "path": "build-singleton-profiles-differential-1ad974",
+      "bytes": 5742321
+    },
+    {
+      "path": "build-singleton-profiles-differential-12e6be",
+      "bytes": 5742321
+    },
+    {
+      "path": "build-singleton-profiles-differential-1d0260",
+      "bytes": 5742321
+    },
+    {
+      "path": "build-singleton-profiles-differential-137a60",
+      "bytes": 5742321
+    },
+    {
+      "path": "build-singleton-profiles-differential-1b2458",
+      "bytes": 5754631
+    },
+    {
+      "path": "build-singleton-profiles-differential-1acde8",
+      "bytes": 5754631
+    },
+    {
+      "path": "build-singleton-profiles-differential-1921a0",
+      "bytes": 5754631
+    },
+    {
+      "path": "build-singleton-profiles-differential-19610a",
+      "bytes": 5754631
+    },
+    {
+      "path": "build-singleton-profiles-differential-16a42e",
+      "bytes": 5754631
+    },
+    {
+      "path": "build-singleton-profiles-differential-14385c",
+      "bytes": 5754631
+    },
+    {
+      "path": "build-singleton-profiles-differential-1ddf54",
+      "bytes": 5754631
+    },
+    {
+      "path": "build-singleton-profiles-differential-185fba",
+      "bytes": 5754631
+    },
+    {
+      "path": "build-singleton-profiles-differential-1cdb10",
+      "bytes": 5754631
+    },
+    {
+      "path": "build-singleton-profiles-differential-1d6e68",
+      "bytes": 5754631
+    },
+    {
+      "path": "build-singleton-profiles-differential-121068",
+      "bytes": 5754631
+    },
+    {
+      "path": "build-singleton-profiles-differential-131e20",
+      "bytes": 5754631
+    },
+    {
+      "path": "build-singleton-profiles-differential-13ee2c",
+      "bytes": 5754631
+    },
+    {
+      "path": "build-singleton-profiles-differential-138258",
+      "bytes": 5754631
+    },
+    {
+      "path": "build-singleton-profiles-differential-14d9be",
+      "bytes": 5763272
+    },
+    {
+      "path": "build-singleton-profiles-differential-13eca8",
+      "bytes": 5763272
+    },
+    {
+      "path": "build-singleton-profiles-differential-143078",
+      "bytes": 5763272
+    },
+    {
+      "path": "build-singleton-profiles-differential-1cbce0",
+      "bytes": 5763272
+    },
+    {
+      "path": "build-singleton-profiles-differential-1c139c",
+      "bytes": 5763272
+    },
+    {
+      "path": "build-singleton-profiles-differential-179f30",
+      "bytes": 5763272
+    },
+    {
+      "path": "build-singleton-profiles-differential-13ee94",
+      "bytes": 5763272
+    },
+    {
+      "path": "build-singleton-profiles-differential-1d6b2e",
+      "bytes": 5763272
+    },
+    {
+      "path": "build-singleton-profiles-differential-1f5d76",
+      "bytes": 5763272
+    },
+    {
+      "path": "build-singleton-profiles-differential-1e7de4",
+      "bytes": 5763272
+    },
+    {
+      "path": "build-singleton-profiles-differential-1e7188",
+      "bytes": 5763272
+    },
+    {
+      "path": "build-singleton-profiles-differential-1e7048",
+      "bytes": 5763272
+    },
+    {
+      "path": "build-singleton-profiles-differential-1f5b98",
+      "bytes": 5763272
+    },
+    {
+      "path": "build-singleton-profiles-differential-1ca458",
+      "bytes": 5763272
+    },
+    {
+      "path": "build-singleton-profiles-differential-13b8f2",
+      "bytes": 5763272
+    },
+    {
+      "path": "build-singleton-profiles-differential-1d6b98",
+      "bytes": 5775264
+    },
+    {
+      "path": "build-singleton-profiles-differential-1d6c20",
+      "bytes": 5775264
+    },
+    {
+      "path": "build-singleton-profiles-differential-1d6c88",
+      "bytes": 5775264
+    },
+    {
+      "path": "build-singleton-profiles-differential-1d6c58",
+      "bytes": 5775264
+    },
+    {
+      "path": "build-singleton-profiles-differential-1e71f6",
+      "bytes": 5775264
+    },
+    {
+      "path": "build-singleton-profiles-differential-1e7e50",
+      "bytes": 5775264
+    },
+    {
+      "path": "build-singleton-profiles-differential-1e72d2",
+      "bytes": 5775264
+    },
+    {
+      "path": "build-singleton-profiles-differential-1ca876",
+      "bytes": 5775264
+    },
+    {
+      "path": "build-singleton-profiles-differential-1f5c14",
+      "bytes": 5775264
+    },
+    {
+      "path": "build-singleton-profiles-differential-1f8a74",
+      "bytes": 5775264
+    },
+    {
+      "path": "build-singleton-profiles-differential-13ef20",
+      "bytes": 5775264
+    },
+    {
+      "path": "build-singleton-profiles-differential-1bb63c",
+      "bytes": 5775264
+    },
+    {
+      "path": "build-singleton-profiles-differential-1b3334",
+      "bytes": 5775264
+    },
+    {
+      "path": "build-singleton-profiles-differential-1f727c",
+      "bytes": 5775264
+    },
+    {
+      "path": "build-singleton-profiles-differential-14c506",
+      "bytes": 5777153
+    },
+    {
+      "path": "build-singleton-profiles-differential-1e7ff0",
+      "bytes": 5777153
+    },
+    {
+      "path": "build-singleton-profiles-differential-1d765a",
+      "bytes": 5777153
+    },
+    {
+      "path": "build-singleton-profiles-differential-154fb8",
+      "bytes": 5777153
+    },
+    {
+      "path": "build-singleton-profiles-differential-18566a",
+      "bytes": 5777153
+    },
+    {
+      "path": "build-singleton-profiles-differential-1c7568",
+      "bytes": 5777153
+    },
+    {
+      "path": "build-singleton-profiles-differential-13fc4c",
+      "bytes": 5777153
+    },
+    {
+      "path": "build-singleton-profiles-differential-1af4dc",
+      "bytes": 5777153
+    },
+    {
+      "path": "build-singleton-profiles-differential-1fb1c4",
+      "bytes": 5777153
+    },
+    {
+      "path": "build-singleton-profiles-differential-1b4d14",
+      "bytes": 5777153
+    },
+    {
+      "path": "build-singleton-profiles-differential-18d3e8",
+      "bytes": 5777153
+    },
+    {
+      "path": "build-singleton-profiles-differential-13f09e",
+      "bytes": 5790397
+    },
+    {
+      "path": "build-singleton-profiles-differential-155052",
+      "bytes": 5790397
+    },
+    {
+      "path": "build-singleton-profiles-differential-1318b8",
+      "bytes": 5790397
+    },
+    {
+      "path": "build-singleton-profiles-differential-185bb4",
+      "bytes": 5790397
+    },
+    {
+      "path": "build-singleton-profiles-differential-1bf254",
+      "bytes": 5790397
+    },
+    {
+      "path": "build-singleton-profiles-differential-1adc00",
+      "bytes": 5790397
+    },
+    {
+      "path": "build-singleton-profiles-differential-15cef4",
+      "bytes": 5790397
+    },
+    {
+      "path": "build-singleton-profiles-differential-186a5c",
+      "bytes": 5790397
+    },
+    {
+      "path": "build-singleton-profiles-differential-142c04",
+      "bytes": 5790397
+    },
+    {
+      "path": "build-singleton-profiles-differential-181ff2",
+      "bytes": 5790397
+    },
+    {
+      "path": "build-singleton-profiles-differential-12e28e",
+      "bytes": 5790397
+    },
+    {
+      "path": "build-singleton-profiles-differential-1376da",
+      "bytes": 5790397
+    },
+    {
+      "path": "build-singleton-profiles-differential-1457e4",
+      "bytes": 5790397
+    },
+    {
+      "path": "build-singleton-profiles-differential-15dc80",
+      "bytes": 5790397
+    },
+    {
+      "path": "build-singleton-profiles-differential-14999a",
+      "bytes": 5790397
+    },
+    {
+      "path": "build-singleton-profiles-differential-1e9428",
+      "bytes": 5790397
+    },
+    {
+      "path": "build-singleton-profiles-differential-1aeec6",
+      "bytes": 5800674
+    },
+    {
+      "path": "build-singleton-profiles-differential-1cb170",
+      "bytes": 5800674
+    },
+    {
+      "path": "build-singleton-profiles-differential-1e80b0",
+      "bytes": 5800674
+    },
+    {
+      "path": "build-singleton-profiles-differential-12b602",
+      "bytes": 5800674
+    },
+    {
+      "path": "build-singleton-profiles-differential-1f074c",
+      "bytes": 5800674
+    },
+    {
+      "path": "build-singleton-profiles-differential-1b2bfe",
+      "bytes": 5800674
+    },
+    {
+      "path": "build-singleton-profiles-differential-156b8c",
+      "bytes": 5804537
+    },
+    {
+      "path": "build-singleton-profiles-differential-1207a4",
+      "bytes": 5804537
+    },
+    {
+      "path": "build-singleton-profiles-differential-16a398",
+      "bytes": 5804537
+    },
+    {
+      "path": "build-singleton-profiles-differential-18c3ca",
+      "bytes": 5804537
+    },
+    {
+      "path": "build-singleton-profiles-differential-192318",
+      "bytes": 5804537
+    },
+    {
+      "path": "build-singleton-profiles-differential-1b5344",
+      "bytes": 5804537
+    },
+    {
+      "path": "build-singleton-profiles-differential-1335a6",
+      "bytes": 5804537
+    },
+    {
+      "path": "build-singleton-profiles-differential-150290",
+      "bytes": 5807056
+    },
+    {
+      "path": "build-singleton-profiles-differential-1a3648",
+      "bytes": 5807056
+    },
+    {
+      "path": "build-singleton-profiles-differential-14bdb0",
+      "bytes": 5807056
+    },
+    {
+      "path": "build-singleton-profiles-differential-1c7c88",
+      "bytes": 5807056
+    },
+    {
+      "path": "build-singleton-profiles-differential-1b1690",
+      "bytes": 5821091
+    },
+    {
+      "path": "build-singleton-profiles-differential-1da98c",
+      "bytes": 5821091
+    },
+    {
+      "path": "build-singleton-profiles-differential-19a068",
+      "bytes": 5821091
+    },
+    {
+      "path": "build-singleton-profiles-differential-15e7e4",
+      "bytes": 5821091
+    },
+    {
+      "path": "build-singleton-profiles-differential-191b54",
+      "bytes": 5821091
+    },
+    {
+      "path": "build-singleton-profiles-differential-1d75c2",
+      "bytes": 5821091
+    },
+    {
+      "path": "build-singleton-profiles-differential-1ae576",
+      "bytes": 5821091
+    },
+    {
+      "path": "build-singleton-profiles-differential-168328",
+      "bytes": 5821091
+    },
+    {
+      "path": "build-singleton-profiles-differential-15a376",
+      "bytes": 5821091
+    },
+    {
+      "path": "build-singleton-profiles-differential-19195e",
+      "bytes": 5821091
+    },
+    {
+      "path": "build-singleton-profiles-differential-15cb74",
+      "bytes": 5821091
+    },
+    {
+      "path": "build-singleton-profiles-differential-18556c",
+      "bytes": 5821091
+    },
+    {
+      "path": "build-singleton-profiles-differential-1a2028",
+      "bytes": 5821091
+    },
+    {
+      "path": "build-singleton-profiles-differential-1dbf10",
+      "bytes": 5821091
+    },
+    {
+      "path": "build-singleton-profiles-differential-1363dc",
+      "bytes": 5821091
+    },
+    {
+      "path": "build-singleton-profiles-differential-15be1c",
+      "bytes": 5821091
+    },
+    {
+      "path": "build-singleton-profiles-differential-1a74c2",
+      "bytes": 5821091
+    },
+    {
+      "path": "build-singleton-profiles-chunk-b",
+      "bytes": 5446829
+    },
+    {
+      "path": "build-singleton-profiles-chunk-c-differential",
+      "bytes": 5452876
+    },
+    {
+      "path": "build-singleton-profiles-chunk-b-1822ae",
+      "bytes": 5446849
+    },
+    {
+      "path": "build-singleton-profiles-chunk-b-14c720",
+      "bytes": 5446849
+    },
+    {
+      "path": "build-singleton-profiles-chunk-b-183ba4",
+      "bytes": 5446849
+    },
+    {
+      "path": "build-singleton-profiles-chunk-b-1f8d38",
+      "bytes": 5446849
+    },
+    {
+      "path": "build-singleton-profiles-chunk-b-16c108",
+      "bytes": 5446849
+    },
+    {
+      "path": "build-singleton-profiles-chunk-b-1c80f4",
+      "bytes": 5446849
+    },
+    {
+      "path": "build-singleton-profiles-chunk-b-shard-3-of-4",
+      "bytes": 5446843
+    },
+    {
+      "path": "build-singleton-profiles-chunk-b-shard-0-of-4",
+      "bytes": 5446843
+    },
+    {
+      "path": "build-singleton-profiles-chunk-b-shard-2-of-4",
+      "bytes": 5446843
+    },
+    {
+      "path": "build-singleton-profiles-chunk-b-shard-1-of-4",
+      "bytes": 5446843
+    },
+    {
+      "path": "build-singleton-profiles-chunk-c-differential-15439c",
+      "bytes": 5452961
+    },
+    {
+      "path": "build-singleton-profiles-chunk-c-differential-181460",
+      "bytes": 5452961
+    },
+    {
+      "path": "build-singleton-profiles-chunk-c-differential-16678c",
+      "bytes": 5452961
+    },
+    {
+      "path": "build-singleton-profiles-chunk-c-differential-18601e",
+      "bytes": 5452961
+    },
+    {
+      "path": "build-singleton-profiles-chunk-c-differential-17d338",
+      "bytes": 5452961
+    },
+    {
+      "path": "build-singleton-profiles-chunk-c-differential-13c6ea",
+      "bytes": 5452961
+    },
+    {
+      "path": "build-singleton-profiles-chunk-c-differential-140024",
+      "bytes": 5452961
+    },
+    {
+      "path": "build-singleton-profiles-chunk-c-differential-1463a0",
+      "bytes": 5452778
+    },
+    {
+      "path": "build-singleton-profiles-chunk-c-differential-1bf470",
+      "bytes": 5452961
+    },
+    {
+      "path": "build-singleton-profiles-chunk-c-differential-199eb0",
+      "bytes": 5452961
+    },
+    {
+      "path": "build-singleton-profiles-chunk-c-differential-1c2184",
+      "bytes": 5452961
+    },
+    {
+      "path": "build-singleton-profiles-chunk-c-differential-1ca7ec",
+      "bytes": 5452961
+    },
+    {
+      "path": "build-singleton-profiles-chunk-c-differential-1f4aa0",
+      "bytes": 5452961
+    },
+    {
+      "path": "build-singleton-profiles-chunk-c-differential-12fe14",
+      "bytes": 5452961
+    },
+    {
+      "path": "build-singleton-profiles-chunk-d-differential",
+      "bytes": 5449684
+    },
+    {
+      "path": "build-singleton-profiles-chunk-c-differential-shard-0-of-4",
+      "bytes": 5452864
+    },
+    {
+      "path": "build-singleton-profiles-chunk-c-differential-shard-1-of-4",
+      "bytes": 5452772
+    },
+    {
+      "path": "build-singleton-profiles-chunk-c-differential-shard-2-of-4",
+      "bytes": 5452772
+    },
+    {
+      "path": "build-singleton-profiles-chunk-c-differential-shard-3-of-4",
+      "bytes": 5452864
+    },
+    {
+      "path": "build-singleton-profiles-chunk-d-differential-shard-3-of-4",
+      "bytes": 5449698
+    },
+    {
+      "path": "build-singleton-profiles-chunk-d-differential-shard-1-of-4",
+      "bytes": 5449698
+    },
+    {
+      "path": "build-singleton-profiles-chunk-d-differential-shard-0-of-4",
+      "bytes": 5449698
+    },
+    {
+      "path": "build-singleton-profiles-chunk-d-differential-shard-2-of-4",
+      "bytes": 5449698
+    },
+    {
+      "path": "build-singleton-profiles-chunk-f-differential",
+      "bytes": 5449310
+    },
+    {
+      "path": "build-singleton-profiles-chunk-f-differential-shard-3-of-4",
+      "bytes": 5449140
+    },
+    {
+      "path": "build-singleton-profiles-chunk-f-differential-shard-1-of-4",
+      "bytes": 5449140
+    },
+    {
+      "path": "build-singleton-profiles-chunk-f-differential-shard-2-of-4",
+      "bytes": 5449140
+    },
+    {
+      "path": "build-singleton-profiles-chunk-f-differential-shard-0-of-4",
+      "bytes": 5449140
+    },
+    {
+      "path": "build-singleton-profiles-chunk-e",
+      "bytes": 5442635
+    },
+    {
+      "path": "build-singleton-profiles-chunk-e-135e98",
+      "bytes": 5442655
+    },
+    {
+      "path": "build-singleton-profiles-chunk-e-12e71c",
+      "bytes": 5442655
+    },
+    {
+      "path": "build-singleton-profiles-chunk-e-138970",
+      "bytes": 5442655
+    },
+    {
+      "path": "build-singleton-profiles-chunk-e-1366ac",
+      "bytes": 5442655
+    },
+    {
+      "path": "build-singleton-profiles-chunk-e-135246",
+      "bytes": 5442655
+    },
+    {
+      "path": "build-singleton-profiles-chunk-e-16c284",
+      "bytes": 5442655
+    },
+    {
+      "path": "build-singleton-profiles-chunk-e-shard-1-of-4",
+      "bytes": 5442649
+    },
+    {
+      "path": "build-singleton-profiles-chunk-e-shard-2-of-4",
+      "bytes": 5442649
+    },
+    {
+      "path": "build-singleton-profiles-chunk-e-shard-3-of-4",
+      "bytes": 5442649
+    },
+    {
+      "path": "build-singleton-profiles-chunk-e-shard-0-of-4",
+      "bytes": 5442649
+    },
+    {
+      "path": "build-singleton-profiles-chunk-g-differential",
+      "bytes": 5446923
+    },
+    {
+      "path": "build-singleton-profiles-chunk-g-differential-shard-1-of-4",
+      "bytes": 5446845
+    },
+    {
+      "path": "build-singleton-profiles-chunk-g-differential-shard-0-of-4",
+      "bytes": 5446845
+    },
+    {
+      "path": "build-singleton-profiles-chunk-g-differential-shard-2-of-4",
+      "bytes": 5446845
+    },
+    {
+      "path": "build-singleton-profiles-chunk-g-differential-shard-3-of-4",
+      "bytes": 5446845
+    },
+    {
+      "path": "build-singleton-profiles-chunk-i-differential",
+      "bytes": 5456734
+    },
+    {
+      "path": "build-singleton-profiles-chunk-i-differential-185426",
+      "bytes": 5456706
+    },
+    {
+      "path": "build-singleton-profiles-chunk-j-differential",
+      "bytes": 5456670
+    },
+    {
+      "path": "build-singleton-profiles-chunk-i-differential-shard-0-of-4",
+      "bytes": 5456874
+    },
+    {
+      "path": "build-singleton-profiles-chunk-i-differential-shard-3-of-4",
+      "bytes": 5456874
+    },
+    {
+      "path": "build-singleton-profiles-chunk-i-differential-shard-2-of-4",
+      "bytes": 5456826
+    },
+    {
+      "path": "build-singleton-profiles-chunk-i-differential-shard-1-of-4",
+      "bytes": 5456826
+    },
+    {
+      "path": "build-singleton-profiles-chunk-h",
+      "bytes": 5449165
+    },
+    {
+      "path": "build-singleton-profiles-chunk-h-149084",
+      "bytes": 5449185
+    },
+    {
+      "path": "build-singleton-profiles-chunk-h-shard-2-of-3",
+      "bytes": 5449179
+    },
+    {
+      "path": "build-singleton-profiles-chunk-h-shard-0-of-3",
+      "bytes": 5449179
+    },
+    {
+      "path": "build-singleton-profiles-chunk-h-shard-1-of-3",
+      "bytes": 5449179
+    },
+    {
+      "path": "build-singleton-profiles-chunk-j-differential-14cf38",
+      "bytes": 5452354
+    },
+    {
+      "path": "build-singleton-profiles-chunk-h-1da01a",
+      "bytes": 5449189
+    },
+    {
+      "path": "build-singleton-profiles-chunk-j-differential-shard-3-of-4",
+      "bytes": 5456751
+    },
+    {
+      "path": "build-singleton-profiles-chunk-j-differential-shard-2-of-4",
+      "bytes": 5456751
+    },
+    {
+      "path": "build-singleton-profiles-chunk-j-differential-shard-1-of-4",
+      "bytes": 5456751
+    },
+    {
+      "path": "build-singleton-profiles-chunk-j-differential-shard-0-of-4",
+      "bytes": 5456751
+    },
+    {
+      "path": "build-singleton-profiles-chunk-h-14abdc",
+      "bytes": 5449187
+    },
+    {
+      "path": "build-singleton-profiles-chunk-k-differential",
+      "bytes": 5458804
+    },
+    {
+      "path": "build-singleton-profiles-chunk-k-differential-13f4ac",
+      "bytes": 5459022
+    },
+    {
+      "path": "build-singleton-profiles-chunk-k-differential-1ca558",
+      "bytes": 5458912
+    },
+    {
+      "path": "build-singleton-profiles-chunk-k-differential-1ca07c",
+      "bytes": 5459007
+    },
+    {
+      "path": "build-singleton-profiles-chunk-n",
+      "bytes": 5432331
+    },
+    {
+      "path": "build-singleton-profiles-chunk-n-shard-2-of-4",
+      "bytes": 5432346
+    },
+    {
+      "path": "build-singleton-profiles-chunk-n-shard-3-of-4",
+      "bytes": 5432346
+    },
+    {
+      "path": "build-singleton-profiles-chunk-n-shard-0-of-4",
+      "bytes": 5432346
+    },
+    {
+      "path": "build-singleton-profiles-chunk-n-shard-1-of-4",
+      "bytes": 5432346
+    },
+    {
+      "path": "build-singleton-profiles-chunk-k-differential-shard-0-of-4",
+      "bytes": 5458844
+    },
+    {
+      "path": "build-singleton-profiles-chunk-k-differential-shard-2-of-4",
+      "bytes": 5458844
+    },
+    {
+      "path": "build-singleton-profiles-chunk-k-differential-shard-1-of-4",
+      "bytes": 5458844
+    },
+    {
+      "path": "build-singleton-profiles-chunk-k-differential-shard-3-of-4",
+      "bytes": 5458844
+    },
+    {
+      "path": "build-singleton-profiles-chunk-m-differential",
+      "bytes": 5457603
+    },
+    {
+      "path": "build-singleton-profiles-chunk-m-differential-dfa24",
+      "bytes": 5456574
+    },
+    {
+      "path": "build-singleton-profiles-chunk-m-differential-e0158",
+      "bytes": 5456574
+    },
+    {
+      "path": "build-singleton-profiles-chunk-m-differential-e0c14",
+      "bytes": 5456574
+    },
+    {
+      "path": "build-singleton-profiles-chunk-m-differential-d92f8",
+      "bytes": 5456574
+    },
+    {
+      "path": "build-singleton-profiles-chunk-m-differential-d9314",
+      "bytes": 5456574
+    },
+    {
+      "path": "build-singleton-profiles-chunk-m-differential-d9334",
+      "bytes": 5456574
+    },
+    {
+      "path": "build-singleton-profiles-chunk-m-differential-d94b4",
+      "bytes": 5456574
+    },
+    {
+      "path": "build-singleton-profiles-chunk-m-differential-d9550",
+      "bytes": 5456573
+    },
+    {
+      "path": "build-singleton-profiles-chunk-l-e82b0",
+      "bytes": 5440882
+    },
+    {
+      "path": "build-singleton-profiles-chunk-m-differential-shard-3-of-4",
+      "bytes": 5461714
+    },
+    {
+      "path": "build-singleton-profiles-chunk-m-differential-shard-1-of-4",
+      "bytes": 5461714
+    },
+    {
+      "path": "build-singleton-profiles-chunk-m-differential-shard-2-of-4",
+      "bytes": 5461714
+    },
+    {
+      "path": "build-singleton-profiles-chunk-m-differential-shard-0-of-4",
+      "bytes": 5461714
+    },
+    {
+      "path": "build-singleton-profiles-chunk-l",
+      "bytes": 5451319
+    },
+    {
+      "path": "build-singleton-profiles-chunk-l-shard-1-of-4",
+      "bytes": 5451378
+    },
+    {
+      "path": "build-singleton-profiles-chunk-l-shard-3-of-4",
+      "bytes": 5451378
+    },
+    {
+      "path": "build-singleton-profiles-chunk-l-shard-0-of-4",
+      "bytes": 5451378
+    },
+    {
+      "path": "build-singleton-profiles-chunk-l-shard-2-of-4",
+      "bytes": 5451378
+    },
+    {
+      "path": "build-singleton-profiles-chunk-p",
+      "bytes": 5447194
+    },
+    {
+      "path": "build-singleton-profiles-chunk-p-shard-0-of-4",
+      "bytes": 5447209
+    },
+    {
+      "path": "build-singleton-profiles-chunk-p-shard-1-of-4",
+      "bytes": 5447209
+    },
+    {
+      "path": "build-singleton-profiles-chunk-p-shard-3-of-4",
+      "bytes": 5447209
+    },
+    {
+      "path": "build-singleton-profiles-chunk-p-shard-2-of-4",
+      "bytes": 5447209
+    },
+    {
+      "path": "build-singleton-profiles-chunk-o-differential",
+      "bytes": 5451670
+    },
+    {
+      "path": "build-singleton-profiles-chunk-o-differential-shard-3-of-4",
+      "bytes": 5451679
+    },
+    {
+      "path": "build-singleton-profiles-chunk-o-differential-shard-2-of-4",
+      "bytes": 5451679
+    },
+    {
+      "path": "build-singleton-profiles-chunk-o-differential-shard-1-of-4",
+      "bytes": 5451679
+    },
+    {
+      "path": "build-singleton-profiles-chunk-o-differential-shard-0-of-4",
+      "bytes": 5451679
+    },
+    {
+      "path": "build-singleton-profiles-chunk-r-differential",
+      "bytes": 5452748
+    },
+    {
+      "path": "build-singleton-profiles-chunk-s-differential",
+      "bytes": 5450879
+    },
+    {
+      "path": "build-singleton-profiles-chunk-s-differential-shard-2-of-4",
+      "bytes": 5450888
+    },
+    {
+      "path": "build-singleton-profiles-chunk-s-differential-shard-1-of-4",
+      "bytes": 5450888
+    },
+    {
+      "path": "build-singleton-profiles-chunk-s-differential-shard-3-of-4",
+      "bytes": 5450888
+    },
+    {
+      "path": "build-singleton-profiles-chunk-s-differential-shard-0-of-4",
+      "bytes": 5450888
+    },
+    {
+      "path": "build-singleton-profiles-chunk-q",
+      "bytes": 5450731
+    },
+    {
+      "path": "build-singleton-profiles-chunk-r-differential-shard-2-of-4",
+      "bytes": 5452763
+    },
+    {
+      "path": "build-singleton-profiles-chunk-r-differential-shard-0-of-4",
+      "bytes": 5452763
+    },
+    {
+      "path": "build-singleton-profiles-chunk-r-differential-shard-1-of-4",
+      "bytes": 5452763
+    },
+    {
+      "path": "build-singleton-profiles-chunk-r-differential-shard-3-of-4",
+      "bytes": 5452763
+    },
+    {
+      "path": "build-singleton-profiles-chunk-q-shard-1-of-4",
+      "bytes": 5450746
+    },
+    {
+      "path": "build-singleton-profiles-chunk-q-shard-3-of-4",
+      "bytes": 5450746
+    },
+    {
+      "path": "build-singleton-profiles-chunk-q-shard-0-of-4",
+      "bytes": 5450746
+    },
+    {
+      "path": "build-singleton-profiles-chunk-q-shard-2-of-4",
+      "bytes": 5450746
+    },
+    {
+      "path": "build-singleton-profiles-chunk-t-differential",
+      "bytes": 5452438
+    },
+    {
+      "path": "build-singleton-profiles-chunk-t-differential-10a398",
+      "bytes": 5452359
+    },
+    {
+      "path": "build-singleton-profiles-chunk-t-differential-f6d90",
+      "bytes": 5452358
+    },
+    {
+      "path": "build-singleton-profiles-chunk-t-differential-106414",
+      "bytes": 5452359
+    },
+    {
+      "path": "build-singleton-profiles-chunk-t-differential-109084",
+      "bytes": 5452359
+    },
+    {
+      "path": "build-singleton-profiles-chunk-t-differential-1092a4",
+      "bytes": 5452359
+    },
+    {
+      "path": "build-singleton-profiles-chunk-t-differential-1095f8",
+      "bytes": 5452359
+    },
+    {
+      "path": "build-singleton-profiles-chunk-t-differential-1099f0",
+      "bytes": 5452359
+    },
+    {
+      "path": "build-singleton-profiles-chunk-t-differential-fe1d4",
+      "bytes": 5452358
+    },
+    {
+      "path": "build-singleton-profiles-chunk-t-differential-fec1c",
+      "bytes": 5452358
+    },
+    {
+      "path": "build-singleton-profiles-chunk-t-differential-ffaec",
+      "bytes": 5452358
+    },
+    {
+      "path": "build-singleton-profiles-chunk-t-differential-ffe08",
+      "bytes": 5452358
+    },
+    {
+      "path": "build-singleton-profiles-chunk-t-differential-ffebc",
+      "bytes": 5452358
+    },
+    {
+      "path": "build-singleton-profiles-chunk-t-differential-100088",
+      "bytes": 5452359
+    },
+    {
+      "path": "build-singleton-profiles-chunk-t-differential-10019c",
+      "bytes": 5452359
+    },
+    {
+      "path": "build-singleton-profiles-chunk-t-differential-100354",
+      "bytes": 5452359
+    },
+    {
+      "path": "build-singleton-profiles-chunk-t-differential-100d44",
+      "bytes": 5452359
+    },
+    {
+      "path": "build-singleton-profiles-chunk-t-differential-100e08",
+      "bytes": 5452359
+    },
+    {
+      "path": "build-singleton-profiles-chunk-t-differential-10205c",
+      "bytes": 5452359
+    },
+    {
+      "path": "build-singleton-profiles-chunk-t-differential-10209c",
+      "bytes": 5452359
+    },
+    {
+      "path": "build-singleton-profiles-chunk-t-differential-10a120",
+      "bytes": 5452359
+    },
+    {
+      "path": "build-singleton-profiles-chunk-t-differential-10a658",
+      "bytes": 5452359
+    },
+    {
+      "path": "build-singleton-profiles-chunk-t-differential-10a6f8",
+      "bytes": 5452359
+    },
+    {
+      "path": "build-singleton-profiles-chunk-t-differential-10a7cc",
+      "bytes": 5452359
+    },
+    {
+      "path": "build-singleton-profiles-chunk-t-differential-10a814",
+      "bytes": 5452359
+    },
+    {
+      "path": "build-singleton-profiles-chunk-t-differential-shard-0-of-4",
+      "bytes": 5452447
+    },
+    {
+      "path": "build-singleton-profiles-chunk-t-differential-shard-2-of-4",
+      "bytes": 5452491
+    },
+    {
+      "path": "build-singleton-profiles-chunk-t-differential-shard-1-of-4",
+      "bytes": 5452491
+    },
+    {
+      "path": "build-singleton-profiles-chunk-t-differential-shard-3-of-4",
+      "bytes": 5452491
+    },
+    {
+      "path": "build-singleton-profiles-chunk-u",
+      "bytes": 5449851
+    },
+    {
+      "path": "build-singleton-profiles-chunk-u-shard-3-of-4",
+      "bytes": 5449866
+    },
+    {
+      "path": "build-singleton-profiles-chunk-u-shard-1-of-4",
+      "bytes": 5449866
+    },
+    {
+      "path": "build-singleton-profiles-chunk-u-shard-2-of-4",
+      "bytes": 5449866
+    },
+    {
+      "path": "build-singleton-profiles-chunk-u-shard-0-of-4",
+      "bytes": 5449866
+    },
+    {
+      "path": "build-singleton-profiles-chunk-v-differential",
+      "bytes": 5449090
+    },
+    {
+      "path": "build-singleton-profiles-chunk-v-differential-shard-0-of-4",
+      "bytes": 5449057
+    },
+    {
+      "path": "build-singleton-profiles-chunk-v-differential-shard-3-of-4",
+      "bytes": 5449105
+    },
+    {
+      "path": "build-singleton-profiles-chunk-v-differential-shard-1-of-4",
+      "bytes": 5449105
+    },
+    {
+      "path": "build-singleton-profiles-chunk-v-differential-shard-2-of-4",
+      "bytes": 5449105
+    },
+    {
+      "path": "build-native-completion-a",
+      "bytes": 5457116
+    },
+    {
+      "path": "build-native-completion-c",
+      "bytes": 5436072
+    },
+    {
+      "path": "build-native-completion-b",
+      "bytes": 5468537
+    },
+    {
+      "path": "qemu_profile-test.elf_20261004-013705_1490659.core",
+      "bytes": 11055104
+    },
+    {
+      "path": "qemu_profile-test.elf_20261004-013713_1490791.core",
+      "bytes": 11055104
+    },
+    {
+      "path": "qemu_profile-test.elf_20261004-024410_1508307.core",
+      "bytes": 11067392
+    },
+    {
+      "path": "qemu_profile-test.elf_20261004-030659_1514909.core",
+      "bytes": 11067392
+    },
+    {
+      "path": "qemu_profile-test.elf_20261004-030717_1515125.core",
+      "bytes": 11067392
+    },
+    {
+      "path": "qemu_profile-test.elf_20261004-030720_1515169.core",
+      "bytes": 11067392
+    },
+    {
+      "path": "qemu_profile-test.elf_20261004-030806_1517172.core",
+      "bytes": 11067392
+    },
+    {
+      "path": "qemu_profile-test.elf_20261004-031305_1518629.core",
+      "bytes": 11071488
+    },
+    {
+      "path": "qemu_profile-test.elf_20261004-081939_1604077.core",
+      "bytes": 11100160
+    },
+    {
+      "path": "qemu_profile-test.elf_20261004-092940_1623579.core",
+      "bytes": 11198464
+    },
+    {
+      "path": "qemu_profile-test.elf_20261004-092957_1624008.core",
+      "bytes": 11194368
+    },
+    {
+      "path": "qemu_profile-test.elf_20261004-102204_1641559.core",
+      "bytes": 11202560
+    },
+    {
+      "path": "qemu_profile-test.elf_20261004-102223_1642054.core",
+      "bytes": 11198464
+    },
+    {
+      "path": "qemu_profile-test.elf_20261004-102236_1642201.core",
+      "bytes": 11198464
+    },
+    {
+      "path": "qemu_profile-test.elf_20261004-102302_1642438.core",
+      "bytes": 11198464
+    },
+    {
+      "path": "qemu_profile-test.elf_20261004-130349_1712425.core",
+      "bytes": 11345920
+    },
+    {
+      "path": "qemu_profile-test.elf_20261004-130401_1712907.core",
+      "bytes": 11345920
+    },
+    {
+      "path": "qemu_profile-test.elf_20261004-130411_1713007.core",
+      "bytes": 11345920
+    },
+    {
+      "path": "qemu_test.elf_20261004-132359_1726527.core",
+      "bytes": 11141120
+    },
+    {
+      "path": "qemu_test.elf_20261004-132408_1726785.core",
+      "bytes": 11141120
+    },
+    {
+      "path": "qemu_test.elf_20261004-132422_1727623.core",
+      "bytes": 11141120
+    },
+    {
+      "path": "qemu_test.elf_20261004-134422_1746311.core",
+      "bytes": 11042816
+    },
+    {
+      "path": "qemu_test.elf_20261004-134429_1746403.core",
+      "bytes": 11042816
+    },
+    {
+      "path": "qemu_test.elf_20261004-134441_1746533.core",
+      "bytes": 11042816
+    },
+    {
+      "path": "qemu_test.elf_20261004-134449_1746675.core",
+      "bytes": 11042816
+    },
+    {
+      "path": "qemu_test.elf_20261004-134653_1747919.core",
+      "bytes": 11038720
+    },
+    {
+      "path": "qemu_test.elf_20261004-134657_1748087.core",
+      "bytes": 11038720
+    },
+    {
+      "path": "qemu_test.elf_20261004-134658_1748099.core",
+      "bytes": 11038720
+    },
+    {
+      "path": "qemu_test.elf_20261004-134713_1748372.core",
+      "bytes": 11038720
+    },
+    {
+      "path": "qemu_test.elf_20261004-134743_1748743.core",
+      "bytes": 11038720
+    },
+    {
+      "path": "qemu_native-test.elf_20261004-134851_1750233.core",
+      "bytes": 11051008
+    },
+    {
+      "path": "qemu_native-test.elf_20261004-134859_1750392.core",
+      "bytes": 11051008
+    },
+    {
+      "path": "qemu_test.elf_20261004-134912_1750587.core",
+      "bytes": 11038720
+    },
+    {
+      "path": "qemu_native-test.elf_20261004-134914_1750694.core",
+      "bytes": 11051008
+    },
+    {
+      "path": "qemu_native-test.elf_20261004-134919_1750800.core",
+      "bytes": 11051008
+    },
+    {
+      "path": "qemu_test.elf_20261004-134925_1750937.core",
+      "bytes": 11038720
+    },
+    {
+      "path": "qemu_native-test.elf_20261004-134928_1751054.core",
+      "bytes": 11051008
+    },
+    {
+      "path": "qemu_native-test.elf_20261004-134933_1751172.core",
+      "bytes": 11051008
+    }
+  ],
+  "reclaimed_bytes": 3385953135,
+  "retained": "Current build caches, audit outputs, validation evidence and maintained sources",
+  "removed_redundant_maintenance_builds": [
+    {
+      "path": "build-maintenance-cmake",
+      "bytes": 3994180
+    },
+    {
+      "path": "build-maintenance-cmake-arm",
+      "bytes": 62948276
+    },
+    {
+      "path": "build-maintenance-cmake-portable",
+      "bytes": 663303
+    },
+    {
+      "path": "build-maintenance-cmake-arm-archives",
+      "bytes": 46669552
+    },
+    {
+      "path": "build-arm-final-root",
+      "bytes": 69254292
+    },
+    {
+      "path": "build-arm-final-audit",
+      "bytes": 62564100
+    },
+    {
+      "path": "build-host-final",
+      "bytes": 4002879
+    }
+  ],
+  "removed_final_validation_builds": [
+    {
+      "path": "build-amplifier-differential",
+      "bytes": 5483942
+    },
+    {
+      "path": "build-arm-sender-differential",
+      "bytes": 5434048
+    },
+    {
+      "path": "build-base-control-differential",
+      "bytes": 5440730
+    },
+    {
+      "path": "build-base-info-differential",
+      "bytes": 5679986
+    },
+    {
+      "path": "build-base-info-integrated-differential",
+      "bytes": 5655920
+    },
+    {
+      "path": "build-bcd-converters-differential",
+      "bytes": 4957081
+    },
+    {
+      "path": "build-bmw-mini-getters-differential",
+      "bytes": 5439438
+    },
+    {
+      "path": "build-bmw-mini-profile-differential",
+      "bytes": 5454304
+    },
+    {
+      "path": "build-bmw-mini-profile-integrated",
+      "bytes": 5456946
+    },
+    {
+      "path": "build-bz-log-decoders-differential",
+      "bytes": 5434344
+    },
+    {
+      "path": "build-bz-logs-integrated",
+      "bytes": 5446872
+    },
+    {
+      "path": "build-bz-memory-jni-differential",
+      "bytes": 5441001
+    },
+    {
+      "path": "build-bz-profile-differential",
+      "bytes": 5436870
+    },
+    {
+      "path": "build-bz-profile-integrated",
+      "bytes": 5440152
+    },
+    {
+      "path": "build-callbacks-differential",
+      "bytes": 5432427
+    },
+    {
+      "path": "build-car-info-ford-integrated-differential",
+      "bytes": 5452155
+    },
+    {
+      "path": "build-car-info-getters-differential",
+      "bytes": 5448791
+    },
+    {
+      "path": "build-car-settings-differential",
+      "bytes": 5692981
+    },
+    {
+      "path": "build-climate-decoders-differential",
+      "bytes": 6094822
+    },
+    {
+      "path": "build-climate-integrated-differential",
+      "bytes": 5882806
+    },
+    {
+      "path": "build-command-differential",
+      "bytes": 5901923
+    },
+    {
+      "path": "build-common-bridge-differential",
+      "bytes": 5444819
+    },
+    {
+      "path": "build-common-car-aux-integrated-differential",
+      "bytes": 5536048
+    },
+    {
+      "path": "build-common-car-commands-differential",
+      "bytes": 5044398
+    },
+    {
+      "path": "build-common-car-toyota-ts-integrated-differential",
+      "bytes": 5532942
+    },
+    {
+      "path": "build-common-command-getters-differential",
+      "bytes": 5445476
+    },
+    {
+      "path": "build-constructors-differential",
+      "bytes": 5649233
+    },
+    {
+      "path": "build-core-jni-getters-differential",
+      "bytes": 5462268
+    },
+    {
+      "path": "build-destructors-differential",
+      "bytes": 5688038
+    },
+    {
+      "path": "build-differential",
+      "bytes": 318130
+    },
+    {
+      "path": "build-door-state-differential",
+      "bytes": 5454281
+    },
+    {
+      "path": "build-ecd-keys-differential",
+      "bytes": 5000188
+    },
+    {
+      "path": "build-equalizer-differential",
+      "bytes": 5433894
+    },
+    {
+      "path": "build-extended-car-aux-integrated-differential",
+      "bytes": 5488415
+    },
+    {
+      "path": "build-extended-car-commands-differential",
+      "bytes": 5009397
+    },
+    {
+      "path": "build-factory-differential",
+      "bytes": 5639678
+    },
+    {
+      "path": "build-fiesta-persistence-differential",
+      "bytes": 5433575
+    },
+    {
+      "path": "build-ford-aux-profile-integrated-differential",
+      "bytes": 5445834
+    },
+    {
+      "path": "build-ford-getters-differential",
+      "bytes": 5462832
+    },
+    {
+      "path": "build-ford-mustang-profile-differential",
+      "bytes": 5463824
+    },
+    {
+      "path": "build-ford-mustang-profile-integrated",
+      "bytes": 5472416
+    },
+    {
+      "path": "build-ford-profile-differential",
+      "bytes": 5471005
+    },
+    {
+      "path": "build-ford-profile-integrated",
+      "bytes": 5469689
+    },
+    {
+      "path": "build-ford-rp3-xp-profile-differential",
+      "bytes": 5443269
+    },
+    {
+      "path": "build-ford-rzc-getters-differential",
+      "bytes": 5439490
+    },
+    {
+      "path": "build-ford-rzc-profile-differential",
+      "bytes": 5472074
+    },
+    {
+      "path": "build-ford-rzc-profile-integrated",
+      "bytes": 5482719
+    },
+    {
+      "path": "build-ford-transit-profile-differential",
+      "bytes": 5433153
+    },
+    {
+      "path": "build-ford-wc-commands-integrated-differential",
+      "bytes": 5442097
+    },
+    {
+      "path": "build-ford-wc-getters-differential",
+      "bytes": 5439576
+    },
+    {
+      "path": "build-ford-wc-profile-differential",
+      "bytes": 5469269
+    },
+    {
+      "path": "build-ford-wc-profile-integrated",
+      "bytes": 5455546
+    },
+    {
+      "path": "build-ford-xc-commands-integrated-differential",
+      "bytes": 5441536
+    },
+    {
+      "path": "build-ford-xc-getters-differential",
+      "bytes": 5438057
+    },
+    {
+      "path": "build-ford-xc-profile-differential",
+      "bytes": 5435089
+    },
+    {
+      "path": "build-ford-xc-profile-integrated-differential",
+      "bytes": 5446544
+    },
+    {
+      "path": "build-ford-xfy-profile-differential",
+      "bytes": 5445530
+    },
+    {
+      "path": "build-ford-xfy-profile-jni-differential",
+      "bytes": 5441519
+    },
+    {
+      "path": "build-formatted-integrated-differential",
+      "bytes": 6225369
+    },
+    {
+      "path": "build-formatted-sources-differential",
+      "bytes": 5505436
+    },
+    {
+      "path": "build-gm-onstar-jni-differential",
+      "bytes": 5447020
+    },
+    {
+      "path": "build-gm-profile-differential",
+      "bytes": 5449476
+    },
+    {
+      "path": "build-gm-profile-integrated",
+      "bytes": 5462713
+    },
+    {
+      "path": "build-gm-rzc-getters-differential",
+      "bytes": 5438918
+    },
+    {
+      "path": "build-gm-rzc-jni-differential",
+      "bytes": 5440132
+    },
+    {
+      "path": "build-gm-rzc-profile-differential",
+      "bytes": 5457955
+    },
+    {
+      "path": "build-gm-rzc-profile-integrated",
+      "bytes": 5447761
+    },
+    {
+      "path": "build-gm-sb-commands-integrated-differential",
+      "bytes": 5444096
+    },
+    {
+      "path": "build-gm-sb-profile-differential",
+      "bytes": 5449998
+    },
+    {
+      "path": "build-gm-wc-getters-differential",
+      "bytes": 5442274
+    },
+    {
+      "path": "build-gm-wc-jni-differential",
+      "bytes": 5442774
+    },
+    {
+      "path": "build-gm-wc-profile-differential",
+      "bytes": 5438398
+    },
+    {
+      "path": "build-gm-wc-settings-integrated",
+      "bytes": 5464238
+    },
+    {
+      "path": "build-golf-aux-getters-differential",
+      "bytes": 5438090
+    },
+    {
+      "path": "build-golf-base-profile-differential",
+      "bytes": 5454492
+    },
+    {
+      "path": "build-golf-base-profile-integrated",
+      "bytes": 5528930
+    },
+    {
+      "path": "build-golf-base-xp-profile-differential",
+      "bytes": 5453553
+    },
+    {
+      "path": "build-golf-base-xp-profile-integrated",
+      "bytes": 5515861
+    },
+    {
+      "path": "build-golf-getters-differential",
+      "bytes": 5493057
+    },
+    {
+      "path": "build-golf-wc-driving-differential",
+      "bytes": 5428399
+    },
+    {
+      "path": "build-golf-wc-getters-differential",
+      "bytes": 5452273
+    },
+    {
+      "path": "build-golf-wc-integrated",
+      "bytes": 5470562
+    },
+    {
+      "path": "build-golf-wc-profile-differential",
+      "bytes": 5438114
+    },
+    {
+      "path": "build-golf-wc-profile-integrated",
+      "bytes": 5470964
+    },
+    {
+      "path": "build-handler-differential",
+      "bytes": 5437095
+    },
+    {
+      "path": "build-host-compass-differential",
+      "bytes": 5626511
+    },
+    {
+      "path": "build-id3-senders-differential",
+      "bytes": 5588135
+    },
+    {
+      "path": "build-jni-differential",
+      "bytes": 5343372
+    },
+    {
+      "path": "build-jni-query-bridge-differential",
+      "bytes": 5434258
+    },
+    {
+      "path": "build-jni-unload-differential",
+      "bytes": 5437931
+    },
+    {
+      "path": "build-keys-differential",
+      "bytes": 5623232
+    },
+    {
+      "path": "build-keys-integrated-differential",
+      "bytes": 5595350
+    },
+    {
+      "path": "build-lifecycle-differential",
+      "bytes": 4990389
+    },
+    {
+      "path": "build-magoten-getters-differential",
+      "bytes": 5438719
+    },
+    {
+      "path": "build-media-bridge-differential",
+      "bytes": 5448694
+    },
+    {
+      "path": "build-media-decoders-differential",
+      "bytes": 5481356
+    },
+    {
+      "path": "build-media-details-differential",
+      "bytes": 5489177
+    },
+    {
+      "path": "build-media-details-integrated-differential",
+      "bytes": 6546274
+    },
+    {
+      "path": "build-media-getters-differential",
+      "bytes": 5502671
+    },
+    {
+      "path": "build-media-getters-integrated",
+      "bytes": 5616403
+    },
+    {
+      "path": "build-media-state-differential",
+      "bytes": 5608438
+    },
+    {
+      "path": "build-message-dispatchers-differential",
+      "bytes": 9363887
+    },
+    {
+      "path": "build-meter-decoders-differential",
+      "bytes": 5443475
+    },
+    {
+      "path": "build-native-commands-differential",
+      "bytes": 637904
+    },
+    {
+      "path": "build-native-completion-a",
+      "bytes": 5457116
+    },
+    {
+      "path": "build-native-completion-b",
+      "bytes": 5468537
+    },
+    {
+      "path": "build-native-completion-c",
+      "bytes": 5436072
+    },
+    {
+      "path": "build-native-differential",
+      "bytes": 5456571
+    },
+    {
+      "path": "build-navigation-senders-differential",
+      "bytes": 5493056
+    },
+    {
+      "path": "build-nissan-getters-differential",
+      "bytes": 5438864
+    },
+    {
+      "path": "build-nissan-profile-differential",
+      "bytes": 5441455
+    },
+    {
+      "path": "build-nissan-profile-integrated-differential",
+      "bytes": 5450229
+    },
+    {
+      "path": "build-nissan-rzc-jni-integrated-differential",
+      "bytes": 5447541
+    },
+    {
+      "path": "build-nissan-rzc-profile-differential",
+      "bytes": 5446561
+    },
+    {
+      "path": "build-nissan-rzc-profile-integrated-differential",
+      "bytes": 5452725
+    },
+    {
+      "path": "build-old-fiesta-remaining-differential",
+      "bytes": 5440807
+    },
+    {
+      "path": "build-onload-differential",
+      "bytes": 5950159
+    },
+    {
+      "path": "build-out-temperatures-differential",
+      "bytes": 5455739
+    },
+    {
+      "path": "build-p-keys-differential",
+      "bytes": 5558485
+    },
+    {
+      "path": "build-packet-decoders-differential",
+      "bytes": 5540162
+    },
+    {
+      "path": "build-pan-keys-differential",
+      "bytes": 5574097
+    },
+    {
+      "path": "build-phone-senders-differential",
+      "bytes": 5507727
+    },
+    {
+      "path": "build-profile-initializers-differential",
+      "bytes": 5968542
+    },
+    {
+      "path": "build-profile-lifecycle-differential",
+      "bytes": 5637423
+    },
+    {
+      "path": "build-psa-bz-getters-differential",
+      "bytes": 5460099
+    },
+    {
+      "path": "build-psa-keys-integrated-differential",
+      "bytes": 5445189
+    },
+    {
+      "path": "build-psa-memory-jni-differential",
+      "bytes": 5443527
+    },
+    {
+      "path": "build-psa-profile-differential",
+      "bytes": 5457352
+    },
+    {
+      "path": "build-psa-profile-integrated",
+      "bytes": 5459238
+    },
+    {
+      "path": "build-psa-rzc-profile-differential",
+      "bytes": 5450824
+    },
+    {
+      "path": "build-psa-rzc-profile-integrated",
+      "bytes": 5456628
+    },
+    {
+      "path": "build-psa-source-jni-differential",
+      "bytes": 5450119
+    },
+    {
+      "path": "build-psa-source-profile-differential",
+      "bytes": 5441024
+    },
+    {
+      "path": "build-psa-source-profile-integrated",
+      "bytes": 5441680
+    },
+    {
+      "path": "build-psa-wc-jni-differential",
+      "bytes": 5440345
+    },
+    {
+      "path": "build-psa-wc-profile-differential",
+      "bytes": 5452168
+    },
+    {
+      "path": "build-psa-wc-profile-integrated",
+      "bytes": 5456589
+    },
+    {
+      "path": "build-query-aux-differential",
+      "bytes": 5675656
+    },
+    {
+      "path": "build-query-senders-differential",
+      "bytes": 5803903
+    },
+    {
+      "path": "build-radar-aux-differential",
+      "bytes": 5459720
+    },
+    {
+      "path": "build-radar-decoders-differential",
+      "bytes": 6426779
+    },
+    {
+      "path": "build-radar-differential",
+      "bytes": 5466989
+    },
+    {
+      "path": "build-radar-integrated-differential",
+      "bytes": 5897554
+    },
+    {
+      "path": "build-settings-decoders-differential",
+      "bytes": 5482857
+    },
+    {
+      "path": "build-singleton-profiles-chunk-b",
+      "bytes": 5446830
+    },
+    {
+      "path": "build-singleton-profiles-chunk-c-differential",
+      "bytes": 5452759
+    },
+    {
+      "path": "build-singleton-profiles-chunk-d-differential",
+      "bytes": 5449685
+    },
+    {
+      "path": "build-singleton-profiles-chunk-e",
+      "bytes": 5442636
+    },
+    {
+      "path": "build-singleton-profiles-chunk-f-differential",
+      "bytes": 5449159
+    },
+    {
+      "path": "build-singleton-profiles-chunk-g-differential",
+      "bytes": 5446832
+    },
+    {
+      "path": "build-singleton-profiles-chunk-h",
+      "bytes": 5449178
+    },
+    {
+      "path": "build-singleton-profiles-chunk-i-differential",
+      "bytes": 5456786
+    },
+    {
+      "path": "build-singleton-profiles-chunk-j-differential",
+      "bytes": 5456746
+    },
+    {
+      "path": "build-singleton-profiles-chunk-k-differential",
+      "bytes": 5458845
+    },
+    {
+      "path": "build-singleton-profiles-chunk-l",
+      "bytes": 5451413
+    },
+    {
+      "path": "build-singleton-profiles-chunk-m-differential",
+      "bytes": 5461701
+    },
+    {
+      "path": "build-singleton-profiles-chunk-n",
+      "bytes": 5432333
+    },
+    {
+      "path": "build-singleton-profiles-chunk-o-differential",
+      "bytes": 5451794
+    },
+    {
+      "path": "build-singleton-profiles-chunk-p",
+      "bytes": 5447196
+    },
+    {
+      "path": "build-singleton-profiles-chunk-q",
+      "bytes": 5450789
+    },
+    {
+      "path": "build-singleton-profiles-chunk-r-differential",
+      "bytes": 5452750
+    },
+    {
+      "path": "build-singleton-profiles-chunk-s-differential",
+      "bytes": 5450955
+    },
+    {
+      "path": "build-singleton-profiles-chunk-t-differential",
+      "bytes": 5452434
+    },
+    {
+      "path": "build-singleton-profiles-chunk-u",
+      "bytes": 5449857
+    },
+    {
+      "path": "build-singleton-profiles-chunk-v-differential",
+      "bytes": 5449092
+    },
+    {
+      "path": "build-singleton-profiles-differential-shard-0-of-8",
+      "bytes": 5821369
+    },
+    {
+      "path": "build-singleton-profiles-differential-shard-1-of-8",
+      "bytes": 5821369
+    },
+    {
+      "path": "build-singleton-profiles-differential-shard-2-of-8",
+      "bytes": 5821369
+    },
+    {
+      "path": "build-singleton-profiles-differential-shard-3-of-8",
+      "bytes": 5821369
+    },
+    {
+      "path": "build-singleton-profiles-differential-shard-4-of-8",
+      "bytes": 5821369
+    },
+    {
+      "path": "build-singleton-profiles-differential-shard-5-of-8",
+      "bytes": 5821369
+    },
+    {
+      "path": "build-singleton-profiles-differential-shard-6-of-8",
+      "bytes": 5821369
+    },
+    {
+      "path": "build-singleton-profiles-differential-shard-7-of-8",
+      "bytes": 5821369
+    },
+    {
+      "path": "build-source-control-differential",
+      "bytes": 5580566
+    },
+    {
+      "path": "build-source-integrated-differential",
+      "bytes": 6191171
+    },
+    {
+      "path": "build-source-packets-differential",
+      "bytes": 5496260
+    },
+    {
+      "path": "build-source-selectors-differential",
+      "bytes": 5641789
+    },
+    {
+      "path": "build-source-senders-differential",
+      "bytes": 6155360
+    },
+    {
+      "path": "build-startup-differential",
+      "bytes": 5477100
+    },
+    {
+      "path": "build-state-differential",
+      "bytes": 5671879
+    },
+    {
+      "path": "build-sw-keys-differential",
+      "bytes": 5827323
+    },
+    {
+      "path": "build-sw-keys-integrated-differential",
+      "bytes": 5761640
+    },
+    {
+      "path": "build-temperature-aux-differential",
+      "bytes": 5453698
+    },
+    {
+      "path": "build-temperature-conversions-differential",
+      "bytes": 5632513
+    },
+    {
+      "path": "build-time-senders-differential",
+      "bytes": 5641125
+    },
+    {
+      "path": "build-touch-camera-differential",
+      "bytes": 5482528
+    },
+    {
+      "path": "build-toyota-bnr-profile-differential",
+      "bytes": 5440894
+    },
+    {
+      "path": "build-toyota-bnr-profile-integrated-differential",
+      "bytes": 5446478
+    },
+    {
+      "path": "build-toyota-dj-getters-differential",
+      "bytes": 5448234
+    },
+    {
+      "path": "build-toyota-dj-profile-differential",
+      "bytes": 5439065
+    },
+    {
+      "path": "build-toyota-dj-profile-integrated-differential",
+      "bytes": 5447588
+    },
+    {
+      "path": "build-toyota-honda-gm-getters-differential",
+      "bytes": 5474153
+    },
+    {
+      "path": "build-toyota-profile-differential",
+      "bytes": 5448089
+    },
+    {
+      "path": "build-toyota-profile-integrated-differential",
+      "bytes": 5447933
+    },
+    {
+      "path": "build-toyota-rzc-commands-integrated-differential",
+      "bytes": 5440212
+    },
+    {
+      "path": "build-toyota-rzc-getters-differential",
+      "bytes": 5438022
+    },
+    {
+      "path": "build-toyota-rzc-profile-differential",
+      "bytes": 5454930
+    },
+    {
+      "path": "build-toyota-rzc-profile-integrated-differential",
+      "bytes": 5447557
+    },
+    {
+      "path": "build-toyota-spy-getters-differential",
+      "bytes": 5445637
+    },
+    {
+      "path": "build-toyota-spy-profile-differential",
+      "bytes": 5437787
+    },
+    {
+      "path": "build-toyota-spy-profile-integrated-differential",
+      "bytes": 5446485
+    },
+    {
+      "path": "build-toyota-td-profile-differential",
+      "bytes": 5440943
+    },
+    {
+      "path": "build-toyota-td-profile-integrated-differential",
+      "bytes": 5446528
+    },
+    {
+      "path": "build-toyota-ts-getters-differential",
+      "bytes": 5439653
+    },
+    {
+      "path": "build-toyota-ts-profile-differential",
+      "bytes": 5445917
+    },
+    {
+      "path": "build-toyota-ts-profile-integrated-differential",
+      "bytes": 5451028
+    },
+    {
+      "path": "build-toyota-wc-getters-differential",
+      "bytes": 5438132
+    },
+    {
+      "path": "build-toyota-wc-profile-differential",
+      "bytes": 5445695
+    },
+    {
+      "path": "build-toyota-wc-profile-integrated-differential",
+      "bytes": 5447631
+    },
+    {
+      "path": "build-toyota-xc-profile-differential",
+      "bytes": 5441603
+    },
+    {
+      "path": "build-toyota-xc-profile-integrated-differential",
+      "bytes": 5448201
+    },
+    {
+      "path": "build-toyota-xfy-rdw-commands-differential",
+      "bytes": 4965680
+    },
+    {
+      "path": "build-toyota-xfy-rdw-profile-differential",
+      "bytes": 5438479
+    },
+    {
+      "path": "build-toyota-xfy-rdw-profile-integrated-differential",
+      "bytes": 5440900
+    },
+    {
+      "path": "build-tpms-decoders-differential",
+      "bytes": 5494623
+    },
+    {
+      "path": "build-tpms-getters-differential",
+      "bytes": 5451645
+    },
+    {
+      "path": "build-trip-data-differential",
+      "bytes": 4989660
+    },
+    {
+      "path": "build-trip-warning-getters-differential",
+      "bytes": 5466451
+    },
+    {
+      "path": "build-ui-bridge-differential",
+      "bytes": 5443114
+    },
+    {
+      "path": "build-vehicle-info-differential",
+      "bytes": 5468367
+    },
+    {
+      "path": "build-version-decoders-differential",
+      "bytes": 4979041
+    },
+    {
+      "path": "build-version-messages-differential",
+      "bytes": 5491719
+    },
+    {
+      "path": "build-warning-lights-differential",
+      "bytes": 5814625
+    }
+  ],
+  "retained_final_builds": [
+    "build-arm",
+    "build-host",
+    "build-maintenance-proof",
+    "build-validation"
+  ],
+  "note": "Removed bytes record each cleanup operation; regenerated files can occur in multiple operations. This is not a net disk-space reduction metric."
+}

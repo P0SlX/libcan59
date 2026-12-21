@@ -1,0 +1,869 @@
+[
+  {
+    "index": "134",
+    "table_vma": "0x25364c",
+    "name": "PSAGetPage",
+    "signature": "(Lcom/lgb/canmodule/CanDataInfo$PeugPageInfo;Lcom/lgb/canmodule/CanDataInfo$PeugPageInfo;Lcom/lgb/canmodule/CanDataInfo$PeugPageInfo;Lcom/lgb/canmodule/CanDataInfo$PeugDataDW;Lcom/lgb/canmodule/CanDataInfo$PeugAutoTimer;)V",
+    "pointer": "0xd43dd",
+    "addr": "0xd43dc",
+    "thumb": "True",
+    "symbols": [
+      "PSAGetPage"
+    ],
+    "dependencies": [
+      "_ZN11CJNIHandler11SetIntFieldEPKci",
+      "_ZN11CJNIHandler13InitDataClassEP7_JNIEnvP8_jobjectPKc",
+      "_ZN11CJNIHandler16SetIntArrayFieldEPKcPii"
+    ],
+    "return": "void",
+    "arguments": [
+      {
+        "type": "void*",
+        "jni_type": "jobject",
+        "name": "arg0",
+        "signature": "Lcom/lgb/canmodule/CanDataInfo$PeugPageInfo;"
+      },
+      {
+        "type": "void*",
+        "jni_type": "jobject",
+        "name": "arg1",
+        "signature": "Lcom/lgb/canmodule/CanDataInfo$PeugPageInfo;"
+      },
+      {
+        "type": "void*",
+        "jni_type": "jobject",
+        "name": "arg2",
+        "signature": "Lcom/lgb/canmodule/CanDataInfo$PeugPageInfo;"
+      },
+      {
+        "type": "void*",
+        "jni_type": "jobject",
+        "name": "arg3",
+        "signature": "Lcom/lgb/canmodule/CanDataInfo$PeugDataDW;"
+      },
+      {
+        "type": "void*",
+        "jni_type": "jobject",
+        "name": "arg4",
+        "signature": "Lcom/lgb/canmodule/CanDataInfo$PeugAutoTimer;"
+      }
+    ],
+    "source": "abi/psa_bz_getters.cpp",
+    "returncode": 0,
+    "error": null,
+    "output": "evidence/typed-psa-bz-getters/d43dc.c",
+    "assertions": "evidence/typed-psa-bz-getters/batch.assertions",
+    "assertions_sha256": "0a9f4dda100d1375aeffb1a2081e3908db7b3328c6e7b1011f899f7095a8ffc5",
+    "output_sha256": "505fdbc686d8523e56d8bea9f67bd0411ad11401b0cfeefe9222d7fef84a8a51",
+    "json_output": "evidence/typed-psa-bz-getters/batch.json",
+    "json_sha256": "f424782bccf249a7313e83be1915c8785256757b7d98f8d3a99e5d203d668e7e",
+    "caches": [
+      "0x25aeb0",
+      "0x25afe0",
+      "0x25b02c",
+      "0x25b1c8"
+    ],
+    "evidence": "evidence/psa-bz-getters.asm",
+    "assembly_corrections": [
+      "Use the shared dataHandler and original nativeCache slot identities; preserve cached pointer selection, scalar/array field order and interleaved update clears."
+    ]
+  },
+  {
+    "index": "136",
+    "table_vma": "0x253664",
+    "name": "PSAGetFunc",
+    "signature": "(Lcom/lgb/canmodule/CanDataInfo$PeugFuncInfo;)V",
+    "pointer": "0xd46f9",
+    "addr": "0xd46f8",
+    "thumb": "True",
+    "symbols": [
+      "PSAGetFunc"
+    ],
+    "dependencies": [
+      "_ZN11CJNIHandler11SetIntFieldEPKci",
+      "_ZN11CJNIHandler13InitDataClassEP7_JNIEnvP8_jobjectPKc",
+      "_ZN11CJNIHandler16SetIntArrayFieldEPKcPii"
+    ],
+    "return": "void",
+    "arguments": [
+      {
+        "type": "void*",
+        "jni_type": "jobject",
+        "name": "arg0",
+        "signature": "Lcom/lgb/canmodule/CanDataInfo$PeugFuncInfo;"
+      }
+    ],
+    "source": "abi/psa_bz_getters.cpp",
+    "returncode": 0,
+    "error": null,
+    "output": "evidence/typed-psa-bz-getters/d46f8.c",
+    "assertions": "evidence/typed-psa-bz-getters/batch.assertions",
+    "assertions_sha256": "0a9f4dda100d1375aeffb1a2081e3908db7b3328c6e7b1011f899f7095a8ffc5",
+    "output_sha256": "b36721ec0b589924766a39a5ddd880280f68e438269cb1b0164e41da7ae7d334",
+    "json_output": "evidence/typed-psa-bz-getters/batch.json",
+    "json_sha256": "f424782bccf249a7313e83be1915c8785256757b7d98f8d3a99e5d203d668e7e",
+    "caches": [
+      "0x25aeb0",
+      "0x25afe0"
+    ],
+    "evidence": "evidence/psa-bz-getters.asm",
+    "assembly_corrections": [
+      "Use the shared dataHandler and original nativeCache slot identities; preserve cached pointer selection, scalar/array field order and interleaved update clears."
+    ]
+  },
+  {
+    "index": "137",
+    "table_vma": "0x253670",
+    "name": "PSAGetCheck",
+    "signature": "(Lcom/lgb/canmodule/CanDataInfo$PeugCheckInfo;)V",
+    "pointer": "0xd479d",
+    "addr": "0xd479c",
+    "thumb": "True",
+    "symbols": [
+      "PSAGetCheck"
+    ],
+    "dependencies": [
+      "_ZN11CJNIHandler11SetIntFieldEPKci",
+      "_ZN11CJNIHandler13InitDataClassEP7_JNIEnvP8_jobjectPKc",
+      "_ZN11CJNIHandler16SetIntArrayFieldEPKcPii"
+    ],
+    "return": "void",
+    "arguments": [
+      {
+        "type": "void*",
+        "jni_type": "jobject",
+        "name": "arg0",
+        "signature": "Lcom/lgb/canmodule/CanDataInfo$PeugCheckInfo;"
+      }
+    ],
+    "source": "abi/psa_bz_getters.cpp",
+    "returncode": 0,
+    "error": null,
+    "output": "evidence/typed-psa-bz-getters/d479c.c",
+    "assertions": "evidence/typed-psa-bz-getters/batch.assertions",
+    "assertions_sha256": "0a9f4dda100d1375aeffb1a2081e3908db7b3328c6e7b1011f899f7095a8ffc5",
+    "output_sha256": "35ecb501d816b7a500197c636c9f29792d469a8a4e2780c7ec2cf0447e1599d4",
+    "json_output": "evidence/typed-psa-bz-getters/batch.json",
+    "json_sha256": "f424782bccf249a7313e83be1915c8785256757b7d98f8d3a99e5d203d668e7e",
+    "caches": [
+      "0x25aeb0",
+      "0x25afe0"
+    ],
+    "evidence": "evidence/psa-bz-getters.asm",
+    "assembly_corrections": [
+      "Use the shared dataHandler and original nativeCache slot identities; preserve cached pointer selection, scalar/array field order and interleaved update clears."
+    ]
+  },
+  {
+    "index": "138",
+    "table_vma": "0x25367c",
+    "name": "PSAGetMemTab",
+    "signature": "(Lcom/lgb/canmodule/CanDataInfo$PeugMemTab;)V",
+    "pointer": "0xd4841",
+    "addr": "0xd4840",
+    "thumb": "True",
+    "symbols": [
+      "PSAGetMemTab"
+    ],
+    "dependencies": [
+      "_ZN11CJNIHandler11SetIntFieldEPKci",
+      "_ZN11CJNIHandler13InitDataClassEP7_JNIEnvP8_jobjectPKc",
+      "_ZN11CJNIHandler16SetIntArrayFieldEPKcPii"
+    ],
+    "return": "void",
+    "arguments": [
+      {
+        "type": "void*",
+        "jni_type": "jobject",
+        "name": "arg0",
+        "signature": "Lcom/lgb/canmodule/CanDataInfo$PeugMemTab;"
+      }
+    ],
+    "source": "abi/psa_bz_getters.cpp",
+    "returncode": 0,
+    "error": null,
+    "output": "evidence/typed-psa-bz-getters/d4840.c",
+    "assertions": "evidence/typed-psa-bz-getters/batch.assertions",
+    "assertions_sha256": "0a9f4dda100d1375aeffb1a2081e3908db7b3328c6e7b1011f899f7095a8ffc5",
+    "output_sha256": "7d5a4c173f5bd5d947449c2bdddeed6ad7faa68f725ba55af721134471a23fcd",
+    "json_output": "evidence/typed-psa-bz-getters/batch.json",
+    "json_sha256": "f424782bccf249a7313e83be1915c8785256757b7d98f8d3a99e5d203d668e7e",
+    "caches": [
+      "0x25aeb0",
+      "0x25afe0"
+    ],
+    "evidence": "evidence/psa-bz-getters.asm",
+    "assembly_corrections": [
+      "Use the shared dataHandler and original nativeCache slot identities; preserve cached pointer selection, scalar/array field order and interleaved update clears."
+    ]
+  },
+  {
+    "index": "139",
+    "table_vma": "0x253688",
+    "name": "PSAGetCruiseSpeed",
+    "signature": "(Lcom/lgb/canmodule/CanDataInfo$PeugMemTab;)V",
+    "pointer": "0xd48e9",
+    "addr": "0xd48e8",
+    "thumb": "True",
+    "symbols": [
+      "PSAGetCruiseSpeed"
+    ],
+    "dependencies": [
+      "_ZN11CJNIHandler11SetIntFieldEPKci",
+      "_ZN11CJNIHandler13InitDataClassEP7_JNIEnvP8_jobjectPKc",
+      "_ZN11CJNIHandler16SetIntArrayFieldEPKcPii"
+    ],
+    "return": "void",
+    "arguments": [
+      {
+        "type": "void*",
+        "jni_type": "jobject",
+        "name": "arg0",
+        "signature": "Lcom/lgb/canmodule/CanDataInfo$PeugMemTab;"
+      }
+    ],
+    "source": "abi/psa_bz_getters.cpp",
+    "returncode": 0,
+    "error": null,
+    "output": "evidence/typed-psa-bz-getters/d48e8.c",
+    "assertions": "evidence/typed-psa-bz-getters/batch.assertions",
+    "assertions_sha256": "0a9f4dda100d1375aeffb1a2081e3908db7b3328c6e7b1011f899f7095a8ffc5",
+    "output_sha256": "67e4b5887f4add0c736d7ecd17daeef7d155a197c39c18aedf2ba0528b2d6cdf",
+    "json_output": "evidence/typed-psa-bz-getters/batch.json",
+    "json_sha256": "f424782bccf249a7313e83be1915c8785256757b7d98f8d3a99e5d203d668e7e",
+    "caches": [
+      "0x25aeb0",
+      "0x25afe0"
+    ],
+    "evidence": "evidence/psa-bz-getters.asm",
+    "assembly_corrections": [
+      "Use the shared dataHandler and original nativeCache slot identities; preserve cached pointer selection, scalar/array field order and interleaved update clears."
+    ]
+  },
+  {
+    "index": "140",
+    "table_vma": "0x253694",
+    "name": "PSAGetSpeedLimit",
+    "signature": "(Lcom/lgb/canmodule/CanDataInfo$PeugMemTab;)V",
+    "pointer": "0xd498d",
+    "addr": "0xd498c",
+    "thumb": "True",
+    "symbols": [
+      "PSAGetSpeedLimit"
+    ],
+    "dependencies": [
+      "_ZN11CJNIHandler11SetIntFieldEPKci",
+      "_ZN11CJNIHandler13InitDataClassEP7_JNIEnvP8_jobjectPKc",
+      "_ZN11CJNIHandler16SetIntArrayFieldEPKcPii"
+    ],
+    "return": "void",
+    "arguments": [
+      {
+        "type": "void*",
+        "jni_type": "jobject",
+        "name": "arg0",
+        "signature": "Lcom/lgb/canmodule/CanDataInfo$PeugMemTab;"
+      }
+    ],
+    "source": "abi/psa_bz_getters.cpp",
+    "returncode": 0,
+    "error": null,
+    "output": "evidence/typed-psa-bz-getters/d498c.c",
+    "assertions": "evidence/typed-psa-bz-getters/batch.assertions",
+    "assertions_sha256": "0a9f4dda100d1375aeffb1a2081e3908db7b3328c6e7b1011f899f7095a8ffc5",
+    "output_sha256": "bebb26c6df83eb2a6f4cbf95b76b470e6f5f441f39d7b129c677a1d2a16dc612",
+    "json_output": "evidence/typed-psa-bz-getters/batch.json",
+    "json_sha256": "f424782bccf249a7313e83be1915c8785256757b7d98f8d3a99e5d203d668e7e",
+    "caches": [
+      "0x25aeb0",
+      "0x25afe0"
+    ],
+    "evidence": "evidence/psa-bz-getters.asm",
+    "assembly_corrections": [
+      "Use the shared dataHandler and original nativeCache slot identities; preserve cached pointer selection, scalar/array field order and interleaved update clears."
+    ]
+  },
+  {
+    "index": "141",
+    "table_vma": "0x2536a0",
+    "name": "PSAGetSetup",
+    "signature": "(Lcom/lgb/canmodule/CanDataInfo$PeugSet;)V",
+    "pointer": "0xd4a35",
+    "addr": "0xd4a34",
+    "thumb": "True",
+    "symbols": [
+      "PSAGetSetup"
+    ],
+    "dependencies": [
+      "_ZN11CJNIHandler11SetIntFieldEPKci",
+      "_ZN11CJNIHandler13InitDataClassEP7_JNIEnvP8_jobjectPKc"
+    ],
+    "return": "void",
+    "arguments": [
+      {
+        "type": "void*",
+        "jni_type": "jobject",
+        "name": "arg0",
+        "signature": "Lcom/lgb/canmodule/CanDataInfo$PeugSet;"
+      }
+    ],
+    "source": "abi/psa_bz_getters.cpp",
+    "returncode": 0,
+    "error": null,
+    "output": "evidence/typed-psa-bz-getters/d4a34.c",
+    "assertions": "evidence/typed-psa-bz-getters/batch.assertions",
+    "assertions_sha256": "0a9f4dda100d1375aeffb1a2081e3908db7b3328c6e7b1011f899f7095a8ffc5",
+    "output_sha256": "deeac587537e7b33830a4f65bd55036c4793a9ae3ad6da1540879ff89bbf6077",
+    "json_output": "evidence/typed-psa-bz-getters/batch.json",
+    "json_sha256": "f424782bccf249a7313e83be1915c8785256757b7d98f8d3a99e5d203d668e7e",
+    "caches": [
+      "0x25aeb0",
+      "0x25afe0"
+    ],
+    "evidence": "evidence/psa-bz-getters.asm",
+    "assembly_corrections": [
+      "Use the shared dataHandler and original nativeCache slot identities; preserve cached pointer selection, scalar/array field order and interleaved update clears."
+    ]
+  },
+  {
+    "index": "142",
+    "table_vma": "0x2536ac",
+    "name": "PSAGetLogCfg",
+    "signature": "(Lcom/lgb/canmodule/CanDataInfo$PeugLogConfig;)V",
+    "pointer": "0xd4d69",
+    "addr": "0xd4d68",
+    "thumb": "True",
+    "symbols": [
+      "PSAGetLogCfg"
+    ],
+    "dependencies": [
+      "_ZN11CJNIHandler11SetIntFieldEPKci",
+      "_ZN11CJNIHandler13InitDataClassEP7_JNIEnvP8_jobjectPKc"
+    ],
+    "return": "void",
+    "arguments": [
+      {
+        "type": "void*",
+        "jni_type": "jobject",
+        "name": "arg0",
+        "signature": "Lcom/lgb/canmodule/CanDataInfo$PeugLogConfig;"
+      }
+    ],
+    "source": "abi/psa_bz_getters.cpp",
+    "returncode": 0,
+    "error": null,
+    "output": "evidence/typed-psa-bz-getters/d4d68.c",
+    "assertions": "evidence/typed-psa-bz-getters/batch.assertions",
+    "assertions_sha256": "0a9f4dda100d1375aeffb1a2081e3908db7b3328c6e7b1011f899f7095a8ffc5",
+    "output_sha256": "6dad57fd88b59d239916382bea379558d369e944c6d83f3d36d3ef28f00265bd",
+    "json_output": "evidence/typed-psa-bz-getters/batch.json",
+    "json_sha256": "f424782bccf249a7313e83be1915c8785256757b7d98f8d3a99e5d203d668e7e",
+    "caches": [
+      "0x25aeb0",
+      "0x25afe0"
+    ],
+    "evidence": "evidence/psa-bz-getters.asm",
+    "assembly_corrections": [
+      "Use the shared dataHandler and original nativeCache slot identities; preserve cached pointer selection, scalar/array field order and interleaved update clears."
+    ]
+  },
+  {
+    "index": "143",
+    "table_vma": "0x2536b8",
+    "name": "PSAGetAdt",
+    "signature": "(Lcom/lgb/canmodule/CanDataInfo$PeugAdt;)V",
+    "pointer": "0xd4de5",
+    "addr": "0xd4de4",
+    "thumb": "True",
+    "symbols": [
+      "PSAGetAdt"
+    ],
+    "dependencies": [
+      "_ZN11CJNIHandler11SetIntFieldEPKci",
+      "_ZN11CJNIHandler13InitDataClassEP7_JNIEnvP8_jobjectPKc"
+    ],
+    "return": "void",
+    "arguments": [
+      {
+        "type": "void*",
+        "jni_type": "jobject",
+        "name": "arg0",
+        "signature": "Lcom/lgb/canmodule/CanDataInfo$PeugAdt;"
+      }
+    ],
+    "source": "abi/psa_bz_getters.cpp",
+    "returncode": 0,
+    "error": null,
+    "output": "evidence/typed-psa-bz-getters/d4de4.c",
+    "assertions": "evidence/typed-psa-bz-getters/batch.assertions",
+    "assertions_sha256": "0a9f4dda100d1375aeffb1a2081e3908db7b3328c6e7b1011f899f7095a8ffc5",
+    "output_sha256": "0ca00c110cefeae7154516c99d6f0a2e411c06f4351b24e0434a756043c1f3b5",
+    "json_output": "evidence/typed-psa-bz-getters/batch.json",
+    "json_sha256": "f424782bccf249a7313e83be1915c8785256757b7d98f8d3a99e5d203d668e7e",
+    "caches": [
+      "0x25aeb0"
+    ],
+    "evidence": "evidence/psa-bz-getters.asm",
+    "assembly_corrections": [
+      "Use the shared dataHandler and original nativeCache slot identities; preserve cached pointer selection, scalar/array field order and interleaved update clears."
+    ]
+  },
+  {
+    "index": "144",
+    "table_vma": "0x2536c4",
+    "name": "PSAGetRadarVoice",
+    "signature": "(Lcom/lgb/canmodule/CanDataInfo$PeugRadarVoice;)V",
+    "pointer": "0xd4f65",
+    "addr": "0xd4f64",
+    "thumb": "True",
+    "symbols": [
+      "PSAGetRadarVoice"
+    ],
+    "dependencies": [
+      "_ZN11CJNIHandler11SetIntFieldEPKci",
+      "_ZN11CJNIHandler13InitDataClassEP7_JNIEnvP8_jobjectPKc"
+    ],
+    "return": "void",
+    "arguments": [
+      {
+        "type": "void*",
+        "jni_type": "jobject",
+        "name": "arg0",
+        "signature": "Lcom/lgb/canmodule/CanDataInfo$PeugRadarVoice;"
+      }
+    ],
+    "source": "abi/psa_bz_getters.cpp",
+    "returncode": 0,
+    "error": null,
+    "output": "evidence/typed-psa-bz-getters/d4f64.c",
+    "assertions": "evidence/typed-psa-bz-getters/batch.assertions",
+    "assertions_sha256": "0a9f4dda100d1375aeffb1a2081e3908db7b3328c6e7b1011f899f7095a8ffc5",
+    "output_sha256": "a73fbe208a9c24a67999201d54d9ad0100b8ee3ab51f2bd5845238631fb85190",
+    "json_output": "evidence/typed-psa-bz-getters/batch.json",
+    "json_sha256": "f424782bccf249a7313e83be1915c8785256757b7d98f8d3a99e5d203d668e7e",
+    "caches": [
+      "0x25aeb0"
+    ],
+    "evidence": "evidence/psa-bz-getters.asm",
+    "assembly_corrections": [
+      "Use the shared dataHandler and original nativeCache slot identities; preserve cached pointer selection, scalar/array field order and interleaved update clears."
+    ]
+  },
+  {
+    "index": "145",
+    "table_vma": "0x2536d0",
+    "name": "PSAGetAmpInfo",
+    "signature": "(Lcom/lgb/canmodule/CanDataInfo$PeugAmpInfo;)V",
+    "pointer": "0xd4fcd",
+    "addr": "0xd4fcc",
+    "thumb": "True",
+    "symbols": [
+      "PSAGetAmpInfo"
+    ],
+    "dependencies": [
+      "_ZN11CJNIHandler11SetIntFieldEPKci",
+      "_ZN11CJNIHandler13InitDataClassEP7_JNIEnvP8_jobjectPKc"
+    ],
+    "return": "void",
+    "arguments": [
+      {
+        "type": "void*",
+        "jni_type": "jobject",
+        "name": "arg0",
+        "signature": "Lcom/lgb/canmodule/CanDataInfo$PeugAmpInfo;"
+      }
+    ],
+    "source": "abi/psa_bz_getters.cpp",
+    "returncode": 0,
+    "error": null,
+    "output": "evidence/typed-psa-bz-getters/d4fcc.c",
+    "assertions": "evidence/typed-psa-bz-getters/batch.assertions",
+    "assertions_sha256": "0a9f4dda100d1375aeffb1a2081e3908db7b3328c6e7b1011f899f7095a8ffc5",
+    "output_sha256": "fb2156b9626783f2e0912f20ed814724113183871b337963d501547054e7c2ea",
+    "json_output": "evidence/typed-psa-bz-getters/batch.json",
+    "json_sha256": "f424782bccf249a7313e83be1915c8785256757b7d98f8d3a99e5d203d668e7e",
+    "caches": [
+      "0x25aeb0"
+    ],
+    "evidence": "evidence/psa-bz-getters.asm",
+    "assembly_corrections": [
+      "Use the shared dataHandler and original nativeCache slot identities; preserve cached pointer selection, scalar/array field order and interleaved update clears."
+    ]
+  },
+  {
+    "index": "146",
+    "table_vma": "0x2536dc",
+    "name": "PSAGetEcoMode",
+    "signature": "(Lcom/lgb/canmodule/CanDataInfo$PeugEcoMode;)V",
+    "pointer": "0xd50bd",
+    "addr": "0xd50bc",
+    "thumb": "True",
+    "symbols": [
+      "PSAGetEcoMode"
+    ],
+    "dependencies": [
+      "_ZN11CJNIHandler11SetIntFieldEPKci",
+      "_ZN11CJNIHandler13InitDataClassEP7_JNIEnvP8_jobjectPKc"
+    ],
+    "return": "void",
+    "arguments": [
+      {
+        "type": "void*",
+        "jni_type": "jobject",
+        "name": "arg0",
+        "signature": "Lcom/lgb/canmodule/CanDataInfo$PeugEcoMode;"
+      }
+    ],
+    "source": "abi/psa_bz_getters.cpp",
+    "returncode": 0,
+    "error": null,
+    "output": "evidence/typed-psa-bz-getters/d50bc.c",
+    "assertions": "evidence/typed-psa-bz-getters/batch.assertions",
+    "assertions_sha256": "0a9f4dda100d1375aeffb1a2081e3908db7b3328c6e7b1011f899f7095a8ffc5",
+    "output_sha256": "93c654197d254359d30bebcf23b93038e65931246eaf56beb00e26cb83d39ae7",
+    "json_output": "evidence/typed-psa-bz-getters/batch.json",
+    "json_sha256": "f424782bccf249a7313e83be1915c8785256757b7d98f8d3a99e5d203d668e7e",
+    "caches": [
+      "0x25aeb0"
+    ],
+    "evidence": "evidence/psa-bz-getters.asm",
+    "assembly_corrections": [
+      "Use the shared dataHandler and original nativeCache slot identities; preserve cached pointer selection, scalar/array field order and interleaved update clears."
+    ]
+  },
+  {
+    "index": "249",
+    "table_vma": "0x253bb0",
+    "name": "BZGetPage",
+    "signature": "(Lcom/lgb/canmodule/CanDataInfo$PeugPageInfo;Lcom/lgb/canmodule/CanDataInfo$PeugPageInfo;Lcom/lgb/canmodule/CanDataInfo$PeugPageInfo;Lcom/lgb/canmodule/CanDataInfo$PeugDataDW;Lcom/lgb/canmodule/CanDataInfo$PeugAutoTimer;)V",
+    "pointer": "0xda581",
+    "addr": "0xda580",
+    "thumb": "True",
+    "symbols": [
+      "BZGetPage"
+    ],
+    "dependencies": [
+      "_ZN11CJNIHandler11SetIntFieldEPKci",
+      "_ZN11CJNIHandler13InitDataClassEP7_JNIEnvP8_jobjectPKc",
+      "_ZN11CJNIHandler16SetIntArrayFieldEPKcPii"
+    ],
+    "return": "void",
+    "arguments": [
+      {
+        "type": "void*",
+        "jni_type": "jobject",
+        "name": "arg0",
+        "signature": "Lcom/lgb/canmodule/CanDataInfo$PeugPageInfo;"
+      },
+      {
+        "type": "void*",
+        "jni_type": "jobject",
+        "name": "arg1",
+        "signature": "Lcom/lgb/canmodule/CanDataInfo$PeugPageInfo;"
+      },
+      {
+        "type": "void*",
+        "jni_type": "jobject",
+        "name": "arg2",
+        "signature": "Lcom/lgb/canmodule/CanDataInfo$PeugPageInfo;"
+      },
+      {
+        "type": "void*",
+        "jni_type": "jobject",
+        "name": "arg3",
+        "signature": "Lcom/lgb/canmodule/CanDataInfo$PeugDataDW;"
+      },
+      {
+        "type": "void*",
+        "jni_type": "jobject",
+        "name": "arg4",
+        "signature": "Lcom/lgb/canmodule/CanDataInfo$PeugAutoTimer;"
+      }
+    ],
+    "source": "abi/psa_bz_getters.cpp",
+    "returncode": 0,
+    "error": null,
+    "output": "evidence/typed-psa-bz-getters/da580.c",
+    "assertions": "evidence/typed-psa-bz-getters/batch.assertions",
+    "assertions_sha256": "0a9f4dda100d1375aeffb1a2081e3908db7b3328c6e7b1011f899f7095a8ffc5",
+    "output_sha256": "211343f2eb7664f6209e352d81b1762f4700be28dd081941b1d32fb59eae9969",
+    "json_output": "evidence/typed-psa-bz-getters/batch.json",
+    "json_sha256": "f424782bccf249a7313e83be1915c8785256757b7d98f8d3a99e5d203d668e7e",
+    "caches": [
+      "0x25af04"
+    ],
+    "evidence": "evidence/psa-bz-getters.asm",
+    "assembly_corrections": [
+      "Use the shared dataHandler and original nativeCache slot identities; preserve cached pointer selection, scalar/array field order and interleaved update clears."
+    ]
+  },
+  {
+    "index": "250",
+    "table_vma": "0x253bbc",
+    "name": "BZGetLogInfo",
+    "signature": "(ILcom/lgb/canmodule/CanDataInfo$PSALogInfo;)V",
+    "pointer": "0xda731",
+    "addr": "0xda730",
+    "thumb": "True",
+    "symbols": [
+      "BZGetLogInfo"
+    ],
+    "dependencies": [
+      "_ZN11CJNIHandler11SetIntFieldEPKci",
+      "_ZN11CJNIHandler13InitDataClassEP7_JNIEnvP8_jobjectPKc"
+    ],
+    "return": "void",
+    "arguments": [
+      {
+        "type": "int",
+        "jni_type": "jint",
+        "name": "arg0",
+        "signature": "I"
+      },
+      {
+        "type": "void*",
+        "jni_type": "jobject",
+        "name": "arg1",
+        "signature": "Lcom/lgb/canmodule/CanDataInfo$PSALogInfo;"
+      }
+    ],
+    "source": "abi/psa_bz_getters.cpp",
+    "returncode": 0,
+    "error": null,
+    "output": "evidence/typed-psa-bz-getters/da730.c",
+    "assertions": "evidence/typed-psa-bz-getters/batch.assertions",
+    "assertions_sha256": "0a9f4dda100d1375aeffb1a2081e3908db7b3328c6e7b1011f899f7095a8ffc5",
+    "output_sha256": "3147097a21f03e4dc946d472c894f85ce3c6986a475d9a0b0512e33130399fe9",
+    "json_output": "evidence/typed-psa-bz-getters/batch.json",
+    "json_sha256": "f424782bccf249a7313e83be1915c8785256757b7d98f8d3a99e5d203d668e7e",
+    "caches": [
+      "0x25af04"
+    ],
+    "evidence": "evidence/psa-bz-getters.asm",
+    "assembly_corrections": [
+      "Use the shared dataHandler and original nativeCache slot identities; preserve cached pointer selection, scalar/array field order and interleaved update clears.",
+      "Make the original initialized-selector domain explicit with __builtin_unreachable in the unsupported selector branch; do not invent values for indeterminate original fields."
+    ],
+    "domain_preconditions": [
+      "Selector is 0x85, 0x86 or 0x87 for a populated BZ cache; log data indices are 0..167, 0..8 or 0..176 respectively. Strings are NUL-terminated within 80 bytes."
+    ]
+  },
+  {
+    "index": "251",
+    "table_vma": "0x253bc8",
+    "name": "BZGetLogData",
+    "signature": "(IILcom/lgb/canmodule/CanDataInfo$PSALogUnit;)I",
+    "pointer": "0xda809",
+    "addr": "0xda808",
+    "thumb": "True",
+    "symbols": [
+      "BZGetLogData"
+    ],
+    "dependencies": [
+      "_ZN11CJNIHandler11SetIntFieldEPKci",
+      "_ZN11CJNIHandler13InitDataClassEP7_JNIEnvP8_jobjectPKc",
+      "_ZN11CJNIHandler17SetByteArrayFieldEPKciS1_i",
+      "strlen"
+    ],
+    "return": "int",
+    "arguments": [
+      {
+        "type": "int",
+        "jni_type": "jint",
+        "name": "arg0",
+        "signature": "I"
+      },
+      {
+        "type": "int",
+        "jni_type": "jint",
+        "name": "arg1",
+        "signature": "I"
+      },
+      {
+        "type": "void*",
+        "jni_type": "jobject",
+        "name": "arg2",
+        "signature": "Lcom/lgb/canmodule/CanDataInfo$PSALogUnit;"
+      }
+    ],
+    "source": "abi/psa_bz_getters.cpp",
+    "returncode": 0,
+    "error": null,
+    "output": "evidence/typed-psa-bz-getters/da808.c",
+    "assertions": "evidence/typed-psa-bz-getters/batch.assertions",
+    "assertions_sha256": "0a9f4dda100d1375aeffb1a2081e3908db7b3328c6e7b1011f899f7095a8ffc5",
+    "output_sha256": "bec626d01e01064ffea0d7d3920dbe468fc9cd41b1b5d15305986ea6c393dc0f",
+    "json_output": "evidence/typed-psa-bz-getters/batch.json",
+    "json_sha256": "f424782bccf249a7313e83be1915c8785256757b7d98f8d3a99e5d203d668e7e",
+    "caches": [
+      "0x25af04"
+    ],
+    "evidence": "evidence/psa-bz-getters.asm",
+    "assembly_corrections": [
+      "Use the shared dataHandler and original nativeCache slot identities; preserve cached pointer selection, scalar/array field order and interleaved update clears."
+    ],
+    "domain_preconditions": [
+      "Selector is 0x85, 0x86 or 0x87 for a populated BZ cache; log data indices are 0..167, 0..8 or 0..176 respectively. Strings are NUL-terminated within 80 bytes."
+    ]
+  },
+  {
+    "index": "252",
+    "table_vma": "0x253bd4",
+    "name": "BZGetSetup",
+    "signature": "(Lcom/lgb/canmodule/CanDataInfo$PeugSet;)V",
+    "pointer": "0xda8c5",
+    "addr": "0xda8c4",
+    "thumb": "True",
+    "symbols": [
+      "BZGetSetup"
+    ],
+    "dependencies": [
+      "_ZN11CJNIHandler11SetIntFieldEPKci",
+      "_ZN11CJNIHandler13InitDataClassEP7_JNIEnvP8_jobjectPKc"
+    ],
+    "return": "void",
+    "arguments": [
+      {
+        "type": "void*",
+        "jni_type": "jobject",
+        "name": "arg0",
+        "signature": "Lcom/lgb/canmodule/CanDataInfo$PeugSet;"
+      }
+    ],
+    "source": "abi/psa_bz_getters.cpp",
+    "returncode": 0,
+    "error": null,
+    "output": "evidence/typed-psa-bz-getters/da8c4.c",
+    "assertions": "evidence/typed-psa-bz-getters/batch.assertions",
+    "assertions_sha256": "0a9f4dda100d1375aeffb1a2081e3908db7b3328c6e7b1011f899f7095a8ffc5",
+    "output_sha256": "28f8aee78240426815257c8bc2eb7d0d147324d7949558a2e220cf3364344dc8",
+    "json_output": "evidence/typed-psa-bz-getters/batch.json",
+    "json_sha256": "f424782bccf249a7313e83be1915c8785256757b7d98f8d3a99e5d203d668e7e",
+    "caches": [
+      "0x25af04"
+    ],
+    "evidence": "evidence/psa-bz-getters.asm",
+    "assembly_corrections": [
+      "Use the shared dataHandler and original nativeCache slot identities; preserve cached pointer selection, scalar/array field order and interleaved update clears."
+    ]
+  },
+  {
+    "index": "253",
+    "table_vma": "0x253be0",
+    "name": "BZGetLogCfg",
+    "signature": "(Lcom/lgb/canmodule/CanDataInfo$PeugLogConfig;)V",
+    "pointer": "0xdaa4d",
+    "addr": "0xdaa4c",
+    "thumb": "True",
+    "symbols": [
+      "BZGetLogCfg"
+    ],
+    "dependencies": [
+      "_ZN11CJNIHandler11SetIntFieldEPKci",
+      "_ZN11CJNIHandler13InitDataClassEP7_JNIEnvP8_jobjectPKc"
+    ],
+    "return": "void",
+    "arguments": [
+      {
+        "type": "void*",
+        "jni_type": "jobject",
+        "name": "arg0",
+        "signature": "Lcom/lgb/canmodule/CanDataInfo$PeugLogConfig;"
+      }
+    ],
+    "source": "abi/psa_bz_getters.cpp",
+    "returncode": 0,
+    "error": null,
+    "output": "evidence/typed-psa-bz-getters/daa4c.c",
+    "assertions": "evidence/typed-psa-bz-getters/batch.assertions",
+    "assertions_sha256": "0a9f4dda100d1375aeffb1a2081e3908db7b3328c6e7b1011f899f7095a8ffc5",
+    "output_sha256": "8ad8476d54182b5bf6d47a5b401cb553859d4c58c38db0823a5b098ae28cbb83",
+    "json_output": "evidence/typed-psa-bz-getters/batch.json",
+    "json_sha256": "f424782bccf249a7313e83be1915c8785256757b7d98f8d3a99e5d203d668e7e",
+    "caches": [
+      "0x25af04"
+    ],
+    "evidence": "evidence/psa-bz-getters.asm",
+    "assembly_corrections": [
+      "Use the shared dataHandler and original nativeCache slot identities; preserve cached pointer selection, scalar/array field order and interleaved update clears."
+    ]
+  },
+  {
+    "index": "254",
+    "table_vma": "0x253bec",
+    "name": "BZGetAdt",
+    "signature": "(Lcom/lgb/canmodule/CanDataInfo$PeugAdt;)V",
+    "pointer": "0xdaab1",
+    "addr": "0xdaab0",
+    "thumb": "True",
+    "symbols": [
+      "BZGetAdt"
+    ],
+    "dependencies": [],
+    "return": "void",
+    "arguments": [
+      {
+        "type": "void*",
+        "jni_type": "jobject",
+        "name": "arg0",
+        "signature": "Lcom/lgb/canmodule/CanDataInfo$PeugAdt;"
+      }
+    ],
+    "source": "abi/psa_bz_getters.cpp",
+    "returncode": 0,
+    "error": null,
+    "output": "evidence/typed-psa-bz-getters/daab0.c",
+    "assertions": "evidence/typed-psa-bz-getters/batch.assertions",
+    "assertions_sha256": "0a9f4dda100d1375aeffb1a2081e3908db7b3328c6e7b1011f899f7095a8ffc5",
+    "output_sha256": "6464793c505dfc28042a1bda25a6004617a84fbf78c721a95536d54c7edf817e",
+    "json_output": "evidence/typed-psa-bz-getters/batch.json",
+    "json_sha256": "f424782bccf249a7313e83be1915c8785256757b7d98f8d3a99e5d203d668e7e",
+    "caches": [],
+    "evidence": "evidence/psa-bz-getters.asm",
+    "assembly_corrections": [
+      "Use the shared dataHandler and original nativeCache slot identities; preserve cached pointer selection, scalar/array field order and interleaved update clears."
+    ]
+  },
+  {
+    "index": "261",
+    "table_vma": "0x253c40",
+    "name": "BZGetMemTab",
+    "signature": "(Lcom/lgb/canmodule/CanDataInfo$C4LMemTab;)V",
+    "pointer": "0xdab39",
+    "addr": "0xdab38",
+    "thumb": "True",
+    "symbols": [
+      "BZGetMemTab"
+    ],
+    "dependencies": [
+      "_ZN11CJNIHandler11SetIntFieldEPKci",
+      "_ZN11CJNIHandler13InitDataClassEP7_JNIEnvP8_jobjectPKc",
+      "_ZN11CJNIHandler16SetIntArrayFieldEPKcPii"
+    ],
+    "return": "void",
+    "arguments": [
+      {
+        "type": "void*",
+        "jni_type": "jobject",
+        "name": "arg0",
+        "signature": "Lcom/lgb/canmodule/CanDataInfo$C4LMemTab;"
+      }
+    ],
+    "source": "abi/psa_bz_getters.cpp",
+    "returncode": 0,
+    "error": null,
+    "output": "evidence/typed-psa-bz-getters/dab38.c",
+    "assertions": "evidence/typed-psa-bz-getters/batch.assertions",
+    "assertions_sha256": "0a9f4dda100d1375aeffb1a2081e3908db7b3328c6e7b1011f899f7095a8ffc5",
+    "output_sha256": "5e30aa866fa6586768263aefeb86d5b83106abcdf06878fb492aaf5fd0ea75af",
+    "json_output": "evidence/typed-psa-bz-getters/batch.json",
+    "json_sha256": "f424782bccf249a7313e83be1915c8785256757b7d98f8d3a99e5d203d668e7e",
+    "caches": [
+      "0x25af04"
+    ],
+    "evidence": "evidence/psa-bz-getters.asm",
+    "assembly_corrections": [
+      "Use the shared dataHandler and original nativeCache slot identities; preserve cached pointer selection, scalar/array field order and interleaved update clears."
+    ]
+  }
+]

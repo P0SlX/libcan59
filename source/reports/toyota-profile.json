@@ -1,0 +1,485 @@
+[
+  {
+    "addr": "0x11ef4e",
+    "name": "CCanToyota::DealSet",
+    "symbols": [
+      "_ZN10CCanToyota7DealSetEPh"
+    ],
+    "dependencies": {},
+    "types": [
+      "void*",
+      "unsigned char*"
+    ],
+    "return": "void",
+    "source": "abi/toyota_profile.cpp",
+    "output": "evidence/typed-toyota-profile/11ef4e.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-toyota-profile/batch.assertions",
+    "assertions_sha256": "604a3d20670bc331af2f30f353fcfa021bd98c864f5ee38d13fc5012b794c475",
+    "output_sha256": "1ac79a244857101450402b1423eacbe92ca5e04149cc204714ebcc644f7d2f99",
+    "json_output": "evidence/typed-toyota-profile/batch.json",
+    "json_sha256": "4143548e23883fbaca50b5a79107cf0ebbed032a2fe9ef224337ee12df1f107a",
+    "evidence": "evidence/toyota-profile.asm",
+    "assembly_corrections": [
+      "Preserve ARM widths, argument narrowing, ordered packet stores/reloads, exact timer transitions and signed counters. Restore SendConfigData log fourth argument from r3=currentpage. Model SetCarType single initialized payload byte and AirKey four-argument virtual call exactly."
+    ]
+  },
+  {
+    "addr": "0x11f27c",
+    "name": "CCanToyota::DealAdaptive",
+    "symbols": [
+      "_ZN10CCanToyota12DealAdaptiveEPh"
+    ],
+    "dependencies": {
+      "_Z14Can_GetFsCanTpv": {
+        "addr": "0xc82b0",
+        "name": "Can_GetFsCanTp()",
+        "symbol": "_Z14Can_GetFsCanTpv",
+        "types": [],
+        "return": "unsigned int",
+        "member": false,
+        "inferred_kuna_return": "unsigned int"
+      },
+      "_ZNK4CCan13GetCanSubTypeEv": {
+        "addr": "0xc48ca",
+        "name": "CCan::GetCanSubType() const",
+        "symbol": "_ZNK4CCan13GetCanSubTypeEv",
+        "types": [
+          "void*"
+        ],
+        "return": "unsigned int",
+        "member": true,
+        "inferred_kuna_return": "unsigned int"
+      }
+    },
+    "types": [
+      "void*",
+      "unsigned char*"
+    ],
+    "return": "void",
+    "source": "abi/toyota_profile.cpp",
+    "output": "evidence/typed-toyota-profile/11f27c.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-toyota-profile/batch.assertions",
+    "assertions_sha256": "604a3d20670bc331af2f30f353fcfa021bd98c864f5ee38d13fc5012b794c475",
+    "output_sha256": "0a5924ad0c5bb819cb1da85c1dc7f661ef6e47179554e5fcf917df90f35e5579",
+    "json_output": "evidence/typed-toyota-profile/batch.json",
+    "json_sha256": "4143548e23883fbaca50b5a79107cf0ebbed032a2fe9ef224337ee12df1f107a",
+    "evidence": "evidence/toyota-profile.asm",
+    "assembly_corrections": [
+      "Preserve ARM widths, argument narrowing, ordered packet stores/reloads, exact timer transitions and signed counters. Restore SendConfigData log fourth argument from r3=currentpage. Model SetCarType single initialized payload byte and AirKey four-argument virtual call exactly."
+    ]
+  },
+  {
+    "addr": "0x11f3bc",
+    "name": "CCanToyota::DealMediaCrl",
+    "symbols": [
+      "_ZN10CCanToyota12DealMediaCrlEPh"
+    ],
+    "dependencies": {
+      "_ZN4CCan15HandleKeyDirectEi": {
+        "addr": "0xc500c",
+        "name": "CCan::HandleKeyDirect(int)",
+        "symbol": "_ZN4CCan15HandleKeyDirectEi",
+        "types": [
+          "void*",
+          "int"
+        ],
+        "return": "unsigned int",
+        "member": true,
+        "inferred_kuna_return": "unsigned int"
+      },
+      "_ZN4CCan9GetBtInfoEv": {
+        "addr": "0xc4f9c",
+        "name": "CCan::GetBtInfo()",
+        "symbol": "_ZN4CCan9GetBtInfoEv",
+        "types": [
+          "void*"
+        ],
+        "return": "unsigned int",
+        "member": true,
+        "inferred_kuna_return": "unsigned int"
+      }
+    },
+    "types": [
+      "void*",
+      "unsigned char*"
+    ],
+    "return": "void",
+    "source": "abi/toyota_profile.cpp",
+    "output": "evidence/typed-toyota-profile/11f3bc.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-toyota-profile/batch.assertions",
+    "assertions_sha256": "604a3d20670bc331af2f30f353fcfa021bd98c864f5ee38d13fc5012b794c475",
+    "output_sha256": "f8c40103893c26f154bc31e0839b61c7576021d87f0d10a1068cff1a498d2d99",
+    "json_output": "evidence/typed-toyota-profile/batch.json",
+    "json_sha256": "4143548e23883fbaca50b5a79107cf0ebbed032a2fe9ef224337ee12df1f107a",
+    "evidence": "evidence/toyota-profile.asm",
+    "assembly_corrections": [
+      "Preserve ARM widths, argument narrowing, ordered packet stores/reloads, exact timer transitions and signed counters. Restore SendConfigData log fourth argument from r3=currentpage. Model SetCarType single initialized payload byte and AirKey four-argument virtual call exactly."
+    ]
+  },
+  {
+    "addr": "0x11f9f6",
+    "name": "CCanToyota::SaveLang",
+    "symbols": [
+      "_ZN10CCanToyota8SaveLangEi"
+    ],
+    "dependencies": {
+      "_Z12Can_SaveLangi": {
+        "addr": "0xc82e0",
+        "name": "Can_SaveLang(int)",
+        "symbol": "_Z12Can_SaveLangi",
+        "types": [
+          "int"
+        ],
+        "return": "unsigned int",
+        "member": false,
+        "inferred_kuna_return": "unsigned int"
+      }
+    },
+    "types": [
+      "void*",
+      "int"
+    ],
+    "return": "void",
+    "source": "abi/toyota_profile.cpp",
+    "output": "evidence/typed-toyota-profile/11f9f6.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-toyota-profile/batch.assertions",
+    "assertions_sha256": "604a3d20670bc331af2f30f353fcfa021bd98c864f5ee38d13fc5012b794c475",
+    "output_sha256": "68fc847318122e8a422a02ffef8a62394dc6143c1a135f1865458cf3a815d2dc",
+    "json_output": "evidence/typed-toyota-profile/batch.json",
+    "json_sha256": "4143548e23883fbaca50b5a79107cf0ebbed032a2fe9ef224337ee12df1f107a",
+    "evidence": "evidence/toyota-profile.asm",
+    "assembly_corrections": [
+      "Preserve ARM widths, argument narrowing, ordered packet stores/reloads, exact timer transitions and signed counters. Restore SendConfigData log fourth argument from r3=currentpage. Model SetCarType single initialized payload byte and AirKey four-argument virtual call exactly."
+    ]
+  },
+  {
+    "addr": "0x11fea6",
+    "name": "CCanToyota::GetLang",
+    "symbols": [
+      "_ZN10CCanToyota7GetLangEv"
+    ],
+    "dependencies": {
+      "_Z11Can_GetLangv": {
+        "addr": "0xc82bc",
+        "name": "Can_GetLang()",
+        "symbol": "_Z11Can_GetLangv",
+        "types": [],
+        "return": "unsigned int",
+        "member": false,
+        "inferred_kuna_return": "unsigned int"
+      },
+      "_ZN10CCanToyota6CarSetEhh": {
+        "addr": "0x11fe80",
+        "name": "CCanToyota::CarSet(unsigned char, unsigned char)",
+        "symbol": "_ZN10CCanToyota6CarSetEhh",
+        "types": [
+          "void*",
+          "unsigned char",
+          "unsigned char"
+        ],
+        "return": "void",
+        "member": true,
+        "inferred_kuna_return": "void"
+      }
+    },
+    "types": [
+      "void*"
+    ],
+    "return": "void",
+    "source": "abi/toyota_profile.cpp",
+    "output": "evidence/typed-toyota-profile/11fea6.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-toyota-profile/batch.assertions",
+    "assertions_sha256": "604a3d20670bc331af2f30f353fcfa021bd98c864f5ee38d13fc5012b794c475",
+    "output_sha256": "abb4bff060486b6d7df0135b81bc1e3993c5b00f3bfa6244cd6af691208ac01f",
+    "json_output": "evidence/typed-toyota-profile/batch.json",
+    "json_sha256": "4143548e23883fbaca50b5a79107cf0ebbed032a2fe9ef224337ee12df1f107a",
+    "evidence": "evidence/toyota-profile.asm",
+    "assembly_corrections": [
+      "Preserve ARM widths, argument narrowing, ordered packet stores/reloads, exact timer transitions and signed counters. Restore SendConfigData log fourth argument from r3=currentpage. Model SetCarType single initialized payload byte and AirKey four-argument virtual call exactly."
+    ]
+  },
+  {
+    "addr": "0x11feda",
+    "name": "CCanToyota::AirKey",
+    "symbols": [
+      "_ZN10CCanToyota6AirKeyEhh"
+    ],
+    "dependencies": {
+      "_Z14Can_GetFsCanTpv": {
+        "addr": "0xc82b0",
+        "name": "Can_GetFsCanTp()",
+        "symbol": "_Z14Can_GetFsCanTpv",
+        "types": [],
+        "return": "unsigned int",
+        "member": false,
+        "inferred_kuna_return": "unsigned int"
+      }
+    },
+    "types": [
+      "void*",
+      "unsigned char",
+      "unsigned char"
+    ],
+    "return": "void",
+    "source": "abi/toyota_profile.cpp",
+    "output": "evidence/typed-toyota-profile/11feda.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-toyota-profile/batch.assertions",
+    "assertions_sha256": "604a3d20670bc331af2f30f353fcfa021bd98c864f5ee38d13fc5012b794c475",
+    "output_sha256": "11be5bfc787be3545d93d943d22c7f40770c9a3f9f2208ea76315d43be46315b",
+    "json_output": "evidence/typed-toyota-profile/batch.json",
+    "json_sha256": "4143548e23883fbaca50b5a79107cf0ebbed032a2fe9ef224337ee12df1f107a",
+    "evidence": "evidence/toyota-profile.asm",
+    "assembly_corrections": [
+      "Preserve ARM widths, argument narrowing, ordered packet stores/reloads, exact timer transitions and signed counters. Restore SendConfigData log fourth argument from r3=currentpage. Model SetCarType single initialized payload byte and AirKey four-argument virtual call exactly."
+    ]
+  },
+  {
+    "addr": "0x11ff46",
+    "name": "CCanToyota::Timer",
+    "symbols": [
+      "_ZN10CCanToyota5TimerEv"
+    ],
+    "dependencies": {
+      "_ZN10CCanToyota5QueryEhh": {
+        "addr": "0x11ff00",
+        "name": "CCanToyota::Query(unsigned char, unsigned char)",
+        "symbol": "_ZN10CCanToyota5QueryEhh",
+        "types": [
+          "void*",
+          "unsigned char",
+          "unsigned char"
+        ],
+        "return": "void",
+        "member": true,
+        "inferred_kuna_return": "void"
+      }
+    },
+    "types": [
+      "void*"
+    ],
+    "return": "void",
+    "source": "abi/toyota_profile.cpp",
+    "output": "evidence/typed-toyota-profile/11ff46.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-toyota-profile/batch.assertions",
+    "assertions_sha256": "604a3d20670bc331af2f30f353fcfa021bd98c864f5ee38d13fc5012b794c475",
+    "output_sha256": "23a10a2399f3543ad70dcbd7c02a6fba39bc2437a4b407f0432610fe57b574b5",
+    "json_output": "evidence/typed-toyota-profile/batch.json",
+    "json_sha256": "4143548e23883fbaca50b5a79107cf0ebbed032a2fe9ef224337ee12df1f107a",
+    "evidence": "evidence/toyota-profile.asm",
+    "assembly_corrections": [
+      "Preserve ARM widths, argument narrowing, ordered packet stores/reloads, exact timer transitions and signed counters. Restore SendConfigData log fourth argument from r3=currentpage. Model SetCarType single initialized payload byte and AirKey four-argument virtual call exactly."
+    ]
+  },
+  {
+    "addr": "0x11fffe",
+    "name": "CCanToyota::AmpDetect",
+    "symbols": [
+      "_ZN10CCanToyota9AmpDetectEv"
+    ],
+    "dependencies": {
+      "_ZN10CCanToyota6AmpSetEhh": {
+        "addr": "0x11ffe0",
+        "name": "CCanToyota::AmpSet(unsigned char, unsigned char)",
+        "symbol": "_ZN10CCanToyota6AmpSetEhh",
+        "types": [
+          "void*",
+          "unsigned char",
+          "unsigned char"
+        ],
+        "return": "void",
+        "member": true,
+        "inferred_kuna_return": "void"
+      }
+    },
+    "types": [
+      "void*"
+    ],
+    "return": "void",
+    "source": "abi/toyota_profile.cpp",
+    "output": "evidence/typed-toyota-profile/11fffe.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-toyota-profile/batch.assertions",
+    "assertions_sha256": "604a3d20670bc331af2f30f353fcfa021bd98c864f5ee38d13fc5012b794c475",
+    "output_sha256": "de2f2a643b5de1ffffb797b2390fe2bd6af4921a42963d46650d255166c37711",
+    "json_output": "evidence/typed-toyota-profile/batch.json",
+    "json_sha256": "4143548e23883fbaca50b5a79107cf0ebbed032a2fe9ef224337ee12df1f107a",
+    "evidence": "evidence/toyota-profile.asm",
+    "assembly_corrections": [
+      "Preserve ARM widths, argument narrowing, ordered packet stores/reloads, exact timer transitions and signed counters. Restore SendConfigData log fourth argument from r3=currentpage. Model SetCarType single initialized payload byte and AirKey four-argument virtual call exactly."
+    ]
+  },
+  {
+    "addr": "0x12003c",
+    "name": "CCanToyota::AmpSend",
+    "symbols": [
+      "_ZN10CCanToyota7AmpSendEv"
+    ],
+    "dependencies": {
+      "_Z12GetTickCountv": {
+        "addr": "0xc8034",
+        "name": "GetTickCount()",
+        "symbol": "_Z12GetTickCountv",
+        "types": [],
+        "return": "unsigned long long",
+        "member": false,
+        "inferred_kuna_return": "int4"
+      },
+      "_Z14Can_GetFsCanTpv": {
+        "addr": "0xc82b0",
+        "name": "Can_GetFsCanTp()",
+        "symbol": "_Z14Can_GetFsCanTpv",
+        "types": [],
+        "return": "unsigned int",
+        "member": false,
+        "inferred_kuna_return": "unsigned int"
+      },
+      "_ZN10CCanToyota6AmpSetEhh": {
+        "addr": "0x11ffe0",
+        "name": "CCanToyota::AmpSet(unsigned char, unsigned char)",
+        "symbol": "_ZN10CCanToyota6AmpSetEhh",
+        "types": [
+          "void*",
+          "unsigned char",
+          "unsigned char"
+        ],
+        "return": "void",
+        "member": true,
+        "inferred_kuna_return": "void"
+      }
+    },
+    "types": [
+      "void*"
+    ],
+    "return": "void",
+    "source": "abi/toyota_profile.cpp",
+    "output": "evidence/typed-toyota-profile/12003c.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-toyota-profile/batch.assertions",
+    "assertions_sha256": "604a3d20670bc331af2f30f353fcfa021bd98c864f5ee38d13fc5012b794c475",
+    "output_sha256": "82c5686480f9c3f240b18bdf75f2e57681e7ca341196bc8fca3949b38e7d4985",
+    "json_output": "evidence/typed-toyota-profile/batch.json",
+    "json_sha256": "4143548e23883fbaca50b5a79107cf0ebbed032a2fe9ef224337ee12df1f107a",
+    "evidence": "evidence/toyota-profile.asm",
+    "assembly_corrections": [
+      "Preserve ARM widths, argument narrowing, ordered packet stores/reloads, exact timer transitions and signed counters. Restore SendConfigData log fourth argument from r3=currentpage. Model SetCarType single initialized payload byte and AirKey four-argument virtual call exactly."
+    ]
+  },
+  {
+    "addr": "0x120078",
+    "name": "CCanToyota::SendConfigData",
+    "symbols": [
+      "_ZN10CCanToyota14SendConfigDataEv"
+    ],
+    "dependencies": {
+      "_Z13Can_IsCamModev": {
+        "addr": "0xc8be0",
+        "name": "Can_IsCamMode()",
+        "symbol": "_Z13Can_IsCamModev",
+        "types": [],
+        "return": "unsigned int",
+        "member": false,
+        "inferred_kuna_return": "unsigned int"
+      },
+      "_Z16Can_IsAvmCamModev": {
+        "addr": "0xc8bf8",
+        "name": "Can_IsAvmCamMode()",
+        "symbol": "_Z16Can_IsAvmCamModev",
+        "types": [],
+        "return": "unsigned int",
+        "member": false,
+        "inferred_kuna_return": "unsigned int"
+      },
+      "_Z18Can_SendConfigDataPhi": {
+        "addr": "0xc8c30",
+        "name": "Can_SendConfigData(unsigned char*, int)",
+        "symbol": "_Z18Can_SendConfigDataPhi",
+        "types": [
+          "unsigned char*",
+          "int"
+        ],
+        "return": "void",
+        "member": false,
+        "inferred_kuna_return": "void"
+      }
+    },
+    "types": [
+      "void*"
+    ],
+    "return": "void",
+    "source": "abi/toyota_profile.cpp",
+    "output": "evidence/typed-toyota-profile/120078.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-toyota-profile/batch.assertions",
+    "assertions_sha256": "604a3d20670bc331af2f30f353fcfa021bd98c864f5ee38d13fc5012b794c475",
+    "output_sha256": "dd99c315692e8138c0666c29bc5e86cbf23885a0990953f8e354ab1ca35b5b5b",
+    "json_output": "evidence/typed-toyota-profile/batch.json",
+    "json_sha256": "4143548e23883fbaca50b5a79107cf0ebbed032a2fe9ef224337ee12df1f107a",
+    "evidence": "evidence/toyota-profile.asm",
+    "assembly_corrections": [
+      "Preserve ARM widths, argument narrowing, ordered packet stores/reloads, exact timer transitions and signed counters. Restore SendConfigData log fourth argument from r3=currentpage. Model SetCarType single initialized payload byte and AirKey four-argument virtual call exactly."
+    ]
+  },
+  {
+    "addr": "0x12043c",
+    "name": "CCanToyota::SetCarType",
+    "symbols": [
+      "_ZN10CCanToyota10SetCarTypeEv"
+    ],
+    "dependencies": {
+      "_Z14Can_GetFsCanTpv": {
+        "addr": "0xc82b0",
+        "name": "Can_GetFsCanTp()",
+        "symbol": "_Z14Can_GetFsCanTpv",
+        "types": [],
+        "return": "unsigned int",
+        "member": false,
+        "inferred_kuna_return": "unsigned int"
+      },
+      "_ZNK4CCan13GetCanSubTypeEv": {
+        "addr": "0xc48ca",
+        "name": "CCan::GetCanSubType() const",
+        "symbol": "_ZNK4CCan13GetCanSubTypeEv",
+        "types": [
+          "void*"
+        ],
+        "return": "unsigned int",
+        "member": true,
+        "inferred_kuna_return": "unsigned int"
+      }
+    },
+    "types": [
+      "void*"
+    ],
+    "return": "void",
+    "source": "abi/toyota_profile.cpp",
+    "output": "evidence/typed-toyota-profile/12043c.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-toyota-profile/batch.assertions",
+    "assertions_sha256": "604a3d20670bc331af2f30f353fcfa021bd98c864f5ee38d13fc5012b794c475",
+    "output_sha256": "bfa32f214d7d044879e4fb0265cc7cfb9942737d3f3d64ccee9c8453552d696e",
+    "json_output": "evidence/typed-toyota-profile/batch.json",
+    "json_sha256": "4143548e23883fbaca50b5a79107cf0ebbed032a2fe9ef224337ee12df1f107a",
+    "evidence": "evidence/toyota-profile.asm",
+    "assembly_corrections": [
+      "Preserve ARM widths, argument narrowing, ordered packet stores/reloads, exact timer transitions and signed counters. Restore SendConfigData log fourth argument from r3=currentpage. Model SetCarType single initialized payload byte and AirKey four-argument virtual call exactly."
+    ]
+  }
+]

@@ -1,0 +1,75 @@
+{
+  "executed_test": "tools/test_psa_wc_profile_integrated_arm.py",
+  "pipelines": 6,
+  "decoder_functions": 5,
+  "getter_functions": 5,
+  "cases_per_pipeline": 16384,
+  "repeats": 3,
+  "comparisons": 294912,
+  "returncode": 0,
+  "stdout": "PASS: six PSA Wc packet-to-JNI paths, all three pages, complete arrays, cache and memory effects match original ARM\n",
+  "stderr": "",
+  "source_sha256": {
+    "../libcan59.so": "2b2b7f57833299ce909706a4e23549bcfe0f1d106ef3204243a0fc4098e45a84",
+    "../reverse-engineering/recovered/index.json": "7852b78f9e76af7d9d7b2dcdf6b82eb92a8d782e9da8106342f30c7caeda02ac",
+    "../reverse-engineering/scripts/inventory.py": "3e0d6f0f5af8b921d15ee902aed0e13ceb7c4ff3965ee3f6407729552b6c0240",
+    "abi/jni_getters.cpp": "6e134e1f0cde98d0fa1bc9f7d367a5caafe1bd2acb210ce406d4c28bffc5a8c6",
+    "abi/psa_bz_getters.cpp": "29e2fc56b58b904d0cf2bbb1b0219746deaf9c8a2e1ac5230defc36d7ec30549",
+    "abi/psa_wc_jni.cpp": "cc46f90be9dc7c9d645a895b3415ffe03a4ba86b0c645684ea82feeb7c8d5aec",
+    "abi/psa_wc_profile.cpp": "455924546fea4e2620980929776856563c57cf6d9de8c073a34ec1ff63cfe4db",
+    "abi/startup.cpp": "1284cf0ebadb99a1d22e6a639fa2bd4d45def1aa74c2c1625ba460d0afe6040e",
+    "include/can59/abi/CJNIHandler.hpp": "5c9b6bb321f2d66baffd604324d84762da9e855e93782413e56639defcded60a",
+    "include/can59/abi/JniGetters.hpp": "d81b0f2ba63013e3c6622797d73fe091b9dd74b6717e8d16e1d1f0f3daf8ffec",
+    "include/can59/abi/JniMethods.hpp": "42386520b6988c5110c9860fd6a3d1c7473f1437de06e022187a23c3f6dd358f",
+    "include/can59/abi/MediaBridge.hpp": "24f9a2f5b43a84d9626ee2aeb2807d92ed6b8119832dda477e0f97ce75fc86a6",
+    "include/can59/abi/PsaBzGetters.hpp": "dabff8637c345f15e502ca6333304b005598bd9a0ceed910873af8edc0ee336b",
+    "include/can59/abi/PsaWcData.hpp": "b357d6878defb73d2d09527681e4fc17c4e6fb3e45d8595bffc7d38bd25161ea",
+    "include/can59/abi/PsaWcJni.hpp": "209af8f6af7ef10621088a0c2105a29de816619df832d8bebcc95aa5022dde6b",
+    "include/can59/abi/PsaWcProfile.hpp": "b98e24c6370e45fad83a8a18cad4722d32f24daf5fab2debb83b36a651f1b990",
+    "include/can59/abi/Runtime.hpp": "719a0450b0e628272a36245d42b4b7172c44432c88837d0c9594e49dff26ac1f",
+    "reports/factory.json": "b763fe0802d2842bb6da0242eb9a3c5c74592360bed5a9edebcffdd6c749f7f0",
+    "reports/golf-getters.json": "33b9a39fee8c9591b66132e34d268a5ec63da4b2eee373cb74bca1f0c2718d41",
+    "reports/psa-bz-getters.json": "e740ec857c65340d7af98b8bd616bf45c8ce47b6c8dd8a42683aa17eab278bc2",
+    "reports/psa-wc-jni.json": "ace09360b61f0cd43e5d5866af4d1b150aca2af5fd92785057fe1fea1fd1caee",
+    "reports/psa-wc-pipeline-map.json": "361d90fcbbe9590ce49c4a42fd05196182aa6e3420888dfca6d46fdb63b42bc7",
+    "reports/psa-wc-profile.json": "218fa244f2c50e6d9dcebcb29baab1724e067ecc4ca8928837713beaba785baf",
+    "tests/support/legacy_symbols.hpp": "122fbb4a0acb8908e20ddf59b02134c6052b84bb9962091f1faf5e5e34926f76",
+    "tools/test_golf_getters_arm.py": "119a0e0ecd917c01bcf88fb840c73083429696e48c3a90896878725fe31fb2d7",
+    "tools/test_provenance.py": "a3f50e9681685ddcbec00b70afe27d0838b5a59346caf37f287c621e5e9a9ebb",
+    "tools/test_psa_wc_profile_integrated_arm.py": "72985ca54c220f0e9137067e35bd3899a5aeb1692cd7a98ccc421c4d23668e68",
+    "tools/toolchain.py": "ea525fa4ab4b06c3fc3c2c41c3f3ca70de20e403104288cc658a43c309c50120"
+  },
+  "links": [
+    {
+      "decoder": "0x17472a",
+      "getter": "0xd43dc",
+      "cache": "0x25b02c"
+    },
+    {
+      "decoder": "0x174c0c",
+      "getter": "0xef1b8",
+      "cache": "0x25b02c"
+    },
+    {
+      "decoder": "0x174d08",
+      "getter": "0xef3cc",
+      "cache": "0x25b02c"
+    },
+    {
+      "decoder": "0x174da4",
+      "getter": "0xef470",
+      "cache": "0x25b02c"
+    },
+    {
+      "decoder": "0x174e92",
+      "getter": "0xef650",
+      "cache": "0x25b02c"
+    },
+    {
+      "decoder": "0x174e92",
+      "getter": "0xd43dc",
+      "cache": "0x25b02c"
+    }
+  ],
+  "scope": "Five actual PSA Wc receiver bodies followed by five actual JNI readers along six paths: page to PSAGetPage, settings to PsaWcGetSet2, memory to PsaWcGetMemTab, cruise to PsaWcGetCruiseSpeed, unit to both PsaWcGetUnit and PSAGetPage fuel units. Three page indices, BE16 fields, setting subtype 0..39, complete 30-word settings and 88-byte memory blocks. Factory type148/allocation5076 and startup cache checked statically. Present/absent Wc cache, two 8-KiB banks, alternatives absent; JNI/subtype callbacks mutate state, input and caches, varied init results and update clears. Exact ordered JNI arrays, fields and memory effects; no VM or hardware."
+}

@@ -1,0 +1,24 @@
+{
+  "executed_test": "tools/test_singleton_profiles_chunk_i_arm.py",
+  "functions": 18,
+  "selected_functions": 5,
+  "shard_count": 4,
+  "shard_index": 1,
+  "trials_per_function": 65536,
+  "start_case": 0,
+  "debug_address": null,
+  "repeats": 3,
+  "comparisons": 983040,
+  "returncode": 0,
+  "stdout": "PASS: 18 chunk-I exports match original ARM\n",
+  "stderr": "",
+  "source_sha256": {
+    "../libcan59.so": "2b2b7f57833299ce909706a4e23549bcfe0f1d106ef3204243a0fc4098e45a84",
+    "abi/singleton_profiles_chunk_i.cpp": "493331bd1dfc581f97d73af47331e9da7a8f0d49e4612622a479361e4874c03c",
+    "include/can59/abi/SingletonProfilesChunkI.hpp": "44c01faf2b2a26d9f4db54446d2e13c82a346d8c0286d99b80c053086de4951c",
+    "reports/singleton-profiles-chunk-i.json": "1a40bbb058c363cbaf6dfa27763b530ff185808e346eb134a08faa91733e89e0",
+    "tools/test_provenance.py": "11814632b36ac473f88b420ebc68b8001ea2bad6f3deed9bd62da6f62c9495cd",
+    "tools/test_singleton_profiles_chunk_i_arm.py": "a5e7b0a68001cc80b2e58f41a669cd693bb106afc8b09e9dcc990052b1881705"
+  },
+  "scope": "18 chunk-I exports over all byte-pair inputs and three repeated calls; compares returns, object and packet memory, virtual packets, pointer aliasing, large-object tail and external-call traces."
+}

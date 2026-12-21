@@ -1,0 +1,381 @@
+[
+  {
+    "index": "72",
+    "table_vma": "0x253364",
+    "name": "ToyotaGetSetup",
+    "signature": "(Lcom/lgb/canmodule/CanDataInfo$ToyotaSet;)V",
+    "pointer": "0xd0ba9",
+    "addr": "0xd0ba8",
+    "thumb": "True",
+    "symbols": "ToyotaGetSetup",
+    "dependencies": [
+      "_ZN11CJNIHandler11SetIntFieldEPKci",
+      "_ZN11CJNIHandler13InitDataClassEP7_JNIEnvP8_jobjectPKc"
+    ]
+  },
+  {
+    "index": "73",
+    "table_vma": "0x253370",
+    "name": "ToyotaGetAmp",
+    "signature": "(Lcom/lgb/canmodule/CanDataInfo$ToyotaAMPInfo;)V",
+    "pointer": "0xd0e45",
+    "addr": "0xd0e44",
+    "thumb": "True",
+    "symbols": "ToyotaGetAmp",
+    "dependencies": [
+      "_ZN11CJNIHandler11SetIntFieldEPKci",
+      "_ZN11CJNIHandler13InitDataClassEP7_JNIEnvP8_jobjectPKc"
+    ]
+  },
+  {
+    "index": "74",
+    "table_vma": "0x25337c",
+    "name": "ToyotaGetSysInfo",
+    "signature": "(Lcom/lgb/canmodule/CanDataInfo$ToyotaSysInfo;)V",
+    "pointer": "0xd0f59",
+    "addr": "0xd0f58",
+    "thumb": "True",
+    "symbols": "ToyotaGetSysInfo",
+    "dependencies": [
+      "_ZN11CJNIHandler11SetIntFieldEPKci",
+      "_ZN11CJNIHandler13InitDataClassEP7_JNIEnvP8_jobjectPKc"
+    ]
+  },
+  {
+    "index": "75",
+    "table_vma": "0x253388",
+    "name": "ToyotaGetCtrlInfo",
+    "signature": "(Lcom/lgb/canmodule/CanDataInfo$ToyotaCtrlInfo;)V",
+    "pointer": "0xd1045",
+    "addr": "0xd1044",
+    "thumb": "True",
+    "symbols": "ToyotaGetCtrlInfo",
+    "dependencies": [
+      "_ZN11CJNIHandler11SetIntFieldEPKci",
+      "_ZN11CJNIHandler13InitDataClassEP7_JNIEnvP8_jobjectPKc"
+    ]
+  },
+  {
+    "index": "76",
+    "table_vma": "0x253394",
+    "name": "ToyotaGetAdaptive",
+    "signature": "(Lcom/lgb/canmodule/CanDataInfo$ToyotaSelfAdaptive;)V",
+    "pointer": "0xd1175",
+    "addr": "0xd1174",
+    "thumb": "True",
+    "symbols": "ToyotaGetAdaptive",
+    "dependencies": [
+      "_ZN11CJNIHandler11SetIntFieldEPKci",
+      "_ZN11CJNIHandler13InitDataClassEP7_JNIEnvP8_jobjectPKc"
+    ]
+  },
+  {
+    "index": "77",
+    "table_vma": "0x2533a0",
+    "name": "ToyotaGetHybrid",
+    "signature": "(Lcom/lgb/canmodule/CanDataInfo$ToyotaHybrid;)V",
+    "pointer": "0xd1375",
+    "addr": "0xd1374",
+    "thumb": "True",
+    "symbols": "ToyotaGetHybrid",
+    "dependencies": [
+      "_ZN11CJNIHandler11SetIntFieldEPKci",
+      "_ZN11CJNIHandler13InitDataClassEP7_JNIEnvP8_jobjectPKc"
+    ]
+  },
+  {
+    "index": "79",
+    "table_vma": "0x2533b8",
+    "name": "ToyotaGetGear",
+    "signature": "()I",
+    "pointer": "0xd14c9",
+    "addr": "0xd14c8",
+    "thumb": "True",
+    "symbols": "ToyotaGetGear",
+    "dependencies": []
+  },
+  {
+    "index": "87",
+    "table_vma": "0x253418",
+    "name": "HondaDAGetBatInfo",
+    "signature": "(Lcom/lgb/canmodule/CanDataInfo$HondaYLLCData_3;)V",
+    "pointer": "0xd1955",
+    "addr": "0xd1954",
+    "thumb": "True",
+    "symbols": "HondaDAGetBatInfo",
+    "dependencies": [
+      "_ZN11CJNIHandler11SetIntFieldEPKci",
+      "_ZN11CJNIHandler13InitDataClassEP7_JNIEnvP8_jobjectPKc"
+    ]
+  },
+  {
+    "index": "88",
+    "table_vma": "0x253424",
+    "name": "HondaDAGetCameraSta",
+    "signature": "(Lcom/lgb/canmodule/CanDataInfo$HondaCameraSta;)V",
+    "pointer": "0xd19c1",
+    "addr": "0xd19c0",
+    "thumb": "True",
+    "symbols": "HondaDAGetCameraSta",
+    "dependencies": [
+      "_ZN11CJNIHandler11SetIntFieldEPKci",
+      "_ZN11CJNIHandler13InitDataClassEP7_JNIEnvP8_jobjectPKc"
+    ]
+  },
+  {
+    "index": "92",
+    "table_vma": "0x253454",
+    "name": "HondaDAGetCarSet",
+    "signature": "(Lcom/lgb/canmodule/CanDataInfo$HondaSetData;)V",
+    "pointer": "0xd1d15",
+    "addr": "0xd1d14",
+    "thumb": "True",
+    "symbols": "HondaDAGetCarSet",
+    "dependencies": [
+      "_ZN11CJNIHandler11SetIntFieldEPKci",
+      "_ZN11CJNIHandler13InitDataClassEP7_JNIEnvP8_jobjectPKc"
+    ]
+  },
+  {
+    "index": "93",
+    "table_vma": "0x253460",
+    "name": "HondaDAGetCarTftSet",
+    "signature": "(Lcom/lgb/canmodule/CanDataInfo$HondaTftData;)V",
+    "pointer": "0xd243d",
+    "addr": "0xd243c",
+    "thumb": "True",
+    "symbols": "HondaDAGetCarTftSet",
+    "dependencies": [
+      "_ZN11CJNIHandler11SetIntFieldEPKci",
+      "_ZN11CJNIHandler13InitDataClassEP7_JNIEnvP8_jobjectPKc"
+    ]
+  },
+  {
+    "index": "95",
+    "table_vma": "0x253478",
+    "name": "GMGetCarSet",
+    "signature": "(Lcom/lgb/canmodule/CanDataInfo$GM_CarSet;)V",
+    "pointer": "0xd2531",
+    "addr": "0xd2530",
+    "thumb": "True",
+    "symbols": "GMGetCarSet",
+    "dependencies": [
+      "_ZN11CJNIHandler11SetIntFieldEPKci",
+      "_ZN11CJNIHandler13InitDataClassEP7_JNIEnvP8_jobjectPKc"
+    ]
+  },
+  {
+    "index": "96",
+    "table_vma": "0x253484",
+    "name": "GMGetACSet",
+    "signature": "(Lcom/lgb/canmodule/CanDataInfo$GM_ACSet;)V",
+    "pointer": "0xd290d",
+    "addr": "0xd290c",
+    "thumb": "True",
+    "symbols": "GMGetACSet",
+    "dependencies": [
+      "_ZN11CJNIHandler11SetIntFieldEPKci",
+      "_ZN11CJNIHandler13InitDataClassEP7_JNIEnvP8_jobjectPKc"
+    ]
+  },
+  {
+    "index": "97",
+    "table_vma": "0x253490",
+    "name": "GMGetLight",
+    "signature": "(Lcom/lgb/canmodule/CanDataInfo$GM_Light;)V",
+    "pointer": "0xd2afd",
+    "addr": "0xd2afc",
+    "thumb": "True",
+    "symbols": "GMGetLight",
+    "dependencies": [
+      "_ZN11CJNIHandler11SetIntFieldEPKci",
+      "_ZN11CJNIHandler13InitDataClassEP7_JNIEnvP8_jobjectPKc"
+    ]
+  },
+  {
+    "index": "98",
+    "table_vma": "0x25349c",
+    "name": "GMGetCarRadar",
+    "signature": "(Lcom/lgb/canmodule/CanDataInfo$GM_Radar;)V",
+    "pointer": "0xd2b81",
+    "addr": "0xd2b80",
+    "thumb": "True",
+    "symbols": "GMGetCarRadar",
+    "dependencies": [
+      "_ZN11CJNIHandler11SetIntFieldEPKci",
+      "_ZN11CJNIHandler13InitDataClassEP7_JNIEnvP8_jobjectPKc"
+    ]
+  },
+  {
+    "index": "99",
+    "table_vma": "0x2534a8",
+    "name": "GMGetOnStar",
+    "signature": "(Lcom/lgb/canmodule/CanDataInfo$GM_OnStarSta;Lcom/lgb/canmodule/CanDataInfo$GM_PhoneInfo;)V",
+    "pointer": "0xd2bf5",
+    "addr": "0xd2bf4",
+    "thumb": "True",
+    "symbols": "GMGetOnStar",
+    "dependencies": [
+      "_ZN11CJNIHandler11SetIntFieldEPKci",
+      "_ZN11CJNIHandler13InitDataClassEP7_JNIEnvP8_jobjectPKc",
+      "_ZN11CJNIHandler17SetByteArrayFieldEPKciS1_i",
+      "strlen"
+    ]
+  },
+  {
+    "index": "100",
+    "table_vma": "0x2534b4",
+    "name": "GMGetLang",
+    "signature": "(Lcom/lgb/canmodule/CanDataInfo$GM_Lang;)V",
+    "pointer": "0xd2d19",
+    "addr": "0xd2d18",
+    "thumb": "True",
+    "symbols": "GMGetLang",
+    "dependencies": [
+      "_ZN11CJNIHandler11SetIntFieldEPKci",
+      "_ZN11CJNIHandler13InitDataClassEP7_JNIEnvP8_jobjectPKc"
+    ]
+  },
+  {
+    "index": "102",
+    "table_vma": "0x2534cc",
+    "name": "GMGetGps",
+    "signature": "(Lcom/lgb/canmodule/CanDataInfo$GM_GpsStr;Lcom/lgb/canmodule/CanDataInfo$GM_GpsStr;Lcom/lgb/canmodule/CanDataInfo$GM_Trip;)V",
+    "pointer": "0xd2e01",
+    "addr": "0xd2e00",
+    "thumb": "True",
+    "symbols": "GMGetGps",
+    "dependencies": [
+      "_ZN11CJNIHandler11SetIntFieldEPKci",
+      "_ZN11CJNIHandler13InitDataClassEP7_JNIEnvP8_jobjectPKc",
+      "_ZN11CJNIHandler17SetByteArrayFieldEPKciS1_i",
+      "strlen"
+    ]
+  },
+  {
+    "index": "103",
+    "table_vma": "0x2534d8",
+    "name": "GMGetCompass",
+    "signature": "(Lcom/lgb/canmodule/CanDataInfo$GM_Compass;)V",
+    "pointer": "0xd2f8d",
+    "addr": "0xd2f8c",
+    "thumb": "True",
+    "symbols": "GMGetCompass",
+    "dependencies": [
+      "_ZN11CJNIHandler11SetIntFieldEPKci",
+      "_ZN11CJNIHandler13InitDataClassEP7_JNIEnvP8_jobjectPKc"
+    ]
+  },
+  {
+    "index": "105",
+    "table_vma": "0x2534f0",
+    "name": "GMGetAdtAll",
+    "signature": "(Lcom/lgb/canmodule/CanDataInfo$GM_AdtAll;)V",
+    "pointer": "0xd30b1",
+    "addr": "0xd30b0",
+    "thumb": "True",
+    "symbols": "GMGetAdtAll",
+    "dependencies": [
+      "_ZN11CJNIHandler11SetIntFieldEPKci",
+      "_ZN11CJNIHandler13InitDataClassEP7_JNIEnvP8_jobjectPKc"
+    ]
+  },
+  {
+    "index": "106",
+    "table_vma": "0x2534fc",
+    "name": "GMGetAdtCarSet",
+    "signature": "(Lcom/lgb/canmodule/CanDataInfo$GM_AdtAutoLock;Lcom/lgb/canmodule/CanDataInfo$GM_AdtRmtLock;)V",
+    "pointer": "0xd318d",
+    "addr": "0xd318c",
+    "thumb": "True",
+    "symbols": "GMGetAdtCarSet",
+    "dependencies": [
+      "_ZN11CJNIHandler11SetIntFieldEPKci",
+      "_ZN11CJNIHandler13InitDataClassEP7_JNIEnvP8_jobjectPKc"
+    ]
+  },
+  {
+    "index": "107",
+    "table_vma": "0x253508",
+    "name": "GMGetAdtAC",
+    "signature": "(Lcom/lgb/canmodule/CanDataInfo$GM_AdtAC;)V",
+    "pointer": "0xd3365",
+    "addr": "0xd3364",
+    "thumb": "True",
+    "symbols": "GMGetAdtAC",
+    "dependencies": [
+      "_ZN11CJNIHandler11SetIntFieldEPKci",
+      "_ZN11CJNIHandler13InitDataClassEP7_JNIEnvP8_jobjectPKc"
+    ]
+  },
+  {
+    "index": "108",
+    "table_vma": "0x253514",
+    "name": "GMGetAdtPzjc",
+    "signature": "(Lcom/lgb/canmodule/CanDataInfo$GM_AdtPzjc;)V",
+    "pointer": "0xd34a1",
+    "addr": "0xd34a0",
+    "thumb": "True",
+    "symbols": "GMGetAdtPzjc",
+    "dependencies": [
+      "_ZN11CJNIHandler11SetIntFieldEPKci",
+      "_ZN11CJNIHandler13InitDataClassEP7_JNIEnvP8_jobjectPKc"
+    ]
+  },
+  {
+    "index": "109",
+    "table_vma": "0x253520",
+    "name": "GMGetAdtConv",
+    "signature": "(Lcom/lgb/canmodule/CanDataInfo$GM_AdtConv;)V",
+    "pointer": "0xd35ad",
+    "addr": "0xd35ac",
+    "thumb": "True",
+    "symbols": "GMGetAdtConv",
+    "dependencies": [
+      "_ZN11CJNIHandler11SetIntFieldEPKci",
+      "_ZN11CJNIHandler13InitDataClassEP7_JNIEnvP8_jobjectPKc"
+    ]
+  },
+  {
+    "index": "110",
+    "table_vma": "0x25352c",
+    "name": "GMGetAdtLight",
+    "signature": "(Lcom/lgb/canmodule/CanDataInfo$GM_AdtLight;)V",
+    "pointer": "0xd3719",
+    "addr": "0xd3718",
+    "thumb": "True",
+    "symbols": "GMGetAdtLight",
+    "dependencies": [
+      "_ZN11CJNIHandler11SetIntFieldEPKci",
+      "_ZN11CJNIHandler13InitDataClassEP7_JNIEnvP8_jobjectPKc"
+    ]
+  },
+  {
+    "index": "111",
+    "table_vma": "0x253538",
+    "name": "GMGetHyBridInfo",
+    "signature": "(Lcom/lgb/canmodule/CanDataInfo$GM_Hybrid;)V",
+    "pointer": "0xd37b1",
+    "addr": "0xd37b0",
+    "thumb": "True",
+    "symbols": "GMGetHyBridInfo",
+    "dependencies": [
+      "_ZN11CJNIHandler11SetIntFieldEPKci",
+      "_ZN11CJNIHandler13InitDataClassEP7_JNIEnvP8_jobjectPKc"
+    ]
+  },
+  {
+    "index": "553",
+    "table_vma": "0x2549f0",
+    "name": "HondaDaGetAmp",
+    "signature": "(Lcom/lgb/canmodule/CanDataInfo$HondaAmpData;)V",
+    "pointer": "0xe6dc5",
+    "addr": "0xe6dc4",
+    "thumb": "True",
+    "symbols": "HondaDaGetAmp",
+    "dependencies": [
+      "_ZN11CJNIHandler11SetIntFieldEPKci",
+      "_ZN11CJNIHandler13InitDataClassEP7_JNIEnvP8_jobjectPKc"
+    ]
+  }
+]

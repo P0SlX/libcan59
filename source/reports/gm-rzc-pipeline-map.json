@@ -1,0 +1,14 @@
+[
+  {
+    "decoder": "0x19924e",
+    "getter": "GmRzcGetOnStarWifiPoint"
+  },
+  {
+    "decoder": "0x19926e",
+    "getter": "GmRzcGetOnStarWifiPassWord"
+  },
+  {
+    "decoder": "0x1988de",
+    "getter": "GmRzcGetCarInfo3"
+  }
+]

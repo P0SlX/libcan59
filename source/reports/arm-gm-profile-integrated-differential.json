@@ -1,0 +1,86 @@
+{
+  "executed_test": "tools/test_gm_profile_integrated_arm.py",
+  "pipelines": 9,
+  "decoder_functions": 4,
+  "getter_functions": 9,
+  "cases_per_pipeline": 16384,
+  "repeats": 3,
+  "comparisons": 442368,
+  "returncode": 0,
+  "stdout": "PASS: GM settings, hybrid and capability decoders to shared JNI, shared cache and memory effects match original ARM\n",
+  "stderr": "",
+  "source_sha256": {
+    "../libcan59.so": "2b2b7f57833299ce909706a4e23549bcfe0f1d106ef3204243a0fc4098e45a84",
+    "../reverse-engineering/recovered/index.json": "7852b78f9e76af7d9d7b2dcdf6b82eb92a8d782e9da8106342f30c7caeda02ac",
+    "../reverse-engineering/scripts/inventory.py": "3e0d6f0f5af8b921d15ee902aed0e13ceb7c4ff3965ee3f6407729552b6c0240",
+    "abi/gm_profile.cpp": "789e61a4fd07bda79e30dc7592d724c676f09052e0548938fe789edb9c70f9ee",
+    "abi/jni_getters.cpp": "6e134e1f0cde98d0fa1bc9f7d367a5caafe1bd2acb210ce406d4c28bffc5a8c6",
+    "abi/startup.cpp": "1284cf0ebadb99a1d22e6a639fa2bd4d45def1aa74c2c1625ba460d0afe6040e",
+    "abi/toyota_honda_gm_getters.cpp": "9ed154188c04d5393622378f50f19654ee5770634cecca9e083a29cc17e6dcd8",
+    "include/can59/abi/CJNIHandler.hpp": "5c9b6bb321f2d66baffd604324d84762da9e855e93782413e56639defcded60a",
+    "include/can59/abi/GmProfile.hpp": "9781dde7c1f68c351ce10ffddca4facb29c06b9fd874c8bc0b0edd4cb6e430be",
+    "include/can59/abi/GmRzcProfile.hpp": "9b0d84216f0364ed554d296f46ffb30b82ab5aa417a492564ee8db5d7d4a110f",
+    "include/can59/abi/JniGetters.hpp": "d81b0f2ba63013e3c6622797d73fe091b9dd74b6717e8d16e1d1f0f3daf8ffec",
+    "include/can59/abi/JniMethods.hpp": "42386520b6988c5110c9860fd6a3d1c7473f1437de06e022187a23c3f6dd358f",
+    "include/can59/abi/Runtime.hpp": "719a0450b0e628272a36245d42b4b7172c44432c88837d0c9594e49dff26ac1f",
+    "include/can59/abi/ToyotaHondaGmGetters.hpp": "a42eab43307a4101dc341c40330d272d355a6efedb7035cb274e3f113fa2d972",
+    "reports/factory.json": "b763fe0802d2842bb6da0242eb9a3c5c74592360bed5a9edebcffdd6c749f7f0",
+    "reports/gm-pipeline-map.json": "be843130fdb57234dcc090a80b7818eb0be066f574fef4868ba2cfcde6a0f689",
+    "reports/gm-profile.json": "2457f41f7f662641ca0290722aa2d19ac5d94632db7610e62551635fbc9412d2",
+    "reports/golf-getters.json": "33b9a39fee8c9591b66132e34d268a5ec63da4b2eee373cb74bca1f0c2718d41",
+    "reports/toyota-honda-gm-getters.json": "a4e64f0e4c988984ac5dae7087c18bffc82a264ff40fa6ebb6265088e3329950",
+    "tests/support/legacy_symbols.hpp": "122fbb4a0acb8908e20ddf59b02134c6052b84bb9962091f1faf5e5e34926f76",
+    "tools/test_gm_profile_integrated_arm.py": "9eef8a17aee9bf157018499f39c4bc0afeb0b22d11bf086c9c6a84727ee2d6f1",
+    "tools/test_golf_getters_arm.py": "119a0e0ecd917c01bcf88fb840c73083429696e48c3a90896878725fe31fb2d7",
+    "tools/test_provenance.py": "a3f50e9681685ddcbec00b70afe27d0838b5a59346caf37f287c621e5e9a9ebb",
+    "tools/toolchain.py": "ea525fa4ab4b06c3fc3c2c41c3f3ca70de20e403104288cc658a43c309c50120"
+  },
+  "links": [
+    {
+      "decoder": "0x123bac",
+      "getter": "0xd290c",
+      "cache": "0x25aea8"
+    },
+    {
+      "decoder": "0x123ebc",
+      "getter": "0xd2530",
+      "cache": "0x25aea8"
+    },
+    {
+      "decoder": "0x123c7c",
+      "getter": "0xd37b0",
+      "cache": "0x25aea8"
+    },
+    {
+      "decoder": "0x124136",
+      "getter": "0xd30b0",
+      "cache": "0x25aea8"
+    },
+    {
+      "decoder": "0x124136",
+      "getter": "0xd3364",
+      "cache": "0x25aea8"
+    },
+    {
+      "decoder": "0x124136",
+      "getter": "0xd34a0",
+      "cache": "0x25aea8"
+    },
+    {
+      "decoder": "0x124136",
+      "getter": "0xd35ac",
+      "cache": "0x25aea8"
+    },
+    {
+      "decoder": "0x124136",
+      "getter": "0xd3718",
+      "cache": "0x25aea8"
+    },
+    {
+      "decoder": "0x124136",
+      "getter": "0xd318c",
+      "cache": "0x25aea8"
+    }
+  ],
+  "scope": "Nine actual GM decoder-to-JNI paths: climate settings, CarSet2, hybrid information and six capability readers. Typed fields, summary masks, six decoder selectors plus unsupported6/7, subtype11/9/other branches and signed length values. Existing shared reader implementations, full ordered fields/arrays and update clears. Present/absent GM cache0x25aea8, two8-KiB banks, JNI callback mutations/cache swaps and init results0/1/-1/2; alternative profile caches absent. Actual factory type8/allocation4964 and startup cache checked statically. Entire object and packet state comparison over three calls. Subtype/JNI recorded, no VM or hardware."
+}

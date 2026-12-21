@@ -1,0 +1,111 @@
+{
+  "module": "GM Sb commands/receivers, GMC OnStar event and Captiva trip information",
+  "sources": [
+    "abi/gm_sb_profile.cpp"
+  ],
+  "new_native_functions": 13,
+  "new_jni_functions": 0,
+  "class_inventory": [
+    {
+      "class": "CCanGmSb",
+      "addresses": 42,
+      "symbols_including_aliases": 44
+    },
+    {
+      "class": "CCanGMC",
+      "addresses": 14,
+      "symbols_including_aliases": 16
+    },
+    {
+      "class": "CCanGmCaptivaOd",
+      "addresses": 13,
+      "symbols_including_aliases": 15
+    }
+  ],
+  "GmSb_JNI_exports": 18,
+  "factory": [
+    {
+      "class": "CCanGmSb",
+      "type": 88,
+      "allocation": 5040,
+      "cache": "0x25af6c"
+    },
+    {
+      "class": "CCanGMC",
+      "type": 125,
+      "allocation": 3884
+    },
+    {
+      "class": "CCanGmCaptivaOd",
+      "type": 239,
+      "allocation": 3892,
+      "cache": "0x25b138"
+    }
+  ],
+  "factory_proof": [
+    "reports/factory.json",
+    "abi/startup.cpp"
+  ],
+  "evidence": [
+    "../reverse-engineering/evidence/gm-sb-profile.asm",
+    "../reverse-engineering/evidence/typed-gm-sb-profile/batch.json"
+  ],
+  "native_contracts": {
+    "CarModeCtl": "Three-byte initialized local payload [power==3 ?0:0x80, second-byte-argument,0], command0x91. First argument is unused in final bytes. Call actual CurrenPower then load virtual slot0x2c. Assembly verifies zero third byte rather than propagating unrelated stack bits from pseudocode.",
+    "CarTouchCtl": "Six-byte local payload [x>>8,x,y>>8,y,0,action], each element narrowed to a byte; x/y/action are signed32-bit native arguments. Command0x94. Bytes above low16 of coordinates and low8 of action do not transmit.",
+    "RadarCtrl": "Single initialized local byte argument&1, command0x84 through virtual slot0x2c. The original strb into a local stack byte resolves the decompiler Stackfffffff7 expression.",
+    "DealModeInfo": "Short-circuit subtype reads: first compare4, otherwise read again and compare5. For either matching subtype, packet0 must be3/4 and packet1 must be1; then GotoWin0xd1. Re-read packet after subtype callbacks.",
+    "DealIll": "Repeated short-circuit subtype queries for3 through11, not one cached range check. Set byte flags0x1397/0x1398. Compare previous byte0x1399 with full packet byte before masking. On change store packet0&0x7f and GotoWin0xd3.",
+    "DealCanUpdate": "Selector0x11 clears three bytes0x1389 and writes byte flags/data. Selector0x21 clears eight bytes0x138c, writes byte flags and BE16 progress word0x1390. Selector0x63 clears three bytes0x1394 and writes byte flags/data. Other selectors leave state unchanged; preserve input reload after memset for aliases.",
+    "DealCanVer": "Clear80 bytes at0x34c, set32-bit flags0x34c/0x350, copy exactly34 sequential bytes into0x354. The copied data need not contain a NUL; remaining cleared bytes provide storage termination.",
+    "DealXt5OnStar": "Set update flags0x1078/0x107c. Compare packet0 with previous byte0x13a7. On change store byte and word0x1080, log priority3/tag[lgb]CanNative/format m_OnStarSta.Sta= %d with the captured byte as its fourth argument. Then reload previous byte after logging: zero selects GotoWin0xd2, nonzero0xd4. The omitted variadic argument is recovered from original r3.",
+    "DealPanelKey": "Two byte arguments. Keys>=0x30 emit zero on release, otherwise six-entry original table for0x30..0x35 and zero for others. Keys<0x30 respond only to event1. Preserve table/switch mappings, actual GetBtInfo for key0x0d, and the second zero event for keys0x1d/0x1e/0x1f/0x20/0x25/0x26. Unknown pressed low keys also emit zero.",
+    "DealOilMsg": "Set update words0x11a4/0x11a8, then values packet0*10+packet1, packet2*10+packet3 and BE16 packet4/5 at0x11ac..0x11b4. Copy these captured values into general words0x4c/0x50/0x54; no new general update flags.",
+    "DealCarSetOther": "Clear18 bytes at0x1361, set two byte flags and decode the three input bytes to exact byte fields through0x1370. Preserve overlapping input/read-write order.",
+    "GMC::DealOnStar": "Zero first byte opens0xbd, nonzero opens0xbe through actual GotoWin boundary.",
+    "Captiva::DealPcInfo": "Selector1 only. Byte flags0xf18/0xf19, two BE16 values at0xf1c/0xf20, packet5 bitfields at0xf24/0xf25 and packet6 byte0xf26."
+  },
+  "panel_table": {
+    "original_address": "0x2422fc",
+    "values": [
+      "0x10001",
+      "0x10002",
+      "0x10044",
+      "0x10043",
+      "0x10048",
+      "0x10049"
+    ],
+    "proof": "Reconstruction generator asserts all six original ELF words before embedding constexpr table."
+  },
+  "jni_integration": {
+    "commands": [
+      "GmSbAcSet",
+      "GmSbCarModeCtl",
+      "GmSbCarCameraCtl",
+      "GmSbCarMoudleCtl",
+      "GmSbCarTouchCtl",
+      "GmSbCarKeyCtl"
+    ],
+    "mapping": "reports/gm-sb-command-map.json",
+    "scope": "Existing JNI wrappers now execute actual mode/touch implementations alongside the already reconstructed AC/camera/module/key senders. Captured cache, narrowing, exact packet bytes and callback mutation are checked with actual CurrenPower."
+  },
+  "validation": {
+    "native": {
+      "report": "reports/arm-gm-sb-profile-differential.json",
+      "comparisons": 2875392,
+      "scope": "Thirteen GM Sb/GMC/Captiva native methods. All65536 panel-key/event byte pairs, full16-bit touch coordinates plus signed/high-word argument edges, power-dependent three-byte mode packets and masked radar command. All byte status/previous-status pairs and subtype short-circuit sequences with callback mutation; exact log priority/tag/format/integer argument and post-log status reload. Version copies34 bytes after clearing80. All16-bit update progress and Captiva values, packed settings and byte aliases over16-KiB backing state. Actual GetBtInfo and CurrenPower; UI/key/subtype/Bluetooth/log and virtual output recorded. Three repeated calls compare full state/input and ordered trace. No VM or hardware."
+    },
+    "jni_commands": {
+      "report": "reports/arm-gm-sb-commands-integrated-differential.json",
+      "comparisons": 1179648,
+      "scope": "All six existing GM Sb JNI commands through actual native sources: ACKey, CarModeCtl, CarCameraCtl, CarMoudleCtl, CarTouchCtl and CarKeyCtl. Actual CurrenPower word0xef0, signed Java int arguments, mode parameters narrowed to bytes, touch retains int low16/low8 fields. Complete3/6-byte mode/touch packets and other command buffers, command/length/receiver identity, output payload mutations, cached object replacement/removal and vtable changes over three calls. Two8-KiB state banks, shared cache0x25af6c, factory type88/allocation5040. Native output recorded, no hardware."
+    }
+  },
+  "limitations": [
+    "Finite comparisons do not prove universal equivalence.",
+    "Fixtures use16-KiB backing objects for bounded input aliases; original factory allocations remain5040/3884/3892 bytes.",
+    "Actual GetBtInfo and CurrenPower source bodies are exercised; Bluetooth provider, subtype, log/UI/key/output interactions are recording boundaries.",
+    "Tests cover all panel key/event byte pairs and16-bit coordinate fields, with selected32-bit edges; they do not exhaust every combination of three32-bit touch inputs.",
+    "No vehicle, CAN bus or Android VM. Complete symbols for these classes do not establish a complete replacement shared library."
+  ]
+}

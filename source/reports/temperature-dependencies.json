@@ -1,0 +1,49 @@
+{
+  "_Z6GetYw3v": {
+    "addr": "0xc8384",
+    "name": "GetYw3()",
+    "symbol": "_Z6GetYw3v",
+    "types": [],
+    "return": "unsigned int",
+    "member": false,
+    "inferred_kuna_return": "unsigned int"
+  },
+  "_Z14Can_GetFsCanTpv": {
+    "addr": "0xc82b0",
+    "name": "Can_GetFsCanTp()",
+    "symbol": "_Z14Can_GetFsCanTpv",
+    "types": [],
+    "return": "unsigned int",
+    "member": false,
+    "inferred_kuna_return": "unsigned int"
+  },
+  "_ZNK4CCan13GetCanSubTypeEv": {
+    "addr": "0xc48ca",
+    "name": "CCan::GetCanSubType() const",
+    "symbol": "_ZNK4CCan13GetCanSubTypeEv",
+    "types": [
+      "void*"
+    ],
+    "return": "unsigned int",
+    "member": true,
+    "inferred_kuna_return": "unsigned int"
+  },
+  "_Z6GetYw7v": {
+    "addr": "0xc83b4",
+    "name": "GetYw7()",
+    "symbol": "_Z6GetYw7v",
+    "types": [],
+    "return": "unsigned int",
+    "member": false,
+    "inferred_kuna_return": "unsigned int"
+  },
+  "_ZN10CCanHanler10GetFsCanTpEv": {
+    "addr": "0xc7e16",
+    "name": "CCanHanler::GetFsCanTp()",
+    "symbol": "_ZN10CCanHanler10GetFsCanTpEv",
+    "types": [],
+    "return": "unsigned int",
+    "member": false,
+    "inferred_kuna_return": "void"
+  }
+}

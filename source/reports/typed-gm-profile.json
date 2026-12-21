@@ -1,0 +1,336 @@
+[
+  {
+    "addr": "0x123bac",
+    "name": "CCanGM::DealACSet",
+    "symbols": [
+      "_ZN6CCanGM9DealACSetEPh"
+    ],
+    "dependencies": {},
+    "types": [
+      "void*",
+      "unsigned char*"
+    ],
+    "return": "void",
+    "source": "abi/gm_profile.cpp",
+    "output": "evidence/typed-gm-profile/123bac.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-gm-profile/batch.assertions",
+    "assertions_sha256": "9b134c392a09e2e28db18b6d191fe7d4dbd402522d064b6005c29d497f7a5a81",
+    "output_sha256": "0aae441b2efc27be02f6d24b72dbc3d074fbae8e86712e4df4372d118421776f",
+    "json_output": "evidence/typed-gm-profile/batch.json",
+    "json_sha256": "2731b8037dda418c1568e9e811398aa7ca745dd318e9f88668a20092bd691a50"
+  },
+  {
+    "addr": "0x123c7c",
+    "name": "CCanGM::DealHyBridInfo",
+    "symbols": [
+      "_ZN6CCanGM14DealHyBridInfoEPh"
+    ],
+    "dependencies": {
+      "_ZNK4CCan13GetCanSubTypeEv": {
+        "addr": "0xc48ca",
+        "name": "CCan::GetCanSubType() const",
+        "symbol": "_ZNK4CCan13GetCanSubTypeEv",
+        "types": [
+          "void*"
+        ],
+        "return": "unsigned int",
+        "member": true,
+        "inferred_kuna_return": "unsigned int"
+      }
+    },
+    "types": [
+      "void*",
+      "unsigned char*"
+    ],
+    "return": "unsigned int",
+    "source": "abi/gm_profile.cpp",
+    "output": "evidence/typed-gm-profile/123c7c.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-gm-profile/batch.assertions",
+    "assertions_sha256": "9b134c392a09e2e28db18b6d191fe7d4dbd402522d064b6005c29d497f7a5a81",
+    "output_sha256": "5f93c77131ed767c0b569204d7297e8137bece24f0d5a179db9b60d868b48ae3",
+    "json_output": "evidence/typed-gm-profile/batch.json",
+    "json_sha256": "2731b8037dda418c1568e9e811398aa7ca745dd318e9f88668a20092bd691a50"
+  },
+  {
+    "addr": "0x123cfc",
+    "name": "CCanGM::DealAirInfo2",
+    "symbols": [
+      "_ZN6CCanGM12DealAirInfo2EPh"
+    ],
+    "dependencies": {
+      "_ZN4CCan8HandleACEv": {
+        "addr": "0xc5550",
+        "name": "CCan::HandleAC()",
+        "symbol": "_ZN4CCan8HandleACEv",
+        "types": [
+          "void*"
+        ],
+        "return": "unsigned int",
+        "member": true,
+        "inferred_kuna_return": "unsigned int"
+      },
+      "_ZNK4CCan13GetCanSubTypeEv": {
+        "addr": "0xc48ca",
+        "name": "CCan::GetCanSubType() const",
+        "symbol": "_ZNK4CCan13GetCanSubTypeEv",
+        "types": [
+          "void*"
+        ],
+        "return": "unsigned int",
+        "member": true,
+        "inferred_kuna_return": "unsigned int"
+      }
+    },
+    "types": [
+      "void*",
+      "unsigned char*"
+    ],
+    "return": "unsigned int",
+    "source": "abi/gm_profile.cpp",
+    "output": "evidence/typed-gm-profile/123cfc.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-gm-profile/batch.assertions",
+    "assertions_sha256": "9b134c392a09e2e28db18b6d191fe7d4dbd402522d064b6005c29d497f7a5a81",
+    "output_sha256": "c9b4387a8604259ecd1092a84fca37c5f036d5835e5a1c976856f81656a36a45",
+    "json_output": "evidence/typed-gm-profile/batch.json",
+    "json_sha256": "2731b8037dda418c1568e9e811398aa7ca745dd318e9f88668a20092bd691a50"
+  },
+  {
+    "addr": "0x123dce",
+    "name": "CCanGM::DealOnStarPhone",
+    "symbols": [
+      "_ZN6CCanGM15DealOnStarPhoneEPh"
+    ],
+    "dependencies": {},
+    "types": [
+      "void*",
+      "unsigned char*"
+    ],
+    "return": "void",
+    "source": "abi/gm_profile.cpp",
+    "output": "evidence/typed-gm-profile/123dce.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-gm-profile/batch.assertions",
+    "assertions_sha256": "9b134c392a09e2e28db18b6d191fe7d4dbd402522d064b6005c29d497f7a5a81",
+    "output_sha256": "7c4694a6f7e43953d0649004ff17ea31ff523be9a6627b9c9ab03b4d5b7b00f2",
+    "json_output": "evidence/typed-gm-profile/batch.json",
+    "json_sha256": "2731b8037dda418c1568e9e811398aa7ca745dd318e9f88668a20092bd691a50"
+  },
+  {
+    "addr": "0x123e72",
+    "name": "CCanGM::DealOnStarSta",
+    "symbols": [
+      "_ZN6CCanGM13DealOnStarStaEPh"
+    ],
+    "dependencies": {},
+    "types": [
+      "void*",
+      "unsigned char*"
+    ],
+    "return": "void",
+    "source": "abi/gm_profile.cpp",
+    "output": "evidence/typed-gm-profile/123e72.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-gm-profile/batch.assertions",
+    "assertions_sha256": "9b134c392a09e2e28db18b6d191fe7d4dbd402522d064b6005c29d497f7a5a81",
+    "output_sha256": "28c04e3afa7d8b996c830c5e52ecf16cbbaf1723400c8d20bb8f7654fc06526f",
+    "json_output": "evidence/typed-gm-profile/batch.json",
+    "json_sha256": "2731b8037dda418c1568e9e811398aa7ca745dd318e9f88668a20092bd691a50"
+  },
+  {
+    "addr": "0x123ebc",
+    "name": "CCanGM::DealCarSet2",
+    "symbols": [
+      "_ZN6CCanGM11DealCarSet2EPh"
+    ],
+    "dependencies": {
+      "_ZNK4CCan13GetCanSubTypeEv": {
+        "addr": "0xc48ca",
+        "name": "CCan::GetCanSubType() const",
+        "symbol": "_ZNK4CCan13GetCanSubTypeEv",
+        "types": [
+          "void*"
+        ],
+        "return": "unsigned int",
+        "member": true,
+        "inferred_kuna_return": "unsigned int"
+      }
+    },
+    "types": [
+      "void*",
+      "unsigned char*"
+    ],
+    "return": "void",
+    "source": "abi/gm_profile.cpp",
+    "output": "evidence/typed-gm-profile/123ebc.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-gm-profile/batch.assertions",
+    "assertions_sha256": "9b134c392a09e2e28db18b6d191fe7d4dbd402522d064b6005c29d497f7a5a81",
+    "output_sha256": "c9858ba269929c133f12ffac1c91ae32619abaeb70cb8df1ac3782bc9bec0409",
+    "json_output": "evidence/typed-gm-profile/batch.json",
+    "json_sha256": "2731b8037dda418c1568e9e811398aa7ca745dd318e9f88668a20092bd691a50"
+  },
+  {
+    "addr": "0x1240c0",
+    "name": "CCanGM::DealGpsRoad",
+    "symbols": [
+      "_ZN6CCanGM11DealGpsRoadEPh"
+    ],
+    "dependencies": {},
+    "types": [
+      "void*",
+      "unsigned char*"
+    ],
+    "return": "void",
+    "source": "abi/gm_profile.cpp",
+    "output": "evidence/typed-gm-profile/1240c0.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-gm-profile/batch.assertions",
+    "assertions_sha256": "9b134c392a09e2e28db18b6d191fe7d4dbd402522d064b6005c29d497f7a5a81",
+    "output_sha256": "f6bc05d5eb2ab28e9ef9e15e5888a3a4ac2cac136914462624cb8aea6e685b0f",
+    "json_output": "evidence/typed-gm-profile/batch.json",
+    "json_sha256": "2731b8037dda418c1568e9e811398aa7ca745dd318e9f88668a20092bd691a50"
+  },
+  {
+    "addr": "0x124136",
+    "name": "CCanGM::DealSelfAdapter",
+    "symbols": [
+      "_ZN6CCanGM15DealSelfAdapterEPh"
+    ],
+    "dependencies": {},
+    "types": [
+      "void*",
+      "unsigned char*"
+    ],
+    "return": "void",
+    "source": "abi/gm_profile.cpp",
+    "output": "evidence/typed-gm-profile/124136.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-gm-profile/batch.assertions",
+    "assertions_sha256": "9b134c392a09e2e28db18b6d191fe7d4dbd402522d064b6005c29d497f7a5a81",
+    "output_sha256": "4f8823e1567dc2ccd04277a2fbed1b0e07430eb1aa2b1fe6c45864c76913f9f5",
+    "json_output": "evidence/typed-gm-profile/batch.json",
+    "json_sha256": "2731b8037dda418c1568e9e811398aa7ca745dd318e9f88668a20092bd691a50"
+  },
+  {
+    "addr": "0x124976",
+    "name": "CCanGM::RearRadarCtrl",
+    "symbols": [
+      "_ZN6CCanGM13RearRadarCtrlEh"
+    ],
+    "dependencies": {},
+    "types": [
+      "void*",
+      "unsigned char"
+    ],
+    "return": "void",
+    "source": "abi/gm_profile.cpp",
+    "output": "evidence/typed-gm-profile/124976.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-gm-profile/batch.assertions",
+    "assertions_sha256": "9b134c392a09e2e28db18b6d191fe7d4dbd402522d064b6005c29d497f7a5a81",
+    "output_sha256": "e9bda382cd80c4ec39112aafd6ec0fb2dea3b1cb2ad4973b76e91a9c5c6c2af7",
+    "json_output": "evidence/typed-gm-profile/batch.json",
+    "json_sha256": "2731b8037dda418c1568e9e811398aa7ca745dd318e9f88668a20092bd691a50"
+  },
+  {
+    "addr": "0x124994",
+    "name": "CCanGM::OnStarDial",
+    "symbols": [
+      "_ZN6CCanGM10OnStarDialEPKc"
+    ],
+    "dependencies": {},
+    "types": [
+      "void*",
+      "char const*"
+    ],
+    "return": "void",
+    "source": "abi/gm_profile.cpp",
+    "output": "evidence/typed-gm-profile/124994.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-gm-profile/batch.assertions",
+    "assertions_sha256": "9b134c392a09e2e28db18b6d191fe7d4dbd402522d064b6005c29d497f7a5a81",
+    "output_sha256": "bd01e5598662d06455ab66c22c3511b1941b9358258f3647e34825b5f41d271b",
+    "json_output": "evidence/typed-gm-profile/batch.json",
+    "json_sha256": "2731b8037dda418c1568e9e811398aa7ca745dd318e9f88668a20092bd691a50"
+  },
+  {
+    "addr": "0x124a88",
+    "name": "CCanGM::SetOnStarCallBack",
+    "symbols": [
+      "_ZN6CCanGM17SetOnStarCallBackEPFimE"
+    ],
+    "dependencies": {},
+    "types": [
+      "void*",
+      "unsigned int"
+    ],
+    "return": "void",
+    "source": "abi/gm_profile.cpp",
+    "output": "evidence/typed-gm-profile/124a88.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-gm-profile/batch.assertions",
+    "assertions_sha256": "9b134c392a09e2e28db18b6d191fe7d4dbd402522d064b6005c29d497f7a5a81",
+    "output_sha256": "9c2aa9d6992b2156bfcdd77cd9186e9a022b52509e3f7dc3a047cec21e73b5eb",
+    "json_output": "evidence/typed-gm-profile/batch.json",
+    "json_sha256": "2731b8037dda418c1568e9e811398aa7ca745dd318e9f88668a20092bd691a50"
+  },
+  {
+    "addr": "0x124aa0",
+    "name": "CCanGM::DealTelMuteKey",
+    "symbols": [
+      "_ZN6CCanGM14DealTelMuteKeyEv"
+    ],
+    "dependencies": {
+      "_ZN4CCan15HandleKeyDirectEi": {
+        "addr": "0xc500c",
+        "name": "CCan::HandleKeyDirect(int)",
+        "symbol": "_ZN4CCan15HandleKeyDirectEi",
+        "types": [
+          "void*",
+          "int"
+        ],
+        "return": "unsigned int",
+        "member": true,
+        "inferred_kuna_return": "unsigned int"
+      },
+      "_ZN4CCan9GetBtInfoEv": {
+        "addr": "0xc4f9c",
+        "name": "CCan::GetBtInfo()",
+        "symbol": "_ZN4CCan9GetBtInfoEv",
+        "types": [
+          "void*"
+        ],
+        "return": "unsigned int",
+        "member": true,
+        "inferred_kuna_return": "unsigned int"
+      }
+    },
+    "types": [
+      "void*"
+    ],
+    "return": "void",
+    "source": "abi/gm_profile.cpp",
+    "output": "evidence/typed-gm-profile/124aa0.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-gm-profile/batch.assertions",
+    "assertions_sha256": "9b134c392a09e2e28db18b6d191fe7d4dbd402522d064b6005c29d497f7a5a81",
+    "output_sha256": "0e58b2b683fb6ffb4262566061db75aac7970551b2f3b4029967f1653ed66012",
+    "json_output": "evidence/typed-gm-profile/batch.json",
+    "json_sha256": "2731b8037dda418c1568e9e811398aa7ca745dd318e9f88668a20092bd691a50"
+  }
+]

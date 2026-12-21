@@ -1,0 +1,116 @@
+[
+  {
+    "index": "356",
+    "table_vma": "0x2540b4",
+    "name": "MagotenGetBackgroundlight",
+    "signature": "(Lcom/lgb/canmodule/CanDataInfo$GolfBackgroundLighting;)V",
+    "pointer": "0xdf4a5",
+    "addr": "0xdf4a4",
+    "thumb": "True",
+    "symbols": [
+      "MagotenGetBackgroundlight"
+    ],
+    "return": "void",
+    "arguments": [
+      {
+        "type": "void*",
+        "jni_type": "jobject",
+        "name": "arg0",
+        "signature": "Lcom/lgb/canmodule/CanDataInfo$GolfBackgroundLighting;"
+      }
+    ],
+    "source": "abi/magoten_getters.cpp",
+    "returncode": 0,
+    "error": null,
+    "output": "evidence/typed-magoten-getters/df4a4.c",
+    "assertions": "evidence/typed-magoten-getters/batch.assertions",
+    "assertions_sha256": "956677afa8707147d3845132b277a4bdda338d9c65e22e2a26106911ccbd448a",
+    "output_sha256": "f831b288c5b97360132ed877b61b979d2e499c5e692c22bc0fbb34fee4765fd0",
+    "json_output": "evidence/typed-magoten-getters/batch.json",
+    "json_sha256": "4343e30e394375bfa19c967d29dd1c833b4df4e126cd58c92bf9841244d701b2",
+    "caches": [
+      "0x25ae8c",
+      "0x25ae90"
+    ],
+    "evidence": "evidence/magoten-getters.asm",
+    "assembly_corrections": [
+      "Use the shared dataHandler and original nativeCache slot identities; preserve cached pointer selection, scalar/array field order and interleaved update clears."
+    ]
+  },
+  {
+    "index": "358",
+    "table_vma": "0x2540cc",
+    "name": "MagotenGetSeat",
+    "signature": "(Lcom/lgb/canmodule/CanDataInfo$GolfChair;)V",
+    "pointer": "0xdf5f9",
+    "addr": "0xdf5f8",
+    "thumb": "True",
+    "symbols": [
+      "MagotenGetSeat"
+    ],
+    "return": "void",
+    "arguments": [
+      {
+        "type": "void*",
+        "jni_type": "jobject",
+        "name": "arg0",
+        "signature": "Lcom/lgb/canmodule/CanDataInfo$GolfChair;"
+      }
+    ],
+    "source": "abi/magoten_getters.cpp",
+    "returncode": 0,
+    "error": null,
+    "output": "evidence/typed-magoten-getters/df5f8.c",
+    "assertions": "evidence/typed-magoten-getters/batch.assertions",
+    "assertions_sha256": "956677afa8707147d3845132b277a4bdda338d9c65e22e2a26106911ccbd448a",
+    "output_sha256": "142d1d7161d24dcd80c6111625f2141285522edc4297c672ba8faee0c25c2f8a",
+    "json_output": "evidence/typed-magoten-getters/batch.json",
+    "json_sha256": "4343e30e394375bfa19c967d29dd1c833b4df4e126cd58c92bf9841244d701b2",
+    "caches": [
+      "0x25ae8c",
+      "0x25ae90"
+    ],
+    "evidence": "evidence/magoten-getters.asm",
+    "assembly_corrections": [
+      "Use the shared dataHandler and original nativeCache slot identities; preserve cached pointer selection, scalar/array field order and interleaved update clears."
+    ]
+  },
+  {
+    "index": "359",
+    "table_vma": "0x2540d8",
+    "name": "MagotenGetRvsCameraMode",
+    "signature": "(Lcom/lgb/canmodule/CanDataInfo$GolfCarRvsCameraMode;)V",
+    "pointer": "0xdf6a9",
+    "addr": "0xdf6a8",
+    "thumb": "True",
+    "symbols": [
+      "MagotenGetRvsCameraMode"
+    ],
+    "return": "void",
+    "arguments": [
+      {
+        "type": "void*",
+        "jni_type": "jobject",
+        "name": "arg0",
+        "signature": "Lcom/lgb/canmodule/CanDataInfo$GolfCarRvsCameraMode;"
+      }
+    ],
+    "source": "abi/magoten_getters.cpp",
+    "returncode": 0,
+    "error": null,
+    "output": "evidence/typed-magoten-getters/df6a8.c",
+    "assertions": "evidence/typed-magoten-getters/batch.assertions",
+    "assertions_sha256": "956677afa8707147d3845132b277a4bdda338d9c65e22e2a26106911ccbd448a",
+    "output_sha256": "dd07e25afdea3077d5df06f6943e05ce4b72c1ee837f3aa8075fd7bf12d7841b",
+    "json_output": "evidence/typed-magoten-getters/batch.json",
+    "json_sha256": "4343e30e394375bfa19c967d29dd1c833b4df4e126cd58c92bf9841244d701b2",
+    "caches": [
+      "0x25ae8c",
+      "0x25ae90"
+    ],
+    "evidence": "evidence/magoten-getters.asm",
+    "assembly_corrections": [
+      "Use the shared dataHandler and original nativeCache slot identities; preserve cached pointer selection, scalar/array field order and interleaved update clears."
+    ]
+  }
+]

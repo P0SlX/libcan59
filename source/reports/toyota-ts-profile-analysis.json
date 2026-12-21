@@ -1,0 +1,264 @@
+{
+  "status": "Complete and stable: all three full differential suites passed; strict provenance matches all true.",
+  "scope": {
+    "new_native_functions": 11,
+    "new_jni_functions": 4,
+    "native_family_addresses": 50,
+    "native_family_symbols": 52,
+    "named_ToyotaTs_JNI_exports": 11,
+    "remaining_native_after_integration": 0,
+    "remaining_named_ToyotaTs_JNI_after_integration": 0,
+    "shared_pending_exports_parent_owned": [
+      "CanCmdCarSet 0x10ffc8",
+      "CanCmdCarSet4 0x110464",
+      "CanCmdCarTouchCmd 0x110eb0"
+    ]
+  },
+  "factory": {
+    "types": [
+      410
+    ],
+    "size": 5280,
+    "constructor": "_ZN12CCanToyotaTsC1Ev",
+    "constructor_addr": "0x1f11ec"
+  },
+  "cache": {
+    "vma": "0x25b364",
+    "owner": "abi/jni_getters.cpp nativeCache",
+    "initialized_by": "abi/startup.cpp case 410"
+  },
+  "new_native": [
+    {
+      "addr": "0x1f14f0",
+      "name": "CCanToyotaTs::DealMediaCrl",
+      "symbols": [
+        "_ZN12CCanToyotaTs12DealMediaCrlEPh"
+      ]
+    },
+    {
+      "addr": "0x1f1a26",
+      "name": "CCanToyotaTs::DealJsmsInfo",
+      "symbols": [
+        "_ZN12CCanToyotaTs12DealJsmsInfoEPh"
+      ]
+    },
+    {
+      "addr": "0x1f1b1a",
+      "name": "CCanToyotaTs::DealAcAdt",
+      "symbols": [
+        "_ZN12CCanToyotaTs9DealAcAdtEPh"
+      ]
+    },
+    {
+      "addr": "0x1f1c7c",
+      "name": "CCanToyotaTs::DealDriveMode",
+      "symbols": [
+        "_ZN12CCanToyotaTs13DealDriveModeEPh"
+      ]
+    },
+    {
+      "addr": "0x1f1d60",
+      "name": "CCanToyotaTs::DealExtSet",
+      "symbols": [
+        "_ZN12CCanToyotaTs10DealExtSetEPh"
+      ]
+    },
+    {
+      "addr": "0x1f1fa4",
+      "name": "CCanToyotaTs::DealInSet",
+      "symbols": [
+        "_ZN12CCanToyotaTs9DealInSetEPh"
+      ]
+    },
+    {
+      "addr": "0x1f21de",
+      "name": "CCanToyotaTs::DealOtherSet",
+      "symbols": [
+        "_ZN12CCanToyotaTs12DealOtherSetEPh"
+      ]
+    },
+    {
+      "addr": "0x1f2948",
+      "name": "CCanToyotaTs::SaveLang",
+      "symbols": [
+        "_ZN12CCanToyotaTs8SaveLangEi"
+      ]
+    },
+    {
+      "addr": "0x1f2e9e",
+      "name": "CCanToyotaTs::CarSet2",
+      "symbols": [
+        "_ZN12CCanToyotaTs7CarSet2Ehh"
+      ]
+    },
+    {
+      "addr": "0x1f2ec2",
+      "name": "CCanToyotaTs::GetLang",
+      "symbols": [
+        "_ZN12CCanToyotaTs7GetLangEv"
+      ]
+    },
+    {
+      "addr": "0x1f2f4c",
+      "name": "CCanToyotaTs::Timer",
+      "symbols": [
+        "_ZN12CCanToyotaTs5TimerEv"
+      ]
+    }
+  ],
+  "new_getters": [
+    {
+      "addr": "0x1174e8",
+      "name": "ToyotaTsGetAcInfo",
+      "signature": "(Lcom/lgb/canmodule/CanDataInfo$ToyotaTsAcInfo;I)V"
+    },
+    {
+      "addr": "0x117a10",
+      "name": "ToyotaTsGetExtSet",
+      "signature": "(Lcom/lgb/canmodule/CanDataInfo$ToyotaTsExtSet;I)V"
+    },
+    {
+      "addr": "0x117c28",
+      "name": "ToyotaTsGetInSet",
+      "signature": "(Lcom/lgb/canmodule/CanDataInfo$ToyotaTsInSet;I)V"
+    },
+    {
+      "addr": "0x117e50",
+      "name": "ToyotaTsGetOtherSet",
+      "signature": "(Lcom/lgb/canmodule/CanDataInfo$ToyotaTsOtherSet;I)V"
+    }
+  ],
+  "record_layouts": {
+    "ToyotaTsGetAcInfo": {
+      "selector_zero": "0xfbb",
+      "selector_nonzero": "0xfe3",
+      "bytes": 40,
+      "producer_new": "DealAcAdt updates first record",
+      "producer_already_covered": "DealAC updates second record"
+    },
+    "ToyotaTsGetExtSet": {
+      "selector_zero": "0x1029",
+      "selector_nonzero": "0x1046",
+      "bytes": 29
+    },
+    "ToyotaTsGetInSet": {
+      "selector_zero": "0x1063",
+      "selector_nonzero": "0x1081",
+      "bytes": 30
+    },
+    "ToyotaTsGetOtherSet": {
+      "selector_zero": "0x109f",
+      "selector_nonzero": "0x10a9",
+      "bytes": 10
+    },
+    "ToyotaTsGetDriveMode": {
+      "offset": "0x1011",
+      "producer_new": "DealDriveMode"
+    },
+    "ToyotaTsGetJsmsInfo": {
+      "offset": "0x114c",
+      "producer_new": "DealJsmsInfo"
+    }
+  },
+  "contracts": [
+    "Getters capture cache and selected record before InitDataClass, ignore its result, read unsigned bytes in original order and clear only selected record Update after the last field callback. Every nonzero selector, including negative/high-bit values, chooses the second record.",
+    "DealMediaCrl preserves key mapping and queries actual GetBtInfo before testing the refreshed byte at0xbd0 for phone-related selectors.",
+    "All six packet decoders preserve interleaved byte reloads and scratch packet cursor0x918; bounded state/input alias cases are compared.",
+    "DealJsmsInfo signed length0xefc<=1 stops after first byte; larger reported lengths consume bytes1..5. The declared length is not treated as permission to provide smaller storage.",
+    "DealInSet always reads bytes0..10; signed length0xefc>11 additionally consumes byte11 and stores its low nibble at0x1010.",
+    "SaveLang stores the original32-bit value at0x1188 then calls actual Can_SaveLang(value+1), preserving ARM32 wrap through project -fwrapv.",
+    "GetLang executes real Can_GetLang; initial result is stored at0x1188. Unsigned result-1<=1 triggers actual CarSet2(0,result-1); all other results store0xff without sending.",
+    "CarSet2 preserves incoming byte values across the virtual slot0x34 callback, sends command0x84, then calls actual SaveLang(second byte) only if first byte is zero. ASM confirms r6/r5 capture and no re-read of mutated object language.",
+    "Timer state0x1180 selects eleven update flags and query selectors1f,24,26,50,51,52,53,25,54,55,28. If update absent it calls real Query, then increments retry word0x117c and reloads update flag after callback. Presence or unsigned retry>=4 advances state/reset retry; state10 returns to0. Other states are no-op."
+  ],
+  "build_dependencies": {
+    "toyota_ts_profile": [
+      "native_can",
+      "base_control",
+      "common_bridge",
+      "native_commands"
+    ],
+    "toyota_ts_getters": [
+      "jni_getters"
+    ]
+  },
+  "test_real_dependencies": [
+    "abi/base_control.cpp GetBtInfo",
+    "abi/common_bridge.cpp Can_GetLang and Can_SaveLang",
+    "abi/native_commands.cpp ToyotaTs Query",
+    "new SaveLang/GetLang/CarSet2 are linked together, without hook substitution",
+    "existing jni_getters.cpp ToyotaTsGetJsmsInfo and ToyotaTsGetDriveMode in integrated pipelines"
+  ],
+  "tests": [
+    {
+      "script": "tools/test_toyota_ts_profile_arm.py",
+      "report": "reports/arm-toyota-ts-profile-differential.json",
+      "expected_comparisons": 2433024,
+      "comparisons": 2433024,
+      "returncode": 0,
+      "strict_provenance_matches": true
+    },
+    {
+      "script": "tools/test_toyota_ts_getters_arm.py",
+      "report": "reports/arm-toyota-ts-getters-differential.json",
+      "expected_comparisons": 196608,
+      "comparisons": 196608,
+      "returncode": 0,
+      "strict_provenance_matches": true
+    },
+    {
+      "script": "tools/test_toyota_ts_profile_integrated_arm.py",
+      "report": "reports/arm-toyota-ts-profile-integrated-differential.json",
+      "expected_comparisons": 1179648,
+      "comparisons": 1179648,
+      "returncode": 0,
+      "strict_provenance_matches": true
+    }
+  ],
+  "test_design": {
+    "native": "73728 trials x11methods x3successive calls: every byte pair plus8192 bounded aliases, integer edges, timer states/retries and callbacks that mutate object/input/language/vtable. Complete8KiB state+256-byte input+ordered trace+language compared.",
+    "getters": "16384 trials x4getters x3calls, initialized16KiB state banks, presence/null cache, both selectors, ignored initialization result, bank mutations and cache swaps, complete state and callback trace.",
+    "pipelines": "65536 trials x6paths x3calls, 64initialized input bytes, actual new decoders followed by new or existing getters. Both record selectors; unchanged second AC record is deliberately compared too.",
+    "external_boundaries": "Persistence get/set, Android logging, BT bridge, direct-key callback and virtual output slots are inert deterministic recorders; no hardware or system persistence accessed.",
+    "provenance": "Source, recursively included headers, literal consumed manifests, harness script, test_provenance helper and original ELF recorded. No AST fixture imported."
+  },
+  "limitations": [
+    "Only valid initialized object and packet storage is exercised. No undersized packet, uncontrolled external pointer, stack disclosure or uninitialized output is reproduced.",
+    "Native arithmetic equivalence relies on ARM32 ABI, -fno-strict-aliasing and -fwrapv, matching existing project settings.",
+    "Four getter selectors are exhaustively branched, while larger scalar input space is sampled with boundary values; counts are comparisons, not a proof over every32-bit machine state.",
+    "Second AC record producer is existing DealAC and is not added to this lot; new AcAdt-to-getter pipeline checks that record remains preserved."
+  ],
+  "strict_arm_compile": {
+    "sources": [
+      "abi/toyota_ts_profile.cpp",
+      "abi/toyota_ts_getters.cpp"
+    ],
+    "flags": [
+      "--target=armv7a-linux-androideabi21",
+      "-mthumb",
+      "-std=c++17",
+      "-Wall",
+      "-Wextra",
+      "-Wpedantic",
+      "-Werror",
+      "-fno-strict-aliasing",
+      "-fwrapv"
+    ],
+    "result": "PASS"
+  },
+  "manifests": [
+    "reports/toyota-ts-profile.json",
+    "reports/toyota-ts-getters.json",
+    "reports/typed-toyota-ts-profile.json",
+    "reports/typed-toyota-ts-getters.json"
+  ],
+  "evidence_sha256": {
+    "evidence/toyota-ts-profile.asm": "e6a03c235e685ffea302171d6745e0a48c0d71b9d878f2fa6ca76c18783c3c11",
+    "evidence/toyota-ts-getters.asm": "d539e5722bc9303bb72fee05519da89f9d4d5d405980f6fc44479b129b4aab27"
+  },
+  "evidence_notes": [
+    "Typed Kuna batches used --isa thumb --jobs1 --assert-strict;15/15 bodies returned without error.",
+    "Targeted original disassembly explicitly used llvm-objdump --triple=thumbv7-linux-gnueabi, avoiding incorrect ARM decoding of Thumb bodies."
+  ],
+  "comparisons_total": 3809280
+}

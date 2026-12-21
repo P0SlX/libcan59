@@ -1,0 +1,111 @@
+{
+  "module": "Peugeot and PSA source Rzc native profiles and JNI command integration",
+  "sources": [
+    "abi/psa_source_profile.cpp",
+    "abi/psa_source_jni.cpp"
+  ],
+  "new_native_functions": 13,
+  "new_jni_functions": 3,
+  "class_inventory": [
+    {
+      "class": "CCanPeugeot",
+      "addresses": 15,
+      "symbols_including_aliases": 17
+    },
+    {
+      "class": "CCanPsaScrRzc",
+      "addresses": 23,
+      "symbols_including_aliases": 25
+    }
+  ],
+  "factory": [
+    {
+      "class": "CCanPeugeot",
+      "types": [
+        101
+      ],
+      "native_allocation_bytes": 3940,
+      "cache": "0x25af9c"
+    },
+    {
+      "class": "CCanPsaScrRzc",
+      "types": [
+        284
+      ],
+      "native_allocation_bytes": 4000,
+      "cache": "0x25b1c8"
+    }
+  ],
+  "factory_proof": [
+    "reports/factory.json",
+    "abi/startup.cpp"
+  ],
+  "evidence": [
+    "../reverse-engineering/evidence/typed-psa-source-profile/batch.json",
+    "../reverse-engineering/evidence/psa-source-profile.asm",
+    "../reverse-engineering/evidence/typed-psa-source-jni/batch.json",
+    "../reverse-engineering/evidence/psa-source-jni.asm"
+  ],
+  "layouts": {
+    "PeugeotKeyState": "Fifteen bytes at0xf2e: nine pressed bytes, activeKey at0xf37, five modeFlags at0xf38..0xf3c. Header asserts size and activeKey offset9.",
+    "PsaSourceTransmitStorage": "Sixteen-byte base storage at0xa1c: payload[7], length byte at0xa23, eight reserved bytes. Header asserts size16 and length offset7. Transmitted data uses first2 or first6 bytes; the length byte itself is not included."
+  },
+  "native_contracts": {
+    "Peugeot::KeyDispatch": "Unsigned byte selector. Map11->10005,12/56->10044,13/57->10043,14/42->10001,15/43->10002,16->10000,30->10003,31->10004 (all hex). Invoke HandleKeyDirect once for mapped keys; ignore all others. Return0 regardless of helper return.",
+    "Peugeot::SendSta": "Clear8 bytes at0xa1c. Write object+0xa1d into pointer word0x918. Payload byte0 bit5=pressed[8] low bit and bits4..0=modeFlags[0..4] low bits. Byte1 bits0..7=pressed[0..7] low bits. Command08, length2, object-backed payload. Return0. activeKey is not encoded.",
+    "Peugeot::KeyDown": "Unsigned keys0..8 only. Clear10 bytes at0xf2e, set activeKey=key+1 and pressed[key]=1; call actual SendSta. Preserve five mode flags. Unsupported keys leave state unchanged. Always return0.",
+    "Peugeot::KeyUp": "Return0 without changes when activeKey is zero. Otherwise clear10 bytes, call actual SendSta twice, return0. Do not clear again between sends; second send re-reads flags and vtable after first callback.",
+    "Peugeot::UsbCtrl_and_PsaScrRzc::UsbCtrl": "Clear16-byte transmit storage. Store payload[0]=10 hex, payload[1]=byte argument, length byte=2. Command09, transmit exactly2 bytes. Pointer word0x918 is not set by these methods. Return0.",
+    "UsbEnter_and_UsbExit": "Each class calls its actual UsbCtrl with byte1/0 respectively; no extra decompiler arguments. These wrappers are void.",
+    "PsaScrRzc::ArmCtrl": "Six distinct unsigned byte arguments copied in original order to payload[0..5], after clearing16-byte storage. Internal length byte=6. Command09 with exact length6; missing Kuna fourth transmit argument restored from r3. Return0.",
+    "PsaScrRzc::IsDataValid": "Signed page and column0..2 only. Inclusive limits: page0 {300,2000,6000}, pages1/2 {300,250,9999}. Negative values accepted; unsupported selectors return0.",
+    "PsaScrRzc::DealPage": "Unsigned byte index selects record0xf20+20*index. Flags then three BE16 words. Preserve interleaved packet reads and memory writes. Invoke actual IsDataValid for each word; invalid values become ffffffff. No automatic timer update in this method."
+  },
+  "jni_contracts": {
+    "new_exports": [
+      "PsaSrcRzcUsbEnter",
+      "PsaSrcRzcUsbExit",
+      "PsaSrcRzcArmCtrl"
+    ],
+    "cache": "Single shared cache0x25b1c8; absent cache returns without native effects. Native wrappers receive captured object pointer.",
+    "ArmCtrl_signature": "(IIIIII)V. Six independent signed jints are narrowed to low bytes. Original loads four distinct JNI stack values, places one in r3 and three on the native stack. Typed Kuna incorrectly conflated arg2 with arg3; manual reconstruction follows the original loads and stores.",
+    "all_command_pipelines": [
+      "Pg408SetKeyDown",
+      "Pg408SetKeyUp",
+      "Pg408SetUsbCtrl",
+      "PsaSrcRzcKeyCmd",
+      "PsaSrcRzcQuery",
+      "PsaSrcRzcUsbCtrl",
+      "PsaSrcRzcUsbEnter",
+      "PsaSrcRzcUsbExit",
+      "PsaSrcRzcArmCtrl"
+    ],
+    "existing_native_helpers": "Psa source KeyCmd transmits two local bytes on command08; Query transmits one byte on command8f. Their existing source bodies are executed in the new JNI fixture alongside the newly reconstructed helpers."
+  },
+  "validation": {
+    "native": {
+      "report": "reports/arm-psa-source-profile-differential.json",
+      "comparisons": 2875392,
+      "scope": "Thirteen Peugeot and PSA source Rzc native methods. All byte key/USB values; all 14-bit SendSta flag combinations with noncanonical high bits; KeyDown/KeyUp including real SendSta and two release sends; USB wrappers call real UsbCtrl. Six independent ArmCtrl bytes with stacked arguments; object-backed packet pointer, payload lengths 2/6, state pointer at0x918 and clear lengths8/16. Three repeated calls with callback flag/payload/vtable mutations. All 16-bit page fields on normal pages0/1/2, all byte page indices using16-KiB backing storage and bounded aliases, signed validity thresholds using actual IsDataValid. Exact returns, state/input bytes and ordered trace. HandleKeyDirect and virtual transmission are recording boundaries; no hardware."
+    },
+    "jni_commands": {
+      "report": "reports/arm-psa-source-jni-differential.json",
+      "comparisons": 1769472,
+      "scope": "All nine Peugeot/PSA source JNI command pipelines: Pg408SetKeyDown/KeyUp/UsbCtrl and six PsaSrcRzc methods. The three newly reconstructed entries are UsbEnter, UsbExit and six-jint ArmCtrl. Actual SendSta, UsbCtrl, ArmCtrl, KeyCmd, Query and wrapper bodies; six independent signed input words narrowed to bytes; object-backed versus local payloads, pointer update and state clear effects. Two8-KiB banks per selected cache, present/absent and callback cache swaps/disappearance, key flag/payload/vtable mutation and three repeated calls. Complete transmitted bytes, length, selected receiver and full memory effects match. Virtual transmission is a recorder; no hardware."
+    },
+    "page_to_jni": {
+      "report": "reports/arm-psa-source-profile-integrated-differential.json",
+      "comparisons": 49152,
+      "scope": "Actual PSA source Rzc DealPage and IsDataValid followed by shared PSAGetPage using original cache0x25b1c8. Three repeated page indices0/1/2, BE16 input fields, validity thresholds and out-of-range values, all five Java destination objects, conditional init results0/1/-1/2, field/array mutations and captured-block update clears. Factory type284/allocation4000 and startup cache checked statically. Present/absent source Rzc cache, two8-KiB banks, all higher-priority profile caches absent. Exact ordered JNI fields, complete arrays, input and state effects. JNI/libc recording boundaries, no VM or hardware."
+    },
+    "command_mapping": "reports/psa-source-command-map.json",
+    "page_mapping": "reports/psa-source-pipeline-map.json"
+  },
+  "limitations": [
+    "Finite tests do not prove universal equivalence.",
+    "Arbitrary page indices are tested with enlarged16-KiB backing storage; native allocations remain3940/4000 bytes as observed in the factory.",
+    "HandleKeyDirect and virtual transmission are recording boundaries in native tests. JNI command tests execute actual command/USB/key-state helper bodies through a recorded transmitter.",
+    "Packet-to-JNI tests use a recorded JNI handler and keep the three higher-priority PSA caches absent; cache priority itself is covered by the shared-reader tests.",
+    "No Android VM, CAN bus or hardware. Full exports for these two classes do not establish a complete replacement shared library."
+  ]
+}

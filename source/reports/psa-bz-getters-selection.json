@@ -1,0 +1,275 @@
+[
+  {
+    "index": "134",
+    "table_vma": "0x25364c",
+    "name": "PSAGetPage",
+    "signature": "(Lcom/lgb/canmodule/CanDataInfo$PeugPageInfo;Lcom/lgb/canmodule/CanDataInfo$PeugPageInfo;Lcom/lgb/canmodule/CanDataInfo$PeugPageInfo;Lcom/lgb/canmodule/CanDataInfo$PeugDataDW;Lcom/lgb/canmodule/CanDataInfo$PeugAutoTimer;)V",
+    "pointer": "0xd43dd",
+    "addr": "0xd43dc",
+    "thumb": "True",
+    "symbols": "PSAGetPage",
+    "dependencies": [
+      "_ZN11CJNIHandler11SetIntFieldEPKci",
+      "_ZN11CJNIHandler13InitDataClassEP7_JNIEnvP8_jobjectPKc",
+      "_ZN11CJNIHandler16SetIntArrayFieldEPKcPii"
+    ]
+  },
+  {
+    "index": "136",
+    "table_vma": "0x253664",
+    "name": "PSAGetFunc",
+    "signature": "(Lcom/lgb/canmodule/CanDataInfo$PeugFuncInfo;)V",
+    "pointer": "0xd46f9",
+    "addr": "0xd46f8",
+    "thumb": "True",
+    "symbols": "PSAGetFunc",
+    "dependencies": [
+      "_ZN11CJNIHandler11SetIntFieldEPKci",
+      "_ZN11CJNIHandler13InitDataClassEP7_JNIEnvP8_jobjectPKc",
+      "_ZN11CJNIHandler16SetIntArrayFieldEPKcPii"
+    ]
+  },
+  {
+    "index": "137",
+    "table_vma": "0x253670",
+    "name": "PSAGetCheck",
+    "signature": "(Lcom/lgb/canmodule/CanDataInfo$PeugCheckInfo;)V",
+    "pointer": "0xd479d",
+    "addr": "0xd479c",
+    "thumb": "True",
+    "symbols": "PSAGetCheck",
+    "dependencies": [
+      "_ZN11CJNIHandler11SetIntFieldEPKci",
+      "_ZN11CJNIHandler13InitDataClassEP7_JNIEnvP8_jobjectPKc",
+      "_ZN11CJNIHandler16SetIntArrayFieldEPKcPii"
+    ]
+  },
+  {
+    "index": "138",
+    "table_vma": "0x25367c",
+    "name": "PSAGetMemTab",
+    "signature": "(Lcom/lgb/canmodule/CanDataInfo$PeugMemTab;)V",
+    "pointer": "0xd4841",
+    "addr": "0xd4840",
+    "thumb": "True",
+    "symbols": "PSAGetMemTab",
+    "dependencies": [
+      "_ZN11CJNIHandler11SetIntFieldEPKci",
+      "_ZN11CJNIHandler13InitDataClassEP7_JNIEnvP8_jobjectPKc",
+      "_ZN11CJNIHandler16SetIntArrayFieldEPKcPii"
+    ]
+  },
+  {
+    "index": "139",
+    "table_vma": "0x253688",
+    "name": "PSAGetCruiseSpeed",
+    "signature": "(Lcom/lgb/canmodule/CanDataInfo$PeugMemTab;)V",
+    "pointer": "0xd48e9",
+    "addr": "0xd48e8",
+    "thumb": "True",
+    "symbols": "PSAGetCruiseSpeed",
+    "dependencies": [
+      "_ZN11CJNIHandler11SetIntFieldEPKci",
+      "_ZN11CJNIHandler13InitDataClassEP7_JNIEnvP8_jobjectPKc",
+      "_ZN11CJNIHandler16SetIntArrayFieldEPKcPii"
+    ]
+  },
+  {
+    "index": "140",
+    "table_vma": "0x253694",
+    "name": "PSAGetSpeedLimit",
+    "signature": "(Lcom/lgb/canmodule/CanDataInfo$PeugMemTab;)V",
+    "pointer": "0xd498d",
+    "addr": "0xd498c",
+    "thumb": "True",
+    "symbols": "PSAGetSpeedLimit",
+    "dependencies": [
+      "_ZN11CJNIHandler11SetIntFieldEPKci",
+      "_ZN11CJNIHandler13InitDataClassEP7_JNIEnvP8_jobjectPKc",
+      "_ZN11CJNIHandler16SetIntArrayFieldEPKcPii"
+    ]
+  },
+  {
+    "index": "141",
+    "table_vma": "0x2536a0",
+    "name": "PSAGetSetup",
+    "signature": "(Lcom/lgb/canmodule/CanDataInfo$PeugSet;)V",
+    "pointer": "0xd4a35",
+    "addr": "0xd4a34",
+    "thumb": "True",
+    "symbols": "PSAGetSetup",
+    "dependencies": [
+      "_ZN11CJNIHandler11SetIntFieldEPKci",
+      "_ZN11CJNIHandler13InitDataClassEP7_JNIEnvP8_jobjectPKc"
+    ]
+  },
+  {
+    "index": "142",
+    "table_vma": "0x2536ac",
+    "name": "PSAGetLogCfg",
+    "signature": "(Lcom/lgb/canmodule/CanDataInfo$PeugLogConfig;)V",
+    "pointer": "0xd4d69",
+    "addr": "0xd4d68",
+    "thumb": "True",
+    "symbols": "PSAGetLogCfg",
+    "dependencies": [
+      "_ZN11CJNIHandler11SetIntFieldEPKci",
+      "_ZN11CJNIHandler13InitDataClassEP7_JNIEnvP8_jobjectPKc"
+    ]
+  },
+  {
+    "index": "143",
+    "table_vma": "0x2536b8",
+    "name": "PSAGetAdt",
+    "signature": "(Lcom/lgb/canmodule/CanDataInfo$PeugAdt;)V",
+    "pointer": "0xd4de5",
+    "addr": "0xd4de4",
+    "thumb": "True",
+    "symbols": "PSAGetAdt",
+    "dependencies": [
+      "_ZN11CJNIHandler11SetIntFieldEPKci",
+      "_ZN11CJNIHandler13InitDataClassEP7_JNIEnvP8_jobjectPKc"
+    ]
+  },
+  {
+    "index": "144",
+    "table_vma": "0x2536c4",
+    "name": "PSAGetRadarVoice",
+    "signature": "(Lcom/lgb/canmodule/CanDataInfo$PeugRadarVoice;)V",
+    "pointer": "0xd4f65",
+    "addr": "0xd4f64",
+    "thumb": "True",
+    "symbols": "PSAGetRadarVoice",
+    "dependencies": [
+      "_ZN11CJNIHandler11SetIntFieldEPKci",
+      "_ZN11CJNIHandler13InitDataClassEP7_JNIEnvP8_jobjectPKc"
+    ]
+  },
+  {
+    "index": "145",
+    "table_vma": "0x2536d0",
+    "name": "PSAGetAmpInfo",
+    "signature": "(Lcom/lgb/canmodule/CanDataInfo$PeugAmpInfo;)V",
+    "pointer": "0xd4fcd",
+    "addr": "0xd4fcc",
+    "thumb": "True",
+    "symbols": "PSAGetAmpInfo",
+    "dependencies": [
+      "_ZN11CJNIHandler11SetIntFieldEPKci",
+      "_ZN11CJNIHandler13InitDataClassEP7_JNIEnvP8_jobjectPKc"
+    ]
+  },
+  {
+    "index": "146",
+    "table_vma": "0x2536dc",
+    "name": "PSAGetEcoMode",
+    "signature": "(Lcom/lgb/canmodule/CanDataInfo$PeugEcoMode;)V",
+    "pointer": "0xd50bd",
+    "addr": "0xd50bc",
+    "thumb": "True",
+    "symbols": "PSAGetEcoMode",
+    "dependencies": [
+      "_ZN11CJNIHandler11SetIntFieldEPKci",
+      "_ZN11CJNIHandler13InitDataClassEP7_JNIEnvP8_jobjectPKc"
+    ]
+  },
+  {
+    "index": "249",
+    "table_vma": "0x253bb0",
+    "name": "BZGetPage",
+    "signature": "(Lcom/lgb/canmodule/CanDataInfo$PeugPageInfo;Lcom/lgb/canmodule/CanDataInfo$PeugPageInfo;Lcom/lgb/canmodule/CanDataInfo$PeugPageInfo;Lcom/lgb/canmodule/CanDataInfo$PeugDataDW;Lcom/lgb/canmodule/CanDataInfo$PeugAutoTimer;)V",
+    "pointer": "0xda581",
+    "addr": "0xda580",
+    "thumb": "True",
+    "symbols": "BZGetPage",
+    "dependencies": [
+      "_ZN11CJNIHandler11SetIntFieldEPKci",
+      "_ZN11CJNIHandler13InitDataClassEP7_JNIEnvP8_jobjectPKc",
+      "_ZN11CJNIHandler16SetIntArrayFieldEPKcPii"
+    ]
+  },
+  {
+    "index": "250",
+    "table_vma": "0x253bbc",
+    "name": "BZGetLogInfo",
+    "signature": "(ILcom/lgb/canmodule/CanDataInfo$PSALogInfo;)V",
+    "pointer": "0xda731",
+    "addr": "0xda730",
+    "thumb": "True",
+    "symbols": "BZGetLogInfo",
+    "dependencies": [
+      "_ZN11CJNIHandler11SetIntFieldEPKci",
+      "_ZN11CJNIHandler13InitDataClassEP7_JNIEnvP8_jobjectPKc"
+    ]
+  },
+  {
+    "index": "251",
+    "table_vma": "0x253bc8",
+    "name": "BZGetLogData",
+    "signature": "(IILcom/lgb/canmodule/CanDataInfo$PSALogUnit;)I",
+    "pointer": "0xda809",
+    "addr": "0xda808",
+    "thumb": "True",
+    "symbols": "BZGetLogData",
+    "dependencies": [
+      "_ZN11CJNIHandler11SetIntFieldEPKci",
+      "_ZN11CJNIHandler13InitDataClassEP7_JNIEnvP8_jobjectPKc",
+      "_ZN11CJNIHandler17SetByteArrayFieldEPKciS1_i",
+      "strlen"
+    ]
+  },
+  {
+    "index": "252",
+    "table_vma": "0x253bd4",
+    "name": "BZGetSetup",
+    "signature": "(Lcom/lgb/canmodule/CanDataInfo$PeugSet;)V",
+    "pointer": "0xda8c5",
+    "addr": "0xda8c4",
+    "thumb": "True",
+    "symbols": "BZGetSetup",
+    "dependencies": [
+      "_ZN11CJNIHandler11SetIntFieldEPKci",
+      "_ZN11CJNIHandler13InitDataClassEP7_JNIEnvP8_jobjectPKc"
+    ]
+  },
+  {
+    "index": "253",
+    "table_vma": "0x253be0",
+    "name": "BZGetLogCfg",
+    "signature": "(Lcom/lgb/canmodule/CanDataInfo$PeugLogConfig;)V",
+    "pointer": "0xdaa4d",
+    "addr": "0xdaa4c",
+    "thumb": "True",
+    "symbols": "BZGetLogCfg",
+    "dependencies": [
+      "_ZN11CJNIHandler11SetIntFieldEPKci",
+      "_ZN11CJNIHandler13InitDataClassEP7_JNIEnvP8_jobjectPKc"
+    ]
+  },
+  {
+    "index": "254",
+    "table_vma": "0x253bec",
+    "name": "BZGetAdt",
+    "signature": "(Lcom/lgb/canmodule/CanDataInfo$PeugAdt;)V",
+    "pointer": "0xdaab1",
+    "addr": "0xdaab0",
+    "thumb": "True",
+    "symbols": "BZGetAdt",
+    "dependencies": []
+  },
+  {
+    "index": "261",
+    "table_vma": "0x253c40",
+    "name": "BZGetMemTab",
+    "signature": "(Lcom/lgb/canmodule/CanDataInfo$C4LMemTab;)V",
+    "pointer": "0xdab39",
+    "addr": "0xdab38",
+    "thumb": "True",
+    "symbols": "BZGetMemTab",
+    "dependencies": [
+      "_ZN11CJNIHandler11SetIntFieldEPKci",
+      "_ZN11CJNIHandler13InitDataClassEP7_JNIEnvP8_jobjectPKc",
+      "_ZN11CJNIHandler16SetIntArrayFieldEPKcPii"
+    ]
+  }
+]

@@ -1,0 +1,1747 @@
+{
+  "functions": 65,
+  "families": {
+    "AvmTouch": 8,
+    "SetRtCamCallBack": 11,
+    "CallRCamer": 19,
+    "TouchCmd": 27
+  },
+  "callback_abi": {
+    "return": "int",
+    "arguments": [
+      "unsigned long"
+    ],
+    "pointer_size_arm32": 4,
+    "source_alias": "CameraCallback"
+  },
+  "packet_storage": "Contiguous stack-relative scratch, aligned to eight bytes. Packet24 preserves three-byte fragments without introducing a misaligned 32-bit access. Larger explicit C renderer storage is retained when JSON describes only byte fragments.",
+  "callback_pairs": [
+    {
+      "setter": "0x121ef2",
+      "caller": "0x121f1a"
+    },
+    {
+      "setter": "0x12e674",
+      "caller": null
+    },
+    {
+      "setter": "0x14d1ae",
+      "caller": "0x14d1b6"
+    },
+    {
+      "setter": "0x164952",
+      "caller": "0x16495a"
+    },
+    {
+      "setter": "0x17c5aa",
+      "caller": "0x17c5b2"
+    },
+    {
+      "setter": "0x187a94",
+      "caller": "0x187a9c"
+    },
+    {
+      "setter": "0x191028",
+      "caller": "0x191030"
+    },
+    {
+      "setter": "0x1a981c",
+      "caller": "0x1a9824"
+    },
+    {
+      "setter": "0x1b2be6",
+      "caller": "0x1b2bee"
+    },
+    {
+      "setter": "0x1ba0ac",
+      "caller": "0x1ba0c6"
+    },
+    {
+      "setter": "0x1e0230",
+      "caller": "0x1e0238"
+    }
+  ],
+  "methods": [
+    {
+      "addr": "0x12052a",
+      "name": "CCanToyota::AvmTouch",
+      "source_types": [
+        "void*",
+        "int",
+        "int",
+        "int"
+      ],
+      "callback_offset": null,
+      "instructions": [
+        "  12052a: b513         \tpush\t{r0, r1, r4, lr}",
+        "  12052c: 120c         \tasrs\tr4, r1, #0x8",
+        "  12052e: f88d 3004    \tstrb.w\tr3, [sp, #0x4]",
+        "  120532: 6803         \tldr\tr3, [r0]",
+        "  120534: f88d 4000    \tstrb.w\tr4, [sp]",
+        "  120538: f88d 1001    \tstrb.w\tr1, [sp, #0x1]",
+        "  12053c: 1211         \tasrs\tr1, r2, #0x8",
+        "  12053e: f88d 2003    \tstrb.w\tr2, [sp, #0x3]",
+        "  120542: 466a         \tmov\tr2, sp",
+        "  120544: f88d 1002    \tstrb.w\tr1, [sp, #0x2]",
+        "  120548: 2185         \tmovs\tr1, #0x85",
+        "  12054a: 6adc         \tldr\tr4, [r3, #0x2c]",
+        "  12054c: 2305         \tmovs\tr3, #0x5",
+        "  12054e: 47a0         \tblx\tr4",
+        "  120550: bd1c         \tpop\t{r2, r3, r4, pc}"
+      ],
+      "stack_repairs": [
+        "Preserve contiguous packet scratch using typed stack offsets and 8-byte alignment; transmit only the original explicit length."
+      ]
+    },
+    {
+      "addr": "0x121ef2",
+      "name": "CCanHondaDA::SetRtCamCallBack",
+      "source_types": [
+        "void*",
+        "CameraCallback"
+      ],
+      "callback_offset": 4824,
+      "instructions": [
+        "  121ef2: f500 5096    \tadd.w\tr0, r0, #0x12c0",
+        "  121ef6: 6181         \tstr\tr1, [r0, #0x18]",
+        "  121ef8: 4770         \tbx\tlr"
+      ],
+      "stack_repairs": []
+    },
+    {
+      "addr": "0x121f1a",
+      "name": "CCanHondaDA::CallRCamer",
+      "source_types": [
+        "void*",
+        "int"
+      ],
+      "callback_offset": 4824,
+      "instructions": [
+        "  121f1a: f500 5096    \tadd.w\tr0, r0, #0x12c0",
+        "  121f1e: b508         \tpush\t{r3, lr}",
+        "  121f20: 6983         \tldr\tr3, [r0, #0x18]",
+        "  121f22: b10b         \tcbz\tr3, 0x121f28 <_ZN11CCanHondaDA10CallRCamerEi+0xe> @ imm = #0x2",
+        "  121f24: 4608         \tmov\tr0, r1",
+        "  121f26: 4798         \tblx\tr3",
+        "  121f28: bd08         \tpop\t{r3, pc}"
+      ],
+      "stack_repairs": []
+    },
+    {
+      "addr": "0x1221d6",
+      "name": "CCanHondaDA::AvmTouch",
+      "source_types": [
+        "void*",
+        "unsigned char",
+        "int",
+        "int"
+      ],
+      "callback_offset": null,
+      "instructions": [
+        "  1221d6: b513         \tpush\t{r0, r1, r4, lr}",
+        "  1221d8: f88d 1000    \tstrb.w\tr1, [sp]",
+        "  1221dc: 1211         \tasrs\tr1, r2, #0x8",
+        "  1221de: f88d 2002    \tstrb.w\tr2, [sp, #0x2]",
+        "  1221e2: 121a         \tasrs\tr2, r3, #0x8",
+        "  1221e4: f88d 3004    \tstrb.w\tr3, [sp, #0x4]",
+        "  1221e8: 2300         \tmovs\tr3, #0x0",
+        "  1221ea: f88d 3005    \tstrb.w\tr3, [sp, #0x5]",
+        "  1221ee: 6803         \tldr\tr3, [r0]",
+        "  1221f0: f88d 1001    \tstrb.w\tr1, [sp, #0x1]",
+        "  1221f4: 2198         \tmovs\tr1, #0x98",
+        "  1221f6: f88d 2003    \tstrb.w\tr2, [sp, #0x3]",
+        "  1221fa: 466a         \tmov\tr2, sp",
+        "  1221fc: 6adc         \tldr\tr4, [r3, #0x2c]",
+        "  1221fe: 2306         \tmovs\tr3, #0x6",
+        "  122200: 47a0         \tblx\tr4",
+        "  122202: bd1c         \tpop\t{r2, r3, r4, pc}"
+      ],
+      "stack_repairs": [
+        "Preserve contiguous packet scratch using typed stack offsets and 8-byte alignment; transmit only the original explicit length."
+      ]
+    },
+    {
+      "addr": "0x12e674",
+      "name": "CCanCrosstour14::SetRtCamCallBack",
+      "source_types": [
+        "void*",
+        "CameraCallback"
+      ],
+      "callback_offset": 4400,
+      "instructions": [
+        "  12e674: f500 5088    \tadd.w\tr0, r0, #0x1100",
+        "  12e678: 6301         \tstr\tr1, [r0, #0x30]",
+        "  12e67a: 4770         \tbx\tlr"
+      ],
+      "stack_repairs": []
+    },
+    {
+      "addr": "0x14d1ae",
+      "name": "CCanCcH2::SetRtCamCallBack",
+      "source_types": [
+        "void*",
+        "CameraCallback"
+      ],
+      "callback_offset": 4096,
+      "instructions": [
+        "  14d1ae: f500 5080    \tadd.w\tr0, r0, #0x1000",
+        "  14d1b2: 6001         \tstr\tr1, [r0]",
+        "  14d1b4: 4770         \tbx\tlr"
+      ],
+      "stack_repairs": []
+    },
+    {
+      "addr": "0x14d1b6",
+      "name": "CCanCcH2::CallRCamer",
+      "source_types": [
+        "void*",
+        "int"
+      ],
+      "callback_offset": 4096,
+      "instructions": [
+        "  14d1b6: f500 5080    \tadd.w\tr0, r0, #0x1000",
+        "  14d1ba: b508         \tpush\t{r3, lr}",
+        "  14d1bc: 6803         \tldr\tr3, [r0]",
+        "  14d1be: b10b         \tcbz\tr3, 0x14d1c4 <_ZN8CCanCcH210CallRCamerEi+0xe> @ imm = #0x2",
+        "  14d1c0: 4608         \tmov\tr0, r1",
+        "  14d1c2: 4798         \tblx\tr3",
+        "  14d1c4: bd08         \tpop\t{r3, pc}"
+      ],
+      "stack_repairs": []
+    },
+    {
+      "addr": "0x15551a",
+      "name": "CCanBaicEC180::TouchCmd",
+      "source_types": [
+        "void*",
+        "unsigned char",
+        "int",
+        "int"
+      ],
+      "callback_offset": null,
+      "instructions": [
+        "  15551a: b513         \tpush\t{r0, r1, r4, lr}",
+        "  15551c: f88d 1000    \tstrb.w\tr1, [sp]",
+        "  155520: 1211         \tasrs\tr1, r2, #0x8",
+        "  155522: f88d 2002    \tstrb.w\tr2, [sp, #0x2]",
+        "  155526: 121a         \tasrs\tr2, r3, #0x8",
+        "  155528: f88d 3004    \tstrb.w\tr3, [sp, #0x4]",
+        "  15552c: 6803         \tldr\tr3, [r0]",
+        "  15552e: f88d 1001    \tstrb.w\tr1, [sp, #0x1]",
+        "  155532: 2198         \tmovs\tr1, #0x98",
+        "  155534: f88d 2003    \tstrb.w\tr2, [sp, #0x3]",
+        "  155538: 466a         \tmov\tr2, sp",
+        "  15553a: 6adc         \tldr\tr4, [r3, #0x2c]",
+        "  15553c: 2305         \tmovs\tr3, #0x5",
+        "  15553e: 47a0         \tblx\tr4",
+        "  155540: bd1c         \tpop\t{r2, r3, r4, pc}"
+      ],
+      "stack_repairs": [
+        "Preserve contiguous packet scratch using typed stack offsets and 8-byte alignment; transmit only the original explicit length."
+      ]
+    },
+    {
+      "addr": "0x15a104",
+      "name": "CCanJACRefineWc::AvmTouch",
+      "source_types": [
+        "void*",
+        "unsigned char",
+        "int",
+        "int",
+        "unsigned char"
+      ],
+      "callback_offset": null,
+      "instructions": [
+        "  15a104: b513         \tpush\t{r0, r1, r4, lr}",
+        "  15a106: f88d 1000    \tstrb.w\tr1, [sp]",
+        "  15a10a: 1211         \tasrs\tr1, r2, #0x8",
+        "  15a10c: f88d 2002    \tstrb.w\tr2, [sp, #0x2]",
+        "  15a110: 121a         \tasrs\tr2, r3, #0x8",
+        "  15a112: f88d 3004    \tstrb.w\tr3, [sp, #0x4]",
+        "  15a116: f89d 3010    \tldrb.w\tr3, [sp, #0x10]",
+        "  15a11a: f88d 1001    \tstrb.w\tr1, [sp, #0x1]",
+        "  15a11e: 212c         \tmovs\tr1, #0x2c",
+        "  15a120: f88d 2003    \tstrb.w\tr2, [sp, #0x3]",
+        "  15a124: 466a         \tmov\tr2, sp",
+        "  15a126: f88d 3005    \tstrb.w\tr3, [sp, #0x5]",
+        "  15a12a: 6803         \tldr\tr3, [r0]",
+        "  15a12c: 6adc         \tldr\tr4, [r3, #0x2c]",
+        "  15a12e: 2306         \tmovs\tr3, #0x6",
+        "  15a130: 47a0         \tblx\tr4",
+        "  15a132: bd1c         \tpop\t{r2, r3, r4, pc}"
+      ],
+      "stack_repairs": [
+        "Preserve contiguous packet scratch using typed stack offsets and 8-byte alignment; transmit only the original explicit length."
+      ]
+    },
+    {
+      "addr": "0x164952",
+      "name": "CCanToyotaRzc::SetRtCamCallBack",
+      "source_types": [
+        "void*",
+        "CameraCallback"
+      ],
+      "callback_offset": 5200,
+      "instructions": [
+        "  164952: f500 50a2    \tadd.w\tr0, r0, #0x1440",
+        "  164956: 6101         \tstr\tr1, [r0, #0x10]",
+        "  164958: 4770         \tbx\tlr"
+      ],
+      "stack_repairs": []
+    },
+    {
+      "addr": "0x16495a",
+      "name": "CCanToyotaRzc::CallRCamer",
+      "source_types": [
+        "void*",
+        "int"
+      ],
+      "callback_offset": 5200,
+      "instructions": [
+        "  16495a: f500 50a2    \tadd.w\tr0, r0, #0x1440",
+        "  16495e: b508         \tpush\t{r3, lr}",
+        "  164960: 6903         \tldr\tr3, [r0, #0x10]",
+        "  164962: b10b         \tcbz\tr3, 0x164968 <_ZN13CCanToyotaRzc10CallRCamerEi+0xe> @ imm = #0x2",
+        "  164964: 4608         \tmov\tr0, r1",
+        "  164966: 4798         \tblx\tr3",
+        "  164968: bd08         \tpop\t{r3, pc}",
+        "  16496a: 0000         \tmovs\tr0, r0"
+      ],
+      "stack_repairs": []
+    },
+    {
+      "addr": "0x165caa",
+      "name": "CCanToyotaRzc::TouchCmd",
+      "source_types": [
+        "void*",
+        "unsigned char",
+        "int",
+        "int"
+      ],
+      "callback_offset": null,
+      "instructions": [
+        "  165caa: b513         \tpush\t{r0, r1, r4, lr}",
+        "  165cac: 2400         \tmovs\tr4, #0x0",
+        "  165cae: f88d 1000    \tstrb.w\tr1, [sp]",
+        "  165cb2: 1211         \tasrs\tr1, r2, #0x8",
+        "  165cb4: f8ad 4004    \tstrh.w\tr4, [sp, #0x4]",
+        "  165cb8: f88d 2002    \tstrb.w\tr2, [sp, #0x2]",
+        "  165cbc: 121a         \tasrs\tr2, r3, #0x8",
+        "  165cbe: f88d 3004    \tstrb.w\tr3, [sp, #0x4]",
+        "  165cc2: 6803         \tldr\tr3, [r0]",
+        "  165cc4: f88d 1001    \tstrb.w\tr1, [sp, #0x1]",
+        "  165cc8: 2198         \tmovs\tr1, #0x98",
+        "  165cca: f88d 2003    \tstrb.w\tr2, [sp, #0x3]",
+        "  165cce: 466a         \tmov\tr2, sp",
+        "  165cd0: 6adc         \tldr\tr4, [r3, #0x2c]",
+        "  165cd2: 2306         \tmovs\tr3, #0x6",
+        "  165cd4: 47a0         \tblx\tr4",
+        "  165cd6: bd1c         \tpop\t{r2, r3, r4, pc}"
+      ],
+      "stack_repairs": [
+        "Preserve contiguous packet scratch using typed stack offsets and 8-byte alignment; transmit only the original explicit length."
+      ]
+    },
+    {
+      "addr": "0x16c1aa",
+      "name": "CCanBC_ZMYT::TouchCmd",
+      "source_types": [
+        "void*",
+        "unsigned char",
+        "int",
+        "int"
+      ],
+      "callback_offset": null,
+      "instructions": [
+        "  16c1aa: b513         \tpush\t{r0, r1, r4, lr}",
+        "  16c1ac: f88d 1000    \tstrb.w\tr1, [sp]",
+        "  16c1b0: 1211         \tasrs\tr1, r2, #0x8",
+        "  16c1b2: f88d 2002    \tstrb.w\tr2, [sp, #0x2]",
+        "  16c1b6: 121a         \tasrs\tr2, r3, #0x8",
+        "  16c1b8: f88d 3004    \tstrb.w\tr3, [sp, #0x4]",
+        "  16c1bc: 6803         \tldr\tr3, [r0]",
+        "  16c1be: f88d 1001    \tstrb.w\tr1, [sp, #0x1]",
+        "  16c1c2: 21b8         \tmovs\tr1, #0xb8",
+        "  16c1c4: f88d 2003    \tstrb.w\tr2, [sp, #0x3]",
+        "  16c1c8: 466a         \tmov\tr2, sp",
+        "  16c1ca: 6adc         \tldr\tr4, [r3, #0x2c]",
+        "  16c1cc: 2305         \tmovs\tr3, #0x5",
+        "  16c1ce: 47a0         \tblx\tr4",
+        "  16c1d0: bd1c         \tpop\t{r2, r3, r4, pc}"
+      ],
+      "stack_repairs": [
+        "Preserve contiguous packet scratch using typed stack offsets and 8-byte alignment; transmit only the original explicit length."
+      ]
+    },
+    {
+      "addr": "0x171058",
+      "name": "CCanToyotaWc::TouchCmd",
+      "source_types": [
+        "void*",
+        "unsigned char",
+        "int",
+        "int"
+      ],
+      "callback_offset": null,
+      "instructions": [
+        "  171058: b513         \tpush\t{r0, r1, r4, lr}",
+        "  17105a: 2400         \tmovs\tr4, #0x0",
+        "  17105c: f88d 1000    \tstrb.w\tr1, [sp]",
+        "  171060: 1211         \tasrs\tr1, r2, #0x8",
+        "  171062: f8ad 4004    \tstrh.w\tr4, [sp, #0x4]",
+        "  171066: f88d 2002    \tstrb.w\tr2, [sp, #0x2]",
+        "  17106a: 121a         \tasrs\tr2, r3, #0x8",
+        "  17106c: f88d 3004    \tstrb.w\tr3, [sp, #0x4]",
+        "  171070: 6803         \tldr\tr3, [r0]",
+        "  171072: f88d 1001    \tstrb.w\tr1, [sp, #0x1]",
+        "  171076: 212c         \tmovs\tr1, #0x2c",
+        "  171078: f88d 2003    \tstrb.w\tr2, [sp, #0x3]",
+        "  17107c: 466a         \tmov\tr2, sp",
+        "  17107e: 6adc         \tldr\tr4, [r3, #0x2c]",
+        "  171080: 2306         \tmovs\tr3, #0x6",
+        "  171082: 47a0         \tblx\tr4",
+        "  171084: bd1c         \tpop\t{r2, r3, r4, pc}"
+      ],
+      "stack_repairs": [
+        "Preserve contiguous packet scratch using typed stack offsets and 8-byte alignment; transmit only the original explicit length."
+      ]
+    },
+    {
+      "addr": "0x177cd6",
+      "name": "CCanNissanWc::AvmTouch",
+      "source_types": [
+        "void*",
+        "unsigned char",
+        "int",
+        "int"
+      ],
+      "callback_offset": null,
+      "instructions": [
+        "  177cd6: b513         \tpush\t{r0, r1, r4, lr}",
+        "  177cd8: f88d 1000    \tstrb.w\tr1, [sp]",
+        "  177cdc: 1211         \tasrs\tr1, r2, #0x8",
+        "  177cde: f88d 2002    \tstrb.w\tr2, [sp, #0x2]",
+        "  177ce2: 121a         \tasrs\tr2, r3, #0x8",
+        "  177ce4: f88d 3004    \tstrb.w\tr3, [sp, #0x4]",
+        "  177ce8: 2300         \tmovs\tr3, #0x0",
+        "  177cea: f88d 3005    \tstrb.w\tr3, [sp, #0x5]",
+        "  177cee: 6803         \tldr\tr3, [r0]",
+        "  177cf0: f88d 1001    \tstrb.w\tr1, [sp, #0x1]",
+        "  177cf4: 212c         \tmovs\tr1, #0x2c",
+        "  177cf6: f88d 2003    \tstrb.w\tr2, [sp, #0x3]",
+        "  177cfa: 466a         \tmov\tr2, sp",
+        "  177cfc: 6adc         \tldr\tr4, [r3, #0x2c]",
+        "  177cfe: 2306         \tmovs\tr3, #0x6",
+        "  177d00: 47a0         \tblx\tr4",
+        "  177d02: bd1c         \tpop\t{r2, r3, r4, pc}"
+      ],
+      "stack_repairs": [
+        "Preserve contiguous packet scratch using typed stack offsets and 8-byte alignment; transmit only the original explicit length."
+      ]
+    },
+    {
+      "addr": "0x17a3f6",
+      "name": "CCanAudi_ZMYT::TouchCmd",
+      "source_types": [
+        "void*",
+        "unsigned char",
+        "unsigned char",
+        "int",
+        "int"
+      ],
+      "callback_offset": null,
+      "instructions": [
+        "  17a3f6: b513         \tpush\t{r0, r1, r4, lr}",
+        "  17a3f8: 9c04         \tldr\tr4, [sp, #0x10]",
+        "  17a3fa: f88d 2001    \tstrb.w\tr2, [sp, #0x1]",
+        "  17a3fe: 121a         \tasrs\tr2, r3, #0x8",
+        "  17a400: f88d 3003    \tstrb.w\tr3, [sp, #0x3]",
+        "  17a404: 1223         \tasrs\tr3, r4, #0x8",
+        "  17a406: f88d 3004    \tstrb.w\tr3, [sp, #0x4]",
+        "  17a40a: 6803         \tldr\tr3, [r0]",
+        "  17a40c: f88d 1000    \tstrb.w\tr1, [sp]",
+        "  17a410: 21a0         \tmovs\tr1, #0xa0",
+        "  17a412: f88d 2002    \tstrb.w\tr2, [sp, #0x2]",
+        "  17a416: 466a         \tmov\tr2, sp",
+        "  17a418: f88d 4005    \tstrb.w\tr4, [sp, #0x5]",
+        "  17a41c: 6adc         \tldr\tr4, [r3, #0x2c]",
+        "  17a41e: 2306         \tmovs\tr3, #0x6",
+        "  17a420: 47a0         \tblx\tr4",
+        "  17a422: bd1c         \tpop\t{r2, r3, r4, pc}"
+      ],
+      "stack_repairs": [
+        "Preserve contiguous packet scratch using typed stack offsets and 8-byte alignment; transmit only the original explicit length."
+      ]
+    },
+    {
+      "addr": "0x17b298",
+      "name": "CCanHyundaiWc::AvmTouch",
+      "source_types": [
+        "void*",
+        "unsigned char",
+        "int",
+        "int"
+      ],
+      "callback_offset": null,
+      "instructions": [
+        "  17b298: b513         \tpush\t{r0, r1, r4, lr}",
+        "  17b29a: f88d 1000    \tstrb.w\tr1, [sp]",
+        "  17b29e: 1211         \tasrs\tr1, r2, #0x8",
+        "  17b2a0: f88d 2002    \tstrb.w\tr2, [sp, #0x2]",
+        "  17b2a4: 121a         \tasrs\tr2, r3, #0x8",
+        "  17b2a6: f88d 3004    \tstrb.w\tr3, [sp, #0x4]",
+        "  17b2aa: 2300         \tmovs\tr3, #0x0",
+        "  17b2ac: f88d 3005    \tstrb.w\tr3, [sp, #0x5]",
+        "  17b2b0: 6803         \tldr\tr3, [r0]",
+        "  17b2b2: f88d 1001    \tstrb.w\tr1, [sp, #0x1]",
+        "  17b2b6: 212c         \tmovs\tr1, #0x2c",
+        "  17b2b8: f88d 2003    \tstrb.w\tr2, [sp, #0x3]",
+        "  17b2bc: 466a         \tmov\tr2, sp",
+        "  17b2be: 6adc         \tldr\tr4, [r3, #0x2c]",
+        "  17b2c0: 2306         \tmovs\tr3, #0x6",
+        "  17b2c2: 47a0         \tblx\tr4",
+        "  17b2c4: bd1c         \tpop\t{r2, r3, r4, pc}"
+      ],
+      "stack_repairs": [
+        "Preserve contiguous packet scratch using typed stack offsets and 8-byte alignment; transmit only the original explicit length."
+      ]
+    },
+    {
+      "addr": "0x17b868",
+      "name": "CCanCCWc::CallRCamer",
+      "source_types": [
+        "void*",
+        "int"
+      ],
+      "callback_offset": 3992,
+      "instructions": [
+        "  17b868: b508         \tpush\t{r3, lr}",
+        "  17b86a: f8d0 3f98    \tldr.w\tr3, [r0, #0xf98]",
+        "  17b86e: b10b         \tcbz\tr3, 0x17b874 <_ZN8CCanCCWc10CallRCamerEi+0xc> @ imm = #0x2",
+        "  17b870: 4608         \tmov\tr0, r1",
+        "  17b872: 4798         \tblx\tr3",
+        "  17b874: bd08         \tpop\t{r3, pc}"
+      ],
+      "stack_repairs": []
+    },
+    {
+      "addr": "0x17c5aa",
+      "name": "CCanHondaWc::SetRtCamCallBack",
+      "source_types": [
+        "void*",
+        "CameraCallback"
+      ],
+      "callback_offset": 5220,
+      "instructions": [
+        "  17c5aa: f500 50a2    \tadd.w\tr0, r0, #0x1440",
+        "  17c5ae: 6241         \tstr\tr1, [r0, #0x24]",
+        "  17c5b0: 4770         \tbx\tlr"
+      ],
+      "stack_repairs": []
+    },
+    {
+      "addr": "0x17c5b2",
+      "name": "CCanHondaWc::CallRCamer",
+      "source_types": [
+        "void*",
+        "int"
+      ],
+      "callback_offset": 5220,
+      "instructions": [
+        "  17c5b2: f500 50a2    \tadd.w\tr0, r0, #0x1440",
+        "  17c5b6: b508         \tpush\t{r3, lr}",
+        "  17c5b8: 6a43         \tldr\tr3, [r0, #0x24]",
+        "  17c5ba: b10b         \tcbz\tr3, 0x17c5c0 <_ZN11CCanHondaWc10CallRCamerEi+0xe> @ imm = #0x2",
+        "  17c5bc: 4608         \tmov\tr0, r1",
+        "  17c5be: 4798         \tblx\tr3",
+        "  17c5c0: bd08         \tpop\t{r3, pc}"
+      ],
+      "stack_repairs": []
+    },
+    {
+      "addr": "0x17d832",
+      "name": "CCanHondaWc::TouchCmd",
+      "source_types": [
+        "void*",
+        "unsigned char",
+        "int",
+        "int"
+      ],
+      "callback_offset": null,
+      "instructions": [
+        "  17d832: b513         \tpush\t{r0, r1, r4, lr}",
+        "  17d834: 2400         \tmovs\tr4, #0x0",
+        "  17d836: f88d 1000    \tstrb.w\tr1, [sp]",
+        "  17d83a: 1211         \tasrs\tr1, r2, #0x8",
+        "  17d83c: f8ad 4004    \tstrh.w\tr4, [sp, #0x4]",
+        "  17d840: f88d 2002    \tstrb.w\tr2, [sp, #0x2]",
+        "  17d844: 121a         \tasrs\tr2, r3, #0x8",
+        "  17d846: f88d 3004    \tstrb.w\tr3, [sp, #0x4]",
+        "  17d84a: 6803         \tldr\tr3, [r0]",
+        "  17d84c: f88d 1001    \tstrb.w\tr1, [sp, #0x1]",
+        "  17d850: 212c         \tmovs\tr1, #0x2c",
+        "  17d852: f88d 2003    \tstrb.w\tr2, [sp, #0x3]",
+        "  17d856: 466a         \tmov\tr2, sp",
+        "  17d858: 6adc         \tldr\tr4, [r3, #0x2c]",
+        "  17d85a: 2306         \tmovs\tr3, #0x6",
+        "  17d85c: 47a0         \tblx\tr4",
+        "  17d85e: bd1c         \tpop\t{r2, r3, r4, pc}"
+      ],
+      "stack_repairs": [
+        "Preserve contiguous packet scratch using typed stack offsets and 8-byte alignment; transmit only the original explicit length."
+      ]
+    },
+    {
+      "addr": "0x180614",
+      "name": "CCanChanACs75Wc::CallRCamer",
+      "source_types": [
+        "void*",
+        "int"
+      ],
+      "callback_offset": 3996,
+      "instructions": [
+        "  180614: b508         \tpush\t{r3, lr}",
+        "  180616: f8d0 3f9c    \tldr.w\tr3, [r0, #0xf9c]",
+        "  18061a: b10b         \tcbz\tr3, 0x180620 <_ZN15CCanChanACs75Wc10CallRCamerEi+0xc> @ imm = #0x2",
+        "  18061c: 4608         \tmov\tr0, r1",
+        "  18061e: 4798         \tblx\tr3",
+        "  180620: bd08         \tpop\t{r3, pc}"
+      ],
+      "stack_repairs": []
+    },
+    {
+      "addr": "0x182868",
+      "name": "CCanChryslerWc::TouchCmd",
+      "source_types": [
+        "void*",
+        "unsigned char",
+        "int",
+        "int",
+        "unsigned char"
+      ],
+      "callback_offset": null,
+      "instructions": [
+        "  182868: b513         \tpush\t{r0, r1, r4, lr}",
+        "  18286a: f88d 1000    \tstrb.w\tr1, [sp]",
+        "  18286e: 1211         \tasrs\tr1, r2, #0x8",
+        "  182870: f88d 2002    \tstrb.w\tr2, [sp, #0x2]",
+        "  182874: 121a         \tasrs\tr2, r3, #0x8",
+        "  182876: f88d 3004    \tstrb.w\tr3, [sp, #0x4]",
+        "  18287a: f89d 3010    \tldrb.w\tr3, [sp, #0x10]",
+        "  18287e: f88d 1001    \tstrb.w\tr1, [sp, #0x1]",
+        "  182882: 212c         \tmovs\tr1, #0x2c",
+        "  182884: f88d 2003    \tstrb.w\tr2, [sp, #0x3]",
+        "  182888: 466a         \tmov\tr2, sp",
+        "  18288a: f88d 3005    \tstrb.w\tr3, [sp, #0x5]",
+        "  18288e: 6803         \tldr\tr3, [r0]",
+        "  182890: 6adc         \tldr\tr4, [r3, #0x2c]",
+        "  182892: 2306         \tmovs\tr3, #0x6",
+        "  182894: 47a0         \tblx\tr4",
+        "  182896: bd1c         \tpop\t{r2, r3, r4, pc}"
+      ],
+      "stack_repairs": [
+        "Preserve contiguous packet scratch using typed stack offsets and 8-byte alignment; transmit only the original explicit length."
+      ]
+    },
+    {
+      "addr": "0x187a94",
+      "name": "CCanCcH6Wc::SetRtCamCallBack",
+      "source_types": [
+        "void*",
+        "CameraCallback"
+      ],
+      "callback_offset": 4136,
+      "instructions": [
+        "  187a94: f500 5080    \tadd.w\tr0, r0, #0x1000",
+        "  187a98: 6281         \tstr\tr1, [r0, #0x28]",
+        "  187a9a: 4770         \tbx\tlr"
+      ],
+      "stack_repairs": []
+    },
+    {
+      "addr": "0x187a9c",
+      "name": "CCanCcH6Wc::CallRCamer",
+      "source_types": [
+        "void*",
+        "int"
+      ],
+      "callback_offset": 4136,
+      "instructions": [
+        "  187a9c: f500 5080    \tadd.w\tr0, r0, #0x1000",
+        "  187aa0: b508         \tpush\t{r3, lr}",
+        "  187aa2: 6a83         \tldr\tr3, [r0, #0x28]",
+        "  187aa4: b10b         \tcbz\tr3, 0x187aaa <_ZN10CCanCcH6Wc10CallRCamerEi+0xe> @ imm = #0x2",
+        "  187aa6: 4608         \tmov\tr0, r1",
+        "  187aa8: 4798         \tblx\tr3",
+        "  187aaa: bd08         \tpop\t{r3, pc}"
+      ],
+      "stack_repairs": []
+    },
+    {
+      "addr": "0x189508",
+      "name": "CCanCcH2Wc::CallRCamer",
+      "source_types": [
+        "void*",
+        "int"
+      ],
+      "callback_offset": 3900,
+      "instructions": [
+        "  189508: b508         \tpush\t{r3, lr}",
+        "  18950a: f8d0 3f3c    \tldr.w\tr3, [r0, #0xf3c]",
+        "  18950e: b10b         \tcbz\tr3, 0x189514 <_ZN10CCanCcH2Wc10CallRCamerEi+0xc> @ imm = #0x2",
+        "  189510: 4608         \tmov\tr0, r1",
+        "  189512: 4798         \tblx\tr3",
+        "  189514: bd08         \tpop\t{r3, pc}"
+      ],
+      "stack_repairs": []
+    },
+    {
+      "addr": "0x18a2ae",
+      "name": "CCanBMW_ZMYT::TouchCmd",
+      "source_types": [
+        "void*",
+        "unsigned char",
+        "int",
+        "int"
+      ],
+      "callback_offset": null,
+      "instructions": [
+        "  18a2ae: b513         \tpush\t{r0, r1, r4, lr}",
+        "  18a2b0: f88d 1000    \tstrb.w\tr1, [sp]",
+        "  18a2b4: 1211         \tasrs\tr1, r2, #0x8",
+        "  18a2b6: f88d 2002    \tstrb.w\tr2, [sp, #0x2]",
+        "  18a2ba: 121a         \tasrs\tr2, r3, #0x8",
+        "  18a2bc: f88d 3004    \tstrb.w\tr3, [sp, #0x4]",
+        "  18a2c0: 6803         \tldr\tr3, [r0]",
+        "  18a2c2: f88d 1001    \tstrb.w\tr1, [sp, #0x1]",
+        "  18a2c6: 21a0         \tmovs\tr1, #0xa0",
+        "  18a2c8: f88d 2003    \tstrb.w\tr2, [sp, #0x3]",
+        "  18a2cc: 466a         \tmov\tr2, sp",
+        "  18a2ce: 6adc         \tldr\tr4, [r3, #0x2c]",
+        "  18a2d0: 2305         \tmovs\tr3, #0x5",
+        "  18a2d2: 47a0         \tblx\tr4",
+        "  18a2d4: bd1c         \tpop\t{r2, r3, r4, pc}"
+      ],
+      "stack_repairs": [
+        "Preserve contiguous packet scratch using typed stack offsets and 8-byte alignment; transmit only the original explicit length."
+      ]
+    },
+    {
+      "addr": "0x18b2ae",
+      "name": "CCanBydWc::CallRCamer",
+      "source_types": [
+        "void*",
+        "int"
+      ],
+      "callback_offset": 4064,
+      "instructions": [
+        "  18b2ae: b508         \tpush\t{r3, lr}",
+        "  18b2b0: f8d0 3fe0    \tldr.w\tr3, [r0, #0xfe0]",
+        "  18b2b4: b10b         \tcbz\tr3, 0x18b2ba <_ZN9CCanBydWc10CallRCamerEi+0xc> @ imm = #0x2",
+        "  18b2b6: 4608         \tmov\tr0, r1",
+        "  18b2b8: 4798         \tblx\tr3",
+        "  18b2ba: bd08         \tpop\t{r3, pc}"
+      ],
+      "stack_repairs": []
+    },
+    {
+      "addr": "0x18d778",
+      "name": "CCanCcH1Wc::CallRCamer",
+      "source_types": [
+        "void*",
+        "int"
+      ],
+      "callback_offset": 3872,
+      "instructions": [
+        "  18d778: b508         \tpush\t{r3, lr}",
+        "  18d77a: f8d0 3f20    \tldr.w\tr3, [r0, #0xf20]",
+        "  18d77e: b10b         \tcbz\tr3, 0x18d784 <_ZN10CCanCcH1Wc10CallRCamerEi+0xc> @ imm = #0x2",
+        "  18d780: 4608         \tmov\tr0, r1",
+        "  18d782: 4798         \tblx\tr3",
+        "  18d784: bd08         \tpop\t{r3, pc}",
+        "  18d786: 0000         \tmovs\tr0, r0"
+      ],
+      "stack_repairs": []
+    },
+    {
+      "addr": "0x191028",
+      "name": "CCanHondaAccord9Wc::SetRtCamCallBack",
+      "source_types": [
+        "void*",
+        "CameraCallback"
+      ],
+      "callback_offset": 4184,
+      "instructions": [
+        "  191028: f500 5082    \tadd.w\tr0, r0, #0x1040",
+        "  19102c: 6181         \tstr\tr1, [r0, #0x18]",
+        "  19102e: 4770         \tbx\tlr"
+      ],
+      "stack_repairs": []
+    },
+    {
+      "addr": "0x191030",
+      "name": "CCanHondaAccord9Wc::CallRCamer",
+      "source_types": [
+        "void*",
+        "int"
+      ],
+      "callback_offset": 4184,
+      "instructions": [
+        "  191030: f500 5082    \tadd.w\tr0, r0, #0x1040",
+        "  191034: b508         \tpush\t{r3, lr}",
+        "  191036: 6983         \tldr\tr3, [r0, #0x18]",
+        "  191038: b10b         \tcbz\tr3, 0x19103e <_ZN18CCanHondaAccord9Wc10CallRCamerEi+0xe> @ imm = #0x2",
+        "  19103a: 4608         \tmov\tr0, r1",
+        "  19103c: 4798         \tblx\tr3",
+        "  19103e: bd08         \tpop\t{r3, pc}"
+      ],
+      "stack_repairs": []
+    },
+    {
+      "addr": "0x194654",
+      "name": "CCanNissanRzc::TouchCmd",
+      "source_types": [
+        "void*",
+        "unsigned char",
+        "int",
+        "int"
+      ],
+      "callback_offset": null,
+      "instructions": [
+        "  194654: b513         \tpush\t{r0, r1, r4, lr}",
+        "  194656: f88d 1000    \tstrb.w\tr1, [sp]",
+        "  19465a: 1211         \tasrs\tr1, r2, #0x8",
+        "  19465c: f88d 2002    \tstrb.w\tr2, [sp, #0x2]",
+        "  194660: 121a         \tasrs\tr2, r3, #0x8",
+        "  194662: f88d 3004    \tstrb.w\tr3, [sp, #0x4]",
+        "  194666: 6803         \tldr\tr3, [r0]",
+        "  194668: f88d 1001    \tstrb.w\tr1, [sp, #0x1]",
+        "  19466c: 218c         \tmovs\tr1, #0x8c",
+        "  19466e: f88d 2003    \tstrb.w\tr2, [sp, #0x3]",
+        "  194672: 466a         \tmov\tr2, sp",
+        "  194674: 6adc         \tldr\tr4, [r3, #0x2c]",
+        "  194676: 2305         \tmovs\tr3, #0x5",
+        "  194678: 47a0         \tblx\tr4",
+        "  19467a: bd1c         \tpop\t{r2, r3, r4, pc}"
+      ],
+      "stack_repairs": [
+        "Preserve contiguous packet scratch using typed stack offsets and 8-byte alignment; transmit only the original explicit length."
+      ]
+    },
+    {
+      "addr": "0x199d3a",
+      "name": "CCanGM_Rzc::TouchCmd",
+      "source_types": [
+        "void*",
+        "unsigned char",
+        "int",
+        "int"
+      ],
+      "callback_offset": null,
+      "instructions": [
+        "  199d3a: b513         \tpush\t{r0, r1, r4, lr}",
+        "  199d3c: f88d 1000    \tstrb.w\tr1, [sp]",
+        "  199d40: 1211         \tasrs\tr1, r2, #0x8",
+        "  199d42: f88d 2002    \tstrb.w\tr2, [sp, #0x2]",
+        "  199d46: 121a         \tasrs\tr2, r3, #0x8",
+        "  199d48: f88d 3004    \tstrb.w\tr3, [sp, #0x4]",
+        "  199d4c: 6803         \tldr\tr3, [r0]",
+        "  199d4e: f88d 1001    \tstrb.w\tr1, [sp, #0x1]",
+        "  199d52: 2198         \tmovs\tr1, #0x98",
+        "  199d54: f88d 2003    \tstrb.w\tr2, [sp, #0x3]",
+        "  199d58: 466a         \tmov\tr2, sp",
+        "  199d5a: 6adc         \tldr\tr4, [r3, #0x2c]",
+        "  199d5c: 2305         \tmovs\tr3, #0x5",
+        "  199d5e: 47a0         \tblx\tr4",
+        "  199d60: bd1c         \tpop\t{r2, r3, r4, pc}"
+      ],
+      "stack_repairs": [
+        "Preserve contiguous packet scratch using typed stack offsets and 8-byte alignment; transmit only the original explicit length."
+      ]
+    },
+    {
+      "addr": "0x19e902",
+      "name": "CCanChanACx70Wc::CallRCamer",
+      "source_types": [
+        "void*",
+        "int"
+      ],
+      "callback_offset": 3876,
+      "instructions": [
+        "  19e902: b508         \tpush\t{r3, lr}",
+        "  19e904: f8d0 3f24    \tldr.w\tr3, [r0, #0xf24]",
+        "  19e908: b10b         \tcbz\tr3, 0x19e90e <_ZN15CCanChanACx70Wc10CallRCamerEi+0xc> @ imm = #0x2",
+        "  19e90a: 4608         \tmov\tr0, r1",
+        "  19e90c: 4798         \tblx\tr3",
+        "  19e90e: bd08         \tpop\t{r3, pc}"
+      ],
+      "stack_repairs": []
+    },
+    {
+      "addr": "0x1a5536",
+      "name": "CCanBydM6Dj::CallRCamer",
+      "source_types": [
+        "void*",
+        "int"
+      ],
+      "callback_offset": 3892,
+      "instructions": [
+        "  1a5536: b508         \tpush\t{r3, lr}",
+        "  1a5538: f8d0 3f34    \tldr.w\tr3, [r0, #0xf34]",
+        "  1a553c: b10b         \tcbz\tr3, 0x1a5542 <_ZN11CCanBydM6Dj10CallRCamerEi+0xc> @ imm = #0x2",
+        "  1a553e: 4608         \tmov\tr0, r1",
+        "  1a5540: 4798         \tblx\tr3",
+        "  1a5542: bd08         \tpop\t{r3, pc}"
+      ],
+      "stack_repairs": []
+    },
+    {
+      "addr": "0x1a758e",
+      "name": "CCanLuxgenWc::CallRCamer",
+      "source_types": [
+        "void*",
+        "int"
+      ],
+      "callback_offset": 3932,
+      "instructions": [
+        "  1a758e: b508         \tpush\t{r3, lr}",
+        "  1a7590: f8d0 3f5c    \tldr.w\tr3, [r0, #0xf5c]",
+        "  1a7594: b10b         \tcbz\tr3, 0x1a759a <_ZN12CCanLuxgenWc10CallRCamerEi+0xc> @ imm = #0x2",
+        "  1a7596: 4608         \tmov\tr0, r1",
+        "  1a7598: 4798         \tblx\tr3",
+        "  1a759a: bd08         \tpop\t{r3, pc}"
+      ],
+      "stack_repairs": []
+    },
+    {
+      "addr": "0x1a981c",
+      "name": "CCanChanACos1Wc::SetRtCamCallBack",
+      "source_types": [
+        "void*",
+        "CameraCallback"
+      ],
+      "callback_offset": 4212,
+      "instructions": [
+        "  1a981c: f500 5082    \tadd.w\tr0, r0, #0x1040",
+        "  1a9820: 6341         \tstr\tr1, [r0, #0x34]",
+        "  1a9822: 4770         \tbx\tlr"
+      ],
+      "stack_repairs": []
+    },
+    {
+      "addr": "0x1a9824",
+      "name": "CCanChanACos1Wc::CallRCamer",
+      "source_types": [
+        "void*",
+        "int"
+      ],
+      "callback_offset": 4212,
+      "instructions": [
+        "  1a9824: f500 5082    \tadd.w\tr0, r0, #0x1040",
+        "  1a9828: b508         \tpush\t{r3, lr}",
+        "  1a982a: 6b43         \tldr\tr3, [r0, #0x34]",
+        "  1a982c: b10b         \tcbz\tr3, 0x1a9832 <_ZN15CCanChanACos1Wc10CallRCamerEi+0xe> @ imm = #0x2",
+        "  1a982e: 4608         \tmov\tr0, r1",
+        "  1a9830: 4798         \tblx\tr3",
+        "  1a9832: bd08         \tpop\t{r3, pc}"
+      ],
+      "stack_repairs": []
+    },
+    {
+      "addr": "0x1b1312",
+      "name": "CCanBydRsw::CallRCamer",
+      "source_types": [
+        "void*",
+        "int"
+      ],
+      "callback_offset": 3976,
+      "instructions": [
+        "  1b1312: b508         \tpush\t{r3, lr}",
+        "  1b1314: f8d0 3f88    \tldr.w\tr3, [r0, #0xf88]",
+        "  1b1318: b10b         \tcbz\tr3, 0x1b131e <_ZN10CCanBydRsw10CallRCamerEi+0xc> @ imm = #0x2",
+        "  1b131a: 4608         \tmov\tr0, r1",
+        "  1b131c: 4798         \tblx\tr3",
+        "  1b131e: bd08         \tpop\t{r3, pc}"
+      ],
+      "stack_repairs": []
+    },
+    {
+      "addr": "0x1b2be6",
+      "name": "CCanAccord_Bnr::SetRtCamCallBack",
+      "source_types": [
+        "void*",
+        "CameraCallback"
+      ],
+      "callback_offset": 5144,
+      "instructions": [
+        "  1b2be6: f500 50a0    \tadd.w\tr0, r0, #0x1400",
+        "  1b2bea: 6181         \tstr\tr1, [r0, #0x18]",
+        "  1b2bec: 4770         \tbx\tlr"
+      ],
+      "stack_repairs": []
+    },
+    {
+      "addr": "0x1b2bee",
+      "name": "CCanAccord_Bnr::CallRCamer",
+      "source_types": [
+        "void*",
+        "int"
+      ],
+      "callback_offset": 5144,
+      "instructions": [
+        "  1b2bee: f500 50a0    \tadd.w\tr0, r0, #0x1400",
+        "  1b2bf2: b508         \tpush\t{r3, lr}",
+        "  1b2bf4: 6983         \tldr\tr3, [r0, #0x18]",
+        "  1b2bf6: b10b         \tcbz\tr3, 0x1b2bfc <_ZN14CCanAccord_Bnr10CallRCamerEi+0xe> @ imm = #0x2",
+        "  1b2bf8: 4608         \tmov\tr0, r1",
+        "  1b2bfa: 4798         \tblx\tr3",
+        "  1b2bfc: bd08         \tpop\t{r3, pc}"
+      ],
+      "stack_repairs": []
+    },
+    {
+      "addr": "0x1b510a",
+      "name": "CCanLexusH_ZMYT::TouchCmd",
+      "source_types": [
+        "void*",
+        "unsigned char",
+        "int",
+        "int"
+      ],
+      "callback_offset": null,
+      "instructions": [
+        "  1b510a: b513         \tpush\t{r0, r1, r4, lr}",
+        "  1b510c: f88d 1000    \tstrb.w\tr1, [sp]",
+        "  1b5110: 1211         \tasrs\tr1, r2, #0x8",
+        "  1b5112: f88d 2002    \tstrb.w\tr2, [sp, #0x2]",
+        "  1b5116: 121a         \tasrs\tr2, r3, #0x8",
+        "  1b5118: f88d 3004    \tstrb.w\tr3, [sp, #0x4]",
+        "  1b511c: 6803         \tldr\tr3, [r0]",
+        "  1b511e: f88d 1001    \tstrb.w\tr1, [sp, #0x1]",
+        "  1b5122: 21b8         \tmovs\tr1, #0xb8",
+        "  1b5124: f88d 2003    \tstrb.w\tr2, [sp, #0x3]",
+        "  1b5128: 466a         \tmov\tr2, sp",
+        "  1b512a: 6adc         \tldr\tr4, [r3, #0x2c]",
+        "  1b512c: 2305         \tmovs\tr3, #0x5",
+        "  1b512e: 47a0         \tblx\tr4",
+        "  1b5130: bd1c         \tpop\t{r2, r3, r4, pc}"
+      ],
+      "stack_repairs": [
+        "Preserve contiguous packet scratch using typed stack offsets and 8-byte alignment; transmit only the original explicit length."
+      ]
+    },
+    {
+      "addr": "0x1ba0ac",
+      "name": "CCanHondaDARzc::SetRtCamCallBack",
+      "source_types": [
+        "void*",
+        "CameraCallback"
+      ],
+      "callback_offset": 4564,
+      "instructions": [
+        "  1ba0ac: f500 508e    \tadd.w\tr0, r0, #0x11c0",
+        "  1ba0b0: 6141         \tstr\tr1, [r0, #0x14]",
+        "  1ba0b2: 4770         \tbx\tlr"
+      ],
+      "stack_repairs": []
+    },
+    {
+      "addr": "0x1ba0c6",
+      "name": "CCanHondaDARzc::CallRCamer",
+      "source_types": [
+        "void*",
+        "int"
+      ],
+      "callback_offset": 4564,
+      "instructions": [
+        "  1ba0c6: f500 508e    \tadd.w\tr0, r0, #0x11c0",
+        "  1ba0ca: b508         \tpush\t{r3, lr}",
+        "  1ba0cc: 6943         \tldr\tr3, [r0, #0x14]",
+        "  1ba0ce: b10b         \tcbz\tr3, 0x1ba0d4 <_ZN14CCanHondaDARzc10CallRCamerEi+0xe> @ imm = #0x2",
+        "  1ba0d0: 4608         \tmov\tr0, r1",
+        "  1ba0d2: 4798         \tblx\tr3",
+        "  1ba0d4: bd08         \tpop\t{r3, pc}"
+      ],
+      "stack_repairs": []
+    },
+    {
+      "addr": "0x1ba136",
+      "name": "CCanHondaDARzc::AvmTouch",
+      "source_types": [
+        "void*",
+        "unsigned char",
+        "int",
+        "int"
+      ],
+      "callback_offset": null,
+      "instructions": [
+        "  1ba136: b513         \tpush\t{r0, r1, r4, lr}",
+        "  1ba138: f88d 1000    \tstrb.w\tr1, [sp]",
+        "  1ba13c: 1211         \tasrs\tr1, r2, #0x8",
+        "  1ba13e: f88d 2002    \tstrb.w\tr2, [sp, #0x2]",
+        "  1ba142: 121a         \tasrs\tr2, r3, #0x8",
+        "  1ba144: f88d 3004    \tstrb.w\tr3, [sp, #0x4]",
+        "  1ba148: 2300         \tmovs\tr3, #0x0",
+        "  1ba14a: f88d 3005    \tstrb.w\tr3, [sp, #0x5]",
+        "  1ba14e: 6803         \tldr\tr3, [r0]",
+        "  1ba150: f88d 1001    \tstrb.w\tr1, [sp, #0x1]",
+        "  1ba154: 2198         \tmovs\tr1, #0x98",
+        "  1ba156: f88d 2003    \tstrb.w\tr2, [sp, #0x3]",
+        "  1ba15a: 466a         \tmov\tr2, sp",
+        "  1ba15c: 6adc         \tldr\tr4, [r3, #0x2c]",
+        "  1ba15e: 2306         \tmovs\tr3, #0x6",
+        "  1ba160: 47a0         \tblx\tr4",
+        "  1ba162: bd1c         \tpop\t{r2, r3, r4, pc}"
+      ],
+      "stack_repairs": [
+        "Preserve contiguous packet scratch using typed stack offsets and 8-byte alignment; transmit only the original explicit length."
+      ]
+    },
+    {
+      "addr": "0x1c2290",
+      "name": "CCanMitSubishiOutLanderWc::AvmTouch",
+      "source_types": [
+        "void*",
+        "unsigned char",
+        "int",
+        "int"
+      ],
+      "callback_offset": null,
+      "instructions": [
+        "  1c2290: b513         \tpush\t{r0, r1, r4, lr}",
+        "  1c2292: f88d 1000    \tstrb.w\tr1, [sp]",
+        "  1c2296: 1211         \tasrs\tr1, r2, #0x8",
+        "  1c2298: f88d 2002    \tstrb.w\tr2, [sp, #0x2]",
+        "  1c229c: 121a         \tasrs\tr2, r3, #0x8",
+        "  1c229e: f88d 3004    \tstrb.w\tr3, [sp, #0x4]",
+        "  1c22a2: 2300         \tmovs\tr3, #0x0",
+        "  1c22a4: f88d 3005    \tstrb.w\tr3, [sp, #0x5]",
+        "  1c22a8: 6803         \tldr\tr3, [r0]",
+        "  1c22aa: f88d 1001    \tstrb.w\tr1, [sp, #0x1]",
+        "  1c22ae: 212c         \tmovs\tr1, #0x2c",
+        "  1c22b0: f88d 2003    \tstrb.w\tr2, [sp, #0x3]",
+        "  1c22b4: 466a         \tmov\tr2, sp",
+        "  1c22b6: 6adc         \tldr\tr4, [r3, #0x2c]",
+        "  1c22b8: 2306         \tmovs\tr3, #0x6",
+        "  1c22ba: 47a0         \tblx\tr4",
+        "  1c22bc: bd1c         \tpop\t{r2, r3, r4, pc}"
+      ],
+      "stack_repairs": [
+        "Preserve contiguous packet scratch using typed stack offsets and 8-byte alignment; transmit only the original explicit length."
+      ]
+    },
+    {
+      "addr": "0x1c788e",
+      "name": "CCanMzdTs::TouchCmd",
+      "source_types": [
+        "void*",
+        "unsigned char",
+        "int",
+        "int"
+      ],
+      "callback_offset": null,
+      "instructions": [
+        "  1c788e: b513         \tpush\t{r0, r1, r4, lr}",
+        "  1c7890: f88d 1000    \tstrb.w\tr1, [sp]",
+        "  1c7894: 1211         \tasrs\tr1, r2, #0x8",
+        "  1c7896: f88d 2002    \tstrb.w\tr2, [sp, #0x2]",
+        "  1c789a: 121a         \tasrs\tr2, r3, #0x8",
+        "  1c789c: f88d 3004    \tstrb.w\tr3, [sp, #0x4]",
+        "  1c78a0: 6803         \tldr\tr3, [r0]",
+        "  1c78a2: f88d 1001    \tstrb.w\tr1, [sp, #0x1]",
+        "  1c78a6: 2183         \tmovs\tr1, #0x83",
+        "  1c78a8: f88d 2003    \tstrb.w\tr2, [sp, #0x3]",
+        "  1c78ac: 466a         \tmov\tr2, sp",
+        "  1c78ae: 6adc         \tldr\tr4, [r3, #0x2c]",
+        "  1c78b0: 2305         \tmovs\tr3, #0x5",
+        "  1c78b2: 47a0         \tblx\tr4",
+        "  1c78b4: bd1c         \tpop\t{r2, r3, r4, pc}"
+      ],
+      "stack_repairs": [
+        "Preserve contiguous packet scratch using typed stack offsets and 8-byte alignment; transmit only the original explicit length."
+      ]
+    },
+    {
+      "addr": "0x1cfc6c",
+      "name": "CCanBenzLht::TouchCmd",
+      "source_types": [
+        "void*",
+        "unsigned char",
+        "int",
+        "int"
+      ],
+      "callback_offset": null,
+      "instructions": [
+        "  1cfc6c: b513         \tpush\t{r0, r1, r4, lr}",
+        "  1cfc6e: f88d 1000    \tstrb.w\tr1, [sp]",
+        "  1cfc72: 1211         \tasrs\tr1, r2, #0x8",
+        "  1cfc74: f88d 2002    \tstrb.w\tr2, [sp, #0x2]",
+        "  1cfc78: 121a         \tasrs\tr2, r3, #0x8",
+        "  1cfc7a: f88d 3004    \tstrb.w\tr3, [sp, #0x4]",
+        "  1cfc7e: 6803         \tldr\tr3, [r0]",
+        "  1cfc80: f88d 1001    \tstrb.w\tr1, [sp, #0x1]",
+        "  1cfc84: 2188         \tmovs\tr1, #0x88",
+        "  1cfc86: f88d 2003    \tstrb.w\tr2, [sp, #0x3]",
+        "  1cfc8a: 466a         \tmov\tr2, sp",
+        "  1cfc8c: 6adc         \tldr\tr4, [r3, #0x2c]",
+        "  1cfc8e: 2305         \tmovs\tr3, #0x5",
+        "  1cfc90: 47a0         \tblx\tr4",
+        "  1cfc92: bd1c         \tpop\t{r2, r3, r4, pc}"
+      ],
+      "stack_repairs": [
+        "Preserve contiguous packet scratch using typed stack offsets and 8-byte alignment; transmit only the original explicit length."
+      ]
+    },
+    {
+      "addr": "0x1d3f6c",
+      "name": "CCanToyotaXc::TouchCmd",
+      "source_types": [
+        "void*",
+        "unsigned char",
+        "int",
+        "int"
+      ],
+      "callback_offset": null,
+      "instructions": [
+        "  1d3f6c: b513         \tpush\t{r0, r1, r4, lr}",
+        "  1d3f6e: f88d 1000    \tstrb.w\tr1, [sp]",
+        "  1d3f72: 1211         \tasrs\tr1, r2, #0x8",
+        "  1d3f74: f88d 2002    \tstrb.w\tr2, [sp, #0x2]",
+        "  1d3f78: 121a         \tasrs\tr2, r3, #0x8",
+        "  1d3f7a: f88d 3004    \tstrb.w\tr3, [sp, #0x4]",
+        "  1d3f7e: 2300         \tmovs\tr3, #0x0",
+        "  1d3f80: f88d 3005    \tstrb.w\tr3, [sp, #0x5]",
+        "  1d3f84: 6803         \tldr\tr3, [r0]",
+        "  1d3f86: f88d 1001    \tstrb.w\tr1, [sp, #0x1]",
+        "  1d3f8a: 2198         \tmovs\tr1, #0x98",
+        "  1d3f8c: f88d 2003    \tstrb.w\tr2, [sp, #0x3]",
+        "  1d3f90: 466a         \tmov\tr2, sp",
+        "  1d3f92: 6adc         \tldr\tr4, [r3, #0x2c]",
+        "  1d3f94: 2306         \tmovs\tr3, #0x6",
+        "  1d3f96: 47a0         \tblx\tr4",
+        "  1d3f98: bd1c         \tpop\t{r2, r3, r4, pc}"
+      ],
+      "stack_repairs": [
+        "Preserve contiguous packet scratch using typed stack offsets and 8-byte alignment; transmit only the original explicit length."
+      ]
+    },
+    {
+      "addr": "0x1d8ace",
+      "name": "CCanJaguar2Lz::TouchCmd",
+      "source_types": [
+        "void*",
+        "unsigned char",
+        "int",
+        "int"
+      ],
+      "callback_offset": null,
+      "instructions": [
+        "  1d8ace: b513         \tpush\t{r0, r1, r4, lr}",
+        "  1d8ad0: f88d 1000    \tstrb.w\tr1, [sp]",
+        "  1d8ad4: 1211         \tasrs\tr1, r2, #0x8",
+        "  1d8ad6: f88d 2002    \tstrb.w\tr2, [sp, #0x2]",
+        "  1d8ada: 121a         \tasrs\tr2, r3, #0x8",
+        "  1d8adc: f88d 3004    \tstrb.w\tr3, [sp, #0x4]",
+        "  1d8ae0: 6803         \tldr\tr3, [r0]",
+        "  1d8ae2: f88d 1001    \tstrb.w\tr1, [sp, #0x1]",
+        "  1d8ae6: 21a7         \tmovs\tr1, #0xa7",
+        "  1d8ae8: f88d 2003    \tstrb.w\tr2, [sp, #0x3]",
+        "  1d8aec: 466a         \tmov\tr2, sp",
+        "  1d8aee: 6adc         \tldr\tr4, [r3, #0x2c]",
+        "  1d8af0: 2305         \tmovs\tr3, #0x5",
+        "  1d8af2: 47a0         \tblx\tr4",
+        "  1d8af4: bd1c         \tpop\t{r2, r3, r4, pc}"
+      ],
+      "stack_repairs": [
+        "Preserve contiguous packet scratch using typed stack offsets and 8-byte alignment; transmit only the original explicit length."
+      ]
+    },
+    {
+      "addr": "0x1d9d3c",
+      "name": "CCanToyotaRdw::TouchCmd",
+      "source_types": [
+        "void*",
+        "unsigned char",
+        "int",
+        "int"
+      ],
+      "callback_offset": null,
+      "instructions": [
+        "  1d9d3c: b513         \tpush\t{r0, r1, r4, lr}",
+        "  1d9d3e: f88d 1000    \tstrb.w\tr1, [sp]",
+        "  1d9d42: 1211         \tasrs\tr1, r2, #0x8",
+        "  1d9d44: f88d 2002    \tstrb.w\tr2, [sp, #0x2]",
+        "  1d9d48: 121a         \tasrs\tr2, r3, #0x8",
+        "  1d9d4a: f88d 3004    \tstrb.w\tr3, [sp, #0x4]",
+        "  1d9d4e: 6803         \tldr\tr3, [r0]",
+        "  1d9d50: f88d 1001    \tstrb.w\tr1, [sp, #0x1]",
+        "  1d9d54: 21e3         \tmovs\tr1, #0xe3",
+        "  1d9d56: f88d 2003    \tstrb.w\tr2, [sp, #0x3]",
+        "  1d9d5a: 466a         \tmov\tr2, sp",
+        "  1d9d5c: 6adc         \tldr\tr4, [r3, #0x2c]",
+        "  1d9d5e: 2305         \tmovs\tr3, #0x5",
+        "  1d9d60: 47a0         \tblx\tr4",
+        "  1d9d62: bd1c         \tpop\t{r2, r3, r4, pc}"
+      ],
+      "stack_repairs": [
+        "Preserve contiguous packet scratch using typed stack offsets and 8-byte alignment; transmit only the original explicit length."
+      ]
+    },
+    {
+      "addr": "0x1e0230",
+      "name": "CCanFordRp3Xp::SetRtCamCallBack",
+      "source_types": [
+        "void*",
+        "CameraCallback"
+      ],
+      "callback_offset": 4652,
+      "instructions": [
+        "  1e0230: f500 5090    \tadd.w\tr0, r0, #0x1200",
+        "  1e0234: 62c1         \tstr\tr1, [r0, #0x2c]",
+        "  1e0236: 4770         \tbx\tlr"
+      ],
+      "stack_repairs": []
+    },
+    {
+      "addr": "0x1e0238",
+      "name": "CCanFordRp3Xp::CallRCamer",
+      "source_types": [
+        "void*",
+        "int"
+      ],
+      "callback_offset": 4652,
+      "instructions": [
+        "  1e0238: f500 5090    \tadd.w\tr0, r0, #0x1200",
+        "  1e023c: b508         \tpush\t{r3, lr}",
+        "  1e023e: 6ac3         \tldr\tr3, [r0, #0x2c]",
+        "  1e0240: b10b         \tcbz\tr3, 0x1e0246 <_ZN13CCanFordRp3Xp10CallRCamerEi+0xe> @ imm = #0x2",
+        "  1e0242: 4608         \tmov\tr0, r1",
+        "  1e0244: 4798         \tblx\tr3",
+        "  1e0246: bd08         \tpop\t{r3, pc}"
+      ],
+      "stack_repairs": []
+    },
+    {
+      "addr": "0x1e05ec",
+      "name": "CCanJnzq24VTS::AvmTouch",
+      "source_types": [
+        "void*",
+        "int",
+        "int",
+        "int"
+      ],
+      "callback_offset": null,
+      "instructions": [
+        "  1e05ec: b513         \tpush\t{r0, r1, r4, lr}",
+        "  1e05ee: 120c         \tasrs\tr4, r1, #0x8",
+        "  1e05f0: f88d 3004    \tstrb.w\tr3, [sp, #0x4]",
+        "  1e05f4: 6803         \tldr\tr3, [r0]",
+        "  1e05f6: f88d 4000    \tstrb.w\tr4, [sp]",
+        "  1e05fa: f88d 1001    \tstrb.w\tr1, [sp, #0x1]",
+        "  1e05fe: 1211         \tasrs\tr1, r2, #0x8",
+        "  1e0600: f88d 2003    \tstrb.w\tr2, [sp, #0x3]",
+        "  1e0604: 466a         \tmov\tr2, sp",
+        "  1e0606: f88d 1002    \tstrb.w\tr1, [sp, #0x2]",
+        "  1e060a: 2182         \tmovs\tr1, #0x82",
+        "  1e060c: 6adc         \tldr\tr4, [r3, #0x2c]",
+        "  1e060e: 2305         \tmovs\tr3, #0x5",
+        "  1e0610: 47a0         \tblx\tr4",
+        "  1e0612: bd1c         \tpop\t{r2, r3, r4, pc}"
+      ],
+      "stack_repairs": [
+        "Preserve contiguous packet scratch using typed stack offsets and 8-byte alignment; transmit only the original explicit length."
+      ]
+    },
+    {
+      "addr": "0x1e218c",
+      "name": "CCanToyotaAlphaTy::TouchCmd",
+      "source_types": [
+        "void*",
+        "int",
+        "int",
+        "int"
+      ],
+      "callback_offset": null,
+      "instructions": [
+        "  1e218c: b530         \tpush\t{r4, r5, lr}",
+        "  1e218e: b085         \tsub\tsp, #0x14",
+        "  1e2190: 4c0f         \tldr\tr4, [pc, #0x3c]         @ 0x1e21d0 <_ZN17CCanToyotaAlphaTy8TouchCmdEiii+0x44>",
+        "  1e2192: f88d 3008    \tstrb.w\tr3, [sp, #0x8]",
+        "  1e2196: 447c         \tadd\tr4, pc",
+        "  1e2198: 6824         \tldr\tr4, [r4]",
+        "  1e219a: 6803         \tldr\tr3, [r0]",
+        "  1e219c: f88d 1005    \tstrb.w\tr1, [sp, #0x5]",
+        "  1e21a0: 6825         \tldr\tr5, [r4]",
+        "  1e21a2: f88d 2007    \tstrb.w\tr2, [sp, #0x7]",
+        "  1e21a6: 9503         \tstr\tr5, [sp, #0xc]",
+        "  1e21a8: 120d         \tasrs\tr5, r1, #0x8",
+        "  1e21aa: 1211         \tasrs\tr1, r2, #0x8",
+        "  1e21ac: f88d 5004    \tstrb.w\tr5, [sp, #0x4]",
+        "  1e21b0: f88d 1006    \tstrb.w\tr1, [sp, #0x6]",
+        "  1e21b4: aa01         \tadd\tr2, sp, #0x4",
+        "  1e21b6: 6add         \tldr\tr5, [r3, #0x2c]",
+        "  1e21b8: 2185         \tmovs\tr1, #0x85",
+        "  1e21ba: 2305         \tmovs\tr3, #0x5",
+        "  1e21bc: 47a8         \tblx\tr5",
+        "  1e21be: 9a03         \tldr\tr2, [sp, #0xc]",
+        "  1e21c0: 6823         \tldr\tr3, [r4]",
+        "  1e21c2: 429a         \tcmp\tr2, r3",
+        "  1e21c4: d001         \tbeq\t0x1e21ca <_ZN17CCanToyotaAlphaTy8TouchCmdEiii+0x3e> @ imm = #0x2",
+        "  1e21c6: f6e2 e808    \tblx\t0xc41d8 <.plt+0x38>     @ imm = #-0x11dff0",
+        "  1e21ca: b005         \tadd\tsp, #0x14",
+        "  1e21cc: bd30         \tpop\t{r4, r5, pc}",
+        "  1e21ce: bf00         \tnop",
+        "  1e21d0: 067e         \tlsls\tr6, r7, #0x19",
+        "  1e21d2: 0007         \tmovs\tr7, r0"
+      ],
+      "stack_repairs": [
+        "Preserve contiguous packet scratch using typed stack offsets and 8-byte alignment; transmit only the original explicit length."
+      ]
+    },
+    {
+      "addr": "0x1e5fdc",
+      "name": "CCanToyotaMrw::TouchCmd",
+      "source_types": [
+        "void*",
+        "int",
+        "int",
+        "int"
+      ],
+      "callback_offset": null,
+      "instructions": [
+        "  1e5fdc: b530         \tpush\t{r4, r5, lr}",
+        "  1e5fde: b085         \tsub\tsp, #0x14",
+        "  1e5fe0: 4c0f         \tldr\tr4, [pc, #0x3c]         @ 0x1e6020 <_ZN13CCanToyotaMrw8TouchCmdEiii+0x44>",
+        "  1e5fe2: f88d 3008    \tstrb.w\tr3, [sp, #0x8]",
+        "  1e5fe6: 447c         \tadd\tr4, pc",
+        "  1e5fe8: 6824         \tldr\tr4, [r4]",
+        "  1e5fea: 6803         \tldr\tr3, [r0]",
+        "  1e5fec: f88d 1005    \tstrb.w\tr1, [sp, #0x5]",
+        "  1e5ff0: 6825         \tldr\tr5, [r4]",
+        "  1e5ff2: f88d 2007    \tstrb.w\tr2, [sp, #0x7]",
+        "  1e5ff6: 9503         \tstr\tr5, [sp, #0xc]",
+        "  1e5ff8: 120d         \tasrs\tr5, r1, #0x8",
+        "  1e5ffa: 1211         \tasrs\tr1, r2, #0x8",
+        "  1e5ffc: f88d 5004    \tstrb.w\tr5, [sp, #0x4]",
+        "  1e6000: f88d 1006    \tstrb.w\tr1, [sp, #0x6]",
+        "  1e6004: aa01         \tadd\tr2, sp, #0x4",
+        "  1e6006: 6add         \tldr\tr5, [r3, #0x2c]",
+        "  1e6008: 2185         \tmovs\tr1, #0x85",
+        "  1e600a: 2305         \tmovs\tr3, #0x5",
+        "  1e600c: 47a8         \tblx\tr5",
+        "  1e600e: 9a03         \tldr\tr2, [sp, #0xc]",
+        "  1e6010: 6823         \tldr\tr3, [r4]",
+        "  1e6012: 429a         \tcmp\tr2, r3",
+        "  1e6014: d001         \tbeq\t0x1e601a <_ZN13CCanToyotaMrw8TouchCmdEiii+0x3e> @ imm = #0x2",
+        "  1e6016: f6de e8e0    \tblx\t0xc41d8 <.plt+0x38>     @ imm = #-0x121e40",
+        "  1e601a: b005         \tadd\tsp, #0x14",
+        "  1e601c: bd30         \tpop\t{r4, r5, pc}",
+        "  1e601e: bf00         \tnop",
+        "  1e6020: c82e         \tldm\tr0!, {r1, r2, r3, r5}",
+        "  1e6022: 0006         \tmovs\tr6, r0"
+      ],
+      "stack_repairs": [
+        "Preserve contiguous packet scratch using typed stack offsets and 8-byte alignment; transmit only the original explicit length."
+      ]
+    },
+    {
+      "addr": "0x1e76f2",
+      "name": "CCanBaicEleOd::TouchCmd",
+      "source_types": [
+        "void*",
+        "unsigned char",
+        "int",
+        "int"
+      ],
+      "callback_offset": null,
+      "instructions": [
+        "  1e76f2: b513         \tpush\t{r0, r1, r4, lr}",
+        "  1e76f4: f88d 1000    \tstrb.w\tr1, [sp]",
+        "  1e76f8: 1211         \tasrs\tr1, r2, #0x8",
+        "  1e76fa: f88d 2002    \tstrb.w\tr2, [sp, #0x2]",
+        "  1e76fe: 121a         \tasrs\tr2, r3, #0x8",
+        "  1e7700: f88d 3004    \tstrb.w\tr3, [sp, #0x4]",
+        "  1e7704: 6803         \tldr\tr3, [r0]",
+        "  1e7706: f88d 1001    \tstrb.w\tr1, [sp, #0x1]",
+        "  1e770a: 2198         \tmovs\tr1, #0x98",
+        "  1e770c: f88d 2003    \tstrb.w\tr2, [sp, #0x3]",
+        "  1e7710: 466a         \tmov\tr2, sp",
+        "  1e7712: 6adc         \tldr\tr4, [r3, #0x2c]",
+        "  1e7714: 2305         \tmovs\tr3, #0x5",
+        "  1e7716: 47a0         \tblx\tr4",
+        "  1e7718: bd1c         \tpop\t{r2, r3, r4, pc}"
+      ],
+      "stack_repairs": [
+        "Preserve contiguous packet scratch using typed stack offsets and 8-byte alignment; transmit only the original explicit length."
+      ]
+    },
+    {
+      "addr": "0x1eff92",
+      "name": "CCanNissanInfiniti2Lz::TouchCmd",
+      "source_types": [
+        "void*",
+        "unsigned char",
+        "int",
+        "int"
+      ],
+      "callback_offset": null,
+      "instructions": [
+        "  1eff92: b513         \tpush\t{r0, r1, r4, lr}",
+        "  1eff94: 1214         \tasrs\tr4, r2, #0x8",
+        "  1eff96: f88d 2001    \tstrb.w\tr2, [sp, #0x1]",
+        "  1eff9a: 121a         \tasrs\tr2, r3, #0x8",
+        "  1eff9c: f88d 3003    \tstrb.w\tr3, [sp, #0x3]",
+        "  1effa0: 6803         \tldr\tr3, [r0]",
+        "  1effa2: f88d 4000    \tstrb.w\tr4, [sp]",
+        "  1effa6: f88d 2002    \tstrb.w\tr2, [sp, #0x2]",
+        "  1effaa: 466a         \tmov\tr2, sp",
+        "  1effac: f88d 1004    \tstrb.w\tr1, [sp, #0x4]",
+        "  1effb0: 21c7         \tmovs\tr1, #0xc7",
+        "  1effb2: 6adc         \tldr\tr4, [r3, #0x2c]",
+        "  1effb4: 2305         \tmovs\tr3, #0x5",
+        "  1effb6: 47a0         \tblx\tr4",
+        "  1effb8: bd1c         \tpop\t{r2, r3, r4, pc}"
+      ],
+      "stack_repairs": [
+        "Preserve contiguous packet scratch using typed stack offsets and 8-byte alignment; transmit only the original explicit length."
+      ]
+    },
+    {
+      "addr": "0x1f10f4",
+      "name": "CCanLandRover2Lz::TouchCmd",
+      "source_types": [
+        "void*",
+        "unsigned char",
+        "int",
+        "int"
+      ],
+      "callback_offset": null,
+      "instructions": [
+        "  1f10f4: b513         \tpush\t{r0, r1, r4, lr}",
+        "  1f10f6: f88d 1000    \tstrb.w\tr1, [sp]",
+        "  1f10fa: 1211         \tasrs\tr1, r2, #0x8",
+        "  1f10fc: f88d 2002    \tstrb.w\tr2, [sp, #0x2]",
+        "  1f1100: 121a         \tasrs\tr2, r3, #0x8",
+        "  1f1102: f88d 3004    \tstrb.w\tr3, [sp, #0x4]",
+        "  1f1106: 6803         \tldr\tr3, [r0]",
+        "  1f1108: f88d 1001    \tstrb.w\tr1, [sp, #0x1]",
+        "  1f110c: 21a7         \tmovs\tr1, #0xa7",
+        "  1f110e: f88d 2003    \tstrb.w\tr2, [sp, #0x3]",
+        "  1f1112: 466a         \tmov\tr2, sp",
+        "  1f1114: 6adc         \tldr\tr4, [r3, #0x2c]",
+        "  1f1116: 2305         \tmovs\tr3, #0x5",
+        "  1f1118: 47a0         \tblx\tr4",
+        "  1f111a: bd1c         \tpop\t{r2, r3, r4, pc}"
+      ],
+      "stack_repairs": [
+        "Preserve contiguous packet scratch using typed stack offsets and 8-byte alignment; transmit only the original explicit length."
+      ]
+    },
+    {
+      "addr": "0x1f3168",
+      "name": "CCanToyotaTs::TouchCmd",
+      "source_types": [
+        "void*",
+        "int",
+        "int",
+        "int"
+      ],
+      "callback_offset": null,
+      "instructions": [
+        "  1f3168: b530         \tpush\t{r4, r5, lr}",
+        "  1f316a: b085         \tsub\tsp, #0x14",
+        "  1f316c: 4c0f         \tldr\tr4, [pc, #0x3c]         @ 0x1f31ac <_ZN12CCanToyotaTs8TouchCmdEiii+0x44>",
+        "  1f316e: f88d 3008    \tstrb.w\tr3, [sp, #0x8]",
+        "  1f3172: 447c         \tadd\tr4, pc",
+        "  1f3174: 6824         \tldr\tr4, [r4]",
+        "  1f3176: 6803         \tldr\tr3, [r0]",
+        "  1f3178: f88d 1005    \tstrb.w\tr1, [sp, #0x5]",
+        "  1f317c: 6825         \tldr\tr5, [r4]",
+        "  1f317e: f88d 2007    \tstrb.w\tr2, [sp, #0x7]",
+        "  1f3182: 9503         \tstr\tr5, [sp, #0xc]",
+        "  1f3184: 120d         \tasrs\tr5, r1, #0x8",
+        "  1f3186: 1211         \tasrs\tr1, r2, #0x8",
+        "  1f3188: f88d 5004    \tstrb.w\tr5, [sp, #0x4]",
+        "  1f318c: f88d 1006    \tstrb.w\tr1, [sp, #0x6]",
+        "  1f3190: aa01         \tadd\tr2, sp, #0x4",
+        "  1f3192: 6add         \tldr\tr5, [r3, #0x2c]",
+        "  1f3194: 2186         \tmovs\tr1, #0x86",
+        "  1f3196: 2305         \tmovs\tr3, #0x5",
+        "  1f3198: 47a8         \tblx\tr5",
+        "  1f319a: 9a03         \tldr\tr2, [sp, #0xc]",
+        "  1f319c: 6823         \tldr\tr3, [r4]",
+        "  1f319e: 429a         \tcmp\tr2, r3",
+        "  1f31a0: d001         \tbeq\t0x1f31a6 <_ZN12CCanToyotaTs8TouchCmdEiii+0x3e> @ imm = #0x2",
+        "  1f31a2: f6d1 e81a    \tblx\t0xc41d8 <.plt+0x38>     @ imm = #-0x12efcc",
+        "  1f31a6: b005         \tadd\tsp, #0x14",
+        "  1f31a8: bd30         \tpop\t{r4, r5, pc}",
+        "  1f31aa: bf00         \tnop",
+        "  1f31ac: f6a2 0005    \tsubw\tr0, r2, #0x805"
+      ],
+      "stack_repairs": [
+        "Preserve contiguous packet scratch using typed stack offsets and 8-byte alignment; transmit only the original explicit length."
+      ]
+    },
+    {
+      "addr": "0x1f5934",
+      "name": "CCanNissanTeanaLz::TouchCmd",
+      "source_types": [
+        "void*",
+        "unsigned char",
+        "int",
+        "int"
+      ],
+      "callback_offset": null,
+      "instructions": [
+        "  1f5934: b513         \tpush\t{r0, r1, r4, lr}",
+        "  1f5936: 1214         \tasrs\tr4, r2, #0x8",
+        "  1f5938: f88d 2001    \tstrb.w\tr2, [sp, #0x1]",
+        "  1f593c: 121a         \tasrs\tr2, r3, #0x8",
+        "  1f593e: f88d 3003    \tstrb.w\tr3, [sp, #0x3]",
+        "  1f5942: 6803         \tldr\tr3, [r0]",
+        "  1f5944: f88d 4000    \tstrb.w\tr4, [sp]",
+        "  1f5948: f88d 2002    \tstrb.w\tr2, [sp, #0x2]",
+        "  1f594c: 466a         \tmov\tr2, sp",
+        "  1f594e: f88d 1004    \tstrb.w\tr1, [sp, #0x4]",
+        "  1f5952: 21c7         \tmovs\tr1, #0xc7",
+        "  1f5954: 6adc         \tldr\tr4, [r3, #0x2c]",
+        "  1f5956: 2305         \tmovs\tr3, #0x5",
+        "  1f5958: 47a0         \tblx\tr4",
+        "  1f595a: bd1c         \tpop\t{r2, r3, r4, pc}"
+      ],
+      "stack_repairs": [
+        "Preserve contiguous packet scratch using typed stack offsets and 8-byte alignment; transmit only the original explicit length."
+      ]
+    },
+    {
+      "addr": "0x1f60e8",
+      "name": "CCanSubuarWc::TouchCmd",
+      "source_types": [
+        "void*",
+        "unsigned char",
+        "int",
+        "int"
+      ],
+      "callback_offset": null,
+      "instructions": [
+        "  1f60e8: b513         \tpush\t{r0, r1, r4, lr}",
+        "  1f60ea: f88d 1000    \tstrb.w\tr1, [sp]",
+        "  1f60ee: 1211         \tasrs\tr1, r2, #0x8",
+        "  1f60f0: f88d 2002    \tstrb.w\tr2, [sp, #0x2]",
+        "  1f60f4: 121a         \tasrs\tr2, r3, #0x8",
+        "  1f60f6: f88d 3004    \tstrb.w\tr3, [sp, #0x4]",
+        "  1f60fa: 2300         \tmovs\tr3, #0x0",
+        "  1f60fc: f88d 3005    \tstrb.w\tr3, [sp, #0x5]",
+        "  1f6100: 6803         \tldr\tr3, [r0]",
+        "  1f6102: f88d 1001    \tstrb.w\tr1, [sp, #0x1]",
+        "  1f6106: 212c         \tmovs\tr1, #0x2c",
+        "  1f6108: f88d 2003    \tstrb.w\tr2, [sp, #0x3]",
+        "  1f610c: 466a         \tmov\tr2, sp",
+        "  1f610e: 6adc         \tldr\tr4, [r3, #0x2c]",
+        "  1f6110: 2306         \tmovs\tr3, #0x6",
+        "  1f6112: 47a0         \tblx\tr4",
+        "  1f6114: bd1c         \tpop\t{r2, r3, r4, pc}"
+      ],
+      "stack_repairs": [
+        "Preserve contiguous packet scratch using typed stack offsets and 8-byte alignment; transmit only the original explicit length."
+      ]
+    },
+    {
+      "addr": "0x1fa566",
+      "name": "CCan_Zlzk_Yjy01_Ts::TouchCmd",
+      "source_types": [
+        "void*",
+        "int",
+        "int",
+        "unsigned char"
+      ],
+      "callback_offset": null,
+      "instructions": [
+        "  1fa566: b513         \tpush\t{r0, r1, r4, lr}",
+        "  1fa568: f88d 3004    \tstrb.w\tr3, [sp, #0x4]",
+        "  1fa56c: 6803         \tldr\tr3, [r0]",
+        "  1fa56e: f88d 1000    \tstrb.w\tr1, [sp]",
+        "  1fa572: 1209         \tasrs\tr1, r1, #0x8",
+        "  1fa574: f88d 2002    \tstrb.w\tr2, [sp, #0x2]",
+        "  1fa578: 1212         \tasrs\tr2, r2, #0x8",
+        "  1fa57a: f88d 1001    \tstrb.w\tr1, [sp, #0x1]",
+        "  1fa57e: 21a0         \tmovs\tr1, #0xa0",
+        "  1fa580: f88d 2003    \tstrb.w\tr2, [sp, #0x3]",
+        "  1fa584: 466a         \tmov\tr2, sp",
+        "  1fa586: 6adc         \tldr\tr4, [r3, #0x2c]",
+        "  1fa588: 2305         \tmovs\tr3, #0x5",
+        "  1fa58a: 47a0         \tblx\tr4",
+        "  1fa58c: bd1c         \tpop\t{r2, r3, r4, pc}"
+      ],
+      "stack_repairs": [
+        "Preserve contiguous packet scratch using typed stack offsets and 8-byte alignment; transmit only the original explicit length."
+      ]
+    },
+    {
+      "addr": "0x1fd0c4",
+      "name": "CCanBaoTengWc::TouchCmd",
+      "source_types": [
+        "void*",
+        "unsigned char",
+        "int",
+        "int"
+      ],
+      "callback_offset": null,
+      "instructions": [
+        "  1fd0c4: b513         \tpush\t{r0, r1, r4, lr}",
+        "  1fd0c6: f88d 1000    \tstrb.w\tr1, [sp]",
+        "  1fd0ca: 1211         \tasrs\tr1, r2, #0x8",
+        "  1fd0cc: f88d 2002    \tstrb.w\tr2, [sp, #0x2]",
+        "  1fd0d0: 121a         \tasrs\tr2, r3, #0x8",
+        "  1fd0d2: f88d 3004    \tstrb.w\tr3, [sp, #0x4]",
+        "  1fd0d6: 2300         \tmovs\tr3, #0x0",
+        "  1fd0d8: f88d 3005    \tstrb.w\tr3, [sp, #0x5]",
+        "  1fd0dc: 6803         \tldr\tr3, [r0]",
+        "  1fd0de: f88d 1001    \tstrb.w\tr1, [sp, #0x1]",
+        "  1fd0e2: 212c         \tmovs\tr1, #0x2c",
+        "  1fd0e4: f88d 2003    \tstrb.w\tr2, [sp, #0x3]",
+        "  1fd0e8: 466a         \tmov\tr2, sp",
+        "  1fd0ea: 6adc         \tldr\tr4, [r3, #0x2c]",
+        "  1fd0ec: 2306         \tmovs\tr3, #0x6",
+        "  1fd0ee: 47a0         \tblx\tr4",
+        "  1fd0f0: bd1c         \tpop\t{r2, r3, r4, pc}"
+      ],
+      "stack_repairs": [
+        "Preserve contiguous packet scratch using typed stack offsets and 8-byte alignment; transmit only the original explicit length."
+      ]
+    },
+    {
+      "addr": "0x1fd2a8",
+      "name": "CCan_Beiben_BB94_Ts::TouchCmd",
+      "source_types": [
+        "void*",
+        "int",
+        "int",
+        "unsigned char"
+      ],
+      "callback_offset": null,
+      "instructions": [
+        "  1fd2a8: b513         \tpush\t{r0, r1, r4, lr}",
+        "  1fd2aa: f88d 3004    \tstrb.w\tr3, [sp, #0x4]",
+        "  1fd2ae: 6803         \tldr\tr3, [r0]",
+        "  1fd2b0: f88d 1000    \tstrb.w\tr1, [sp]",
+        "  1fd2b4: 1209         \tasrs\tr1, r1, #0x8",
+        "  1fd2b6: f88d 2002    \tstrb.w\tr2, [sp, #0x2]",
+        "  1fd2ba: 1212         \tasrs\tr2, r2, #0x8",
+        "  1fd2bc: f88d 1001    \tstrb.w\tr1, [sp, #0x1]",
+        "  1fd2c0: 21a0         \tmovs\tr1, #0xa0",
+        "  1fd2c2: f88d 2003    \tstrb.w\tr2, [sp, #0x3]",
+        "  1fd2c6: 466a         \tmov\tr2, sp",
+        "  1fd2c8: 6adc         \tldr\tr4, [r3, #0x2c]",
+        "  1fd2ca: 2305         \tmovs\tr3, #0x5",
+        "  1fd2cc: 47a0         \tblx\tr4",
+        "  1fd2ce: bd1c         \tpop\t{r2, r3, r4, pc}"
+      ],
+      "stack_repairs": [
+        "Preserve contiguous packet scratch using typed stack offsets and 8-byte alignment; transmit only the original explicit length."
+      ]
+    }
+  ],
+  "validation": "reports/arm-touch-camera-differential.json",
+  "scope": "No machine instructions are included in production sources. The offline QEMU fixture uses the original instructions only as an oracle. Tests cover specified coordinates, edge words and callback transitions, not real vehicle operation."
+}

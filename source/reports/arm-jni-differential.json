@@ -1,0 +1,22 @@
+{
+  "functions": 724,
+  "trials_per_function": 9,
+  "comparisons": 6516,
+  "returncode": 0,
+  "stdout": "PASS: all JNI getter traces and native memory effects match original ARM functions\n",
+  "stderr": "",
+  "scope": "Original ARM getter bodies with recording hooks at two JNI helper boundaries versus compiled C++ getter source; all call arguments, order, and native state bytes; includes null cache and failing class initialization.",
+  "source_sha256": {
+    "../libcan59.so": "2b2b7f57833299ce909706a4e23549bcfe0f1d106ef3204243a0fc4098e45a84",
+    "../reverse-engineering/recovered/index.json": "7852b78f9e76af7d9d7b2dcdf6b82eb92a8d782e9da8106342f30c7caeda02ac",
+    "../reverse-engineering/scripts/inventory.py": "3e0d6f0f5af8b921d15ee902aed0e13ceb7c4ff3965ee3f6407729552b6c0240",
+    "abi/jni_getters.cpp": "6e134e1f0cde98d0fa1bc9f7d367a5caafe1bd2acb210ce406d4c28bffc5a8c6",
+    "include/can59/abi/CJNIHandler.hpp": "5c9b6bb321f2d66baffd604324d84762da9e855e93782413e56639defcded60a",
+    "include/can59/abi/JniGetters.hpp": "d81b0f2ba63013e3c6622797d73fe091b9dd74b6717e8d16e1d1f0f3daf8ffec",
+    "reports/jni-getters.json": "6c7f6d3f539bcba82aed47151adb345fa6bb3c3afdb97e631dd7395d6cefbe6d",
+    "tests/support/legacy_symbols.hpp": "122fbb4a0acb8908e20ddf59b02134c6052b84bb9962091f1faf5e5e34926f76",
+    "tools/test_jni_getters_arm.py": "8401c608c0c0a1f27c97e3d492415674b3e3131d765811dbd031c680fcf43cd4",
+    "tools/test_provenance.py": "a3f50e9681685ddcbec00b70afe27d0838b5a59346caf37f287c621e5e9a9ebb",
+    "tools/toolchain.py": "ea525fa4ab4b06c3fc3c2c41c3f3ca70de20e403104288cc658a43c309c50120"
+  }
+}

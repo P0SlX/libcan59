@@ -1,0 +1,27 @@
+{
+  "functions": 79,
+  "trials_per_function": 49152,
+  "comparisons": 3883008,
+  "runtime_sleep_comparisons": 112,
+  "recording_dependencies": 26,
+  "reference_call_sites": 248,
+  "returncode": 0,
+  "stdout": "PASS: source control, full objects, transmitted bytes, retained pointers and ordered dependencies match original ARM\n",
+  "stderr": "",
+  "scope": "Offline comparison of 256 subtype values against 32 byte-counter boundary configurations, plus all 256 counter bytes against 32 selected subtypes, each with three successive calls. All UI modes, unsigned clock wraparound, signed media statuses, independent device flags, and null/non-null PgArmSta outputs are exercised. Full object plus guards, output buffer, defined returns, ordered typed dependencies, virtual SendCanData/SendCmd1/SendCmd2 arguments and every transmitted byte are compared. Virtual SendCanData may mutate its payload. The subtype accessor can switch vtables, checking captures before/after the getter. Sleep and Chery CarVedioSet execute reconstructed sources, including the Chery caller chain; usleep is an external recording double and never delays. An additional 112 Sleep cases cover signed argument boundaries, 32-bit multiplication wraparound and eight R0 return patterns. All 256 CarVedioSet byte arguments are tested. Remaining dependencies are recording doubles; no vehicle or hardware access.",
+  "source_sha256": {
+    "../libcan59.so": "2b2b7f57833299ce909706a4e23549bcfe0f1d106ef3204243a0fc4098e45a84",
+    "../reverse-engineering/recovered/index.json": "7852b78f9e76af7d9d7b2dcdf6b82eb92a8d782e9da8106342f30c7caeda02ac",
+    "../reverse-engineering/scripts/inventory.py": "3e0d6f0f5af8b921d15ee902aed0e13ceb7c4ff3965ee3f6407729552b6c0240",
+    "abi/runtime_sleep.cpp": "5b034c77ef28f323f02df1ae42641855f780d03c197f22bffe51b647f34d682b",
+    "abi/source_control.cpp": "dea3e9dbb59b70d544e3f837d87cca7f2b3441d59f52a88d49d5783bc8f49eea",
+    "include/can59/abi/Runtime.hpp": "719a0450b0e628272a36245d42b4b7172c44432c88837d0c9594e49dff26ac1f",
+    "include/can59/abi/SourceControl.hpp": "36c53117cfc7cbc090d6da71836fc4880a666fa83eed90940d79a12c2ad56749",
+    "reports/source-control-dependencies.json": "935b825984b81cc8dda8daabeb09c264bde4d5e75fa22d9240ad327cbbeaa489",
+    "reports/source-control.json": "2cc43f961500780dca2d83b13dc8105fd61be6bed8dcb56a24301285fcfce9a2",
+    "tests/support/legacy_symbols.hpp": "122fbb4a0acb8908e20ddf59b02134c6052b84bb9962091f1faf5e5e34926f76",
+    "tools/test_provenance.py": "a3f50e9681685ddcbec00b70afe27d0838b5a59346caf37f287c621e5e9a9ebb",
+    "tools/test_source_control_arm.py": "76f1b0719a12725bdf91f1bc1cabd9cba3697c6baca7892a4407bf256dacba87",
+    "tools/toolchain.py": "ea525fa4ab4b06c3fc3c2c41c3f3ca70de20e403104288cc658a43c309c50120"
+  }
+}

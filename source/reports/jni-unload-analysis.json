@@ -1,0 +1,70 @@
+{
+  "manifest": "reports/jni-unload.json",
+  "source": "abi/jni_unload.cpp",
+  "header": "include/can59/abi/JniUnload.hpp",
+  "typed_evidence": "reports/typed-jni-unload.json",
+  "assembly_evidence": "evidence/jni-unload.asm",
+  "functions": [
+    {
+      "address": "0xc44b8",
+      "name": "JNI_OnUnLoad",
+      "symbol": "_Z12JNI_OnUnLoadP7_JavaVMPv",
+      "signature": "void JNI_OnUnLoad(JavaVM*, void*)",
+      "behavior": "Log priority 6, tag [lgb]CanNative and format JNI_OnUnLoad. Then reload the current VM table and call its GetEnv slot at +0x18 with a NULL-initialized output and JNI_VERSION_1_4 (0x10004). Only a zero GetEnv result calls the real CanJniFuncUnRegister helper. The returned environment pointer and reserved argument are unused."
+    },
+    {
+      "address": "0xcabc0",
+      "name": "CanJniFuncUnRegister",
+      "symbol": "_Z20CanJniFuncUnRegisterv",
+      "signature": "void CanJniFuncUnRegister()",
+      "behavior": "Write NULL to cache slot 0x25ae8c, then 0x25ae90. Do not free or destruct their former targets. Preserve the other 333 slots."
+    }
+  ],
+  "abi": {
+    "compiler_target": "armv7a-linux-androideabi21",
+    "pointer_size": 4,
+    "verified_symbols": [
+      "_Z12JNI_OnUnLoadP7_JavaVMPv",
+      "_Z20CanJniFuncUnRegisterv"
+    ],
+    "calling_convention": "Original C++ linkage and capital L spelling. No JNI_OnUnload C export is introduced. Both return void."
+  },
+  "dependencies": [
+    "can59::abi::nativeCache from abi/jni_getters.cpp",
+    "Android __android_log_print",
+    "JNI headers and caller-provided JavaVM / JNIInvokeInterface"
+  ],
+  "test": {
+    "script": "tools/test_jni_unload_arm.py",
+    "report": "reports/arm-jni-unload-differential.json",
+    "cases_per_function": 16384,
+    "repeats": 3,
+    "comparisons": 98304,
+    "returncode": 0,
+    "strict_provenance_matches": {
+      "tools/test_jni_unload_arm.py": true,
+      "abi/jni_unload.cpp": true,
+      "abi/jni_getters.cpp": true
+    },
+    "native_cache_slots_compared": 335,
+    "real_chain": "Both source and original JNI_OnUnLoad call their real CanJniFuncUnRegister implementation. Only the Android log PLT is replaced in the original ELF; JavaVM callbacks are explicitly provided by the harness."
+  },
+  "coverage": [
+    "Direct unregister and complete unload-to-unregister chain; all 335 native cache values are compared after each of three calls.",
+    "Twelve GetEnv result selections include zero, negative and positive values, INT_MIN and INT_MAX. Returned environments cover NULL and two valid initialized JNIEnv objects.",
+    "Logging and GetEnv callbacks mutate cache slots. Logging changes both the active VM table pointer and the GetEnv function entries before the real call; its effect proves the original evaluation order.",
+    "Ordered callback traces compare log priority, bounded complete tag/format strings, selected table, JNI version, initial NULL output, returned environment, status and first-cache values before/after callbacks.",
+    "Direct helper assertions separately require exactly the first two slots to become NULL while all 333 others retain their initial values. Unload assertions require those two slots to clear if and only if GetEnv returns zero.",
+    "NULL/non-NULL reserved argument, mixed NULL/non-NULL cache values and three repeated calls. Every opaque cache pointer refers to initialized bounded storage; cache targets are never dereferenced."
+  ],
+  "reconstruction_notes": [
+    "The raw Kuna decompilation shows extra values in the variadic logging call. The actual fixed format contains no conversion specifiers, so those register/stack values are not consumed by Android logging. Source emits the three meaningful parameters.",
+    "The two cache-store order comes directly from the Thumb assembly. Tests compare their final values; there is no callback or externally synchronized observer between these stores.",
+    "The GetEnv output pointer may remain NULL even on return zero. No environment dereference or extra success condition is introduced."
+  ],
+  "limits": [
+    "Requires a valid JavaVM pointer, readable invocation table and callable GetEnv entry as the original does. No invalid-pointer execution is included.",
+    "Mocks Android logging and VM callbacks, with no Android runtime or hardware access. These tests establish this bounded functional contract, not concurrent teardown behavior or a complete class lifecycle.",
+    "Both functions return void; unspecified return-register contents are not compared."
+  ]
+}

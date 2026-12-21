@@ -1,0 +1,42 @@
+[
+  {
+    "index": "764",
+    "table_vma": "0x2553d4",
+    "name": "FordRzcGetAmpSet",
+    "signature": "(Lcom/lgb/canmodule/CanDataInfo$FordRzcAmpData;)V",
+    "pointer": "0xee329",
+    "addr": "0xee328",
+    "thumb": "True",
+    "symbols": "FordRzcGetAmpSet"
+  },
+  {
+    "index": "1477",
+    "table_vma": "0x257540",
+    "name": "FordRzcGetCarDriveData",
+    "signature": "(Lcom/lgb/canmodule/CanDataInfo$FordRzcDriveData;)V",
+    "pointer": "0x103c7d",
+    "addr": "0x103c7c",
+    "thumb": "True",
+    "symbols": "FordRzcGetCarDriveData"
+  },
+  {
+    "index": "1556",
+    "table_vma": "0x2578f4",
+    "name": "FordRzcGetChairMsjData",
+    "signature": "(Lcom/lgb/canmodule/CanDataInfo$FordRzcChairMsj;)V",
+    "pointer": "0x106609",
+    "addr": "0x106608",
+    "thumb": "True",
+    "symbols": "FordRzcGetChairMsjData"
+  },
+  {
+    "index": "1557",
+    "table_vma": "0x257900",
+    "name": "FordRzcGetHostInfo",
+    "signature": "(Lcom/lgb/canmodule/CanDataInfo$FordRzcHostInfo;)V",
+    "pointer": "0x1066e5",
+    "addr": "0x1066e4",
+    "thumb": "True",
+    "symbols": "FordRzcGetHostInfo"
+  }
+]

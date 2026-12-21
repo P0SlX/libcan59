@@ -1,0 +1,632 @@
+[
+  {
+    "addr": "0xca2c4",
+    "name": "CCanVolkswagen::SendSourceInfo",
+    "symbols": [
+      "_ZN14CCanVolkswagen14SendSourceInfoEv"
+    ],
+    "source": "abi/media_state.cpp",
+    "return": "unsigned int",
+    "types": [
+      "void*"
+    ],
+    "output": "evidence/typed-formatted-sources/ca2c4.c",
+    "output_sha256": "ddf9f559407edc223c60c7e5e6e33b67ee4291b26f04e45dbbd53e359032fd81",
+    "assertions": "evidence/typed-formatted-sources/ca2c4.assertions",
+    "assertions_sha256": "204988b7b481b5e2cd0a539471b697af5ae94e5c4c8c26fc8998c36e03d00151",
+    "evidence": "evidence/media-state.asm",
+    "assembly_corrections": [
+      "Use int8_t for recovered signed-byte arithmetic/branches (LDRSB/SXTB); byte stores retain the same low eight bits."
+    ],
+    "dependencies": [
+      "_Z10Can_GetVolv",
+      "_Z13Can_GetUIModev",
+      "_Z13Can_IsVolShowv",
+      "_Z13Gan_IsVolMutev",
+      "_Z5Sleepi",
+      "_ZN14CCanVolkswagen11SendCompassEv",
+      "_ZN14CCanVolkswagen8QueryEPSEv",
+      "_ZN4CCan12GetMediaInfoEv",
+      "_ZN4CCan12GetRadioInfoEv",
+      "_ZN4CCan9GetBtInfoEv"
+    ]
+  },
+  {
+    "addr": "0x120a14",
+    "name": "CCanHondaOldSys::SendSourceInfo",
+    "symbols": [
+      "_ZN15CCanHondaOldSys14SendSourceInfoEv"
+    ],
+    "source": "abi/media_state.cpp",
+    "return": "unsigned int",
+    "types": [
+      "void*"
+    ],
+    "output": "evidence/typed-formatted-sources/120a14.c",
+    "output_sha256": "e24a317f1243494f8979d6b8fecfadd429d3a801a7cd17815fe84de9d0f72083",
+    "assertions": "evidence/typed-formatted-sources/120a14.assertions",
+    "assertions_sha256": "70d334749cd23ea215878d109926618d4495276a7d65801e7de546b38c33ef14",
+    "evidence": "evidence/media-state-120a14.asm",
+    "assembly_corrections": [
+      "Recreate contiguous scratch storage using the original stack offsets; preserve adjacent bytes during copies.",
+      "Restore the media denominator from self+0x7d4 and iPod denominator from the third scratch word, both in R1 at the ARM division calls. Keep the 390-byte ID3 block contiguous, with three 130-byte slices. The callback at self+0xb44 receives the relocated block pointer; UI callback is at self+0xb30. Shared time/iPod scratch needs sixteen bytes.",
+      "Use int8_t for recovered signed-byte arithmetic/branches (LDRSB/SXTB); byte stores retain the same low eight bits."
+    ],
+    "dependencies": [
+      "_Z10Can_GetVolv",
+      "_Z12GetLocalTimeP11_SYSTEMTIME",
+      "_Z12GetTickCountv",
+      "_Z13Can_GetUIModev",
+      "_Z13Gan_IsVolMutev",
+      "_Z15Can_GetIpodInfoR11CanIpodInfo",
+      "_ZN15CCanHondaOldSys11PlayControlEh",
+      "_ZN15CCanHondaOldSys7SendID3EhPKt",
+      "_ZN15CCanHondaOldSys8QueryEPSEv",
+      "_ZN15CCanHondaOldSys8TimeCtrlEhhhh",
+      "_ZN4CCan12GetMediaInfoEv",
+      "_ZN4CCan12GetRadioInfoEv",
+      "_ZN4CCan9GetBtInfoEv"
+    ]
+  },
+  {
+    "addr": "0x1233ac",
+    "name": "CCanNissan::SendSourceInfo",
+    "symbols": [
+      "_ZN10CCanNissan14SendSourceInfoEv"
+    ],
+    "source": "abi/media_state.cpp",
+    "return": "unsigned int",
+    "types": [
+      "void*"
+    ],
+    "output": "evidence/typed-formatted-sources/1233ac.c",
+    "output_sha256": "7cc357affbdadfee01b91f6ed2b2148a289233283f4fd694faaf97b0c71182eb",
+    "assertions": "evidence/typed-formatted-sources/1233ac.assertions",
+    "assertions_sha256": "74bfe479cc8cbd175c954f1df72672ee4adb5c740b84fdd271cc2c3ab06678e4",
+    "evidence": "evidence/media-state.asm",
+    "assembly_corrections": [
+      "Recreate contiguous scratch storage using the original stack offsets; preserve adjacent bytes during copies.",
+      "Preserve the three-entry constant Bluetooth-state table at 0x2419b4 and its original unsigned index guard.",
+      "Use int8_t for recovered signed-byte arithmetic/branches (LDRSB/SXTB); byte stores retain the same low eight bits."
+    ],
+    "dependencies": [
+      "_Z10Can_GetVolv",
+      "_Z13Can_GetUIModev",
+      "_Z13Can_IsVolShowv",
+      "_Z13Gan_IsVolMutev",
+      "_Z5Sleepi",
+      "_ZN10CCanNissan10CalcKeyCntEv",
+      "_ZN10CCanNissan11SendCompassEv",
+      "_ZN10CCanNissan11SendPowModeEv",
+      "_ZN10CCanNissan8SendTimeEv",
+      "_ZN10CCanNissan9SendQueryEv",
+      "_ZN4CCan12GetMediaInfoEv",
+      "_ZN4CCan12GetRadioInfoEv",
+      "_ZN4CCan9GetBtInfoEv"
+    ]
+  },
+  {
+    "addr": "0x12366c",
+    "name": "CCanGM::SendSourceInfo",
+    "symbols": [
+      "_ZN6CCanGM14SendSourceInfoEv"
+    ],
+    "source": "abi/media_state.cpp",
+    "return": "unsigned int",
+    "types": [
+      "void*"
+    ],
+    "output": "evidence/typed-formatted-sources/12366c.c",
+    "output_sha256": "179195af300584b552341553bb7c6918f0a9f2641a690e8bf3f4682058806225",
+    "assertions": "evidence/typed-formatted-sources/12366c.assertions",
+    "assertions_sha256": "793c5ae3353a88d134cef968334a45c6c8d25986a8920639197c189cf808a886",
+    "evidence": "evidence/media-state.asm",
+    "assembly_corrections": [
+      "Recreate contiguous scratch storage using the original stack offsets; preserve adjacent bytes during copies.",
+      "GM retains two byte-sized disc flags and a signed 32-bit startup counter; only the assigned low byte of the scratch word is ever transmitted."
+    ],
+    "dependencies": [
+      "_Z12GetTickCountv",
+      "_Z13Can_IsCamModev",
+      "_Z14Can_GetDiscStav",
+      "_Z16Can_IsAvmCamModev"
+    ]
+  },
+  {
+    "addr": "0x12b640",
+    "name": "CCanHyundai::SendSourceInfo",
+    "symbols": [
+      "_ZN11CCanHyundai14SendSourceInfoEv"
+    ],
+    "source": "abi/media_state.cpp",
+    "return": "unsigned int",
+    "types": [
+      "void*"
+    ],
+    "output": "evidence/typed-formatted-sources/12b640.c",
+    "output_sha256": "9279d88d04c9c6241b82cdd1728cc6ddacee43624b2bea3a1faaf109bb9f60b5",
+    "assertions": "evidence/typed-formatted-sources/12b640.assertions",
+    "assertions_sha256": "90b8b16a20ffb6fee675795a4678e677a42583ec236a38470439957ade18da04",
+    "evidence": "evidence/media-state.asm",
+    "assembly_corrections": [
+      "Recreate contiguous scratch storage using the original stack offsets; preserve adjacent bytes during copies.",
+      "The saved R1 high bytes are not transmitted; the one-byte settings command explicitly initializes its low byte.",
+      "Use int8_t for recovered signed-byte arithmetic/branches (LDRSB/SXTB); byte stores retain the same low eight bits."
+    ],
+    "dependencies": [
+      "_Z10Can_GetVolv",
+      "_Z12GetTickCountv",
+      "_Z13Can_GetUIModev",
+      "_Z13Can_IsVolShowv",
+      "_Z13Gan_IsVolMutev",
+      "_Z5Sleepi",
+      "_Z7GetCansh",
+      "_ZN11CCanHyundai10CalcKeyCntEv",
+      "_ZN11CCanHyundai11SendPowModeEv",
+      "_ZN11CCanHyundai12SendListInfoEv",
+      "_ZN11CCanHyundai8SendTimeEv",
+      "_ZN4CCan12GetMediaInfoEv",
+      "_ZN4CCan12GetRadioInfoEv",
+      "_ZN4CCan9GetBtInfoEv",
+      "_ZNK4CCan13GetCanSubTypeEv"
+    ]
+  },
+  {
+    "addr": "0x12c430",
+    "name": "CCanBaojun::SendSrcInfo",
+    "symbols": [
+      "_ZN10CCanBaojun11SendSrcInfoEv"
+    ],
+    "source": "abi/media_state.cpp",
+    "return": "void",
+    "types": [
+      "void*"
+    ],
+    "output": "evidence/typed-formatted-sources/12c430.c",
+    "output_sha256": "8cceed641215b3b6303de42257c9cbae8eb648e9cd53b2c75b2ea0ba6a627c3f",
+    "assertions": "evidence/typed-formatted-sources/12c430.assertions",
+    "assertions_sha256": "cd7f3dcc1577227c72e38315425c228c32d36a589ad5bf08292c0b42beaebe3c",
+    "evidence": "evidence/media-state.asm",
+    "assembly_corrections": [
+      "Restore packet headers and fields omitted by Kuna using stores at 0x12c46e..0x12c542 and 0x12c590..0x12c616. Preserve the Bluetooth transition flag at self+0xf85, one-byte prior state and twenty-byte packet cache."
+    ],
+    "dependencies": [
+      "_Z13Can_GetUIModev",
+      "_ZN4CCan12GetMediaInfoEv",
+      "_ZN4CCan12GetRadioInfoEv",
+      "_ZN4CCan9GetBtInfoEv"
+    ]
+  },
+  {
+    "addr": "0x12eb90",
+    "name": "CCanMZD::SendSourceInfo",
+    "symbols": [
+      "_ZN7CCanMZD14SendSourceInfoEv"
+    ],
+    "source": "abi/media_state.cpp",
+    "return": "unsigned int",
+    "types": [
+      "void*"
+    ],
+    "output": "evidence/typed-formatted-sources/12eb90.c",
+    "output_sha256": "46e4d48c779eddccded372fac2340f57add6c8f43060d2f1643bcbe3167a8f7a",
+    "assertions": "evidence/typed-formatted-sources/12eb90.assertions",
+    "assertions_sha256": "80ddf14682d930c3ce1cca94c517270d2ea996905f39954a2157ddc60b13578c",
+    "evidence": "evidence/media-state.asm",
+    "assembly_corrections": [],
+    "dependencies": [
+      "_Z12GetTickCountv",
+      "_Z13Can_GetUIModev",
+      "_ZN7CCanMZD12SendHostInfoEv",
+      "_ZNK4CCan13GetCanSubTypeEv"
+    ]
+  },
+  {
+    "addr": "0x12ef38",
+    "name": "CCanRzB70::SendSourceInfo",
+    "symbols": [
+      "_ZN9CCanRzB7014SendSourceInfoEv"
+    ],
+    "source": "abi/media_state.cpp",
+    "return": "unsigned int",
+    "types": [
+      "void*"
+    ],
+    "output": "evidence/typed-formatted-sources/12ef38.c",
+    "output_sha256": "6c8adc10e51278cf8c1e5786857b0e856c4a62f898c65a18c37ef65217b18c8d",
+    "assertions": "evidence/typed-formatted-sources/12ef38.assertions",
+    "assertions_sha256": "ed3508adb19e11b2c4141f259d74c274dc9697b2f23617372ee02ec57e7661c3",
+    "evidence": "evidence/media-state.asm",
+    "assembly_corrections": [],
+    "dependencies": [
+      "_Z12GetTickCountv",
+      "_Z13Can_GetUIModev",
+      "_ZN9CCanRzB7012SendHostInfoEv"
+    ]
+  },
+  {
+    "addr": "0x139bbc",
+    "name": "CCanPg3008Scr::SendSourceInfo",
+    "symbols": [
+      "_ZN13CCanPg3008Scr14SendSourceInfoEv"
+    ],
+    "source": "abi/media_state.cpp",
+    "return": "unsigned int",
+    "types": [
+      "void*"
+    ],
+    "output": "evidence/typed-formatted-sources/139bbc.c",
+    "output_sha256": "480ec798e1122417de398d1ea548cd9b02e9c1a3f659dff0808ed8c183f9785d",
+    "assertions": "evidence/typed-formatted-sources/139bbc.assertions",
+    "assertions_sha256": "a22dc6aede38d91128ed8f6e2b173da3de8ba129f193d62289f7c710f3ce3f0a",
+    "evidence": "evidence/media-state-139bbc.asm",
+    "assembly_corrections": [
+      "Recreate contiguous scratch storage using the original stack offsets; preserve adjacent bytes during copies.",
+      "Restore signed duration remainders from R1 at 0x139d30 and 0x139d44, and the two-byte mode payload length held in R3 at 0x139e96. Recover the full 32-byte Bluetooth scratch buffer and its overlapping sixth byte.",
+      "Use int8_t for recovered signed-byte arithmetic/branches (LDRSB/SXTB); byte stores retain the same low eight bits."
+    ],
+    "dependencies": [
+      "_Z10Can_GetBalv",
+      "_Z10Can_GetFadv",
+      "_Z10Can_GetTrev",
+      "_Z10Can_GetVolv",
+      "_Z11Can_GetBassv",
+      "_Z13Can_GetUIModev",
+      "_Z13Gan_IsVolMutev",
+      "_Z5Sleepi",
+      "_ZN4CCan12GetMediaInfoEv",
+      "_ZN4CCan12GetRadioInfoEv",
+      "_ZN4CCan14GetMediaStatusEv",
+      "_ZN4CCan9GetBtInfoEv"
+    ]
+  },
+  {
+    "addr": "0x13db5c",
+    "name": "CCanOldFiesta::SendSourceInfo",
+    "symbols": [
+      "_ZN13CCanOldFiesta14SendSourceInfoEv"
+    ],
+    "source": "abi/media_state.cpp",
+    "return": "unsigned int",
+    "types": [
+      "void*"
+    ],
+    "output": "evidence/typed-formatted-sources/13db5c.c",
+    "output_sha256": "88dc78db8b1fb58727282c046d66ea4f2e31da8f738c467dc9e609fc30270d56",
+    "assertions": "evidence/typed-formatted-sources/13db5c.assertions",
+    "assertions_sha256": "adb24b7fce54ec4f99466f9320b89ae005a3d821c65d8783422ad377dc7006ed",
+    "evidence": "evidence/media-state-13db5c.asm",
+    "assembly_corrections": [
+      "Restore the unsigned remainder returned in R1 by __aeabi_uidivmod. Startup counter comparison is signed BGT at 0x13db68; retry count uses unsigned BHI and starts every fifth tick through 99."
+    ],
+    "dependencies": [
+      "_Z14Can_GetDiscStav"
+    ]
+  },
+  {
+    "addr": "0x1435b8",
+    "name": "CCanBZC200::SendSourceInfo",
+    "symbols": [
+      "_ZN10CCanBZC20014SendSourceInfoEv"
+    ],
+    "source": "abi/media_state.cpp",
+    "return": "unsigned int",
+    "types": [
+      "void*"
+    ],
+    "output": "evidence/typed-formatted-sources/1435b8.c",
+    "output_sha256": "2f911bf5d2c38ffe759880a399893785bd625dafb2ad07920aed4b23b0abbc6f",
+    "assertions": "evidence/typed-formatted-sources/1435b8.assertions",
+    "assertions_sha256": "17d7d709da0e9ba2180727f46587742a640286a7b50cf6337144ed85f21a35fc",
+    "evidence": "evidence/media-state-1435b8.asm",
+    "assembly_corrections": [
+      "Recreate contiguous scratch storage using the original stack offsets; preserve adjacent bytes during copies.",
+      "Preserve byte mode/length/Bluetooth retry globals, signed 32-bit source retry counter (BGT), and separate 20-byte media and 32-byte telephone cache arrays. Contiguous stack storage holds complete formatted payloads.",
+      "Use int8_t for recovered signed-byte arithmetic/branches (LDRSB/SXTB); byte stores retain the same low eight bits."
+    ],
+    "dependencies": [
+      "_Z13Can_GetUIModev",
+      "_Z5Sleepi",
+      "_ZN4CCan12GetMediaInfoEv",
+      "_ZN4CCan12GetRadioInfoEv",
+      "_ZN4CCan9GetBtInfoEv"
+    ]
+  },
+  {
+    "addr": "0x15662c",
+    "name": "CCanPeugeot::SendSourceInfo",
+    "symbols": [
+      "_ZN11CCanPeugeot14SendSourceInfoEv"
+    ],
+    "source": "abi/media_state.cpp",
+    "return": "unsigned int",
+    "types": [
+      "void*"
+    ],
+    "output": "evidence/typed-formatted-sources/15662c.c",
+    "output_sha256": "7e942c3fc41d641d662b648c524d8000e7664d1057dfbad3b83c031c9e83975b",
+    "assertions": "evidence/typed-formatted-sources/15662c.assertions",
+    "assertions_sha256": "2ce0e3526a75bab270594141e0fde5b9aaa61c5498ef0b2650df679b9757bc91",
+    "evidence": "evidence/media-state.asm",
+    "assembly_corrections": [
+      "Recreate contiguous scratch storage using the original stack offsets; preserve adjacent bytes during copies.",
+      "GetArmSta at 0x156500 clears and fills all five output bytes, so the saved unspecified R1 byte is overwritten. Restore the radio remainder from R1 and the final packet length from LDRB R3 at 0x1567a8.",
+      "Use int8_t for recovered signed-byte arithmetic/branches (LDRSB/SXTB); byte stores retain the same low eight bits."
+    ],
+    "dependencies": [
+      "_Z10Can_GetVolv",
+      "_Z13Can_GetUIModev",
+      "_ZN11CCanPeugeot7SendStaEv",
+      "_ZN11CCanPeugeot9GetArmStaEP8PgArmSta",
+      "_ZN4CCan12GetMediaInfoEv",
+      "_ZN4CCan12GetRadioInfoEv"
+    ]
+  },
+  {
+    "addr": "0x15aa8c",
+    "name": "CCanToyotaSpy::SendSourceInfo",
+    "symbols": [
+      "_ZN13CCanToyotaSpy14SendSourceInfoEv"
+    ],
+    "source": "abi/media_state.cpp",
+    "return": "unsigned int",
+    "types": [
+      "void*"
+    ],
+    "output": "evidence/typed-formatted-sources/15aa8c.c",
+    "output_sha256": "2b0815fbf2a98b886da8e0a8d575fa3fac0655f69d873d424400ed3d4efe322b",
+    "assertions": "evidence/typed-formatted-sources/15aa8c.assertions",
+    "assertions_sha256": "5e94561fcd20ba93557839fb30e48a1dc47c5a0d10830debbb8e6ccacb52fa91",
+    "evidence": "evidence/media-state.asm",
+    "assembly_corrections": [
+      "Use int8_t for recovered signed-byte arithmetic/branches (LDRSB/SXTB); byte stores retain the same low eight bits."
+    ],
+    "dependencies": [
+      "_Z10Can_GetVolv",
+      "_Z13Can_GetUIModev",
+      "_Z13Can_IsVolShowv",
+      "_Z13Gan_IsVolMutev",
+      "_Z5Sleepi",
+      "_ZN13CCanToyotaSpy11SendCompassEv",
+      "_ZN13CCanToyotaSpy8QueryEPSEv",
+      "_ZN4CCan12GetMediaInfoEv",
+      "_ZN4CCan12GetRadioInfoEv",
+      "_ZN4CCan9GetBtInfoEv"
+    ]
+  },
+  {
+    "addr": "0x15c654",
+    "name": "CCanLexusIs250::SendSourceInfo",
+    "symbols": [
+      "_ZN14CCanLexusIs25014SendSourceInfoEv"
+    ],
+    "source": "abi/media_state.cpp",
+    "return": "unsigned int",
+    "types": [
+      "void*"
+    ],
+    "output": "evidence/typed-formatted-sources/15c654.c",
+    "output_sha256": "c0f5c6fc6c95ba66e9eb80ecca6a987f0164e7de1021f12031ff43516b0efde6",
+    "assertions": "evidence/typed-formatted-sources/15c654.assertions",
+    "assertions_sha256": "d3c8b404599319805d37f296e880e7f92860965be0731e82f86734ab642b40e7",
+    "evidence": "evidence/media-state.asm",
+    "assembly_corrections": [
+      "Use int8_t for recovered signed-byte arithmetic/branches (LDRSB/SXTB); byte stores retain the same low eight bits."
+    ],
+    "dependencies": [
+      "_Z13Can_GetUIModev",
+      "_ZN14CCanLexusIs2508AudioSetEh",
+      "_ZN4CCan9GetBtInfoEv"
+    ]
+  },
+  {
+    "addr": "0x18c4f4",
+    "name": "CCanHondaOd::SendSourceInfo",
+    "symbols": [
+      "_ZN11CCanHondaOd14SendSourceInfoEv"
+    ],
+    "source": "abi/media_state.cpp",
+    "return": "unsigned int",
+    "types": [
+      "void*"
+    ],
+    "output": "evidence/typed-formatted-sources/18c4f4.c",
+    "output_sha256": "742aed1f97c02f6a5f4450afb23b7c6123ac2772d392d54306ff979e17abb1f1",
+    "assertions": "evidence/typed-formatted-sources/18c4f4.assertions",
+    "assertions_sha256": "5f788a02c1c77eb7482fca80d874d183a81f1dcbc8416187204265cc15ab9178",
+    "evidence": "evidence/media-state.asm",
+    "assembly_corrections": [
+      "Use int8_t for recovered signed-byte arithmetic/branches (LDRSB/SXTB); byte stores retain the same low eight bits."
+    ],
+    "dependencies": [
+      "_Z13Can_GetUIModev",
+      "_ZN11CCanHondaOd8AudioSetEh",
+      "_ZN4CCan9GetBtInfoEv"
+    ]
+  },
+  {
+    "addr": "0x194314",
+    "name": "CCanNissanRzc::SendSourceInfo",
+    "symbols": [
+      "_ZN13CCanNissanRzc14SendSourceInfoEv"
+    ],
+    "source": "abi/media_state.cpp",
+    "return": "unsigned int",
+    "types": [
+      "void*"
+    ],
+    "output": "evidence/typed-formatted-sources/194314.c",
+    "output_sha256": "4f2d1e6c453fea8c2ae75aa8a52fa9ed56423bd03050a102de90f5828ec56e39",
+    "assertions": "evidence/typed-formatted-sources/194314.assertions",
+    "assertions_sha256": "e06753919b3de90ea0355278eca545330c713636514a2d8ea78e927e2df1c09d",
+    "evidence": "evidence/media-state.asm",
+    "assembly_corrections": [
+      "Recreate contiguous scratch storage using the original stack offsets; preserve adjacent bytes during copies.",
+      "The temporary three-byte scalar holds bits 8..31 of a word; senderConcat masks its width explicitly.",
+      "Preserve the three-entry constant Bluetooth-state table at 0x244780 and its original unsigned index guard.",
+      "Use int8_t for recovered signed-byte arithmetic/branches (LDRSB/SXTB); byte stores retain the same low eight bits."
+    ],
+    "dependencies": [
+      "_Z10Can_GetVolv",
+      "_Z13Can_GetUIModev",
+      "_Z13Can_IsVolShowv",
+      "_Z13Gan_IsVolMutev",
+      "_Z5Sleepi",
+      "_ZN13CCanNissanRzc10CalcKeyCntEv",
+      "_ZN13CCanNissanRzc11SendID3InfoEv",
+      "_ZN13CCanNissanRzc13AmpConfigTaskEv",
+      "_ZN13CCanNissanRzc15DealInfoRzcUserEv",
+      "_ZN13CCanNissanRzc8QueryEpsEv",
+      "_ZN13CCanNissanRzc8SendTimeEv",
+      "_ZN13CCanNissanRzc9SendQueryEv",
+      "_ZN4CCan12GetMediaInfoEv",
+      "_ZN4CCan12GetRadioInfoEv",
+      "_ZN4CCan9GetBtInfoEv",
+      "_ZNK4CCan13GetCanSubTypeEv"
+    ]
+  },
+  {
+    "addr": "0x1afae0",
+    "name": "CCanMitSubishiRzc::SendSrcInfo",
+    "symbols": [
+      "_ZN17CCanMitSubishiRzc11SendSrcInfoEv"
+    ],
+    "source": "abi/media_state.cpp",
+    "return": "void",
+    "types": [
+      "void*"
+    ],
+    "output": "evidence/typed-formatted-sources/1afae0.c",
+    "output_sha256": "c112d2a282f3e0ce2d3efabe6407db047e3bf527b87ae890fcadc8bef5de1d71",
+    "assertions": "evidence/typed-formatted-sources/1afae0.assertions",
+    "assertions_sha256": "18a7f8c7c019ef3ee410b50a7e76600d4ff527e4b5d5463f37d102df1f43c0c0",
+    "evidence": "evidence/media-state.asm",
+    "assembly_corrections": [
+      "Recreate contiguous scratch storage using the original stack offsets; preserve adjacent bytes during copies.",
+      "Use int8_t for recovered signed-byte arithmetic/branches (LDRSB/SXTB); byte stores retain the same low eight bits."
+    ],
+    "dependencies": [
+      "_Z12GetTickCountv",
+      "_Z13Can_GetUIModev",
+      "_ZN4CCan12GetRadioInfoEv",
+      "_ZN4CCan9GetBtInfoEv"
+    ]
+  },
+  {
+    "addr": "0x1cf1e8",
+    "name": "CCanNissanBnr::SendSourceInfo",
+    "symbols": [
+      "_ZN13CCanNissanBnr14SendSourceInfoEv"
+    ],
+    "source": "abi/media_state.cpp",
+    "return": "unsigned int",
+    "types": [
+      "void*"
+    ],
+    "output": "evidence/typed-formatted-sources/1cf1e8.c",
+    "output_sha256": "0e5aeb14dd91b84c0ef0c875e2774ec3450c41d16bb6d830f9dca80dd12cd73c",
+    "assertions": "evidence/typed-formatted-sources/1cf1e8.assertions",
+    "assertions_sha256": "8e75c743d77a81f5c0b4d5933e02a900a2189839babedaf70dd78d82920f8135",
+    "evidence": "evidence/media-state.asm",
+    "assembly_corrections": [
+      "Recreate contiguous scratch storage using the original stack offsets; preserve adjacent bytes during copies.",
+      "Preserve the three-entry constant Bluetooth-state table at 0x245cf0 and its original unsigned index guard.",
+      "Use int8_t for recovered signed-byte arithmetic/branches (LDRSB/SXTB); byte stores retain the same low eight bits."
+    ],
+    "dependencies": [
+      "_Z10Can_GetVolv",
+      "_Z13Can_GetUIModev",
+      "_Z13Can_IsVolShowv",
+      "_Z13Gan_IsVolMutev",
+      "_Z5Sleepi",
+      "_ZN13CCanNissanBnr10CalcKeyCntEv",
+      "_ZN13CCanNissanBnr8QueryEPSEv",
+      "_ZN13CCanNissanBnr8SendTimeEv",
+      "_ZN4CCan12GetMediaInfoEv",
+      "_ZN4CCan12GetRadioInfoEv",
+      "_ZN4CCan9GetBtInfoEv"
+    ]
+  },
+  {
+    "addr": "0x1de3d4",
+    "name": "CCanBzC200Lz::SendSourceInfo",
+    "symbols": [
+      "_ZN12CCanBzC200Lz14SendSourceInfoEv"
+    ],
+    "source": "abi/media_state.cpp",
+    "return": "unsigned int",
+    "types": [
+      "void*"
+    ],
+    "output": "evidence/typed-formatted-sources/1de3d4.c",
+    "output_sha256": "b4a5df0dd5a4872669423b157bc41c2ffb47bdfa5f9682295477e2438e15e707",
+    "assertions": "evidence/typed-formatted-sources/1de3d4.assertions",
+    "assertions_sha256": "0289157df720e79901333b90a57f242a0c8cf8c2d3155f9701fdc38be2a2ccff",
+    "evidence": "evidence/media-state-1de3d4.asm",
+    "assembly_corrections": [
+      "Recreate contiguous scratch storage using the original stack offsets; preserve adjacent bytes during copies.",
+      "Preserve byte mode/length/Bluetooth retry globals, signed 32-bit source retry counter (BGT), and separate 20-byte media and 32-byte telephone cache arrays. Contiguous stack storage holds complete formatted payloads.",
+      "Use int8_t for recovered signed-byte arithmetic/branches (LDRSB/SXTB); byte stores retain the same low eight bits."
+    ],
+    "dependencies": [
+      "_Z13Can_GetUIModev",
+      "_Z5Sleepi",
+      "_ZN12CCanBzC200Lz8QueryEpsEv",
+      "_ZN4CCan12GetMediaInfoEv",
+      "_ZN4CCan12GetRadioInfoEv",
+      "_ZN4CCan9GetBtInfoEv"
+    ]
+  },
+  {
+    "addr": "0x1ed668",
+    "name": "CCanDayunTS::SendSrcInfo",
+    "symbols": [
+      "_ZN11CCanDayunTS11SendSrcInfoEv"
+    ],
+    "source": "abi/media_state.cpp",
+    "return": "void",
+    "types": [
+      "void*"
+    ],
+    "output": "evidence/typed-formatted-sources/1ed668.c",
+    "output_sha256": "369cb7a93f65c4f03b2780dc5976af92a669cfa27c5c97330dd28b2e6a00ff01",
+    "assertions": "evidence/typed-formatted-sources/1ed668.assertions",
+    "assertions_sha256": "21b1f158095a1b2f268191d041cafa101e6b120537179dc22fe322d98a505ead",
+    "evidence": "evidence/media-state.asm",
+    "assembly_corrections": [
+      "Recreate contiguous scratch storage using the original stack offsets; preserve adjacent bytes during copies.",
+      "Both two-byte Dayun packets explicitly write their low bytes at 0x1ed696/0x1ed69e and 0x1ed6d2/0x1ed6da; the saved R1 high bytes are outside the payload and modeled as zero."
+    ],
+    "dependencies": [
+      "_Z12GetTickCountv",
+      "_ZN4CCan11CurrenPowerEv"
+    ]
+  },
+  {
+    "addr": "0x1f85dc",
+    "name": "CCanToyotaTd::SendSrcInfo",
+    "symbols": [
+      "_ZN12CCanToyotaTd11SendSrcInfoEv"
+    ],
+    "source": "abi/media_state.cpp",
+    "return": "void",
+    "types": [
+      "void*"
+    ],
+    "output": "evidence/typed-formatted-sources/1f85dc.c",
+    "output_sha256": "61bf27e27ff93e20c1fe50bbcf0dad46d5ae4dc39f3b5ea53c0150139d282cc0",
+    "assertions": "evidence/typed-formatted-sources/1f85dc.assertions",
+    "assertions_sha256": "e6d86a26556e5c084825d192f330f7da13d68889457cba1036637e0247b94c16",
+    "evidence": "evidence/media-state.asm",
+    "assembly_corrections": [
+      "Recreate contiguous scratch storage using the original stack offsets; preserve adjacent bytes during copies.",
+      "Use int8_t for recovered signed-byte arithmetic/branches (LDRSB/SXTB); byte stores retain the same low eight bits."
+    ],
+    "dependencies": [
+      "_Z12GetTickCountv",
+      "_Z13Can_GetUIModev",
+      "_Z16Can_GetMediaInfoR13Can_MediaInfo",
+      "_ZN4CCan12GetRadioInfoEv"
+    ]
+  }
+]

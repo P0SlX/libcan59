@@ -1,0 +1,28 @@
+{
+  "result": "pass",
+  "tests": 3,
+  "sanitizers": [
+    "address",
+    "undefined"
+  ],
+  "compiler": "clang version 21.1.8 (Fedora 21.1.8-6.fc43)",
+  "flags": "-fsanitize=address,undefined -fno-omit-frame-pointer",
+  "environment": {
+    "ASAN_OPTIONS": "detect_leaks=0",
+    "UBSAN_OPTIONS": "halt_on_error=1"
+  },
+  "scope": "Portable and JNI host semantics plus portable example. Leak checking disabled because LeakSanitizer cannot run under this sandbox. The installed-package consumer is checked separately without instrumentation.",
+  "output": "Internal ctest changing into directory: /tmp/can59-maintenance-sanitizers-clang\nTest project /tmp/can59-maintenance-sanitizers-clang\n    Start 1: source_semantics\n1/3 Test #1: source_semantics .................   Passed    0.01 sec\n    Start 2: jni_semantics\n2/3 Test #2: jni_semantics ....................   Passed    0.00 sec\n    Start 3: portable_example\n3/3 Test #3: portable_example .................   Passed    0.00 sec\n\n100% tests passed, 0 tests failed out of 3\n\nTotal Test time (real) =   0.02 sec\n",
+  "source_sha256": {
+    "examples/portable_demo.cpp": "185299869c862899530dd0e62a3f26cc9e9cd97dae14d40aeea83b8e59638e2d",
+    "include/can59/CCan.hpp": "4565531ece7f481b69e92f78d6319d1503e8052990dddf94323a6833465c568f",
+    "include/can59/CCanBMWX1.hpp": "ba6c606fbb18c6aee3f38f90ac2fe1f7fe2f5b93141031d7443979b9b28328b3",
+    "include/can59/NativeState.hpp": "b4e66ce0b3147261f7190efa1cd2327bd5590fe60158a540da6153f0664d8ad2",
+    "src/CCan.cpp": "4a39b7af79d17e678b45b8de18c895ecee808aeb0bf0cf83eb710f1747460046",
+    "src/CCanBMWX1.cpp": "8182ecdf142b6d631e2f563bf1985bf9093da6202e08e9c169e379260133904d",
+    "src/CJNIHandler.cpp": "07958fa64ea92edb37215cffeb66b1849127c3ac98899f537989100c1c72eba4",
+    "src/CJNIUIHandler.cpp": "fc594589d26932b4d5e563a7c444d002662f24a827adb8a81dc7038581f277d8",
+    "tests/jni_tests.cpp": "0c27a5224167d39fdb9f38e904209ed3d19d471815e45172ce34432e5705e374",
+    "tests/source_tests.cpp": "1c00efc9858a3304a6ccefaf66d73b345f314b5c995f374a0002289209a65e4d"
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "functions": 14,
+  "trials_per_function": 24576,
+  "comparisons": 344064,
+  "recording_dependencies": 11,
+  "reference_call_sites": 76,
+  "returncode": 0,
+  "stdout": "PASS: formatted source packets, exact format arguments, full objects and transmitted bytes match original ARM\n",
+  "stderr": "",
+  "scope": "All 256 UI mode values, 32 state configurations and three successive calls; the six or seven defined radio band codes for each profile, bounded FM/AM frequencies, presets zero through six, tracks one through 999 and valid time fields. Bluetooth state ranges from zero to four; phone strings contain zero through twelve digits. Call durations exercise second/minute boundaries and the original eight-bit minute truncation, up to 32767 seconds; MZD time fields remain below 6000 seconds. Mute and volume visibility vary independently. Compare full objects with guards, defined return values, ordered dependency calls and every transmitted byte. Typed doubles provide radio/media/Bluetooth/date data and can mutate the object and outgoing payload. Clock values advance and include uint32 wraparound. The formatter records exact strings and integer/IEEE-754 arguments, then supplies deterministic decimal text with the requested width/precision; this checks caller behavior and packet layout, not libc decimal-rounding equivalence. Original sender instructions execute unchanged; direct dependency call sites and virtual table entries are routed to the same recording doubles.",
+  "source_sha256": {
+    "../libcan59.so": "2b2b7f57833299ce909706a4e23549bcfe0f1d106ef3204243a0fc4098e45a84",
+    "../reverse-engineering/recovered/index.json": "7852b78f9e76af7d9d7b2dcdf6b82eb92a8d782e9da8106342f30c7caeda02ac",
+    "../reverse-engineering/scripts/inventory.py": "3e0d6f0f5af8b921d15ee902aed0e13ceb7c4ff3965ee3f6407729552b6c0240",
+    "abi/media_details.cpp": "8045c60fde0b8f00097bdb12025dd826b7efa2c6504e0e461fc8afeae5595822",
+    "include/can59/abi/MediaDetails.hpp": "bd0c1fbe534525bb637b87038dc641dbe7b6009ea03f86d0f6da466c7ac1d766",
+    "reports/media-details-dependencies.json": "ffbd384ffae8a68fffa0719e311fa747796a4baa5ff880f3ec6edfae02a9eca0",
+    "reports/media-details.json": "ac11353d2e96db4dbf5a3fa4f709dc6ba84792ae235fdbf6f13b38b5fdce56a3",
+    "tests/support/legacy_symbols.hpp": "122fbb4a0acb8908e20ddf59b02134c6052b84bb9962091f1faf5e5e34926f76",
+    "tools/test_media_details_arm.py": "d080f6c9d38372faa2f4466e1e697b51800457ac22909f218e6cf27a21ff3dc1",
+    "tools/test_provenance.py": "a3f50e9681685ddcbec00b70afe27d0838b5a59346caf37f287c621e5e9a9ebb",
+    "tools/toolchain.py": "ea525fa4ab4b06c3fc3c2c41c3f3ca70de20e403104288cc658a43c309c50120"
+  }
+}

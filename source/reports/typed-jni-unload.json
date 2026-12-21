@@ -1,0 +1,34 @@
+[
+  {
+    "addr": "0xc44b8",
+    "name": "JNI_OnUnLoad",
+    "symbols": [
+      "_Z12JNI_OnUnLoadP7_JavaVMPv"
+    ],
+    "source": "abi/jni_unload.cpp",
+    "returncode": 0,
+    "evidence": "evidence/jni-unload.asm",
+    "output": "evidence/typed-jni-unload/c44b8.c",
+    "output_sha256": "68907eb7ae7a43bba0b5fe4f85edffe6927022cd287fd8f254a1eb25e718e1f9",
+    "assertions": "evidence/typed-jni-unload/batch.assertions",
+    "assertions_sha256": "5431d66f0d8188680af34e10bca8cc380aa016a93310c0047be0be39ef99e3dd",
+    "json_output": "evidence/typed-jni-unload/batch.json",
+    "json_sha256": "e5a487a9c1b2567efc24147767fda47b993b2bf486386785f3eb04a07da547fa"
+  },
+  {
+    "addr": "0xcabc0",
+    "name": "CanJniFuncUnRegister",
+    "symbols": [
+      "_Z20CanJniFuncUnRegisterv"
+    ],
+    "source": "abi/jni_unload.cpp",
+    "returncode": 0,
+    "evidence": "evidence/jni-unload.asm",
+    "output": "evidence/typed-jni-unload/cabc0.c",
+    "output_sha256": "bae5d925901b1b899ff1087af34b4d89252ef1ec1c114a6d4dca637061abb4f6",
+    "assertions": "evidence/typed-jni-unload/batch.assertions",
+    "assertions_sha256": "5431d66f0d8188680af34e10bca8cc380aa016a93310c0047be0be39ef99e3dd",
+    "json_output": "evidence/typed-jni-unload/batch.json",
+    "json_sha256": "e5a487a9c1b2567efc24147767fda47b993b2bf486386785f3eb04a07da547fa"
+  }
+]

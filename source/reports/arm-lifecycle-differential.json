@@ -1,0 +1,21 @@
+{
+  "functions": 239,
+  "trials_per_function": 8,
+  "comparisons": 1912,
+  "returncode": 0,
+  "stdout": "PASS: lifecycle order, delays, redispatch, object memory and returns match original ARM\n",
+  "stderr": "",
+  "scope": "Whole native Start/Stop functions versus original ARM. Recording disconnect, sleep and virtual connect dependencies; callback-induced vtable changes, ordered events, all object bytes and r0 returns.",
+  "source_sha256": {
+    "../libcan59.so": "2b2b7f57833299ce909706a4e23549bcfe0f1d106ef3204243a0fc4098e45a84",
+    "../reverse-engineering/recovered/index.json": "7852b78f9e76af7d9d7b2dcdf6b82eb92a8d782e9da8106342f30c7caeda02ac",
+    "../reverse-engineering/scripts/inventory.py": "3e0d6f0f5af8b921d15ee902aed0e13ceb7c4ff3965ee3f6407729552b6c0240",
+    "abi/lifecycle.cpp": "94b268825bd8bdfeef499c7fb36e14d4b11056e5002068504b4f5ce8337e2c66",
+    "include/can59/abi/Lifecycle.hpp": "3a857688bd9ed4b911555d640a640cad25853aa7c2bf0c2b06081ae140999e13",
+    "reports/lifecycle.json": "8ca9c2882777a1ba7ebd31a4edda05df76b42be1c2e832082fc592588ff939d2",
+    "tests/support/legacy_symbols.hpp": "122fbb4a0acb8908e20ddf59b02134c6052b84bb9962091f1faf5e5e34926f76",
+    "tools/test_lifecycle_arm.py": "30dadcf4d77911de0c69f6e83719739faac77e8db394ebe37203a3049ffc0261",
+    "tools/test_provenance.py": "a3f50e9681685ddcbec00b70afe27d0838b5a59346caf37f287c621e5e9a9ebb",
+    "tools/toolchain.py": "ea525fa4ab4b06c3fc3c2c41c3f3ca70de20e403104288cc658a43c309c50120"
+  }
+}

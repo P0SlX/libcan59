@@ -1,0 +1,24 @@
+{
+  "functions": 5,
+  "trials_per_function": 2048,
+  "comparisons": 10240,
+  "guard_cases": 12,
+  "returncode": 0,
+  "stdout": "PASS: OldFiesta persistence calls, defined disk bytes, checksum and object state match original ARM; short-read guard passes\n",
+  "stderr": "",
+  "scope": "Five persistence methods versus original ARM using in-memory filesystem doubles. Open/directory failures, five reported file lengths, valid/bad checksums, write failures, call order, defined file bytes and complete object memory. Reserved output byte 7 is excluded from equality because its original value is unspecified; source writes zero. Incomplete reads are tested only against the new reset behavior, not the original.",
+  "source_sha256": {
+    "../libcan59.so": "2b2b7f57833299ce909706a4e23549bcfe0f1d106ef3204243a0fc4098e45a84",
+    "../reverse-engineering/recovered/index.json": "7852b78f9e76af7d9d7b2dcdf6b82eb92a8d782e9da8106342f30c7caeda02ac",
+    "../reverse-engineering/scripts/inventory.py": "3e0d6f0f5af8b921d15ee902aed0e13ceb7c4ff3965ee3f6407729552b6c0240",
+    "abi/fiesta_persistence.cpp": "c336846a6df9b57cda3f518d6ac86eb48ebc1edc038af9a908703145d97f003a",
+    "include/can59/NativeState.hpp": "b4e66ce0b3147261f7190efa1cd2327bd5590fe60158a540da6153f0664d8ad2",
+    "include/can59/abi/CCan.hpp": "fd6fc65fc413e86b11ca92f407d78328ef0d83a46e555df35c8cfcd0e1fa79b3",
+    "include/can59/abi/CCanOldFiesta.hpp": "afa80e20f0e383ea2297d4e75b82c57ae0b75392c2ccc9c8bd15eed5a0f4e778",
+    "reports/fiesta-persistence.json": "a63acc1cdb6d6e9165c4953bceb2879d6ed464bb492a1d979a4b81f95d191029",
+    "tests/support/legacy_symbols.hpp": "122fbb4a0acb8908e20ddf59b02134c6052b84bb9962091f1faf5e5e34926f76",
+    "tools/test_fiesta_persistence_arm.py": "fe50b7fca394c48d5cd099ef41627714bdf45ac20ab5e9b18b225bc1618bfd24",
+    "tools/test_provenance.py": "a3f50e9681685ddcbec00b70afe27d0838b5a59346caf37f287c621e5e9a9ebb",
+    "tools/toolchain.py": "ea525fa4ab4b06c3fc3c2c41c3f3ca70de20e403104288cc658a43c309c50120"
+  }
+}

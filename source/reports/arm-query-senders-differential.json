@@ -1,0 +1,30 @@
+{
+  "functions": 206,
+  "trials_per_function": 65536,
+  "comparisons": 13500416,
+  "runtime_sleep_comparisons": 112,
+  "linked_native_query_dependencies": 44,
+  "recording_dependencies": 5,
+  "reference_call_sites": 214,
+  "returncode": 0,
+  "stdout": "PASS: profile queries, full objects, transmitted bytes, retained pointers and ordered dependencies match original ARM\n",
+  "stderr": "",
+  "scope": "Offline ARM comparison of profile Query/QueryEps/QueryEPS routines, complete objects and guards, ordered dependency/virtual calls, transmitted bytes and successive retained-state calls. Two independent timer gates are initialized around thresholds (including exact effective tick values), camera and AVM flags vary independently, and clocks include unsigned wraparound. The first byte argument covers all 256 values; additional bytes cover boundary configurations and independent affine patterns. NeZa signed-int inputs include 32-bit boundaries and varied upper/lower bytes. Four successive calls include unchanged then advancing clock. Internal query calls, 44 existing native query helpers and Sleep execute reconstructed sources; remaining dependencies and usleep are recording doubles. No hardware access.",
+  "source_sha256": {
+    "../libcan59.so": "2b2b7f57833299ce909706a4e23549bcfe0f1d106ef3204243a0fc4098e45a84",
+    "../reverse-engineering/recovered/index.json": "7852b78f9e76af7d9d7b2dcdf6b82eb92a8d782e9da8106342f30c7caeda02ac",
+    "../reverse-engineering/scripts/inventory.py": "3e0d6f0f5af8b921d15ee902aed0e13ceb7c4ff3965ee3f6407729552b6c0240",
+    "abi/native_commands.cpp": "c52d7479a460abd1330a9f73d64aedb9e425c69064dbf5899ae081fb1e7cd468",
+    "abi/query_senders.cpp": "e0f44fac62975d6ccde5da1bb0f47d0916212d019c28e192d716209fd65fc35b",
+    "abi/runtime_sleep.cpp": "5b034c77ef28f323f02df1ae42641855f780d03c197f22bffe51b647f34d682b",
+    "include/can59/abi/QuerySenders.hpp": "0d9350426b6ec375c4673752236767f1d6e95e772e4185170fbc42cfed54b466",
+    "include/can59/abi/Runtime.hpp": "719a0450b0e628272a36245d42b4b7172c44432c88837d0c9594e49dff26ac1f",
+    "reports/native-commands.json": "1ce7a1dfe3a48e2f761967aaafca354cb32a6e9115b35361aca5740125ffd0a5",
+    "reports/query-senders-dependencies.json": "834af424fcd51e1eec124f5d6bc9b9b4ebc0388fce2207a6f3b117c52317fb92",
+    "reports/query-senders.json": "559cd711afe9238fe2e5462290e842d9aa6c640cbddd48e57215bc3848d9e218",
+    "tests/support/legacy_symbols.hpp": "122fbb4a0acb8908e20ddf59b02134c6052b84bb9962091f1faf5e5e34926f76",
+    "tools/test_provenance.py": "a3f50e9681685ddcbec00b70afe27d0838b5a59346caf37f287c621e5e9a9ebb",
+    "tools/test_query_senders_arm.py": "f9eeb17d7f7d32cdbbf47fdf4960b1dc11d1f58bd2036e1e7746a6c45ffcb5e8",
+    "tools/toolchain.py": "ea525fa4ab4b06c3fc3c2c41c3f3ca70de20e403104288cc658a43c309c50120"
+  }
+}

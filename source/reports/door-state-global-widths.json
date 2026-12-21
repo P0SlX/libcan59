@@ -1,0 +1,23 @@
+{
+  "globals": 1,
+  "bytes": 4,
+  "resolved_accesses": {
+    "0x25c074": [
+      {
+        "function": "0x1d7910",
+        "instruction": "0x1d7920",
+        "operation": "ldr",
+        "width": 4,
+        "text": "1d7920: 6819         \tldr\tr1, [r3]"
+      },
+      {
+        "function": "0x1d7910",
+        "instruction": "0x1d7928",
+        "operation": "str",
+        "width": 4,
+        "text": "1d7928: 601a         \tstr\tr2, [r3]"
+      }
+    ]
+  },
+  "scope": "Original PC-relative load/store width evidence in selected function bodies; concrete references, not a whole-program alias analysis."
+}

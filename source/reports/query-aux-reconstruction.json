@@ -1,0 +1,15 @@
+{
+  "family": "Auxiliary profile queries",
+  "reconstructed": 48,
+  "pending": [],
+  "reconstruction": [
+    "Original mangled names and ARM32 parameter types are preserved.",
+    "Volkswagen/ToyotaSpy QueryCarInfo send the 0x41 command with subcommand 1 when uncached, sleep 50 ms, then send subcommand 2. The lower payload byte remains shared across calls; saved-register bytes beyond the two-byte transmitted length are removed.",
+    "BMW_Mini QueryInfo writes its single byte using a predecrement stack store; reconstruct an explicit byte variable.",
+    "Renaul QueryInfo and FordMondeo2013Wc QueryCarInfo return zero when rate limited, otherwise preserve the direct Query callee R0. Those two dependency return contracts are explicitly unsigned.",
+    "BZ logging routines preserve mode, device index, current item/count, readiness flags, branch ordering and exact buffer-clear extents."
+  ],
+  "differential_evidence": "arm-query-aux-differential.json",
+  "assembly_sha256": "979bd614b6c35db91ceaec243ef13afdbb174b7461a12a5c45643b21d04b6530",
+  "scope": "Production is C++ source and does not embed or load the original ELF. QEMU fixtures execute only offline with recording external dependencies; no vehicle communication."
+}

@@ -1,0 +1,97 @@
+{
+  "functions": 63,
+  "signatures": {
+    "void*,unsigned char*": 62,
+    "void*,unsigned char": 1
+  },
+  "globals": {
+    "dat_25bbd8": [
+      "0x131840"
+    ],
+    "dat_25bc0c": [
+      "0x13ec38"
+    ],
+    "dat_25bc74": [
+      "0x14884c"
+    ],
+    "dat_25bc92": [
+      "0x14a7dc"
+    ],
+    "dat_25bd80": [
+      "0x1782f8"
+    ],
+    "dat_25be85": [
+      "0x18f1fc"
+    ],
+    "dat_25bf88": [
+      "0x1b6464"
+    ],
+    "dat_25bf8c": [
+      "0x1b6938"
+    ],
+    "dat_25bfe0": [
+      "0x1c6170"
+    ],
+    "dat_25c0c0": [
+      "0x1deb90"
+    ],
+    "dat_25c110": [
+      "0x1f6d94"
+    ]
+  },
+  "special": {
+    "code": [
+      "0x11eed6",
+      "0x1641e6",
+      "0x17074c",
+      "0x1792be",
+      "0x1ccdde",
+      "0x1d915c",
+      "0x1dc6fa",
+      "0x1f18e8",
+      "0x1f77ae"
+    ],
+    "memset": [
+      "0x131840",
+      "0x1424ec",
+      "0x1428a6",
+      "0x14a7dc",
+      "0x159ce6",
+      "0x159d6c",
+      "0x1782f8",
+      "0x1f96e8"
+    ],
+    "memcpy": [
+      "0x18f1fc"
+    ]
+  },
+  "dependencies": {
+    "_ZN4CCan7GotoWinEi": {
+      "addr": "0xc48d0",
+      "name": "CCan::GotoWin(int)",
+      "symbol": "_ZN4CCan7GotoWinEi",
+      "types": [
+        "void*",
+        "int"
+      ],
+      "return": "unsigned int",
+      "member": true,
+      "inferred_kuna_return": "unsigned int"
+    },
+    "_ZN10CCanZtDMx58CalcWarnEh": {
+      "addr": "0x142882",
+      "name": "CCanZtDMx5::CalcWarn(unsigned char)",
+      "symbol": "_ZN10CCanZtDMx58CalcWarnEh",
+      "types": [
+        "void*",
+        "unsigned char"
+      ],
+      "return": "unsigned int",
+      "member": true,
+      "inferred_kuna_return": "unsigned int"
+    }
+  },
+  "table_references": {},
+  "phase": "reconstructed; full ARM differential campaign passed",
+  "validation": "reports/arm-tpms-decoders-differential.json"
+}

@@ -1,0 +1,22 @@
+{
+  "functions": 10,
+  "trials_per_function": 1024,
+  "comparisons": 10240,
+  "returncode": 0,
+  "stdout": "PASS: equalizer object, vtable dispatch, frames, singleton state and returns match original ARM\n",
+  "stderr": "",
+  "scope": "Ten CCanEQ methods versus original ARM: object bytes, restored base vtable, singleton pointer, bounds for valid EQ levels, frame construction and virtual calls. Sending uses completed frame sizes 0..64. Physical send and freeing are recording doubles; void returns excluded.",
+  "source_sha256": {
+    "../libcan59.so": "2b2b7f57833299ce909706a4e23549bcfe0f1d106ef3204243a0fc4098e45a84",
+    "../reverse-engineering/recovered/index.json": "7852b78f9e76af7d9d7b2dcdf6b82eb92a8d782e9da8106342f30c7caeda02ac",
+    "../reverse-engineering/scripts/inventory.py": "3e0d6f0f5af8b921d15ee902aed0e13ceb7c4ff3965ee3f6407729552b6c0240",
+    "abi/equalizer.cpp": "1e27b4907bff5603ae970a2bd731f9ac756a2b16e6accd4797d2bba13f92bfbc",
+    "include/can59/abi/CCanEQ.hpp": "2f628951ef2fd19f4be4f9eaefc67372fa0e257f821ad338da2e9e23b2dbb016",
+    "include/can59/abi/Runtime.hpp": "719a0450b0e628272a36245d42b4b7172c44432c88837d0c9594e49dff26ac1f",
+    "reports/equalizer.json": "74afc139cbe497ca1097fd4b657e4959a3a702fbecabf41db927de387df0cca2",
+    "tests/support/legacy_symbols.hpp": "122fbb4a0acb8908e20ddf59b02134c6052b84bb9962091f1faf5e5e34926f76",
+    "tools/test_equalizer_arm.py": "789d568c64455afc9e237a264a77f08860eacbdd272723099755e6d0af7b6bde",
+    "tools/test_provenance.py": "a3f50e9681685ddcbec00b70afe27d0838b5a59346caf37f287c621e5e9a9ebb",
+    "tools/toolchain.py": "ea525fa4ab4b06c3fc3c2c41c3f3ca70de20e403104288cc658a43c309c50120"
+  }
+}

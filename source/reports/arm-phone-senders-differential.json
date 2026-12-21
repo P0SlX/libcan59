@@ -1,0 +1,35 @@
+{
+  "functions": 43,
+  "cases_per_function": 73728,
+  "repeats": 8,
+  "comparisons": 25362432,
+  "runtime_sleep_comparisons": 112,
+  "linked_text_helpers": 4,
+  "recording_dependencies": 5,
+  "reference_call_sites": 59,
+  "returncode": 0,
+  "stdout": "PASS: Phone and Bluetooth senders, packet bytes, virtual dispatch, return values and object state match original ARM\n",
+  "stderr": "",
+  "limitations": [
+    "BT acquisition, device presence, subtype and clock are recording boundaries; actual hardware is not exercised."
+  ],
+  "scope": "43 phone/Bluetooth senders. Actual internal SendPhoneName, UTF-16 helpers and Sleep. All 16-bit durations plus signed 32-bit edges, all state bytes, terminated phone/ASCII/UTF-16 text, timer and cache transitions. Eight sequential calls; complete object, global and transmitted bytes compared.",
+  "source_sha256": {
+    "../libcan59.so": "2b2b7f57833299ce909706a4e23549bcfe0f1d106ef3204243a0fc4098e45a84",
+    "../reverse-engineering/recovered/index.json": "7852b78f9e76af7d9d7b2dcdf6b82eb92a8d782e9da8106342f30c7caeda02ac",
+    "../reverse-engineering/scripts/inventory.py": "3e0d6f0f5af8b921d15ee902aed0e13ceb7c4ff3965ee3f6407729552b6c0240",
+    "abi/id3_text.cpp": "e6485c7e7fd0de9a55c773a98fd764270133e064350175bf66d096fc881441b9",
+    "abi/phone_senders.cpp": "ce6e79c1ed654b351e2f63f0ea3e5463f1208a163be42fe78171b136af6cdfc9",
+    "abi/runtime_sleep.cpp": "5b034c77ef28f323f02df1ae42641855f780d03c197f22bffe51b647f34d682b",
+    "include/can59/abi/Id3Text.hpp": "32e20f597ad295bab48404d5539f6e4f21c629c76e4612c5ce00474004dd5263",
+    "include/can59/abi/PhoneSenders.hpp": "edd5b8eca91e4d37324927247ab10770bd2e84c33f4a1fdc2a1bfa4161b4d07b",
+    "include/can59/abi/Runtime.hpp": "719a0450b0e628272a36245d42b4b7172c44432c88837d0c9594e49dff26ac1f",
+    "reports/phone-senders-dependencies.json": "2ddfaabbc6f3b30d56be625f79b76222112f3d9fdb034da233f5da1d90246e36",
+    "reports/phone-senders-globals.json": "35d8d9359082a8e1aae44c77413b5c95811e92a59f1baa278ac72f2f4539a816",
+    "reports/phone-senders.json": "3fab3795737289669f9f38750f74f19f33ab1986cf06d1890b2bc0e7bfc96471",
+    "tests/support/legacy_symbols.hpp": "122fbb4a0acb8908e20ddf59b02134c6052b84bb9962091f1faf5e5e34926f76",
+    "tools/test_phone_senders_arm.py": "43c36b00d874fb97ae67d37d44eabbd056c02415e5d7243fd8b08b49f3ce4e89",
+    "tools/test_provenance.py": "a3f50e9681685ddcbec00b70afe27d0838b5a59346caf37f287c621e5e9a9ebb",
+    "tools/toolchain.py": "ea525fa4ab4b06c3fc3c2c41c3f3ca70de20e403104288cc658a43c309c50120"
+  }
+}

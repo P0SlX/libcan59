@@ -1,0 +1,24 @@
+{
+  "executed_test": "tools/test_singleton_profiles_chunk_q_arm.py",
+  "functions": 24,
+  "selected_functions": 6,
+  "shard_count": 4,
+  "shard_index": 1,
+  "trials_per_function": 65536,
+  "start_case": 0,
+  "debug_address": null,
+  "repeats": 3,
+  "comparisons": 1179648,
+  "returncode": 0,
+  "stdout": "PASS: 24 chunk Q exports match original ARM\n",
+  "stderr": "",
+  "source_sha256": {
+    "../libcan59.so": "2b2b7f57833299ce909706a4e23549bcfe0f1d106ef3204243a0fc4098e45a84",
+    "abi/singleton_profiles_chunk_q.cpp": "9a2c442e70a3f7a08c5a410c817383bf43dafaa8637e5f42af82bdac3a74e8fd",
+    "include/can59/abi/SingletonProfilesChunkQ.hpp": "bdaf7401922fb8a3e825b32c5c5450ef082f01ff741942865960c21a0811b7a5",
+    "reports/singleton-profiles-chunk-q.json": "84fc8c0c8842a37cfd9079e1f3e8f1230772ecde63c1462480fa486d29e561f8",
+    "tools/test_provenance.py": "11814632b36ac473f88b420ebc68b8001ea2bad6f3deed9bd62da6f62c9495cd",
+    "tools/test_singleton_profiles_chunk_q_arm.py": "590a38f2a0331e01424b367cf396a43ba795a69c26c03dd02aefc96f7b322407"
+  },
+  "scope": "24 global JNI exports; singleton priority, page selection, object mutations, all JNI values/arrays, input structure construction and downstream calls."
+}

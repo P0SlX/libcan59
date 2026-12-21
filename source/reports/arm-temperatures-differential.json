@@ -1,0 +1,24 @@
+{
+  "functions": 287,
+  "trials_per_function": 34816,
+  "comparisons": 9992192,
+  "recording_dependencies": 5,
+  "reference_call_sites": 118,
+  "returncode": 0,
+  "stdout": "PASS: temperature calculations, exact formatting arguments, strings, dependency order and complete object memory match ARM\n",
+  "stderr": "",
+  "scope": "All 256 temperature byte values plus 16 integer boundaries, four side selectors and 32 configuration/state combinations (eight subtypes times Celsius/Fahrenheit setting times second argument). Compare full object+guards, ordered accessors, copied strings, formatting destinations, format text and exact integer/IEEE754 varargs, and non-void returns. A bounded seven-byte marker models sprintf output; libc decimal formatting itself is not exercised. Accessors can mutate source fields; original arithmetic instructions execute unchanged.",
+  "source_sha256": {
+    "../libcan59.so": "2b2b7f57833299ce909706a4e23549bcfe0f1d106ef3204243a0fc4098e45a84",
+    "../reverse-engineering/recovered/index.json": "7852b78f9e76af7d9d7b2dcdf6b82eb92a8d782e9da8106342f30c7caeda02ac",
+    "../reverse-engineering/scripts/inventory.py": "3e0d6f0f5af8b921d15ee902aed0e13ceb7c4ff3965ee3f6407729552b6c0240",
+    "abi/temperature_conversions.cpp": "1343438f0d53afd9ab7ddd699f2a2f7b089416b757f3711d2430cf64ea95ff4d",
+    "include/can59/abi/TemperatureConversions.hpp": "c270afbf121ee2580bc7661ab907fd7e17e21816ae169b41c9cc3808badfd609",
+    "reports/temperature-conversions.json": "439f9e9d6928121b1c6a1822ef33e003ad521ee808c3808291a932b19f0f711b",
+    "reports/temperature-dependencies.json": "d30cf0080558bbcf3750442b9ccedfae65cac57d624465a7c568261bf5cf5ad0",
+    "tests/support/legacy_symbols.hpp": "122fbb4a0acb8908e20ddf59b02134c6052b84bb9962091f1faf5e5e34926f76",
+    "tools/test_provenance.py": "a3f50e9681685ddcbec00b70afe27d0838b5a59346caf37f287c621e5e9a9ebb",
+    "tools/test_temperatures_arm.py": "e50853af77540e24715516fbc62cbbd2021441d8bf22c60521ba59779aa6adf0",
+    "tools/toolchain.py": "ea525fa4ab4b06c3fc3c2c41c3f3ca70de20e403104288cc658a43c309c50120"
+  }
+}

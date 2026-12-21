@@ -1,0 +1,28 @@
+{
+  "functions": 17,
+  "trials_per_function": 16384,
+  "start_case": 0,
+  "debug_address": null,
+  "repeats": 3,
+  "comparisons": 835584,
+  "returncode": 0,
+  "stdout": "PASS: complete Ford JNI signatures, fields, arrays, return values, cache priorities/reloads and update clears match original ARM\n",
+  "stderr": "",
+  "source_sha256": {
+    "../libcan59.so": "2b2b7f57833299ce909706a4e23549bcfe0f1d106ef3204243a0fc4098e45a84",
+    "../reverse-engineering/recovered/index.json": "7852b78f9e76af7d9d7b2dcdf6b82eb92a8d782e9da8106342f30c7caeda02ac",
+    "../reverse-engineering/scripts/inventory.py": "3e0d6f0f5af8b921d15ee902aed0e13ceb7c4ff3965ee3f6407729552b6c0240",
+    "abi/ford_getters.cpp": "cda5bcbd630b55d14c3745be81c5ff52d0e26db402be5152f8b7d1a7d1ed47b4",
+    "abi/jni_getters.cpp": "6e134e1f0cde98d0fa1bc9f7d367a5caafe1bd2acb210ce406d4c28bffc5a8c6",
+    "include/can59/abi/CJNIHandler.hpp": "5c9b6bb321f2d66baffd604324d84762da9e855e93782413e56639defcded60a",
+    "include/can59/abi/FordGetters.hpp": "90c63a721ae90c6d95d3f65d208847f70a7b49265dd2802bd4a8c3778990e5e7",
+    "include/can59/abi/JniGetters.hpp": "d81b0f2ba63013e3c6622797d73fe091b9dd74b6717e8d16e1d1f0f3daf8ffec",
+    "include/can59/abi/Runtime.hpp": "719a0450b0e628272a36245d42b4b7172c44432c88837d0c9594e49dff26ac1f",
+    "reports/ford-getters.json": "24b1449669490f448ebf44e0c8d8c17f2509002518d02d5474eb07ef9ff8faf4",
+    "tests/support/legacy_symbols.hpp": "122fbb4a0acb8908e20ddf59b02134c6052b84bb9962091f1faf5e5e34926f76",
+    "tools/test_ford_getters_arm.py": "4019cb8e81c33ab7698468abc0359a556fe74703ae461b034c40490d5573688c",
+    "tools/test_provenance.py": "a3f50e9681685ddcbec00b70afe27d0838b5a59346caf37f287c621e5e9a9ebb",
+    "tools/toolchain.py": "ea525fa4ab4b06c3fc3c2c41c3f3ca70de20e403104288cc658a43c309c50120"
+  },
+  "scope": "Fifteen Ford JNI exports plus guarded and unguarded menu-item writers. Four original cache slots and all present/absent priority combinations, paired16-KiB banks, scalar/array/string field order, callback state changes/cache swaps/JNI table swaps and update clears over three calls. Full Chinese SYNC traversal5+5+4+4 with distinct JNI destinations, field/array/reference operations, null elements, exact64-byte item text and local-handler release timing. Three US SYNC texts are NUL-terminated within their32-byte records. InitDataClass returns0/1/-1/2, including ignored return on the item writer and car getters. JNI is recorded, no VM or hardware."
+}

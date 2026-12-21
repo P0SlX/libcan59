@@ -1,0 +1,589 @@
+[
+  {
+    "addr": "0x169a78",
+    "name": "CCanBenzHz::DealSpeedInfo",
+    "symbols": [
+      "_ZN10CCanBenzHz13DealSpeedInfoEPh"
+    ],
+    "dependencies": {},
+    "types": [
+      "void*",
+      "unsigned char*"
+    ],
+    "return": "void",
+    "source": "abi/meter_decoders.cpp",
+    "output": "evidence/typed-meter-decoders/169a78.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-meter-decoders/batch.assertions",
+    "assertions_sha256": "2423d21d75ae7e2176b92da721aaac7dcc9b404871df3e92743588085a77d99a",
+    "output_sha256": "71bdce763d2171743bdc1fa513e6026fd5322a50a59d0ea7e60ed244b0f7ab54",
+    "json_output": "evidence/typed-meter-decoders/batch.json",
+    "json_sha256": "dd51aaeb713d1d0e43a8b823dc13af3e0c746b73b63b2cf193d9c9db30597f60",
+    "evidence": "evidence/meter-decoders.asm",
+    "assembly_corrections": []
+  },
+  {
+    "addr": "0x18091a",
+    "name": "CCanChanACs75Wc::DealSpeedInfo",
+    "symbols": [
+      "_ZN15CCanChanACs75Wc13DealSpeedInfoEPh"
+    ],
+    "dependencies": {},
+    "types": [
+      "void*",
+      "unsigned char*"
+    ],
+    "return": "void",
+    "source": "abi/meter_decoders.cpp",
+    "output": "evidence/typed-meter-decoders/18091a.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-meter-decoders/batch.assertions",
+    "assertions_sha256": "2423d21d75ae7e2176b92da721aaac7dcc9b404871df3e92743588085a77d99a",
+    "output_sha256": "f28eaae3b2e09c7d3fbcfb9b20169b77eee22f90d74ff77e9c8e5c5016dccedb",
+    "json_output": "evidence/typed-meter-decoders/batch.json",
+    "json_sha256": "dd51aaeb713d1d0e43a8b823dc13af3e0c746b73b63b2cf193d9c9db30597f60",
+    "evidence": "evidence/meter-decoders.asm",
+    "assembly_corrections": []
+  },
+  {
+    "addr": "0x193a24",
+    "name": "CCanNissanRzc::DealMeterInfo",
+    "symbols": [
+      "_ZN13CCanNissanRzc13DealMeterInfoEPh"
+    ],
+    "dependencies": {},
+    "types": [
+      "void*",
+      "unsigned char*"
+    ],
+    "return": "void",
+    "source": "abi/meter_decoders.cpp",
+    "output": "evidence/typed-meter-decoders/193a24.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-meter-decoders/batch.assertions",
+    "assertions_sha256": "2423d21d75ae7e2176b92da721aaac7dcc9b404871df3e92743588085a77d99a",
+    "output_sha256": "b09df24d3a020b0f98ac4fc2ceea4464e7ab6d069a834ee9da5a84eb0624bd80",
+    "json_output": "evidence/typed-meter-decoders/batch.json",
+    "json_sha256": "dd51aaeb713d1d0e43a8b823dc13af3e0c746b73b63b2cf193d9c9db30597f60",
+    "evidence": "evidence/meter-decoders.asm",
+    "assembly_corrections": []
+  },
+  {
+    "addr": "0x19ebd8",
+    "name": "CCanPorsCheLz::DealMeterInfo",
+    "symbols": [
+      "_ZN13CCanPorsCheLz13DealMeterInfoEPh"
+    ],
+    "dependencies": {},
+    "types": [
+      "void*",
+      "unsigned char*"
+    ],
+    "return": "void",
+    "source": "abi/meter_decoders.cpp",
+    "output": "evidence/typed-meter-decoders/19ebd8.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-meter-decoders/batch.assertions",
+    "assertions_sha256": "2423d21d75ae7e2176b92da721aaac7dcc9b404871df3e92743588085a77d99a",
+    "output_sha256": "c562b76b68440a3e15ebe0784a07ff862b79d2bfde241aa156fcd93feab88b4b",
+    "json_output": "evidence/typed-meter-decoders/batch.json",
+    "json_sha256": "dd51aaeb713d1d0e43a8b823dc13af3e0c746b73b63b2cf193d9c9db30597f60",
+    "evidence": "evidence/meter-decoders.asm",
+    "assembly_corrections": []
+  },
+  {
+    "addr": "0x1ab9fe",
+    "name": "CCanDfJyX5Wc::DealMeterInfo",
+    "symbols": [
+      "_ZN12CCanDfJyX5Wc13DealMeterInfoEPh"
+    ],
+    "dependencies": {},
+    "types": [
+      "void*",
+      "unsigned char*"
+    ],
+    "return": "void",
+    "source": "abi/meter_decoders.cpp",
+    "output": "evidence/typed-meter-decoders/1ab9fe.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-meter-decoders/batch.assertions",
+    "assertions_sha256": "2423d21d75ae7e2176b92da721aaac7dcc9b404871df3e92743588085a77d99a",
+    "output_sha256": "e9072a678ddffbafd59f794fec4ee10c3e679dfda47c61922c494c8b5a904ff5",
+    "json_output": "evidence/typed-meter-decoders/batch.json",
+    "json_sha256": "dd51aaeb713d1d0e43a8b823dc13af3e0c746b73b63b2cf193d9c9db30597f60",
+    "evidence": "evidence/meter-decoders.asm",
+    "assembly_corrections": []
+  },
+  {
+    "addr": "0x1cb9b0",
+    "name": "CCanLexushLz::DealSpeedInfo",
+    "symbols": [
+      "_ZN12CCanLexushLz13DealSpeedInfoEPh"
+    ],
+    "dependencies": {
+      "_Z7GetLgb1v": {
+        "addr": "0xc8324",
+        "name": "GetLgb1()",
+        "symbol": "_Z7GetLgb1v",
+        "types": [],
+        "return": "unsigned int",
+        "member": false,
+        "inferred_kuna_return": "unsigned int"
+      },
+      "_Z7GetLgb2v": {
+        "addr": "0xc8334",
+        "name": "GetLgb2()",
+        "symbol": "_Z7GetLgb2v",
+        "types": [],
+        "return": "unsigned int",
+        "member": false,
+        "inferred_kuna_return": "unsigned int"
+      },
+      "_ZN4CCan7GotoWinEi": {
+        "addr": "0xc48d0",
+        "name": "CCan::GotoWin(int)",
+        "symbol": "_ZN4CCan7GotoWinEi",
+        "types": [
+          "void*",
+          "int"
+        ],
+        "return": "unsigned int",
+        "member": true,
+        "inferred_kuna_return": "unsigned int"
+      }
+    },
+    "types": [
+      "void*",
+      "unsigned char*"
+    ],
+    "return": "void",
+    "source": "abi/meter_decoders.cpp",
+    "output": "evidence/typed-meter-decoders/1cb9b0.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-meter-decoders/batch.assertions",
+    "assertions_sha256": "2423d21d75ae7e2176b92da721aaac7dcc9b404871df3e92743588085a77d99a",
+    "output_sha256": "72f1cd5f70756b555b726a225ef0eb6774d7bfe942f8690380e6165bdfa73d00",
+    "json_output": "evidence/typed-meter-decoders/batch.json",
+    "json_sha256": "dd51aaeb713d1d0e43a8b823dc13af3e0c746b73b63b2cf193d9c9db30597f60",
+    "evidence": "evidence/meter-decoders.asm",
+    "assembly_corrections": [
+      "0x1cba72 sxtb: signed temperature byte; plain ARM char would be unsigned."
+    ]
+  },
+  {
+    "addr": "0x1cdf5c",
+    "name": "CCanBenzVitoKx::DealSpeedInfo",
+    "symbols": [
+      "_ZN14CCanBenzVitoKx13DealSpeedInfoEPh"
+    ],
+    "dependencies": {},
+    "types": [
+      "void*",
+      "unsigned char*"
+    ],
+    "return": "void",
+    "source": "abi/meter_decoders.cpp",
+    "output": "evidence/typed-meter-decoders/1cdf5c.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-meter-decoders/batch.assertions",
+    "assertions_sha256": "2423d21d75ae7e2176b92da721aaac7dcc9b404871df3e92743588085a77d99a",
+    "output_sha256": "2dfd3f55159041cd6c5d4181208cd6bd816c552109632ef4c176342876e1a94b",
+    "json_output": "evidence/typed-meter-decoders/batch.json",
+    "json_sha256": "dd51aaeb713d1d0e43a8b823dc13af3e0c746b73b63b2cf193d9c9db30597f60",
+    "evidence": "evidence/meter-decoders.asm",
+    "assembly_corrections": []
+  },
+  {
+    "addr": "0x1d127e",
+    "name": "CCanLandRover_Lz::DealMeterInfo",
+    "symbols": [
+      "_ZN16CCanLandRover_Lz13DealMeterInfoEPh"
+    ],
+    "dependencies": {},
+    "types": [
+      "void*",
+      "unsigned char*"
+    ],
+    "return": "void",
+    "source": "abi/meter_decoders.cpp",
+    "output": "evidence/typed-meter-decoders/1d127e.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-meter-decoders/batch.assertions",
+    "assertions_sha256": "2423d21d75ae7e2176b92da721aaac7dcc9b404871df3e92743588085a77d99a",
+    "output_sha256": "284341cd9e8be46eef49a2ab2d3451339ddb0cf14dcbf93e74eea0e60a866df2",
+    "json_output": "evidence/typed-meter-decoders/batch.json",
+    "json_sha256": "dd51aaeb713d1d0e43a8b823dc13af3e0c746b73b63b2cf193d9c9db30597f60",
+    "evidence": "evidence/meter-decoders.asm",
+    "assembly_corrections": []
+  },
+  {
+    "addr": "0x1d16f8",
+    "name": "CCanNissanInfinitiLz::DealMeterInfo",
+    "symbols": [
+      "_ZN20CCanNissanInfinitiLz13DealMeterInfoEPh"
+    ],
+    "dependencies": {},
+    "types": [
+      "void*",
+      "unsigned char*"
+    ],
+    "return": "void",
+    "source": "abi/meter_decoders.cpp",
+    "output": "evidence/typed-meter-decoders/1d16f8.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-meter-decoders/batch.assertions",
+    "assertions_sha256": "2423d21d75ae7e2176b92da721aaac7dcc9b404871df3e92743588085a77d99a",
+    "output_sha256": "514782b27808a48f7f8d5ae012926372c6ce1c7d9707b36faffa99200b1b9748",
+    "json_output": "evidence/typed-meter-decoders/batch.json",
+    "json_sha256": "dd51aaeb713d1d0e43a8b823dc13af3e0c746b73b63b2cf193d9c9db30597f60",
+    "evidence": "evidence/meter-decoders.asm",
+    "assembly_corrections": []
+  },
+  {
+    "addr": "0x1d44ac",
+    "name": "CCanJaguarLz::DealMeterInfo",
+    "symbols": [
+      "_ZN12CCanJaguarLz13DealMeterInfoEPh"
+    ],
+    "dependencies": {},
+    "types": [
+      "void*",
+      "unsigned char*"
+    ],
+    "return": "void",
+    "source": "abi/meter_decoders.cpp",
+    "output": "evidence/typed-meter-decoders/1d44ac.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-meter-decoders/batch.assertions",
+    "assertions_sha256": "2423d21d75ae7e2176b92da721aaac7dcc9b404871df3e92743588085a77d99a",
+    "output_sha256": "7e33ab9149e3189ec2061d1d8d750bf6b59de3b89f48a54817575c0dbf36c8c0",
+    "json_output": "evidence/typed-meter-decoders/batch.json",
+    "json_sha256": "dd51aaeb713d1d0e43a8b823dc13af3e0c746b73b63b2cf193d9c9db30597f60",
+    "evidence": "evidence/meter-decoders.asm",
+    "assembly_corrections": []
+  },
+  {
+    "addr": "0x1d6350",
+    "name": "CCanSkyWorthRzc::DealSpeedInfo",
+    "symbols": [
+      "_ZN15CCanSkyWorthRzc13DealSpeedInfoEPh"
+    ],
+    "dependencies": {},
+    "types": [
+      "void*",
+      "unsigned char*"
+    ],
+    "return": "void",
+    "source": "abi/meter_decoders.cpp",
+    "output": "evidence/typed-meter-decoders/1d6350.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-meter-decoders/batch.assertions",
+    "assertions_sha256": "2423d21d75ae7e2176b92da721aaac7dcc9b404871df3e92743588085a77d99a",
+    "output_sha256": "c6e9d9f62ace28d150dd7a677bcfa631d23830a9b1a466b8f29b88b3b9fa91c4",
+    "json_output": "evidence/typed-meter-decoders/batch.json",
+    "json_sha256": "dd51aaeb713d1d0e43a8b823dc13af3e0c746b73b63b2cf193d9c9db30597f60",
+    "evidence": "evidence/meter-decoders.asm",
+    "assembly_corrections": [
+      "0x1d635e..0x1d636e: signed int32 to double, multiply by exact binary64 literal 0x3faccccccccccccd, truncate to int32. Packet range is 0..65535 before >>3."
+    ]
+  },
+  {
+    "addr": "0x1d8754",
+    "name": "CCanJaguar2Lz::DealMeterInfo",
+    "symbols": [
+      "_ZN13CCanJaguar2Lz13DealMeterInfoEPh"
+    ],
+    "dependencies": {},
+    "types": [
+      "void*",
+      "unsigned char*"
+    ],
+    "return": "void",
+    "source": "abi/meter_decoders.cpp",
+    "output": "evidence/typed-meter-decoders/1d8754.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-meter-decoders/batch.assertions",
+    "assertions_sha256": "2423d21d75ae7e2176b92da721aaac7dcc9b404871df3e92743588085a77d99a",
+    "output_sha256": "693deecb92a5b0311c8f495343b496d4682a316f86fde0f7a2e4e1b01d2ca863",
+    "json_output": "evidence/typed-meter-decoders/batch.json",
+    "json_sha256": "dd51aaeb713d1d0e43a8b823dc13af3e0c746b73b63b2cf193d9c9db30597f60",
+    "evidence": "evidence/meter-decoders.asm",
+    "assembly_corrections": []
+  },
+  {
+    "addr": "0x1dec44",
+    "name": "CCanFordTransitOd::DealMeterInfo",
+    "symbols": [
+      "_ZN17CCanFordTransitOd13DealMeterInfoEPh"
+    ],
+    "dependencies": {},
+    "types": [
+      "void*",
+      "unsigned char*"
+    ],
+    "return": "void",
+    "source": "abi/meter_decoders.cpp",
+    "output": "evidence/typed-meter-decoders/1dec44.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-meter-decoders/batch.assertions",
+    "assertions_sha256": "2423d21d75ae7e2176b92da721aaac7dcc9b404871df3e92743588085a77d99a",
+    "output_sha256": "ec9c623b5545ad7c5ea42ebcc858ba4674c374ffde270e22561015a25ccc68e7",
+    "json_output": "evidence/typed-meter-decoders/batch.json",
+    "json_sha256": "dd51aaeb713d1d0e43a8b823dc13af3e0c746b73b63b2cf193d9c9db30597f60",
+    "evidence": "evidence/meter-decoders.asm",
+    "assembly_corrections": []
+  },
+  {
+    "addr": "0x1dfa48",
+    "name": "CCanFordRp3Xp::DealSpeedInfo",
+    "symbols": [
+      "_ZN13CCanFordRp3Xp13DealSpeedInfoEPh"
+    ],
+    "dependencies": {},
+    "types": [
+      "void*",
+      "unsigned char*"
+    ],
+    "return": "void",
+    "source": "abi/meter_decoders.cpp",
+    "output": "evidence/typed-meter-decoders/1dfa48.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-meter-decoders/batch.assertions",
+    "assertions_sha256": "2423d21d75ae7e2176b92da721aaac7dcc9b404871df3e92743588085a77d99a",
+    "output_sha256": "fc09299e76f63838036d874cb15f4838ef7cb527996d6f1b8949602c2b42dcd9",
+    "json_output": "evidence/typed-meter-decoders/batch.json",
+    "json_sha256": "dd51aaeb713d1d0e43a8b823dc13af3e0c746b73b63b2cf193d9c9db30597f60",
+    "evidence": "evidence/meter-decoders.asm",
+    "assembly_corrections": []
+  },
+  {
+    "addr": "0x1e1466",
+    "name": "CCanLandRoverFreelander_Lz::DealMeterInfo",
+    "symbols": [
+      "_ZN26CCanLandRoverFreelander_Lz13DealMeterInfoEPh"
+    ],
+    "dependencies": {},
+    "types": [
+      "void*",
+      "unsigned char*"
+    ],
+    "return": "void",
+    "source": "abi/meter_decoders.cpp",
+    "output": "evidence/typed-meter-decoders/1e1466.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-meter-decoders/batch.assertions",
+    "assertions_sha256": "2423d21d75ae7e2176b92da721aaac7dcc9b404871df3e92743588085a77d99a",
+    "output_sha256": "f1e25f3d8693e0c972f111153155b8adf0164a8c29deaa0c72f3040f9459b6ed",
+    "json_output": "evidence/typed-meter-decoders/batch.json",
+    "json_sha256": "dd51aaeb713d1d0e43a8b823dc13af3e0c746b73b63b2cf193d9c9db30597f60",
+    "evidence": "evidence/meter-decoders.asm",
+    "assembly_corrections": []
+  },
+  {
+    "addr": "0x1e3558",
+    "name": "CCanMaserati13_19Lz::DealMeterInfo",
+    "symbols": [
+      "_ZN19CCanMaserati13_19Lz13DealMeterInfoEPh"
+    ],
+    "dependencies": {},
+    "types": [
+      "void*",
+      "unsigned char*"
+    ],
+    "return": "void",
+    "source": "abi/meter_decoders.cpp",
+    "output": "evidence/typed-meter-decoders/1e3558.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-meter-decoders/batch.assertions",
+    "assertions_sha256": "2423d21d75ae7e2176b92da721aaac7dcc9b404871df3e92743588085a77d99a",
+    "output_sha256": "d4d9c6129b64405b477b30afb1db946a738182dcdf5578ee8de3225cd91a2d44",
+    "json_output": "evidence/typed-meter-decoders/batch.json",
+    "json_sha256": "dd51aaeb713d1d0e43a8b823dc13af3e0c746b73b63b2cf193d9c9db30597f60",
+    "evidence": "evidence/meter-decoders.asm",
+    "assembly_corrections": []
+  },
+  {
+    "addr": "0x1e3e86",
+    "name": "CCanMaserati04_12Lz::DealMeterInfo",
+    "symbols": [
+      "_ZN19CCanMaserati04_12Lz13DealMeterInfoEPh"
+    ],
+    "dependencies": {},
+    "types": [
+      "void*",
+      "unsigned char*"
+    ],
+    "return": "void",
+    "source": "abi/meter_decoders.cpp",
+    "output": "evidence/typed-meter-decoders/1e3e86.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-meter-decoders/batch.assertions",
+    "assertions_sha256": "2423d21d75ae7e2176b92da721aaac7dcc9b404871df3e92743588085a77d99a",
+    "output_sha256": "4b5a40e8c72a9fce98852b77653c8124a9e6f8fa473566c801bf64b7e054efd8",
+    "json_output": "evidence/typed-meter-decoders/batch.json",
+    "json_sha256": "dd51aaeb713d1d0e43a8b823dc13af3e0c746b73b63b2cf193d9c9db30597f60",
+    "evidence": "evidence/meter-decoders.asm",
+    "assembly_corrections": []
+  },
+  {
+    "addr": "0x1e4820",
+    "name": "CCanBenzVitoLz::DealSpeedInfo",
+    "symbols": [
+      "_ZN14CCanBenzVitoLz13DealSpeedInfoEPh"
+    ],
+    "dependencies": {},
+    "types": [
+      "void*",
+      "unsigned char*"
+    ],
+    "return": "void",
+    "source": "abi/meter_decoders.cpp",
+    "output": "evidence/typed-meter-decoders/1e4820.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-meter-decoders/batch.assertions",
+    "assertions_sha256": "2423d21d75ae7e2176b92da721aaac7dcc9b404871df3e92743588085a77d99a",
+    "output_sha256": "e84d40aafc8579cf4ff895e854cdec42128aaa9646ea9162043322687afd41de",
+    "json_output": "evidence/typed-meter-decoders/batch.json",
+    "json_sha256": "dd51aaeb713d1d0e43a8b823dc13af3e0c746b73b63b2cf193d9c9db30597f60",
+    "evidence": "evidence/meter-decoders.asm",
+    "assembly_corrections": []
+  },
+  {
+    "addr": "0x1e898c",
+    "name": "CCanSailSky32Ts::DealSpeedInfo",
+    "symbols": [
+      "_ZN15CCanSailSky32Ts13DealSpeedInfoEPh"
+    ],
+    "dependencies": {},
+    "types": [
+      "void*",
+      "unsigned char*"
+    ],
+    "return": "void",
+    "source": "abi/meter_decoders.cpp",
+    "output": "evidence/typed-meter-decoders/1e898c.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-meter-decoders/batch.assertions",
+    "assertions_sha256": "2423d21d75ae7e2176b92da721aaac7dcc9b404871df3e92743588085a77d99a",
+    "output_sha256": "46c6a73404f389d6084797f5cba6872fc908f4bb81e36802b1f77bf9f83c5d0e",
+    "json_output": "evidence/typed-meter-decoders/batch.json",
+    "json_sha256": "dd51aaeb713d1d0e43a8b823dc13af3e0c746b73b63b2cf193d9c9db30597f60",
+    "evidence": "evidence/meter-decoders.asm",
+    "assembly_corrections": []
+  },
+  {
+    "addr": "0x1ee464",
+    "name": "CCanAlfaRomeoLz::DealMeterInfo",
+    "symbols": [
+      "_ZN15CCanAlfaRomeoLz13DealMeterInfoEPh"
+    ],
+    "dependencies": {},
+    "types": [
+      "void*",
+      "unsigned char*"
+    ],
+    "return": "void",
+    "source": "abi/meter_decoders.cpp",
+    "output": "evidence/typed-meter-decoders/1ee464.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-meter-decoders/batch.assertions",
+    "assertions_sha256": "2423d21d75ae7e2176b92da721aaac7dcc9b404871df3e92743588085a77d99a",
+    "output_sha256": "39cb7436e44659808e9e4096c2da1c301d1e2a8c5c6b05662a5fbaa3b5cab095",
+    "json_output": "evidence/typed-meter-decoders/batch.json",
+    "json_sha256": "dd51aaeb713d1d0e43a8b823dc13af3e0c746b73b63b2cf193d9c9db30597f60",
+    "evidence": "evidence/meter-decoders.asm",
+    "assembly_corrections": []
+  },
+  {
+    "addr": "0x1f0ea8",
+    "name": "CCanLandRover2Lz::DealMeterInfo",
+    "symbols": [
+      "_ZN16CCanLandRover2Lz13DealMeterInfoEPh"
+    ],
+    "dependencies": {},
+    "types": [
+      "void*",
+      "unsigned char*"
+    ],
+    "return": "void",
+    "source": "abi/meter_decoders.cpp",
+    "output": "evidence/typed-meter-decoders/1f0ea8.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-meter-decoders/batch.assertions",
+    "assertions_sha256": "2423d21d75ae7e2176b92da721aaac7dcc9b404871df3e92743588085a77d99a",
+    "output_sha256": "ff1e1444f0d5158e15fc5a401938a54f13f61c42dfa1f6529ba99049c415b8b9",
+    "json_output": "evidence/typed-meter-decoders/batch.json",
+    "json_sha256": "dd51aaeb713d1d0e43a8b823dc13af3e0c746b73b63b2cf193d9c9db30597f60",
+    "evidence": "evidence/meter-decoders.asm",
+    "assembly_corrections": []
+  },
+  {
+    "addr": "0x1f62b8",
+    "name": "CCanHondaCivicLz::DealMeterInfo",
+    "symbols": [
+      "_ZN16CCanHondaCivicLz13DealMeterInfoEPh"
+    ],
+    "dependencies": {},
+    "types": [
+      "void*",
+      "unsigned char*"
+    ],
+    "return": "void",
+    "source": "abi/meter_decoders.cpp",
+    "output": "evidence/typed-meter-decoders/1f62b8.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-meter-decoders/batch.assertions",
+    "assertions_sha256": "2423d21d75ae7e2176b92da721aaac7dcc9b404871df3e92743588085a77d99a",
+    "output_sha256": "45577341c9997580ba674de02783f6519d54505dcc906c14c847e3cd8e6d4286",
+    "json_output": "evidence/typed-meter-decoders/batch.json",
+    "json_sha256": "dd51aaeb713d1d0e43a8b823dc13af3e0c746b73b63b2cf193d9c9db30597f60",
+    "evidence": "evidence/meter-decoders.asm",
+    "assembly_corrections": []
+  },
+  {
+    "addr": "0x1fbd54",
+    "name": "CCanNissanCimaLz::DealMeterInfo",
+    "symbols": [
+      "_ZN16CCanNissanCimaLz13DealMeterInfoEPh"
+    ],
+    "dependencies": {},
+    "types": [
+      "void*",
+      "unsigned char*"
+    ],
+    "return": "void",
+    "source": "abi/meter_decoders.cpp",
+    "output": "evidence/typed-meter-decoders/1fbd54.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-meter-decoders/batch.assertions",
+    "assertions_sha256": "2423d21d75ae7e2176b92da721aaac7dcc9b404871df3e92743588085a77d99a",
+    "output_sha256": "a4ec3f115e4ec9571d18b2146f1136a60534365ccdf6994e8e6be95e79a9e4d5",
+    "json_output": "evidence/typed-meter-decoders/batch.json",
+    "json_sha256": "dd51aaeb713d1d0e43a8b823dc13af3e0c746b73b63b2cf193d9c9db30597f60",
+    "evidence": "evidence/meter-decoders.asm",
+    "assembly_corrections": []
+  }
+]

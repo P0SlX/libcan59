@@ -1,0 +1,58 @@
+[
+  {
+    "index": "499",
+    "table_vma": "0x254768",
+    "name": "GetCarInfo",
+    "signature": "(Lcom/lgb/canmodule/CanDataInfo$CAN_Msg;)V",
+    "pointer": "0xe4a99",
+    "addr": "0xe4a98",
+    "thumb": "True",
+    "symbols": "GetCarInfo",
+    "return": "void",
+    "arguments": [
+      {
+        "type": "void*",
+        "jni_type": "jobject",
+        "name": "arg0",
+        "signature": "Lcom/lgb/canmodule/CanDataInfo$CAN_Msg;"
+      }
+    ],
+    "source": "abi/car_info_getters.cpp",
+    "returncode": 0,
+    "error": null,
+    "output": "evidence/typed-car-info-getters/e4a98.c",
+    "assertions": "evidence/typed-car-info-getters/batch.assertions",
+    "assertions_sha256": "e9710b31361841d9856d2b42c8682a75034e5ba665f71c3d836e2b378b656a5d",
+    "output_sha256": "7be1d64f88f055de175497686a1b04ccfe8835e563cce7373d63a340ea63daa8",
+    "json_output": "evidence/typed-car-info-getters/batch.json",
+    "json_sha256": "07425269333b2edff7df7beb07c19f49ef920bdf18ffbc1437b10a24f0d0dc41"
+  },
+  {
+    "index": "500",
+    "table_vma": "0x254774",
+    "name": "GetCarInfoAidl",
+    "signature": "(Lcom/lgb/canmodule/CanDataInfo$CAN_Msg;)V",
+    "pointer": "0xe4fa9",
+    "addr": "0xe4fa8",
+    "thumb": "True",
+    "symbols": "GetCarInfoAidl",
+    "return": "void",
+    "arguments": [
+      {
+        "type": "void*",
+        "jni_type": "jobject",
+        "name": "arg0",
+        "signature": "Lcom/lgb/canmodule/CanDataInfo$CAN_Msg;"
+      }
+    ],
+    "source": "abi/car_info_getters.cpp",
+    "returncode": 0,
+    "error": null,
+    "output": "evidence/typed-car-info-getters/e4fa8.c",
+    "assertions": "evidence/typed-car-info-getters/batch.assertions",
+    "assertions_sha256": "e9710b31361841d9856d2b42c8682a75034e5ba665f71c3d836e2b378b656a5d",
+    "output_sha256": "db27ba15ee133a4a84667bce0247da8fc06323c9a829633f393f7be91b50a4af",
+    "json_output": "evidence/typed-car-info-getters/batch.json",
+    "json_sha256": "07425269333b2edff7df7beb07c19f49ef920bdf18ffbc1437b10a24f0d0dc41"
+  }
+]

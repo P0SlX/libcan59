@@ -1,0 +1,371 @@
+{
+  "functions": 43,
+  "state_regions": 5,
+  "state_bytes": 17,
+  "global_width_evidence": "reports/phone-senders-global-widths.json",
+  "remainder_repairs": [
+    {
+      "call": "0x11e400",
+      "following_instructions": "  11e404: f88d 1006    \tstrb.w\tr1, [sp, #0x6]\n  11e408: 6833         \tldr\tr3, [r6]\n  11e40a: 4630         \tmov\tr0, r6\n"
+    },
+    {
+      "call": "0x1279a0",
+      "following_instructions": "  1279a4: 4608         \tmov\tr0, r1\n  1279a6: 213c         \tmovs\tr1, #0x3c\n  1279a8: f0d6 eb18    \tblx\t0x1fdfdc <__divsi3>     @ imm = #0xd6630\n"
+    },
+    {
+      "call": "0x1279b4",
+      "following_instructions": "  1279b8: f88d 1008    \tstrb.w\tr1, [sp, #0x8]\n  1279bc: f89d 3005    \tldrb.w\tr3, [sp, #0x5]\n  1279c0: f504 603c    \tadd.w\tr0, r4, #0xbc0\n"
+    },
+    {
+      "call": "0x14201a",
+      "following_instructions": "  14201e: f505 6476    \tadd.w\tr4, r5, #0xf60\n  142022: 3419         \tadds\tr4, #0x19\n  142024: 2204         \tmovs\tr2, #0x4\n"
+    },
+    {
+      "call": "0x14e442",
+      "following_instructions": "  14e446: f88d 1006    \tstrb.w\tr1, [sp, #0x6]\n  14e44a: e002         \tb\t0x14e452 <_ZN10CCanHM_FML13SendPhoneInfoEv+0x7a> @ imm = #0x4\n  14e44c: 2300         \tmovs\tr3, #0x0\n"
+    }
+  ],
+  "saved_register_padding": [
+    {
+      "function": "0x125cc8",
+      "low_half_stores": [
+        "0x125cce",
+        "0x125cd2"
+      ],
+      "observable_bytes": 2
+    },
+    {
+      "function": "0x1b24fc",
+      "low_half_stores": [
+        "0x1b2502",
+        "0x1b2506"
+      ],
+      "observable_bytes": 2
+    }
+  ],
+  "functions_detail": [
+    {
+      "addr": "0x11e3a4",
+      "name": "CCanGolfBase::SendPhoneInfo",
+      "corrections": [
+        "Restore signed AEABI remainder in R1, consumed by v4; division arguments v8,0x3c.",
+        "Recreate contiguous scratch storage using original offsets; initialize unused padding so partial-word updates do not read indeterminate bits. Payload bytes follow the original explicit stores.",
+        "Use int8_t for recovered signed-byte arithmetic/branches (LDRSB/SXTB); byte stores retain the same low eight bits."
+      ]
+    },
+    {
+      "addr": "0x11fc9c",
+      "name": "CCanToyota::SendPhoneNo",
+      "corrections": [
+        "Recreate contiguous scratch storage using original offsets; initialize unused padding so partial-word updates do not read indeterminate bits. Payload bytes follow the original explicit stores."
+      ]
+    },
+    {
+      "addr": "0x11fd10",
+      "name": "CCanToyota::SendPhoneName",
+      "corrections": [
+        "Recreate contiguous scratch storage using original offsets; initialize unused padding so partial-word updates do not read indeterminate bits. Payload bytes follow the original explicit stores."
+      ]
+    },
+    {
+      "addr": "0x125cc8",
+      "name": "CCanAccord::SendPhoneInfo",
+      "corrections": [
+        "Discard incoming R1 high half: the original two-byte packet/cache never reads these high two bytes; low half is explicitly zeroed.",
+        "Recreate contiguous scratch storage using original offsets; initialize unused padding so partial-word updates do not read indeterminate bits. Payload bytes follow the original explicit stores.",
+        "Use int8_t for recovered signed-byte arithmetic/branches (LDRSB/SXTB); byte stores retain the same low eight bits."
+      ]
+    },
+    {
+      "addr": "0x125e98",
+      "name": "CCanAccord::SendPhoneNo",
+      "corrections": [
+        "Recreate contiguous scratch storage using original offsets; initialize unused padding so partial-word updates do not read indeterminate bits. Payload bytes follow the original explicit stores."
+      ]
+    },
+    {
+      "addr": "0x127924",
+      "name": "CCanPSA::SendPhone",
+      "corrections": [
+        "Restore signed AEABI remainder in R1, consumed by v6; division arguments v9,0xe10.",
+        "Restore signed AEABI remainder in R1, consumed by v5; division arguments v9,0x3c.",
+        "Recreate contiguous scratch storage using original offsets; initialize unused padding so partial-word updates do not read indeterminate bits. Payload bytes follow the original explicit stores.",
+        "Use int8_t for recovered signed-byte arithmetic/branches (LDRSB/SXTB); byte stores retain the same low eight bits."
+      ]
+    },
+    {
+      "addr": "0x134060",
+      "name": "CCanHcBZCommon::SendPhoneInfo",
+      "corrections": [
+        "Recreate contiguous scratch storage using original offsets; initialize unused padding so partial-word updates do not read indeterminate bits. Payload bytes follow the original explicit stores."
+      ]
+    },
+    {
+      "addr": "0x13bb78",
+      "name": "CCanSenova::SendPhoneInfo",
+      "corrections": [
+        "Recreate contiguous scratch storage using original offsets; initialize unused padding so partial-word updates do not read indeterminate bits. Payload bytes follow the original explicit stores."
+      ]
+    },
+    {
+      "addr": "0x14026c",
+      "name": "CCanSLOutLander::SendPhoneNo",
+      "corrections": [
+        "Recreate contiguous scratch storage using original offsets; initialize unused padding so partial-word updates do not read indeterminate bits. Payload bytes follow the original explicit stores."
+      ]
+    },
+    {
+      "addr": "0x1402e0",
+      "name": "CCanSLOutLander::SendPhoneName",
+      "corrections": [
+        "Recreate contiguous scratch storage using original offsets; initialize unused padding so partial-word updates do not read indeterminate bits. Payload bytes follow the original explicit stores."
+      ]
+    },
+    {
+      "addr": "0x141fe0",
+      "name": "CCanZHV3::SendBtSta",
+      "corrections": [
+        "Restore signed AEABI remainder in R1, consumed by v2; division arguments v4,0x3c.",
+        "Recreate contiguous scratch storage using original offsets; initialize unused padding so partial-word updates do not read indeterminate bits. Payload bytes follow the original explicit stores."
+      ]
+    },
+    {
+      "addr": "0x147dd4",
+      "name": "CCanB50_2016::SendPhoneInfo",
+      "corrections": [
+        "Recreate contiguous scratch storage using original offsets; initialize unused padding so partial-word updates do not read indeterminate bits. Payload bytes follow the original explicit stores."
+      ]
+    },
+    {
+      "addr": "0x14d0b8",
+      "name": "CCanCcH2::SendPhoneInfo",
+      "corrections": [
+        "Recreate contiguous scratch storage using original offsets; initialize unused padding so partial-word updates do not read indeterminate bits. Payload bytes follow the original explicit stores."
+      ]
+    },
+    {
+      "addr": "0x14e3d8",
+      "name": "CCanHM_FML::SendPhoneInfo",
+      "corrections": [
+        "Restore signed AEABI remainder in R1, consumed by v3; division arguments v8,0x3c.",
+        "Recreate contiguous scratch storage using original offsets; initialize unused padding so partial-word updates do not read indeterminate bits. Payload bytes follow the original explicit stores."
+      ]
+    },
+    {
+      "addr": "0x1551cc",
+      "name": "CCanBaicEC180::SendPhoneInfo",
+      "corrections": [
+        "Recreate contiguous scratch storage using original offsets; initialize unused padding so partial-word updates do not read indeterminate bits. Payload bytes follow the original explicit stores."
+      ]
+    },
+    {
+      "addr": "0x165648",
+      "name": "CCanToyotaRzc::SendBtInfo",
+      "corrections": [
+        "Recreate contiguous scratch storage using original offsets; initialize unused padding so partial-word updates do not read indeterminate bits. Payload bytes follow the original explicit stores."
+      ]
+    },
+    {
+      "addr": "0x1689e8",
+      "name": "CCanRenaulKoleos::SendPhoneNo",
+      "corrections": [
+        "Recreate contiguous scratch storage using original offsets; initialize unused padding so partial-word updates do not read indeterminate bits. Payload bytes follow the original explicit stores."
+      ]
+    },
+    {
+      "addr": "0x169cc0",
+      "name": "CCanBenzHz::SendPhoneInfo",
+      "corrections": [
+        "Recreate contiguous scratch storage using original offsets; initialize unused padding so partial-word updates do not read indeterminate bits. Payload bytes follow the original explicit stores."
+      ]
+    },
+    {
+      "addr": "0x170d8c",
+      "name": "CCanToyotaWc::SendBtInfo",
+      "corrections": [
+        "Recreate contiguous scratch storage using original offsets; initialize unused padding so partial-word updates do not read indeterminate bits. Payload bytes follow the original explicit stores."
+      ]
+    },
+    {
+      "addr": "0x172778",
+      "name": "CCanFordRzc::SendBtInfo",
+      "corrections": [
+        "Restore direct SP-relative field copies using ARM load/store widths and statement addresses; see phone-senders-stack-copies.json.",
+        "Recreate contiguous scratch storage using original offsets; initialize unused padding so partial-word updates do not read indeterminate bits. Payload bytes follow the original explicit stores.",
+        "Use int8_t for recovered signed-byte arithmetic/branches (LDRSB/SXTB); byte stores retain the same low eight bits."
+      ]
+    },
+    {
+      "addr": "0x17d52c",
+      "name": "CCanHondaWc::SendBtInfo",
+      "corrections": [
+        "Recreate contiguous scratch storage using original offsets; initialize unused padding so partial-word updates do not read indeterminate bits. Payload bytes follow the original explicit stores."
+      ]
+    },
+    {
+      "addr": "0x17ea18",
+      "name": "CCanFordWc::SendBtInfo",
+      "corrections": [
+        "Recreate contiguous scratch storage using original offsets; initialize unused padding so partial-word updates do not read indeterminate bits. Payload bytes follow the original explicit stores."
+      ]
+    },
+    {
+      "addr": "0x184b30",
+      "name": "CCanBenzWc::SendBtInfo",
+      "corrections": [
+        "Recreate contiguous scratch storage using original offsets; initialize unused padding so partial-word updates do not read indeterminate bits. Payload bytes follow the original explicit stores."
+      ]
+    },
+    {
+      "addr": "0x187ff0",
+      "name": "CCanCcH6Wc::SendBtInfo",
+      "corrections": [
+        "Restore direct SP-relative field copies using ARM load/store widths and statement addresses; see phone-senders-stack-copies.json.",
+        "Recreate contiguous scratch storage using original offsets; initialize unused padding so partial-word updates do not read indeterminate bits. Payload bytes follow the original explicit stores.",
+        "Use int8_t for recovered signed-byte arithmetic/branches (LDRSB/SXTB); byte stores retain the same low eight bits."
+      ]
+    },
+    {
+      "addr": "0x18cee4",
+      "name": "CCanBaoJunWc::SendBtInfo",
+      "corrections": [
+        "Recreate contiguous scratch storage using original offsets; initialize unused padding so partial-word updates do not read indeterminate bits. Payload bytes follow the original explicit stores."
+      ]
+    },
+    {
+      "addr": "0x1906e0",
+      "name": "CCanFordMondeo2013Wc::SendBtInfo",
+      "corrections": [
+        "Recreate contiguous scratch storage using original offsets; initialize unused padding so partial-word updates do not read indeterminate bits. Payload bytes follow the original explicit stores."
+      ]
+    },
+    {
+      "addr": "0x19a260",
+      "name": "CCanBydS_Od::SendPhoneInfo",
+      "corrections": [
+        "Recreate contiguous scratch storage using original offsets; initialize unused padding so partial-word updates do not read indeterminate bits. Payload bytes follow the original explicit stores."
+      ]
+    },
+    {
+      "addr": "0x19b0a0",
+      "name": "CCanBencRzc::SendPhoneInfo",
+      "corrections": [
+        "Recreate contiguous scratch storage using original offsets; initialize unused padding so partial-word updates do not read indeterminate bits. Payload bytes follow the original explicit stores."
+      ]
+    },
+    {
+      "addr": "0x19c738",
+      "name": "CCanRenaultWc::SendBtInfo",
+      "corrections": [
+        "Recreate contiguous scratch storage using original offsets; initialize unused padding so partial-word updates do not read indeterminate bits. Payload bytes follow the original explicit stores."
+      ]
+    },
+    {
+      "addr": "0x1a90e4",
+      "name": "CCanFlatRzc::SendBtInfo",
+      "corrections": [
+        "Recreate contiguous scratch storage using original offsets; initialize unused padding so partial-word updates do not read indeterminate bits. Payload bytes follow the original explicit stores."
+      ]
+    },
+    {
+      "addr": "0x1b24fc",
+      "name": "CCanAccord_Bnr::SendPhoneInfo",
+      "corrections": [
+        "Discard incoming R1 high half: the original two-byte packet/cache never reads these high two bytes; low half is explicitly zeroed.",
+        "Recreate contiguous scratch storage using original offsets; initialize unused padding so partial-word updates do not read indeterminate bits. Payload bytes follow the original explicit stores.",
+        "Use int8_t for recovered signed-byte arithmetic/branches (LDRSB/SXTB); byte stores retain the same low eight bits."
+      ]
+    },
+    {
+      "addr": "0x1b26cc",
+      "name": "CCanAccord_Bnr::SendPhoneNo",
+      "corrections": [
+        "Recreate contiguous scratch storage using original offsets; initialize unused padding so partial-word updates do not read indeterminate bits. Payload bytes follow the original explicit stores."
+      ]
+    },
+    {
+      "addr": "0x1b34d4",
+      "name": "CCanMzdHc::SendPhoneInfo",
+      "corrections": [
+        "Recreate contiguous scratch storage using original offsets; initialize unused padding so partial-word updates do not read indeterminate bits. Payload bytes follow the original explicit stores."
+      ]
+    },
+    {
+      "addr": "0x1b87e8",
+      "name": "CCanSubuarXp::SendPhoneNo",
+      "corrections": [
+        "Recreate contiguous scratch storage using original offsets; initialize unused padding so partial-word updates do not read indeterminate bits. Payload bytes follow the original explicit stores."
+      ]
+    },
+    {
+      "addr": "0x1bda44",
+      "name": "CCanAudiRzc::SendPhoneInfo",
+      "corrections": [
+        "Recreate contiguous scratch storage using original offsets; initialize unused padding so partial-word updates do not read indeterminate bits. Payload bytes follow the original explicit stores."
+      ]
+    },
+    {
+      "addr": "0x1c4298",
+      "name": "CCanBmwRzc::SendPhoneInfo",
+      "corrections": [
+        "Recreate contiguous scratch storage using original offsets; initialize unused padding so partial-word updates do not read indeterminate bits. Payload bytes follow the original explicit stores."
+      ]
+    },
+    {
+      "addr": "0x1c57d0",
+      "name": "CCanSubuarRzc::SendPhoneName",
+      "corrections": [
+        "Recreate contiguous scratch storage using original offsets; initialize unused padding so partial-word updates do not read indeterminate bits. Payload bytes follow the original explicit stores."
+      ]
+    },
+    {
+      "addr": "0x1c5860",
+      "name": "CCanSubuarRzc::SendPhoneNo",
+      "corrections": [
+        "Recreate contiguous scratch storage using original offsets; initialize unused padding so partial-word updates do not read indeterminate bits. Payload bytes follow the original explicit stores."
+      ]
+    },
+    {
+      "addr": "0x1dff98",
+      "name": "CCanFordRp3Xp::SendPhoneInfo",
+      "corrections": [
+        "Recreate contiguous scratch storage using original offsets; initialize unused padding so partial-word updates do not read indeterminate bits. Payload bytes follow the original explicit stores."
+      ]
+    },
+    {
+      "addr": "0x1e4a3c",
+      "name": "CCanBenzVitoLz::SendPhoneInfo",
+      "corrections": [
+        "Recreate contiguous scratch storage using original offsets; initialize unused padding so partial-word updates do not read indeterminate bits. Payload bytes follow the original explicit stores."
+      ]
+    },
+    {
+      "addr": "0x1e7380",
+      "name": "CCanBaicEleOd::SendPhoneInfo",
+      "corrections": [
+        "Recreate contiguous scratch storage using original offsets; initialize unused padding so partial-word updates do not read indeterminate bits. Payload bytes follow the original explicit stores."
+      ]
+    },
+    {
+      "addr": "0x1f2adc",
+      "name": "CCanToyotaTs::SendPhoneNo",
+      "corrections": [
+        "Recreate contiguous scratch storage using original offsets; initialize unused padding so partial-word updates do not read indeterminate bits. Payload bytes follow the original explicit stores."
+      ]
+    },
+    {
+      "addr": "0x1f2b4c",
+      "name": "CCanToyotaTs::SendPhoneName",
+      "corrections": [
+        "Recreate contiguous scratch storage using original offsets; initialize unused padding so partial-word updates do not read indeterminate bits. Payload bytes follow the original explicit stores."
+      ]
+    }
+  ],
+  "notes": [
+    "All method prototypes contain only the self pointer, matching original C++ symbols.",
+    "The PSA clock uses hours, remainder-of-hour minutes and seconds; Golf sends total minutes truncated to a byte.",
+    "SLOutLander passes the byte length as the ucsncpyh unit count; the actual helper and backed UTF-16 input preserve this original behavior.",
+    "The test compares all transmitted bytes without normalization, unlike the earlier ID3 HondaWc special case."
+  ],
+  "validation": "reports/arm-phone-senders-differential.json"
+}

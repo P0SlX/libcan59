@@ -1,0 +1,25 @@
+{
+  "functions": 4,
+  "cases_per_function": 73728,
+  "repeats": 3,
+  "start_case": 0,
+  "debug_address": null,
+  "comparisons": 884736,
+  "returncode": 0,
+  "stdout": "PASS: four Ford Xc native decoders, bounded aliases, persistent UI snapshots and callback reloads match original ARM\n",
+  "stderr": "",
+  "source_sha256": {
+    "../libcan59.so": "2b2b7f57833299ce909706a4e23549bcfe0f1d106ef3204243a0fc4098e45a84",
+    "../reverse-engineering/recovered/index.json": "7852b78f9e76af7d9d7b2dcdf6b82eb92a8d782e9da8106342f30c7caeda02ac",
+    "../reverse-engineering/scripts/inventory.py": "3e0d6f0f5af8b921d15ee902aed0e13ceb7c4ff3965ee3f6407729552b6c0240",
+    "abi/ford_xc_profile.cpp": "8ba9bc4ded96c9cfeb3c85fd9bf7d306bbaf0dca8cc6217a426d3ebaf11a2211",
+    "include/can59/abi/FordXcProfile.hpp": "15b0dcc7f88eb7eef409f73742827f97c3713e6fca673ae4f0b60df58c50fddb",
+    "reports/ford-xc-profile.json": "e514d3d0ad8a9ce400c5e34ad9701fcf1a165bcd39f0295e7a25033c7bd88f04",
+    "tests/support/legacy_symbols.hpp": "122fbb4a0acb8908e20ddf59b02134c6052b84bb9962091f1faf5e5e34926f76",
+    "tools/test_ford_xc_profile_arm.py": "7e70aec5cec6aaf17b67640be90d4e5ae1e16db196bda84b5c50ea0ef115632c",
+    "tools/test_provenance.py": "a3f50e9681685ddcbec00b70afe27d0838b5a59346caf37f287c621e5e9a9ebb",
+    "tools/toolchain.py": "ea525fa4ab4b06c3fc3c2c41c3f3ca70de20e403104288cc658a43c309c50120"
+  },
+  "executed_test": "tools/test_ford_xc_profile_arm.py",
+  "scope": "Four Ford Xc decoders. All65536 byte-pair combinations and8192 bounded overlapping packet/state cases, radio-band signed/int edge cases and five six-preset destinations, chair bitfields and levels, park changes, mode-to-SetCans mapping, three persistent UI words and their write-before-callback ordering. Full8-KiB state/256-byte external packet and ordered traces compared across three calls. Callbacks mutate valid object fields, BSS and packet to validate captured/reloaded values. No hardware."
+}

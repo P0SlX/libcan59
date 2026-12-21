@@ -1,0 +1,92 @@
+{
+  "module": "PSA remaining native methods and packet-to-JNI integration",
+  "source": "abi/psa_profile.cpp",
+  "new_native_functions": 20,
+  "class_inventory": {
+    "class": "CCanPSA",
+    "addresses": 54,
+    "symbols_including_aliases": 56
+  },
+  "factory": {
+    "types": [
+      11,
+      58
+    ],
+    "native_allocation_bytes": 7680,
+    "cache": "0x25aeb0",
+    "proof": [
+      "reports/factory.json",
+      "abi/startup.cpp"
+    ]
+  },
+  "evidence": [
+    "../reverse-engineering/evidence/typed-psa-profile/batch.json",
+    "../reverse-engineering/evidence/psa-profile.asm",
+    "reports/psa-check-mask.json"
+  ],
+  "wire_contracts": {
+    "SetDis": "0x1275a4. Command 82, six bytes {0,0,0,80,high(input16),low(input16)}. Upper input bits do not enter the transmitted six bytes.",
+    "ClearPage": "0x1275c8. Command 82, six bytes {0,0,0,page?41:22,0,0}.",
+    "SetPage": "0x12760e. Only page 0..2. When word f1c+20*page is zero, call actual Query(page+33,0) then Sleep(5). Finally transmit command 82 with {0,0,0,page,0,0}, reloading the vtable after callbacks. Query itself sends command 90 and four payload bytes.",
+    "MemTabSet": "0x127650. PsaMemoryTable is 60 bytes: flags at 0/4/8, six slot flags at 12, six values at 36. Command 88 sends six initialized bytes: first is bit 7 when mode is nonzero, otherwise table-valid low bit in bit 6; slot flags 0..4 map to bits 5..1. Remaining five bytes are low bytes of values 0..4. Sixth slot flag and sixth value are not transmitted.",
+    "SpeedSetBase": "0x1276f0. Command 89, seven bytes: first is (type?40:80)|(mode?20:10), followed by low bytes of all six values. SpeedLimitSet/CruiseSpeedSet tail-call actual SpeedSetBase with type 0/1. Preserve stack guards.",
+    "DealSetCarCheck": "0x127bde. Command ca with exactly one initialized byte. Remove decompiler fifth argument."
+  },
+  "data_contracts": {
+    "AddFunc": "0x126fa8. Compare two signed integers; on equality write third at 12b4+4*count and increment word 12ac. No invented index bounds. Fixture constrains backing-storage validity, including selected negative counts.",
+    "DealFuncInfo": "Clear 336 bytes at 12a4, set flags, append selected enumerations through real AddFunc. Compare 280 bytes at 12b4 against previous 1cb4, copy on change, invoke GotoWin(c1) only if signed count >= 1. Original packet reloads after writes retained. JNI returns all 80 array entries.",
+    "DealCheckInfo": "Clear 816 bytes at 13f4, set flags and CurInfo=ff at 1400. For 21 bytes, test bits 0..7 in order and append enabled indices through real AddCheck. Original RELRO pointer table at 247b30 has 168 entries, 106 non-null. This method observes non-nullness only; source contains equivalent fixed mask. JNI returns all 200 entries.",
+    "DealMemTab": "Block 1724. Set flags, table-valid from bit 7, five slot-valid words from bits 6..2, and five byte values. Sixth slot and value remain as previously stored. Bit 1 after these writes triggers GotoWin(c3).",
+    "DealCruiseLimit": "Clear two 60-byte blocks at 1760/179c, set flags and populate six data words in each from packet[0..5]/[6..11]. Other cleared fields stay zero.",
+    "DealSelfAdt": "Return unchanged for subtype 8 or 9. Otherwise clear 80 bytes at 18a0 and set flags; first input bit 7 gates capability bit extraction.",
+    "DealEcoMode": "Flags at 18fc/1900, state at 1904. On a changed nonzero byte store it then call GotoWin(c5); changed zero stores without calling.",
+    "IsDataValid": "0x127764. Signed page 0..2 and column 0..2. Inclusive signed limits: page0 {300,2000,6000}, pages1/2 {300,250,9999}. Negative values are accepted; unsupported page/column returns zero.",
+    "DealPage": "20-byte record at f18+20*byteIndex. Store flags and three BE16 values, then call actual IsDataValid for each and replace invalid values with ffffffff. Page0 additionally updates timer flags at f60/f64 and bytes6..8 as words f68/f6c/f70 when byte193a >= 9. No new index guard."
+  },
+  "language_and_timer": {
+    "SaveLang": "Gate word1df8. Store signed language at1df4 and call actual Can_SaveLang(language+1), preserving 32-bit wrap under -fwrapv.",
+    "GetLang": "Gate word1df8 before actual Can_GetLang. Store returned word; accept unsigned language-1 <= 11, otherwise replace with ff. Valid languages call actual CarSet(0b,language-1), which transmits then invokes actual SaveLang and reloads its gate after callback mutations.",
+    "SendSrcTimer": "Actual GetTickCount executes before reading word1948. Compare tick against unsigned(last+300) including wrap; on expiry store tick then call SendVol, SendPhone, SendSrc in order. Those three previously reconstructed methods are recording boundaries in this fixture."
+  },
+  "validation": {
+    "native_report": "reports/arm-psa-profile-differential.json",
+    "native_comparisons": 4423680,
+    "integration_report": "reports/arm-psa-profile-integrated-differential.json",
+    "integration_comparisons": 393216,
+    "mapping": "reports/psa-pipeline-map.json",
+    "native_scope": "73728 cases x 20 methods x three repeats. All 16-bit fields on each of three normal pages, byte page arguments, signed selector/threshold edges, memory flags/byte data, individual alert bits and byte combinations, language/timer boundaries, packet aliases, callback/vtable mutations. Compare 16-KiB backing object, 256-byte input, return and ordered callback traces.",
+    "actual_helpers": [
+      "AddFunc",
+      "AddCheck",
+      "IsDataValid",
+      "SpeedSetBase",
+      "Query",
+      "CarSet",
+      "GetTickCount",
+      "Sleep",
+      "Can_GetLang",
+      "Can_SaveLang"
+    ],
+    "boundaries": [
+      "GetCanSubType",
+      "GotoWin",
+      "SendVol",
+      "SendPhone",
+      "SendSrc",
+      "clock_gettime",
+      "usleep",
+      "__android_log_print",
+      "c_GetCarLang",
+      "c_SetCarLang",
+      "virtual transmission"
+    ],
+    "integration_scope": "16384 cases x eight paths x three repeats. Seven actual receiver bodies and eight actual existing readers. Five JNI destinations for page getter, complete 80/200 function/check arrays, six-element memory arrays, update clears, cache changes and JNI/UI mutations. One PSA cache, two 8-KiB banks; other profile caches absent. Factory/startup mapping checked statically."
+  },
+  "limitations": [
+    "Finite tests do not prove universal equivalence.",
+    "Native tests for arbitrary byte page indices use enlarged backing storage; actual application calls must provide storage for the selected record.",
+    "AddFunc direct fixture indices remain within backing storage; original unchecked behavior is preserved.",
+    "Original RELRO alert pointer table is not mutated in tests.",
+    "No Android VM or hardware. Complete class exports do not establish the complete replacement shared library."
+  ]
+}

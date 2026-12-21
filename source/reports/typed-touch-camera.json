@@ -1,0 +1,1505 @@
+[
+  {
+    "addr": "0x12052a",
+    "name": "CCanToyota::AvmTouch",
+    "symbols": [
+      "_ZN10CCanToyota8AvmTouchEiii"
+    ],
+    "dependencies": {},
+    "types": [
+      "void*",
+      "int",
+      "int",
+      "int"
+    ],
+    "return": "void",
+    "source": "abi/touch_camera.cpp",
+    "output": "evidence/typed-touch-camera/12052a.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-touch-camera/batch.assertions",
+    "assertions_sha256": "26cf5ad442694246a4b17a8052403cebd7e128f89e800fcb801d5d3a4e5d1539",
+    "output_sha256": "eb81e84f9d1c147f72099691aaa3cd39385ed93d082b98a7808165d07a4b916d",
+    "json_output": "evidence/typed-touch-camera/batch.json",
+    "json_sha256": "658690676598f90afe602254ea069af4fb4d065535f82b9a5b9196e6a69c5806"
+  },
+  {
+    "addr": "0x121ef2",
+    "name": "CCanHondaDA::SetRtCamCallBack",
+    "symbols": [
+      "_ZN11CCanHondaDA16SetRtCamCallBackEPFimE"
+    ],
+    "dependencies": {},
+    "types": [
+      "void*",
+      "void*"
+    ],
+    "return": "void",
+    "source": "abi/touch_camera.cpp",
+    "output": "evidence/typed-touch-camera/121ef2.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-touch-camera/batch.assertions",
+    "assertions_sha256": "26cf5ad442694246a4b17a8052403cebd7e128f89e800fcb801d5d3a4e5d1539",
+    "output_sha256": "cdae0ed61b21d7ec428860c04f816870965bec1b4d9b6916875c06ee445f092e",
+    "json_output": "evidence/typed-touch-camera/batch.json",
+    "json_sha256": "658690676598f90afe602254ea069af4fb4d065535f82b9a5b9196e6a69c5806"
+  },
+  {
+    "addr": "0x121f1a",
+    "name": "CCanHondaDA::CallRCamer",
+    "symbols": [
+      "_ZN11CCanHondaDA10CallRCamerEi"
+    ],
+    "dependencies": {},
+    "types": [
+      "void*",
+      "int"
+    ],
+    "return": "void",
+    "source": "abi/touch_camera.cpp",
+    "output": "evidence/typed-touch-camera/121f1a.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-touch-camera/batch.assertions",
+    "assertions_sha256": "26cf5ad442694246a4b17a8052403cebd7e128f89e800fcb801d5d3a4e5d1539",
+    "output_sha256": "ee5a321152df5d820bd9c03972709f51e36446b6c52b693f94492edfd90a9e56",
+    "json_output": "evidence/typed-touch-camera/batch.json",
+    "json_sha256": "658690676598f90afe602254ea069af4fb4d065535f82b9a5b9196e6a69c5806"
+  },
+  {
+    "addr": "0x1221d6",
+    "name": "CCanHondaDA::AvmTouch",
+    "symbols": [
+      "_ZN11CCanHondaDA8AvmTouchEhii"
+    ],
+    "dependencies": {},
+    "types": [
+      "void*",
+      "unsigned char",
+      "int",
+      "int"
+    ],
+    "return": "void",
+    "source": "abi/touch_camera.cpp",
+    "output": "evidence/typed-touch-camera/1221d6.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-touch-camera/batch.assertions",
+    "assertions_sha256": "26cf5ad442694246a4b17a8052403cebd7e128f89e800fcb801d5d3a4e5d1539",
+    "output_sha256": "5cb665df20c883f299db2d6df361426162619f8a438bf72266b97a52e22600e5",
+    "json_output": "evidence/typed-touch-camera/batch.json",
+    "json_sha256": "658690676598f90afe602254ea069af4fb4d065535f82b9a5b9196e6a69c5806"
+  },
+  {
+    "addr": "0x12e674",
+    "name": "CCanCrosstour14::SetRtCamCallBack",
+    "symbols": [
+      "_ZN15CCanCrosstour1416SetRtCamCallBackEPFimE"
+    ],
+    "dependencies": {},
+    "types": [
+      "void*",
+      "void*"
+    ],
+    "return": "void",
+    "source": "abi/touch_camera.cpp",
+    "output": "evidence/typed-touch-camera/12e674.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-touch-camera/batch.assertions",
+    "assertions_sha256": "26cf5ad442694246a4b17a8052403cebd7e128f89e800fcb801d5d3a4e5d1539",
+    "output_sha256": "5af7231ba6de8f08653bc1993b7b20ed669c1ffd24e34dd1002f86dc19b80c6b",
+    "json_output": "evidence/typed-touch-camera/batch.json",
+    "json_sha256": "658690676598f90afe602254ea069af4fb4d065535f82b9a5b9196e6a69c5806"
+  },
+  {
+    "addr": "0x14d1ae",
+    "name": "CCanCcH2::SetRtCamCallBack",
+    "symbols": [
+      "_ZN8CCanCcH216SetRtCamCallBackEPFimE"
+    ],
+    "dependencies": {},
+    "types": [
+      "void*",
+      "void*"
+    ],
+    "return": "void",
+    "source": "abi/touch_camera.cpp",
+    "output": "evidence/typed-touch-camera/14d1ae.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-touch-camera/batch.assertions",
+    "assertions_sha256": "26cf5ad442694246a4b17a8052403cebd7e128f89e800fcb801d5d3a4e5d1539",
+    "output_sha256": "efbc2aa48351ac13309148bdcb5984de1b389b7b98d002a7ed2f64de1f98f557",
+    "json_output": "evidence/typed-touch-camera/batch.json",
+    "json_sha256": "658690676598f90afe602254ea069af4fb4d065535f82b9a5b9196e6a69c5806"
+  },
+  {
+    "addr": "0x14d1b6",
+    "name": "CCanCcH2::CallRCamer",
+    "symbols": [
+      "_ZN8CCanCcH210CallRCamerEi"
+    ],
+    "dependencies": {},
+    "types": [
+      "void*",
+      "int"
+    ],
+    "return": "void",
+    "source": "abi/touch_camera.cpp",
+    "output": "evidence/typed-touch-camera/14d1b6.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-touch-camera/batch.assertions",
+    "assertions_sha256": "26cf5ad442694246a4b17a8052403cebd7e128f89e800fcb801d5d3a4e5d1539",
+    "output_sha256": "15eb97540278bce580eb4c2eccdb093ca8f6d8bdf860dacba1c79230a6647a52",
+    "json_output": "evidence/typed-touch-camera/batch.json",
+    "json_sha256": "658690676598f90afe602254ea069af4fb4d065535f82b9a5b9196e6a69c5806"
+  },
+  {
+    "addr": "0x15551a",
+    "name": "CCanBaicEC180::TouchCmd",
+    "symbols": [
+      "_ZN13CCanBaicEC1808TouchCmdEhii"
+    ],
+    "dependencies": {},
+    "types": [
+      "void*",
+      "unsigned char",
+      "int",
+      "int"
+    ],
+    "return": "void",
+    "source": "abi/touch_camera.cpp",
+    "output": "evidence/typed-touch-camera/15551a.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-touch-camera/batch.assertions",
+    "assertions_sha256": "26cf5ad442694246a4b17a8052403cebd7e128f89e800fcb801d5d3a4e5d1539",
+    "output_sha256": "a92356f70a4ec97326b5d6f2b5ec97350d80e9d1a78268f478869f053f006917",
+    "json_output": "evidence/typed-touch-camera/batch.json",
+    "json_sha256": "658690676598f90afe602254ea069af4fb4d065535f82b9a5b9196e6a69c5806"
+  },
+  {
+    "addr": "0x15a104",
+    "name": "CCanJACRefineWc::AvmTouch",
+    "symbols": [
+      "_ZN15CCanJACRefineWc8AvmTouchEhiih"
+    ],
+    "dependencies": {},
+    "types": [
+      "void*",
+      "unsigned char",
+      "int",
+      "int",
+      "unsigned char"
+    ],
+    "return": "void",
+    "source": "abi/touch_camera.cpp",
+    "output": "evidence/typed-touch-camera/15a104.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-touch-camera/batch.assertions",
+    "assertions_sha256": "26cf5ad442694246a4b17a8052403cebd7e128f89e800fcb801d5d3a4e5d1539",
+    "output_sha256": "ee20756058a09c24d7756911341d8416fdf80bfe392741ab435258f393d486d7",
+    "json_output": "evidence/typed-touch-camera/batch.json",
+    "json_sha256": "658690676598f90afe602254ea069af4fb4d065535f82b9a5b9196e6a69c5806"
+  },
+  {
+    "addr": "0x164952",
+    "name": "CCanToyotaRzc::SetRtCamCallBack",
+    "symbols": [
+      "_ZN13CCanToyotaRzc16SetRtCamCallBackEPFimE"
+    ],
+    "dependencies": {},
+    "types": [
+      "void*",
+      "void*"
+    ],
+    "return": "void",
+    "source": "abi/touch_camera.cpp",
+    "output": "evidence/typed-touch-camera/164952.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-touch-camera/batch.assertions",
+    "assertions_sha256": "26cf5ad442694246a4b17a8052403cebd7e128f89e800fcb801d5d3a4e5d1539",
+    "output_sha256": "e6e2eb119d536c50b7b526d9573041b3e9cd36d16e71e2fed545b7f03b01a30c",
+    "json_output": "evidence/typed-touch-camera/batch.json",
+    "json_sha256": "658690676598f90afe602254ea069af4fb4d065535f82b9a5b9196e6a69c5806"
+  },
+  {
+    "addr": "0x16495a",
+    "name": "CCanToyotaRzc::CallRCamer",
+    "symbols": [
+      "_ZN13CCanToyotaRzc10CallRCamerEi"
+    ],
+    "dependencies": {},
+    "types": [
+      "void*",
+      "int"
+    ],
+    "return": "void",
+    "source": "abi/touch_camera.cpp",
+    "output": "evidence/typed-touch-camera/16495a.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-touch-camera/batch.assertions",
+    "assertions_sha256": "26cf5ad442694246a4b17a8052403cebd7e128f89e800fcb801d5d3a4e5d1539",
+    "output_sha256": "ad6f1fc227d80586fecb5aada696c7d001179974ed74f2083493f33b44c3cb8c",
+    "json_output": "evidence/typed-touch-camera/batch.json",
+    "json_sha256": "658690676598f90afe602254ea069af4fb4d065535f82b9a5b9196e6a69c5806"
+  },
+  {
+    "addr": "0x165caa",
+    "name": "CCanToyotaRzc::TouchCmd",
+    "symbols": [
+      "_ZN13CCanToyotaRzc8TouchCmdEhii"
+    ],
+    "dependencies": {},
+    "types": [
+      "void*",
+      "unsigned char",
+      "int",
+      "int"
+    ],
+    "return": "void",
+    "source": "abi/touch_camera.cpp",
+    "output": "evidence/typed-touch-camera/165caa.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-touch-camera/batch.assertions",
+    "assertions_sha256": "26cf5ad442694246a4b17a8052403cebd7e128f89e800fcb801d5d3a4e5d1539",
+    "output_sha256": "d06b5849bc7e9099c98c959a16bedc7db4c512fc20df754ba29b66f6811c9899",
+    "json_output": "evidence/typed-touch-camera/batch.json",
+    "json_sha256": "658690676598f90afe602254ea069af4fb4d065535f82b9a5b9196e6a69c5806"
+  },
+  {
+    "addr": "0x16c1aa",
+    "name": "CCanBC_ZMYT::TouchCmd",
+    "symbols": [
+      "_ZN11CCanBC_ZMYT8TouchCmdEhii"
+    ],
+    "dependencies": {},
+    "types": [
+      "void*",
+      "unsigned char",
+      "int",
+      "int"
+    ],
+    "return": "void",
+    "source": "abi/touch_camera.cpp",
+    "output": "evidence/typed-touch-camera/16c1aa.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-touch-camera/batch.assertions",
+    "assertions_sha256": "26cf5ad442694246a4b17a8052403cebd7e128f89e800fcb801d5d3a4e5d1539",
+    "output_sha256": "142c5cdc9751bacc825b6417e0835b4b93019d471fb030c5efe143f0a224939f",
+    "json_output": "evidence/typed-touch-camera/batch.json",
+    "json_sha256": "658690676598f90afe602254ea069af4fb4d065535f82b9a5b9196e6a69c5806"
+  },
+  {
+    "addr": "0x171058",
+    "name": "CCanToyotaWc::TouchCmd",
+    "symbols": [
+      "_ZN12CCanToyotaWc8TouchCmdEhii"
+    ],
+    "dependencies": {},
+    "types": [
+      "void*",
+      "unsigned char",
+      "int",
+      "int"
+    ],
+    "return": "void",
+    "source": "abi/touch_camera.cpp",
+    "output": "evidence/typed-touch-camera/171058.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-touch-camera/batch.assertions",
+    "assertions_sha256": "26cf5ad442694246a4b17a8052403cebd7e128f89e800fcb801d5d3a4e5d1539",
+    "output_sha256": "34a99b8f22a0e603ed746f5d528da02197d2796200e18dca2cd4068501843dd5",
+    "json_output": "evidence/typed-touch-camera/batch.json",
+    "json_sha256": "658690676598f90afe602254ea069af4fb4d065535f82b9a5b9196e6a69c5806"
+  },
+  {
+    "addr": "0x177cd6",
+    "name": "CCanNissanWc::AvmTouch",
+    "symbols": [
+      "_ZN12CCanNissanWc8AvmTouchEhii"
+    ],
+    "dependencies": {},
+    "types": [
+      "void*",
+      "unsigned char",
+      "int",
+      "int"
+    ],
+    "return": "void",
+    "source": "abi/touch_camera.cpp",
+    "output": "evidence/typed-touch-camera/177cd6.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-touch-camera/batch.assertions",
+    "assertions_sha256": "26cf5ad442694246a4b17a8052403cebd7e128f89e800fcb801d5d3a4e5d1539",
+    "output_sha256": "c1235a88ae26b857fb1260e41c2d1f703ed1798a7ef6d6e267812b3cdee4c315",
+    "json_output": "evidence/typed-touch-camera/batch.json",
+    "json_sha256": "658690676598f90afe602254ea069af4fb4d065535f82b9a5b9196e6a69c5806"
+  },
+  {
+    "addr": "0x17a3f6",
+    "name": "CCanAudi_ZMYT::TouchCmd",
+    "symbols": [
+      "_ZN13CCanAudi_ZMYT8TouchCmdEhhii"
+    ],
+    "dependencies": {},
+    "types": [
+      "void*",
+      "unsigned char",
+      "unsigned char",
+      "int",
+      "int"
+    ],
+    "return": "void",
+    "source": "abi/touch_camera.cpp",
+    "output": "evidence/typed-touch-camera/17a3f6.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-touch-camera/batch.assertions",
+    "assertions_sha256": "26cf5ad442694246a4b17a8052403cebd7e128f89e800fcb801d5d3a4e5d1539",
+    "output_sha256": "5c5ec6dbeb16cd6dcb5ff36fffae1e1843758f903ab77c594e5e58d61f396485",
+    "json_output": "evidence/typed-touch-camera/batch.json",
+    "json_sha256": "658690676598f90afe602254ea069af4fb4d065535f82b9a5b9196e6a69c5806"
+  },
+  {
+    "addr": "0x17b298",
+    "name": "CCanHyundaiWc::AvmTouch",
+    "symbols": [
+      "_ZN13CCanHyundaiWc8AvmTouchEhii"
+    ],
+    "dependencies": {},
+    "types": [
+      "void*",
+      "unsigned char",
+      "int",
+      "int"
+    ],
+    "return": "void",
+    "source": "abi/touch_camera.cpp",
+    "output": "evidence/typed-touch-camera/17b298.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-touch-camera/batch.assertions",
+    "assertions_sha256": "26cf5ad442694246a4b17a8052403cebd7e128f89e800fcb801d5d3a4e5d1539",
+    "output_sha256": "fadcfa20446fed3af0e52b56e738ba5fb7c4e2e9715da154cd3de0eafc6cbf50",
+    "json_output": "evidence/typed-touch-camera/batch.json",
+    "json_sha256": "658690676598f90afe602254ea069af4fb4d065535f82b9a5b9196e6a69c5806"
+  },
+  {
+    "addr": "0x17b868",
+    "name": "CCanCCWc::CallRCamer",
+    "symbols": [
+      "_ZN8CCanCCWc10CallRCamerEi"
+    ],
+    "dependencies": {},
+    "types": [
+      "void*",
+      "int"
+    ],
+    "return": "void",
+    "source": "abi/touch_camera.cpp",
+    "output": "evidence/typed-touch-camera/17b868.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-touch-camera/batch.assertions",
+    "assertions_sha256": "26cf5ad442694246a4b17a8052403cebd7e128f89e800fcb801d5d3a4e5d1539",
+    "output_sha256": "bd83fba8b4c505cc6908348986ba9889e3ec47c2445346bfebd8ffddbbe2466e",
+    "json_output": "evidence/typed-touch-camera/batch.json",
+    "json_sha256": "658690676598f90afe602254ea069af4fb4d065535f82b9a5b9196e6a69c5806"
+  },
+  {
+    "addr": "0x17c5aa",
+    "name": "CCanHondaWc::SetRtCamCallBack",
+    "symbols": [
+      "_ZN11CCanHondaWc16SetRtCamCallBackEPFimE"
+    ],
+    "dependencies": {},
+    "types": [
+      "void*",
+      "void*"
+    ],
+    "return": "void",
+    "source": "abi/touch_camera.cpp",
+    "output": "evidence/typed-touch-camera/17c5aa.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-touch-camera/batch.assertions",
+    "assertions_sha256": "26cf5ad442694246a4b17a8052403cebd7e128f89e800fcb801d5d3a4e5d1539",
+    "output_sha256": "b744c3f200363616a4ecd28d431076c12a8ba4c8a44b09f2a32f71535d06622f",
+    "json_output": "evidence/typed-touch-camera/batch.json",
+    "json_sha256": "658690676598f90afe602254ea069af4fb4d065535f82b9a5b9196e6a69c5806"
+  },
+  {
+    "addr": "0x17c5b2",
+    "name": "CCanHondaWc::CallRCamer",
+    "symbols": [
+      "_ZN11CCanHondaWc10CallRCamerEi"
+    ],
+    "dependencies": {},
+    "types": [
+      "void*",
+      "int"
+    ],
+    "return": "void",
+    "source": "abi/touch_camera.cpp",
+    "output": "evidence/typed-touch-camera/17c5b2.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-touch-camera/batch.assertions",
+    "assertions_sha256": "26cf5ad442694246a4b17a8052403cebd7e128f89e800fcb801d5d3a4e5d1539",
+    "output_sha256": "ba71defcb67497999f9e3d9ea14cc9f3fe9aa0e2d45d6a8e4bc9d986dc25a0de",
+    "json_output": "evidence/typed-touch-camera/batch.json",
+    "json_sha256": "658690676598f90afe602254ea069af4fb4d065535f82b9a5b9196e6a69c5806"
+  },
+  {
+    "addr": "0x17d832",
+    "name": "CCanHondaWc::TouchCmd",
+    "symbols": [
+      "_ZN11CCanHondaWc8TouchCmdEhii"
+    ],
+    "dependencies": {},
+    "types": [
+      "void*",
+      "unsigned char",
+      "int",
+      "int"
+    ],
+    "return": "void",
+    "source": "abi/touch_camera.cpp",
+    "output": "evidence/typed-touch-camera/17d832.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-touch-camera/batch.assertions",
+    "assertions_sha256": "26cf5ad442694246a4b17a8052403cebd7e128f89e800fcb801d5d3a4e5d1539",
+    "output_sha256": "b81843c5bbd475a31bae7490f6bc735c014226e877495ddd653b714cca3714dc",
+    "json_output": "evidence/typed-touch-camera/batch.json",
+    "json_sha256": "658690676598f90afe602254ea069af4fb4d065535f82b9a5b9196e6a69c5806"
+  },
+  {
+    "addr": "0x180614",
+    "name": "CCanChanACs75Wc::CallRCamer",
+    "symbols": [
+      "_ZN15CCanChanACs75Wc10CallRCamerEi"
+    ],
+    "dependencies": {},
+    "types": [
+      "void*",
+      "int"
+    ],
+    "return": "void",
+    "source": "abi/touch_camera.cpp",
+    "output": "evidence/typed-touch-camera/180614.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-touch-camera/batch.assertions",
+    "assertions_sha256": "26cf5ad442694246a4b17a8052403cebd7e128f89e800fcb801d5d3a4e5d1539",
+    "output_sha256": "340dfe7b698c4a9257a6691a78b65683c2eaf724b4514ec222fa9b6ff4fffa85",
+    "json_output": "evidence/typed-touch-camera/batch.json",
+    "json_sha256": "658690676598f90afe602254ea069af4fb4d065535f82b9a5b9196e6a69c5806"
+  },
+  {
+    "addr": "0x182868",
+    "name": "CCanChryslerWc::TouchCmd",
+    "symbols": [
+      "_ZN14CCanChryslerWc8TouchCmdEhiih"
+    ],
+    "dependencies": {},
+    "types": [
+      "void*",
+      "unsigned char",
+      "int",
+      "int",
+      "unsigned char"
+    ],
+    "return": "void",
+    "source": "abi/touch_camera.cpp",
+    "output": "evidence/typed-touch-camera/182868.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-touch-camera/batch.assertions",
+    "assertions_sha256": "26cf5ad442694246a4b17a8052403cebd7e128f89e800fcb801d5d3a4e5d1539",
+    "output_sha256": "b7bde5bce386a3961fd954d91de2fd1d3a8eef69a053296147065d6848bd5194",
+    "json_output": "evidence/typed-touch-camera/batch.json",
+    "json_sha256": "658690676598f90afe602254ea069af4fb4d065535f82b9a5b9196e6a69c5806"
+  },
+  {
+    "addr": "0x187a94",
+    "name": "CCanCcH6Wc::SetRtCamCallBack",
+    "symbols": [
+      "_ZN10CCanCcH6Wc16SetRtCamCallBackEPFimE"
+    ],
+    "dependencies": {},
+    "types": [
+      "void*",
+      "void*"
+    ],
+    "return": "void",
+    "source": "abi/touch_camera.cpp",
+    "output": "evidence/typed-touch-camera/187a94.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-touch-camera/batch.assertions",
+    "assertions_sha256": "26cf5ad442694246a4b17a8052403cebd7e128f89e800fcb801d5d3a4e5d1539",
+    "output_sha256": "02eeb29bdf35f8639a470370c282520b61a1e3c4db1efadd4d73dfd27a736e8f",
+    "json_output": "evidence/typed-touch-camera/batch.json",
+    "json_sha256": "658690676598f90afe602254ea069af4fb4d065535f82b9a5b9196e6a69c5806"
+  },
+  {
+    "addr": "0x187a9c",
+    "name": "CCanCcH6Wc::CallRCamer",
+    "symbols": [
+      "_ZN10CCanCcH6Wc10CallRCamerEi"
+    ],
+    "dependencies": {},
+    "types": [
+      "void*",
+      "int"
+    ],
+    "return": "void",
+    "source": "abi/touch_camera.cpp",
+    "output": "evidence/typed-touch-camera/187a9c.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-touch-camera/batch.assertions",
+    "assertions_sha256": "26cf5ad442694246a4b17a8052403cebd7e128f89e800fcb801d5d3a4e5d1539",
+    "output_sha256": "d56fae634749c5a9dc0393e0c30c5fc903d0b4bbe141819547bc8282bc5cf7b6",
+    "json_output": "evidence/typed-touch-camera/batch.json",
+    "json_sha256": "658690676598f90afe602254ea069af4fb4d065535f82b9a5b9196e6a69c5806"
+  },
+  {
+    "addr": "0x189508",
+    "name": "CCanCcH2Wc::CallRCamer",
+    "symbols": [
+      "_ZN10CCanCcH2Wc10CallRCamerEi"
+    ],
+    "dependencies": {},
+    "types": [
+      "void*",
+      "int"
+    ],
+    "return": "void",
+    "source": "abi/touch_camera.cpp",
+    "output": "evidence/typed-touch-camera/189508.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-touch-camera/batch.assertions",
+    "assertions_sha256": "26cf5ad442694246a4b17a8052403cebd7e128f89e800fcb801d5d3a4e5d1539",
+    "output_sha256": "d663f75d995203d663a8efb1b72b307da45a801607b775060ed5a96df8bc28d7",
+    "json_output": "evidence/typed-touch-camera/batch.json",
+    "json_sha256": "658690676598f90afe602254ea069af4fb4d065535f82b9a5b9196e6a69c5806"
+  },
+  {
+    "addr": "0x18a2ae",
+    "name": "CCanBMW_ZMYT::TouchCmd",
+    "symbols": [
+      "_ZN12CCanBMW_ZMYT8TouchCmdEhii"
+    ],
+    "dependencies": {},
+    "types": [
+      "void*",
+      "unsigned char",
+      "int",
+      "int"
+    ],
+    "return": "void",
+    "source": "abi/touch_camera.cpp",
+    "output": "evidence/typed-touch-camera/18a2ae.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-touch-camera/batch.assertions",
+    "assertions_sha256": "26cf5ad442694246a4b17a8052403cebd7e128f89e800fcb801d5d3a4e5d1539",
+    "output_sha256": "f64ff4ad14861fc0ebf3a306ccf87f1954c3b3241fb286b46f8afd1df3e84cc7",
+    "json_output": "evidence/typed-touch-camera/batch.json",
+    "json_sha256": "658690676598f90afe602254ea069af4fb4d065535f82b9a5b9196e6a69c5806"
+  },
+  {
+    "addr": "0x18b2ae",
+    "name": "CCanBydWc::CallRCamer",
+    "symbols": [
+      "_ZN9CCanBydWc10CallRCamerEi"
+    ],
+    "dependencies": {},
+    "types": [
+      "void*",
+      "int"
+    ],
+    "return": "void",
+    "source": "abi/touch_camera.cpp",
+    "output": "evidence/typed-touch-camera/18b2ae.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-touch-camera/batch.assertions",
+    "assertions_sha256": "26cf5ad442694246a4b17a8052403cebd7e128f89e800fcb801d5d3a4e5d1539",
+    "output_sha256": "b5f148ba2e61b01b2f9b0e817c5d08d948d024f7eab3dea1d0f5f520ba1bd8bc",
+    "json_output": "evidence/typed-touch-camera/batch.json",
+    "json_sha256": "658690676598f90afe602254ea069af4fb4d065535f82b9a5b9196e6a69c5806"
+  },
+  {
+    "addr": "0x18d778",
+    "name": "CCanCcH1Wc::CallRCamer",
+    "symbols": [
+      "_ZN10CCanCcH1Wc10CallRCamerEi"
+    ],
+    "dependencies": {},
+    "types": [
+      "void*",
+      "int"
+    ],
+    "return": "void",
+    "source": "abi/touch_camera.cpp",
+    "output": "evidence/typed-touch-camera/18d778.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-touch-camera/batch.assertions",
+    "assertions_sha256": "26cf5ad442694246a4b17a8052403cebd7e128f89e800fcb801d5d3a4e5d1539",
+    "output_sha256": "372027adf413623d388f2df15530749499daceb845b3aa68bf03e566f9bd36b5",
+    "json_output": "evidence/typed-touch-camera/batch.json",
+    "json_sha256": "658690676598f90afe602254ea069af4fb4d065535f82b9a5b9196e6a69c5806"
+  },
+  {
+    "addr": "0x191028",
+    "name": "CCanHondaAccord9Wc::SetRtCamCallBack",
+    "symbols": [
+      "_ZN18CCanHondaAccord9Wc16SetRtCamCallBackEPFimE"
+    ],
+    "dependencies": {},
+    "types": [
+      "void*",
+      "void*"
+    ],
+    "return": "void",
+    "source": "abi/touch_camera.cpp",
+    "output": "evidence/typed-touch-camera/191028.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-touch-camera/batch.assertions",
+    "assertions_sha256": "26cf5ad442694246a4b17a8052403cebd7e128f89e800fcb801d5d3a4e5d1539",
+    "output_sha256": "ad2995d1879d28451b6e0627bb7d31bf4e78e3d9947e999bed3d67c64f59fe4e",
+    "json_output": "evidence/typed-touch-camera/batch.json",
+    "json_sha256": "658690676598f90afe602254ea069af4fb4d065535f82b9a5b9196e6a69c5806"
+  },
+  {
+    "addr": "0x191030",
+    "name": "CCanHondaAccord9Wc::CallRCamer",
+    "symbols": [
+      "_ZN18CCanHondaAccord9Wc10CallRCamerEi"
+    ],
+    "dependencies": {},
+    "types": [
+      "void*",
+      "int"
+    ],
+    "return": "void",
+    "source": "abi/touch_camera.cpp",
+    "output": "evidence/typed-touch-camera/191030.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-touch-camera/batch.assertions",
+    "assertions_sha256": "26cf5ad442694246a4b17a8052403cebd7e128f89e800fcb801d5d3a4e5d1539",
+    "output_sha256": "dc01e1a25a3576cfabec927027149464dfe67112c68651adeed8ae8f1ed700f2",
+    "json_output": "evidence/typed-touch-camera/batch.json",
+    "json_sha256": "658690676598f90afe602254ea069af4fb4d065535f82b9a5b9196e6a69c5806"
+  },
+  {
+    "addr": "0x194654",
+    "name": "CCanNissanRzc::TouchCmd",
+    "symbols": [
+      "_ZN13CCanNissanRzc8TouchCmdEhii"
+    ],
+    "dependencies": {},
+    "types": [
+      "void*",
+      "unsigned char",
+      "int",
+      "int"
+    ],
+    "return": "void",
+    "source": "abi/touch_camera.cpp",
+    "output": "evidence/typed-touch-camera/194654.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-touch-camera/batch.assertions",
+    "assertions_sha256": "26cf5ad442694246a4b17a8052403cebd7e128f89e800fcb801d5d3a4e5d1539",
+    "output_sha256": "3b7e031c355658536c617362fb47b83669454df6560d61d885362d44e0acb919",
+    "json_output": "evidence/typed-touch-camera/batch.json",
+    "json_sha256": "658690676598f90afe602254ea069af4fb4d065535f82b9a5b9196e6a69c5806"
+  },
+  {
+    "addr": "0x199d3a",
+    "name": "CCanGM_Rzc::TouchCmd",
+    "symbols": [
+      "_ZN10CCanGM_Rzc8TouchCmdEhii"
+    ],
+    "dependencies": {},
+    "types": [
+      "void*",
+      "unsigned char",
+      "int",
+      "int"
+    ],
+    "return": "void",
+    "source": "abi/touch_camera.cpp",
+    "output": "evidence/typed-touch-camera/199d3a.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-touch-camera/batch.assertions",
+    "assertions_sha256": "26cf5ad442694246a4b17a8052403cebd7e128f89e800fcb801d5d3a4e5d1539",
+    "output_sha256": "8c7d3f955dfb6b6b2bb84f268017419fe6d14696a4750f546f856a53c3ecf76d",
+    "json_output": "evidence/typed-touch-camera/batch.json",
+    "json_sha256": "658690676598f90afe602254ea069af4fb4d065535f82b9a5b9196e6a69c5806"
+  },
+  {
+    "addr": "0x19e902",
+    "name": "CCanChanACx70Wc::CallRCamer",
+    "symbols": [
+      "_ZN15CCanChanACx70Wc10CallRCamerEi"
+    ],
+    "dependencies": {},
+    "types": [
+      "void*",
+      "int"
+    ],
+    "return": "void",
+    "source": "abi/touch_camera.cpp",
+    "output": "evidence/typed-touch-camera/19e902.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-touch-camera/batch.assertions",
+    "assertions_sha256": "26cf5ad442694246a4b17a8052403cebd7e128f89e800fcb801d5d3a4e5d1539",
+    "output_sha256": "82d7142a4b38cadb61ebc9377e397948bfbda38c080a11f8528d13789002496e",
+    "json_output": "evidence/typed-touch-camera/batch.json",
+    "json_sha256": "658690676598f90afe602254ea069af4fb4d065535f82b9a5b9196e6a69c5806"
+  },
+  {
+    "addr": "0x1a5536",
+    "name": "CCanBydM6Dj::CallRCamer",
+    "symbols": [
+      "_ZN11CCanBydM6Dj10CallRCamerEi"
+    ],
+    "dependencies": {},
+    "types": [
+      "void*",
+      "int"
+    ],
+    "return": "void",
+    "source": "abi/touch_camera.cpp",
+    "output": "evidence/typed-touch-camera/1a5536.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-touch-camera/batch.assertions",
+    "assertions_sha256": "26cf5ad442694246a4b17a8052403cebd7e128f89e800fcb801d5d3a4e5d1539",
+    "output_sha256": "a3cc335a66c67366f3c1e342a42771d6bc43ecc857fe69b98a47d81ccc66f2a8",
+    "json_output": "evidence/typed-touch-camera/batch.json",
+    "json_sha256": "658690676598f90afe602254ea069af4fb4d065535f82b9a5b9196e6a69c5806"
+  },
+  {
+    "addr": "0x1a758e",
+    "name": "CCanLuxgenWc::CallRCamer",
+    "symbols": [
+      "_ZN12CCanLuxgenWc10CallRCamerEi"
+    ],
+    "dependencies": {},
+    "types": [
+      "void*",
+      "int"
+    ],
+    "return": "void",
+    "source": "abi/touch_camera.cpp",
+    "output": "evidence/typed-touch-camera/1a758e.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-touch-camera/batch.assertions",
+    "assertions_sha256": "26cf5ad442694246a4b17a8052403cebd7e128f89e800fcb801d5d3a4e5d1539",
+    "output_sha256": "cc5626e6d2f4f0dd91c93900b37f2cf16455f721a61fa83e19f8d24c64f7cf50",
+    "json_output": "evidence/typed-touch-camera/batch.json",
+    "json_sha256": "658690676598f90afe602254ea069af4fb4d065535f82b9a5b9196e6a69c5806"
+  },
+  {
+    "addr": "0x1a981c",
+    "name": "CCanChanACos1Wc::SetRtCamCallBack",
+    "symbols": [
+      "_ZN15CCanChanACos1Wc16SetRtCamCallBackEPFimE"
+    ],
+    "dependencies": {},
+    "types": [
+      "void*",
+      "void*"
+    ],
+    "return": "void",
+    "source": "abi/touch_camera.cpp",
+    "output": "evidence/typed-touch-camera/1a981c.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-touch-camera/batch.assertions",
+    "assertions_sha256": "26cf5ad442694246a4b17a8052403cebd7e128f89e800fcb801d5d3a4e5d1539",
+    "output_sha256": "8c14576a207bf122a7f1b6d3fc149430c8051b98f024dfeba6b1eea5fe679c5c",
+    "json_output": "evidence/typed-touch-camera/batch.json",
+    "json_sha256": "658690676598f90afe602254ea069af4fb4d065535f82b9a5b9196e6a69c5806"
+  },
+  {
+    "addr": "0x1a9824",
+    "name": "CCanChanACos1Wc::CallRCamer",
+    "symbols": [
+      "_ZN15CCanChanACos1Wc10CallRCamerEi"
+    ],
+    "dependencies": {},
+    "types": [
+      "void*",
+      "int"
+    ],
+    "return": "void",
+    "source": "abi/touch_camera.cpp",
+    "output": "evidence/typed-touch-camera/1a9824.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-touch-camera/batch.assertions",
+    "assertions_sha256": "26cf5ad442694246a4b17a8052403cebd7e128f89e800fcb801d5d3a4e5d1539",
+    "output_sha256": "c59b2dd18c49429167cf3074c70353cd2c64cffe1fa8d97238dbdc747a4dd261",
+    "json_output": "evidence/typed-touch-camera/batch.json",
+    "json_sha256": "658690676598f90afe602254ea069af4fb4d065535f82b9a5b9196e6a69c5806"
+  },
+  {
+    "addr": "0x1b1312",
+    "name": "CCanBydRsw::CallRCamer",
+    "symbols": [
+      "_ZN10CCanBydRsw10CallRCamerEi"
+    ],
+    "dependencies": {},
+    "types": [
+      "void*",
+      "int"
+    ],
+    "return": "void",
+    "source": "abi/touch_camera.cpp",
+    "output": "evidence/typed-touch-camera/1b1312.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-touch-camera/batch.assertions",
+    "assertions_sha256": "26cf5ad442694246a4b17a8052403cebd7e128f89e800fcb801d5d3a4e5d1539",
+    "output_sha256": "8b6969c24b80ff5e716e111b5296f2fe68842a2963ff7695ab9e1afaeea1ef00",
+    "json_output": "evidence/typed-touch-camera/batch.json",
+    "json_sha256": "658690676598f90afe602254ea069af4fb4d065535f82b9a5b9196e6a69c5806"
+  },
+  {
+    "addr": "0x1b2be6",
+    "name": "CCanAccord_Bnr::SetRtCamCallBack",
+    "symbols": [
+      "_ZN14CCanAccord_Bnr16SetRtCamCallBackEPFimE"
+    ],
+    "dependencies": {},
+    "types": [
+      "void*",
+      "void*"
+    ],
+    "return": "void",
+    "source": "abi/touch_camera.cpp",
+    "output": "evidence/typed-touch-camera/1b2be6.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-touch-camera/batch.assertions",
+    "assertions_sha256": "26cf5ad442694246a4b17a8052403cebd7e128f89e800fcb801d5d3a4e5d1539",
+    "output_sha256": "6fe3aab55e8bc5522bfc149445456d101dee7bf0de3b07b264c0f389a299bd97",
+    "json_output": "evidence/typed-touch-camera/batch.json",
+    "json_sha256": "658690676598f90afe602254ea069af4fb4d065535f82b9a5b9196e6a69c5806"
+  },
+  {
+    "addr": "0x1b2bee",
+    "name": "CCanAccord_Bnr::CallRCamer",
+    "symbols": [
+      "_ZN14CCanAccord_Bnr10CallRCamerEi"
+    ],
+    "dependencies": {},
+    "types": [
+      "void*",
+      "int"
+    ],
+    "return": "void",
+    "source": "abi/touch_camera.cpp",
+    "output": "evidence/typed-touch-camera/1b2bee.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-touch-camera/batch.assertions",
+    "assertions_sha256": "26cf5ad442694246a4b17a8052403cebd7e128f89e800fcb801d5d3a4e5d1539",
+    "output_sha256": "2c792c52cf84c3685104531cdfac16834861ba16e6f6dd8289b320f9c86c9415",
+    "json_output": "evidence/typed-touch-camera/batch.json",
+    "json_sha256": "658690676598f90afe602254ea069af4fb4d065535f82b9a5b9196e6a69c5806"
+  },
+  {
+    "addr": "0x1b510a",
+    "name": "CCanLexusH_ZMYT::TouchCmd",
+    "symbols": [
+      "_ZN15CCanLexusH_ZMYT8TouchCmdEhii"
+    ],
+    "dependencies": {},
+    "types": [
+      "void*",
+      "unsigned char",
+      "int",
+      "int"
+    ],
+    "return": "void",
+    "source": "abi/touch_camera.cpp",
+    "output": "evidence/typed-touch-camera/1b510a.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-touch-camera/batch.assertions",
+    "assertions_sha256": "26cf5ad442694246a4b17a8052403cebd7e128f89e800fcb801d5d3a4e5d1539",
+    "output_sha256": "e305e52342a0b02d8af087ed8169d58b118e3016ca5a19a9a5b9113ffa1d67c3",
+    "json_output": "evidence/typed-touch-camera/batch.json",
+    "json_sha256": "658690676598f90afe602254ea069af4fb4d065535f82b9a5b9196e6a69c5806"
+  },
+  {
+    "addr": "0x1ba0ac",
+    "name": "CCanHondaDARzc::SetRtCamCallBack",
+    "symbols": [
+      "_ZN14CCanHondaDARzc16SetRtCamCallBackEPFimE"
+    ],
+    "dependencies": {},
+    "types": [
+      "void*",
+      "void*"
+    ],
+    "return": "void",
+    "source": "abi/touch_camera.cpp",
+    "output": "evidence/typed-touch-camera/1ba0ac.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-touch-camera/batch.assertions",
+    "assertions_sha256": "26cf5ad442694246a4b17a8052403cebd7e128f89e800fcb801d5d3a4e5d1539",
+    "output_sha256": "ae42aa49bfd4257ac09da8c05fbd0cd8f48799b190da39a8344b2570fa5c8357",
+    "json_output": "evidence/typed-touch-camera/batch.json",
+    "json_sha256": "658690676598f90afe602254ea069af4fb4d065535f82b9a5b9196e6a69c5806"
+  },
+  {
+    "addr": "0x1ba0c6",
+    "name": "CCanHondaDARzc::CallRCamer",
+    "symbols": [
+      "_ZN14CCanHondaDARzc10CallRCamerEi"
+    ],
+    "dependencies": {},
+    "types": [
+      "void*",
+      "int"
+    ],
+    "return": "void",
+    "source": "abi/touch_camera.cpp",
+    "output": "evidence/typed-touch-camera/1ba0c6.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-touch-camera/batch.assertions",
+    "assertions_sha256": "26cf5ad442694246a4b17a8052403cebd7e128f89e800fcb801d5d3a4e5d1539",
+    "output_sha256": "ac20d0304806bd490a5041dcd9f717dd95217be8a9bf31ba59b512a273c454cf",
+    "json_output": "evidence/typed-touch-camera/batch.json",
+    "json_sha256": "658690676598f90afe602254ea069af4fb4d065535f82b9a5b9196e6a69c5806"
+  },
+  {
+    "addr": "0x1ba136",
+    "name": "CCanHondaDARzc::AvmTouch",
+    "symbols": [
+      "_ZN14CCanHondaDARzc8AvmTouchEhii"
+    ],
+    "dependencies": {},
+    "types": [
+      "void*",
+      "unsigned char",
+      "int",
+      "int"
+    ],
+    "return": "void",
+    "source": "abi/touch_camera.cpp",
+    "output": "evidence/typed-touch-camera/1ba136.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-touch-camera/batch.assertions",
+    "assertions_sha256": "26cf5ad442694246a4b17a8052403cebd7e128f89e800fcb801d5d3a4e5d1539",
+    "output_sha256": "85cfe0679a71eb4ec1fcef96a2d771c6c1c38e788a4fb894efecb9c1ca7b514e",
+    "json_output": "evidence/typed-touch-camera/batch.json",
+    "json_sha256": "658690676598f90afe602254ea069af4fb4d065535f82b9a5b9196e6a69c5806"
+  },
+  {
+    "addr": "0x1c2290",
+    "name": "CCanMitSubishiOutLanderWc::AvmTouch",
+    "symbols": [
+      "_ZN25CCanMitSubishiOutLanderWc8AvmTouchEhii"
+    ],
+    "dependencies": {},
+    "types": [
+      "void*",
+      "unsigned char",
+      "int",
+      "int"
+    ],
+    "return": "void",
+    "source": "abi/touch_camera.cpp",
+    "output": "evidence/typed-touch-camera/1c2290.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-touch-camera/batch.assertions",
+    "assertions_sha256": "26cf5ad442694246a4b17a8052403cebd7e128f89e800fcb801d5d3a4e5d1539",
+    "output_sha256": "06ada338f725c4faec8c9e25eb205705623c26b2b0db9c4b8c11272e0c8ec3b3",
+    "json_output": "evidence/typed-touch-camera/batch.json",
+    "json_sha256": "658690676598f90afe602254ea069af4fb4d065535f82b9a5b9196e6a69c5806"
+  },
+  {
+    "addr": "0x1c788e",
+    "name": "CCanMzdTs::TouchCmd",
+    "symbols": [
+      "_ZN9CCanMzdTs8TouchCmdEhii"
+    ],
+    "dependencies": {},
+    "types": [
+      "void*",
+      "unsigned char",
+      "int",
+      "int"
+    ],
+    "return": "void",
+    "source": "abi/touch_camera.cpp",
+    "output": "evidence/typed-touch-camera/1c788e.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-touch-camera/batch.assertions",
+    "assertions_sha256": "26cf5ad442694246a4b17a8052403cebd7e128f89e800fcb801d5d3a4e5d1539",
+    "output_sha256": "19b68544a9280951bece9c4be07f265fbdf5c6b1ae6dbaa38b673d7f344e544a",
+    "json_output": "evidence/typed-touch-camera/batch.json",
+    "json_sha256": "658690676598f90afe602254ea069af4fb4d065535f82b9a5b9196e6a69c5806"
+  },
+  {
+    "addr": "0x1cfc6c",
+    "name": "CCanBenzLht::TouchCmd",
+    "symbols": [
+      "_ZN11CCanBenzLht8TouchCmdEhii"
+    ],
+    "dependencies": {},
+    "types": [
+      "void*",
+      "unsigned char",
+      "int",
+      "int"
+    ],
+    "return": "void",
+    "source": "abi/touch_camera.cpp",
+    "output": "evidence/typed-touch-camera/1cfc6c.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-touch-camera/batch.assertions",
+    "assertions_sha256": "26cf5ad442694246a4b17a8052403cebd7e128f89e800fcb801d5d3a4e5d1539",
+    "output_sha256": "0ddda753b6da4de40d5f699781abe78ca51b5774c031e1271febe334d1121733",
+    "json_output": "evidence/typed-touch-camera/batch.json",
+    "json_sha256": "658690676598f90afe602254ea069af4fb4d065535f82b9a5b9196e6a69c5806"
+  },
+  {
+    "addr": "0x1d3f6c",
+    "name": "CCanToyotaXc::TouchCmd",
+    "symbols": [
+      "_ZN12CCanToyotaXc8TouchCmdEhii"
+    ],
+    "dependencies": {},
+    "types": [
+      "void*",
+      "unsigned char",
+      "int",
+      "int"
+    ],
+    "return": "void",
+    "source": "abi/touch_camera.cpp",
+    "output": "evidence/typed-touch-camera/1d3f6c.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-touch-camera/batch.assertions",
+    "assertions_sha256": "26cf5ad442694246a4b17a8052403cebd7e128f89e800fcb801d5d3a4e5d1539",
+    "output_sha256": "31e67b8f9f410bbc1e66a6ec4ff80fd908e7eec14cc3612560658b9ae230fc0d",
+    "json_output": "evidence/typed-touch-camera/batch.json",
+    "json_sha256": "658690676598f90afe602254ea069af4fb4d065535f82b9a5b9196e6a69c5806"
+  },
+  {
+    "addr": "0x1d8ace",
+    "name": "CCanJaguar2Lz::TouchCmd",
+    "symbols": [
+      "_ZN13CCanJaguar2Lz8TouchCmdEhii"
+    ],
+    "dependencies": {},
+    "types": [
+      "void*",
+      "unsigned char",
+      "int",
+      "int"
+    ],
+    "return": "void",
+    "source": "abi/touch_camera.cpp",
+    "output": "evidence/typed-touch-camera/1d8ace.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-touch-camera/batch.assertions",
+    "assertions_sha256": "26cf5ad442694246a4b17a8052403cebd7e128f89e800fcb801d5d3a4e5d1539",
+    "output_sha256": "8d3eb786381309ec0329811e4f178e9588ff5e9e6200ecd7790c9a5a913e3308",
+    "json_output": "evidence/typed-touch-camera/batch.json",
+    "json_sha256": "658690676598f90afe602254ea069af4fb4d065535f82b9a5b9196e6a69c5806"
+  },
+  {
+    "addr": "0x1d9d3c",
+    "name": "CCanToyotaRdw::TouchCmd",
+    "symbols": [
+      "_ZN13CCanToyotaRdw8TouchCmdEhii"
+    ],
+    "dependencies": {},
+    "types": [
+      "void*",
+      "unsigned char",
+      "int",
+      "int"
+    ],
+    "return": "void",
+    "source": "abi/touch_camera.cpp",
+    "output": "evidence/typed-touch-camera/1d9d3c.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-touch-camera/batch.assertions",
+    "assertions_sha256": "26cf5ad442694246a4b17a8052403cebd7e128f89e800fcb801d5d3a4e5d1539",
+    "output_sha256": "573396e757743e2605d62981eae8b21b0da6d45a63bebc44baf8c5d08be4f88a",
+    "json_output": "evidence/typed-touch-camera/batch.json",
+    "json_sha256": "658690676598f90afe602254ea069af4fb4d065535f82b9a5b9196e6a69c5806"
+  },
+  {
+    "addr": "0x1e0230",
+    "name": "CCanFordRp3Xp::SetRtCamCallBack",
+    "symbols": [
+      "_ZN13CCanFordRp3Xp16SetRtCamCallBackEPFimE"
+    ],
+    "dependencies": {},
+    "types": [
+      "void*",
+      "void*"
+    ],
+    "return": "void",
+    "source": "abi/touch_camera.cpp",
+    "output": "evidence/typed-touch-camera/1e0230.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-touch-camera/batch.assertions",
+    "assertions_sha256": "26cf5ad442694246a4b17a8052403cebd7e128f89e800fcb801d5d3a4e5d1539",
+    "output_sha256": "2da299b1804690935ec5b1460150b9e9ea20e0262e2e95869a2885df602c56d0",
+    "json_output": "evidence/typed-touch-camera/batch.json",
+    "json_sha256": "658690676598f90afe602254ea069af4fb4d065535f82b9a5b9196e6a69c5806"
+  },
+  {
+    "addr": "0x1e0238",
+    "name": "CCanFordRp3Xp::CallRCamer",
+    "symbols": [
+      "_ZN13CCanFordRp3Xp10CallRCamerEi"
+    ],
+    "dependencies": {},
+    "types": [
+      "void*",
+      "int"
+    ],
+    "return": "void",
+    "source": "abi/touch_camera.cpp",
+    "output": "evidence/typed-touch-camera/1e0238.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-touch-camera/batch.assertions",
+    "assertions_sha256": "26cf5ad442694246a4b17a8052403cebd7e128f89e800fcb801d5d3a4e5d1539",
+    "output_sha256": "fa07f1a616f5ac5a84ef9184d5fe9ce2fd71abef4ece753fae2fc47ae02aa0f5",
+    "json_output": "evidence/typed-touch-camera/batch.json",
+    "json_sha256": "658690676598f90afe602254ea069af4fb4d065535f82b9a5b9196e6a69c5806"
+  },
+  {
+    "addr": "0x1e05ec",
+    "name": "CCanJnzq24VTS::AvmTouch",
+    "symbols": [
+      "_ZN13CCanJnzq24VTS8AvmTouchEiii"
+    ],
+    "dependencies": {},
+    "types": [
+      "void*",
+      "int",
+      "int",
+      "int"
+    ],
+    "return": "void",
+    "source": "abi/touch_camera.cpp",
+    "output": "evidence/typed-touch-camera/1e05ec.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-touch-camera/batch.assertions",
+    "assertions_sha256": "26cf5ad442694246a4b17a8052403cebd7e128f89e800fcb801d5d3a4e5d1539",
+    "output_sha256": "0af3f229ea1d776e6e021c2598d4a321bf9efc5b969415463826c1ee8a738a60",
+    "json_output": "evidence/typed-touch-camera/batch.json",
+    "json_sha256": "658690676598f90afe602254ea069af4fb4d065535f82b9a5b9196e6a69c5806"
+  },
+  {
+    "addr": "0x1e218c",
+    "name": "CCanToyotaAlphaTy::TouchCmd",
+    "symbols": [
+      "_ZN17CCanToyotaAlphaTy8TouchCmdEiii"
+    ],
+    "dependencies": {},
+    "types": [
+      "void*",
+      "int",
+      "int",
+      "int"
+    ],
+    "return": "void",
+    "source": "abi/touch_camera.cpp",
+    "output": "evidence/typed-touch-camera/1e218c.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-touch-camera/batch.assertions",
+    "assertions_sha256": "26cf5ad442694246a4b17a8052403cebd7e128f89e800fcb801d5d3a4e5d1539",
+    "output_sha256": "4bc0a157407806d3ebc02957a669092c0a503d609504a84ed2ce8f87e7af7e2f",
+    "json_output": "evidence/typed-touch-camera/batch.json",
+    "json_sha256": "658690676598f90afe602254ea069af4fb4d065535f82b9a5b9196e6a69c5806"
+  },
+  {
+    "addr": "0x1e5fdc",
+    "name": "CCanToyotaMrw::TouchCmd",
+    "symbols": [
+      "_ZN13CCanToyotaMrw8TouchCmdEiii"
+    ],
+    "dependencies": {},
+    "types": [
+      "void*",
+      "int",
+      "int",
+      "int"
+    ],
+    "return": "void",
+    "source": "abi/touch_camera.cpp",
+    "output": "evidence/typed-touch-camera/1e5fdc.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-touch-camera/batch.assertions",
+    "assertions_sha256": "26cf5ad442694246a4b17a8052403cebd7e128f89e800fcb801d5d3a4e5d1539",
+    "output_sha256": "40d72b2bafbe0b95d571c0646bff592ecbb95aa07500b6e474a4f99e8befd563",
+    "json_output": "evidence/typed-touch-camera/batch.json",
+    "json_sha256": "658690676598f90afe602254ea069af4fb4d065535f82b9a5b9196e6a69c5806"
+  },
+  {
+    "addr": "0x1e76f2",
+    "name": "CCanBaicEleOd::TouchCmd",
+    "symbols": [
+      "_ZN13CCanBaicEleOd8TouchCmdEhii"
+    ],
+    "dependencies": {},
+    "types": [
+      "void*",
+      "unsigned char",
+      "int",
+      "int"
+    ],
+    "return": "void",
+    "source": "abi/touch_camera.cpp",
+    "output": "evidence/typed-touch-camera/1e76f2.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-touch-camera/batch.assertions",
+    "assertions_sha256": "26cf5ad442694246a4b17a8052403cebd7e128f89e800fcb801d5d3a4e5d1539",
+    "output_sha256": "53ed8f97c3a03c9f7d846ad83ada3826a2ffd94dbbf6f70bed6ba94a5f1b879e",
+    "json_output": "evidence/typed-touch-camera/batch.json",
+    "json_sha256": "658690676598f90afe602254ea069af4fb4d065535f82b9a5b9196e6a69c5806"
+  },
+  {
+    "addr": "0x1eff92",
+    "name": "CCanNissanInfiniti2Lz::TouchCmd",
+    "symbols": [
+      "_ZN21CCanNissanInfiniti2Lz8TouchCmdEhii"
+    ],
+    "dependencies": {},
+    "types": [
+      "void*",
+      "unsigned char",
+      "int",
+      "int"
+    ],
+    "return": "void",
+    "source": "abi/touch_camera.cpp",
+    "output": "evidence/typed-touch-camera/1eff92.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-touch-camera/batch.assertions",
+    "assertions_sha256": "26cf5ad442694246a4b17a8052403cebd7e128f89e800fcb801d5d3a4e5d1539",
+    "output_sha256": "dd3795ed00926ab6be1e97f2e1cf505eb180fd4822babe5d4f3979bcca112b02",
+    "json_output": "evidence/typed-touch-camera/batch.json",
+    "json_sha256": "658690676598f90afe602254ea069af4fb4d065535f82b9a5b9196e6a69c5806"
+  },
+  {
+    "addr": "0x1f10f4",
+    "name": "CCanLandRover2Lz::TouchCmd",
+    "symbols": [
+      "_ZN16CCanLandRover2Lz8TouchCmdEhii"
+    ],
+    "dependencies": {},
+    "types": [
+      "void*",
+      "unsigned char",
+      "int",
+      "int"
+    ],
+    "return": "void",
+    "source": "abi/touch_camera.cpp",
+    "output": "evidence/typed-touch-camera/1f10f4.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-touch-camera/batch.assertions",
+    "assertions_sha256": "26cf5ad442694246a4b17a8052403cebd7e128f89e800fcb801d5d3a4e5d1539",
+    "output_sha256": "45c8e09d269b50d2b19156cdf9c59f817fd43cae14756c2fd85c3285d424d88b",
+    "json_output": "evidence/typed-touch-camera/batch.json",
+    "json_sha256": "658690676598f90afe602254ea069af4fb4d065535f82b9a5b9196e6a69c5806"
+  },
+  {
+    "addr": "0x1f3168",
+    "name": "CCanToyotaTs::TouchCmd",
+    "symbols": [
+      "_ZN12CCanToyotaTs8TouchCmdEiii"
+    ],
+    "dependencies": {},
+    "types": [
+      "void*",
+      "int",
+      "int",
+      "int"
+    ],
+    "return": "void",
+    "source": "abi/touch_camera.cpp",
+    "output": "evidence/typed-touch-camera/1f3168.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-touch-camera/batch.assertions",
+    "assertions_sha256": "26cf5ad442694246a4b17a8052403cebd7e128f89e800fcb801d5d3a4e5d1539",
+    "output_sha256": "4cc5dc2cc603c2401976379bd515d90a53df3153f57b89576118f729348bd525",
+    "json_output": "evidence/typed-touch-camera/batch.json",
+    "json_sha256": "658690676598f90afe602254ea069af4fb4d065535f82b9a5b9196e6a69c5806"
+  },
+  {
+    "addr": "0x1f5934",
+    "name": "CCanNissanTeanaLz::TouchCmd",
+    "symbols": [
+      "_ZN17CCanNissanTeanaLz8TouchCmdEhii"
+    ],
+    "dependencies": {},
+    "types": [
+      "void*",
+      "unsigned char",
+      "int",
+      "int"
+    ],
+    "return": "void",
+    "source": "abi/touch_camera.cpp",
+    "output": "evidence/typed-touch-camera/1f5934.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-touch-camera/batch.assertions",
+    "assertions_sha256": "26cf5ad442694246a4b17a8052403cebd7e128f89e800fcb801d5d3a4e5d1539",
+    "output_sha256": "0eefda36487678cc76996c88a7f4599ed2ac76c8887065a78777fa37e8bdca65",
+    "json_output": "evidence/typed-touch-camera/batch.json",
+    "json_sha256": "658690676598f90afe602254ea069af4fb4d065535f82b9a5b9196e6a69c5806"
+  },
+  {
+    "addr": "0x1f60e8",
+    "name": "CCanSubuarWc::TouchCmd",
+    "symbols": [
+      "_ZN12CCanSubuarWc8TouchCmdEhii"
+    ],
+    "dependencies": {},
+    "types": [
+      "void*",
+      "unsigned char",
+      "int",
+      "int"
+    ],
+    "return": "void",
+    "source": "abi/touch_camera.cpp",
+    "output": "evidence/typed-touch-camera/1f60e8.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-touch-camera/batch.assertions",
+    "assertions_sha256": "26cf5ad442694246a4b17a8052403cebd7e128f89e800fcb801d5d3a4e5d1539",
+    "output_sha256": "4328b334832f71527f71277a30d848466025c52f721155ff06ca4a197ce06257",
+    "json_output": "evidence/typed-touch-camera/batch.json",
+    "json_sha256": "658690676598f90afe602254ea069af4fb4d065535f82b9a5b9196e6a69c5806"
+  },
+  {
+    "addr": "0x1fa566",
+    "name": "CCan_Zlzk_Yjy01_Ts::TouchCmd",
+    "symbols": [
+      "_ZN18CCan_Zlzk_Yjy01_Ts8TouchCmdEiih"
+    ],
+    "dependencies": {},
+    "types": [
+      "void*",
+      "int",
+      "int",
+      "unsigned char"
+    ],
+    "return": "void",
+    "source": "abi/touch_camera.cpp",
+    "output": "evidence/typed-touch-camera/1fa566.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-touch-camera/batch.assertions",
+    "assertions_sha256": "26cf5ad442694246a4b17a8052403cebd7e128f89e800fcb801d5d3a4e5d1539",
+    "output_sha256": "410e507bbdfc28660cbc318191dc2f160649f22d7858b782f21e1c7279968481",
+    "json_output": "evidence/typed-touch-camera/batch.json",
+    "json_sha256": "658690676598f90afe602254ea069af4fb4d065535f82b9a5b9196e6a69c5806"
+  },
+  {
+    "addr": "0x1fd0c4",
+    "name": "CCanBaoTengWc::TouchCmd",
+    "symbols": [
+      "_ZN13CCanBaoTengWc8TouchCmdEhii"
+    ],
+    "dependencies": {},
+    "types": [
+      "void*",
+      "unsigned char",
+      "int",
+      "int"
+    ],
+    "return": "void",
+    "source": "abi/touch_camera.cpp",
+    "output": "evidence/typed-touch-camera/1fd0c4.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-touch-camera/batch.assertions",
+    "assertions_sha256": "26cf5ad442694246a4b17a8052403cebd7e128f89e800fcb801d5d3a4e5d1539",
+    "output_sha256": "7b3e82b01bf3153d2e8269da3574e1e622f867565f50283f30ebaaf172e63aca",
+    "json_output": "evidence/typed-touch-camera/batch.json",
+    "json_sha256": "658690676598f90afe602254ea069af4fb4d065535f82b9a5b9196e6a69c5806"
+  },
+  {
+    "addr": "0x1fd2a8",
+    "name": "CCan_Beiben_BB94_Ts::TouchCmd",
+    "symbols": [
+      "_ZN19CCan_Beiben_BB94_Ts8TouchCmdEiih"
+    ],
+    "dependencies": {},
+    "types": [
+      "void*",
+      "int",
+      "int",
+      "unsigned char"
+    ],
+    "return": "void",
+    "source": "abi/touch_camera.cpp",
+    "output": "evidence/typed-touch-camera/1fd2a8.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-touch-camera/batch.assertions",
+    "assertions_sha256": "26cf5ad442694246a4b17a8052403cebd7e128f89e800fcb801d5d3a4e5d1539",
+    "output_sha256": "31c0e03f066fdbfb07442d94658d039c8e758310e5ecbeb7341137963be39f86",
+    "json_output": "evidence/typed-touch-camera/batch.json",
+    "json_sha256": "658690676598f90afe602254ea069af4fb4d065535f82b9a5b9196e6a69c5806"
+  }
+]

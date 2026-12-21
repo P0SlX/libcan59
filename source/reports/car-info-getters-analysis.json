@@ -1,0 +1,59 @@
+{
+  "functions": 2,
+  "entries": [
+    {
+      "name": "GetCarInfo",
+      "address": "0xe4a98",
+      "jni_signature": "(Lcom/lgb/canmodule/CanDataInfo$CAN_Msg;)V"
+    },
+    {
+      "name": "GetCarInfoAidl",
+      "address": "0xe4fa8",
+      "jni_signature": "(Lcom/lgb/canmodule/CanDataInfo$CAN_Msg;)V"
+    }
+  ],
+  "source": "abi/car_info_getters.cpp",
+  "header": "include/can59/abi/CarInfoGetters.hpp",
+  "dependencies": [
+    "CCanHanler::GetCanInfo",
+    "CJNIHandler::InitDataClass",
+    "CJNIHandler::SetIntField",
+    "CJNIHandler::SetIntArrayField",
+    "GetCans"
+  ],
+  "contracts": {
+    "active_object": "Capture Can.GetCanInfo() once before InitDataClass. Null active object or zero initialization result returns without publishing fields. Later callbacks do not change the captured object.",
+    "GetCarInfo": "Publish Update at0x14 and UpdateOnce at0x18 before all other fields; clear captured-object Update at0x14 after TempDw publication.",
+    "GetCarInfoAidl": "Same vehicle fields but neither publishes Update/UpdateOnce nor clears Update. It still performs door expansion and configured turn resets.",
+    "turn_remap": "Read real GetCans(0x32), backed by ftsetting[0xcba]. Mode1 swaps the two turn fields; mode2 zeros words0x64,0x68,0x88 before publishing TurnLeft=0 and rereads0x64 after that callback for TurnRight. Other modes publish0x64 then reread0x68. The second configuration call in the non-mode1 branch remains.",
+    "arrays": [
+      {
+        "field": "Tpms",
+        "offset": "0x38",
+        "int32_count": 4
+      },
+      {
+        "field": "Vin",
+        "offset": "0xc8",
+        "int32_count": 17
+      },
+      {
+        "field": "DoorSta",
+        "offset": "0x114",
+        "int32_count": 6
+      }
+    ],
+    "doors": "Immediately before DoorSta publication, zero-extend six bytes at0x43a..0x43f into six32-bit words at0x114..0x128.",
+    "publication_order": "Scalar and array reads remain interleaved with JNI setter callbacks. Native field mutations by callbacks are observable by later reads."
+  },
+  "assembly_corrections": [
+    "Typed contracts recover explicit TurnLeft=0 parameter in Aidl that raw decompilation omitted; original ARM differential verifies it."
+  ],
+  "validation": {
+    "standalone": "reports/arm-car-info-getters-differential.json",
+    "comparisons": 196608,
+    "trials_per_function": 32768,
+    "repetitions": 3,
+    "domain": "Initialized two4096-byte banks and4096-byte configuration. Edge32-bit patterns, null object, zero and nonzero init return, all turn modes, object/configuration/array mutations and active-object swaps; pointer and complete-memory equality. GetCanInfo and JNI publication are recording boundaries, while GetCans executes real reconstructed source. No Android VM or hardware."
+  }
+}

@@ -1,0 +1,34 @@
+[
+  {
+    "decoder": "0x1277b6",
+    "getter": "PSAGetPage"
+  },
+  {
+    "decoder": "0x126fc4",
+    "getter": "PSAGetFunc"
+  },
+  {
+    "decoder": "0x127148",
+    "getter": "PSAGetMemTab"
+  },
+  {
+    "decoder": "0x1271b2",
+    "getter": "PSAGetCruiseSpeed"
+  },
+  {
+    "decoder": "0x1271b2",
+    "getter": "PSAGetSpeedLimit"
+  },
+  {
+    "decoder": "0x127418",
+    "getter": "PSAGetAdt"
+  },
+  {
+    "decoder": "0x1274cc",
+    "getter": "PSAGetCheck"
+  },
+  {
+    "decoder": "0x12753c",
+    "getter": "PSAGetEcoMode"
+  }
+]

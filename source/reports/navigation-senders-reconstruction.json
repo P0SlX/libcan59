@@ -1,0 +1,699 @@
+{
+  "functions": 23,
+  "storage": "reports/navigation-senders-globals.json",
+  "access_widths": "reports/navigation-senders-global-widths.json",
+  "restored_remainders": [
+    {
+      "address": "0x148fbc",
+      "evidence": [
+        "148fb4: 1200         \tasrs\tr0, r0, #0x8",
+        "148fb6: f88d 0006    \tstrb.w\tr0, [sp, #0x6]",
+        "148fba: 4628         \tmov\tr0, r5",
+        "148fbc: f0b5 e87c    \tblx\t0x1fe0b8 <__aeabi_idivmod> @ imm = #0xb50f8",
+        "148fc0: 4608         \tmov\tr0, r1",
+        "148fc2: 213c         \tmovs\tr1, #0x3c",
+        "148fc4: f0b5 e80a    \tblx\t0x1fdfdc <__divsi3>     @ imm = #0xb5014",
+        "148fc8: f8d6 38cc    \tldr.w\tr3, [r6, #0x8cc]"
+      ]
+    },
+    {
+      "address": "0x165866",
+      "evidence": [
+        "16585e: f8d6 083c    \tldr.w\tr0, [r6, #0x83c]",
+        "165862: f44f 6161    \tmov.w\tr1, #0xe10",
+        "165866: f098 ec28    \tblx\t0x1fe0b8 <__aeabi_idivmod> @ imm = #0x98850",
+        "16586a: 4608         \tmov\tr0, r1",
+        "16586c: 213c         \tmovs\tr1, #0x3c",
+        "16586e: f098 ebb6    \tblx\t0x1fdfdc <__divsi3>     @ imm = #0x9876c",
+        "165872: f8d6 38cc    \tldr.w\tr3, [r6, #0x8cc]"
+      ]
+    },
+    {
+      "address": "0x16ec0c",
+      "evidence": [
+        "16ec06: f88d 000c    \tstrb.w\tr0, [sp, #0xc]",
+        "16ec0a: 4628         \tmov\tr0, r5",
+        "16ec0c: f08f ea54    \tblx\t0x1fe0b8 <__aeabi_idivmod> @ imm = #0x8f4a8",
+        "16ec10: 4608         \tmov\tr0, r1",
+        "16ec12: 213c         \tmovs\tr1, #0x3c",
+        "16ec14: f08f e9e2    \tblx\t0x1fdfdc <__divsi3>     @ imm = #0x8f3c4",
+        "16ec18: f8d6 583c    \tldr.w\tr5, [r6, #0x83c]"
+      ]
+    },
+    {
+      "address": "0x16ec34",
+      "evidence": [
+        "16ec2e: f88d 000e    \tstrb.w\tr0, [sp, #0xe]",
+        "16ec32: 4628         \tmov\tr0, r5",
+        "16ec34: f08f ea40    \tblx\t0x1fe0b8 <__aeabi_idivmod> @ imm = #0x8f480",
+        "16ec38: 4608         \tmov\tr0, r1",
+        "16ec3a: 213c         \tmovs\tr1, #0x3c",
+        "16ec3c: f08f e9ce    \tblx\t0x1fdfdc <__divsi3>     @ imm = #0x8f39c",
+        "16ec40: f8d6 38cc    \tldr.w\tr3, [r6, #0x8cc]"
+      ]
+    },
+    {
+      "address": "0x17b0d4",
+      "evidence": [
+        "17b0ce: f88d 000c    \tstrb.w\tr0, [sp, #0xc]",
+        "17b0d2: 4628         \tmov\tr0, r5",
+        "17b0d4: f082 eff0    \tblx\t0x1fe0b8 <__aeabi_idivmod> @ imm = #0x82fe0",
+        "17b0d8: 4608         \tmov\tr0, r1",
+        "17b0da: 213c         \tmovs\tr1, #0x3c",
+        "17b0dc: f082 ef7e    \tblx\t0x1fdfdc <__divsi3>     @ imm = #0x82efc",
+        "17b0e0: f8d6 583c    \tldr.w\tr5, [r6, #0x83c]"
+      ]
+    },
+    {
+      "address": "0x17b0fc",
+      "evidence": [
+        "17b0f6: f88d 000e    \tstrb.w\tr0, [sp, #0xe]",
+        "17b0fa: 4628         \tmov\tr0, r5",
+        "17b0fc: f082 efdc    \tblx\t0x1fe0b8 <__aeabi_idivmod> @ imm = #0x82fb8",
+        "17b100: 4608         \tmov\tr0, r1",
+        "17b102: 213c         \tmovs\tr1, #0x3c",
+        "17b104: f082 ef6a    \tblx\t0x1fdfdc <__divsi3>     @ imm = #0x82ed4",
+        "17b108: f8d6 38cc    \tldr.w\tr3, [r6, #0x8cc]"
+      ]
+    },
+    {
+      "address": "0x17ee56",
+      "evidence": [
+        "17ee50: f88d 000c    \tstrb.w\tr0, [sp, #0xc]",
+        "17ee54: 4628         \tmov\tr0, r5",
+        "17ee56: f07f e930    \tblx\t0x1fe0b8 <__aeabi_idivmod> @ imm = #0x7f260",
+        "17ee5a: 4608         \tmov\tr0, r1",
+        "17ee5c: 213c         \tmovs\tr1, #0x3c",
+        "17ee5e: f07f e8be    \tblx\t0x1fdfdc <__divsi3>     @ imm = #0x7f17c",
+        "17ee62: f8d6 583c    \tldr.w\tr5, [r6, #0x83c]"
+      ]
+    },
+    {
+      "address": "0x17ee7e",
+      "evidence": [
+        "17ee78: f88d 000e    \tstrb.w\tr0, [sp, #0xe]",
+        "17ee7c: 4628         \tmov\tr0, r5",
+        "17ee7e: f07f e91c    \tblx\t0x1fe0b8 <__aeabi_idivmod> @ imm = #0x7f238",
+        "17ee82: 4608         \tmov\tr0, r1",
+        "17ee84: 213c         \tmovs\tr1, #0x3c",
+        "17ee86: f07f e8aa    \tblx\t0x1fdfdc <__divsi3>     @ imm = #0x7f154",
+        "17ee8a: f8d6 38cc    \tldr.w\tr3, [r6, #0x8cc]"
+      ]
+    },
+    {
+      "address": "0x1881b8",
+      "evidence": [
+        "1881b2: f88d 000c    \tstrb.w\tr0, [sp, #0xc]",
+        "1881b6: 4628         \tmov\tr0, r5",
+        "1881b8: f075 ef7e    \tblx\t0x1fe0b8 <__aeabi_idivmod> @ imm = #0x75efc",
+        "1881bc: 4608         \tmov\tr0, r1",
+        "1881be: 213c         \tmovs\tr1, #0x3c",
+        "1881c0: f075 ef0c    \tblx\t0x1fdfdc <__divsi3>     @ imm = #0x75e18",
+        "1881c4: f8d6 583c    \tldr.w\tr5, [r6, #0x83c]"
+      ]
+    },
+    {
+      "address": "0x1881e0",
+      "evidence": [
+        "1881da: f88d 000e    \tstrb.w\tr0, [sp, #0xe]",
+        "1881de: 4628         \tmov\tr0, r5",
+        "1881e0: f075 ef6a    \tblx\t0x1fe0b8 <__aeabi_idivmod> @ imm = #0x75ed4",
+        "1881e4: 4608         \tmov\tr0, r1",
+        "1881e6: 213c         \tmovs\tr1, #0x3c",
+        "1881e8: f075 eef8    \tblx\t0x1fdfdc <__divsi3>     @ imm = #0x75df0",
+        "1881ec: f8d6 38cc    \tldr.w\tr3, [r6, #0x8cc]"
+      ]
+    }
+  ],
+  "restored_packet_length": {
+    "function": "0x136aa8",
+    "value": 9,
+    "evidence": [
+      "136c5a: f8d4 2800    \tldr.w\tr2, [r4, #0x800]",
+      "136c5e: 2507         \tmovs\tr5, #0x7",
+      "136c60: 2309         \tmovs\tr3, #0x9",
+      "136c62: f88d 6009    \tstrb.w\tr6, [sp, #0x9]",
+      "136c66: 4620         \tmov\tr0, r4",
+      "136c68: 1211         \tasrs\tr1, r2, #0x8",
+      "136c6a: f88d 200e    \tstrb.w\tr2, [sp, #0xe]",
+      "136c6e: f8d4 28d0    \tldr.w\tr2, [r4, #0x8d0]",
+      "136c72: f88d 100d    \tstrb.w\tr1, [sp, #0xd]",
+      "136c76: f88d 300c    \tstrb.w\tr3, [sp, #0xc]",
+      "136c7a: 1211         \tasrs\tr1, r2, #0x8",
+      "136c7c: f88d 2010    \tstrb.w\tr2, [sp, #0x10]",
+      "136c80: 6822         \tldr\tr2, [r4]",
+      "136c82: f88d 100f    \tstrb.w\tr1, [sp, #0xf]",
+      "136c86: 2190         \tmovs\tr1, #0x90",
+      "136c88: f88d 5008    \tstrb.w\tr5, [sp, #0x8]",
+      "136c8c: 6ad7         \tldr\tr7, [r2, #0x2c]",
+      "136c8e: aa02         \tadd\tr2, sp, #0x8",
+      "136c90: f88d 800a    \tstrb.w\tr8, [sp, #0xa]",
+      "136c94: f88d 900b    \tstrb.w\tr9, [sp, #0xb]",
+      "136c98: 47b8         \tblx\tr7"
+    ]
+  },
+  "restored_format_arguments": [
+    {
+      "function": "0x120128",
+      "argument": "signed int at this+0x8c4 (MsgDisM)",
+      "evidence": [
+        "120128: e92d 43f0    \tpush.w\t{r4, r5, r6, r7, r8, r9, lr}",
+        "12012c: b089         \tsub\tsp, #0x24",
+        "12012e: f8df 91c8    \tldr.w\tr9, [pc, #0x1c8]        @ 0x1202f8 <_ZN10CCanToyota12SendNaviInfoEv+0x1d0>",
+        "120132: 4604         \tmov\tr4, r0",
+        "120134: 44f9         \tadd\tr9, pc",
+        "120136: f8d9 9000    \tldr.w\tr9, [r9]",
+        "12013a: f8d9 3000    \tldr.w\tr3, [r9]",
+        "12013e: 9307         \tstr\tr3, [sp, #0x1c]",
+        "120140: f7a7 ff78    \tbl\t0xc8034 <_Z12GetTickCountv> @ imm = #-0x58110",
+        "120144: 4b6d         \tldr\tr3, [pc, #0x1b4]        @ 0x1202fc <_ZN10CCanToyota12SendNaviInfoEv+0x1d4>",
+        "120146: 447b         \tadd\tr3, pc",
+        "120148: 681a         \tldr\tr2, [r3]",
+        "12014a: f502 62fa    \tadd.w\tr2, r2, #0x7d0",
+        "12014e: 4290         \tcmp\tr0, r2",
+        "120150: d201         \tbhs\t0x120156 <_ZN10CCanToyota12SendNaviInfoEv+0x2e> @ imm = #0x2",
+        "120152: 2000         \tmovs\tr0, #0x0",
+        "120154: e0bf         \tb\t0x1202d6 <_ZN10CCanToyota12SendNaviInfoEv+0x1ae> @ imm = #0x17e",
+        "120156: 6018         \tstr\tr0, [r3]",
+        "120158: f504 60fe    \tadd.w\tr0, r4, #0x7f0",
+        "12015c: f7a8 fbd2    \tbl\t0xc8904 <_Z15Can_GetNaviInfoR12Can_NaviInfo> @ imm = #-0x5785c",
+        "120160: 2100         \tmovs\tr1, #0x0",
+        "120162: 221a         \tmovs\tr2, #0x1a",
+        "120164: 4668         \tmov\tr0, sp",
+        "120166: f7a4 e84a    \tblx\t0xc41fc <.plt+0x5c>     @ imm = #-0x5bf6c",
+        "12016a: 2301         \tmovs\tr3, #0x1",
+        "12016c: f88d 3001    \tstrb.w\tr3, [sp, #0x1]",
+        "120170: 2606         \tmovs\tr6, #0x6",
+        "120172: f8d4 38cc    \tldr.w\tr3, [r4, #0x8cc]",
+        "120176: 21a0         \tmovs\tr1, #0xa0",
+        "120178: 466a         \tmov\tr2, sp",
+        "12017a: f88d 6000    \tstrb.w\tr6, [sp]",
+        "12017e: 4620         \tmov\tr0, r4",
+        "120180: f10d 0802    \tadd.w\tr8, sp, #0x2",
+        "120184: f88d 3002    \tstrb.w\tr3, [sp, #0x2]",
+        "120188: 6823         \tldr\tr3, [r4]",
+        "12018a: 6add         \tldr\tr5, [r3, #0x2c]",
+        "12018c: 2303         \tmovs\tr3, #0x3",
+        "12018e: 47a8         \tblx\tr5",
+        "120190: 4d5b         \tldr\tr5, [pc, #0x16c]        @ 0x120300 <_ZN10CCanToyota12SendNaviInfoEv+0x1d8>",
+        "120192: 2100         \tmovs\tr1, #0x0",
+        "120194: 221a         \tmovs\tr2, #0x1a",
+        "120196: 447d         \tadd\tr5, pc",
+        "120198: 4668         \tmov\tr0, sp",
+        "12019a: f7a4 e830    \tblx\t0xc41fc <.plt+0x5c>     @ imm = #-0x5bfa0",
+        "12019e: f8d4 28c8    \tldr.w\tr2, [r4, #0x8c8]",
+        "1201a2: 4629         \tmov\tr1, r5",
+        "1201a4: 4640         \tmov\tr0, r8",
+        "1201a6: 2303         \tmovs\tr3, #0x3",
+        "1201a8: f88d 6000    \tstrb.w\tr6, [sp]",
+        "1201ac: f88d 3001    \tstrb.w\tr3, [sp, #0x1]",
+        "1201b0: f7a4 e830    \tblx\t0xc4214 <.plt+0x74>     @ imm = #-0x5bfa0",
+        "1201b4: 4668         \tmov\tr0, sp",
+        "1201b6: f7a4 e89a    \tblx\t0xc42ec <.plt+0x14c>    @ imm = #-0x5becc",
+        "1201ba: 6822         \tldr\tr2, [r4]",
+        "1201bc: 21a0         \tmovs\tr1, #0xa0",
+        "1201be: 6ad7         \tldr\tr7, [r2, #0x2c]",
+        "1201c0: 466a         \tmov\tr2, sp",
+        "1201c2: 4603         \tmov\tr3, r0",
+        "1201c4: 4620         \tmov\tr0, r4",
+        "1201c6: 47b8         \tblx\tr7",
+        "1201c8: 221a         \tmovs\tr2, #0x1a",
+        "1201ca: 2100         \tmovs\tr1, #0x0",
+        "1201cc: 4668         \tmov\tr0, sp",
+        "1201ce: f7a4 e816    \tblx\t0xc41fc <.plt+0x5c>     @ imm = #-0x5bfd4",
+        "1201d2: f8d4 28c4    \tldr.w\tr2, [r4, #0x8c4]",
+        "1201d6: 2307         \tmovs\tr3, #0x7",
+        "1201d8: f88d 6000    \tstrb.w\tr6, [sp]",
+        "1201dc: f5b2 7f7a    \tcmp.w\tr2, #0x3e8",
+        "1201e0: f88d 3001    \tstrb.w\tr3, [sp, #0x1]",
+        "1201e4: dd0f         \tble\t0x120206 <_ZN10CCanToyota12SendNaviInfoEv+0xde> @ imm = #0x1e",
+        "1201e6: ee07 2a90    \tvmov\ts15, r2",
+        "1201ea: eeb8 6be7    \tvcvt.f64.s32\td6, s15",
+        "1201ee: ed9f 7b40    \tvldr\td7, [pc, #256]          @ 0x1202f0 <_ZN10CCanToyota12SendNaviInfoEv+0x1c8>",
+        "1201f2: 4944         \tldr\tr1, [pc, #0x110]        @ 0x120304 <_ZN10CCanToyota12SendNaviInfoEv+0x1dc>",
+        "1201f4: 4640         \tmov\tr0, r8",
+        "1201f6: 4479         \tadd\tr1, pc",
+        "1201f8: ee86 7b07    \tvdiv.f64\td7, d6, d7",
+        "1201fc: ec53 2b17    \tvmov\tr2, r3, d7",
+        "120200: f7a4 e808    \tblx\t0xc4214 <.plt+0x74>     @ imm = #-0x5bff0",
+        "120204: e003         \tb\t0x12020e <_ZN10CCanToyota12SendNaviInfoEv+0xe6> @ imm = #0x6",
+        "120206: 4640         \tmov\tr0, r8",
+        "120208: 4629         \tmov\tr1, r5",
+        "12020a: f7a4 e804    \tblx\t0xc4214 <.plt+0x74>     @ imm = #-0x5bff8",
+        "12020e: 4668         \tmov\tr0, sp",
+        "120210: f7a4 e86c    \tblx\t0xc42ec <.plt+0x14c>    @ imm = #-0x5bf28",
+        "120214: 6822         \tldr\tr2, [r4]",
+        "120216: 21a0         \tmovs\tr1, #0xa0",
+        "120218: 6ad5         \tldr\tr5, [r2, #0x2c]",
+        "12021a: 466a         \tmov\tr2, sp",
+        "12021c: 4603         \tmov\tr3, r0",
+        "12021e: 4620         \tmov\tr0, r4",
+        "120220: 47a8         \tblx\tr5",
+        "120222: 2100         \tmovs\tr1, #0x0",
+        "120224: 221a         \tmovs\tr2, #0x1a",
+        "120226: 4668         \tmov\tr0, sp",
+        "120228: f7a3 efe8    \tblx\t0xc41fc <.plt+0x5c>     @ imm = #-0x5c030",
+        "12022c: 2306         \tmovs\tr3, #0x6",
+        "12022e: f88d 3000    \tstrb.w\tr3, [sp]",
+        "120232: 2308         \tmovs\tr3, #0x8",
+        "120234: f88d 3001    \tstrb.w\tr3, [sp, #0x1]",
+        "120238: f10d 0002    \tadd.w\tr0, sp, #0x2"
+      ]
+    },
+    {
+      "function": "0x136aa8",
+      "argument": "signed int at this+0x8c4 (MsgDisM)",
+      "evidence": [
+        "136aa8: e92d 4ff0    \tpush.w\t{r4, r5, r6, r7, r8, r9, r10, r11, lr}",
+        "136aac: b08b         \tsub\tsp, #0x2c",
+        "136aae: 4d94         \tldr\tr5, [pc, #0x250]        @ 0x136d00 <_ZN12CCanChrOthRZ12SendNaviInfoEv+0x258>",
+        "136ab0: 4604         \tmov\tr4, r0",
+        "136ab2: 447d         \tadd\tr5, pc",
+        "136ab4: 682d         \tldr\tr5, [r5]",
+        "136ab6: 682b         \tldr\tr3, [r5]",
+        "136ab8: 9309         \tstr\tr3, [sp, #0x24]",
+        "136aba: f791 fabb    \tbl\t0xc8034 <_Z12GetTickCountv> @ imm = #-0x6ea8a",
+        "136abe: 4b91         \tldr\tr3, [pc, #0x244]        @ 0x136d04 <_ZN12CCanChrOthRZ12SendNaviInfoEv+0x25c>",
+        "136ac0: 9501         \tstr\tr5, [sp, #0x4]",
+        "136ac2: 447b         \tadd\tr3, pc",
+        "136ac4: 685a         \tldr\tr2, [r3, #0x4]",
+        "136ac6: f502 62fa    \tadd.w\tr2, r2, #0x7d0",
+        "136aca: 4290         \tcmp\tr0, r2",
+        "136acc: d201         \tbhs\t0x136ad2 <_ZN12CCanChrOthRZ12SendNaviInfoEv+0x2a> @ imm = #0x2",
+        "136ace: 2000         \tmovs\tr0, #0x0",
+        "136ad0: e105         \tb\t0x136cde <_ZN12CCanChrOthRZ12SendNaviInfoEv+0x236> @ imm = #0x20a",
+        "136ad2: 6058         \tstr\tr0, [r3, #0x4]",
+        "136ad4: f504 60fe    \tadd.w\tr0, r4, #0x7f0",
+        "136ad8: f791 ff14    \tbl\t0xc8904 <_Z15Can_GetNaviInfoR12Can_NaviInfo> @ imm = #-0x6e1d8",
+        "136adc: 2100         \tmovs\tr1, #0x0",
+        "136ade: 221a         \tmovs\tr2, #0x1a",
+        "136ae0: a802         \tadd\tr0, sp, #0x8",
+        "136ae2: f78d eb8c    \tblx\t0xc41fc <.plt+0x5c>     @ imm = #-0x728e8",
+        "136ae6: 2301         \tmovs\tr3, #0x1",
+        "136ae8: f88d 300d    \tstrb.w\tr3, [sp, #0xd]",
+        "136aec: 2507         \tmovs\tr5, #0x7",
+        "136aee: f8d4 38cc    \tldr.w\tr3, [r4, #0x8cc]",
+        "136af2: f04f 0c06    \tmov.w\tr12, #0x6",
+        "136af6: f04f 0847    \tmov.w\tr8, #0x47",
+        "136afa: f04f 0a50    \tmov.w\tr10, #0x50",
+        "136afe: f04f 0b53    \tmov.w\tr11, #0x53",
+        "136b02: f88d c00c    \tstrb.w\tr12, [sp, #0xc]",
+        "136b06: f88d 300e    \tstrb.w\tr3, [sp, #0xe]",
+        "136b0a: 2190         \tmovs\tr1, #0x90",
+        "136b0c: 6823         \tldr\tr3, [r4]",
+        "136b0e: aa02         \tadd\tr2, sp, #0x8",
+        "136b10: f88d 5008    \tstrb.w\tr5, [sp, #0x8]",
+        "136b14: 4620         \tmov\tr0, r4",
+        "136b16: f88d 8009    \tstrb.w\tr8, [sp, #0x9]",
+        "136b1a: f10d 090e    \tadd.w\tr9, sp, #0xe",
+        "136b1e: 6ade         \tldr\tr6, [r3, #0x2c]",
+        "136b20: 462b         \tmov\tr3, r5",
+        "136b22: f8cd c000    \tstr.w\tr12, [sp]",
+        "136b26: f88d a00a    \tstrb.w\tr10, [sp, #0xa]",
+        "136b2a: f88d b00b    \tstrb.w\tr11, [sp, #0xb]",
+        "136b2e: 47b0         \tblx\tr6",
+        "136b30: 4e75         \tldr\tr6, [pc, #0x1d4]        @ 0x136d08 <_ZN12CCanChrOthRZ12SendNaviInfoEv+0x260>",
+        "136b32: 2100         \tmovs\tr1, #0x0",
+        "136b34: 221a         \tmovs\tr2, #0x1a",
+        "136b36: a802         \tadd\tr0, sp, #0x8",
+        "136b38: 447e         \tadd\tr6, pc",
+        "136b3a: f78d eb60    \tblx\t0xc41fc <.plt+0x5c>     @ imm = #-0x72940",
+        "136b3e: f8dd c000    \tldr.w\tr12, [sp]",
+        "136b42: 4631         \tmov\tr1, r6",
+        "136b44: f8d4 28c8    \tldr.w\tr2, [r4, #0x8c8]",
+        "136b48: 4648         \tmov\tr0, r9",
+        "136b4a: 2303         \tmovs\tr3, #0x3",
+        "136b4c: f88d c00c    \tstrb.w\tr12, [sp, #0xc]",
+        "136b50: f88d 300d    \tstrb.w\tr3, [sp, #0xd]",
+        "136b54: f88d 5008    \tstrb.w\tr5, [sp, #0x8]",
+        "136b58: f88d 8009    \tstrb.w\tr8, [sp, #0x9]",
+        "136b5c: f88d a00a    \tstrb.w\tr10, [sp, #0xa]",
+        "136b60: f88d b00b    \tstrb.w\tr11, [sp, #0xb]",
+        "136b64: f78d eb56    \tblx\t0xc4214 <.plt+0x74>     @ imm = #-0x72954",
+        "136b68: a802         \tadd\tr0, sp, #0x8",
+        "136b6a: f78d ebc0    \tblx\t0xc42ec <.plt+0x14c>    @ imm = #-0x72880",
+        "136b6e: 6822         \tldr\tr2, [r4]",
+        "136b70: 2190         \tmovs\tr1, #0x90",
+        "136b72: 6ad7         \tldr\tr7, [r2, #0x2c]",
+        "136b74: aa02         \tadd\tr2, sp, #0x8",
+        "136b76: 4603         \tmov\tr3, r0",
+        "136b78: 4620         \tmov\tr0, r4",
+        "136b7a: 47b8         \tblx\tr7",
+        "136b7c: 221a         \tmovs\tr2, #0x1a",
+        "136b7e: 2100         \tmovs\tr1, #0x0",
+        "136b80: a802         \tadd\tr0, sp, #0x8",
+        "136b82: f78d eb3c    \tblx\t0xc41fc <.plt+0x5c>     @ imm = #-0x72988",
+        "136b86: f8d4 28c4    \tldr.w\tr2, [r4, #0x8c4]",
+        "136b8a: f8dd c000    \tldr.w\tr12, [sp]",
+        "136b8e: f5b2 7f7a    \tcmp.w\tr2, #0x3e8",
+        "136b92: f88d 5008    \tstrb.w\tr5, [sp, #0x8]",
+        "136b96: f88d 8009    \tstrb.w\tr8, [sp, #0x9]",
+        "136b9a: f88d a00a    \tstrb.w\tr10, [sp, #0xa]",
+        "136b9e: f88d b00b    \tstrb.w\tr11, [sp, #0xb]",
+        "136ba2: f88d c00c    \tstrb.w\tr12, [sp, #0xc]",
+        "136ba6: f88d 500d    \tstrb.w\tr5, [sp, #0xd]",
+        "136baa: dd0f         \tble\t0x136bcc <_ZN12CCanChrOthRZ12SendNaviInfoEv+0x124> @ imm = #0x1e",
+        "136bac: ee07 2a90    \tvmov\ts15, r2",
+        "136bb0: eeb8 6be7    \tvcvt.f64.s32\td6, s15",
+        "136bb4: ed9f 7b50    \tvldr\td7, [pc, #320]          @ 0x136cf8 <_ZN12CCanChrOthRZ12SendNaviInfoEv+0x250>",
+        "136bb8: 4954         \tldr\tr1, [pc, #0x150]        @ 0x136d0c <_ZN12CCanChrOthRZ12SendNaviInfoEv+0x264>"
+      ]
+    },
+    {
+      "function": "0x1c84f8",
+      "argument": "signed int at this+0x8c4 (MsgDisM)",
+      "evidence": [
+        "1c84f8: e92d 43f0    \tpush.w\t{r4, r5, r6, r7, r8, r9, lr}",
+        "1c84fc: b089         \tsub\tsp, #0x24",
+        "1c84fe: f8df 91c8    \tldr.w\tr9, [pc, #0x1c8]        @ 0x1c86c8 <_ZN16CCanChryslerCnbt12SendNaviInfoEv+0x1d0>",
+        "1c8502: 4604         \tmov\tr4, r0",
+        "1c8504: 44f9         \tadd\tr9, pc",
+        "1c8506: f8d9 9000    \tldr.w\tr9, [r9]",
+        "1c850a: f8d9 3000    \tldr.w\tr3, [r9]",
+        "1c850e: 9307         \tstr\tr3, [sp, #0x1c]",
+        "1c8510: f6ff fd90    \tbl\t0xc8034 <_Z12GetTickCountv> @ imm = #-0x1004e0",
+        "1c8514: 4b6d         \tldr\tr3, [pc, #0x1b4]        @ 0x1c86cc <_ZN16CCanChryslerCnbt12SendNaviInfoEv+0x1d4>",
+        "1c8516: 447b         \tadd\tr3, pc",
+        "1c8518: 681a         \tldr\tr2, [r3]",
+        "1c851a: f502 62fa    \tadd.w\tr2, r2, #0x7d0",
+        "1c851e: 4290         \tcmp\tr0, r2",
+        "1c8520: d201         \tbhs\t0x1c8526 <_ZN16CCanChryslerCnbt12SendNaviInfoEv+0x2e> @ imm = #0x2",
+        "1c8522: 2000         \tmovs\tr0, #0x0",
+        "1c8524: e0bf         \tb\t0x1c86a6 <_ZN16CCanChryslerCnbt12SendNaviInfoEv+0x1ae> @ imm = #0x17e",
+        "1c8526: 6018         \tstr\tr0, [r3]",
+        "1c8528: f504 60fe    \tadd.w\tr0, r4, #0x7f0",
+        "1c852c: f700 f9ea    \tbl\t0xc8904 <_Z15Can_GetNaviInfoR12Can_NaviInfo> @ imm = #-0xffc2c",
+        "1c8530: 2100         \tmovs\tr1, #0x0",
+        "1c8532: 221a         \tmovs\tr2, #0x1a",
+        "1c8534: 4668         \tmov\tr0, sp",
+        "1c8536: f6fb ee62    \tblx\t0xc41fc <.plt+0x5c>     @ imm = #-0x10433c",
+        "1c853a: 2301         \tmovs\tr3, #0x1",
+        "1c853c: f88d 3001    \tstrb.w\tr3, [sp, #0x1]",
+        "1c8540: 2606         \tmovs\tr6, #0x6",
+        "1c8542: f8d4 38cc    \tldr.w\tr3, [r4, #0x8cc]",
+        "1c8546: 21a0         \tmovs\tr1, #0xa0",
+        "1c8548: 466a         \tmov\tr2, sp",
+        "1c854a: f88d 6000    \tstrb.w\tr6, [sp]",
+        "1c854e: 4620         \tmov\tr0, r4",
+        "1c8550: f10d 0802    \tadd.w\tr8, sp, #0x2",
+        "1c8554: f88d 3002    \tstrb.w\tr3, [sp, #0x2]",
+        "1c8558: 6823         \tldr\tr3, [r4]",
+        "1c855a: 6add         \tldr\tr5, [r3, #0x2c]",
+        "1c855c: 2303         \tmovs\tr3, #0x3",
+        "1c855e: 47a8         \tblx\tr5",
+        "1c8560: 4d5b         \tldr\tr5, [pc, #0x16c]        @ 0x1c86d0 <_ZN16CCanChryslerCnbt12SendNaviInfoEv+0x1d8>",
+        "1c8562: 2100         \tmovs\tr1, #0x0",
+        "1c8564: 221a         \tmovs\tr2, #0x1a",
+        "1c8566: 447d         \tadd\tr5, pc",
+        "1c8568: 4668         \tmov\tr0, sp",
+        "1c856a: f6fb ee48    \tblx\t0xc41fc <.plt+0x5c>     @ imm = #-0x104370",
+        "1c856e: f8d4 28c8    \tldr.w\tr2, [r4, #0x8c8]",
+        "1c8572: 4629         \tmov\tr1, r5",
+        "1c8574: 4640         \tmov\tr0, r8",
+        "1c8576: 2303         \tmovs\tr3, #0x3",
+        "1c8578: f88d 6000    \tstrb.w\tr6, [sp]",
+        "1c857c: f88d 3001    \tstrb.w\tr3, [sp, #0x1]",
+        "1c8580: f6fb ee48    \tblx\t0xc4214 <.plt+0x74>     @ imm = #-0x104370",
+        "1c8584: 4668         \tmov\tr0, sp",
+        "1c8586: f6fb eeb2    \tblx\t0xc42ec <.plt+0x14c>    @ imm = #-0x10429c",
+        "1c858a: 6822         \tldr\tr2, [r4]",
+        "1c858c: 21a0         \tmovs\tr1, #0xa0",
+        "1c858e: 6ad7         \tldr\tr7, [r2, #0x2c]",
+        "1c8590: 466a         \tmov\tr2, sp",
+        "1c8592: 4603         \tmov\tr3, r0",
+        "1c8594: 4620         \tmov\tr0, r4",
+        "1c8596: 47b8         \tblx\tr7",
+        "1c8598: 221a         \tmovs\tr2, #0x1a",
+        "1c859a: 2100         \tmovs\tr1, #0x0",
+        "1c859c: 4668         \tmov\tr0, sp",
+        "1c859e: f6fb ee2e    \tblx\t0xc41fc <.plt+0x5c>     @ imm = #-0x1043a4",
+        "1c85a2: f8d4 28c4    \tldr.w\tr2, [r4, #0x8c4]",
+        "1c85a6: 2307         \tmovs\tr3, #0x7",
+        "1c85a8: f88d 6000    \tstrb.w\tr6, [sp]",
+        "1c85ac: f5b2 7f7a    \tcmp.w\tr2, #0x3e8",
+        "1c85b0: f88d 3001    \tstrb.w\tr3, [sp, #0x1]",
+        "1c85b4: dd0f         \tble\t0x1c85d6 <_ZN16CCanChryslerCnbt12SendNaviInfoEv+0xde> @ imm = #0x1e",
+        "1c85b6: ee07 2a90    \tvmov\ts15, r2",
+        "1c85ba: eeb8 6be7    \tvcvt.f64.s32\td6, s15",
+        "1c85be: ed9f 7b40    \tvldr\td7, [pc, #256]          @ 0x1c86c0 <_ZN16CCanChryslerCnbt12SendNaviInfoEv+0x1c8>",
+        "1c85c2: 4944         \tldr\tr1, [pc, #0x110]        @ 0x1c86d4 <_ZN16CCanChryslerCnbt12SendNaviInfoEv+0x1dc>",
+        "1c85c4: 4640         \tmov\tr0, r8",
+        "1c85c6: 4479         \tadd\tr1, pc",
+        "1c85c8: ee86 7b07    \tvdiv.f64\td7, d6, d7",
+        "1c85cc: ec53 2b17    \tvmov\tr2, r3, d7",
+        "1c85d0: f6fb ee20    \tblx\t0xc4214 <.plt+0x74>     @ imm = #-0x1043c0",
+        "1c85d4: e003         \tb\t0x1c85de <_ZN16CCanChryslerCnbt12SendNaviInfoEv+0xe6> @ imm = #0x6",
+        "1c85d6: 4640         \tmov\tr0, r8",
+        "1c85d8: 4629         \tmov\tr1, r5",
+        "1c85da: f6fb ee1c    \tblx\t0xc4214 <.plt+0x74>     @ imm = #-0x1043c8",
+        "1c85de: 4668         \tmov\tr0, sp",
+        "1c85e0: f6fb ee84    \tblx\t0xc42ec <.plt+0x14c>    @ imm = #-0x1042f8",
+        "1c85e4: 6822         \tldr\tr2, [r4]",
+        "1c85e6: 21a0         \tmovs\tr1, #0xa0",
+        "1c85e8: 6ad5         \tldr\tr5, [r2, #0x2c]",
+        "1c85ea: 466a         \tmov\tr2, sp",
+        "1c85ec: 4603         \tmov\tr3, r0",
+        "1c85ee: 4620         \tmov\tr0, r4",
+        "1c85f0: 47a8         \tblx\tr5",
+        "1c85f2: 2100         \tmovs\tr1, #0x0",
+        "1c85f4: 221a         \tmovs\tr2, #0x1a",
+        "1c85f6: 4668         \tmov\tr0, sp",
+        "1c85f8: f6fb ee00    \tblx\t0xc41fc <.plt+0x5c>     @ imm = #-0x104400",
+        "1c85fc: 2306         \tmovs\tr3, #0x6",
+        "1c85fe: f88d 3000    \tstrb.w\tr3, [sp]",
+        "1c8602: 2308         \tmovs\tr3, #0x8",
+        "1c8604: f88d 3001    \tstrb.w\tr3, [sp, #0x1]",
+        "1c8608: f10d 0002    \tadd.w\tr0, sp, #0x2"
+      ]
+    }
+  ],
+  "integrated_dependency": {
+    "function": "0xc8904",
+    "source": "abi/navigation_bridge.cpp",
+    "structure": "Can_NaviInfo",
+    "size": 296,
+    "object_offset": "0x7f0",
+    "text_capacity": 65,
+    "scope": "Actual navigation acquisition executes; five JNI methods are recording doubles."
+  },
+  "cache_semantics": [
+    {
+      "function": "0x177a9c",
+      "condition": "subtype == 6",
+      "compared_bytes": 30,
+      "copied_bytes": 30,
+      "transmitted_bytes": 31,
+      "source": "this+0x840"
+    },
+    {
+      "function": "0x177b04",
+      "condition": "subtype == 6",
+      "compared_bytes": 30,
+      "copied_bytes": 30,
+      "transmitted_bytes": 31,
+      "source": "this+0x881"
+    },
+    {
+      "function": "0x120310",
+      "compared_bytes": 50,
+      "transmitted_bytes": 52,
+      "selection": "Changed next-road text first; unchanged next-road permits destination-name update."
+    }
+  ],
+  "functions_detail": [
+    {
+      "addr": "0x120128",
+      "name": "CCanToyota::SendNaviInfo",
+      "corrections": [
+        "Restore the integer formatting argument in R2, loaded from this+8c4, on the <=1000 metre branch.",
+        "Recreate contiguous scratch storage using original offsets; initialize unused padding so partial-word updates do not read indeterminate bits. Payload bytes follow the original explicit stores.",
+        "Use int8_t for recovered signed-byte arithmetic/branches (LDRSB/SXTB); byte stores retain the same low eight bits."
+      ]
+    },
+    {
+      "addr": "0x120310",
+      "name": "CCanToyota::SendNaviNameInfo",
+      "corrections": [
+        "Recreate contiguous scratch storage using original offsets; initialize unused padding so partial-word updates do not read indeterminate bits. Payload bytes follow the original explicit stores."
+      ]
+    },
+    {
+      "addr": "0x136aa8",
+      "name": "CCanChrOthRZ::SendNaviInfo",
+      "corrections": [
+        "Restore direct SP-relative field copies using ARM load/store widths and statement addresses; see navigation-senders-stack-copies.json.",
+        "Restore the integer formatting argument in R2, loaded from this+8c4, on the <=1000 metre branch.",
+        "Restore R3=9 at virtual call 136c98, set at 136c60 and retained through packet stores.",
+        "Recreate contiguous scratch storage using original offsets; initialize unused padding so partial-word updates do not read indeterminate bits. Payload bytes follow the original explicit stores.",
+        "Use int8_t for recovered signed-byte arithmetic/branches (LDRSB/SXTB); byte stores retain the same low eight bits."
+      ]
+    },
+    {
+      "addr": "0x136d18",
+      "name": "CCanChrOthRZ::SendNaviNameInfo",
+      "corrections": [
+        "Recreate contiguous scratch storage using original offsets; initialize unused padding so partial-word updates do not read indeterminate bits. Payload bytes follow the original explicit stores."
+      ]
+    },
+    {
+      "addr": "0x148f00",
+      "name": "CCanGeelyEC7::SendNaviInfo",
+      "corrections": [
+        "Restore signed AEABI R1 remainder into v6.",
+        "Recreate contiguous scratch storage using original offsets; initialize unused padding so partial-word updates do not read indeterminate bits. Payload bytes follow the original explicit stores.",
+        "Use int8_t for recovered signed-byte arithmetic/branches (LDRSB/SXTB); byte stores retain the same low eight bits."
+      ]
+    },
+    {
+      "addr": "0x14aa94",
+      "name": "CCanCS75::SendNaviInfo",
+      "corrections": [
+        "Recreate contiguous scratch storage using original offsets; initialize unused padding so partial-word updates do not read indeterminate bits. Payload bytes follow the original explicit stores.",
+        "Use int8_t for recovered signed-byte arithmetic/branches (LDRSB/SXTB); byte stores retain the same low eight bits."
+      ]
+    },
+    {
+      "addr": "0x165810",
+      "name": "CCanToyotaRzc::SendNaviInfo",
+      "corrections": [
+        "Restore signed AEABI R1 remainder into v4.",
+        "Recreate contiguous scratch storage using original offsets; initialize unused padding so partial-word updates do not read indeterminate bits. Payload bytes follow the original explicit stores.",
+        "Use int8_t for recovered signed-byte arithmetic/branches (LDRSB/SXTB); byte stores retain the same low eight bits."
+      ]
+    },
+    {
+      "addr": "0x16eaf4",
+      "name": "CCanGolfWc::SendNaviInfo",
+      "corrections": [
+        "Restore signed AEABI R1 remainder into v4.",
+        "Restore signed AEABI R1 remainder into v5.",
+        "Recreate contiguous scratch storage using original offsets; initialize unused padding so partial-word updates do not read indeterminate bits. Payload bytes follow the original explicit stores.",
+        "Use int8_t for recovered signed-byte arithmetic/branches (LDRSB/SXTB); byte stores retain the same low eight bits."
+      ]
+    },
+    {
+      "addr": "0x16ecf4",
+      "name": "CCanGolfWc::SendNaviNameInfo",
+      "corrections": [
+        "Recreate contiguous scratch storage using original offsets; initialize unused padding so partial-word updates do not read indeterminate bits. Payload bytes follow the original explicit stores."
+      ]
+    },
+    {
+      "addr": "0x1778f8",
+      "name": "CCanNissanWc::SendNaviInfo",
+      "corrections": [
+        "Recreate contiguous scratch storage using original offsets; initialize unused padding so partial-word updates do not read indeterminate bits. Payload bytes follow the original explicit stores.",
+        "Use int8_t for recovered signed-byte arithmetic/branches (LDRSB/SXTB); byte stores retain the same low eight bits."
+      ]
+    },
+    {
+      "addr": "0x177a9c",
+      "name": "CCanNissanWc::SendNaviNameInfo",
+      "corrections": []
+    },
+    {
+      "addr": "0x177b04",
+      "name": "CCanNissanWc::SendNaviNextNameInfo",
+      "corrections": []
+    },
+    {
+      "addr": "0x17af8c",
+      "name": "CCanHyundaiWc::SendNaviInfo",
+      "corrections": [
+        "Restore signed AEABI R1 remainder into v4.",
+        "Restore signed AEABI R1 remainder into v5.",
+        "Recreate contiguous scratch storage using original offsets; initialize unused padding so partial-word updates do not read indeterminate bits. Payload bytes follow the original explicit stores.",
+        "Use int8_t for recovered signed-byte arithmetic/branches (LDRSB/SXTB); byte stores retain the same low eight bits."
+      ]
+    },
+    {
+      "addr": "0x17ed0c",
+      "name": "CCanFordWc::SendNaviInfo",
+      "corrections": [
+        "Restore signed AEABI R1 remainder into v5.",
+        "Restore signed AEABI R1 remainder into v6.",
+        "Recreate contiguous scratch storage using original offsets; initialize unused padding so partial-word updates do not read indeterminate bits. Payload bytes follow the original explicit stores.",
+        "Use int8_t for recovered signed-byte arithmetic/branches (LDRSB/SXTB); byte stores retain the same low eight bits."
+      ]
+    },
+    {
+      "addr": "0x1880a0",
+      "name": "CCanCcH6Wc::SendNaviInfo",
+      "corrections": [
+        "Restore signed AEABI R1 remainder into v4.",
+        "Restore signed AEABI R1 remainder into v5.",
+        "Recreate contiguous scratch storage using original offsets; initialize unused padding so partial-word updates do not read indeterminate bits. Payload bytes follow the original explicit stores.",
+        "Use int8_t for recovered signed-byte arithmetic/branches (LDRSB/SXTB); byte stores retain the same low eight bits."
+      ]
+    },
+    {
+      "addr": "0x1882a0",
+      "name": "CCanCcH6Wc::SendNaviNameInfo",
+      "corrections": [
+        "Recreate contiguous scratch storage using original offsets; initialize unused padding so partial-word updates do not read indeterminate bits. Payload bytes follow the original explicit stores."
+      ]
+    },
+    {
+      "addr": "0x1a423c",
+      "name": "CCanSeDx7Rzc::SendNaviInfo",
+      "corrections": [
+        "Recreate contiguous scratch storage using original offsets; initialize unused padding so partial-word updates do not read indeterminate bits. Payload bytes follow the original explicit stores.",
+        "Use int8_t for recovered signed-byte arithmetic/branches (LDRSB/SXTB); byte stores retain the same low eight bits."
+      ]
+    },
+    {
+      "addr": "0x1a9b74",
+      "name": "CCanChanACos1Wc::SendNaviInfo",
+      "corrections": [
+        "Recreate contiguous scratch storage using original offsets; initialize unused padding so partial-word updates do not read indeterminate bits. Payload bytes follow the original explicit stores.",
+        "Use int8_t for recovered signed-byte arithmetic/branches (LDRSB/SXTB); byte stores retain the same low eight bits."
+      ]
+    },
+    {
+      "addr": "0x1b754c",
+      "name": "CCanSwmRzc::SendNaviInfo",
+      "corrections": [
+        "Recreate contiguous scratch storage using original offsets; initialize unused padding so partial-word updates do not read indeterminate bits. Payload bytes follow the original explicit stores.",
+        "Use int8_t for recovered signed-byte arithmetic/branches (LDRSB/SXTB); byte stores retain the same low eight bits."
+      ]
+    },
+    {
+      "addr": "0x1ba60c",
+      "name": "CCanHondaDARzc::SendNaviInfo",
+      "corrections": [
+        "Recreate contiguous scratch storage using original offsets; initialize unused padding so partial-word updates do not read indeterminate bits. Payload bytes follow the original explicit stores.",
+        "Use int8_t for recovered signed-byte arithmetic/branches (LDRSB/SXTB); byte stores retain the same low eight bits."
+      ]
+    },
+    {
+      "addr": "0x1c70e8",
+      "name": "CCanSaicAllWc::SendNaviInfo",
+      "corrections": [
+        "Recreate contiguous scratch storage using original offsets; initialize unused padding so partial-word updates do not read indeterminate bits. Payload bytes follow the original explicit stores.",
+        "Use int8_t for recovered signed-byte arithmetic/branches (LDRSB/SXTB); byte stores retain the same low eight bits."
+      ]
+    },
+    {
+      "addr": "0x1c84f8",
+      "name": "CCanChryslerCnbt::SendNaviInfo",
+      "corrections": [
+        "Restore the integer formatting argument in R2, loaded from this+8c4, on the <=1000 metre branch.",
+        "Recreate contiguous scratch storage using original offsets; initialize unused padding so partial-word updates do not read indeterminate bits. Payload bytes follow the original explicit stores.",
+        "Use int8_t for recovered signed-byte arithmetic/branches (LDRSB/SXTB); byte stores retain the same low eight bits."
+      ]
+    },
+    {
+      "addr": "0x1c86e0",
+      "name": "CCanChryslerCnbt::SendNaviNameInfo",
+      "corrections": [
+        "Recreate contiguous scratch storage using original offsets; initialize unused padding so partial-word updates do not read indeterminate bits. Payload bytes follow the original explicit stores."
+      ]
+    }
+  ],
+  "validation": "reports/arm-navigation-senders-differential.json",
+  "limits": [
+    "Static evidence and differential tests cover these 23 methods and the stated input domain, not a complete replacement library.",
+    "The formatting double compares input format strings and raw numeric arguments plus resulting packets; it does not prove libc floating formatting equivalence.",
+    "Text tests use bounded byte strings up to 64 bytes inside the original 65-byte fields."
+  ]
+}

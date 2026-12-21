@@ -1,0 +1,863 @@
+[
+  {
+    "addr": "0x12572c",
+    "name": "CCanAccord::DealCarSet",
+    "symbols": [
+      "_ZN10CCanAccord10DealCarSetEPh"
+    ],
+    "dependencies": {},
+    "types": [
+      "void*",
+      "unsigned char*"
+    ],
+    "return": "void",
+    "source": "abi/settings_decoders.cpp",
+    "output": "evidence/typed-settings-decoders/12572c.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-settings-decoders/batch.assertions",
+    "assertions_sha256": "4dc5fe48003615827c967a4de6cb3eb9d00c8f6f79db8829d456a7b45da7767e",
+    "output_sha256": "4eef665bfb935df9b4be0a46adedca7f9753d414353417b05862c5eacb644041",
+    "json_output": "evidence/typed-settings-decoders/batch.json",
+    "json_sha256": "0669928288128232336e884e1955093fb068ee65c61d7ff1592ad0606a3328d6"
+  },
+  {
+    "addr": "0x12cd84",
+    "name": "CCanTrumpchi::DealCarSet",
+    "symbols": [
+      "_ZN12CCanTrumpchi10DealCarSetEPh"
+    ],
+    "dependencies": {},
+    "types": [
+      "void*",
+      "unsigned char*"
+    ],
+    "return": "void",
+    "source": "abi/settings_decoders.cpp",
+    "output": "evidence/typed-settings-decoders/12cd84.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-settings-decoders/batch.assertions",
+    "assertions_sha256": "4dc5fe48003615827c967a4de6cb3eb9d00c8f6f79db8829d456a7b45da7767e",
+    "output_sha256": "0cde5eb9ff821bb2ef15f706a9c8cd7ecb9a436eb44557fcefb928521a35a12e",
+    "json_output": "evidence/typed-settings-decoders/batch.json",
+    "json_sha256": "0669928288128232336e884e1955093fb068ee65c61d7ff1592ad0606a3328d6"
+  },
+  {
+    "addr": "0x130704",
+    "name": "CCanMG_GS::DealCarSet",
+    "symbols": [
+      "_ZN9CCanMG_GS10DealCarSetEPh"
+    ],
+    "dependencies": {},
+    "types": [
+      "void*",
+      "unsigned char*"
+    ],
+    "return": "void",
+    "source": "abi/settings_decoders.cpp",
+    "output": "evidence/typed-settings-decoders/130704.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-settings-decoders/batch.assertions",
+    "assertions_sha256": "4dc5fe48003615827c967a4de6cb3eb9d00c8f6f79db8829d456a7b45da7767e",
+    "output_sha256": "3659e758317f2a88a53a0f968051e04a00cb41061972d1532f483c662b9c9fbc",
+    "json_output": "evidence/typed-settings-decoders/batch.json",
+    "json_sha256": "0669928288128232336e884e1955093fb068ee65c61d7ff1592ad0606a3328d6"
+  },
+  {
+    "addr": "0x132c5e",
+    "name": "CCanChryslerOther::DealCarSet",
+    "symbols": [
+      "_ZN17CCanChryslerOther10DealCarSetEPh"
+    ],
+    "dependencies": {},
+    "types": [
+      "void*",
+      "unsigned char*"
+    ],
+    "return": "void",
+    "source": "abi/settings_decoders.cpp",
+    "output": "evidence/typed-settings-decoders/132c5e.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-settings-decoders/batch.assertions",
+    "assertions_sha256": "4dc5fe48003615827c967a4de6cb3eb9d00c8f6f79db8829d456a7b45da7767e",
+    "output_sha256": "df6957e9fca4d1e0d72b13e8bb8e241c381947b379fc89a9ef5c43564ec24cbb",
+    "json_output": "evidence/typed-settings-decoders/batch.json",
+    "json_sha256": "0669928288128232336e884e1955093fb068ee65c61d7ff1592ad0606a3328d6"
+  },
+  {
+    "addr": "0x135f0e",
+    "name": "CCanChrOthRZ::DealCarSet",
+    "symbols": [
+      "_ZN12CCanChrOthRZ10DealCarSetEPh"
+    ],
+    "dependencies": {},
+    "types": [
+      "void*",
+      "unsigned char*"
+    ],
+    "return": "void",
+    "source": "abi/settings_decoders.cpp",
+    "output": "evidence/typed-settings-decoders/135f0e.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-settings-decoders/batch.assertions",
+    "assertions_sha256": "4dc5fe48003615827c967a4de6cb3eb9d00c8f6f79db8829d456a7b45da7767e",
+    "output_sha256": "b7cb57d00fa3aaac833193740c32d9306577e577978e781c59094d752bd292b7",
+    "json_output": "evidence/typed-settings-decoders/batch.json",
+    "json_sha256": "0669928288128232336e884e1955093fb068ee65c61d7ff1592ad0606a3328d6"
+  },
+  {
+    "addr": "0x13c634",
+    "name": "CCan_Jiangling::DealCarSet",
+    "symbols": [
+      "_ZN14CCan_Jiangling10DealCarSetEPh"
+    ],
+    "dependencies": {},
+    "types": [
+      "void*",
+      "unsigned char*"
+    ],
+    "return": "void",
+    "source": "abi/settings_decoders.cpp",
+    "output": "evidence/typed-settings-decoders/13c634.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-settings-decoders/batch.assertions",
+    "assertions_sha256": "4dc5fe48003615827c967a4de6cb3eb9d00c8f6f79db8829d456a7b45da7767e",
+    "output_sha256": "9b0f462297e686291da626f613c493888527c483332593d37e40a0585774cc68",
+    "json_output": "evidence/typed-settings-decoders/batch.json",
+    "json_sha256": "0669928288128232336e884e1955093fb068ee65c61d7ff1592ad0606a3328d6"
+  },
+  {
+    "addr": "0x143e78",
+    "name": "CCanDoblo::DealCarSet",
+    "symbols": [
+      "_ZN9CCanDoblo10DealCarSetEPh"
+    ],
+    "dependencies": {},
+    "types": [
+      "void*",
+      "unsigned char*"
+    ],
+    "return": "void",
+    "source": "abi/settings_decoders.cpp",
+    "output": "evidence/typed-settings-decoders/143e78.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-settings-decoders/batch.assertions",
+    "assertions_sha256": "4dc5fe48003615827c967a4de6cb3eb9d00c8f6f79db8829d456a7b45da7767e",
+    "output_sha256": "c6151fb0b96b3fa9e5bcd2a81897b9029ffe1a21b8a91d7a92fd5e9a4081e4c1",
+    "json_output": "evidence/typed-settings-decoders/batch.json",
+    "json_sha256": "0669928288128232336e884e1955093fb068ee65c61d7ff1592ad0606a3328d6"
+  },
+  {
+    "addr": "0x144cfc",
+    "name": "CCanBMW_Mini::DealCarSet",
+    "symbols": [
+      "_ZN12CCanBMW_Mini10DealCarSetEPh"
+    ],
+    "dependencies": {},
+    "types": [
+      "void*",
+      "unsigned char*"
+    ],
+    "return": "void",
+    "source": "abi/settings_decoders.cpp",
+    "output": "evidence/typed-settings-decoders/144cfc.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-settings-decoders/batch.assertions",
+    "assertions_sha256": "4dc5fe48003615827c967a4de6cb3eb9d00c8f6f79db8829d456a7b45da7767e",
+    "output_sha256": "5165fb30faf375756c2e85af1b9395201574d79cb67388fb8c06d3f5c34948f5",
+    "json_output": "evidence/typed-settings-decoders/batch.json",
+    "json_sha256": "0669928288128232336e884e1955093fb068ee65c61d7ff1592ad0606a3328d6"
+  },
+  {
+    "addr": "0x1466c6",
+    "name": "CCanMZD3_Cx4::DealSetInfo",
+    "symbols": [
+      "_ZN12CCanMZD3_Cx411DealSetInfoEPh"
+    ],
+    "dependencies": {},
+    "types": [
+      "void*",
+      "unsigned char*"
+    ],
+    "return": "void",
+    "source": "abi/settings_decoders.cpp",
+    "output": "evidence/typed-settings-decoders/1466c6.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-settings-decoders/batch.assertions",
+    "assertions_sha256": "4dc5fe48003615827c967a4de6cb3eb9d00c8f6f79db8829d456a7b45da7767e",
+    "output_sha256": "38fe68f868f156d798e3c6bb6dfe49da56b5a4ab5cf0e69eaa70d2aa6ba64a04",
+    "json_output": "evidence/typed-settings-decoders/batch.json",
+    "json_sha256": "0669928288128232336e884e1955093fb068ee65c61d7ff1592ad0606a3328d6"
+  },
+  {
+    "addr": "0x146d2a",
+    "name": "CCanDffg::DealCarSet",
+    "symbols": [
+      "_ZN8CCanDffg10DealCarSetEPh"
+    ],
+    "dependencies": {},
+    "types": [
+      "void*",
+      "unsigned char*"
+    ],
+    "return": "void",
+    "source": "abi/settings_decoders.cpp",
+    "output": "evidence/typed-settings-decoders/146d2a.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-settings-decoders/batch.assertions",
+    "assertions_sha256": "4dc5fe48003615827c967a4de6cb3eb9d00c8f6f79db8829d456a7b45da7767e",
+    "output_sha256": "3d07b10b545fe53beb8b44f3c92fa25f1e8ac5c54d1f2e5ff5603be89b4dc4ab",
+    "json_output": "evidence/typed-settings-decoders/batch.json",
+    "json_sha256": "0669928288128232336e884e1955093fb068ee65c61d7ff1592ad0606a3328d6"
+  },
+  {
+    "addr": "0x14c27c",
+    "name": "CCanCcH2::DealCarSet",
+    "symbols": [
+      "_ZN8CCanCcH210DealCarSetEPh"
+    ],
+    "dependencies": {},
+    "types": [
+      "void*",
+      "unsigned char*"
+    ],
+    "return": "void",
+    "source": "abi/settings_decoders.cpp",
+    "output": "evidence/typed-settings-decoders/14c27c.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-settings-decoders/batch.assertions",
+    "assertions_sha256": "4dc5fe48003615827c967a4de6cb3eb9d00c8f6f79db8829d456a7b45da7767e",
+    "output_sha256": "bfb0b5ee35d3c9459427284b8dc63a6a1c6cd8cfa4e8013771bc1cef821667f2",
+    "json_output": "evidence/typed-settings-decoders/batch.json",
+    "json_sha256": "0669928288128232336e884e1955093fb068ee65c61d7ff1592ad0606a3328d6"
+  },
+  {
+    "addr": "0x153d7a",
+    "name": "CCanAccordXbs::DealCarSet",
+    "symbols": [
+      "_ZN13CCanAccordXbs10DealCarSetEPh"
+    ],
+    "dependencies": {},
+    "types": [
+      "void*",
+      "unsigned char*"
+    ],
+    "return": "void",
+    "source": "abi/settings_decoders.cpp",
+    "output": "evidence/typed-settings-decoders/153d7a.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-settings-decoders/batch.assertions",
+    "assertions_sha256": "4dc5fe48003615827c967a4de6cb3eb9d00c8f6f79db8829d456a7b45da7767e",
+    "output_sha256": "d1385b3935a06c4f3ad90e7f0889120e5c2233c86e8a1a9889d1e887a6a43490",
+    "json_output": "evidence/typed-settings-decoders/batch.json",
+    "json_sha256": "0669928288128232336e884e1955093fb068ee65c61d7ff1592ad0606a3328d6"
+  },
+  {
+    "addr": "0x155d1e",
+    "name": "CCanAccordLowXbs::DealCarSet",
+    "symbols": [
+      "_ZN16CCanAccordLowXbs10DealCarSetEPh"
+    ],
+    "dependencies": {},
+    "types": [
+      "void*",
+      "unsigned char*"
+    ],
+    "return": "void",
+    "source": "abi/settings_decoders.cpp",
+    "output": "evidence/typed-settings-decoders/155d1e.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-settings-decoders/batch.assertions",
+    "assertions_sha256": "4dc5fe48003615827c967a4de6cb3eb9d00c8f6f79db8829d456a7b45da7767e",
+    "output_sha256": "5ece15e963039c6b9c46a94b5e8f2df08d99d96224b98b2cf51f8b3c3454effe",
+    "json_output": "evidence/typed-settings-decoders/batch.json",
+    "json_sha256": "0669928288128232336e884e1955093fb068ee65c61d7ff1592ad0606a3328d6"
+  },
+  {
+    "addr": "0x157148",
+    "name": "CCanKrSeries::DealCarSet",
+    "symbols": [
+      "_ZN12CCanKrSeries10DealCarSetEPh"
+    ],
+    "dependencies": {},
+    "types": [
+      "void*",
+      "unsigned char*"
+    ],
+    "return": "void",
+    "source": "abi/settings_decoders.cpp",
+    "output": "evidence/typed-settings-decoders/157148.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-settings-decoders/batch.assertions",
+    "assertions_sha256": "4dc5fe48003615827c967a4de6cb3eb9d00c8f6f79db8829d456a7b45da7767e",
+    "output_sha256": "b1ae43521d71e0e0a67c926e2e198f9c03eefb91b6774b72e67846f508c07ab4",
+    "json_output": "evidence/typed-settings-decoders/batch.json",
+    "json_sha256": "0669928288128232336e884e1955093fb068ee65c61d7ff1592ad0606a3328d6"
+  },
+  {
+    "addr": "0x15bbf8",
+    "name": "CCanChrOthXbs::DealCarSet",
+    "symbols": [
+      "_ZN13CCanChrOthXbs10DealCarSetEPh"
+    ],
+    "dependencies": {},
+    "types": [
+      "void*",
+      "unsigned char*"
+    ],
+    "return": "void",
+    "source": "abi/settings_decoders.cpp",
+    "output": "evidence/typed-settings-decoders/15bbf8.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-settings-decoders/batch.assertions",
+    "assertions_sha256": "4dc5fe48003615827c967a4de6cb3eb9d00c8f6f79db8829d456a7b45da7767e",
+    "output_sha256": "ad75086f8e21d942086a515eefd5fcb67af235d264f2c4183846dd5e4cde121e",
+    "json_output": "evidence/typed-settings-decoders/batch.json",
+    "json_sha256": "0669928288128232336e884e1955093fb068ee65c61d7ff1592ad0606a3328d6"
+  },
+  {
+    "addr": "0x16a624",
+    "name": "CCanBmwWithCD::DealSetInfo",
+    "symbols": [
+      "_ZN13CCanBmwWithCD11DealSetInfoEPh"
+    ],
+    "dependencies": {},
+    "types": [
+      "void*",
+      "unsigned char*"
+    ],
+    "return": "void",
+    "source": "abi/settings_decoders.cpp",
+    "output": "evidence/typed-settings-decoders/16a624.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-settings-decoders/batch.assertions",
+    "assertions_sha256": "4dc5fe48003615827c967a4de6cb3eb9d00c8f6f79db8829d456a7b45da7767e",
+    "output_sha256": "6d8d0a71d246808994a494a4fceca283e0ed8a3debbad8f14cbee4a5f099b382",
+    "json_output": "evidence/typed-settings-decoders/batch.json",
+    "json_sha256": "0669928288128232336e884e1955093fb068ee65c61d7ff1592ad0606a3328d6"
+  },
+  {
+    "addr": "0x172384",
+    "name": "CCanFordRzc::DealSetInfo",
+    "symbols": [
+      "_ZN11CCanFordRzc11DealSetInfoEPh"
+    ],
+    "dependencies": {},
+    "types": [
+      "void*",
+      "unsigned char*"
+    ],
+    "return": "void",
+    "source": "abi/settings_decoders.cpp",
+    "output": "evidence/typed-settings-decoders/172384.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-settings-decoders/batch.assertions",
+    "assertions_sha256": "4dc5fe48003615827c967a4de6cb3eb9d00c8f6f79db8829d456a7b45da7767e",
+    "output_sha256": "f97de2116cba482584c9afa2bae127a4f85c3712a86bc4880c288f27817bfd89",
+    "json_output": "evidence/typed-settings-decoders/batch.json",
+    "json_sha256": "0669928288128232336e884e1955093fb068ee65c61d7ff1592ad0606a3328d6"
+  },
+  {
+    "addr": "0x1834f6",
+    "name": "CCanMzdWc::DealCarSet",
+    "symbols": [
+      "_ZN9CCanMzdWc10DealCarSetEPh"
+    ],
+    "dependencies": {},
+    "types": [
+      "void*",
+      "unsigned char*"
+    ],
+    "return": "void",
+    "source": "abi/settings_decoders.cpp",
+    "output": "evidence/typed-settings-decoders/1834f6.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-settings-decoders/batch.assertions",
+    "assertions_sha256": "4dc5fe48003615827c967a4de6cb3eb9d00c8f6f79db8829d456a7b45da7767e",
+    "output_sha256": "789ab59aa8d1f6f0bb6286e0ef313ad02c4449a8d08a6d94a61bc734e4a21701",
+    "json_output": "evidence/typed-settings-decoders/batch.json",
+    "json_sha256": "0669928288128232336e884e1955093fb068ee65c61d7ff1592ad0606a3328d6"
+  },
+  {
+    "addr": "0x18b0ba",
+    "name": "CCanBydWc::DealCarSet",
+    "symbols": [
+      "_ZN9CCanBydWc10DealCarSetEPh"
+    ],
+    "dependencies": {
+      "_ZN4CCan7GotoWinEi": {
+        "addr": "0xc48d0",
+        "name": "CCan::GotoWin(int)",
+        "symbol": "_ZN4CCan7GotoWinEi",
+        "types": [
+          "void*",
+          "int"
+        ],
+        "return": "unsigned int",
+        "member": true,
+        "inferred_kuna_return": "unsigned int"
+      }
+    },
+    "types": [
+      "void*",
+      "unsigned char*"
+    ],
+    "return": "void",
+    "source": "abi/settings_decoders.cpp",
+    "output": "evidence/typed-settings-decoders/18b0ba.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-settings-decoders/batch.assertions",
+    "assertions_sha256": "4dc5fe48003615827c967a4de6cb3eb9d00c8f6f79db8829d456a7b45da7767e",
+    "output_sha256": "247bc98b1dd334308b820b295cdd774a5536454e0cd875d9f09b643fe5dbff6a",
+    "json_output": "evidence/typed-settings-decoders/batch.json",
+    "json_sha256": "0669928288128232336e884e1955093fb068ee65c61d7ff1592ad0606a3328d6"
+  },
+  {
+    "addr": "0x1aa702",
+    "name": "CCanMZD3_Cx4_Bnr::DealSetInfo",
+    "symbols": [
+      "_ZN16CCanMZD3_Cx4_Bnr11DealSetInfoEPh"
+    ],
+    "dependencies": {},
+    "types": [
+      "void*",
+      "unsigned char*"
+    ],
+    "return": "void",
+    "source": "abi/settings_decoders.cpp",
+    "output": "evidence/typed-settings-decoders/1aa702.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-settings-decoders/batch.assertions",
+    "assertions_sha256": "4dc5fe48003615827c967a4de6cb3eb9d00c8f6f79db8829d456a7b45da7767e",
+    "output_sha256": "5a7ca00f1c82de3580c65bf2a8b144750740a39d2a68404bee32e5dda74ad633",
+    "json_output": "evidence/typed-settings-decoders/batch.json",
+    "json_sha256": "0669928288128232336e884e1955093fb068ee65c61d7ff1592ad0606a3328d6"
+  },
+  {
+    "addr": "0x1af646",
+    "name": "CCanMitSubishiRzc::DealSetInfo",
+    "symbols": [
+      "_ZN17CCanMitSubishiRzc11DealSetInfoEPh"
+    ],
+    "dependencies": {},
+    "types": [
+      "void*",
+      "unsigned char*"
+    ],
+    "return": "void",
+    "source": "abi/settings_decoders.cpp",
+    "output": "evidence/typed-settings-decoders/1af646.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-settings-decoders/batch.assertions",
+    "assertions_sha256": "4dc5fe48003615827c967a4de6cb3eb9d00c8f6f79db8829d456a7b45da7767e",
+    "output_sha256": "0292051c6f472f8f85e9a197c3cc7b89652e865d58ecc2a29133e6132d446880",
+    "json_output": "evidence/typed-settings-decoders/batch.json",
+    "json_sha256": "0669928288128232336e884e1955093fb068ee65c61d7ff1592ad0606a3328d6"
+  },
+  {
+    "addr": "0x1b1320",
+    "name": "CCanBydRsw::DealCarSet",
+    "symbols": [
+      "_ZN10CCanBydRsw10DealCarSetEPh"
+    ],
+    "dependencies": {
+      "_ZN10CCanBydRsw10CallRCamerEi": {
+        "addr": "0x1b1312",
+        "name": "CCanBydRsw::CallRCamer(int)",
+        "symbol": "_ZN10CCanBydRsw10CallRCamerEi",
+        "types": [
+          "void*",
+          "int"
+        ],
+        "return": "void",
+        "member": true,
+        "inferred_kuna_return": "void"
+      }
+    },
+    "types": [
+      "void*",
+      "unsigned char*"
+    ],
+    "return": "void",
+    "source": "abi/settings_decoders.cpp",
+    "output": "evidence/typed-settings-decoders/1b1320.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-settings-decoders/batch.assertions",
+    "assertions_sha256": "4dc5fe48003615827c967a4de6cb3eb9d00c8f6f79db8829d456a7b45da7767e",
+    "output_sha256": "8b2f3574f34f6cb7f1c97207622b22bcd7c0a76f5bd8da6b5ac9b5e19fba0bdf",
+    "json_output": "evidence/typed-settings-decoders/batch.json",
+    "json_sha256": "0669928288128232336e884e1955093fb068ee65c61d7ff1592ad0606a3328d6"
+  },
+  {
+    "addr": "0x1b1f3a",
+    "name": "CCanAccord_Bnr::DealCarSet",
+    "symbols": [
+      "_ZN14CCanAccord_Bnr10DealCarSetEPh"
+    ],
+    "dependencies": {},
+    "types": [
+      "void*",
+      "unsigned char*"
+    ],
+    "return": "void",
+    "source": "abi/settings_decoders.cpp",
+    "output": "evidence/typed-settings-decoders/1b1f3a.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-settings-decoders/batch.assertions",
+    "assertions_sha256": "4dc5fe48003615827c967a4de6cb3eb9d00c8f6f79db8829d456a7b45da7767e",
+    "output_sha256": "ce4dcbda1320d6454221dbf6f71e936f6aa6e8eb58ca05d32538cb91e8ffb4c9",
+    "json_output": "evidence/typed-settings-decoders/batch.json",
+    "json_sha256": "0669928288128232336e884e1955093fb068ee65c61d7ff1592ad0606a3328d6"
+  },
+  {
+    "addr": "0x1bc99c",
+    "name": "CCanB70_DJ::DealSetInfo",
+    "symbols": [
+      "_ZN10CCanB70_DJ11DealSetInfoEPh"
+    ],
+    "dependencies": {},
+    "types": [
+      "void*",
+      "unsigned char*"
+    ],
+    "return": "void",
+    "source": "abi/settings_decoders.cpp",
+    "output": "evidence/typed-settings-decoders/1bc99c.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-settings-decoders/batch.assertions",
+    "assertions_sha256": "4dc5fe48003615827c967a4de6cb3eb9d00c8f6f79db8829d456a7b45da7767e",
+    "output_sha256": "e98f8f109f9272379805f70b5504f465b1b3a02d00184eebe7aee6ca6e2f60b7",
+    "json_output": "evidence/typed-settings-decoders/batch.json",
+    "json_sha256": "0669928288128232336e884e1955093fb068ee65c61d7ff1592ad0606a3328d6"
+  },
+  {
+    "addr": "0x1c6cd2",
+    "name": "CCanSaicAllWc::DealCarSet",
+    "symbols": [
+      "_ZN13CCanSaicAllWc10DealCarSetEPh"
+    ],
+    "dependencies": {},
+    "types": [
+      "void*",
+      "unsigned char*"
+    ],
+    "return": "void",
+    "source": "abi/settings_decoders.cpp",
+    "output": "evidence/typed-settings-decoders/1c6cd2.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-settings-decoders/batch.assertions",
+    "assertions_sha256": "4dc5fe48003615827c967a4de6cb3eb9d00c8f6f79db8829d456a7b45da7767e",
+    "output_sha256": "ad2229aab388c6aa9231e214e0c0d8fb33dcc46945558fa2b7309ab6cf247ec5",
+    "json_output": "evidence/typed-settings-decoders/batch.json",
+    "json_sha256": "0669928288128232336e884e1955093fb068ee65c61d7ff1592ad0606a3328d6"
+  },
+  {
+    "addr": "0x1d771c",
+    "name": "CCanJiMaiFl::DealSetInfo",
+    "symbols": [
+      "_ZN11CCanJiMaiFl11DealSetInfoEPh"
+    ],
+    "dependencies": {
+      "_ZN4CCan7GotoWinEi": {
+        "addr": "0xc48d0",
+        "name": "CCan::GotoWin(int)",
+        "symbol": "_ZN4CCan7GotoWinEi",
+        "types": [
+          "void*",
+          "int"
+        ],
+        "return": "unsigned int",
+        "member": true,
+        "inferred_kuna_return": "unsigned int"
+      }
+    },
+    "types": [
+      "void*",
+      "unsigned char*"
+    ],
+    "return": "void",
+    "source": "abi/settings_decoders.cpp",
+    "output": "evidence/typed-settings-decoders/1d771c.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-settings-decoders/batch.assertions",
+    "assertions_sha256": "4dc5fe48003615827c967a4de6cb3eb9d00c8f6f79db8829d456a7b45da7767e",
+    "output_sha256": "7864345a4490efc23e81c418fdafe5d02e698ac0dcb98c3d00535c2ec9286ae8",
+    "json_output": "evidence/typed-settings-decoders/batch.json",
+    "json_sha256": "0669928288128232336e884e1955093fb068ee65c61d7ff1592ad0606a3328d6"
+  },
+  {
+    "addr": "0x1d85d4",
+    "name": "CCanJaguar2Lz::DealSetInfo",
+    "symbols": [
+      "_ZN13CCanJaguar2Lz11DealSetInfoEPh"
+    ],
+    "dependencies": {},
+    "types": [
+      "void*",
+      "unsigned char*"
+    ],
+    "return": "void",
+    "source": "abi/settings_decoders.cpp",
+    "output": "evidence/typed-settings-decoders/1d85d4.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-settings-decoders/batch.assertions",
+    "assertions_sha256": "4dc5fe48003615827c967a4de6cb3eb9d00c8f6f79db8829d456a7b45da7767e",
+    "output_sha256": "bfb243ac8f9aa2bcad7998c39d9c932a61750d5eaa6df06e2448dae5c372afba",
+    "json_output": "evidence/typed-settings-decoders/batch.json",
+    "json_sha256": "0669928288128232336e884e1955093fb068ee65c61d7ff1592ad0606a3328d6"
+  },
+  {
+    "addr": "0x1da1d2",
+    "name": "CCan_SGMW_Fl::DealSetInfo",
+    "symbols": [
+      "_ZN12CCan_SGMW_Fl11DealSetInfoEPh"
+    ],
+    "dependencies": {
+      "_ZN4CCan7GotoWinEi": {
+        "addr": "0xc48d0",
+        "name": "CCan::GotoWin(int)",
+        "symbol": "_ZN4CCan7GotoWinEi",
+        "types": [
+          "void*",
+          "int"
+        ],
+        "return": "unsigned int",
+        "member": true,
+        "inferred_kuna_return": "unsigned int"
+      }
+    },
+    "types": [
+      "void*",
+      "unsigned char*"
+    ],
+    "return": "void",
+    "source": "abi/settings_decoders.cpp",
+    "output": "evidence/typed-settings-decoders/1da1d2.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-settings-decoders/batch.assertions",
+    "assertions_sha256": "4dc5fe48003615827c967a4de6cb3eb9d00c8f6f79db8829d456a7b45da7767e",
+    "output_sha256": "a62f6d95734198e2bef3d0e97bf98a428be59e3bd12264654cc201121b3cfa83",
+    "json_output": "evidence/typed-settings-decoders/batch.json",
+    "json_sha256": "0669928288128232336e884e1955093fb068ee65c61d7ff1592ad0606a3328d6"
+  },
+  {
+    "addr": "0x1e3320",
+    "name": "CCanMaserati13_19Lz::DealSetInfo",
+    "symbols": [
+      "_ZN19CCanMaserati13_19Lz11DealSetInfoEPh"
+    ],
+    "dependencies": {},
+    "types": [
+      "void*",
+      "unsigned char*"
+    ],
+    "return": "void",
+    "source": "abi/settings_decoders.cpp",
+    "output": "evidence/typed-settings-decoders/1e3320.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-settings-decoders/batch.assertions",
+    "assertions_sha256": "4dc5fe48003615827c967a4de6cb3eb9d00c8f6f79db8829d456a7b45da7767e",
+    "output_sha256": "3eb44bdcd86bedb8ac465c825b5f1abd5047c91fcba9cf9556253019d80ffcab",
+    "json_output": "evidence/typed-settings-decoders/batch.json",
+    "json_sha256": "0669928288128232336e884e1955093fb068ee65c61d7ff1592ad0606a3328d6"
+  },
+  {
+    "addr": "0x1e4174",
+    "name": "CCanMaserati04_12Lz::DealSetInfo",
+    "symbols": [
+      "_ZN19CCanMaserati04_12Lz11DealSetInfoEPh"
+    ],
+    "dependencies": {
+      "_ZN19CCanMaserati04_12Lz5QueryEh": {
+        "addr": "0x1e4118",
+        "name": "CCanMaserati04_12Lz::Query(unsigned char)",
+        "symbol": "_ZN19CCanMaserati04_12Lz5QueryEh",
+        "types": [
+          "void*",
+          "unsigned char"
+        ],
+        "return": "void",
+        "member": true,
+        "inferred_kuna_return": "void"
+      }
+    },
+    "types": [
+      "void*",
+      "unsigned char*"
+    ],
+    "return": "void",
+    "source": "abi/settings_decoders.cpp",
+    "output": "evidence/typed-settings-decoders/1e4174.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-settings-decoders/batch.assertions",
+    "assertions_sha256": "4dc5fe48003615827c967a4de6cb3eb9d00c8f6f79db8829d456a7b45da7767e",
+    "output_sha256": "f93abc38b71eee832889bd9d5f264f06cd7e52d20c464ad92da81cc56bb470f3",
+    "json_output": "evidence/typed-settings-decoders/batch.json",
+    "json_sha256": "0669928288128232336e884e1955093fb068ee65c61d7ff1592ad0606a3328d6"
+  },
+  {
+    "addr": "0x1ed9de",
+    "name": "CCan_BaicQd_Fl::DealSetInfo",
+    "symbols": [
+      "_ZN14CCan_BaicQd_Fl11DealSetInfoEPh"
+    ],
+    "dependencies": {},
+    "types": [
+      "void*",
+      "unsigned char*"
+    ],
+    "return": "void",
+    "source": "abi/settings_decoders.cpp",
+    "output": "evidence/typed-settings-decoders/1ed9de.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-settings-decoders/batch.assertions",
+    "assertions_sha256": "4dc5fe48003615827c967a4de6cb3eb9d00c8f6f79db8829d456a7b45da7767e",
+    "output_sha256": "04cf655b61fcf9aaffbdcf49ec9cf83ac7e17c93a6ae6f0eed8ac7985c5481cf",
+    "json_output": "evidence/typed-settings-decoders/batch.json",
+    "json_sha256": "0669928288128232336e884e1955093fb068ee65c61d7ff1592ad0606a3328d6"
+  },
+  {
+    "addr": "0x1ef0a4",
+    "name": "CCan_WanXiang_Fl::DealSetInfo",
+    "symbols": [
+      "_ZN16CCan_WanXiang_Fl11DealSetInfoEPh"
+    ],
+    "dependencies": {
+      "_ZN4CCan7GotoWinEi": {
+        "addr": "0xc48d0",
+        "name": "CCan::GotoWin(int)",
+        "symbol": "_ZN4CCan7GotoWinEi",
+        "types": [
+          "void*",
+          "int"
+        ],
+        "return": "unsigned int",
+        "member": true,
+        "inferred_kuna_return": "unsigned int"
+      }
+    },
+    "types": [
+      "void*",
+      "unsigned char*"
+    ],
+    "return": "void",
+    "source": "abi/settings_decoders.cpp",
+    "output": "evidence/typed-settings-decoders/1ef0a4.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-settings-decoders/batch.assertions",
+    "assertions_sha256": "4dc5fe48003615827c967a4de6cb3eb9d00c8f6f79db8829d456a7b45da7767e",
+    "output_sha256": "898f0e527b4ec597b700ef4bd21c3eeb5ba346bb313b9a98ef54c21578899473",
+    "json_output": "evidence/typed-settings-decoders/batch.json",
+    "json_sha256": "0669928288128232336e884e1955093fb068ee65c61d7ff1592ad0606a3328d6"
+  },
+  {
+    "addr": "0x1f0e6a",
+    "name": "CCanLandRover2Lz::DealSetInfo",
+    "symbols": [
+      "_ZN16CCanLandRover2Lz11DealSetInfoEPh"
+    ],
+    "dependencies": {},
+    "types": [
+      "void*",
+      "unsigned char*"
+    ],
+    "return": "void",
+    "source": "abi/settings_decoders.cpp",
+    "output": "evidence/typed-settings-decoders/1f0e6a.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-settings-decoders/batch.assertions",
+    "assertions_sha256": "4dc5fe48003615827c967a4de6cb3eb9d00c8f6f79db8829d456a7b45da7767e",
+    "output_sha256": "703e68584759e9a2a27390aa7c36569f21b88bcc2ca6c1ce26012bd4c13b3acf",
+    "json_output": "evidence/typed-settings-decoders/batch.json",
+    "json_sha256": "0669928288128232336e884e1955093fb068ee65c61d7ff1592ad0606a3328d6"
+  },
+  {
+    "addr": "0x1f3d4e",
+    "name": "CCanMahinddaRzc::DealSetInfo",
+    "symbols": [
+      "_ZN15CCanMahinddaRzc11DealSetInfoEPh"
+    ],
+    "dependencies": {},
+    "types": [
+      "void*",
+      "unsigned char*"
+    ],
+    "return": "void",
+    "source": "abi/settings_decoders.cpp",
+    "output": "evidence/typed-settings-decoders/1f3d4e.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-settings-decoders/batch.assertions",
+    "assertions_sha256": "4dc5fe48003615827c967a4de6cb3eb9d00c8f6f79db8829d456a7b45da7767e",
+    "output_sha256": "7c1a9fcb09d673bfa7da70cef090c6d2d4e94b19b623b1306eb9c6668f14b9f7",
+    "json_output": "evidence/typed-settings-decoders/batch.json",
+    "json_sha256": "0669928288128232336e884e1955093fb068ee65c61d7ff1592ad0606a3328d6"
+  },
+  {
+    "addr": "0x1f4880",
+    "name": "CCan_NewGoNow_Fl::DealSetInfo",
+    "symbols": [
+      "_ZN16CCan_NewGoNow_Fl11DealSetInfoEPh"
+    ],
+    "dependencies": {
+      "_ZN4CCan7GotoWinEi": {
+        "addr": "0xc48d0",
+        "name": "CCan::GotoWin(int)",
+        "symbol": "_ZN4CCan7GotoWinEi",
+        "types": [
+          "void*",
+          "int"
+        ],
+        "return": "unsigned int",
+        "member": true,
+        "inferred_kuna_return": "unsigned int"
+      }
+    },
+    "types": [
+      "void*",
+      "unsigned char*"
+    ],
+    "return": "void",
+    "source": "abi/settings_decoders.cpp",
+    "output": "evidence/typed-settings-decoders/1f4880.c",
+    "returncode": 0,
+    "error": null,
+    "assertions": "evidence/typed-settings-decoders/batch.assertions",
+    "assertions_sha256": "4dc5fe48003615827c967a4de6cb3eb9d00c8f6f79db8829d456a7b45da7767e",
+    "output_sha256": "310d2d181ab35e3491b04ed6402f1f8685122e659fcc52d29b4dd6a322f4fb5c",
+    "json_output": "evidence/typed-settings-decoders/batch.json",
+    "json_sha256": "0669928288128232336e884e1955093fb068ee65c61d7ff1592ad0606a3328d6"
+  }
+]

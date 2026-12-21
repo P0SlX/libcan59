@@ -1,0 +1,26 @@
+{
+  "functions": 413,
+  "trials_per_function": 8192,
+  "targeted_trials": 326,
+  "null_frame_trials": 2,
+  "comparisons": 3383624,
+  "recording_dependencies": 3695,
+  "reference_call_sites": 3782,
+  "returncode": 0,
+  "stdout": "PASS: complete command dispatchers, return registers, full objects, payloads and ordered decoder arguments match original ARM\n",
+  "stderr": "",
+  "scope": "Whole command routers with all 256 command bytes at both frame offsets 1 and 2 across eight subtype/factory/length/state patterns and two payload matrices (varying bytes and structured boundary values), plus null frames where explicitly guarded, 70 Geely key-table boundary cases, and 256 signed-word/clamp boundary cases for the four inline steering-angle decoders. Compare R0, full allocated object plus canaries, input buffer, decoder identity, ordered typed arguments, pointer offsets and the first 16 forwarded bytes. Also compare UI callbacks, virtual slot 0x54, log arguments, and the four-byte anonymous FAW AC cache. Decoder dependencies are recording doubles that can mutate the object and input. Instrument only original call sites, preserving adjacent tiny functions.",
+  "source_sha256": {
+    "../libcan59.so": "2b2b7f57833299ce909706a4e23549bcfe0f1d106ef3204243a0fc4098e45a84",
+    "../reverse-engineering/recovered/index.json": "7852b78f9e76af7d9d7b2dcdf6b82eb92a8d782e9da8106342f30c7caeda02ac",
+    "../reverse-engineering/scripts/inventory.py": "3e0d6f0f5af8b921d15ee902aed0e13ceb7c4ff3965ee3f6407729552b6c0240",
+    "abi/message_dispatchers.cpp": "9341fc3c51242cf61b869fe54559e45d01177f006b223d2c4d553b3365e81228",
+    "include/can59/abi/MessageDispatchers.hpp": "a669f8ba0507fc14ef03e6cb1a3ec2858c4b01b8d25517f1e96288198e48c762",
+    "reports/message-dispatcher-dependencies.json": "cb0dadd0af22bd9cc3dc002bc4bad65cbc6e44fea75cebf07817a9838ea0b867",
+    "reports/message-dispatchers.json": "68eff03aac980ce129b645284e9b6a0e5d89a190a28b12a506cbdce4ee2a11f7",
+    "tests/support/legacy_symbols.hpp": "122fbb4a0acb8908e20ddf59b02134c6052b84bb9962091f1faf5e5e34926f76",
+    "tools/test_message_dispatchers_arm.py": "cb9352526b0058dff7b215fbbe63deefd2626bec3f607f2eb819f67d7b5a1170",
+    "tools/test_provenance.py": "a3f50e9681685ddcbec00b70afe27d0838b5a59346caf37f287c621e5e9a9ebb",
+    "tools/toolchain.py": "ea525fa4ab4b06c3fc3c2c41c3f3ca70de20e403104288cc658a43c309c50120"
+  }
+}

@@ -1,0 +1,43 @@
+{
+  "status": "pass",
+  "verified_at_utc": "2026-10-04T14:24:48.807723+00:00",
+  "checks": [
+    {
+      "command": "python3 tools/test_validate_unit.py",
+      "passed_tests": 16,
+      "returncode": 0
+    },
+    {
+      "command": "python3 tools/test_provenance_unit.py",
+      "passed_tests": 14,
+      "returncode": 0
+    },
+    {
+      "command": "ruff check tools/validate.py tools/test_validate_unit.py tools/test_provenance.py tools/test_provenance_unit.py",
+      "returncode": 0
+    },
+    {
+      "check": "Report filename selection for full, sharded, reduced, offset and debug domains",
+      "passed_cases": 16,
+      "returncode": 0
+    },
+    {
+      "check": "Source status default/strict behavior on complete/incomplete summaries",
+      "passed_cases": 4,
+      "returncode": 0
+    }
+  ],
+  "source_sha256": {
+    "tools/validate.py": "958620a9e26a4aab944964fc1a47c8e5afd87b4f55aec85c5c168f2a38468fec",
+    "tools/test_validate_unit.py": "5e7441208706001bb4209de70c3320875837a16e9b5538dadf0da3a61fda25f3",
+    "tools/test_provenance.py": "a3f50e9681685ddcbec00b70afe27d0838b5a59346caf37f287c621e5e9a9ebb",
+    "tools/test_provenance_unit.py": "061404e0742546e8945d418854eb9b72c7feca0d83639ee0780e2ecee44b2dc7",
+    "tools/source_status.py": "8f4850bddab5e82e823d8134b97e00605762b93a5e07ac23d0e62b4f9eea3c45",
+    "tools/test_singleton_profiles_chunk_t_arm.py": "4e0a98cc4fc7dd2a08741fc2b3837d424e253d3f2bc66e24d5d60c7f6a4d180d",
+    "tools/test_singleton_profiles_chunk_v_arm.py": "f99468ce128657ee3adbee3f82f5ded4e0e4d27fe2acbf4b6d17a71b121cd1e7"
+  },
+  "regressions": [
+    "Cached report parse errors cause a fresh check, not an aborted run.",
+    "The validation run fails when source coverage is incomplete."
+  ]
+}

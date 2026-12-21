@@ -1,0 +1,1173 @@
+{
+  "ok": true,
+  "classes": [
+    {
+      "class": "CCan",
+      "zero_offset_to_top_and_rtti": true,
+      "vtable_slots": [
+        {
+          "slot": 0,
+          "rebuilt_symbol": "_ZN4CCanD1Ev",
+          "original_symbols": [
+            "_ZN4CCanD1Ev",
+            "_ZN4CCanD2Ev"
+          ],
+          "match": true
+        },
+        {
+          "slot": 1,
+          "rebuilt_symbol": "_ZN4CCanD0Ev",
+          "original_symbols": [
+            "_ZN4CCanD0Ev"
+          ],
+          "match": true
+        },
+        {
+          "slot": 2,
+          "rebuilt_symbol": "_ZN4CCan11SetCallBackEPFimEi",
+          "original_symbols": [
+            "_ZN4CCan11SetCallBackEPFimEi"
+          ],
+          "match": true
+        },
+        {
+          "slot": 3,
+          "rebuilt_symbol": "_ZN4CCan10QuerySpeedEv",
+          "original_symbols": [
+            "_ZN4CCan10QuerySpeedEv"
+          ],
+          "match": true
+        },
+        {
+          "slot": 4,
+          "rebuilt_symbol": "_ZN4CCan13SetCanSubTypeEj",
+          "original_symbols": [
+            "_ZN4CCan13SetCanSubTypeEj"
+          ],
+          "match": true
+        },
+        {
+          "slot": 5,
+          "rebuilt_symbol": "_ZN4CCan15PreHandleCanCmdEv",
+          "original_symbols": [
+            "_ZN4CCan15PreHandleCanCmdEv"
+          ],
+          "match": true
+        },
+        {
+          "slot": 6,
+          "rebuilt_symbol": "_ZN4CCan7ConnectEv",
+          "original_symbols": [
+            "_ZN4CCan7ConnectEv"
+          ],
+          "match": true
+        },
+        {
+          "slot": 7,
+          "rebuilt_symbol": "__cxa_pure_virtual",
+          "original_symbols": [
+            "__cxa_pure_virtual"
+          ],
+          "match": true
+        },
+        {
+          "slot": 8,
+          "rebuilt_symbol": "__cxa_pure_virtual",
+          "original_symbols": [
+            "__cxa_pure_virtual"
+          ],
+          "match": true
+        },
+        {
+          "slot": 9,
+          "rebuilt_symbol": "__cxa_pure_virtual",
+          "original_symbols": [
+            "__cxa_pure_virtual"
+          ],
+          "match": true
+        },
+        {
+          "slot": 10,
+          "rebuilt_symbol": "_ZN4CCan7MakeCmdEjPhjS0_Pj",
+          "original_symbols": [
+            "_ZN4CCan7MakeCmdEjPhjS0_Pj"
+          ],
+          "match": true
+        },
+        {
+          "slot": 11,
+          "rebuilt_symbol": "_ZN4CCan11SendCanDataEjPhj",
+          "original_symbols": [
+            "_ZN4CCan11SendCanDataEjPhj"
+          ],
+          "match": true
+        },
+        {
+          "slot": 12,
+          "rebuilt_symbol": "_ZN4CCan8SendCmd1Ejh",
+          "original_symbols": [
+            "_ZN4CCan8SendCmd1Ejh"
+          ],
+          "match": true
+        },
+        {
+          "slot": 13,
+          "rebuilt_symbol": "_ZN4CCan8SendCmd2Ejhh",
+          "original_symbols": [
+            "_ZN4CCan8SendCmd2Ejhh"
+          ],
+          "match": true
+        },
+        {
+          "slot": 14,
+          "rebuilt_symbol": "_ZN4CCan8SendCmd3Ejhhh",
+          "original_symbols": [
+            "_ZN4CCan8SendCmd3Ejhhh"
+          ],
+          "match": true
+        },
+        {
+          "slot": 15,
+          "rebuilt_symbol": "_ZN4CCan8SendCmd4Ejhhhh",
+          "original_symbols": [
+            "_ZN4CCan8SendCmd4Ejhhhh"
+          ],
+          "match": true
+        },
+        {
+          "slot": 16,
+          "rebuilt_symbol": "_ZN4CCan8SendCmd5Ejhhhhh",
+          "original_symbols": [
+            "_ZN4CCan8SendCmd5Ejhhhhh"
+          ],
+          "match": true
+        },
+        {
+          "slot": 17,
+          "rebuilt_symbol": "__cxa_pure_virtual",
+          "original_symbols": [
+            "__cxa_pure_virtual"
+          ],
+          "match": true
+        },
+        {
+          "slot": 18,
+          "rebuilt_symbol": "_ZN4CCan8CheckCmdEPh",
+          "original_symbols": [
+            "_ZN4CCan8CheckCmdEPh"
+          ],
+          "match": true
+        },
+        {
+          "slot": 19,
+          "rebuilt_symbol": "_ZN4CCan17SetLongTouchTimesEv",
+          "original_symbols": [
+            "_ZN4CCan17SetLongTouchTimesEv"
+          ],
+          "match": true
+        },
+        {
+          "slot": 20,
+          "rebuilt_symbol": "_ZN4CCan11_dealPWRKeyEih",
+          "original_symbols": [
+            "_ZN4CCan11_dealPWRKeyEih"
+          ],
+          "match": true
+        }
+      ],
+      "matched_method_exports": 64,
+      "pending_method_exports": []
+    },
+    {
+      "class": "CCanBMWX1",
+      "zero_offset_to_top_and_rtti": true,
+      "vtable_slots": [
+        {
+          "slot": 0,
+          "rebuilt_symbol": "_ZN9CCanBMWX1D1Ev",
+          "original_symbols": [
+            "_ZN9CCanBMWX1D1Ev",
+            "_ZN9CCanBMWX1D2Ev"
+          ],
+          "match": true
+        },
+        {
+          "slot": 1,
+          "rebuilt_symbol": "_ZN9CCanBMWX1D0Ev",
+          "original_symbols": [
+            "_ZN9CCanBMWX1D0Ev"
+          ],
+          "match": true
+        },
+        {
+          "slot": 2,
+          "rebuilt_symbol": "_ZN4CCan11SetCallBackEPFimEi",
+          "original_symbols": [
+            "_ZN4CCan11SetCallBackEPFimEi"
+          ],
+          "match": true
+        },
+        {
+          "slot": 3,
+          "rebuilt_symbol": "_ZN4CCan10QuerySpeedEv",
+          "original_symbols": [
+            "_ZN4CCan10QuerySpeedEv"
+          ],
+          "match": true
+        },
+        {
+          "slot": 4,
+          "rebuilt_symbol": "_ZN4CCan13SetCanSubTypeEj",
+          "original_symbols": [
+            "_ZN4CCan13SetCanSubTypeEj"
+          ],
+          "match": true
+        },
+        {
+          "slot": 5,
+          "rebuilt_symbol": "_ZN4CCan15PreHandleCanCmdEv",
+          "original_symbols": [
+            "_ZN4CCan15PreHandleCanCmdEv"
+          ],
+          "match": true
+        },
+        {
+          "slot": 6,
+          "rebuilt_symbol": "_ZN4CCan7ConnectEv",
+          "original_symbols": [
+            "_ZN4CCan7ConnectEv"
+          ],
+          "match": true
+        },
+        {
+          "slot": 7,
+          "rebuilt_symbol": "_ZN9CCanBMWX15StartEv",
+          "original_symbols": [
+            "_ZN9CCanBMWX15StartEv"
+          ],
+          "match": true
+        },
+        {
+          "slot": 8,
+          "rebuilt_symbol": "_ZN9CCanBMWX14StopEv",
+          "original_symbols": [
+            "_ZN9CCanBMWX14StopEv"
+          ],
+          "match": true
+        },
+        {
+          "slot": 9,
+          "rebuilt_symbol": "_ZN9CCanBMWX112HandleCanCmdEPh",
+          "original_symbols": [
+            "_ZN9CCanBMWX112HandleCanCmdEPh"
+          ],
+          "match": true
+        },
+        {
+          "slot": 10,
+          "rebuilt_symbol": "_ZN4CCan7MakeCmdEjPhjS0_Pj",
+          "original_symbols": [
+            "_ZN4CCan7MakeCmdEjPhjS0_Pj"
+          ],
+          "match": true
+        },
+        {
+          "slot": 11,
+          "rebuilt_symbol": "_ZN4CCan11SendCanDataEjPhj",
+          "original_symbols": [
+            "_ZN4CCan11SendCanDataEjPhj"
+          ],
+          "match": true
+        },
+        {
+          "slot": 12,
+          "rebuilt_symbol": "_ZN4CCan8SendCmd1Ejh",
+          "original_symbols": [
+            "_ZN4CCan8SendCmd1Ejh"
+          ],
+          "match": true
+        },
+        {
+          "slot": 13,
+          "rebuilt_symbol": "_ZN4CCan8SendCmd2Ejhh",
+          "original_symbols": [
+            "_ZN4CCan8SendCmd2Ejhh"
+          ],
+          "match": true
+        },
+        {
+          "slot": 14,
+          "rebuilt_symbol": "_ZN4CCan8SendCmd3Ejhhh",
+          "original_symbols": [
+            "_ZN4CCan8SendCmd3Ejhhh"
+          ],
+          "match": true
+        },
+        {
+          "slot": 15,
+          "rebuilt_symbol": "_ZN4CCan8SendCmd4Ejhhhh",
+          "original_symbols": [
+            "_ZN4CCan8SendCmd4Ejhhhh"
+          ],
+          "match": true
+        },
+        {
+          "slot": 16,
+          "rebuilt_symbol": "_ZN4CCan8SendCmd5Ejhhhhh",
+          "original_symbols": [
+            "_ZN4CCan8SendCmd5Ejhhhhh"
+          ],
+          "match": true
+        },
+        {
+          "slot": 17,
+          "rebuilt_symbol": "_ZN9CCanBMWX114SendSourceInfoEv",
+          "original_symbols": [
+            "_ZN9CCanBMWX114SendSourceInfoEv"
+          ],
+          "match": true
+        },
+        {
+          "slot": 18,
+          "rebuilt_symbol": "_ZN4CCan8CheckCmdEPh",
+          "original_symbols": [
+            "_ZN4CCan8CheckCmdEPh"
+          ],
+          "match": true
+        },
+        {
+          "slot": 19,
+          "rebuilt_symbol": "_ZN4CCan17SetLongTouchTimesEv",
+          "original_symbols": [
+            "_ZN4CCan17SetLongTouchTimesEv"
+          ],
+          "match": true
+        },
+        {
+          "slot": 20,
+          "rebuilt_symbol": "_ZN4CCan11_dealPWRKeyEih",
+          "original_symbols": [
+            "_ZN4CCan11_dealPWRKeyEih"
+          ],
+          "match": true
+        }
+      ],
+      "matched_method_exports": 20,
+      "pending_method_exports": []
+    },
+    {
+      "class": "CCanEQ",
+      "zero_offset_to_top_and_rtti": true,
+      "vtable_slots": [
+        {
+          "slot": 0,
+          "rebuilt_symbol": "_ZN6CCanEQ5EQIncEh",
+          "original_symbols": [
+            "_ZN6CCanEQ5EQIncEh"
+          ],
+          "match": true
+        },
+        {
+          "slot": 1,
+          "rebuilt_symbol": "_ZN6CCanEQ5EQDecEh",
+          "original_symbols": [
+            "_ZN6CCanEQ5EQDecEh"
+          ],
+          "match": true
+        },
+        {
+          "slot": 2,
+          "rebuilt_symbol": "__cxa_pure_virtual",
+          "original_symbols": [
+            "__cxa_pure_virtual"
+          ],
+          "match": true
+        },
+        {
+          "slot": 3,
+          "rebuilt_symbol": "_ZN6CCanEQ7MakeCmdEjPhjS0_Pj",
+          "original_symbols": [
+            "_ZN6CCanEQ7MakeCmdEjPhjS0_Pj"
+          ],
+          "match": true
+        },
+        {
+          "slot": 4,
+          "rebuilt_symbol": "__cxa_pure_virtual",
+          "original_symbols": [
+            "__cxa_pure_virtual"
+          ],
+          "match": true
+        }
+      ],
+      "matched_method_exports": 12,
+      "pending_method_exports": []
+    },
+    {
+      "class": "CCanHanler",
+      "vtable_slots": [],
+      "matched_method_exports": 14,
+      "pending_method_exports": []
+    }
+  ],
+  "reconstructed_methods": [
+    {
+      "addr": "0xccec0",
+      "symbol": "CanMain",
+      "name": "CanMain",
+      "source": "abi/main_loop.cpp"
+    },
+    {
+      "addr": "0xc44f4",
+      "symbol": "_ZN4CCanD2Ev",
+      "name": "CCan::~CCan()",
+      "source": "abi/native_can.cpp"
+    },
+    {
+      "addr": "0xc4504",
+      "symbol": "_ZN4CCan7ConnectEv",
+      "name": "CCan::Connect()",
+      "source": "abi/native_can.cpp"
+    },
+    {
+      "addr": "0xc451a",
+      "symbol": "_ZN4CCan13SetCanSubTypeEj",
+      "name": "CCan::SetCanSubType(unsigned int)",
+      "source": "abi/native_can.cpp"
+    },
+    {
+      "addr": "0xc452a",
+      "symbol": "_ZN4CCan11SetCallBackEPFimEi",
+      "name": "CCan::SetCallBack(int (*)(unsigned long), int)",
+      "source": "abi/native_can.cpp"
+    },
+    {
+      "addr": "0xc4590",
+      "symbol": "_ZN4CCan10QuerySpeedEv",
+      "name": "CCan::QuerySpeed()",
+      "source": "abi/native_can.cpp"
+    },
+    {
+      "addr": "0xc4592",
+      "symbol": "_ZN4CCan8SendCmd1Ejh",
+      "name": "CCan::SendCmd1(unsigned int, unsigned char)",
+      "source": "abi/native_can.cpp"
+    },
+    {
+      "addr": "0xc45a6",
+      "symbol": "_ZN4CCan8SendCmd2Ejhh",
+      "name": "CCan::SendCmd2(unsigned int, unsigned char, unsigned char)",
+      "source": "abi/native_can.cpp"
+    },
+    {
+      "addr": "0xc45bc",
+      "symbol": "_ZN4CCan8SendCmd3Ejhhh",
+      "name": "CCan::SendCmd3(unsigned int, unsigned char, unsigned char, unsigned char)",
+      "source": "abi/native_can.cpp"
+    },
+    {
+      "addr": "0xc45da",
+      "symbol": "_ZN4CCan8SendCmd4Ejhhhh",
+      "name": "CCan::SendCmd4(unsigned int, unsigned char, unsigned char, unsigned char, unsigned char)",
+      "source": "abi/native_can.cpp"
+    },
+    {
+      "addr": "0xc4600",
+      "symbol": "_ZN4CCan8SendCmd5Ejhhhhh",
+      "name": "CCan::SendCmd5(unsigned int, unsigned char, unsigned char, unsigned char, unsigned char, unsigned char)",
+      "source": "abi/native_can.cpp"
+    },
+    {
+      "addr": "0xc464c",
+      "symbol": "_ZN4CCan17SetLongTouchTimesEv",
+      "name": "CCan::SetLongTouchTimes()",
+      "source": "abi/native_can.cpp"
+    },
+    {
+      "addr": "0xc4656",
+      "symbol": "_ZN4CCanD0Ev",
+      "name": "CCan::~CCan()",
+      "source": "abi/native_can.cpp"
+    },
+    {
+      "addr": "0xc44f4",
+      "symbol": "_ZN4CCanD1Ev",
+      "name": "CCan::~CCan()",
+      "source": "abi/native_can.cpp"
+    },
+    {
+      "addr": "0xc4668",
+      "symbol": "_ZN4CCan8CheckCmdEPh",
+      "name": "CCan::CheckCmd(unsigned char*)",
+      "source": "abi/native_can.cpp"
+    },
+    {
+      "addr": "0xc46d8",
+      "symbol": "_ZN6CCanEQ5EQIncEh",
+      "name": "CCanEQ::EQInc(unsigned char)",
+      "source": "abi/equalizer.cpp"
+    },
+    {
+      "addr": "0xc470a",
+      "symbol": "_ZN6CCanEQ5EQDecEh",
+      "name": "CCanEQ::EQDec(unsigned char)",
+      "source": "abi/equalizer.cpp"
+    },
+    {
+      "addr": "0xc4734",
+      "symbol": "_ZN6CCanEQ7MakeCmdEjPhjS0_Pj",
+      "name": "CCanEQ::MakeCmd(unsigned int, unsigned char*, unsigned int, unsigned char*, unsigned int*)",
+      "source": "abi/equalizer.cpp"
+    },
+    {
+      "addr": "0xc47c0",
+      "symbol": "_ZN4CCan7MakeCmdEjPhjS0_Pj",
+      "name": "CCan::MakeCmd(unsigned int, unsigned char*, unsigned int, unsigned char*, unsigned int*)",
+      "source": "abi/native_can.cpp"
+    },
+    {
+      "addr": "0xc4866",
+      "symbol": "_ZN4CCan10DisconnectEv",
+      "name": "CCan::Disconnect()",
+      "source": "abi/native_can.cpp"
+    },
+    {
+      "addr": "0xc487e",
+      "symbol": "_ZN4CCan10GetCanTypeEv",
+      "name": "CCan::GetCanType()",
+      "source": "abi/native_can.cpp"
+    },
+    {
+      "addr": "0xc4884",
+      "symbol": "_ZN4CCan14GetOutTempInfoER10CAN_OutTmp",
+      "name": "CCan::GetOutTempInfo(CAN_OutTmp&)",
+      "source": "abi/native_can.cpp"
+    },
+    {
+      "addr": "0xc489c",
+      "symbol": "_ZN4CCan13UpdateOutTempEv",
+      "name": "CCan::UpdateOutTemp()",
+      "source": "abi/native_can.cpp"
+    },
+    {
+      "addr": "0xc48a0",
+      "symbol": "_ZN4CCan10IsRadioWinEv",
+      "name": "CCan::IsRadioWin()",
+      "source": "abi/native_can_iap.cpp"
+    },
+    {
+      "addr": "0xc48b2",
+      "symbol": "_ZN4CCan10IsDevExistEi",
+      "name": "CCan::IsDevExist(int)",
+      "source": "abi/native_can_iap.cpp"
+    },
+    {
+      "addr": "0xc48c4",
+      "symbol": "_ZN4CCan10SetCanTypeEj",
+      "name": "CCan::SetCanType(unsigned int)",
+      "source": "abi/native_can.cpp"
+    },
+    {
+      "addr": "0xc48ca",
+      "symbol": "_ZNK4CCan13GetCanSubTypeEv",
+      "name": "CCan::GetCanSubType() const",
+      "source": "abi/native_can.cpp"
+    },
+    {
+      "addr": "0xc48d0",
+      "symbol": "_ZN4CCan7GotoWinEi",
+      "name": "CCan::GotoWin(int)",
+      "source": "abi/native_can.cpp"
+    },
+    {
+      "addr": "0xc48e4",
+      "symbol": "_ZN4CCan11HandleRadarEi",
+      "name": "CCan::HandleRadar(int)",
+      "source": "abi/native_can.cpp"
+    },
+    {
+      "addr": "0xc8034",
+      "symbol": "_Z12GetTickCountv",
+      "name": "GetTickCount()",
+      "source": "abi/runtime.cpp"
+    },
+    {
+      "addr": "0xc4b2a",
+      "symbol": "_ZN4CCan8SimuDataEPvj",
+      "name": "CCan::SimuData(void*, unsigned int)",
+      "source": "abi/native_can_iap.cpp"
+    },
+    {
+      "addr": "0xc81c4",
+      "symbol": "_Z13Can_GetMsgNumv",
+      "name": "Can_GetMsgNum()",
+      "source": "abi/runtime.cpp"
+    },
+    {
+      "addr": "0xc81e4",
+      "symbol": "_Z16Can_GetMaxMsgNumv",
+      "name": "Can_GetMaxMsgNum()",
+      "source": "abi/runtime.cpp"
+    },
+    {
+      "addr": "0xc8208",
+      "symbol": "_Z10Can_GetMsgi",
+      "name": "Can_GetMsg(int)",
+      "source": "abi/runtime.cpp"
+    },
+    {
+      "addr": "0xc81e8",
+      "symbol": "_Z16Can_MsgNumAddOnev",
+      "name": "Can_MsgNumAddOne()",
+      "source": "abi/runtime.cpp"
+    },
+    {
+      "addr": "0xc4b66",
+      "symbol": "_ZN4CCan11CheckIapStaEv",
+      "name": "CCan::CheckIapSta()",
+      "source": "abi/native_can_iap.cpp"
+    },
+    {
+      "addr": "0xc8860",
+      "symbol": "_Z14Can_GetIapInfoR10CanIapInfo",
+      "name": "Can_GetIapInfo(CanIapInfo&)",
+      "source": "abi/runtime.cpp"
+    },
+    {
+      "addr": "0xc4b8c",
+      "symbol": "_ZN4CCan10DealIapCmdEPh",
+      "name": "CCan::DealIapCmd(unsigned char*)",
+      "source": "abi/native_can_iap.cpp"
+    },
+    {
+      "addr": "0xc4e04",
+      "symbol": "_ZN4CCan10SwStudyCmdEii",
+      "name": "CCan::SwStudyCmd(int, int)",
+      "source": "abi/base_control.cpp"
+    },
+    {
+      "addr": "0xc4e98",
+      "symbol": "_ZN4CCan11SwStudyInitEv",
+      "name": "CCan::SwStudyInit()",
+      "source": "abi/base_control.cpp"
+    },
+    {
+      "addr": "0xc4f12",
+      "symbol": "_ZN4CCan11DealSwStudyEv",
+      "name": "CCan::DealSwStudy()",
+      "source": "abi/base_control.cpp"
+    },
+    {
+      "addr": "0xc4f2a",
+      "symbol": "_ZN4CCan8SendCmdNEjPhh",
+      "name": "CCan::SendCmdN(unsigned int, unsigned char*, unsigned char)",
+      "source": "abi/native_can.cpp"
+    },
+    {
+      "addr": "0xc4f34",
+      "symbol": "_ZN4CCan13SendPresetMsgEhhPhhh",
+      "name": "CCan::SendPresetMsg(unsigned char, unsigned char, unsigned char*, unsigned char, unsigned char)",
+      "source": "abi/native_can_iap.cpp"
+    },
+    {
+      "addr": "0xc828c",
+      "symbol": "_Z17Can_SendPresetMsghPhhh",
+      "name": "Can_SendPresetMsg(unsigned char, unsigned char*, unsigned char, unsigned char)",
+      "source": "abi/runtime.cpp"
+    },
+    {
+      "addr": "0xc4f9c",
+      "symbol": "_ZN4CCan9GetBtInfoEv",
+      "name": "CCan::GetBtInfo()",
+      "source": "abi/base_control.cpp"
+    },
+    {
+      "addr": "0xc4faa",
+      "symbol": "_ZN4CCan14GetMediaStatusEv",
+      "name": "CCan::GetMediaStatus()",
+      "source": "abi/base_control.cpp"
+    },
+    {
+      "addr": "0xc4fb4",
+      "symbol": "_ZN4CCan12GetRadioInfoEv",
+      "name": "CCan::GetRadioInfo()",
+      "source": "abi/base_control.cpp"
+    },
+    {
+      "addr": "0xc4fbe",
+      "symbol": "_ZN4CCan12GetMediaInfoEv",
+      "name": "CCan::GetMediaInfo()",
+      "source": "abi/base_control.cpp"
+    },
+    {
+      "addr": "0xc4fcc",
+      "symbol": "_ZN4CCan17GetLongTouchTimesEv",
+      "name": "CCan::GetLongTouchTimes()",
+      "source": "abi/native_can.cpp"
+    },
+    {
+      "addr": "0xc4fd2",
+      "symbol": "_ZN4CCan9HandleKeyEhh",
+      "name": "CCan::HandleKey(unsigned char, unsigned char)",
+      "source": "abi/base_control.cpp"
+    },
+    {
+      "addr": "0xc4fdc",
+      "symbol": "_ZN4CCan10DealFakeOnEv",
+      "name": "CCan::DealFakeOn()",
+      "source": "abi/base_control.cpp"
+    },
+    {
+      "addr": "0xc4fe0",
+      "symbol": "_ZN4CCan13SetSubTypeMaxEj",
+      "name": "CCan::SetSubTypeMax(unsigned int)",
+      "source": "abi/native_can.cpp"
+    },
+    {
+      "addr": "0xc500c",
+      "symbol": "_ZN4CCan15HandleKeyDirectEi",
+      "name": "CCan::HandleKeyDirect(int)",
+      "source": "abi/native_can.cpp"
+    },
+    {
+      "addr": "0xc5020",
+      "symbol": "_ZN4CCan11_dealPWRKeyEih",
+      "name": "CCan::_dealPWRKey(int, unsigned char)",
+      "source": "abi/native_can.cpp"
+    },
+    {
+      "addr": "0xc50a4",
+      "symbol": "_ZN4CCan10SwStudyingEii",
+      "name": "CCan::SwStudying(int, int)",
+      "source": "abi/base_control.cpp"
+    },
+    {
+      "addr": "0xc5260",
+      "symbol": "_ZN4CCan17DealLongPressKeySEiiiii",
+      "name": "CCan::DealLongPressKeyS(int, int, int, int, int)",
+      "source": "abi/base_control.cpp"
+    },
+    {
+      "addr": "0xc52be",
+      "symbol": "_ZN4CCan16DealLongPressKeyEiiiii",
+      "name": "CCan::DealLongPressKey(int, int, int, int, int)",
+      "source": "abi/base_control.cpp"
+    },
+    {
+      "addr": "0xc531c",
+      "symbol": "_ZN4CCan10DealVolKeyEiiii",
+      "name": "CCan::DealVolKey(int, int, int, int)",
+      "source": "abi/base_control.cpp"
+    },
+    {
+      "addr": "0xc5384",
+      "symbol": "_ZN4CCan11CurrenPowerEv",
+      "name": "CCan::CurrenPower()",
+      "source": "abi/base_control.cpp"
+    },
+    {
+      "addr": "0xc538a",
+      "symbol": "_ZN4CCan10AccOffModeEv",
+      "name": "CCan::AccOffMode()",
+      "source": "abi/base_control.cpp"
+    },
+    {
+      "addr": "0xc539c",
+      "symbol": "_ZN4CCan7CanFuncEi",
+      "name": "CCan::CanFunc(int)",
+      "source": "abi/base_control.cpp"
+    },
+    {
+      "addr": "0xc5534",
+      "symbol": "_ZN4CCan13SetUpdateTypeEi",
+      "name": "CCan::SetUpdateType(int)",
+      "source": "abi/native_can.cpp"
+    },
+    {
+      "addr": "0xc553a",
+      "symbol": "_ZN4CCan10HandleDoorEv",
+      "name": "CCan::HandleDoor()",
+      "source": "abi/native_can.cpp"
+    },
+    {
+      "addr": "0xc5550",
+      "symbol": "_ZN4CCan8HandleACEv",
+      "name": "CCan::HandleAC()",
+      "source": "abi/native_can.cpp"
+    },
+    {
+      "addr": "0xc556a",
+      "symbol": "_ZN4CCan6GotoACEv",
+      "name": "CCan::GotoAC()",
+      "source": "abi/native_can.cpp"
+    },
+    {
+      "addr": "0xc5584",
+      "symbol": "_ZN4CCan13GetUpdateTypeEv",
+      "name": "CCan::GetUpdateType()",
+      "source": "abi/native_can.cpp"
+    },
+    {
+      "addr": "0xc558a",
+      "symbol": "_ZN4CCan8SetPrintEii",
+      "name": "CCan::SetPrint(int, int)",
+      "source": "abi/native_can.cpp"
+    },
+    {
+      "addr": "0xc5594",
+      "symbol": "_ZN4CCan8PrintDbgEiPhi",
+      "name": "CCan::PrintDbg(int, unsigned char*, int)",
+      "source": "abi/native_can.cpp"
+    },
+    {
+      "addr": "0xc56b4",
+      "symbol": "_ZN4CCan11SendCanDataEjPhj",
+      "name": "CCan::SendCanData(unsigned int, unsigned char*, unsigned int)",
+      "source": "abi/native_can.cpp"
+    },
+    {
+      "addr": "0xc821c",
+      "symbol": "_Z11Can_SendMsgPhi",
+      "name": "Can_SendMsg(unsigned char*, int)",
+      "source": "abi/runtime.cpp"
+    },
+    {
+      "addr": "0xc56ee",
+      "symbol": "_ZN4CCan15PreHandleCanCmdEv",
+      "name": "CCan::PreHandleCanCmd()",
+      "source": "abi/native_can.cpp"
+    },
+    {
+      "addr": "0xc81a8",
+      "symbol": "_Z18Can_IsMsgNumAvalidv",
+      "name": "Can_IsMsgNumAvalid()",
+      "source": "abi/runtime.cpp"
+    },
+    {
+      "addr": "0xc81d4",
+      "symbol": "_Z15Can_ResetMsgNumv",
+      "name": "Can_ResetMsgNum()",
+      "source": "abi/runtime.cpp"
+    },
+    {
+      "addr": "0xc5764",
+      "symbol": "_ZN4CCan17GetRadarUpdateStaEv",
+      "name": "CCan::GetRadarUpdateSta()",
+      "source": "abi/native_can.cpp"
+    },
+    {
+      "addr": "0xc576a",
+      "symbol": "_ZN4CCan19ResetRadarUpdateStaEv",
+      "name": "CCan::ResetRadarUpdateSta()",
+      "source": "abi/native_can.cpp"
+    },
+    {
+      "addr": "0xc5772",
+      "symbol": "_ZNK4CCan7GetStepEv",
+      "name": "CCan::GetStep() const",
+      "source": "abi/native_can.cpp"
+    },
+    {
+      "addr": "0xc5778",
+      "symbol": "_ZN10CCanHanlerC2Ev",
+      "name": "CCanHanler::CCanHanler()",
+      "source": "abi/handler.cpp"
+    },
+    {
+      "addr": "0xc578c",
+      "symbol": "_ZN10CCanHanler5StartEv",
+      "name": "CCanHanler::Start()",
+      "source": "abi/factory.cpp"
+    },
+    {
+      "addr": "0x143134",
+      "symbol": "_ZN9CCanBMWX1C1Ev",
+      "name": "CCanBMWX1::CCanBMWX1()",
+      "source": "abi/native_can.cpp"
+    },
+    {
+      "addr": "0xc7b20",
+      "symbol": "_ZN10CCanHanler11SetCallBackEPFimEi",
+      "name": "CCanHanler::SetCallBack(int (*)(unsigned long), int)",
+      "source": "abi/handler.cpp"
+    },
+    {
+      "addr": "0xc7b30",
+      "symbol": "_ZN10CCanHanler9HandleCanEi",
+      "name": "CCanHanler::HandleCan(int)",
+      "source": "abi/handler.cpp"
+    },
+    {
+      "addr": "0xc7b64",
+      "symbol": "_ZN10CCanHanler10GetCanInfoEv",
+      "name": "CCanHanler::GetCanInfo()",
+      "source": "abi/handler.cpp"
+    },
+    {
+      "addr": "0xc7b68",
+      "symbol": "_ZN10CCanHanler12SetUISubTypeEi",
+      "name": "CCanHanler::SetUISubType(int)",
+      "source": "abi/handler.cpp"
+    },
+    {
+      "addr": "0xc7b78",
+      "symbol": "_ZN10CCanHanler12GetUISubTypeEv",
+      "name": "CCanHanler::GetUISubType()",
+      "source": "abi/handler.cpp"
+    },
+    {
+      "addr": "0xc7b88",
+      "symbol": "_ZN4CCanC2Ev",
+      "name": "CCan::CCan()",
+      "source": "abi/native_can.cpp"
+    },
+    {
+      "addr": "0xc7e00",
+      "symbol": "_ZN10CCanHanler10GetCanTypeEv",
+      "name": "CCanHanler::GetCanType()",
+      "source": "abi/handler.cpp"
+    },
+    {
+      "addr": "0xc7e0c",
+      "symbol": "_ZN10CCanHanler10GetSubTypeEv",
+      "name": "CCanHanler::GetSubType()",
+      "source": "abi/handler.cpp"
+    },
+    {
+      "addr": "0xc7e16",
+      "symbol": "_ZN10CCanHanler10GetFsCanTpEv",
+      "name": "CCanHanler::GetFsCanTp()",
+      "source": "abi/handler.cpp"
+    },
+    {
+      "addr": "0xc7e1a",
+      "symbol": "_ZN10CCanHanler14GetOutTempInfoER10CAN_OutTmp",
+      "name": "CCanHanler::GetOutTempInfo(CAN_OutTmp&)",
+      "source": "abi/handler.cpp"
+    },
+    {
+      "addr": "0xc7e28",
+      "symbol": "_ZN6CCanEQC2Ev",
+      "name": "CCanEQ::CCanEQ()",
+      "source": "abi/equalizer.cpp"
+    },
+    {
+      "addr": "0xc7e90",
+      "symbol": "_ZN6CCanEQD2Ev",
+      "name": "CCanEQ::~CCanEQ()",
+      "source": "abi/equalizer.cpp"
+    },
+    {
+      "addr": "0xc7ea0",
+      "symbol": "_ZN6CCanEQ6AttachEPS_",
+      "name": "CCanEQ::Attach(CCanEQ*)",
+      "source": "abi/equalizer.cpp"
+    },
+    {
+      "addr": "0xc7eb0",
+      "symbol": "_ZN6CCanEQ12GetInistanceEv",
+      "name": "CCanEQ::GetInistance()",
+      "source": "abi/equalizer.cpp"
+    },
+    {
+      "addr": "0xc7ec0",
+      "symbol": "_ZN6CCanEQ7ReleaseEv",
+      "name": "CCanEQ::Release()",
+      "source": "abi/equalizer.cpp"
+    },
+    {
+      "addr": "0xc7e90",
+      "symbol": "_ZN6CCanEQD1Ev",
+      "name": "CCanEQ::~CCanEQ()",
+      "source": "abi/equalizer.cpp"
+    },
+    {
+      "addr": "0xc7ee4",
+      "symbol": "_ZN10CCanHanlerD2Ev",
+      "name": "CCanHanler::~CCanHanler()",
+      "source": "abi/handler.cpp"
+    },
+    {
+      "addr": "0xc7f14",
+      "symbol": "_ZN6CCanEQ9HandleCmdEhPhh",
+      "name": "CCanEQ::HandleCmd(unsigned char, unsigned char*, unsigned char)",
+      "source": "abi/equalizer.cpp"
+    },
+    {
+      "addr": "0xc7f38",
+      "symbol": "_ZN6CCanEQ11SendCanDataEjPhj",
+      "name": "CCanEQ::SendCanData(unsigned int, unsigned char*, unsigned int)",
+      "source": "abi/equalizer.cpp"
+    },
+    {
+      "addr": "0xc5778",
+      "symbol": "_ZN10CCanHanlerC1Ev",
+      "name": "CCanHanler::CCanHanler()",
+      "source": "abi/handler.cpp"
+    },
+    {
+      "addr": "0xc7ee4",
+      "symbol": "_ZN10CCanHanlerD1Ev",
+      "name": "CCanHanler::~CCanHanler()",
+      "source": "abi/handler.cpp"
+    },
+    {
+      "addr": "0xc7b88",
+      "symbol": "_ZN4CCanC1Ev",
+      "name": "CCan::CCan()",
+      "source": "abi/native_can.cpp"
+    },
+    {
+      "addr": "0xc7e28",
+      "symbol": "_ZN6CCanEQC1Ev",
+      "name": "CCanEQ::CCanEQ()",
+      "source": "abi/equalizer.cpp"
+    },
+    {
+      "addr": "0xc8ca8",
+      "symbol": "_Z5Sleepi",
+      "name": "Sleep(int)",
+      "source": "abi/runtime_sleep.cpp"
+    },
+    {
+      "addr": "0x143502",
+      "symbol": "_ZN9CCanBMWX15QueryEh",
+      "name": "CCanBMWX1::Query(unsigned char)",
+      "source": "abi/native_can.cpp"
+    },
+    {
+      "addr": "0x143510",
+      "symbol": "_ZN9CCanBMWX16EcuSetEh",
+      "name": "CCanBMWX1::EcuSet(unsigned char)",
+      "source": "abi/native_can.cpp"
+    },
+    {
+      "addr": "0x1430e0",
+      "symbol": "_ZN9CCanBMWX14StopEv",
+      "name": "CCanBMWX1::Stop()",
+      "source": "abi/native_can.cpp"
+    },
+    {
+      "addr": "0x1430e4",
+      "symbol": "_ZN9CCanBMWX114SendSourceInfoEv",
+      "name": "CCanBMWX1::SendSourceInfo()",
+      "source": "abi/native_can.cpp"
+    },
+    {
+      "addr": "0x1430e8",
+      "symbol": "_ZN9CCanBMWX15StartEv",
+      "name": "CCanBMWX1::Start()",
+      "source": "abi/native_can.cpp"
+    },
+    {
+      "addr": "0x143104",
+      "symbol": "_ZN9CCanBMWX1D2Ev",
+      "name": "CCanBMWX1::~CCanBMWX1()",
+      "source": "abi/native_can.cpp"
+    },
+    {
+      "addr": "0x143120",
+      "symbol": "_ZN9CCanBMWX1D0Ev",
+      "name": "CCanBMWX1::~CCanBMWX1()",
+      "source": "abi/native_can.cpp"
+    },
+    {
+      "addr": "0x143104",
+      "symbol": "_ZN9CCanBMWX1D1Ev",
+      "name": "CCanBMWX1::~CCanBMWX1()",
+      "source": "abi/native_can.cpp"
+    },
+    {
+      "addr": "0x143134",
+      "symbol": "_ZN9CCanBMWX1C2Ev",
+      "name": "CCanBMWX1::CCanBMWX1()",
+      "source": "abi/native_can.cpp"
+    },
+    {
+      "addr": "0x1431b0",
+      "symbol": "_ZN9CCanBMWX18DealDoorEPh",
+      "name": "CCanBMWX1::DealDoor(unsigned char*)",
+      "source": "abi/native_can.cpp"
+    },
+    {
+      "addr": "0x143256",
+      "symbol": "_ZN9CCanBMWX18DealTripEPh",
+      "name": "CCanBMWX1::DealTrip(unsigned char*)",
+      "source": "abi/native_can.cpp"
+    },
+    {
+      "addr": "0x14327a",
+      "symbol": "_ZN9CCanBMWX112DealCarStateEPh",
+      "name": "CCanBMWX1::DealCarState(unsigned char*)",
+      "source": "abi/native_can.cpp"
+    },
+    {
+      "addr": "0x1432de",
+      "symbol": "_ZN9CCanBMWX18DealDateEPh",
+      "name": "CCanBMWX1::DealDate(unsigned char*)",
+      "source": "abi/native_can.cpp"
+    },
+    {
+      "addr": "0x143302",
+      "symbol": "_ZN9CCanBMWX18DealTimeEPh",
+      "name": "CCanBMWX1::DealTime(unsigned char*)",
+      "source": "abi/native_can.cpp"
+    },
+    {
+      "addr": "0x14331c",
+      "symbol": "_ZN9CCanBMWX19DealSWKeyEhh",
+      "name": "CCanBMWX1::DealSWKey(unsigned char, unsigned char)",
+      "source": "abi/native_can.cpp"
+    },
+    {
+      "addr": "0x143374",
+      "symbol": "_ZN9CCanBMWX17DealEPSEPh",
+      "name": "CCanBMWX1::DealEPS(unsigned char*)",
+      "source": "abi/native_can.cpp"
+    },
+    {
+      "addr": "0x1433de",
+      "symbol": "_ZN9CCanBMWX19DealRadarEPh",
+      "name": "CCanBMWX1::DealRadar(unsigned char*)",
+      "source": "abi/native_can.cpp"
+    },
+    {
+      "addr": "0x14345c",
+      "symbol": "_ZN9CCanBMWX113DealDriveInfoEPh",
+      "name": "CCanBMWX1::DealDriveInfo(unsigned char*)",
+      "source": "abi/native_can.cpp"
+    },
+    {
+      "addr": "0x143486",
+      "symbol": "_ZN9CCanBMWX112HandleCanCmdEPh",
+      "name": "CCanBMWX1::HandleCanCmd(unsigned char*)",
+      "source": "abi/native_can.cpp"
+    }
+  ],
+  "global_objects": [
+    {
+      "symbol": "Can",
+      "original_size": 4,
+      "rebuilt_size": 4,
+      "match": true
+    },
+    {
+      "symbol": "ArmSender",
+      "original_size": 4,
+      "rebuilt_size": 4,
+      "match": true
+    },
+    {
+      "symbol": "_ZN6CCanEQ5m_pEQE",
+      "original_size": 4,
+      "rebuilt_size": 4,
+      "match": true
+    },
+    {
+      "symbol": "_ZN10CCanHanler10m_sSubTypeE",
+      "original_size": 4,
+      "rebuilt_size": 4,
+      "match": true
+    }
+  ]
+}

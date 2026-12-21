@@ -1,0 +1,28 @@
+{
+  "executed_test": "tools/test_nissan_getters_arm.py",
+  "functions": 3,
+  "trials_per_function": 16384,
+  "start_case": 0,
+  "debug_address": null,
+  "repeats": 3,
+  "comparisons": 147456,
+  "returncode": 0,
+  "stdout": "PASS: complete Nissan base/Rzc fallback JNI signatures, fields, arrays, return values, cache priorities/reloads and update clears match original ARM\n",
+  "stderr": "",
+  "source_sha256": {
+    "../libcan59.so": "2b2b7f57833299ce909706a4e23549bcfe0f1d106ef3204243a0fc4098e45a84",
+    "../reverse-engineering/recovered/index.json": "7852b78f9e76af7d9d7b2dcdf6b82eb92a8d782e9da8106342f30c7caeda02ac",
+    "../reverse-engineering/scripts/inventory.py": "3e0d6f0f5af8b921d15ee902aed0e13ceb7c4ff3965ee3f6407729552b6c0240",
+    "abi/jni_getters.cpp": "6e134e1f0cde98d0fa1bc9f7d367a5caafe1bd2acb210ce406d4c28bffc5a8c6",
+    "abi/nissan_getters.cpp": "3558c6d57a1d8045f91deb95e2306304b1024deb21bc8102939f44127c993bd3",
+    "include/can59/abi/CJNIHandler.hpp": "5c9b6bb321f2d66baffd604324d84762da9e855e93782413e56639defcded60a",
+    "include/can59/abi/JniGetters.hpp": "d81b0f2ba63013e3c6622797d73fe091b9dd74b6717e8d16e1d1f0f3daf8ffec",
+    "include/can59/abi/NissanGetters.hpp": "4955c555a01f43cdfa15f7fc43d1643e5b527b63593e978600b17cad92be44a5",
+    "reports/nissan-getters.json": "fcd89f4d5ca3f2b9f2d84fe9a4c050359eb6d8b33afe26d9cda2c1fd10643995",
+    "tests/support/legacy_symbols.hpp": "122fbb4a0acb8908e20ddf59b02134c6052b84bb9962091f1faf5e5e34926f76",
+    "tools/test_nissan_getters_arm.py": "f606f320886d4109d8c9221ff0ed617b076c36008285eb2e308b0b83e5155122",
+    "tools/test_provenance.py": "a3f50e9681685ddcbec00b70afe27d0838b5a59346caf37f287c621e5e9a9ebb",
+    "tools/toolchain.py": "ea525fa4ab4b06c3fc3c2c41c3f3ca70de20e403104288cc658a43c309c50120"
+  },
+  "scope": "Three Nissan base, Rzc fallback and Wc getters. Initialized object banks, all cache combinations and repeated calls, scalar and array values, callback order, cache swaps and final Update clear. No JVM or hardware."
+}

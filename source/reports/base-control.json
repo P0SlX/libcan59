@@ -1,0 +1,82 @@
+[
+  {
+    "addr": "0xc4e04",
+    "name": "CCan::SwStudyCmd",
+    "source": "abi/base_control.cpp"
+  },
+  {
+    "addr": "0xc4e98",
+    "name": "CCan::SwStudyInit",
+    "source": "abi/base_control.cpp"
+  },
+  {
+    "addr": "0xc4f12",
+    "name": "CCan::DealSwStudy",
+    "source": "abi/base_control.cpp"
+  },
+  {
+    "addr": "0xc50a4",
+    "name": "CCan::SwStudying",
+    "source": "abi/base_control.cpp"
+  },
+  {
+    "addr": "0xc5260",
+    "name": "CCan::DealLongPressKeyS",
+    "source": "abi/base_control.cpp"
+  },
+  {
+    "addr": "0xc52be",
+    "name": "CCan::DealLongPressKey",
+    "source": "abi/base_control.cpp"
+  },
+  {
+    "addr": "0xc531c",
+    "name": "CCan::DealVolKey",
+    "source": "abi/base_control.cpp"
+  },
+  {
+    "addr": "0xc538a",
+    "name": "CCan::AccOffMode",
+    "source": "abi/base_control.cpp"
+  },
+  {
+    "addr": "0xc539c",
+    "name": "CCan::CanFunc",
+    "source": "abi/base_control.cpp"
+  },
+  {
+    "addr": "0xc4f9c",
+    "name": "CCan::GetBtInfo",
+    "source": "abi/base_control.cpp"
+  },
+  {
+    "addr": "0xc4faa",
+    "name": "CCan::GetMediaStatus",
+    "source": "abi/base_control.cpp"
+  },
+  {
+    "addr": "0xc4fb4",
+    "name": "CCan::GetRadioInfo",
+    "source": "abi/base_control.cpp"
+  },
+  {
+    "addr": "0xc4fbe",
+    "name": "CCan::GetMediaInfo",
+    "source": "abi/base_control.cpp"
+  },
+  {
+    "addr": "0xc4fd2",
+    "name": "CCan::HandleKey",
+    "source": "abi/base_control.cpp"
+  },
+  {
+    "addr": "0xc4fdc",
+    "name": "CCan::DealFakeOn",
+    "source": "abi/base_control.cpp"
+  },
+  {
+    "addr": "0xc5384",
+    "name": "CCan::CurrenPower",
+    "source": "abi/base_control.cpp"
+  }
+]

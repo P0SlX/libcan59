@@ -1,0 +1,27 @@
+{
+  "functions": 105,
+  "cases_per_function": 106496,
+  "repeats": 3,
+  "comparisons": 33546240,
+  "recording_dependencies": 29,
+  "reference_call_sites": 381,
+  "globals": 87,
+  "returncode": 0,
+  "stdout": "PASS: base information decoders, mutable packets, caches, call ordering and objects match original ARM\n",
+  "stderr": "",
+  "source_sha256": {
+    "../libcan59.so": "2b2b7f57833299ce909706a4e23549bcfe0f1d106ef3204243a0fc4098e45a84",
+    "../reverse-engineering/recovered/index.json": "7852b78f9e76af7d9d7b2dcdf6b82eb92a8d782e9da8106342f30c7caeda02ac",
+    "../reverse-engineering/scripts/inventory.py": "3e0d6f0f5af8b921d15ee902aed0e13ceb7c4ff3965ee3f6407729552b6c0240",
+    "abi/base_info.cpp": "884884611fc97c9f91c8b85e06134b87e78173d1ede51f62cbc4bcfcba1ae8c4",
+    "include/can59/abi/BaseInfo.hpp": "18b5e67b3593e5bdbad10459bb01d53f86985e54fb7d515327cefbca3717c670",
+    "reports/base-info-dependencies.json": "687b5621245140ba4597d58d50fd5be6a72dc89b13547f855e79523ea31e4b7d",
+    "reports/base-info-globals.json": "d3c8faad3c590a2d5e6c4c5aa1e2f3ac455f13bf8b78ad9cb5a9940462097771",
+    "reports/base-info.json": "3c21e0cc4300ce4589e317468d02b4be99d6d9439a02db188a1219f5fa7de43a",
+    "tests/support/legacy_symbols.hpp": "122fbb4a0acb8908e20ddf59b02134c6052b84bb9962091f1faf5e5e34926f76",
+    "tools/test_base_info_arm.py": "d1469f1f15e3cd14b96ff9645ecfa51a13d041b65bd6c4cf0db387d11db1eb2b",
+    "tools/test_provenance.py": "a3f50e9681685ddcbec00b70afe27d0838b5a59346caf37f287c621e5e9a9ebb",
+    "tools/toolchain.py": "ea525fa4ab4b06c3fc3c2c41c3f3ca70de20e403104288cc658a43c309c50120"
+  },
+  "scope": "All 65536 byte key/event pairs, 32768 cases sweeping each of 32 packet bytes through all values in four contexts, and 8192 mixed packets. Sixty-four subtype/state configurations, duplicate messages and release transitions. Compare full guarded factory-sized objects, 128-byte guarded input buffers including changes, 87 original-width globals, and ordered dependency calls with their global state hash and pointer payloads. Original function instructions run with dependency boundaries recorded and optional object/global/input mutation; libc memory and integer division execute locally. No hardware effects."
+}
